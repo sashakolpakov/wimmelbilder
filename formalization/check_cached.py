@@ -410,6 +410,7 @@ MODULES = (
     'FiniteIdealProbe',
     'QuadraticAlgebraStateCompression',
     'CompactKernelPoolProbes',
+    'DenominatorStepEvaluation',
 )
 
 

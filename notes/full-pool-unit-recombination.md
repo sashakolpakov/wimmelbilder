@@ -75,6 +75,15 @@ cochain-expansion cost within the acquired presentation once such a
 pool is present. They do not prove that refinement acquires a faithful
 presentation of every ideal relation.
 
+The [known-support order normalization](known-support-order-normalization.md)
+provides an acquired faithful presentation after extending the states to
+an explicitly computed overorder. It uses only prime factors already
+returned by the recursive probes, preserves invertible-ideal norms and
+the selected residue map, and bounds all strict order enlargements by
+the initial discriminant. In that new order the integer kernel captures
+every unit-ideal relation among the acquired states. The fixed-order
+results and counterexample below retain their stated scope.
+
 ---
 
 ## 1. Full-pool factor refinement and saturated integer kernel

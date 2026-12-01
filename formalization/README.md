@@ -1,5 +1,14 @@
 # Checked mathematical statements
 
+Stage 400 registers [DenominatorStepEvaluation](Wimmelbilder/DenominatorStepEvaluation.lean):
+two finite claims derive numerator identities and construct the ring map
+through a denominator step. The ordinary
+[known-support normalization](../notes/known-support-order-normalization.md)
+uses acquired prime factors to enlarge the order, preserve invertible-ideal
+norms and obtain a faithful integer relation matrix. Its strict order
+changes are bounded by the initial discriminant. Normalization and
+faithfulness are ordinary proofs; the finite claims do not bound all probes.
+
 Stage 399 registers [CompactKernelPoolProbes](Wimmelbilder/CompactKernelPoolProbes.lean):
 eleven checked finite cutoff, compact-parity, modular-readout, integer-span,
 root-fiber and lattice-inequality claims. Its
@@ -2984,7 +2993,25 @@ sources, reusing the checked targets and dependencies. Its receipt is
 This was an umbrella check, without an external-project import or a
 rebuild of earlier proofs.
 
-The library now has 399 theorem-bearing modules
+[DenominatorStepEvaluation](Wimmelbilder/DenominatorStepEvaluation.lean)
+derives additivity, scaled multiplicativity and restriction of an actual
+numerator certificate, then constructs the extending ring homomorphism
+after its denominator becomes a unit. No homomorphism laws for the formula
+are assumed. The ordinary
+[known-support order algorithm](../notes/known-support-order-normalization.md)
+proves the radical criterion, finite-field kernel construction, discriminant
+potential, norm preservation and faithful ideal presentation separately.
+
+The canonical target passed Lean 4.35.0 with all nine dependency pins;
+both declarations report only `propext`. Its command and output receipt is
+`/private/tmp/wimmelbilder-denominator-step-evaluation-canonical.log`, SHA-256
+`7c914045d45bc4b0991228ce1a2ffec96e7c2ba9f9b91f29c96bfd4610cf9b4e`.
+The 400-module umbrella passed from an exact registered-source snapshot,
+reusing the checked targets and dependencies without rebuilding earlier
+proofs. Its receipt is `/private/tmp/wimmelbilder-known-support-400-umbrella.log`,
+SHA-256 `589b22cef834ff6d9521f1da4ea4ccebc8a9b2f3b904a55ca426b2991794feba`.
+
+The library now has 400 theorem-bearing modules
 plus its umbrella.
 
 ## Optional numerical observations
