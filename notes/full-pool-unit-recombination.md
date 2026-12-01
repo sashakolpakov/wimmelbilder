@@ -84,6 +84,18 @@ the initial discriminant. In that new order the integer kernel captures
 every unit-ideal relation among the acquired states. The fixed-order
 results and counterexample below retain their stated scope.
 
+With a carried unit-valued different certificate, the
+[factor-free blowup algorithm](factor-free-ideal-and-norm-point-reduction.md)
+acquires such a faithful integer presentation without factoring the probe
+norms. It extends the ideals and the selected map to the computed order,
+preserves their norms and cochains, and charges every refinement step.
+The full-pool integer-kernel test then covers every unit-ideal relation
+among those extended states. The same refinement also computes the
+rational square-parity rows from a coprime integer base and exact square
+tests, without factoring the rational numerators. It does not assert
+prime-ideal parity coverage or a bound on the number of probes needed
+for a useful relation.
+
 ---
 
 ## 1. Full-pool factor refinement and saturated integer kernel

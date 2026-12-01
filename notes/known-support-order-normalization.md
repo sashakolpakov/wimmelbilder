@@ -12,6 +12,14 @@ There is no additional integer-factor call, factorization of the field
 discriminant, or prime-ideal decomposition. The resulting states belong
 to the **new order**; their integrality is not pulled back to the old one.
 
+The [factor-free blowup refinement](factor-free-ideal-and-norm-point-reduction.md)
+also acquires a faithful integer ideal presentation when the retained
+map has a unit-valued different certificate. It accepts a computed
+overorder and requires no factorization of the probe norms. The
+known-support procedure below remains useful when maximality at the
+specified rational primes is required; the blowup refinement does not
+supply prime-ideal valuations or a complete parity test for ideal squares.
+
 ## 1. Inputs and the resulting presentation
 
 Supply an order $`O_0`$ in a number field $`K`$ of degree $`d`$,
