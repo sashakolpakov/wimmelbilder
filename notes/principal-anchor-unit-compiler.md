@@ -10,6 +10,13 @@ This is a deterministic compiler for supplied points. The remaining source
 task is to acquire enough points in one field, with a useful original
 private-root incidence and a charged probability law.
 
+The [pure-cubic original-unit source](pure-cubic-original-unit-source.md)
+is a complementary acquired construction for a supplied private modular
+root. Its explicit three-element order gives a nontorsion unit; its normal
+closure has a full-rank supplied unit family and an integral relative norm
+point. The private fiber is retained. These preparation facts do not
+supply a useful original-row relation or a stopping rate.
+
 ## The supplied presentation and point
 
 Let $d\ge2$ and let

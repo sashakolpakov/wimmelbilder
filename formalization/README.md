@@ -1,5 +1,14 @@
 # Checked mathematical statements
 
+Stage 401 registers [PureCubicUnitSource](Wimmelbilder/PureCubicUnitSource.lean):
+three finite claims derive the actual integral unit inverse and the squareclass
+identity for a pure-cubic source. The [ordinary construction](../notes/pure-cubic-original-unit-source.md)
+preserves a supplied original root fiber and acquires full-rank units and an
+integral norm point in its explicit normal closure, with polynomial expected
+preparation and no integer-factor callbacks. Its [scope](../notes/pure-cubic-original-unit-formalization.md)
+separates the ring identities from the source law and number-field arguments.
+No primitive-unit index, useful-relation rate, or complete factoring bound is proved.
+
 Stage 400 registers [DenominatorStepEvaluation](Wimmelbilder/DenominatorStepEvaluation.lean):
 two finite claims derive numerator identities and construct the ring map
 through a denominator step. The ordinary
@@ -25,7 +34,7 @@ or complete factoring-time improvement.
 import Wimmelbilder
 ```
 
-The existing declaration namespace is `SemiprimeDiscussion`. The umbrella module imports all theorem-bearing modules, including `Discussion`. It does **not** assert a general polynomial-time factoring algorithm.
+The main declaration namespace is `SemiprimeDiscussion`; the pure-cubic module uses `PureCubicUnitSource`. The umbrella module imports all theorem-bearing modules, including `Discussion`. It does **not** assert a general polynomial-time factoring algorithm.
 
 ## Reproduce the checks
 
@@ -3011,7 +3020,17 @@ reusing the checked targets and dependencies without rebuilding earlier
 proofs. Its receipt is `/private/tmp/wimmelbilder-known-support-400-umbrella.log`,
 SHA-256 `589b22cef834ff6d9521f1da4ea4ccebc8a9b2f3b904a55ca426b2991794feba`.
 
-The library now has 400 theorem-bearing modules
+[PureCubicUnitSource](Wimmelbilder/PureCubicUnitSource.lean) proves three
+finite identities from the explicit three-element order relations. They
+construct beta with `theta*beta=A`, an integral inverse of the displayed
+unit e, and `theta=e*beta^2` over a domain with A nonzero. The unit conclusion
+is derived from its actual inverse. The [ordinary source](../notes/pure-cubic-original-unit-source.md)
+constructs the field, order, full-fiber map, normal-closure units and
+integral relative norm point separately. All such acquisition, rank and
+cost statements have ordinary proofs; no source hit rate is formalized.
+The exact verification receipts are recorded in the [scope note](../notes/pure-cubic-original-unit-formalization.md).
+
+The library now has 401 theorem-bearing modules
 plus its umbrella.
 
 ## Optional numerical observations

@@ -411,6 +411,7 @@ MODULES = (
     'QuadraticAlgebraStateCompression',
     'CompactKernelPoolProbes',
     'DenominatorStepEvaluation',
+    'PureCubicUnitSource',
 )
 
 
