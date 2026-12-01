@@ -6,6 +6,13 @@ a denominator reduction for an already supplied relative norm point.
 Neither operation factors an ideal norm or a discriminant. With a supplied
 relative unit, the second also bounds the point's full written height.
 
+The subsequent [ideal-square-root algorithm](factor-free-ideal-square-roots.md)
+also tests actual ideal squares at arbitrary support, accepting a computed
+overorder when necessary. It supplies complete square-parity rows and
+actual ideal halves for the coprime basis acquired here, without factoring
+its norms. This does not decide whether an ideal class has a half or whether
+an algebraic element is a square.
+
 Orders, elements, involutions, and ideals are given by rational coordinates
 and integer lattice bases. Ideal norms are absolute, extended multiplicatively
 to invertible fractional ideals. A modular application additionally supplies

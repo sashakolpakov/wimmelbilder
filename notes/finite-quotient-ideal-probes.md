@@ -5,6 +5,13 @@ does not require a linear presentation of that ideal or an expanded
 generator of its square. The construction uses polynomial expected
 bit work, given the complete factorization of the ideal norm.
 
+The [factor-free replacement](factor-free-ideal-square-roots.md) removes
+that factor-list input in this same written monogenic order. A finite
+HNF chain acquires the short monic annihilator, and a deterministic
+finite-module algorithm acquires the first-layer generator. The degree,
+coefficient, norm, and two-gcd bounds below are unchanged. The prime-based
+construction below remains a valid alternative with its stated input.
+
 The application is the retained state of the
 [original-seed source](original-seed-square-anchor-source.md). Its
 small-norm ideal can be reused after an accepted recombination. A probe
@@ -23,7 +30,7 @@ claim the first-layer property proved below.
 Let $`f\in\mathbb Z[X]`$ be monic irreducible of degree $`D`$, let
 $`K=\mathbb Q(\alpha)`$ with $`f(\alpha)=0`$, and use the written
 monogenic order $`\mathcal O=\mathbb Z[\alpha]`$. Put
-$`H_f=\max(2,\|f\|_1)`$. Supply an integral nonzero invertible ideal
+$`H_f=\max(2,\lVert f\rVert_1)`$. Supply an integral nonzero invertible ideal
 $`I`$ by its HNF in the power basis, together with
 
 $$
