@@ -68,6 +68,12 @@ The [manuscript](manuscript/conditional-annihilators-and-feedback.md)
 contains the mathematical development. Proof sources are in `formalization/`,
 executable work and saved results in `code/`, and working derivations in `notes/`.
 
+For odd primes $p\lt q$, a deterministic search takes $N=pq$ and a product
+$B$ of chosen prime powers with primes congruent to $3\bmod 4$. Its work
+bound improves as more of $B$ divides the product of the half-sum
+$(p+q)/2$ and the half-gap $(q-p)/2$.
+[Supported sum and gap proof](notes/supported-sum-and-gap.md)
+
 ## Reproduce
 
 The Lean toolchain and dependencies are pinned. From the repository root,
