@@ -8,24 +8,21 @@ each fixed semiprime; expectation is over the algorithm's randomness.
 
 ## Complete factorization bound
 
-The strongest complete bound recorded here is expected bit work
+Under the arithmetic estimates used in the multilevel descent and bounded
+small-prime recovery, the strongest complete bound recorded here is
+expected bit work
 
-$$
-\exp((C+o(1))(\log N)^{1/3}(\log\log N)^{2/3})
-$$
+```math
+\mathbb{E}T(N)\le L_N[1/3,C]=\exp\!\big((C+o(1))(\log N)^{1/3}(\log\log N)^{2/3}\big),
+\qquad C=\frac{7.29}{\sqrt[3]{6.06}}=3.9985572664\ldots .
+```
 
-$$
-C=\frac{72935}{852}
-$$
-
-$$
-85 \lt C \lt 86
-$$
-
-This refines the leading constant of an external multilevel descent. The
-[complete cost proof](notes/joint-parameter-complete-descent.md) includes
-source acquisition, rejected attempts, recursive calls and reconstruction.
-The bound is asymptotic.
+A small modular square supplies each private row. Sampling through a
+canonical divisor gives every eligible rational point the same proposal
+mass. The proof charges rejected proposals, all launched searches,
+reconstruction, restarts and the final factor worklist.
+[Complete proof and arithmetic inputs](notes/gentry-harmonic-complete-descent.md)
+· [Finite Lean checks](formalization/complete-descent/README.md)
 
 ## One point and a new field
 

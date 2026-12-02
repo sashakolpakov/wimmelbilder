@@ -98,11 +98,13 @@ charged. Source, shear and factorization records do not establish
 that reader. The displayed triple-logarithmic exponent is conditional
 and does not replace the established complete bound.
 
-The [joint parameter proof](joint-parameter-complete-descent.md) lowers
-the complete leading constant to $`72935/852\lt86`$, retaining
-acquisition, failed work and reconstruction. Its exponent remains one
-third. The stronger targets still require the arithmetic operations
-and quantitative source estimates stated below.
+The [Gentry–harmonic descent](gentry-harmonic-complete-descent.md)
+gives complete coefficient $`7.29/\sqrt[3]{6.06}=3.9985572664\ldots`$
+under the field-pool estimates, bounded small-prime recovery and the
+character and square-root operations cited there. The earlier
+[joint parameter proof](joint-parameter-complete-descent.md) gave
+$`72935/852`$. Both estimates have exponent one third. The stronger
+targets require the source estimates and arithmetic operations below.
 
 The [arbitrary-order source](all-order-class-source.md) now removes
 both private class-source cost and the semiprime-only restriction on

@@ -98,12 +98,11 @@ That reader must work on the supplied nonreduced representation and
 its records under the stated cost bound. The reader has not been
 acquired, so this calculation does not change the complete bound below.
 
-The strongest [complete cost bound](joint-parameter-complete-descent.md)
-is now $`L_N[1/3,72935/852]`$, with leading constant between 85 and 86.
-This joint parameter change retains all source work, rejected attempts,
-recursive calls and the original reconstruction. It improves the
-leading constant; lowering the growth exponent remains the active
-arithmetic target below.
+The strongest [complete cost bound](gentry-harmonic-complete-descent.md) is
+$`L_N[1/3,7.29/\sqrt[3]{6.06}]`$ under the cited field-pool estimates,
+bounded small-prime recovery and character and square-root algorithms.
+The calculation charges every rejected proposal and every field search.
+Lowering the exponent below one third remains the arithmetic target.
 
 The [class source on arbitrary inputs](all-order-class-source.md)
 now has polynomial expected preparation work, without factoring the
@@ -434,8 +433,8 @@ Thus $`h=O(\log^{\ast}n)`$ fits the intended source budget. The acquired
 all-ones isotropic vector does not supply a maximal isotropic plane or
 a useful squareclass kernel; that arithmetic composition remains open.
 
-The [degree-and-cutoff retuning](smaller-degree-complete-descent.md)
-lowers the strongest complete bound here to
+An earlier [degree-and-cutoff retuning](smaller-degree-complete-descent.md)
+gave the complete bound
 $L_N[1/3,(9344/30)/(1-2^{-1/3})]$, with constant between 1509 and 1510.
 All acquisition, recursion and reconstruction work is retained.
 This settles a complete-cost improvement while leaving the exponent

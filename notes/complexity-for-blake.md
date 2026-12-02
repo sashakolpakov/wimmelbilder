@@ -29,6 +29,7 @@ $`L_N[\alpha,c]=\exp((c+o(1))(\log N)^\alpha(\log\log N)^{1-\alpha})`$.
 | [Sharper elementary smoothness estimate](elementary-smoothness-density-retuning.md) | $`L_N[1/3,C_{\rm smooth}]`$, $`C_{\rm smooth}=(9344/3)/(1-2^{-1/3})\lt 15098`$ | Same one-third growth, smaller point-search cap |
 | [Smaller degree with a larger cutoff offset](smaller-degree-complete-descent.md) | $`L_N[1/3,C_{\rm degree}]`$, $`C_{\rm degree}=(9344/30)/(1-2^{-1/3})\lt 1510`$ | Same one-third growth; factor ten improvement in the complete leading constant |
 | [Joint degree, spread, base and cutoff choice](joint-parameter-complete-descent.md) | $`L_N[1/3,72935/852]`$, with $`85\lt72935/852\lt86`$ | Same one-third growth; complete repricing includes rejected proposals, both recursive call families and the original reconstruction |
+| [Small modular squares and a canonical divisor](gentry-harmonic-complete-descent.md) | $`L_N[1/3,7.29/\sqrt[3]{6.06}]`$ | Coefficient $`3.9985572664\ldots`$ under the multilevel arithmetic estimates and bounded small-prime recovery. Includes acquisition, failed attempts, reconstruction and restarts |
 | Endpoint sought | $`n^{O(1)}`$ | A constant |
 
 The joint choice uses degree scale $`1/284`$, bottom exponent $`2000`$,

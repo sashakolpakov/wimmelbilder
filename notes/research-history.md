@@ -15,12 +15,11 @@ the active construction and remaining theorem.
 ## Later complete-bound update
 
 The [joint parameter choice](joint-parameter-complete-descent.md)
-gives complete expected work $`L_N[1/3,72935/852]`$, with
-$`85\lt72935/852\lt86`$. It replaces the earlier leading constant
-between 1509 and 1510 on the front page. The old bound and its proof
-remain valid and are preserved below and in the comparison table.
-The growth exponent is still one third; the polynomial and
-almost-polynomial targets remain open.
+gave complete expected work $`L_N[1/3,72935/852]`$. The later
+[Gentry–harmonic descent](gentry-harmonic-complete-descent.md) gives
+$`L_N[1/3,7.29/\sqrt[3]{6.06}]`$ under its stated arithmetic inputs.
+The new coefficient is $`3.9985572664\ldots`$. Both bounds use exponent
+one third. The polynomial and almost-polynomial targets remain open.
 
 ## Archived front-page narrative
 
