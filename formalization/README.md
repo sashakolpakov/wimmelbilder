@@ -1,5 +1,13 @@
 # Checked mathematical statements
 
+The [quarter-support appendices](quarter-support/README.md) add 16 optional
+finite theorems: 13 full-word reset margin claims and three positive-Schur
+equivalences. Both sources compile against the pinned toolchain and cache
+using their [portable checker](quarter-support/check.py). They are outside
+the `Wimmelbilder` umbrella and its registered module count. The
+[ordinary proof bundle](../notes/quarter-support-reset-advances.md) states
+the source, capped-worker, and probability scopes separately.
+
 Stage 401 registers [PureCubicUnitSource](Wimmelbilder/PureCubicUnitSource.lean):
 three finite claims derive the actual integral unit inverse and the squareclass
 identity for a pure-cubic source. The [ordinary construction](../notes/pure-cubic-original-unit-source.md)

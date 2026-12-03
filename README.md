@@ -38,6 +38,12 @@ This is a component acquisition bound, not a complete factorization bound.
 
 ## Current target
 
+The immediate milestone is a complete $`L_N[1/4,O(1)]`$ bound.
+The [recent reset and support advances](notes/quarter-support-reset-advances.md)
+prove a capped factor-or-unit-or-new-support worker with polynomial cost
+in its explicit cap, together with 16 finite Lean theorems. The joint
+useful-before-cap estimate remains open.
+
 The open target is expected bit work
 
 $$
