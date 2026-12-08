@@ -1,0 +1,9 @@
+{
+  "scope": "Independent finite check of completeness of the close primitive convergent enumeration, no asymptotic inference from fixtures",
+  "arm_pairs": 832,
+  "coordinate_bound_exclusive": 40,
+  "near_pairs_checked": 1126,
+  "result": "all included",
+  "raw_note_sha256": "037b37c5d58cff8057f001434b33bf921fb0ca2fc0583549c17f3569c5b0c68b",
+  "post_check_change": "Added a separately proved exact-lift gcd corollary; convergent enumeration used by this finite check is unchanged."
+}

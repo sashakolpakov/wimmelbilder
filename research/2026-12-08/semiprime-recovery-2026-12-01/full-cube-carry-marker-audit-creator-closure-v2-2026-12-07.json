@@ -1,0 +1,1330 @@
+{
+  "scope": "Bounded151-proof closure of the frozen pending creator poll and recorded yielded sessions. Public tool calls/receipts and status metadata only; raw-prefix hashing; no reasoning/sealed plaintext/stopped-branch parsing or recorded-code execution.",
+  "created_utc": "2026-12-07T23:50:30.295845+00:00",
+  "checkpoint": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-continuation-audit-2026-12-07.json",
+    "bytes": 723476,
+    "sha256": "cbf7fe60257e09323ecc979901522a526fb7e43216a80a99faf36867aec08efe"
+  },
+  "audit_helper": {
+    "path": "/tmp/rumor-full-cube-carry-marker-continuation-audit-v1.py",
+    "bytes": 27640,
+    "sha256": "f8f66d8338e83eb7c7c3f7007cce603637481897d64ad0aea6f00821863fa2d5",
+    "configuration_path": "/tmp/rumor-full-cube-carry-marker-continuation-audit-config-v1.json",
+    "configuration_bytes": 9010,
+    "configuration_sha256": "6cd63ea33a79a5d813cf955d2f932cc130f7b54c32538f12b751918355b8d78c"
+  },
+  "closure_helper": {
+    "path": "/tmp/rumor-full-cube-carry-marker-creator-closure-v2.py",
+    "bytes": 16885,
+    "sha256": "5611265aa97fe9f1df071dc47e56d887cd5bd2766954f7e7d646d5eb53ff7c23"
+  },
+  "creator_session": 62634,
+  "creator_launch": {
+    "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+    "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+    "call_id": "call_d509be0dce0b432ca942f56d6e92e2db",
+    "name": "exec",
+    "namespace": null,
+    "call_line": 2692,
+    "timestamp": "2026-12-07T23:45:36.045Z",
+    "source_bytes": 231,
+    "source_sha256": "d2f92e34701841ab2efabd4227808f449741313d1cc92b575c2b93e8740dc5f6",
+    "receipt_line": 2694,
+    "receipt_timestamp": "2026-12-07T23:45:37.206Z",
+    "receipt_bytes": 245,
+    "receipt_sha256": "cebee7ebd15aa5bec4e9eaf52ed1a9a6ff74ef66c6d0bc6e2fb129112dd9f8df",
+    "aborted_before_dispatch": false,
+    "empty_acknowledgement": false,
+    "nested_exec_metadata": [
+      {
+        "chunk_id": "92f0e1",
+        "session_id": 62634,
+        "original_token_count": 0
+      }
+    ],
+    "nonzero_exec_exit": false,
+    "script_syntax_error": false,
+    "output_truncated": false,
+    "truncated_exec_chunks": [],
+    "agent_capacity_limit": false,
+    "agent_not_found": false,
+    "script_running_cell_ids": []
+  },
+  "creator_terminal": {
+    "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+    "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+    "call_id": "call_b9605effe7124b20970ddcb4efcfd2fb",
+    "name": "exec",
+    "namespace": null,
+    "call_line": 2698,
+    "timestamp": "2026-12-07T23:45:39.526Z",
+    "source_bytes": 106,
+    "source_sha256": "5a1abe38be7762fae983416e7837146dd2f938ed1a401e2be59938525400e14a",
+    "receipt_line": 2701,
+    "receipt_timestamp": "2026-12-07T23:45:40.551Z",
+    "receipt_bytes": 5218,
+    "receipt_sha256": "1a731699b68a50ae8a33e25c7d312b734a4409879f985691293b77993590471d",
+    "aborted_before_dispatch": false,
+    "empty_acknowledgement": false,
+    "nested_exec_metadata": [
+      {
+        "chunk_id": "a576ad",
+        "exit_code": 0,
+        "original_token_count": 991
+      }
+    ]
+  },
+  "pending_call_closures": [
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+      "call_id": "call_b9605effe7124b20970ddcb4efcfd2fb",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 2698,
+      "timestamp": "2026-12-07T23:45:39.526Z",
+      "source_bytes": 106,
+      "source_sha256": "5a1abe38be7762fae983416e7837146dd2f938ed1a401e2be59938525400e14a",
+      "receipt_line": 2701,
+      "receipt_timestamp": "2026-12-07T23:45:40.551Z",
+      "receipt_bytes": 5218,
+      "receipt_sha256": "1a731699b68a50ae8a33e25c7d312b734a4409879f985691293b77993590471d",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "a576ad",
+          "exit_code": 0,
+          "original_token_count": 991
+        }
+      ]
+    }
+  ],
+  "remaining_snapshot_unmatched_calls": [],
+  "closure_trace_prefixes": [
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "path": "/Users/sasha/.codex/sessions/2026/12/07/rollout-2026-12-07T12-50-08-01a251a0-9694-73e1-a933-d493c3d78ba0.jsonl",
+      "snapshot_lines": 2701,
+      "snapshot_bytes": 7768153,
+      "snapshot_sha256": "142ebf82d67f24156926cee8c818718f6a1cd76ef7d2265835db43c5945f7f32",
+      "frozen_prefix_matches": true,
+      "scope": "Only receipt of the already-frozen pending creator poll is inspected beyond the frozen self boundary; later calls excluded."
+    }
+  ],
+  "yielded_sessions": [
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "session_id": 75432,
+      "launch": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252c9-55f9-70a1-b4ad-a36818d76390",
+        "call_id": "call_a5dd99400993469ab4f6d115e99316c9",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 30843,
+        "timestamp": "2026-12-07T23:39:06.144Z",
+        "source_bytes": 156,
+        "source_sha256": "e4d928798f1be92e5505e3a2e34ba1218f7799fa3b51f53e172c8add68aae077",
+        "receipt_line": 30845,
+        "receipt_timestamp": "2026-12-07T23:39:07.330Z",
+        "receipt_bytes": 244,
+        "receipt_sha256": "fde9f21aef82d849a726d8ecdc33f1789aa4b4c00e757aa5a3db02dfc01a11d4",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "a9c26a",
+            "session_id": 75432,
+            "original_token_count": 0
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "turn": "01a252c9-55f9-70a1-b4ad-a36818d76390",
+          "call_id": "call_b0f26af9633e4d5cbce73a21a227e637",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 30852,
+          "timestamp": "2026-12-07T23:39:21.245Z",
+          "source_bytes": 335,
+          "source_sha256": "ca0d72e6f7bd58b35685e531a86ac7282610ebe378608bbee3f3493b94740e0d",
+          "receipt_line": 30855,
+          "receipt_timestamp": "2026-12-07T23:39:21.543Z",
+          "receipt_bytes": 824,
+          "receipt_sha256": "3b0e34d45818fe73d3075d3ca676a654c4aea1a226931f6089e7aec51eb96880",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "74d76e",
+              "exit_code": 0,
+              "original_token_count": 91
+            },
+            {
+              "chunk_id": "43bcdd",
+              "exit_code": 0,
+              "original_token_count": 0
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "turn": "01a252c9-55f9-70a1-b4ad-a36818d76390",
+          "call_id": "call_b0f26af9633e4d5cbce73a21a227e637",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 30852,
+          "timestamp": "2026-12-07T23:39:21.245Z",
+          "source_bytes": 335,
+          "source_sha256": "ca0d72e6f7bd58b35685e531a86ac7282610ebe378608bbee3f3493b94740e0d",
+          "receipt_line": 30855,
+          "receipt_timestamp": "2026-12-07T23:39:21.543Z",
+          "receipt_bytes": 824,
+          "receipt_sha256": "3b0e34d45818fe73d3075d3ca676a654c4aea1a226931f6089e7aec51eb96880",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "74d76e",
+              "exit_code": 0,
+              "original_token_count": 91
+            },
+            {
+              "chunk_id": "43bcdd",
+              "exit_code": 0,
+              "original_token_count": 0
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "74d76e",
+      "terminal_matching_rule": "Match this exact chunk and exit code. Other completed commands in a compound receipt are separate, not additional session terminals."
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "session_id": 17936,
+      "launch": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+        "call_id": "call_931b0cd8ad404b919590d4ee6d5ce185",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 2644,
+        "timestamp": "2026-12-07T23:43:13.110Z",
+        "source_bytes": 1150,
+        "source_sha256": "8f3476b9eba6b85b6dff679a14434eaba42071705290a29584e3ea1e89df905c",
+        "receipt_line": 2647,
+        "receipt_timestamp": "2026-12-07T23:43:23.289Z",
+        "receipt_bytes": 1996,
+        "receipt_sha256": "206fbe89e2402304adda8425037dc6ded4d17aef221b6f086ec4cf46b508e7e8",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "21b96e",
+            "session_id": 17936,
+            "original_token_count": 0
+          },
+          {
+            "chunk_id": "851d62",
+            "exit_code": 0,
+            "original_token_count": 329
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+          "call_id": "call_98a258bc5d2a433498ec2d4302bf5518",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 2654,
+          "timestamp": "2026-12-07T23:43:26.867Z",
+          "source_bytes": 106,
+          "source_sha256": "04551a2f22f7c5b1a066ac2c7a892673b66cc1f3058a139fc8a3ba23d9f89482",
+          "receipt_line": 2656,
+          "receipt_timestamp": "2026-12-07T23:43:26.900Z",
+          "receipt_bytes": 717,
+          "receipt_sha256": "d268b8fd06a9450da66cb42095ab77eaa70c68966972456e4a24f32647d0c498",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "0a1f99",
+              "exit_code": 0,
+              "original_token_count": 116
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+          "call_id": "call_98a258bc5d2a433498ec2d4302bf5518",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 2654,
+          "timestamp": "2026-12-07T23:43:26.867Z",
+          "source_bytes": 106,
+          "source_sha256": "04551a2f22f7c5b1a066ac2c7a892673b66cc1f3058a139fc8a3ba23d9f89482",
+          "receipt_line": 2656,
+          "receipt_timestamp": "2026-12-07T23:43:26.900Z",
+          "receipt_bytes": 717,
+          "receipt_sha256": "d268b8fd06a9450da66cb42095ab77eaa70c68966972456e4a24f32647d0c498",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "0a1f99",
+              "exit_code": 0,
+              "original_token_count": 116
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "0a1f99",
+      "terminal_matching_rule": "Match this exact chunk and exit code. Other completed commands in a compound receipt are separate, not additional session terminals."
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "session_id": 62634,
+      "launch": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+        "call_id": "call_d509be0dce0b432ca942f56d6e92e2db",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 2692,
+        "timestamp": "2026-12-07T23:45:36.045Z",
+        "source_bytes": 231,
+        "source_sha256": "d2f92e34701841ab2efabd4227808f449741313d1cc92b575c2b93e8740dc5f6",
+        "receipt_line": 2694,
+        "receipt_timestamp": "2026-12-07T23:45:37.206Z",
+        "receipt_bytes": 245,
+        "receipt_sha256": "cebee7ebd15aa5bec4e9eaf52ed1a9a6ff74ef66c6d0bc6e2fb129112dd9f8df",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "92f0e1",
+            "session_id": 62634,
+            "original_token_count": 0
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+          "call_id": "call_b9605effe7124b20970ddcb4efcfd2fb",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 2698,
+          "timestamp": "2026-12-07T23:45:39.526Z",
+          "source_bytes": 106,
+          "source_sha256": "5a1abe38be7762fae983416e7837146dd2f938ed1a401e2be59938525400e14a",
+          "receipt_line": 2701,
+          "receipt_timestamp": "2026-12-07T23:45:40.551Z",
+          "receipt_bytes": 5218,
+          "receipt_sha256": "1a731699b68a50ae8a33e25c7d312b734a4409879f985691293b77993590471d",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "a576ad",
+              "exit_code": 0,
+              "original_token_count": 991
+            }
+          ]
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a252e3-794b-7d52-bb9c-392685813dad",
+          "call_id": "call_b9605effe7124b20970ddcb4efcfd2fb",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 2698,
+          "timestamp": "2026-12-07T23:45:39.526Z",
+          "source_bytes": 106,
+          "source_sha256": "5a1abe38be7762fae983416e7837146dd2f938ed1a401e2be59938525400e14a",
+          "receipt_line": 2701,
+          "receipt_timestamp": "2026-12-07T23:45:40.551Z",
+          "receipt_bytes": 5218,
+          "receipt_sha256": "1a731699b68a50ae8a33e25c7d312b734a4409879f985691293b77993590471d",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "a576ad",
+              "exit_code": 0,
+              "original_token_count": 991
+            }
+          ]
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "a576ad",
+      "terminal_matching_rule": "Match this exact chunk and exit code. Other completed commands in a compound receipt are separate, not additional session terminals."
+    }
+  ],
+  "counts_at_freeze": {
+    "direct_agent_metadata_records": 76,
+    "prior_pins": 150,
+    "new_files": 1,
+    "total_proof_pins": 151,
+    "prior_prefixes": 20,
+    "traces": 20,
+    "public_pairs": 117,
+    "unmatched_calls": 1,
+    "orphan_receipts": 0,
+    "aborted_before_dispatch": 13,
+    "empty_acknowledgements": 27,
+    "nonzero_exec": 1,
+    "syntax_errors": 0,
+    "agent_capacity_errors": 0,
+    "prior_log_rows_now_absent": 320
+  },
+  "required_trace_checks": [
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "included": true
+    },
+    {
+      "thread": "01a25201-92b0-7a01-bb3d-18ed4720c200",
+      "included": true
+    },
+    {
+      "thread": "01a252d0-aca3-7e83-9eb7-bb3316d72ebf",
+      "included": true
+    }
+  ],
+  "external_read_snapshots": [],
+  "known_nonzero_interpretations": [
+    {
+      "public_binding": {
+        "thread": "01a252d0-aca3-7e83-9eb7-bb3316d72ebf",
+        "turn": "01a252e4-2fdd-7dd3-a8ce-4c09f9307f80",
+        "call_id": "call_041f0bacfcb944ac8d4a2f58fbe411d8",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 402,
+        "timestamp": "2026-12-07T23:45:18.212Z",
+        "source_bytes": 326,
+        "source_sha256": "f7f5604fa3df164cd29748c43026004de4b02723b7ac023d52d062e2f0ad8bad",
+        "receipt_line": 405,
+        "receipt_timestamp": "2026-12-07T23:45:18.369Z",
+        "receipt_bytes": 370,
+        "receipt_sha256": "d523f638bca18534ed0df29e291a36bddb8674a937f08f179ca02fdfaa9b347e",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "4fdc22",
+            "exit_code": 1,
+            "original_token_count": 30
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "meaning": "Read-only PDF-reading attempt failed at the first import with ModuleNotFoundError: No module named 'fitz'. The later urllib fetch and in-memory PDF parsing did not run. No PDF file was saved or theorem read established by this failed call; no installation or replay was performed by this audit.",
+      "filesystem_mutation_requested": false,
+      "process_control": false,
+      "nonzero_chunks": [
+        {
+          "chunk_id": "4fdc22",
+          "exit_code": 1,
+          "original_token_count": 30
+        }
+      ]
+    }
+  ],
+  "known_tool_error_interpretations": [],
+  "ordinary_add_attempts": [
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+      "call_line": 335647,
+      "receipt_line": 335650,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: shared-exponent-intervals-for-factor-witnesses.md",
+      "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+      "target_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+      "path_resolution": "explicit_artifact_mapping",
+      "decoded_bytes": 8284,
+      "decoded_sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+      "target_exists": true,
+      "target_bytes": 8410,
+      "target_sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5",
+      "matches_current_target": false,
+      "explicit_artifact_mapping": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+        "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+        "artifact_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+          "bytes": 8284,
+          "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+        },
+        "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+        "bytes": 8284,
+        "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+          "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+          "call_line": 335647,
+          "receipt_line": 335650
+        }
+      ]
+    },
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "call_id": "call_322df7c026744a3095afacea1e567dc5",
+      "call_line": 335718,
+      "receipt_line": 335721,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: modulo-eight-carry-signs-across-addresses.md",
+      "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+      "target_path": null,
+      "path_resolution": "unresolved_relative",
+      "decoded_bytes": 5643,
+      "decoded_sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71",
+      "target_exists": null,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+          "call_id": "call_322df7c026744a3095afacea1e567dc5",
+          "call_line": 335718,
+          "receipt_line": 335721
+        }
+      ]
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+      "call_line": 1601,
+      "receipt_line": 1604,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: /tmp/rumor-full-cube-carry-marker-background-v1.md",
+      "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+      "target_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+      "path_resolution": "literal_absolute",
+      "decoded_bytes": 7909,
+      "decoded_sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+      "target_exists": true,
+      "target_bytes": 8115,
+      "target_sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96",
+      "matches_current_target": false,
+      "explicit_artifact_mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+        "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "artifact_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+          "bytes": 7909,
+          "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+        },
+        "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+        "bytes": 7909,
+        "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+          "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+          "call_line": 1601,
+          "receipt_line": 1604
+        }
+      ]
+    }
+  ],
+  "ordinary_draft_recovery_manifests": [],
+  "literal_version_reconciliation": [
+    {
+      "label": "companion-shared-exponent",
+      "public_binding": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+        "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 335647,
+        "timestamp": "2026-12-07T23:39:30.253Z",
+        "source_bytes": 8767,
+        "source_sha256": "dacfd6440199c839bacfdf0f3d878ff85eb4d83b8d2c1c2dafb976f32c162e18",
+        "receipt_line": 335650,
+        "receipt_timestamp": "2026-12-07T23:39:30.289Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+        "call_line": 335647,
+        "receipt_line": 335650,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: shared-exponent-intervals-for-factor-witnesses.md",
+        "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+        "target_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+        "path_resolution": "explicit_artifact_mapping",
+        "decoded_bytes": 8284,
+        "decoded_sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+        "target_exists": true,
+        "target_bytes": 8410,
+        "target_sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5",
+        "matches_current_target": false,
+        "explicit_artifact_mapping": {
+          "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+          "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+          "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+          "artifact_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+            "bytes": 8284,
+            "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+          },
+          "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+          "bytes": 8284,
+          "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+            "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+            "call_line": 335647,
+            "receipt_line": 335650
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+        "bytes": 8284,
+        "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "current_artifact_at_closure": {
+        "path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+        "bytes": 8410,
+        "sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": true,
+      "scope": "Original ordinary AddFile body and current explicit artifact are distinct versions. Both calls were nonaborted. No cwd or write-causation inference; no recovery into original targets. Original body snapshot is administrative provenance, not a separately claimed full review."
+    },
+    {
+      "label": "author-original-draft",
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252dc-22a1-7c71-9f93-5aeb88d2cf5c",
+        "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1601,
+        "timestamp": "2026-12-07T23:39:51.278Z",
+        "source_bytes": 8228,
+        "source_sha256": "fd651c2e961b7b1762992062c2d2e21db108243979116d00a737a355aaea9ea6",
+        "receipt_line": 1604,
+        "receipt_timestamp": "2026-12-07T23:39:51.307Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+        "call_line": 1601,
+        "receipt_line": 1604,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: /tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "target_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 7909,
+        "decoded_sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+        "target_exists": true,
+        "target_bytes": 8115,
+        "target_sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96",
+        "matches_current_target": false,
+        "explicit_artifact_mapping": {
+          "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+          "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+          "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+          "artifact_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+            "bytes": 7909,
+            "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+          },
+          "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+          "bytes": 7909,
+          "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+            "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+            "call_line": 1601,
+            "receipt_line": 1604
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+        "bytes": 7909,
+        "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "bytes": 8115,
+        "sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": true,
+      "scope": "Original ordinary AddFile body and current explicit artifact are distinct versions. Both calls were nonaborted. No cwd or write-causation inference; no recovery into original targets. Original body snapshot is administrative provenance, not a separately claimed full review."
+    },
+    {
+      "label": "companion-modulo-eight",
+      "public_binding": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 335718,
+        "timestamp": "2026-12-07T23:43:54.343Z",
+        "source_bytes": 6086,
+        "source_sha256": "37c45eeca115bcd3914f5706cad42ff51e40fe993cf8d2d3bff60b8126fc2f72",
+        "receipt_line": 335721,
+        "receipt_timestamp": "2026-12-07T23:43:54.355Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "call_line": 335718,
+        "receipt_line": 335721,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: modulo-eight-carry-signs-across-addresses.md",
+        "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+        "target_path": null,
+        "path_resolution": "unresolved_relative",
+        "decoded_bytes": 5643,
+        "decoded_sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71",
+        "target_exists": null,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+            "call_id": "call_322df7c026744a3095afacea1e567dc5",
+            "call_line": 335718,
+            "receipt_line": 335721
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-modulo-eight-2026-12-07.md",
+        "bytes": 5643,
+        "sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "sidecar_artifact_mapping": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+        "artifact_path": "/Users/sasha/rumor/modulo-eight-carry-signs-across-addresses.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-modulo-eight-2026-12-07.md",
+          "bytes": 5643,
+          "sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71"
+        },
+        "scope": "Explicit observed artifact mapping supplied by sidecar; frozen null target remains unchanged. No cwd or write-causation inference."
+      },
+      "current_artifact_at_closure": {
+        "path": "/Users/sasha/rumor/modulo-eight-carry-signs-across-addresses.md",
+        "bytes": 5648,
+        "sha256": "43fdbf2cb15550824d8f91d43c6c9b705e56766f87c32f0ca12150bad35ba0a3"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": null,
+      "current_matches_supplement_observation": true,
+      "scope": "Additional literal was already inside the frozen checkpoint. Exact original body and current artifact differ; sidecar mapping resolves the path without extending call coverage or proof count."
+    }
+  ],
+  "relative_literal_reconciliation": [
+    {
+      "label": "companion-shared-exponent",
+      "public_binding": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+        "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 335647,
+        "timestamp": "2026-12-07T23:39:30.253Z",
+        "source_bytes": 8767,
+        "source_sha256": "dacfd6440199c839bacfdf0f3d878ff85eb4d83b8d2c1c2dafb976f32c162e18",
+        "receipt_line": 335650,
+        "receipt_timestamp": "2026-12-07T23:39:30.289Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+        "call_line": 335647,
+        "receipt_line": 335650,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: shared-exponent-intervals-for-factor-witnesses.md",
+        "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+        "target_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+        "path_resolution": "explicit_artifact_mapping",
+        "decoded_bytes": 8284,
+        "decoded_sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+        "target_exists": true,
+        "target_bytes": 8410,
+        "target_sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5",
+        "matches_current_target": false,
+        "explicit_artifact_mapping": {
+          "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+          "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+          "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+          "artifact_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+            "bytes": 8284,
+            "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+          },
+          "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+          "bytes": 8284,
+          "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+            "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+            "call_line": 335647,
+            "receipt_line": 335650
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+        "bytes": 8284,
+        "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "current_artifact_at_closure": {
+        "path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+        "bytes": 8410,
+        "sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": true,
+      "scope": "Original ordinary AddFile body and current explicit artifact are distinct versions. Both calls were nonaborted. No cwd or write-causation inference; no recovery into original targets. Original body snapshot is administrative provenance, not a separately claimed full review."
+    },
+    {
+      "label": "companion-modulo-eight",
+      "public_binding": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 335718,
+        "timestamp": "2026-12-07T23:43:54.343Z",
+        "source_bytes": 6086,
+        "source_sha256": "37c45eeca115bcd3914f5706cad42ff51e40fe993cf8d2d3bff60b8126fc2f72",
+        "receipt_line": 335721,
+        "receipt_timestamp": "2026-12-07T23:43:54.355Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "call_line": 335718,
+        "receipt_line": 335721,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: modulo-eight-carry-signs-across-addresses.md",
+        "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+        "target_path": null,
+        "path_resolution": "unresolved_relative",
+        "decoded_bytes": 5643,
+        "decoded_sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71",
+        "target_exists": null,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+            "call_id": "call_322df7c026744a3095afacea1e567dc5",
+            "call_line": 335718,
+            "receipt_line": 335721
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-modulo-eight-2026-12-07.md",
+        "bytes": 5643,
+        "sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "sidecar_artifact_mapping": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_322df7c026744a3095afacea1e567dc5",
+        "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+        "artifact_path": "/Users/sasha/rumor/modulo-eight-carry-signs-across-addresses.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-modulo-eight-2026-12-07.md",
+          "bytes": 5643,
+          "sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71"
+        },
+        "scope": "Explicit observed artifact mapping supplied by sidecar; frozen null target remains unchanged. No cwd or write-causation inference."
+      },
+      "current_artifact_at_closure": {
+        "path": "/Users/sasha/rumor/modulo-eight-carry-signs-across-addresses.md",
+        "bytes": 5648,
+        "sha256": "43fdbf2cb15550824d8f91d43c6c9b705e56766f87c32f0ca12150bad35ba0a3"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": null,
+      "current_matches_supplement_observation": true,
+      "scope": "Additional literal was already inside the frozen checkpoint. Exact original body and current artifact differ; sidecar mapping resolves the path without extending call coverage or proof count."
+    }
+  ],
+  "superseded_literal_snapshots": [
+    {
+      "label": "author-original-draft",
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252dc-22a1-7c71-9f93-5aeb88d2cf5c",
+        "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1601,
+        "timestamp": "2026-12-07T23:39:51.278Z",
+        "source_bytes": 8228,
+        "source_sha256": "fd651c2e961b7b1762992062c2d2e21db108243979116d00a737a355aaea9ea6",
+        "receipt_line": 1604,
+        "receipt_timestamp": "2026-12-07T23:39:51.307Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+        "call_line": 1601,
+        "receipt_line": 1604,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: /tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "target_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 7909,
+        "decoded_sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+        "target_exists": true,
+        "target_bytes": 8115,
+        "target_sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96",
+        "matches_current_target": false,
+        "explicit_artifact_mapping": {
+          "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+          "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+          "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+          "artifact_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+            "bytes": 7909,
+            "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+          },
+          "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+          "bytes": 7909,
+          "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+            "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+            "call_line": 1601,
+            "receipt_line": 1604
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+        "bytes": 7909,
+        "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+        "bytes": 8115,
+        "sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96"
+      },
+      "current_matches_original_literal": false,
+      "current_matches_freeze_observation": true,
+      "scope": "Original ordinary AddFile body and current explicit artifact are distinct versions. Both calls were nonaborted. No cwd or write-causation inference; no recovery into original targets. Original body snapshot is administrative provenance, not a separately claimed full review."
+    }
+  ],
+  "literal_artifact_mappings": [
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "call_id": "call_a929f14e78924fa7a17b956ee5752187",
+      "literal_target": "shared-exponent-intervals-for-factor-witnesses.md",
+      "artifact_path": "/Users/sasha/rumor/shared-exponent-intervals-for-factor-witnesses.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-shared-exponent-2026-12-07.md",
+        "bytes": 8284,
+        "sha256": "6eb224b649f291b73b3b52a1a2931a964de5894afd384bc198abb827a96fe783"
+      },
+      "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_cad3b25d8caa447a9919a237ccc2efa9",
+      "literal_target": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+      "artifact_path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-author-original-draft-2026-12-07.md",
+        "bytes": 7909,
+        "sha256": "ca30bb7b87604002dd5fc61d01a0db3b3e06de1be0d9391ef26df382d855dffc"
+      },
+      "scope": "Explicit observed artifact and exact original literal snapshot are separate. No cwd or write-causation inference."
+    }
+  ],
+  "source_provenance_artifacts": [
+    {
+      "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-provenance-2026-12-07.json",
+      "bytes": 3133,
+      "sha256": "123bbd4d8399500475b6b5d418dfaae1388b2638dc468f9f44c5150d30c2a0f2"
+    },
+    {
+      "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-additional-literal-provenance-2026-12-07.json",
+      "bytes": 4330,
+      "sha256": "78072f144b052bce928aca3b5f8c4ddcc2cf518e89dc48a216caef40f20a3bc1"
+    }
+  ],
+  "supplemental_literal_artifact_mappings": [
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "call_id": "call_322df7c026744a3095afacea1e567dc5",
+      "literal_target": "modulo-eight-carry-signs-across-addresses.md",
+      "artifact_path": "/Users/sasha/rumor/modulo-eight-carry-signs-across-addresses.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/full-cube-carry-marker-literal-snapshot-companion-modulo-eight-2026-12-07.md",
+        "bytes": 5643,
+        "sha256": "2257271049d17dbc47c576980eaf7709a00943324ddc6a2b7882a8fcc86f5e71"
+      },
+      "scope": "Explicit observed artifact mapping supplied by sidecar; frozen null target remains unchanged. No cwd or write-causation inference."
+    }
+  ],
+  "remaining_unresolved_literal_paths": [],
+  "postfreeze_administrative_session_failures": [
+    {
+      "session_id": 52701,
+      "helper": {
+        "path": "/tmp/rumor-full-cube-carry-marker-creator-closure-v1.py",
+        "bytes": 12659,
+        "sha256": "ec934010c96309ae000f6c7c4821ee2b8fb7d7548b1dbcae8416a1c2d6b8c8a9"
+      },
+      "launch": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "call_id": "call_708cf909769b485fb9be64e4d16bf2d2",
+        "call_line": 2743,
+        "receipt_line": 2745,
+        "source_bytes": 151,
+        "source_sha256": "2e23b5c1671fa4b8b2457d16f0045bf1988d0b827e1fe0e2ed2cb3c64913630e",
+        "receipt_bytes": 243,
+        "receipt_sha256": "57d5eb87c4ba42fa3ff6c1f3e6fb5e573aaff4321382e1c7529d82cf577750f6",
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "86038e",
+            "session_id": 52701,
+            "original_token_count": 0
+          }
+        ]
+      },
+      "terminal": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "call_id": "call_a6bb425606d2404b973d189aae4639b5",
+        "call_line": 2750,
+        "receipt_line": 2752,
+        "source_bytes": 106,
+        "source_sha256": "2ff3bcf948024fe6a3724ffd5f138f16c1ab7aeba93ba6996cd05cec76d0795f",
+        "receipt_bytes": 599,
+        "receipt_sha256": "2bb2d32797e73dcba7a735f91c55b23258821bad75d934058dd5fd6ff8ab5318",
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "fd844e",
+            "exit_code": 1,
+            "original_token_count": 86
+          }
+        ]
+      },
+      "expected_terminal_chunk_id": "fd844e",
+      "expected_terminal_exit_code": 1,
+      "meaning": "Closure v1 guard rejected an unresolved relative literal already present in the frozen checkpoint; assertion preceded sidecar creation. No closure v1 output was created, no checkpoint or ledger changed.",
+      "output_absent_at_preservation": true,
+      "diagnostic_trace_prefix": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "path": "/Users/sasha/.codex/sessions/2026/12/07/rollout-2026-12-07T12-50-08-01a251a0-9694-73e1-a933-d493c3d78ba0.jsonl",
+        "snapshot_lines": 2752,
+        "snapshot_bytes": 7914594,
+        "snapshot_sha256": "8003dd2292525fe3d9f56b44315ae0ef72330891df3f36bc9c0c878575a954b7",
+        "scope": "Only failed creator launch/terminal selected beyond frozen boundary; other raw bytes hashed only."
+      }
+    }
+  ],
+  "log_cohort_scope_note": "Absent log rows are counted only against immediate150 parent captured rows; broader root-verifier cohorts remain separate.",
+  "ledger_unchanged": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/interruption-reconciliation-2026-12-06.md",
+    "bytes": 501910,
+    "sha256": "124e425be38113168300a0d7b14675f5001419c12ef1453ea67b0e56db2b98d7"
+  },
+  "historical_scope_exceptions": {
+    "artifact": "progression-jacobi-interval-audit-creator-closure-2026-12-07.json",
+    "known_diagnostics": [
+      "d3909f",
+      "1fa701"
+    ],
+    "scope": "Historical ciphertext-prefix display exceptions preserved by reference. No new sealed values displayed, decrypted, or interpreted by this continuation helper."
+  },
+  "independent_pin_check_report": {
+    "status": "not_performed_in_this_checkpoint",
+    "reason": "Root independent verification is separate. No independent child audit pass claimed; mathematical review traces are not audit verification."
+  },
+  "truncated_output_bindings": [
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+      "call_id": "call_8dcf95e16abf4dd5a8f8715ac24f8741",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 335700,
+      "timestamp": "2026-12-07T23:42:31.687Z",
+      "source_bytes": 220,
+      "source_sha256": "251f84c50e064b9be2e3871cc99daa7a4c7378385979c72f1045f828917ebb75",
+      "receipt_line": 335703,
+      "receipt_timestamp": "2026-12-07T23:42:31.924Z",
+      "receipt_bytes": 3196,
+      "receipt_sha256": "fbfa9134582a18e81a4996509a1a7974346662f5be18d1a8cb380c71bbecf804",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "23325f",
+          "exit_code": 0,
+          "original_token_count": 770
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "23325f"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    }
+  ],
+  "agent_delivery_metadata_scope": {
+    "count": 76,
+    "scope": "Structural delivery metadata and opaque record/endpoint hashes only; message contents not inspected."
+  },
+  "inherited_session_exceptions": [
+    {
+      "session_id": 47261,
+      "thread": "01a25195-1ac1-7ea3-8e7a-f1996f544d4c",
+      "closure": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/small-residue-factor-moments-audit-creator-closure-2026-12-07.json",
+        "bytes": 34688,
+        "sha256": "e8bda31991215b6039ac0fc062a3b8621b9a7e789ef8bfbe6bf2ba254ae3855d"
+      },
+      "status": "stop_requested_no_terminal_receipt",
+      "scope": "Inherited read-only file enumeration stop evidence; no terminal receipt or complete enumeration is asserted. Current root process-status check is separately classified from its public receipt."
+    }
+  ],
+  "schema_notes": [
+    "ordinary_add_attempts preserves literal_header and literal_target separately from target_path. Relative headers are never resolved against an assumed cwd.",
+    "Relative target_path is either an explicit configured artifact mapping or null with path_resolution=unresolved_relative.",
+    "A literal_snapshot can preserve original body bytes even when the explicitly observed current artifact differs; equality is stated separately and does not infer write causation.",
+    "Version2 resolves one already-frozen null relative target with supplemental_literal_artifact_mappings. Original checkpoint and failed v1 helper remain immutable.",
+    "postfreeze_administrative_session_failures binds52701/86038e/fd844e expected exit1; v1 failed its unresolved-relative guard before sidecar creation.",
+    "pending_call_closures is nonempty: the one frozen self poll is matched to its successful receipt, leaving no pending calls. The frozen unmatched count remains1 as historical boundary metadata.",
+    "Same exact terminal-chunk matching; all three sessions have exit0.",
+    "literal_version_reconciliation covers both original author7909B and companion8284B literals; current artifacts and final8115B reviewed source are separately identified."
+  ],
+  "limits": [
+    "Freeze had exactly one pending self poll. Only its receipt is added to call coverage; no later live calls are recursively closed.",
+    "Current sessions:75432/74d76e/0,17936/0a1f99/0,62634/a576ad/0.",
+    "Inherited47261 exception unchanged; process stop/absence is not a retained terminal or complete enumeration.",
+    "320 absent log rows concern only immediate150 parent cohort, not every historical cohort. Deleted/unretained history is outside coverage.",
+    "One truncated public output is retained; truncation is not an abort.",
+    "Original author AddFile7909B is separate from current/final8115B source; original companion8284B is separate from current8410B observation. No equivalence or separate mathematical review is inferred.",
+    "The additional modulo-eight literal was already frozen; its5643B original body and current5648B supplement observation are separately pinned. No new freeze or proof pin.",
+    "No new external theorem dependency is asserted. A failed PDF import attempt is recorded as failed acquisition, not a source read.",
+    "No lost-work conclusion beyond retained evidence. No recorded call body executed.",
+    "Closure creator receipt is observed separately; sidecar cannot include its own future receipt."
+  ]
+}

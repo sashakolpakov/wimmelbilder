@@ -1,0 +1,1879 @@
+{
+  "title": "Finalized research snapshot, 2026-12-08 UTC",
+  "frozen_at_utc": "2026-12-08T00:41:29.976824+00:00",
+  "base_commit": "138b013ffddd7a552a63f2d711bda64b907db595",
+  "scope": "Finalized proof152 inventory, reviewed153/154,49 companion notes, latest bounded audit and immutable local dependencies. No private traces, logs database, temporary drafts, later154 audit or unrelated working-tree changes. full-product-relations-and-outside-bit-lists.md appeared after the source-list cutoff and is excluded.",
+  "source_files_preserved_byte_for_byte": true,
+  "proof_inventory_checkpoint": 152,
+  "reviewed_later_proofs": [
+    153,
+    154
+  ],
+  "later_audit_status": "Pending at publication cutoff; not represented as part of checkpoint152.",
+  "files": [
+    {
+      "relative_path": "affine-discrepancy-on-the-actual-factor-windows.md",
+      "bytes": 6311,
+      "sha256": "623dedc426d02582c4e86d58c8440bd6e5f0577c4c60ce7ffbad8b06f5d10e5c",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "affine-hulls-of-inverse-xor-masks-on-residue-cells.md",
+      "bytes": 4635,
+      "sha256": "f02686635f2a54c5f4558c580af7ac0a7719e7a66563b0091016cc5cc96c25d3",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "affine-isolation-and-degree-two-consequences.md",
+      "bytes": 8847,
+      "sha256": "ec055a35e799d5adfe7f23044abd99a5978330a1368904d234adf7e9d91d08ed",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "approximating-a-written-tensor-on-a-different-tree.md",
+      "bytes": 8941,
+      "sha256": "0f4595e5a66c57e59773b8aeb263f3e5f9a8a06e1f47376c5bc2f3b284fe8e85",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "choosing-binary-pin-orders-by-parity-peeling.md",
+      "bytes": 17634,
+      "sha256": "faaf3d963ef32e19b71ebff49bb595ac4a15a2001dcdd1a55dadad1f7925e529",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "choosing-gate-equations-for-syndrome-counts.md",
+      "bytes": 5745,
+      "sha256": "51b87ede740b1b220adef4ef457ff6a4a26ab1921383d40ed928063ebda18481",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "counting-succinct-bilinear-tables-by-address-polynomials.md",
+      "bytes": 5750,
+      "sha256": "c4c7c47fe1e7acd08f4bda832ebcc71af08ca9e5c0079cdaa7aede49ba6b8347",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "counting-written-boolean-quadratics-by-rank-and-fixed-variables.md",
+      "bytes": 9693,
+      "sha256": "1f33318683c35442d3cf1a1239173755771fd0df28d2e68665ba451e21821e74",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "deriving-affine-relations-on-a-boolean-tree-decomposition.md",
+      "bytes": 22212,
+      "sha256": "9e29e482392bd23c9ab4aa2556398aabd928ccd32e493f574a0a6c8a57ec4fce",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "eliminating-common-radicals-in-boolean-quadratic-counts.md",
+      "bytes": 6251,
+      "sha256": "21c7c52dfe15a59c6c983e10d643e58ba013c92c324b64f775e236fa45a945c1",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "exact-interval-sums-for-products-of-written-trees.md",
+      "bytes": 11201,
+      "sha256": "0d7e82a727420fa795f2152521cab03c900e84d4b4c5160ed145b86ddb8cf3cd",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "exact-prefix-signs-from-nonzero-digit-weights.md",
+      "bytes": 7392,
+      "sha256": "cc12debe5bb81ebb7c52ac5b63fbd4d7466f8daa378d80f4ee64c2b5fe7ff86d",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "factor-witnesses-from-runs-of-an-operand-xor.md",
+      "bytes": 5152,
+      "sha256": "ada968d79b1d5c23dcff590429b93e4ca3f436786be1ab1391ff066e82ef8382",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "finding-inverse-xor-cells-from-the-integer.md",
+      "bytes": 5406,
+      "sha256": "5e3a05247d90f3e3d6013ab15742df46ea263b125cc4323959f7322759e3c645",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "finding-positive-addresses-with-finite-precision.md",
+      "bytes": 9727,
+      "sha256": "c510759e8e2624f43a21d36bdbab77ddaa3184a9af028d8eb663c06562a51d33",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "finding-translation-periods-of-a-written-binary-tree.md",
+      "bytes": 6260,
+      "sha256": "b505dffceb169fb19f537fb35a845d753754bd733e7cdb851abbf9d5c7669107",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "free-carry-parity-and-half-interval-queries.md",
+      "bytes": 6789,
+      "sha256": "0b7228451b295a543544557c5678f9d06a2811ed32df541bcff8d771f4da3341",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "list-decoding-marked-carry-sums.md",
+      "bytes": 10090,
+      "sha256": "946c19ee0ff27d2d454c573f8938c9280ce6a5839b2acef173b9a77d8d0a136e",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "local-operand-corrections-and-syndrome-counts.md",
+      "bytes": 4745,
+      "sha256": "aef3ef7470e21cb62f40008fd38f1d0b7c519f6a841e13a5de623972bf13684b",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-current-mathematician-check-2026-12-06.md",
+      "bytes": 3084,
+      "sha256": "fb1e83d5f6e201a7794e6650379464d72b21722b4b1296f7516bc8f5c3716218",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-final-reader-delivery-check-2026-12-06.md",
+      "bytes": 3638,
+      "sha256": "d06518922d6c75c4f84390067a1a338f94573d89d0375d2b55480e647eccb9f9",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-fresh-mathematician-review-2026-12-06.md",
+      "bytes": 12031,
+      "sha256": "8ab113c13bd64ce1a2384346a140de663189a69a3a7dc14dad5298f3585b3195",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-mathematician-exposition-audit-2026-12-06.md",
+      "bytes": 11752,
+      "sha256": "4701b99725a9fc85010fe9fa9aeb5de618d1f2e3bea3bc864dafc98d3fd51479",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-mathematician-readthrough-2026-12-06.md",
+      "bytes": 7954,
+      "sha256": "55a6612b7278c50f440683b793d7a6f85de060ba64ef27f8c3ff9050cfa2bb00",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-non-specialist-readability-review-2026-12-06.md",
+      "bytes": 14695,
+      "sha256": "f1540f83271f3224a7e31a0db24c2b52e0113d66cacc88b12b69b4e891588960",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "manuscript-reader-recheck-2026-12-06.md",
+      "bytes": 7609,
+      "sha256": "e6b5553c1de55d02b1a2d84dd64928092be5174e4aa78325a93a1e68d2ba024a",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "marked-affine-and-errors-at-separated-nodes.md",
+      "bytes": 5952,
+      "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "modulo-eight-carry-signs-across-addresses.md",
+      "bytes": 5648,
+      "sha256": "43fdbf2cb15550824d8f91d43c6c9b705e56766f87c32f0ca12150bad35ba0a3",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "parity-of-inverse-rectangles-near-multiplicative-translates.md",
+      "bytes": 12774,
+      "sha256": "8c937e61e5c251015f45558de8fc28071b0e739a8fca1097d253d91c0f5d81a2",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "parity-readings-of-clipped-inverse-graphs.md",
+      "bytes": 9417,
+      "sha256": "c64324d362b95a4fa30512802ae7af3500188f6773523fe283afeeaf08673d9b",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "plane-curve-mathematician-reader-confirmation-2026-12-06.md",
+      "bytes": 5832,
+      "sha256": "1e5609a20ee9bdd428e16c906a6aa77de665993016edb96d7010215e67c554d8",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "plane-curve-mathematician-reader-final-2026-12-05.md",
+      "bytes": 4634,
+      "sha256": "cf6d65675aadf2908f1438af99f8b3ab38b7cc72ae687178300120053310e807",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "polynomial-covers-of-a-dyadic-inverse-graph.md",
+      "bytes": 8467,
+      "sha256": "cd96a785306faa8bbee9f6b2a17d7e0725e3be0f28b018fa9c7832a52debc9e8",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "protecting-interval-sums-in-a-tensor-approximation.md",
+      "bytes": 4231,
+      "sha256": "ed3d90674d9bc1045cfbd9263784c8ab543a9f0e2affc1af2809d8a368086bda",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "ranks-of-endpoint-conditioned-carry-messages.md",
+      "bytes": 8507,
+      "sha256": "3c56d6bfa7ce831950baa2846959280483eb83f53211faa486708777dae9b0f1",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "rational-lines-for-the-free-carry-correlation.md",
+      "bytes": 7748,
+      "sha256": "0b47bdaf792e7f3410e9d9af3bd529bcebc4db4a27db198b9df075c567e99129",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "recompiling-a-written-tensor-on-a-different-tree.md",
+      "bytes": 7979,
+      "sha256": "b3b3e79f8257c558d357590b4f35f74cd271cec3209429e6868c732e21949bca",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "reordering-carry-bits-at-a-physical-address-cut.md",
+      "bytes": 6144,
+      "sha256": "f536295548744626b3bfb62cb07c633af6cfd3ab114405059eb0cabb6f20b7d5",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-1720Z.md",
+      "bytes": 9269,
+      "sha256": "da405637606a121f75723eddc91cc184f879179c23b9f6e69734b320e028c29c",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-1758Z.md",
+      "bytes": 5608,
+      "sha256": "4e2fcf8b04dda35f9c9e9305bc066e3aac9e7e66b84e0b6514db65fe9e362b12",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-1853Z.md",
+      "bytes": 4824,
+      "sha256": "36c1b59c976bd827ca5998244565f77bfd9784f676c516bc8b08ec3a11615d19",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-1952Z.md",
+      "bytes": 6100,
+      "sha256": "9d5ec6c7da353ec7b8a1ed01837861ec7e62d93c9b278f430312b515a21a1c21",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-2039Z.md",
+      "bytes": 4563,
+      "sha256": "f70a01b2c80667625a82dc041aac7353a883813eb78c5311bff9343834bfa48c",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-2100Z.md",
+      "bytes": 4753,
+      "sha256": "55a2f32218c25e60be4273f099dedb0488c37436e0d4a6ee9b5f045993b8099c",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-2200Z.md",
+      "bytes": 6737,
+      "sha256": "01b9fad4760dfbcd2b5787e2e3354ce1ef92f978c7added71d658f71c0e9de47",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-07-2300Z.md",
+      "bytes": 10448,
+      "sha256": "2cfd21804e141e8a6fb53ada9c41832f0a19f98203db506c2afd6b1da3bf1766",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "research-audit-2026-12-08-0000Z.md",
+      "bytes": 9226,
+      "sha256": "e2ecc2f787ed41a302b90c22fefd2f5a75042de05fe341a96a4568af788f6355",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/a-public-scale-for-pooled-fourier-power.md",
+      "bytes": 8271,
+      "sha256": "a86dce1164b46d671b8e93af9a4ac7c03f784063ad0446049d5797e58ee196e0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/actual-carry-menu-population-bounds.md",
+      "bytes": 8568,
+      "sha256": "9d497fb62e78bb76aeac484ee5bd5f253ace64c2cbb41579521a0630fe3c6dae",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/affine-quadratic-conditioning-of-multiplication-phases.md",
+      "bytes": 8962,
+      "sha256": "32f8a3bf0277973919415aa4454cca7295bb3ab2b3930baea2e9dc776ffe5f85",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/aggregate-unit-counts-and-finite-digit-representations.md",
+      "bytes": 12136,
+      "sha256": "b9a955fb15c41a6a39aaec577747ca7cd9ba0f02954b827977327bbdc800dd43",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/antidiagonal-carries-and-binary-rank-aggregates.md",
+      "bytes": 8105,
+      "sha256": "2c6035ac119e1614f069ca21204433c26119d47d4636a24c2ab0180a53e664cc",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/apr-subgroup-small-divisor-height.md",
+      "bytes": 8097,
+      "sha256": "e994d86efa3a55b44e6488e8e750d99ab12483f51d68a05179d6c4547ae01e70",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/artin-hasse-reparametrizations-and-modular-prefixes.md",
+      "bytes": 10992,
+      "sha256": "cb4d50f6f8fbca77c93360dd25c0423f5f377637e639b545ee8bf99eadea8452",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/artin-schreier-packing-of-integer-multiplication.md",
+      "bytes": 9867,
+      "sha256": "f242ff193c1bb761048560a396c3d865ccd3d004766d8040c6af4cfa70b5cd7f",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/auxiliary-field-power-tests-for-null-conic-parity.md",
+      "bytes": 9999,
+      "sha256": "c7405fd0ae34ed045b13079f6bf895feba2a80820dbb785d5d7306e2be34bb64",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/binary-cyclotomic-lifts-of-the-square-determinant.md",
+      "bytes": 9231,
+      "sha256": "697a15983edaf10b178672d7852c2c9e32db8670374df4fcdd6ab6b08a5f4eab",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/binomial-elimination-for-weighted-character-sums.md",
+      "bytes": 13469,
+      "sha256": "344b46c1528e9cc48beafbc9c2b0b994ab224ef52634ead3cb90952661b923c3",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/boolean-gate-periods-and-the-finite-index-count-budget.md",
+      "bytes": 7290,
+      "sha256": "8411e74f4a2cb7293e3a220c5e2ebdae4d6dccd3ee058be06c00f9701aaa86c0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/bounded-prime-factored-pads-in-prescribed-classes.md",
+      "bytes": 8442,
+      "sha256": "1d289e57ef85f3572ac4936e3b767750b5873b7fb83ad164807617458442d4ff",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/canonical-character-projector-check-2026-12-07.json",
+      "bytes": 461,
+      "sha256": "bb33f84007eca7d1400e8e9d4c9b0d4b9fff74d71af03886fc76cd54dd54124e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/canonical-idempotent-bits-by-crt-padding.md",
+      "bytes": 5687,
+      "sha256": "376deab8885daaf37ac272f2528ee565ee2b03a498093925f2a4befc22131de9",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/canonical-lift-of-the-selected-character-projector.md",
+      "bytes": 7566,
+      "sha256": "c516b242dd6bd6acd0bb3183bd654f93ec2bf954cddacc980d7be37b59b6ec03",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/carry-means-and-public-controls.md",
+      "bytes": 9348,
+      "sha256": "15f1e25ccabc446dd9226681ba5cab179cb12a07bc8bb114c1e4c4d7d473f48a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/carry-profile-summary-2026-12-07.jsonl",
+      "bytes": 5739,
+      "sha256": "2b6a632160ee85f497b66e536f701227da10ea0d5da955132f466f70da2c5571",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/carry-spectrum-and-linear-last-square-control.md",
+      "bytes": 10592,
+      "sha256": "9b24bf57cadc1ab02f791b3fa13d48b2434231e80176ff6282a96888c96aba3a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/centered-theta-duplication-and-the-first-carry-digit.md",
+      "bytes": 10713,
+      "sha256": "47b1960c794bc1187d39603482ca8a89c2084a69408d391c81fb9c24fafeb576",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/cheap-jets-and-parity-sections-of-cyclic-quotients.md",
+      "bytes": 8375,
+      "sha256": "06b73ff2f087ed0b41e3a897cc4151432a8d0ede111672f7e539c8cbd1ccd419",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-canonical-character-projector.py",
+      "bytes": 2849,
+      "sha256": "0bf60efec1889381b3843d98cbda4b989ef100abe4718cc34fb918879be9b316",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-carry-profiles.cpp",
+      "bytes": 6944,
+      "sha256": "258710c3c0cef9c9bb45d97ba6f7864d20b6b68b5a3d2af26f73b85cbaa00186",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-coherent-four-arm-counts.py",
+      "bytes": 2421,
+      "sha256": "afe1f2d8a82e38eb6f17d4b6188734e91e0a345ab18f72136884fc36e7af45d4",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-cyclic-quotient-parity-sections.py",
+      "bytes": 3741,
+      "sha256": "418913a4b15f90c9322889b91477606bb8f2032be771c2c1d98092a99f21d539",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-dyadic-resultant-trace.py",
+      "bytes": 2860,
+      "sha256": "0d130a8fb8717cc670d314e430dbc059502ffbd32c8ed5c68d594050a45b1232",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-odd-input-constant-coefficient.py",
+      "bytes": 3838,
+      "sha256": "fab2ccc58e5a357fca4567b313e8fa4d260230a795b4248a1d638d34c42561a3",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-raw-close-convergents.py",
+      "bytes": 2037,
+      "sha256": "787647193a89a254ccf220a1676c5377775aface6f9d7868739afbf0662c1e82",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-reciprocity-trace-identities.py",
+      "bytes": 2190,
+      "sha256": "7e1d831d34dd0500811728d1be68e350081a4d6971e14d490ab2edc5b276348c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/check-trace-product-divisor-expansion.py",
+      "bytes": 1024,
+      "sha256": "5ed0c1c526e8282e78687378043ed423e632c8fd691200fe9230ab0e009638db",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/coherent-four-arm-count-check-2026-12-07.json",
+      "bytes": 334,
+      "sha256": "7b9b94e4b2fc099f6dd6feaa60e878243578f64f1e6d023d54a4a972ad55c058",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/coherent-four-arm-lift-readings.md",
+      "bytes": 8287,
+      "sha256": "230ade414abfd9660f485a2029d5a67dbe2812666bd44eeae0747bef76f222e8",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/compact-lifts-by-cardinal-spline-weights.md",
+      "bytes": 10997,
+      "sha256": "73638548c769616e717339a7e079e453f0a4bde2f717d12a5a20801e880c8125",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/composing-marked-carry-blocks-and-their-rank-limits.md",
+      "bytes": 16332,
+      "sha256": "948d856437af629526c76cc9492596d9f5d148a98f2ac2cd98c65bf9d433777e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/composite-theta-coefficient-source-interface.md",
+      "bytes": 5097,
+      "sha256": "5f572d593be37dbb26dd21bdb4ccfb4f78b482f65dc1de4a2037b8c38510d747",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/constant-error-canonical-bit-receiver.md",
+      "bytes": 9817,
+      "sha256": "51bf9db6d9f738ae9018ec5ac59283e58633bcbfbb8bb45037cdcc42cc36da22",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/cubic-naming-tables-and-reciprocity-grids.md",
+      "bytes": 11890,
+      "sha256": "8119128d4fa6aca62bfc4214bdd8c4d16a19b84e4c4215cad9539055d9e074aa",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/cyclic-norms-of-damped-theta-products.md",
+      "bytes": 10937,
+      "sha256": "4ab62fd256f6ae45b26ae910a4d21f19b25f56ab261ffe396bb7f057882ff98c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/cyclic-quotient-parity-sections-check-2026-12-07.json",
+      "bytes": 308,
+      "sha256": "5d4cfeec4d492ef1bfdc49a99f583aa5c0ecc50d12278fe6c78426266602f8fe",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/decoding-supplied-apr-tag-subgroups.md",
+      "bytes": 15728,
+      "sha256": "f019eebb87726bb17ea993f9b91686803c3b08f3c1643d34a2c000de5cc5a7d6",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/degree-cost-of-plane-curve-interval-selectors.md",
+      "bytes": 3935,
+      "sha256": "5ac203831d7b14517403786501ddcdd6f51e56e7e96f10c322123452438225d6",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/digit-valuation-pruning-for-sparse-dwork-contractions.md",
+      "bytes": 9652,
+      "sha256": "6e63df1cade22b864d5316e008f960fad17499bf8d2157c69b3e114b49e26391",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/direct-schoolbook-tensors-and-local-matchgate-gauges.md",
+      "bytes": 6643,
+      "sha256": "fd3e350a9e816dd346aa90990bb9e03ce0d228f67bb4091ba69f610724450d5c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/direct-sparse-dwork-sums-at-fixed-precision.md",
+      "bytes": 8640,
+      "sha256": "ebb7a9020aa9c14d53c3d069334860aa9a386fd7900344e00104f793fe3da86c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/discovering-grouped-syndrome-decompositions.md",
+      "bytes": 12403,
+      "sha256": "7f352460ebafe448a6752d7baf19ef4d87f8ac1a20760c6eeafb65f96f89fe03",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/dyadic-gcd-products-and-factorial-batching.md",
+      "bytes": 8444,
+      "sha256": "3dc8effeb14f3a2d6a9c8f393bb5dbfb8f82909d7baf30d232e1019550f98945",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/dyadic-group-ring-involutions-and-coefficient-cost.md",
+      "bytes": 9605,
+      "sha256": "bff6893801cf48a8ab61189c5ecb68b7bd3108613966f9da11ee9649563fab26",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/dyadic-resultant-receivers-for-the-cyclic-quotient.md",
+      "bytes": 14903,
+      "sha256": "8ee482cc32d7e34513b2be96961e4c00897a9839f68c08d98f5daa60f17a6c51",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/dyadic-resultant-trace-check-2026-12-07.json",
+      "bytes": 500,
+      "sha256": "eb14295c148fd9bb7a94dd66ff2ba59e373d3660091b7816f1fed7c1b59236cf",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/eta-logarithms-and-root-lattice-coefficient-recovery.md",
+      "bytes": 8667,
+      "sha256": "017c574747785a94e973c058046f6b065561afa42a814084d39aa4e14a1a923b",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/exponent-lattice-rank-and-affine-zero-pattern-counts.md",
+      "bytes": 11235,
+      "sha256": "90b7a3c07b7e5c94aa301304e2508f455086ff76acaa8dd5f3af03fcb4ea14fc",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/exponent-row-compression-for-finite-field-counts.md",
+      "bytes": 8632,
+      "sha256": "c41235f09b6dd27c14b17b7eeb3be54db899e502e8f0196d135e210e37da875d",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/factor-recovery-from-affine-outside-window-projections.md",
+      "bytes": 10389,
+      "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+      "categories": [
+        "reviewed proof awaiting next audit checkpoint"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/factor-search-from-affine-operand-projections.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "reviewed proof awaiting next audit checkpoint"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/factored-pads-and-canonical-wrap-bits.md",
+      "bytes": 4905,
+      "sha256": "219a8158dc113ab5b8f1ca884390a5ae929ad83d2ca5a2a5d767c73c1e1e9a60",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/fejer-width-transport-and-center-refresh.md",
+      "bytes": 10103,
+      "sha256": "34021683d6a32b468d9d6d245cf2fa8250d143d1d8213101151ce5ded94fa950",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/filtering-known-pads-by-distinct-prime-count.md",
+      "bytes": 6312,
+      "sha256": "61e0df567297500f1e4f1fdab21009b12d17680e0ec26bab8f9d19ebbc8e2468",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/finite-fiber-divided-counts-and-torus-orbits.md",
+      "bytes": 8708,
+      "sha256": "ceae1bdbbd5399c17d6f8009f137fd30c6f1903c9f91bfb86c38529883c6da8c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/finite-index-toric-gauss-sums-at-binary-precision.md",
+      "bytes": 15544,
+      "sha256": "7e74f2c1a5ce6a1f9737eea5c489985f95e88c68c43ff0ac6c9d4d8025e0685c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/finite-product-ratios-and-primitive-projectors.md",
+      "bytes": 10152,
+      "sha256": "4edfdc29eb111644661aa05cd9ab16524c2293b17f75bbe6dd47f31035fa1cf0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/finite-theta-agm-branches-and-unramified-norms.md",
+      "bytes": 5516,
+      "sha256": "9cb32ebaa114f55815087cb7a69fee2f845d80a04d823c57a2b84347f1d35577",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/finite-theta-means-and-boundary-norms.md",
+      "bytes": 5902,
+      "sha256": "3d8a05886cf463ce9fb763e2ef093d02b895d1865c0ffa3331dc12781b80e505",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/folded-permutation-determinants-and-digital-ranks.md",
+      "bytes": 8563,
+      "sha256": "f1a8771f43216edf1795e403b6d925e19b917385b2814292c4dc275e2a5e1601",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/folded-residue-permutations-and-conic-parity.md",
+      "bytes": 11653,
+      "sha256": "e08b23777085dce35a2eb4fe0e966e7ed1473cd68f2f391508047a7252077de3",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/four-free-carry-readings-for-divisor-counts.md",
+      "bytes": 5946,
+      "sha256": "ec6837af1c65f033fe6f46340b71ca485a6993dcf55cde1e719ceffba9d7fd57",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/frobenius-digit-states-for-the-gauss-determinant.md",
+      "bytes": 9011,
+      "sha256": "e4b46d78906aa3fa489e737117ce466ed415cf21b914310a18ae483e759b322a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/full-cube-carry-marker-audit-creator-closure-v2-2026-12-07.json",
+      "bytes": 60619,
+      "sha256": "51d33dc619005d268b154dbd6415320baa2f6405823e590899ee39692855196a",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/full-cube-carry-marker-background-and-gate-moments.md",
+      "bytes": 8115,
+      "sha256": "3541659069e812a40f9bb190cccb7ad80ae262731b95cb13c96fdcdc82940b96",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/full-cube-carry-marker-independent-verification-2026-12-07.json",
+      "bytes": 73852,
+      "sha256": "401d55be7983f7751194fbce52202f591758deeddf126889add5fe3f0422566e",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/full-gaussian-quartic-symbols-on-rational-moduli.md",
+      "bytes": 5541,
+      "sha256": "66e0a91dd79b920764613e24254375edd9f87b4ee7e0cf81f467530687a8769c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/galois-point-counting-and-unfactored-composite-coefficients.md",
+      "bytes": 8870,
+      "sha256": "35cf874b39e912d0291d688d3bf2542d2ae8e4af18591780dd17780469a1448f",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/gaussian-interval-products-and-local-zero-removal.md",
+      "bytes": 7257,
+      "sha256": "a361238823b8dd43cf5048a765932fbbddb53d44e6436a2d24248777063defd2",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/gaussian-line-moments-and-a-principal-character-count.md",
+      "bytes": 8845,
+      "sha256": "0423e2c44518c88a8c8a2defcdcd10342790c14571bc7c644a313c7db5879c2f",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/genus-densities-and-weyl-profiles-for-root-lattice-shells.md",
+      "bytes": 9038,
+      "sha256": "6a5929c1c218fbf84eb1e20d6a703cd5c66f9991601ab0cdadb42a817aa10753",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/global-and-modular-relations-for-gauss-columns.md",
+      "bytes": 5993,
+      "sha256": "40954e4550521c44aa079d3b8743fe452413a2589207b37101b3b82eae2fdfaa",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/grouped-partial-products-and-dyadic-parity-gauges.md",
+      "bytes": 7318,
+      "sha256": "38b2787a6338468161b345d78ce99db9c41d2eba940c8b55a9e43249b515fff8",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/hecke-trace-dimension-and-universal-support.md",
+      "bytes": 6138,
+      "sha256": "1bb4a9c44c6047986f7e399cd21942f7975d108bcd7efd5b6f1e1a583c205120",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/higher-residue-orbit-counts-and-factor-window-boundaries.md",
+      "bytes": 14143,
+      "sha256": "2e1f446fc7f3b2660d87cdc5200f15af7e86472b5a01b26941c68ab36a083c9b",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/holonomic-unit-counts-and-modular-window-isolation.md",
+      "bytes": 7622,
+      "sha256": "cf15c20050907d629f3ec7ee5dd74ebcf69e88b706e57830ac6226ceba688c51",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/idempotent-lifts-and-monomial-state-counts.md",
+      "bytes": 11394,
+      "sha256": "e92760ffd205e754794f1b09202e2224b42094a74f01139181d34d2f6c418fd5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/integral-carry-polynomials-and-proper-divisors.md",
+      "bytes": 4699,
+      "sha256": "1ef21d7841f300f9bbf247f71eb8e4282805f3b5746af1e3032055e329a1804a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/integrating-a-prescribed-cell-of-the-periodized-square-power.md",
+      "bytes": 8440,
+      "sha256": "3deb18e9a17ab4268908910eaf868b0f7d531807fd97c932887333512e49aab2",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/interruption-reconciliation-2026-12-06.md",
+      "bytes": 508156,
+      "sha256": "d59a2b791e5951f6e6e5be0d7cc4449c182e701bb693cd373cbc375bd59ea406",
+      "categories": [
+        "bounded audit metadata"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/inverse-arm-transfer-for-quadratic-unit-counts.md",
+      "bytes": 6295,
+      "sha256": "3d38139a865023c38c35ae650df1858335c3dbba5cf5f3762e7769f6066c3d3a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/inverse-coordinate-ranges-and-boolean-degree.md",
+      "bytes": 11575,
+      "sha256": "2497129c6b4f976af68068cc178b0af557b88f492ff575468af39a6a496d12c5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/jacobi-products-at-hidden-root-frequencies.md",
+      "bytes": 5636,
+      "sha256": "971b96cb318d55dba6b3c5713224ce803adb68424714d16e9f983e6e806e72fd",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/joint-jacobi-interval-certificates.md",
+      "bytes": 6837,
+      "sha256": "8cca9d433f4e95d9e822878fa38316697753c675b5f0f6845183db310dcb9c70",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/linear-lifts-and-zero-filters-for-quadratic-unit-counts.md",
+      "bytes": 9239,
+      "sha256": "463a40304cfe10ceb219c68ecae44c9e5e688fb21a26257d7fe4f023b92882fb",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/local-consistency-coefficients-and-multiset-tags.md",
+      "bytes": 9226,
+      "sha256": "eb8144b4e0932ee88e74632fd97b4964c5bc9565b4bf4e30fc8c789a53b9e220",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/low-conductor-parts-of-free-carry-readings.md",
+      "bytes": 4378,
+      "sha256": "ecc7f2713e0bfe3a0f15e575c6aa3a8cc82bb1efa9c5a22dbae7dd790dffe6e5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/low-weight-lifts-and-dyadic-states-for-the-divisor-sum.md",
+      "bytes": 8586,
+      "sha256": "54dc7b6118fcab2583113d6a111e43d060752ee28146fa5479fda00d2a746d84",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/mixed-defect-certificates-for-endpoint-carry-counts.md",
+      "bytes": 11923,
+      "sha256": "2b3ff63b906f8aa84ca0635ed966d10a3ed2a3e272e8d83c176323f87ef5870e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/modular-unit-quadric-count-receivers.md",
+      "bytes": 9903,
+      "sha256": "519bbe318e0c2880b478f288775d7496deb0d51ad00a993653c51d8247fcc916",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/modulo-three-unit-counts-and-selected-residuosity.md",
+      "bytes": 5112,
+      "sha256": "bdaaaa57da1f517c0f95ae2a26ada245479f5b98fc280fa510ba949a8d91b1eb",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/nilpotent-stride-interval-products-and-modulus-transfer.md",
+      "bytes": 7858,
+      "sha256": "124f46cc738a65a989b23c08d3e599886aa27f56c3d6a021b8ad06744cddecf9",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/normalized-carry-family-product-jets.md",
+      "bytes": 6357,
+      "sha256": "9bc953b909dab3ebf3e125cf619fdb108d86dac13f2c2a9bb81a561091e524c4",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/normalized-gauss-determinant-quotient-recurrence.md",
+      "bytes": 9057,
+      "sha256": "7d455d0dacc4bfa6a2e4a5f3c3c7274e232395b1371f5155715036f42d379d6d",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/odd-input-constant-coefficient-check-2026-12-07.json",
+      "bytes": 2091,
+      "sha256": "f789916102479e87761124a8d6fb39c654123540563de30799b42b17a6b587fc",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/one-constant-coefficient-for-all-odd-inputs.md",
+      "bytes": 6852,
+      "sha256": "031ab116ee70b9df3cd1abab548efe70024dc306f1db490c4561a5714b2e4ec4",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/one-fixed-column-with-a-calibrated-conductor.md",
+      "bytes": 5405,
+      "sha256": "e0b5c5f624e2c440d6645693c6369752b526a83d5658aa2495e3b007194480b8",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/orbit-parity-of-the-binary-norm-count.md",
+      "bytes": 3311,
+      "sha256": "bd07134328e7592ab64ef9b5ba8d46c1677a5a964e6a4a75d237fdef64d322ec",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/parametric-carry-polynomials-and-specialization.md",
+      "bytes": 4303,
+      "sha256": "8fc4d987c9825217e663e1a24c40bacb1a04ee3401db356bc8911518f9fc4b57",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/parity-contractions-of-untagged-idempotent-sums.md",
+      "bytes": 8567,
+      "sha256": "44f36e2514d7d1fb10056f91bb4f014154aa33d9012ca373128c8c97ffeafc5f",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/partial-quadratic-folds-and-small-root-recovery.md",
+      "bytes": 7726,
+      "sha256": "992deb774351cd7caf28611d6121c2c43cae0917e1cb8fd3d5cde86c7dc822f9",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/periodized-quadratic-power-and-fejer-sampling.md",
+      "bytes": 6668,
+      "sha256": "aa5f7c9e810245b5e0ce51de8b60911e9826abae4b2a9571c2f7702a2f6ca5aa",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-and-triangular-corrections.md",
+      "bytes": 11736,
+      "sha256": "1da526a4d69e3daec61a8eac1b2027c67fdbc527fc88eff9c3f8c21ffd508d73",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-audit-creator-closure-2026-12-07.json",
+      "bytes": 167601,
+      "sha256": "cad5c363c8f02d343e810dd7bd7ff7ba28e7524515800787b984631b18a875bd",
+      "categories": [
+        "bounded audit metadata"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-continuation-audit-2026-12-07.json",
+      "bytes": 1780013,
+      "sha256": "518eb530520e1a707d8aafac2aa4ca37c05242b430c47df4a17643db630b1918",
+      "categories": [
+        "bounded audit metadata"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-independent-verification-2026-12-07.json",
+      "bytes": 306618,
+      "sha256": "60bee98de84ada461d653176cc4a175829f62070585757a7da663282a0d94bc7",
+      "categories": [
+        "bounded audit metadata"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-provenance-2026-12-07.json",
+      "bytes": 34911,
+      "sha256": "978bb0b257ec9f530933ebde955890b42bd6d164e300b519d75ce5d5512d8043",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a-observed-current.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a.md",
+      "bytes": 6311,
+      "sha256": "d6f239058b6bf5d686530b30e68b004ecc7e81a18fff5b8ddbafcec4af0657ca",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f-observed-current.md",
+      "bytes": 2892,
+      "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f.md",
+      "bytes": 5054,
+      "sha256": "7d1b0579836a220ffbd70a051d4db9b20ccb6fd701f23c7b92e8321e8b3c97e3",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8-observed-current.md",
+      "bytes": 11746,
+      "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8.md",
+      "bytes": 13400,
+      "sha256": "82489e8040074a29151599b30dd7a9b2e73ac637b52673eeab2459d2822c5745",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2-observed-current.md",
+      "bytes": 2892,
+      "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2.md",
+      "bytes": 4063,
+      "sha256": "b4f85db6c21e3fa7a84f1875738fc2a6dd4bc72606de199871b9f78e13cf3b6c",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879-observed-current.md",
+      "bytes": 11746,
+      "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879.md",
+      "bytes": 11746,
+      "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e-observed-current.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546-observed-current.md",
+      "bytes": 5952,
+      "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546.md",
+      "bytes": 5714,
+      "sha256": "9f65241dd120577073f8e1e6487617869b99d76f11209aa5b4532185827e0a8a",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371-observed-current.md",
+      "bytes": 11746,
+      "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371.md",
+      "bytes": 14693,
+      "sha256": "47b84cc25dc2efd3bb7c5ae84f1cc4dd3d276c99fe1226540d99df8395b45f11",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9-observed-current.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9.md",
+      "bytes": 8010,
+      "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-preflight-2026-12-07.json",
+      "bytes": 1747814,
+      "sha256": "3a8661110cbb192a9bb8720cf6cd9d878f5d5622b8c252075e944d5f5b5d068e",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-read-snapshots-2026-12-07/boolean_linear_closure.py.txt",
+      "bytes": 31888,
+      "sha256": "f0b8ec21cc550267c390e55e6516c5311048cdad1ef0bae48f7d5b2b41ab278f",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-read-snapshots-2026-12-07/local-operand-corrections-and-syndrome-counts.md",
+      "bytes": 4745,
+      "sha256": "aef3ef7470e21cb62f40008fd38f1d0b7c519f6a841e13a5de623972bf13684b",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-read-snapshots-2026-12-07/marked-affine-and-errors-at-separated-nodes.md",
+      "bytes": 5952,
+      "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-affine-gate-excess-read-snapshots-2026-12-07/provenance.json",
+      "bytes": 1512,
+      "sha256": "f71fb0bdeca55cf802572d6de4167475a46e0b63e25ca320795f26403cc7ed28",
+      "categories": [
+        "immutable audit dependency"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/post-compaction-source-recovery-2026-12-06.json",
+      "bytes": 5358,
+      "sha256": "a20784d70f531752bfed5956cdda43f67b104e0441cd3ad3aac48aaa8006adf5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/precision-and-walsh-receivers-for-quadratic-unit-counts.md",
+      "bytes": 11785,
+      "sha256": "938cb13506a23911768d0d9808e3776695b2001b8e5ef02e940146ef7b4a8741",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/prescribed-lag-samples-for-a-fixed-quadratic-conductor.md",
+      "bytes": 5723,
+      "sha256": "789cec5882dc6389db0070eb3dfe873070efe664ee87b49cb9308e38ac15bd95",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/prime-power-periods-and-quadratic-unit-count-coefficients.md",
+      "bytes": 6957,
+      "sha256": "8685f81bad278c3d05493bdda71bfa00bd8ae9c4223f83dbad0cc5ffa8311309",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-constructive-aggregates.md",
+      "bytes": 12204,
+      "sha256": "2bfb6268d75c9a407d2bc32c48e56b0ddd04d10086f9c53d3483e553f42baa96",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-encoding-and-short-record-obligations.md",
+      "bytes": 12395,
+      "sha256": "2756f4f69800c8616785ff931d5946c02e046da2f3c5ec047c31dbfccd7f81ef",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-interval-search.md",
+      "bytes": 7184,
+      "sha256": "a7ee0d01f29b39ff044612220a05e19f36314e4c86a6562b954b3815f7871014",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-kernels-and-moments.md",
+      "bytes": 14257,
+      "sha256": "bddf00e9a750a179e019dbb0a4cc2b8cafcaf87fc4213da63650c6e411714c22",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-one-easy-restriction.md",
+      "bytes": 6760,
+      "sha256": "1be6ac907f3912b63a6574e40e8e2ecf1c1d6607aba3a6d4e0c8ae5fe3323251",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-rare-encoding-events.md",
+      "bytes": 5038,
+      "sha256": "7f04a480ffad850314e244264f89a35c1581cb87c736c03fd584da128bf2c792",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/progression-jacobi-variable-window-estimates.md",
+      "bytes": 8047,
+      "sha256": "bb97dd2d5606a63de2666d2032d2a812547a27a8b5d6c812efd5ad57fb6ffbbc",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/quadratic-address-masks-and-binary-state-size.md",
+      "bytes": 9132,
+      "sha256": "affa1db9c894a62972559cb9ddf009d7e0b65cc3bf2fd083a6f9b732b6affe6f",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/quadratic-folds-of-the-complete-slope-product.md",
+      "bytes": 7514,
+      "sha256": "b8325edfd6ed573f73b7d91b02c437f911c3f49d6915d9ba76b4269423085beb",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/quadratic-unit-counts-from-batched-character-prefixes.md",
+      "bytes": 12245,
+      "sha256": "f56eeb13cbadc4955b3f774fb15e509928c50ce25017f73196b01a5a97baebbc",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/ramanujan-rows-and-eisenstein-coefficient-extraction.md",
+      "bytes": 10490,
+      "sha256": "ee418a7d0c8282dde2855801d803c446afb66f31e7af57fdc56c05738b507cb4",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/ramanujan-systems-and-finite-precision-coefficient-ambiguity.md",
+      "bytes": 6752,
+      "sha256": "afaa565b1f9fd38c91cf6eb252689767541b6fbfa77503a0b49c9b3e807cbad4",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/random-affine-isolation-of-the-divisor-core.md",
+      "bytes": 9183,
+      "sha256": "813abbbd5eda1d682276667293852a1960a02f2975f013b8387fef4c0d3184f0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/random-padding-and-average-canonical-bit-errors.md",
+      "bytes": 5921,
+      "sha256": "1e8b8d4d9c8adb6f0cff2e0e37b236d0812acc0320262bea5eee9a3ab9874d02",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/rational-diagonals-and-torsion-orbit-rows.md",
+      "bytes": 9523,
+      "sha256": "9b6940472867caae9f3525de8e047a1a5af70eca1a39a83a9a639c53c602fa6b",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/rational-projector-circuits-for-the-torsion-quotient.md",
+      "bytes": 7589,
+      "sha256": "c4c638d2ec937667d550e3b0b3a3572c213426a1bad0ffc16eda9c27e4b4d8b5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/raw-close-convergent-check-2026-12-07.json",
+      "bytes": 487,
+      "sha256": "0977aefb3683d23102470198737269262d604a1d65d368aefe724e486384b24e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/raw-hnf-residue-masses-and-hecke-actions.md",
+      "bytes": 4926,
+      "sha256": "220eb8329c389403251158cfb648d8e0730ffe4b1b035cc15dcae30d937efd20",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/raw-square-interval-cross-term-bounds.md",
+      "bytes": 9127,
+      "sha256": "037b37c5d58cff8057f001434b33bf921fb0ca2fc0583549c17f3569c5b0c68b",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/real-part-variance-of-the-idempotent-parity-contraction.md",
+      "bytes": 3846,
+      "sha256": "9e5fc1589a24b551e4fd9d21f54ff95fcc82b30dbb1a3312183e591b6509d15e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/reciprocity-and-dirichlet-quotients-for-the-gauss-trace.md",
+      "bytes": 8684,
+      "sha256": "a793ba49e45627fbd7e015798450f19fdc949f5b9ff416df3f14fdb080f6aae1",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/reciprocity-trace-identities-check-2026-12-07.json",
+      "bytes": 522,
+      "sha256": "eeeac362d683923a895e31bee503808fb5b29de93889f03f665f004dbadd7087",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/shared-chart-lift-band-estimates.md",
+      "bytes": 10133,
+      "sha256": "d6033265019eb2b007c056feb3751baac09dca9ed990c4f6e3338ccb4b9de474",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/shared-lag-estimates-for-spline-band-power.md",
+      "bytes": 8410,
+      "sha256": "ea93a8a92bf737d8b751a9263958991e2163c04672ec556e9c93898451ceb0ac",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/sharp-witt-sections-and-kloosterman-alias-contraction.md",
+      "bytes": 6727,
+      "sha256": "54a50443aa68f2cf8cf8761e8278c635cda32825ac6f0ad93ebbec05486c6802",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/short-factorial-and-geometric-multiples-of-divisor-sums.md",
+      "bytes": 5538,
+      "sha256": "736890f6ae8e5c29fd528210b5705bafc6f657d2ca942f536c48fa90581e8ab0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/short-quadratic-sums-for-the-cyclic-quotient.md",
+      "bytes": 7642,
+      "sha256": "29edb1ab3f6682609f8abd6c2169513732f24bb1617660ec8c5eddf7e3f21cf0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/small-residue-moments-for-exact-factor-rectangles.md",
+      "bytes": 10963,
+      "sha256": "b91b9c01333bb79bd0c2d5bb271ea21967120e256365f690d1b592ed458d31c6",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/summarize-carry-profiles.py",
+      "bytes": 4295,
+      "sha256": "db1d3c9fb3e07408fc2ac9c01e3aca236bbff2f68085ca9317113b45cbce14d9",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/support-peeling-and-factor-witness-recovery.md",
+      "bytes": 9285,
+      "sha256": "aad03554e632e9e277ed607a94beb9f94d4e74199d37f8da97144baed3fd9f8e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/three-prime-factored-pads.md",
+      "bytes": 3548,
+      "sha256": "1e92f39b524885ac469f062239896a8969b1e414750167dcdbb7230dae54b85a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/tiny-quadratic-unit-count-ratios-and-local-characters.md",
+      "bytes": 11227,
+      "sha256": "64d089dc8c523a8301c0ca293402c4fa3efd2a1696dd98d8c604fa293f219d91",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/torsion-quotient-and-burnside-divisor-sum.md",
+      "bytes": 5953,
+      "sha256": "f68c6611d7876e4c682a0592d26e8d2857c2af5afa566f0a0c3f7e99fbddf9a6",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/trace-product-divisor-expansion-check-2026-12-07.json",
+      "bytes": 739,
+      "sha256": "79ba0c39e7a9296d8cb93c1a008dcb78e7300363043ffedcd347df2fa7b1d482",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/truncated-resultants-and-the-implicit-square-input.md",
+      "bytes": 3519,
+      "sha256": "33b1b9c4c057ce67ebb77f82f15a65125589d78f58429f6fff52e2842f340da7",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/truncating-principal-quadratic-unit-counts.md",
+      "bytes": 7737,
+      "sha256": "8b062e3eeefb3930e397940a7177d40ec1ffb35923a98a82039a23afde50c8cd",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/unequal-fejer-parity-and-conditional-coarse-sampling.md",
+      "bytes": 13755,
+      "sha256": "f6854375979d95face0c7126e5aa7adc58a41239dca70dbe603bed373adfb310",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/uniform-finite-field-point-counts-and-encoding-costs.md",
+      "bytes": 9255,
+      "sha256": "d9a3632634bda61678d290b802da6fbe208a83353109c13a70f2c7a451d42ca5",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/unreduced-square-peaks-and-resolving-band-power.md",
+      "bytes": 12704,
+      "sha256": "e15ef240f848d09e50e40b6e3f067bedd6c4026cb8c1e10358ebe8d1b68dc251",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/variable-quadratic-unit-counts-factor-every-input.md",
+      "bytes": 4810,
+      "sha256": "f6fe62d06486d6d49820921ee16bf7042f16cabaa995aa0a2f2c56c38107406e",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/variance-of-sketched-fejer-power.md",
+      "bytes": 11532,
+      "sha256": "840632ec3c640b96c1ff09e318ab4f3f9b008ea80e3973595a6a6df75352edb8",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/weighted-divisor-coefficients-and-singleton-primes.md",
+      "bytes": 10764,
+      "sha256": "ac6613a3f96f7d83b4eeb3baffec9c623dc8bf261a559b3660084fad70704068",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/weighted-input-coefficients-and-wire-elimination.md",
+      "bytes": 7987,
+      "sha256": "6f98eadb421891418a41f2e6adb1b33acadabd797b0dcef4075ab8386db07e2d",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/weighted-jacobi-interval-sum-research-target.md",
+      "bytes": 6392,
+      "sha256": "a2ab6045330661c6c03369a8e1b3060b890b8842b44b0d9134774a186ebe22d8",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/weighted-residue-tags-and-apr-grids.md",
+      "bytes": 10844,
+      "sha256": "7c6631341de5e2e14f1c93d477a20f7bf021cb6030a81fc5fb5eb117e9f93af0",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/weil-words-and-the-cyclic-quotient.md",
+      "bytes": 7639,
+      "sha256": "8b877bf987ae172eed1f403627b15762271832d5f834a0cdb0fbddfb3e73108c",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "semiprime-recovery-2026-12-01/witt-digit-sections-and-inverse-carry-counts.md",
+      "bytes": 7175,
+      "sha256": "354ae6d0f7d335703bd6d20f37893b9aa6c89b036bce96a1b3f1d384aa10974a",
+      "categories": [
+        "proof152 inventory"
+      ]
+    },
+    {
+      "relative_path": "shared-exponent-intervals-for-factor-witnesses.md",
+      "bytes": 8410,
+      "sha256": "122c834126029738a29f1d6243bc42a741d5a02182878579a3717d6e8e6e36f5",
+      "categories": [
+        "finalized companion note"
+      ]
+    },
+    {
+      "relative_path": "signed-product-search-with-a-point-verifier.md",
+      "bytes": 8701,
+      "sha256": "07045b52d096cfa49085c403a8635dbfe9f7a9cdb89c7e034bd1f35c1832958b",
+      "categories": [
+        "finalized companion note"
+      ]
+    }
+  ]
+}

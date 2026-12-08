@@ -44,6 +44,11 @@ prove a capped factor-or-unit-or-new-support worker with polynomial cost
 in its explicit cap, together with 16 finite Lean theorems. The joint
 useful-before-cap estimate remains open.
 
+The [8 December research snapshot](research/2026-12-08/README.md) preserves
+recent reviewed results on carry aggregates, affine inference, and factor
+recovery from operand projections, with source hashes and bounded audit
+records. The all-input quarter-scale acquisition bound remains open.
+
 The open target is expected bit work
 
 $$

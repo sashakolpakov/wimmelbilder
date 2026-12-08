@@ -1,0 +1,85 @@
+{
+  "scope": "Public rollout events for root, arithmetic, and ordering after each trace's last line in research-source-recovery-2026-12-06.json. This supplements the previous audits, whose counts and scopes are unchanged. Reasoning and sealed payloads were excluded.",
+  "completed_totals": {
+    "turns": 9,
+    "issued_calls": 109,
+    "paired_receipts": 109,
+    "pre_dispatch_aborts": 9,
+    "unmatched_calls": 0
+  },
+  "snapshots": [
+    {
+      "role": "root",
+      "trace": "/Users/sasha/.codex/sessions/2026/12/06/rollout-2026-12-06T22-35-16-01a24e91-f095-7901-9bcd-6ce96cb22e5d.jsonl",
+      "first_line": 1190,
+      "last_line": 1870,
+      "completed": [
+        {"turn": "01a24ead-d91c-7750-abb2-b0cb138aba76", "start": 1190, "end": 1565, "pairs": 33, "pre_dispatch_abort_call_receipt_pairs": [[1289,1291],[1331,1333],[1365,1367],[1483,1485],[1496,1498]]}
+      ],
+      "excluded_in_flight": {"turn": "01a24ebf-b5e0-7a23-9e6f-a1f111b9d178", "start": 1566, "pairs_at_snapshot": 26, "compaction_at": 1747}
+    },
+    {
+      "role": "arith_route",
+      "trace": "/Users/sasha/.codex/sessions/2026/12/06/rollout-2026-12-06T22-36-07-01a24e92-b7b9-7c53-b3f6-87a40ecbd63a.jsonl",
+      "first_line": 900,
+      "last_line": 1277,
+      "completed": [
+        {"turn": "01a24eb4-8138-7560-bc37-02bfbb94ffd1", "start": 900, "end": 1042, "pairs": 16, "pre_dispatch_abort_call_receipt_pairs": [[914,916]]},
+        {"turn": "01a24ebb-5952-7fd3-87b6-a6fdef1a6f98", "start": 1043, "end": 1087, "pairs": 4, "pre_dispatch_abort_call_receipt_pairs": []},
+        {"turn": "01a24ec1-4e7c-7572-a281-cadd120c7070", "start": 1088, "end": 1178, "pairs": 9, "pre_dispatch_abort_call_receipt_pairs": []},
+        {"turn": "01a24ecd-3510-7a91-94e9-d7cafc18ecfa", "start": 1179, "end": 1231, "pairs": 5, "pre_dispatch_abort_call_receipt_pairs": []}
+      ],
+      "excluded_in_flight": {"turn": "01a24ed0-d1e9-75a0-a0f8-a91bb6ecbf0b", "start": 1232, "pairs_at_snapshot": 5}
+    },
+    {
+      "role": "ordering_route",
+      "trace": "/Users/sasha/.codex/sessions/2026/12/06/rollout-2026-12-06T22-36-10-01a24e92-c0c0-70e1-ac95-16c2942965ee.jsonl",
+      "first_line": 818,
+      "last_line": 1314,
+      "completed": [
+        {"turn": "01a24eb2-189d-7b92-a44c-32f782cc944d", "start": 818, "end": 962, "pairs": 15, "pre_dispatch_abort_call_receipt_pairs": [[826,828]]},
+        {"turn": "01a24ebb-4631-7501-9cba-4886bc75249d", "start": 963, "end": 1060, "pairs": 11, "pre_dispatch_abort_call_receipt_pairs": [[1048,1050]]},
+        {"turn": "01a24ec1-66b6-7fc3-af55-307257d15e46", "start": 1061, "end": 1210, "pairs": 12, "pre_dispatch_abort_call_receipt_pairs": []},
+        {"turn": "01a24ecd-46ad-7d63-bcca-8a279f44a6df", "start": 1211, "end": 1256, "pairs": 4, "pre_dispatch_abort_call_receipt_pairs": [[1239,1241]]}
+      ],
+      "excluded_in_flight": {"turn": "01a24ed0-e185-7b22-9e1a-e7405c62b3e4", "start": 1257, "pairs_at_snapshot": 7}
+    }
+  ],
+  "reconciled_operations": {
+    "companion_thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+    "root_inbound_envelope_line": 1335,
+    "completed_root_companion_send_call_receipt_pairs": [[1221,1225],[1265,1269],[1310,1314],[1544,1548]],
+    "distinct_companion_send_aborted_in_current_root_turn": {
+      "call": 1641,
+      "receipt": 1643,
+      "status": "aborted before dispatch",
+      "subject": "APR basis representation bottleneck. The successful companion messages at 1600/1604 and 1866/1869 have different subjects."
+    },
+    "two_proof_edits_at_compaction": {
+      "call_id": "call_7c64af01fe2840d19f1a8510f9fdccb4",
+      "attempt_call": 1742,
+      "abort_receipt": 1744,
+      "compaction": 1747,
+      "recovery_call": 1810,
+      "success_receipt": 1813,
+      "affected": ["global-and-modular-relations-for-gauss-columns.md","decoding-supplied-apr-tag-subgroups.md"],
+      "verification": "Confirmed the Gauss extension and unit-domain wording and the saved fixed-precision paragraph in the receiver. The receiver remained under independent review and is not pinned here."
+    },
+    "earlier_weighted_apr_clarifications": {
+      "attempt_call": 1496,
+      "abort_receipt": 1498,
+      "recovery_call": 1512,
+      "success_receipt": 1515,
+      "verified_file_lines": [39,43,47,53]
+    },
+    "ordering_child_failed_send_and_followup": {"attempt_call": 1239, "abort_receipt": 1241, "next_send_call": 1245, "next_send_receipt": 1248}
+  },
+  "verified_workspace_pins": [
+    {"path":"one-fixed-column-with-a-calibrated-conductor.md","bytes":5405,"sha256":"e0b5c5f624e2c440d6645693c6369752b526a83d5658aa2495e3b007194480b8"},
+    {"path":"unequal-fejer-parity-and-conditional-coarse-sampling.md","bytes":13755,"sha256":"f6854375979d95face0c7126e5aa7adc58a41239dca70dbe603bed373adfb310"},
+    {"path":"cubic-naming-tables-and-reciprocity-grids.md","bytes":11890,"sha256":"8119128d4fa6aca62bfc4214bdd8c4d16a19b84e4c4215cad9539055d9e074aa"},
+    {"path":"weighted-residue-tags-and-apr-grids.md","bytes":10844,"sha256":"7c6631341de5e2e14f1c93d477a20f7bf021cb6030a81fc5fb5eb117e9f93af0"},
+    {"path":"variance-of-sketched-fejer-power.md","bytes":11532,"sha256":"840632ec3c640b96c1ff09e318ab4f3f9b008ea80e3973595a6a6df75352edb8"},
+    {"path":"global-and-modular-relations-for-gauss-columns.md","bytes":5993,"sha256":"40954e4550521c44aa079d3b8743fe452413a2589207b37101b3b82eae2fdfaa"}
+  ]
+}

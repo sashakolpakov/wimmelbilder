@@ -1,0 +1,664 @@
+{
+  "scope": "Preflight of every indexed ordinary AddFile in the fixed non-self window. Public literal strings decoded as DATA only; no JS, shell, or source body executed. Includes later ordinary drafts solely as administrative provenance, not proof pins.",
+  "preflight": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-preflight-2026-12-07.json",
+    "bytes": 1747814,
+    "sha256": "3a8661110cbb192a9bb8720cf6cd9d878f5d5622b8c252075e944d5f5b5d068e"
+  },
+  "entries": [
+    {
+      "public_binding": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_20d59e6af4684af3b76ea4957d82755f",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 31219,
+        "timestamp": "2026-12-07T23:55:14.831Z",
+        "source_bytes": 5222,
+        "source_sha256": "a7748e8ff50ddcd26961e86e441829ea6aa75aa4df1032820160c1619156b2f2",
+        "receipt_line": 31221,
+        "receipt_timestamp": "2026-12-07T23:55:14.860Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "literal_patch_bytes": 5169,
+      "literal_patch_sha256": "b120e84dca440692ad231e6b90cb7828abdaf333c594da37e76fa5790b2093de",
+      "mapping": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_20d59e6af4684af3b76ea4957d82755f",
+        "literal_target": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "artifact_path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f.md",
+          "bytes": 5054,
+          "sha256": "7d1b0579836a220ffbd70a051d4db9b20ccb6fd701f23c7b92e8321e8b3c97e3"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f-observed-current.md",
+          "bytes": 2892,
+          "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "bytes": 2892,
+        "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_565d7fe69c4a4484a7c729aa9c7194d2",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 31229,
+        "timestamp": "2026-12-07T23:55:41.900Z",
+        "source_bytes": 4227,
+        "source_sha256": "6df9503380f0917631ca3b78b44c584a28cb6d9c2d2600297b0d062eea9cbed0",
+        "receipt_line": 31231,
+        "receipt_timestamp": "2026-12-07T23:55:41.902Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "literal_patch_bytes": 4176,
+      "literal_patch_sha256": "dd16b64f22e9df5762877cf8797340cdee1b487067050e5592a3b0c024ddd4b4",
+      "mapping": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_565d7fe69c4a4484a7c729aa9c7194d2",
+        "literal_target": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "artifact_path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2.md",
+          "bytes": 4063,
+          "sha256": "b4f85db6c21e3fa7a84f1875738fc2a6dd4bc72606de199871b9f78e13cf3b6c"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2-observed-current.md",
+          "bytes": 2892,
+          "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+        "bytes": 2892,
+        "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "turn": "01a252c8-5161-7c61-853d-596fb7d68762",
+        "call_id": "call_a433932a3136472d9e26c79b85c38546",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 335796,
+        "timestamp": "2026-12-07T23:49:36.041Z",
+        "source_bytes": 6101,
+        "source_sha256": "19044d297568cb89b88ecfceceba87c5e9d5c8410cadc996cee9217c72ef0689",
+        "receipt_line": 335799,
+        "receipt_timestamp": "2026-12-07T23:49:36.084Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "literal_header": "*** Add File: marked-affine-and-errors-at-separated-nodes.md",
+      "literal_patch_bytes": 5843,
+      "literal_patch_sha256": "c490dace8a6366432a58b254c9acfff17c6a0eba0d9623fc145154a87b6f6d81",
+      "mapping": {
+        "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+        "call_id": "call_a433932a3136472d9e26c79b85c38546",
+        "literal_target": "marked-affine-and-errors-at-separated-nodes.md",
+        "artifact_path": "/Users/sasha/rumor/marked-affine-and-errors-at-separated-nodes.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546.md",
+          "bytes": 5714,
+          "sha256": "9f65241dd120577073f8e1e6487617869b99d76f11209aa5b4532185827e0a8a"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546-observed-current.md",
+          "bytes": 5952,
+          "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/Users/sasha/rumor/marked-affine-and-errors-at-separated-nodes.md",
+        "bytes": 5952,
+        "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": false
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252f0-b376-7d60-9746-2540bd0b03a3",
+        "call_id": "call_b5a286d175da4c75b5dc2c5076a90371",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1907,
+        "timestamp": "2026-12-08T00:02:42.913Z",
+        "source_bytes": 15252,
+        "source_sha256": "51f5d616d545d7e6fb4f229b56e142f7a10d6d02ff0c71f25c498530bd32f17f",
+        "receipt_line": 1909,
+        "receipt_timestamp": "2026-12-08T00:02:42.921Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_patch_bytes": 14891,
+      "literal_patch_sha256": "4f9518f978ae39849d94917f50f2016811ab8c30cf45601a3a7f980dc18fe2c9",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_b5a286d175da4c75b5dc2c5076a90371",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371.md",
+          "bytes": 14693,
+          "sha256": "47b84cc25dc2efd3bb7c5ae84f1cc4dd3d276c99fe1226540d99df8395b45f11"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371-observed-current.md",
+          "bytes": 11746,
+          "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252f0-b376-7d60-9746-2540bd0b03a3",
+        "call_id": "call_288252092a8d4d0881ed20da639781e8",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1921,
+        "timestamp": "2026-12-08T00:04:12.336Z",
+        "source_bytes": 13949,
+        "source_sha256": "8f5678a7a5e55f44b828be8595837fd7a4d02ec2eeb45ac416e4aea4b7544fbb",
+        "receipt_line": 1923,
+        "receipt_timestamp": "2026-12-08T00:04:12.346Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_patch_bytes": 13593,
+      "literal_patch_sha256": "77ce8a8a8acd0d55c1a2d91ad5068af4d1712e93c99fe3010653b8647337a8c8",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_288252092a8d4d0881ed20da639781e8",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8.md",
+          "bytes": 13400,
+          "sha256": "82489e8040074a29151599b30dd7a9b2e73ac637b52673eeab2459d2822c5745"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8-observed-current.md",
+          "bytes": 11746,
+          "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252f0-b376-7d60-9746-2540bd0b03a3",
+        "call_id": "call_964f213eb527405fbab8054c4d18f879",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1936,
+        "timestamp": "2026-12-08T00:05:23.415Z",
+        "source_bytes": 12247,
+        "source_sha256": "e2f8c4060535b99bf58789b6b004f3e684fe6e53c650f20c7fa8db9a386d13f7",
+        "receipt_line": 1940,
+        "receipt_timestamp": "2026-12-08T00:05:23.654Z",
+        "receipt_bytes": 327,
+        "receipt_sha256": "03b8dec02281770b7a9a75fd4d9a98a55caddfb3d5cf1eb85567f34e97e7f8e4",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_patch_bytes": 11915,
+      "literal_patch_sha256": "770ec9b8a1a0f0a5b5606dc556c1ebbbb55b29bd5aea53230703a1f6f0032e62",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_964f213eb527405fbab8054c4d18f879",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879.md",
+          "bytes": 11746,
+          "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879-observed-current.md",
+          "bytes": 11746,
+          "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "matches_original": true,
+      "aborted_before_dispatch": false
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252fd-8711-7540-b870-6561221fa000",
+        "call_id": "call_08738b837d7d4bb7bdd59f421dded15a",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 1988,
+        "timestamp": "2026-12-08T00:13:07.178Z",
+        "source_bytes": 6779,
+        "source_sha256": "13f4524c437ad5034691acaeaec0c11cce447df45e8da705eb33e4e12b5002ed",
+        "receipt_line": 1990,
+        "receipt_timestamp": "2026-12-08T00:13:07.213Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-operand-projections-v1.md",
+      "literal_patch_bytes": 6443,
+      "literal_patch_sha256": "c0aa31c062181f7fac698b647af1db58ffe3ff1a94f4fff2c80fb78b47ba7adb",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_08738b837d7d4bb7bdd59f421dded15a",
+        "literal_target": "/tmp/rumor-operand-projections-v1.md",
+        "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a.md",
+          "bytes": 6311,
+          "sha256": "d6f239058b6bf5d686530b30e68b004ecc7e81a18fff5b8ddbafcec4af0657ca"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a-observed-current.md",
+          "bytes": 8010,
+          "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-operand-projections-v1.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "matches_original": false,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252fd-8711-7540-b870-6561221fa000",
+        "call_id": "call_97e6007bf795437cb27d916213f5c00e",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 2035,
+        "timestamp": "2026-12-08T00:16:20.573Z",
+        "source_bytes": 8263,
+        "source_sha256": "bd1069e9e5854a684980190c0c88e3d4d9d56bc6d62db495c902e60da2a253f0",
+        "receipt_line": 2037,
+        "receipt_timestamp": "2026-12-08T00:16:20.602Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": [
+          {
+            "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+            "call_id": "call_b67c8f4b6eb440dc80f673d118f359e9",
+            "call_line": 2043,
+            "receipt_line": 2046
+          }
+        ]
+      },
+      "literal_header": "*** Add File: /tmp/rumor-operand-projections-v1.md",
+      "literal_patch_bytes": 8158,
+      "literal_patch_sha256": "1b4426e9f13bc43e71f0fc4c1386dbea2fc4e3cfc03fb904aa0ebe679f5d126e",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_97e6007bf795437cb27d916213f5c00e",
+        "literal_target": "/tmp/rumor-operand-projections-v1.md",
+        "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e.md",
+          "bytes": 8010,
+          "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e-observed-current.md",
+          "bytes": 8010,
+          "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-operand-projections-v1.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "matches_original": true,
+      "aborted_before_dispatch": true
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a252fd-8711-7540-b870-6561221fa000",
+        "call_id": "call_b67c8f4b6eb440dc80f673d118f359e9",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 2043,
+        "timestamp": "2026-12-08T00:17:02.776Z",
+        "source_bytes": 8263,
+        "source_sha256": "bd1069e9e5854a684980190c0c88e3d4d9d56bc6d62db495c902e60da2a253f0",
+        "receipt_line": 2046,
+        "receipt_timestamp": "2026-12-08T00:17:02.823Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "literal_header": "*** Add File: /tmp/rumor-operand-projections-v1.md",
+      "literal_patch_bytes": 8158,
+      "literal_patch_sha256": "1b4426e9f13bc43e71f0fc4c1386dbea2fc4e3cfc03fb904aa0ebe679f5d126e",
+      "mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_b67c8f4b6eb440dc80f673d118f359e9",
+        "literal_target": "/tmp/rumor-operand-projections-v1.md",
+        "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9.md",
+          "bytes": 8010,
+          "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9-observed-current.md",
+          "bytes": 8010,
+          "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+        },
+        "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+      },
+      "observed_current_artifact": {
+        "path": "/tmp/rumor-operand-projections-v1.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "matches_original": true,
+      "aborted_before_dispatch": false
+    }
+  ],
+  "mappings": [
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_20d59e6af4684af3b76ea4957d82755f",
+      "literal_target": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "artifact_path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f.md",
+        "bytes": 5054,
+        "sha256": "7d1b0579836a220ffbd70a051d4db9b20ccb6fd701f23c7b92e8321e8b3c97e3"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_20d59e6af4684af3b76ea4957d82755f-observed-current.md",
+        "bytes": 2892,
+        "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_565d7fe69c4a4484a7c729aa9c7194d2",
+      "literal_target": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "artifact_path": "/tmp/rumor-full-cube-carry-marker-ledger-addition-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2.md",
+        "bytes": 4063,
+        "sha256": "b4f85db6c21e3fa7a84f1875738fc2a6dd4bc72606de199871b9f78e13cf3b6c"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_565d7fe69c4a4484a7c729aa9c7194d2-observed-current.md",
+        "bytes": 2892,
+        "sha256": "65e96469b6eb2ec07d5c9abfbc2408acc2277772d681491be214fa0b701ba6db"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "call_id": "call_a433932a3136472d9e26c79b85c38546",
+      "literal_target": "marked-affine-and-errors-at-separated-nodes.md",
+      "artifact_path": "/Users/sasha/rumor/marked-affine-and-errors-at-separated-nodes.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546.md",
+        "bytes": 5714,
+        "sha256": "9f65241dd120577073f8e1e6487617869b99d76f11209aa5b4532185827e0a8a"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_a433932a3136472d9e26c79b85c38546-observed-current.md",
+        "bytes": 5952,
+        "sha256": "7faaa7085f8d61e1d2f24db47daf228c91b45ec9efd2d82a3246dacda4cc7ac0"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_b5a286d175da4c75b5dc2c5076a90371",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371.md",
+        "bytes": 14693,
+        "sha256": "47b84cc25dc2efd3bb7c5ae84f1cc4dd3d276c99fe1226540d99df8395b45f11"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b5a286d175da4c75b5dc2c5076a90371-observed-current.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_288252092a8d4d0881ed20da639781e8",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8.md",
+        "bytes": 13400,
+        "sha256": "82489e8040074a29151599b30dd7a9b2e73ac637b52673eeab2459d2822c5745"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_288252092a8d4d0881ed20da639781e8-observed-current.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_964f213eb527405fbab8054c4d18f879",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_964f213eb527405fbab8054c4d18f879-observed-current.md",
+        "bytes": 11746,
+        "sha256": "55a146c8a110fdf8a951a192a73e698993af3dae6683b4479d2a3f3e20b2d109"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_08738b837d7d4bb7bdd59f421dded15a",
+      "literal_target": "/tmp/rumor-operand-projections-v1.md",
+      "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a.md",
+        "bytes": 6311,
+        "sha256": "d6f239058b6bf5d686530b30e68b004ecc7e81a18fff5b8ddbafcec4af0657ca"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_08738b837d7d4bb7bdd59f421dded15a-observed-current.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_97e6007bf795437cb27d916213f5c00e",
+      "literal_target": "/tmp/rumor-operand-projections-v1.md",
+      "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_97e6007bf795437cb27d916213f5c00e-observed-current.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_b67c8f4b6eb440dc80f673d118f359e9",
+      "literal_target": "/tmp/rumor-operand-projections-v1.md",
+      "artifact_path": "/tmp/rumor-operand-projections-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/post-affine-gate-excess-literal-snapshots-2026-12-07/call_b67c8f4b6eb440dc80f673d118f359e9-observed-current.md",
+        "bytes": 8010,
+        "sha256": "40ad32a66567e152918c56ed8bf1821878b6d9e5208a0701bee4d87bc50ec591"
+      },
+      "scope": "Exact public literal preserved as data; explicit artifact observation does not infer cwd or write causation. Current artifact is a separate version."
+    }
+  ]
+}

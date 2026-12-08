@@ -1,0 +1,126 @@
+{
+  "fixtures": [
+    {
+      "N": 9,
+      "prime_powers": [
+        [
+          3,
+          2
+        ]
+      ],
+      "units": 6,
+      "proper_sign_patterns": 0,
+      "successful_denominators": 0,
+      "cross_cancellations": 0
+    },
+    {
+      "N": 15,
+      "prime_powers": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "units": 8,
+      "proper_sign_patterns": 4,
+      "successful_denominators": 6,
+      "cross_cancellations": 2
+    },
+    {
+      "N": 45,
+      "prime_powers": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "units": 24,
+      "proper_sign_patterns": 12,
+      "successful_denominators": 18,
+      "cross_cancellations": 6
+    },
+    {
+      "N": 63,
+      "prime_powers": [
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "units": 36,
+      "proper_sign_patterns": 18,
+      "successful_denominators": 18,
+      "cross_cancellations": 0
+    },
+    {
+      "N": 75,
+      "prime_powers": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "units": 40,
+      "proper_sign_patterns": 20,
+      "successful_denominators": 20,
+      "cross_cancellations": 0
+    },
+    {
+      "N": 105,
+      "prime_powers": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "units": 48,
+      "proper_sign_patterns": 36,
+      "successful_denominators": 42,
+      "cross_cancellations": 18
+    },
+    {
+      "N": 225,
+      "prime_powers": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "units": 120,
+      "proper_sign_patterns": 60,
+      "successful_denominators": 90,
+      "cross_cancellations": 30
+    }
+  ],
+  "total_unit_cases": 282,
+  "result": "all exact comparisons passed",
+  "scope": "Fixed toy inputs with supplied factors; no coefficient acquisition bound."
+}
