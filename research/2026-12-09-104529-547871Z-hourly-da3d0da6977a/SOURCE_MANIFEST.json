@@ -1,0 +1,152 @@
+{
+  "title": "Research archive, 09 December 2026 at 10:45 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T10:45:29.547871+00:00",
+  "base_commit": "665b3918b8330426ce5910a159740578dc9a072a",
+  "previous_snapshot": "../2026-12-09-103006-448166Z-hourly-11ae732d1259/README.md",
+  "previous_cutoff_utc": "2026-12-09T10:30:06.448166+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1353,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 58004,
+  "files": [
+    {
+      "relative_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "title": "A univariate cubic for square-modulus Kloosterman sums",
+      "bytes": 8315,
+      "sha256": "393dc6206e7c2232106868b9d3785d1aadf1fbb2a9007b7d9320a4ff23e64f4d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "fixed-kloosterman-entry-and-one-signed-cubic-comparison.md",
+      "title": "Factoring from one signed comparison at a fixed Kloosterman entry",
+      "bytes": 14029,
+      "sha256": "0e6c1f03baaac7f524d85207dcaeb4a799fbd8c3587d65195ff143d7c44ca105",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "metacommutation-and-the-real-companion-class-diagonal.md",
+      "title": "Metacommutation and the real companion-class diagonal",
+      "bytes": 9265,
+      "sha256": "13af702d2bfca9ce6266c66f058ba88a61a5ef362021cbcbbbf5a67721b9dab8",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "modulated-cubic-lags-and-full-digit-windows.md",
+      "title": "Modulated cubic lags and full-digit windows",
+      "bytes": 8858,
+      "sha256": "fccd875eb553bc0cf8f739f5a3a22028d0648ffd9f2c6f6e8be84559f3d498b1",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "uniform-physical-two-row-quaternion-frames.md",
+      "title": "Uniform physical two-row quaternion frames",
+      "bytes": 17537,
+      "sha256": "3977ce193c9419be6e429814dced4632e839d94f71b2c575f2d1c96615cc87d3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "source_link": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_source_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_bytes": 12557,
+      "target_sha256": "5399b94d22aa6ca0f50b771984be7068e1d04e5a5374e563f2b526244d2c8035"
+    },
+    {
+      "source_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "source_link": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "target_source_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "archived_target_path": "research/2026-12-09-103006-448166Z-hourly-11ae732d1259/short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "target_bytes": 9181,
+      "target_sha256": "18d44864ee385bc569099e857c33fd1d6ae2bc9036dfa6dda1f20f542938d760"
+    },
+    {
+      "source_path": "fixed-kloosterman-entry-and-one-signed-cubic-comparison.md",
+      "source_link": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "target_source_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-104529-547871Z-hourly-da3d0da6977a/a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "target_bytes": 8315,
+      "target_sha256": "393dc6206e7c2232106868b9d3785d1aadf1fbb2a9007b7d9320a4ff23e64f4d"
+    },
+    {
+      "source_path": "fixed-kloosterman-entry-and-one-signed-cubic-comparison.md",
+      "source_link": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "target_source_path": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "archived_target_path": "research/2026-12-09-103006-448166Z-hourly-11ae732d1259/factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "target_bytes": 9261,
+      "target_sha256": "5b2b6ffe65336b29912914f69eeb75d0c814adff69d2a58851be23d435cae967"
+    },
+    {
+      "source_path": "metacommutation-and-the-real-companion-class-diagonal.md",
+      "source_link": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_bytes": 14743,
+      "target_sha256": "7050d7dc4e1b082ff5d06b73b9ed16b75a7df366c94b1c63e063a736e384900c"
+    },
+    {
+      "source_path": "metacommutation-and-the-real-companion-class-diagonal.md",
+      "source_link": "real-complement-comparisons-for-quaternion-companions.md",
+      "target_source_path": "real-complement-comparisons-for-quaternion-companions.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/real-complement-comparisons-for-quaternion-companions.md",
+      "target_bytes": 13709,
+      "target_sha256": "72867df278ff6416c3ee8c7d039477aec93c20275f95b7b7709248efccc53011"
+    },
+    {
+      "source_path": "modulated-cubic-lags-and-full-digit-windows.md",
+      "source_link": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "target_source_path": "a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-104529-547871Z-hourly-da3d0da6977a/a-univariate-cubic-for-square-modulus-kloosterman-sums.md",
+      "target_bytes": 8315,
+      "target_sha256": "393dc6206e7c2232106868b9d3785d1aadf1fbb2a9007b7d9320a4ff23e64f4d"
+    },
+    {
+      "source_path": "uniform-physical-two-row-quaternion-frames.md",
+      "source_link": "dyadic-lattice-trees-and-full-binary-hurwitz-frames.md",
+      "target_source_path": "dyadic-lattice-trees-and-full-binary-hurwitz-frames.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/dyadic-lattice-trees-and-full-binary-hurwitz-frames.md",
+      "target_bytes": 13659,
+      "target_sha256": "0d8bb3f56328baf3fa69993db979721298f3b1e6f76a5a45c9a1fdf9af1dc798"
+    },
+    {
+      "source_path": "uniform-physical-two-row-quaternion-frames.md",
+      "source_link": "physical-coordinate-repair-of-quaternionic-pairs.md",
+      "target_source_path": "physical-coordinate-repair-of-quaternionic-pairs.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/physical-coordinate-repair-of-quaternionic-pairs.md",
+      "target_bytes": 13613,
+      "target_sha256": "2dc3ace77ae3d55f1a5372af7c2cc6c0873b621cfd184b4588fe5c9664dcc898"
+    },
+    {
+      "source_path": "uniform-physical-two-row-quaternion-frames.md",
+      "source_link": "positive-semidefinite-two-row-hurwitz-conditionals.md",
+      "target_source_path": "positive-semidefinite-two-row-hurwitz-conditionals.md",
+      "archived_target_path": "research/2026-12-09-102620-038630Z-hourly-781f28ab3bb4/positive-semidefinite-two-row-hurwitz-conditionals.md",
+      "target_bytes": 6744,
+      "target_sha256": "0837ef408187038bc5668c716e45a40b1e6e3bbfb56d7b570aaebf36ab48b60c"
+    }
+  ]
+}
