@@ -1,0 +1,183 @@
+{
+  "title": "Research archive, 09 December 2026 at 20:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T20:30:04.811678+00:00",
+  "base_commit": "7de4bbe6ac474bc283bc17412b001d56b6dacfd8",
+  "previous_snapshot": "../2026-12-09-202822-415435Z-hourly-9f4a83b7c159/README.md",
+  "previous_cutoff_utc": "2026-12-09T20:28:22.415435+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1575,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 47297,
+  "files": [
+    {
+      "relative_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "title": "Factoring from integer-index collisions on one elliptic witness",
+      "bytes": 11927,
+      "sha256": "3fcaaf813b4fa1b4e395f3f106d9796024abe87558dcc4e7755cb3fa109e3137",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "title": "Three elliptic sections at three inert prime bases",
+      "bytes": 6368,
+      "sha256": "e75ec9bf7f05ec0b86772a6f82c9c7340812ac3a5c0c964d257e02cd4de94d0f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "title": "Three integer directions for witness addresses at mixed prime powers",
+      "bytes": 15206,
+      "sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-integer-elliptic-sections-at-split-and-inert-prime-pairs.md",
+      "title": "Two integer elliptic sections at split and inert prime pairs",
+      "bytes": 13796,
+      "sha256": "ba2553f303b8714dd20cd724ca284bcdfeef3a3260723ba1d470e9372f7e210e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md#an-explicit-point-from-the-address",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md#odd-multiples-including-nongenerators",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "source_link": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_bytes": 15206,
+      "target_sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc"
+    },
+    {
+      "source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "source_link": "three-integer-sections-for-mixed-prime-witness-addresses.md#choosing-the-split-twist",
+      "target_source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_bytes": 15206,
+      "target_sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc"
+    },
+    {
+      "source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "source_link": "three-integer-sections-for-mixed-prime-witness-addresses.md#formal-digits-and-the-cross-prime-test",
+      "target_source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_bytes": 15206,
+      "target_sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc"
+    },
+    {
+      "source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "source_link": "three-integer-sections-for-mixed-prime-witness-addresses.md#the-binary-rank",
+      "target_source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_bytes": 15206,
+      "target_sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc"
+    },
+    {
+      "source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "source_link": "two-rational-sections-and-a-fixed-three-class-address.md#sampling-with-a-bounded-number-of-prime-bases",
+      "target_source_path": "two-rational-sections-and-a-fixed-three-class-address.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-rational-sections-and-a-fixed-three-class-address.md",
+      "target_bytes": 10196,
+      "target_sha256": "78652a36d3d82213f5fd084b38e21063a995d5727c4be3bf539310fc888c888f"
+    },
+    {
+      "source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md#counting-the-reductions-of-the-two-sections",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md#two-prime-powers",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "source_link": "two-rational-sections-and-a-fixed-three-class-address.md#sampling-with-a-bounded-number-of-prime-bases",
+      "target_source_path": "two-rational-sections-and-a-fixed-three-class-address.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-rational-sections-and-a-fixed-three-class-address.md",
+      "target_bytes": 10196,
+      "target_sha256": "78652a36d3d82213f5fd084b38e21063a995d5727c4be3bf539310fc888c888f"
+    },
+    {
+      "source_path": "two-integer-elliptic-sections-at-split-and-inert-prime-pairs.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "two-integer-elliptic-sections-at-split-and-inert-prime-pairs.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "two-integer-elliptic-sections-at-split-and-inert-prime-pairs.md",
+      "source_link": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "target_source_path": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "archived_target_path": "research/2026-12-09-202710-930404Z-hourly-3d2a3eba7e88/when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "target_bytes": 6911,
+      "target_sha256": "285e23435793b624a63555731496c6d2653347be8eebcc5e6e78fc01e633b5a2"
+    }
+  ]
+}
