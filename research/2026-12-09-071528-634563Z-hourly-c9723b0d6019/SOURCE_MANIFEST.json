@@ -1,0 +1,219 @@
+{
+  "title": "Research archive, 09 December 2026 at 07:15 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T07:15:28.634563+00:00",
+  "base_commit": "66179bc78a9792d21144bc576ed11d811b952f2f",
+  "previous_snapshot": "../2026-12-09-063259-532667Z-hourly-1e4891b54049/README.md",
+  "previous_cutoff_utc": "2026-12-09T06:32:59.532667+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1264,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 8,
+  "new_source_bytes": 77153,
+  "files": [
+    {
+      "relative_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "title": "Factoring two-prime inputs from noisy midpoint divisibility",
+      "bytes": 8083,
+      "sha256": "8a0a639c7fbf2c65a0b6624978543841304b67db66969f40069407c3e6025bd2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "title": "Factoring integers with bounded total prime multiplicity from noisy midpoint decisions",
+      "bytes": 10576,
+      "sha256": "4b31a98c374a9aaf72ce4e8edfcd7f32372ae2297abac1976ea88cfdfeb18475",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "central-binomial-divisibility-and-integer-factorization.md",
+      "title": "Central binomial divisibility and integer factorization",
+      "bytes": 9825,
+      "sha256": "af3482fc162dd9462626a84b2fa082cacade1f1e51d4612e9f06e7710aa84882",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "dominant-prime-carries-in-the-lower-half.md",
+      "title": "Central binomial divisibility for an integer with a dominant prime",
+      "bytes": 8599,
+      "sha256": "cf46b3716a33d7ed72320130ffc7938656913daea73eaec647020e51b93f4355",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "fixed-modulus-midpoint-divisibility.md",
+      "title": "Factorization from a midpoint binomial decision at fixed modulus",
+      "bytes": 8910,
+      "sha256": "32789f6daa36fc2cdcf9e977b696c1b71b08979e52abb4064a2b60270f9a43c2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "shared-quaternion-four-frame-shells.md",
+      "title": "Four short quaternionic columns sharing one completing block",
+      "bytes": 15233,
+      "sha256": "dcadccdf1e3cb83aacdfdd9375730526385081ed3f3f58dab145761626a7cdec",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "simultaneous-carry-windows-by-separated-periods.md",
+      "title": "Effective simultaneous carry windows for bounded total multiplicity",
+      "bytes": 9376,
+      "sha256": "436de6780994077552636ecffd4e1aa1b9e7147faf94ff75c709de2940e40e9c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "witness-relative-internal-quaternion-shells.md",
+      "title": "Witness-relative internal completions of the quaternionic affine shell",
+      "bytes": 6551,
+      "sha256": "07ee6202849f2e3645815285fabd8e4fa701572ef46cc9d46b334bcef78df6f3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "source_link": "fixed-modulus-midpoint-divisibility.md",
+      "target_source_path": "fixed-modulus-midpoint-divisibility.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/fixed-modulus-midpoint-divisibility.md",
+      "target_bytes": 8910,
+      "target_sha256": "32789f6daa36fc2cdcf9e977b696c1b71b08979e52abb4064a2b60270f9a43c2"
+    },
+    {
+      "source_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "source_link": "semiprime-recovery-2026-12-01/weighted-square-windows-and-hidden-factor-harmonics.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/weighted-square-windows-and-hidden-factor-harmonics.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/weighted-square-windows-and-hidden-factor-harmonics.md",
+      "target_bytes": 10315,
+      "target_sha256": "1b507acca9edb41b0f5082b3b033184494144bd550689db7b16a1d630ac0ffbf"
+    },
+    {
+      "source_path": "bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "source_link": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_source_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_bytes": 8083,
+      "target_sha256": "8a0a639c7fbf2c65a0b6624978543841304b67db66969f40069407c3e6025bd2"
+    },
+    {
+      "source_path": "bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "source_link": "fixed-modulus-midpoint-divisibility.md",
+      "target_source_path": "fixed-modulus-midpoint-divisibility.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/fixed-modulus-midpoint-divisibility.md",
+      "target_bytes": 8910,
+      "target_sha256": "32789f6daa36fc2cdcf9e977b696c1b71b08979e52abb4064a2b60270f9a43c2"
+    },
+    {
+      "source_path": "central-binomial-divisibility-and-integer-factorization.md",
+      "source_link": "fixed-modulus-midpoint-divisibility.md",
+      "target_source_path": "fixed-modulus-midpoint-divisibility.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/fixed-modulus-midpoint-divisibility.md",
+      "target_bytes": 8910,
+      "target_sha256": "32789f6daa36fc2cdcf9e977b696c1b71b08979e52abb4064a2b60270f9a43c2"
+    },
+    {
+      "source_path": "dominant-prime-carries-in-the-lower-half.md",
+      "source_link": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_source_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_bytes": 8083,
+      "target_sha256": "8a0a639c7fbf2c65a0b6624978543841304b67db66969f40069407c3e6025bd2"
+    },
+    {
+      "source_path": "dominant-prime-carries-in-the-lower-half.md",
+      "source_link": "fixed-modulus-midpoint-divisibility.md",
+      "target_source_path": "fixed-modulus-midpoint-divisibility.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/fixed-modulus-midpoint-divisibility.md",
+      "target_bytes": 8910,
+      "target_sha256": "32789f6daa36fc2cdcf9e977b696c1b71b08979e52abb4064a2b60270f9a43c2"
+    },
+    {
+      "source_path": "shared-quaternion-four-frame-shells.md",
+      "source_link": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_bytes": 16782,
+      "target_sha256": "5a612d9eef76bf75650c81d40e3f69fd2dbf8fdca31158d9314e1c70775afcfa"
+    },
+    {
+      "source_path": "shared-quaternion-four-frame-shells.md",
+      "source_link": "semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "target_bytes": 8312,
+      "target_sha256": "6287d9ac206d1918084a9efbde15fec0e048ccec1ec0ca5780fe728a14ca48a0"
+    },
+    {
+      "source_path": "shared-quaternion-four-frame-shells.md",
+      "source_link": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_bytes": 11158,
+      "target_sha256": "9726a03973ed647340925a2f457cb2026370237c6392becfac12e5b8198df6ee"
+    },
+    {
+      "source_path": "shared-quaternion-four-frame-shells.md",
+      "source_link": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_source_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_bytes": 9855,
+      "target_sha256": "2d8c9e1960ac762419ee0a0a7af7f3476131f71c186b7b31dee37c8a87647e87"
+    },
+    {
+      "source_path": "shared-quaternion-four-frame-shells.md",
+      "source_link": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_bytes": 9369,
+      "target_sha256": "b7f592476f095e3cc2f1e91a34a7deab03459d47414f7dfd05951c1459644ea2"
+    },
+    {
+      "source_path": "simultaneous-carry-windows-by-separated-periods.md",
+      "source_link": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_source_path": "approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/approximate-binomial-divisibility-and-hidden-prime-frequencies.md",
+      "target_bytes": 8083,
+      "target_sha256": "8a0a639c7fbf2c65a0b6624978543841304b67db66969f40069407c3e6025bd2"
+    },
+    {
+      "source_path": "simultaneous-carry-windows-by-separated-periods.md",
+      "source_link": "bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "target_source_path": "bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/bounded-multiplicity-inputs-and-approximate-binomial-decisions.md",
+      "target_bytes": 10576,
+      "target_sha256": "4b31a98c374a9aaf72ce4e8edfcd7f32372ae2297abac1976ea88cfdfeb18475"
+    },
+    {
+      "source_path": "witness-relative-internal-quaternion-shells.md",
+      "source_link": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_bytes": 16782,
+      "target_sha256": "5a612d9eef76bf75650c81d40e3f69fd2dbf8fdca31158d9314e1c70775afcfa"
+    },
+    {
+      "source_path": "witness-relative-internal-quaternion-shells.md",
+      "source_link": "shared-quaternion-four-frame-shells.md",
+      "target_source_path": "shared-quaternion-four-frame-shells.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/shared-quaternion-four-frame-shells.md",
+      "target_bytes": 15233,
+      "target_sha256": "dcadccdf1e3cb83aacdfdd9375730526385081ed3f3f58dab145761626a7cdec"
+    }
+  ]
+}
