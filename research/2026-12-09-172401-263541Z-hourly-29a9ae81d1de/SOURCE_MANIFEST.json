@@ -1,0 +1,218 @@
+{
+  "title": "Research archive, 09 December 2026 at 17:24 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T17:24:01.263541+00:00",
+  "base_commit": "82e8a55ec8f6aeb65f9eed07a5d70845c3540d58",
+  "previous_snapshot": "../2026-12-09-172018-234313Z-hourly-7c9ebc02bfa5/README.md",
+  "previous_cutoff_utc": "2026-12-09T17:20:18.234313+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1510,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 7,
+  "new_source_bytes": 64237,
+  "files": [
+    {
+      "relative_path": "coupled-modular-projections-on-affine-subgroups.md",
+      "title": "Coupled modular projections on affine subgroups",
+      "bytes": 11679,
+      "sha256": "efb2edc69d48d3564fbf15b95f03fbb0128b020b8727a0521ab2183440a26ced",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "title": "Coupled projections of modular lines with a common coordinate",
+      "bytes": 8343,
+      "sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "globally-weighted-affine-offsets-of-coupled-modular-lines.md",
+      "title": "Sampling globally weighted affine offsets of coupled modular lines",
+      "bytes": 8343,
+      "sha256": "a99bf2effe153692b7aa3b91ba7b52c7296791148fa340eff57cb8d5a2902a72",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "passive-factor-recovery-from-supercritical-projected-words.md",
+      "title": "Passive factor recovery from supercritical projected words",
+      "bytes": 7959,
+      "sha256": "765ddb7c5f76af40b7eb611fcc48f3a975e7d39fbf0ff36b7ebffc87e711ff92",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "projected-words-with-active-primes-in-a-short-interval.md",
+      "title": "Projected words with active primes in a short interval",
+      "bytes": 6127,
+      "sha256": "1863c6269492569d8c90bbaa860162aa7df2985faa1449b71c77ce8e58f71cae",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "shared-coordinate-projections-at-a-prescribed-difference-interval.md",
+      "title": "Shared-coordinate projections at a prescribed difference interval",
+      "bytes": 13001,
+      "sha256": "521d719f74c74a95718767a01e04c769def04eac9c9dfb0fc1bec2af68baf17e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "title": "Short offset lists for powered projections on strided cells",
+      "bytes": 8785,
+      "sha256": "7ebf26815c8c0fbd598415725fa437fb29f55beed7e07f8a0a3456f19d222fbc",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "coupled-modular-projections-on-affine-subgroups.md",
+      "source_link": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_bytes": 8343,
+      "target_sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f"
+    },
+    {
+      "source_path": "coupled-modular-projections-on-affine-subgroups.md",
+      "source_link": "coupled-projections-of-modular-lines-with-a-common-coordinate.md#prescribed-affine-relations-and-linear-observations",
+      "target_source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_bytes": 8343,
+      "target_sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f"
+    },
+    {
+      "source_path": "coupled-modular-projections-on-affine-subgroups.md",
+      "source_link": "full-projected-words-at-square-root-replication.md",
+      "target_source_path": "full-projected-words-at-square-root-replication.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/full-projected-words-at-square-root-replication.md",
+      "target_bytes": 8187,
+      "target_sha256": "526cd16eb9eda2fd164c0625770742be2aafc9e7f56668691e0a892241ed4f9c"
+    },
+    {
+      "source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "source_link": "full-projected-words-at-square-root-replication.md",
+      "target_source_path": "full-projected-words-at-square-root-replication.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/full-projected-words-at-square-root-replication.md",
+      "target_bytes": 8187,
+      "target_sha256": "526cd16eb9eda2fd164c0625770742be2aafc9e7f56668691e0a892241ed4f9c"
+    },
+    {
+      "source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "source_link": "saturated-modular-lines-and-recorded-prime-thresholds.md#removing-the-higher-prime-power-digits",
+      "target_source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_bytes": 12045,
+      "target_sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740"
+    },
+    {
+      "source_path": "globally-weighted-affine-offsets-of-coupled-modular-lines.md",
+      "source_link": "coupled-projections-of-modular-lines-with-a-common-coordinate.md#local-fibers-and-exact-sampling",
+      "target_source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_bytes": 8343,
+      "target_sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f"
+    },
+    {
+      "source_path": "globally-weighted-affine-offsets-of-coupled-modular-lines.md",
+      "source_link": "coupled-projections-of-modular-lines-with-a-common-coordinate.md#prescribed-affine-relations-and-linear-observations",
+      "target_source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_bytes": 8343,
+      "target_sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f"
+    },
+    {
+      "source_path": "passive-factor-recovery-from-supercritical-projected-words.md",
+      "source_link": "passive-carry-counts-and-simultaneous-noisy-multiples.md#recovering-the-common-prime-by-lattice-reduction",
+      "target_source_path": "passive-carry-counts-and-simultaneous-noisy-multiples.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/passive-carry-counts-and-simultaneous-noisy-multiples.md",
+      "target_bytes": 8526,
+      "target_sha256": "6d3823c2f5e95d409f5e7686d0fec0170b52fe4fc08efc15d55a0466051ae3fd"
+    },
+    {
+      "source_path": "passive-factor-recovery-from-supercritical-projected-words.md",
+      "source_link": "saturated-modular-lines-and-recorded-prime-thresholds.md#removing-the-higher-prime-power-digits",
+      "target_source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_bytes": 12045,
+      "target_sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740"
+    },
+    {
+      "source_path": "projected-words-with-active-primes-in-a-short-interval.md",
+      "source_link": "divisor-windows-for-polynomial-residue-rows.md#a-uniform-mixed-radius",
+      "target_source_path": "divisor-windows-for-polynomial-residue-rows.md",
+      "archived_target_path": "research/2026-12-09/divisor-windows-for-polynomial-residue-rows.md",
+      "target_bytes": 10014,
+      "target_sha256": "b70099d30a07e8d07bb0bcf4950672ecb0eabd9fcda3d49dcb423b40810a74e8"
+    },
+    {
+      "source_path": "projected-words-with-active-primes-in-a-short-interval.md",
+      "source_link": "full-projected-words-at-square-root-replication.md",
+      "target_source_path": "full-projected-words-at-square-root-replication.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/full-projected-words-at-square-root-replication.md",
+      "target_bytes": 8187,
+      "target_sha256": "526cd16eb9eda2fd164c0625770742be2aafc9e7f56668691e0a892241ed4f9c"
+    },
+    {
+      "source_path": "shared-coordinate-projections-at-a-prescribed-difference-interval.md",
+      "source_link": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_source_path": "coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/coupled-projections-of-modular-lines-with-a-common-coordinate.md",
+      "target_bytes": 8343,
+      "target_sha256": "ce73440ccafde92e6f055d78e5c09834b7f19018ff207b69053ce07e21dc856f"
+    },
+    {
+      "source_path": "shared-coordinate-projections-at-a-prescribed-difference-interval.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "shared-coordinate-projections-at-a-prescribed-difference-interval.md",
+      "source_link": "short-offset-lists-for-powered-projections-on-strided-cells.md#a-complete-divisor-test-on-the-offsets",
+      "target_source_path": "short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "archived_target_path": "research/2026-12-09-172401-263541Z-hourly-29a9ae81d1de/short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "target_bytes": 8785,
+      "target_sha256": "7ebf26815c8c0fbd598415725fa437fb29f55beed7e07f8a0a3456f19d222fbc"
+    },
+    {
+      "source_path": "short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "source_link": "divisor-windows-for-polynomial-residue-rows.md#a-uniform-mixed-radius",
+      "target_source_path": "divisor-windows-for-polynomial-residue-rows.md",
+      "archived_target_path": "research/2026-12-09/divisor-windows-for-polynomial-residue-rows.md",
+      "target_bytes": 10014,
+      "target_sha256": "b70099d30a07e8d07bb0bcf4950672ecb0eabd9fcda3d49dcb423b40810a74e8"
+    },
+    {
+      "source_path": "short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "source_link": "saturated-modular-lines-and-recorded-prime-thresholds.md#removing-the-higher-prime-power-digits",
+      "target_source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_bytes": 12045,
+      "target_sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740"
+    },
+    {
+      "source_path": "short-offset-lists-for-powered-projections-on-strided-cells.md",
+      "source_link": "translated-progressions-of-reflected-binomial-product-failures.md#finding-a-prime-contact-anywhere-in-a-tile",
+      "target_source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_bytes": 5971,
+      "target_sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5"
+    }
+  ]
+}
