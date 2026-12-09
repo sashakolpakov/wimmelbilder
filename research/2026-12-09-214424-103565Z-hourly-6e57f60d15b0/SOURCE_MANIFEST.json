@@ -1,0 +1,118 @@
+{
+  "title": "Research archive, 09 December 2026 at 21:44 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T21:44:24.103565+00:00",
+  "base_commit": "df45aa195236d81a25d19751d155ca31637d21cf",
+  "previous_snapshot": "../2026-12-09-214021-183009Z-hourly-36ce19ddd03e/README.md",
+  "previous_cutoff_utc": "2026-12-09T21:40:21.183009+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1596,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 37361,
+  "files": [
+    {
+      "relative_path": "coupled-changes-of-shared-elliptic-root-counts.md",
+      "title": "Coupled changes in elliptic root tests at nearby population sizes",
+      "bytes": 12045,
+      "sha256": "940d8a4560015ac205409274ac8070f2007261969e00593d2417c4a7eceeb4e7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "elliptic-root-flags-and-first-hits-of-uniform-residues.md",
+      "title": "Elliptic root flags and first hits of uniform residues",
+      "bytes": 15947,
+      "sha256": "881d8a5704b6b074b0a8ab027eaa42d7b7a4370bc19924f43ebd5d09aa1944d3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "linear-observations-at-a-fixed-projective-action.md",
+      "title": "Linear observations of a primitive row at a fixed projective action",
+      "bytes": 9369,
+      "sha256": "d00b9b9e8c297483aaf82a4dfdecd6b6174391415a93dc9a89480fac4b9efaa6",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "coupled-changes-of-shared-elliptic-root-counts.md",
+      "source_link": "binary-count-conditions-on-shared-elliptic-roots.md",
+      "target_source_path": "binary-count-conditions-on-shared-elliptic-roots.md",
+      "archived_target_path": "research/2026-12-09-212831-978616Z-hourly-6c34220d4988/binary-count-conditions-on-shared-elliptic-roots.md",
+      "target_bytes": 9932,
+      "target_sha256": "60c0dc0bd513abee42c8cdeef3a05e2fdcee77091fd1d26e73e2ca6552a19c65"
+    },
+    {
+      "source_path": "coupled-changes-of-shared-elliptic-root-counts.md",
+      "source_link": "binary-count-conditions-on-shared-elliptic-roots.md#sampling-a-binary-sized-binomial-count",
+      "target_source_path": "binary-count-conditions-on-shared-elliptic-roots.md",
+      "archived_target_path": "research/2026-12-09-212831-978616Z-hourly-6c34220d4988/binary-count-conditions-on-shared-elliptic-roots.md",
+      "target_bytes": 9932,
+      "target_sha256": "60c0dc0bd513abee42c8cdeef3a05e2fdcee77091fd1d26e73e2ca6552a19c65"
+    },
+    {
+      "source_path": "coupled-changes-of-shared-elliptic-root-counts.md",
+      "source_link": "exact-selection-of-prime-divisors-from-interval-occupancy-coins.md#two-envelopes",
+      "target_source_path": "exact-selection-of-prime-divisors-from-interval-occupancy-coins.md",
+      "archived_target_path": "research/2026-12-09-175705-421983Z-hourly-5a9c05d6e3d2/exact-selection-of-prime-divisors-from-interval-occupancy-coins.md",
+      "target_bytes": 10058,
+      "target_sha256": "af18e65b07fa820637383ce9dfd79e47db812cf56bc359dc80c9ebe318df65fd"
+    },
+    {
+      "source_path": "coupled-changes-of-shared-elliptic-root-counts.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "elliptic-root-flags-and-first-hits-of-uniform-residues.md",
+      "source_link": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md#the-local-count",
+      "target_source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "archived_target_path": "research/2026-12-09-205349-324463Z-hourly-f210ddf0ca99/elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "target_bytes": 13772,
+      "target_sha256": "9302d917313fd26ef4cf5480d12554a9c7d3557e5742969800ba08e431f4a7ff"
+    },
+    {
+      "source_path": "elliptic-root-flags-and-first-hits-of-uniform-residues.md",
+      "source_link": "factoring-from-one-interval-bit-of-a-hidden-elliptic-root.md",
+      "target_source_path": "factoring-from-one-interval-bit-of-a-hidden-elliptic-root.md",
+      "archived_target_path": "research/2026-12-09-212349-425717Z-hourly-c21cbde8f236/factoring-from-one-interval-bit-of-a-hidden-elliptic-root.md",
+      "target_bytes": 8899,
+      "target_sha256": "8cbfc9c12b806ba5c9ce3f02a7959b01e26b725613fcce81c2d82f0d31ba6248"
+    },
+    {
+      "source_path": "elliptic-root-flags-and-first-hits-of-uniform-residues.md",
+      "source_link": "shared-polynomial-root-tests-on-several-elliptic-addresses.md",
+      "target_source_path": "shared-polynomial-root-tests-on-several-elliptic-addresses.md",
+      "archived_target_path": "research/2026-12-09-210504-290017Z-hourly-b57f150dee5c/shared-polynomial-root-tests-on-several-elliptic-addresses.md",
+      "target_bytes": 10871,
+      "target_sha256": "fd629bad8b7985732222e36baf62c031e2a1dbbdcad53e33b0877d6c97a1d565"
+    },
+    {
+      "source_path": "elliptic-root-flags-and-first-hits-of-uniform-residues.md",
+      "source_link": "shared-polynomial-root-tests-on-several-elliptic-addresses.md#a-binary-number-of-draws-and-the-disjunction",
+      "target_source_path": "shared-polynomial-root-tests-on-several-elliptic-addresses.md",
+      "archived_target_path": "research/2026-12-09-210504-290017Z-hourly-b57f150dee5c/shared-polynomial-root-tests-on-several-elliptic-addresses.md",
+      "target_bytes": 10871,
+      "target_sha256": "fd629bad8b7985732222e36baf62c031e2a1dbbdcad53e33b0877d6c97a1d565"
+    },
+    {
+      "source_path": "linear-observations-at-a-fixed-projective-action.md",
+      "source_link": "fractional-self-displacement-tilts-of-projective-lines.md#exact-local-counts",
+      "target_source_path": "fractional-self-displacement-tilts-of-projective-lines.md",
+      "archived_target_path": "research/2026-12-09-211418-134925Z-hourly-e0a9a0d4f8fa/fractional-self-displacement-tilts-of-projective-lines.md",
+      "target_bytes": 10447,
+      "target_sha256": "85d2c673e5bf3c937c9d765022ea01a8d8f518c27f78acfcef5f7941a3f404de"
+    }
+  ]
+}
