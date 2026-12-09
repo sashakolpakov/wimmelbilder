@@ -1,0 +1,102 @@
+{
+  "title": "Research archive, 09 December 2026 at 15:26 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T15:26:45.497657+00:00",
+  "base_commit": "85d9e3d992208e33b015ec6cafd29770ff6afe32",
+  "previous_snapshot": "../2026-12-09-152112-530172Z-hourly-fb343b872927/README.md",
+  "previous_cutoff_utc": "2026-12-09T15:21:12.530172+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1467,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 26052,
+  "files": [
+    {
+      "relative_path": "arbitrary-stride-warm-banks-from-complete-alias-root-lists.md",
+      "title": "Arbitrary-stride warm banks from complete alias root lists",
+      "bytes": 9584,
+      "sha256": "f334420f53b67b03d302e42d7922819ce311bb9aeab7a06ce0835a29b4bc8c11",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "title": "Exact sampling for affine quadratic phase sums with certificates",
+      "bytes": 10144,
+      "sha256": "597f2b0abcd63a372d2617d87c75b150037777adbcb79fc2834d0d7ccd441ccf",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "extracting-a-factor-from-an-affine-quadratic-lift-of-a-replica-lag.md",
+      "title": "Factoring from a sparse affine quadratic lift of a replica lag",
+      "bytes": 6324,
+      "sha256": "5991c01a6f8eea9ce2c3619d66c73065d19a28eb762ce88b55d79a4eef29725c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "arbitrary-stride-warm-banks-from-complete-alias-root-lists.md",
+      "source_link": "direct-public-banks-of-warm-unsquared-replica-lags.md",
+      "target_source_path": "direct-public-banks-of-warm-unsquared-replica-lags.md",
+      "archived_target_path": "research/2026-12-09-152112-530172Z-hourly-fb343b872927/direct-public-banks-of-warm-unsquared-replica-lags.md",
+      "target_bytes": 6874,
+      "target_sha256": "abff10fa0ef2401e76bebf09f40ab6db68129a16abaedace6a6d4522c29d0741"
+    },
+    {
+      "source_path": "arbitrary-stride-warm-banks-from-complete-alias-root-lists.md",
+      "source_link": "semiprime-recovery-2026-12-01/factor-recovery-from-affine-outside-window-projections.md#2-the-small-root-receiver-and-a-uniform-proof",
+      "target_source_path": "semiprime-recovery-2026-12-01/factor-recovery-from-affine-outside-window-projections.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/factor-recovery-from-affine-outside-window-projections.md",
+      "target_bytes": 10389,
+      "target_sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+    },
+    {
+      "source_path": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "source_link": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md#a-lower-bound-for-a-nonzero-normalization",
+      "target_source_path": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "archived_target_path": "research/2026-12-09-152112-530172Z-hourly-fb343b872927/exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "target_bytes": 10763,
+      "target_sha256": "17279f6f2e816df1ddf8402ea052751ecef1c199e7660d30a07daa5c8f8cabf6"
+    },
+    {
+      "source_path": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "source_link": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md#prefix-sums-with-one-incomplete-coordinate",
+      "target_source_path": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "archived_target_path": "research/2026-12-09-152112-530172Z-hourly-fb343b872927/exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "target_bytes": 10763,
+      "target_sha256": "17279f6f2e816df1ddf8402ea052751ecef1c199e7660d30a07daa5c8f8cabf6"
+    },
+    {
+      "source_path": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "source_link": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md#recovering-the-complete-vector",
+      "target_source_path": "exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "archived_target_path": "research/2026-12-09-152112-530172Z-hourly-fb343b872927/exact-sampling-of-nonnegative-sparse-quadratic-phase-sums.md",
+      "target_bytes": 10763,
+      "target_sha256": "17279f6f2e816df1ddf8402ea052751ecef1c199e7660d30a07daa5c8f8cabf6"
+    },
+    {
+      "source_path": "extracting-a-factor-from-an-affine-quadratic-lift-of-a-replica-lag.md",
+      "source_link": "all-low-replicas-and-their-folded-binomial-characteristics.md#exact-aliases-and-the-unit-subtraction",
+      "target_source_path": "all-low-replicas-and-their-folded-binomial-characteristics.md",
+      "archived_target_path": "research/2026-12-09-152112-530172Z-hourly-fb343b872927/all-low-replicas-and-their-folded-binomial-characteristics.md",
+      "target_bytes": 10769,
+      "target_sha256": "11b7a6f8094f5d39305a18894f85cd549ce7fcd1d9dca4c6d9e6f62b08c1a7d4"
+    },
+    {
+      "source_path": "extracting-a-factor-from-an-affine-quadratic-lift-of-a-replica-lag.md",
+      "source_link": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md#a-rational-gram-test-and-direct-rejection",
+      "target_source_path": "exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "archived_target_path": "research/2026-12-09-152645-497657Z-hourly-7657c5fa7550/exact-sampling-for-affine-quadratic-phase-sums-with-certificates.md",
+      "target_bytes": 10144,
+      "target_sha256": "597f2b0abcd63a372d2617d87c75b150037777adbcb79fc2834d0d7ccd441ccf"
+    }
+  ]
+}
