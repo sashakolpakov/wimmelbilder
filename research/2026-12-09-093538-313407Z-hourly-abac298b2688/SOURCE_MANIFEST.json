@@ -1,0 +1,95 @@
+{
+  "title": "Research archive, 09 December 2026 at 09:35 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T09:35:38.313407+00:00",
+  "base_commit": "533080a6851cbb3742faf314c98e7315e091f702",
+  "previous_snapshot": "../2026-12-09-093006-562390Z-hourly-eb2fa61815b5/README.md",
+  "previous_cutoff_utc": "2026-12-09T09:30:06.562390+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1322,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 37212,
+  "files": [
+    {
+      "relative_path": "affine-singular-series-for-quaternion-kernel-shells.md",
+      "title": "Affine singular series for quaternion kernel shells",
+      "bytes": 8649,
+      "sha256": "1c1ea4f8cf494d1f8972cc48361199c8a883d95c7a21b142c9e68da3b29059c0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "title": "Gaussian determinant frequencies and the semiprime projection",
+      "bytes": 12977,
+      "sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "title": "Exact Gaussian sampling with a determinant constraint at a semiprime modulus",
+      "bytes": 9538,
+      "sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "stationary-filtering-of-certified-dyadic-core-shells.md",
+      "title": "Stationary filtering of certified dyadic core shells",
+      "bytes": 6048,
+      "sha256": "9be6cbd13a2a1fc9e2cdd7b466e07c77359fc6f158f624848208ab6e0cbbac02",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "affine-singular-series-for-quaternion-kernel-shells.md",
+      "source_link": "singular-series-of-saturated-quaternion-kernels.md",
+      "target_source_path": "singular-series-of-saturated-quaternion-kernels.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/singular-series-of-saturated-quaternion-kernels.md",
+      "target_bytes": 10604,
+      "target_sha256": "e432febb02b56db7b5c2768ab5185674c7ccbfa93b6225f895a5ee560020175d"
+    },
+    {
+      "source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "source_link": "primitive-directions-and-farey-enumeration-for-a-semiprime-involution.md",
+      "target_source_path": "primitive-directions-and-farey-enumeration-for-a-semiprime-involution.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/primitive-directions-and-farey-enumeration-for-a-semiprime-involution.md",
+      "target_bytes": 8801,
+      "target_sha256": "29cdaa15a3d5a56e925a24bcf7e24b137391fbd62972840a7927d4c15e0404da"
+    },
+    {
+      "source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "source_link": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_bytes": 12977,
+      "target_sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f"
+    },
+    {
+      "source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "stationary-filtering-of-certified-dyadic-core-shells.md",
+      "source_link": "certified-large-dyadic-core-grids.md",
+      "target_source_path": "certified-large-dyadic-core-grids.md",
+      "archived_target_path": "research/2026-12-09-093006-562390Z-hourly-eb2fa61815b5/certified-large-dyadic-core-grids.md",
+      "target_bytes": 11959,
+      "target_sha256": "952d18e2af188bf0c286e595e8e5f677b59360df862c7445651184bc36ed1294"
+    }
+  ]
+}
