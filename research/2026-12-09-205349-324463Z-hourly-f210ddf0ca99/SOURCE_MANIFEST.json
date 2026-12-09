@@ -1,0 +1,68 @@
+{
+  "title": "Research archive, 09 December 2026 at 20:53 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T20:53:49.324463+00:00",
+  "base_commit": "de9c9b7d871577470affcc904990e09b1e7d6237",
+  "previous_snapshot": "../2026-12-09-205054-619584Z-hourly-8c62e630287d/README.md",
+  "previous_cutoff_utc": "2026-12-09T20:50:54.619584+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1581,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 13772,
+  "files": [
+    {
+      "relative_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "title": "Elliptic group orders from one address and a polynomial root test",
+      "bytes": 13772,
+      "sha256": "9302d917313fd26ef4cf5480d12554a9c7d3557e5742969800ba08e431f4a7ff",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "source_link": "integer-index-collisions-on-one-elliptic-witness.md",
+      "target_source_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/integer-index-collisions-on-one-elliptic-witness.md",
+      "target_bytes": 11927,
+      "target_sha256": "3fcaaf813b4fa1b4e395f3f106d9796024abe87558dcc4e7755cb3fa109e3137"
+    },
+    {
+      "source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "source_link": "integer-index-collisions-on-one-elliptic-witness.md#why-a-fresh-seed-separates-two-bases",
+      "target_source_path": "integer-index-collisions-on-one-elliptic-witness.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/integer-index-collisions-on-one-elliptic-witness.md",
+      "target_bytes": 11927,
+      "target_sha256": "3fcaaf813b4fa1b4e395f3f106d9796024abe87558dcc4e7755cb3fa109e3137"
+    },
+    {
+      "source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "source_link": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "target_source_path": "three-elliptic-sections-at-three-inert-prime-bases.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-elliptic-sections-at-three-inert-prime-bases.md",
+      "target_bytes": 6368,
+      "target_sha256": "e75ec9bf7f05ec0b86772a6f82c9c7340812ac3a5c0c964d257e02cd4de94d0f"
+    },
+    {
+      "source_path": "elliptic-orders-from-one-address-and-a-polynomial-root-test.md",
+      "source_link": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_source_path": "three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "archived_target_path": "research/2026-12-09-203004-811678Z-hourly-15f4504e9872/three-integer-sections-for-mixed-prime-witness-addresses.md",
+      "target_bytes": 15206,
+      "target_sha256": "b07478c2eb68335c0e0f4688a01b3e9f07aabc5ab0feee23e8bb870ccdd638bc"
+    }
+  ]
+}
