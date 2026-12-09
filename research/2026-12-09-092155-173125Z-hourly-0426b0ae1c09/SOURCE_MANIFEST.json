@@ -1,0 +1,61 @@
+{
+  "title": "Research archive, 09 December 2026 at 09:21 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T09:21:55.173125+00:00",
+  "base_commit": "16288a2bbe703b5b2e55537a9514604f46487939",
+  "previous_snapshot": "../2026-12-09-091548-394057Z-hourly-08b20ae0f802/README.md",
+  "previous_cutoff_utc": "2026-12-09T09:15:48.394057+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1313,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 24904,
+  "files": [
+    {
+      "relative_path": "full-binary-hurwitz-frames-with-cyclic-discriminant.md",
+      "title": "Full binary Hurwitz frames with cyclic discriminant",
+      "bytes": 12377,
+      "sha256": "8eee8eddefb6b8bfa12dfb232afefa3b27781c80fc84b92d926c08f235ed89e1",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "uniform-quaternion-frames-with-a-fixed-short-tail-height.md",
+      "title": "Uniform quaternion frames with a fixed short-tail height",
+      "bytes": 12527,
+      "sha256": "dee451fd2c2d663335d114648c3dfa12aac5891e9f9e3c3d1669fa702a08c055",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "full-binary-hurwitz-frames-with-cyclic-discriminant.md",
+      "source_link": "uniform-primitive-binary-hurwitz-frames.md",
+      "target_source_path": "uniform-primitive-binary-hurwitz-frames.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/uniform-primitive-binary-hurwitz-frames.md",
+      "target_bytes": 14713,
+      "target_sha256": "90dd1491f39d04c495e2fad53e7c4bb91ffda9dc90a5f66fb9ddd9f28e3b4d35"
+    },
+    {
+      "source_path": "uniform-quaternion-frames-with-a-fixed-short-tail-height.md",
+      "source_link": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_bytes": 11158,
+      "target_sha256": "9726a03973ed647340925a2f457cb2026370237c6392becfac12e5b8198df6ee"
+    },
+    {
+      "source_path": "uniform-quaternion-frames-with-a-fixed-short-tail-height.md",
+      "source_link": "uniform-primitive-binary-hurwitz-frames.md",
+      "target_source_path": "uniform-primitive-binary-hurwitz-frames.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/uniform-primitive-binary-hurwitz-frames.md",
+      "target_bytes": 14713,
+      "target_sha256": "90dd1491f39d04c495e2fad53e7c4bb91ffda9dc90a5f66fb9ddd9f28e3b4d35"
+    }
+  ]
+}
