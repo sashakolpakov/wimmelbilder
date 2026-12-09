@@ -44,6 +44,11 @@ prove a capped factor-or-unit-or-new-support worker with polynomial cost
 in its explicit cap, together with 16 finite Lean theorems. The joint
 useful-before-cap estimate remains open.
 
+The [spinor and shell update](research/2026-12-09-spinor-shells/README.md)
+archives the latest class-mass samplers, modular norm-shell operations and
+constrained coordinate updates. The factor-revealing integer-shell sampler
+remains an additional unacquired operation.
+
 The [9 December follow-up](research/2026-12-09-followup/README.md) adds the
 latest lattice-shell, neighbor and frame manuscripts, with exact source pins.
 It includes the fixed five-dimensional sampling reduction; acquiring that
