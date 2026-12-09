@@ -1,0 +1,103 @@
+{
+  "title": "Research archive, 09 December 2026 at 19:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T19:30:04.566300+00:00",
+  "base_commit": "78b5c046f744f4799497c49a5cf06c8c09584153",
+  "previous_snapshot": "../2026-12-09-192920-436351Z-hourly-c13c4575a03d/README.md",
+  "previous_cutoff_utc": "2026-12-09T19:29:20.436351+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1555,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 43374,
+  "files": [
+    {
+      "relative_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "title": "Exact elliptic orbits of a three-square-class witness",
+      "bytes": 12187,
+      "sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "title": "Exact uniform generators of a subgroup of unknown order",
+      "bytes": 7075,
+      "sha256": "99811a58842059dc9b756e2ca72a89f3b8125238f3c23ef1bfbe8024984753da",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "square-class-marginals-of-three-consecutive-residues.md",
+      "title": "Square-class marginals of three consecutive residues",
+      "bytes": 16450,
+      "sha256": "157099269d0ad6bdad8cffa0c6824d6f6c1d10f841decce59c216860e9e4ea22",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "three-square-classes-on-a-progression-with-a-unit-stride.md",
+      "title": "Three square classes on a progression with a unit stride",
+      "bytes": 7662,
+      "sha256": "129cadaeb39d80babd58ab4cc43e3e913ee8c1bfdb21ca25258cacbc09164cda",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "source_link": "exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "target_source_path": "exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "target_bytes": 7075,
+      "target_sha256": "99811a58842059dc9b756e2ca72a89f3b8125238f3c23ef1bfbe8024984753da"
+    },
+    {
+      "source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "source_link": "three-square-classes-on-a-progression-with-a-unit-stride.md",
+      "target_source_path": "three-square-classes-on-a-progression-with-a-unit-stride.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/three-square-classes-on-a-progression-with-a-unit-stride.md",
+      "target_bytes": 7662,
+      "target_sha256": "129cadaeb39d80babd58ab4cc43e3e913ee8c1bfdb21ca25258cacbc09164cda"
+    },
+    {
+      "source_path": "square-class-marginals-of-three-consecutive-residues.md",
+      "source_link": "adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "target_source_path": "adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "archived_target_path": "research/2026-12-09-191948-826657Z-hourly-32bd69ec17b3/adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "target_bytes": 10701,
+      "target_sha256": "26437236cb2560e07eef5f01502561274823c00f7c3a0695f5eceba2a3353053"
+    },
+    {
+      "source_path": "square-class-marginals-of-three-consecutive-residues.md",
+      "source_link": "coarse-conditional-bins-of-a-raw-quadratic-character-law.md#two-independent-samples-of-sparse-prime-marks",
+      "target_source_path": "coarse-conditional-bins-of-a-raw-quadratic-character-law.md",
+      "archived_target_path": "research/2026-12-09-185600-874077Z-hourly-388740232b6b/coarse-conditional-bins-of-a-raw-quadratic-character-law.md",
+      "target_bytes": 11570,
+      "target_sha256": "ebdfe326e8a9007a3ee34e97e7ff787df3909673df34bc6ec4021572641001bf"
+    },
+    {
+      "source_path": "square-class-marginals-of-three-consecutive-residues.md",
+      "source_link": "two-adjacent-quadratic-values-on-a-three-prime-modulus.md",
+      "target_source_path": "two-adjacent-quadratic-values-on-a-three-prime-modulus.md",
+      "archived_target_path": "research/2026-12-09-185600-874077Z-hourly-388740232b6b/two-adjacent-quadratic-values-on-a-three-prime-modulus.md",
+      "target_bytes": 7083,
+      "target_sha256": "66441413e288c51c1a0856420d000b130b621795cd99ab40ebedff92bb115660"
+    },
+    {
+      "source_path": "three-square-classes-on-a-progression-with-a-unit-stride.md",
+      "source_link": "adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "target_source_path": "adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "archived_target_path": "research/2026-12-09-191948-826657Z-hourly-32bd69ec17b3/adjacent-unit-classes-on-one-fixed-quadratic-value-law.md",
+      "target_bytes": 10701,
+      "target_sha256": "26437236cb2560e07eef5f01502561274823c00f7c3a0695f5eceba2a3353053"
+    }
+  ]
+}
