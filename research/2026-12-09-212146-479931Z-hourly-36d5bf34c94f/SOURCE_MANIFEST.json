@@ -1,0 +1,60 @@
+{
+  "title": "Research archive, 09 December 2026 at 21:21 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T21:21:46.479931+00:00",
+  "base_commit": "ab0a0ab265ffb5a46fa3a71965febe1058243fc9",
+  "previous_snapshot": "../2026-12-09-211418-134925Z-hourly-e0a9a0d4f8fa/README.md",
+  "previous_cutoff_utc": "2026-12-09T21:14:18.134925+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1588,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 10052,
+  "files": [
+    {
+      "relative_path": "uniform-dual-isogeny-lifts-from-a-rooted-elliptic-address.md",
+      "title": "Recovering an elliptic half-point and sampling dual isogeny lifts",
+      "bytes": 10052,
+      "sha256": "16c2900c51522f8c813faaccadcc26a4b448c773bd80a07168e2731f280596b1",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "uniform-dual-isogeny-lifts-from-a-rooted-elliptic-address.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "uniform-dual-isogeny-lifts-from-a-rooted-elliptic-address.md",
+      "source_link": "restoring-unconditioned-elliptic-images-from-normalized-addresses.md#naming-the-marked-primes",
+      "target_source_path": "restoring-unconditioned-elliptic-images-from-normalized-addresses.md",
+      "archived_target_path": "research/2026-12-09-210504-290017Z-hourly-b57f150dee5c/restoring-unconditioned-elliptic-images-from-normalized-addresses.md",
+      "target_bytes": 10696,
+      "target_sha256": "02221eda42e5b90d501c94c4c42f03aad3a198bf130e47cd167f54c5252dd1b5"
+    },
+    {
+      "source_path": "uniform-dual-isogeny-lifts-from-a-rooted-elliptic-address.md",
+      "source_link": "three-simultaneous-square-roots-on-a-mixed-prime-witness.md",
+      "target_source_path": "three-simultaneous-square-roots-on-a-mixed-prime-witness.md",
+      "archived_target_path": "research/2026-12-09-204430-656100Z-hourly-dee18eda2f3c/three-simultaneous-square-roots-on-a-mixed-prime-witness.md",
+      "target_bytes": 9496,
+      "target_sha256": "477e72c9a7c37acbdf095f1571e4a540a76dde51aff5d568439352a5a5316014"
+    },
+    {
+      "source_path": "uniform-dual-isogeny-lifts-from-a-rooted-elliptic-address.md",
+      "source_link": "three-simultaneous-square-roots-on-a-mixed-prime-witness.md#the-eight-local-choices",
+      "target_source_path": "three-simultaneous-square-roots-on-a-mixed-prime-witness.md",
+      "archived_target_path": "research/2026-12-09-204430-656100Z-hourly-dee18eda2f3c/three-simultaneous-square-roots-on-a-mixed-prime-witness.md",
+      "target_bytes": 9496,
+      "target_sha256": "477e72c9a7c37acbdf095f1571e4a540a76dde51aff5d568439352a5a5316014"
+    }
+  ]
+}
