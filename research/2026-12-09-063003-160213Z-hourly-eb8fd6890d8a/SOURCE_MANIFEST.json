@@ -1,0 +1,136 @@
+{
+  "title": "Research archive, 09 December 2026 at 06:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T06:30:03.160213+00:00",
+  "base_commit": "411478c77cf3e18a166392bd3f9b575c018398e7",
+  "previous_snapshot": "../2026-12-09-061605-557126Z-hourly-ee50a19e8de1/README.md",
+  "previous_cutoff_utc": "2026-12-09T06:16:05.557126+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1255,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 36324,
+  "files": [
+    {
+      "relative_path": "balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "title": "A fixed balanced-divisor decision and noisy minimum heights",
+      "bytes": 9197,
+      "sha256": "d97070b9094e17bdb86b23a14bc1c6ab48cfd4bccc06f29396d7dcaa165e5f3c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "complement-collisions-in-common-short-label-resampling.md",
+      "title": "Complement collisions in common-short-label resampling",
+      "bytes": 8558,
+      "sha256": "7a25972e4fece4ed0f6a63f7d3f7e760ea7f628e68818900f2158d7adc713616",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "norm-one-obstruction-to-the-exceptional-two-primary-shell-glue.md",
+      "title": "A norm-one obstruction to the exceptional two-primary shell glue",
+      "bytes": 6408,
+      "sha256": "29f94c4ef01a7de01fa19a46345e4291bcaa1b26661aa684c03a07c0b7ba1cf7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "random-prime-padding-and-residue-tests.md",
+      "title": "Random prime padding and residue tests",
+      "bytes": 5059,
+      "sha256": "4009228cecd7ece73d75d5483fe21ba52bba99b6804cee257c9e1f6416a2c0ee",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "sparse-errors-in-balanced-divisor-decisions.md",
+      "title": "Sparse errors in balanced-divisor decisions",
+      "bytes": 7102,
+      "sha256": "5e9f04a707d4361b00eb0623294f6bc5a66d1c9fbddf74e260aeb35aac18a8f3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "source_link": "exponent-parity-of-the-unitary-closest-divisor-height.md",
+      "target_source_path": "exponent-parity-of-the-unitary-closest-divisor-height.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/exponent-parity-of-the-unitary-closest-divisor-height.md",
+      "target_bytes": 4992,
+      "target_sha256": "92d526bdd066bd31ccf547f767c855510d49aec284ad6adcf27e22ffa020c1f3"
+    },
+    {
+      "source_path": "balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "source_link": "least-denominators-on-the-scaled-rational-sphere.md",
+      "target_source_path": "least-denominators-on-the-scaled-rational-sphere.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/least-denominators-on-the-scaled-rational-sphere.md",
+      "target_bytes": 5963,
+      "target_sha256": "9e2db351c435486828bd19a911f38dd124e793b9bb4fe33e48ee70228656141a"
+    },
+    {
+      "source_path": "complement-collisions-in-common-short-label-resampling.md",
+      "source_link": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "target_source_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "target_bytes": 8999,
+      "target_sha256": "219f9c275e71d48a0c2a3fa1be5708907e5cf6d2ed1ccf1c19dc7ea7a0290d45"
+    },
+    {
+      "source_path": "complement-collisions-in-common-short-label-resampling.md",
+      "source_link": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "target_source_path": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "target_bytes": 7857,
+      "target_sha256": "8dbbf63ce5a51c7abc428ac44b1f6f6c30ce70566fce4f0a9c4b0186a444515d"
+    },
+    {
+      "source_path": "norm-one-obstruction-to-the-exceptional-two-primary-shell-glue.md",
+      "source_link": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "target_source_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "target_bytes": 8999,
+      "target_sha256": "219f9c275e71d48a0c2a3fa1be5708907e5cf6d2ed1ccf1c19dc7ea7a0290d45"
+    },
+    {
+      "source_path": "norm-one-obstruction-to-the-exceptional-two-primary-shell-glue.md",
+      "source_link": "semiprime-recovery-2026-12-01/auxiliary-shell-complements-and-discriminant-gluing.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/auxiliary-shell-complements-and-discriminant-gluing.md",
+      "archived_target_path": "research/2026-12-09-followup/semiprime-recovery-2026-12-01/auxiliary-shell-complements-and-discriminant-gluing.md",
+      "target_bytes": 8711,
+      "target_sha256": "06a229f887ab8344ccf4cf0c032ed91de10105807a0360669ea2e50536628df3"
+    },
+    {
+      "source_path": "norm-one-obstruction-to-the-exceptional-two-primary-shell-glue.md",
+      "source_link": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_bytes": 9369,
+      "target_sha256": "b7f592476f095e3cc2f1e91a34a7deab03459d47414f7dfd05951c1459644ea2"
+    },
+    {
+      "source_path": "random-prime-padding-and-residue-tests.md",
+      "source_link": "sparse-errors-in-balanced-divisor-decisions.md",
+      "target_source_path": "sparse-errors-in-balanced-divisor-decisions.md",
+      "archived_target_path": "research/2026-12-09-063003-160213Z-hourly-eb8fd6890d8a/sparse-errors-in-balanced-divisor-decisions.md",
+      "target_bytes": 7102,
+      "target_sha256": "5e9f04a707d4361b00eb0623294f6bc5a66d1c9fbddf74e260aeb35aac18a8f3"
+    },
+    {
+      "source_path": "sparse-errors-in-balanced-divisor-decisions.md",
+      "source_link": "balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "target_source_path": "balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "archived_target_path": "research/2026-12-09-063003-160213Z-hourly-eb8fd6890d8a/balanced-divisor-decisions-and-noisy-minimum-heights.md",
+      "target_bytes": 9197,
+      "target_sha256": "d97070b9094e17bdb86b23a14bc1c6ab48cfd4bccc06f29396d7dcaa165e5f3c"
+    }
+  ]
+}
