@@ -1,0 +1,168 @@
+{
+  "title": "Research archive, 09 December 2026 at 12:46 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T12:46:04.658656+00:00",
+  "base_commit": "65bafc572e333114a92e2679e7eee5b0b12f7b3c",
+  "previous_snapshot": "../2026-12-09-122810-463251Z-hourly-540645113dfa/README.md",
+  "previous_cutoff_utc": "2026-12-09T12:28:10.463251+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1400,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 44688,
+  "files": [
+    {
+      "relative_path": "frozen-uniform-inputs-for-conditioned-fourier-scores.md",
+      "title": "Searching for a Fourier coefficient with fixed uniform inputs",
+      "bytes": 9027,
+      "sha256": "02c9525a3eef4864e9cd899d168dda62a77aea631c642553bba16abadcc4a7cd",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "hidden-unit-strides-in-conditioned-centered-sum-decisions.md",
+      "title": "Hidden unit strides in conditioned centered-sum decisions",
+      "bytes": 8807,
+      "sha256": "da9548b6c517387a67807ccb7d822c23a09267f527966ecb9f61f4d2e644977c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "lag-conditioned-affine-tests-of-two-centered-digits.md",
+      "title": "Affine tests of two centered digits at a prescribed lag of slope three",
+      "bytes": 8429,
+      "sha256": "fac1901595c239da7e1a16222d8a681ed9d40e87f664df85bc577d2626a4a1f7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "prime-power-padding-for-conditioned-convolution-windows.md",
+      "title": "Prime-power padding for conditioned convolution windows",
+      "bytes": 8681,
+      "sha256": "7fa619591bfa11622a0acf48c831cfb09b5be765ffdefc8e18e9e7066123c024",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "title": "Exact child decisions in wide intervals of the centered sum",
+      "bytes": 9744,
+      "sha256": "146985b70391515c25e7d9951e58453b41a9a0ed336903bbbc7e60e9b49af708",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "frozen-uniform-inputs-for-conditioned-fourier-scores.md",
+      "source_link": "affine-interval-tests-of-independent-centered-digits.md",
+      "target_source_path": "affine-interval-tests-of-independent-centered-digits.md",
+      "archived_target_path": "research/2026-12-09-120635-731560Z-hourly-97c48c3b4b8b/affine-interval-tests-of-independent-centered-digits.md",
+      "target_bytes": 6228,
+      "target_sha256": "4f94972ad5e2c53343f1eb42e2156a0ef42e47c709c598249015bff1d1e68cfe"
+    },
+    {
+      "source_path": "frozen-uniform-inputs-for-conditioned-fourier-scores.md",
+      "source_link": "bounded-convolution-density-and-factor-recovery.md",
+      "target_source_path": "bounded-convolution-density-and-factor-recovery.md",
+      "archived_target_path": "research/2026-12-09-121639-714569Z-hourly-4e8818b28819/bounded-convolution-density-and-factor-recovery.md",
+      "target_bytes": 8377,
+      "target_sha256": "7c4afc067b2ca6b1fcdb3329dcdf2a3afd0ba14208d13695f767dcbd1ef61c79"
+    },
+    {
+      "source_path": "frozen-uniform-inputs-for-conditioned-fourier-scores.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "hidden-unit-strides-in-conditioned-centered-sum-decisions.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "hidden-unit-strides-in-conditioned-centered-sum-decisions.md",
+      "source_link": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "target_source_path": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "archived_target_path": "research/2026-12-09-124604-658656Z-hourly-bc2d8e94a378/wide-parent-conditional-bits-of-the-centered-sum.md",
+      "target_bytes": 9744,
+      "target_sha256": "146985b70391515c25e7d9951e58453b41a9a0ed336903bbbc7e60e9b49af708"
+    },
+    {
+      "source_path": "lag-conditioned-affine-tests-of-two-centered-digits.md",
+      "source_link": "affine-interval-tests-of-independent-centered-digits.md",
+      "target_source_path": "affine-interval-tests-of-independent-centered-digits.md",
+      "archived_target_path": "research/2026-12-09-120635-731560Z-hourly-97c48c3b4b8b/affine-interval-tests-of-independent-centered-digits.md",
+      "target_bytes": 6228,
+      "target_sha256": "4f94972ad5e2c53343f1eb42e2156a0ef42e47c709c598249015bff1d1e68cfe"
+    },
+    {
+      "source_path": "lag-conditioned-affine-tests-of-two-centered-digits.md",
+      "source_link": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_source_path": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "archived_target_path": "research/2026-12-09-115855-220191Z-hourly-7c4ec8015896/exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_bytes": 9018,
+      "target_sha256": "8bd91dc5a8cc89b4cb360f0a214735c5bfeee02680b3b90d3df53d2e3defa316"
+    },
+    {
+      "source_path": "prime-power-padding-for-conditioned-convolution-windows.md",
+      "source_link": "bounded-convolution-density-and-factor-recovery.md",
+      "target_source_path": "bounded-convolution-density-and-factor-recovery.md",
+      "archived_target_path": "research/2026-12-09-121639-714569Z-hourly-4e8818b28819/bounded-convolution-density-and-factor-recovery.md",
+      "target_bytes": 8377,
+      "target_sha256": "7c4afc067b2ca6b1fcdb3329dcdf2a3afd0ba14208d13695f767dcbd1ef61c79"
+    },
+    {
+      "source_path": "prime-power-padding-for-conditioned-convolution-windows.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "prime-power-padding-for-conditioned-convolution-windows.md",
+      "source_link": "rare-factor-corrections-for-conditioned-convolution-words.md",
+      "target_source_path": "rare-factor-corrections-for-conditioned-convolution-words.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/rare-factor-corrections-for-conditioned-convolution-words.md",
+      "target_bytes": 10525,
+      "target_sha256": "9f8306965479cb8d634d0fb1d04ec7cd5e23f842846fdbf4de78c278a5016df3"
+    },
+    {
+      "source_path": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "source_link": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_source_path": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "archived_target_path": "research/2026-12-09-115855-220191Z-hourly-7c4ec8015896/exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_bytes": 9018,
+      "target_sha256": "8bd91dc5a8cc89b4cb360f0a214735c5bfeee02680b3b90d3df53d2e3defa316"
+    },
+    {
+      "source_path": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "wide-parent-conditional-bits-of-the-centered-sum.md",
+      "source_link": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "target_source_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "archived_target_path": "research/2026-12-09-103006-448166Z-hourly-11ae732d1259/short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "target_bytes": 9181,
+      "target_sha256": "18d44864ee385bc569099e857c33fd1d6ae2bc9036dfa6dda1f20f542938d760"
+    }
+  ]
+}
