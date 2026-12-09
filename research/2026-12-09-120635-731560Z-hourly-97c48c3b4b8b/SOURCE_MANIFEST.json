@@ -1,0 +1,110 @@
+{
+  "title": "Research archive, 09 December 2026 at 12:06 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T12:06:35.731560+00:00",
+  "base_commit": "42b68114057d1c2df78773049301cef2d9e8e0a6",
+  "previous_snapshot": "../2026-12-09-115855-220191Z-hourly-7c4ec8015896/README.md",
+  "previous_cutoff_utc": "2026-12-09T11:58:55.220191+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1390,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 24971,
+  "files": [
+    {
+      "relative_path": "affine-interval-tests-of-independent-centered-digits.md",
+      "title": "Affine interval tests of independent centered digits",
+      "bytes": 6228,
+      "sha256": "4f94972ad5e2c53343f1eb42e2156a0ef42e47c709c598249015bff1d1e68cfe",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "arithmetic-progressions-and-canonical-exponents-of-the-centered-norm.md",
+      "title": "Arithmetic progressions and canonical exponents of the centered norm",
+      "bytes": 8341,
+      "sha256": "4838aead593bbdb13a78e6258fc1fdd235058ea75df190cfd6c106976bbd3ab8",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "normalized-hopf-line-conditioning-of-quaternion-frames.md",
+      "title": "Exact normalized Hopf-line conditioning of quaternion frames",
+      "bytes": 10402,
+      "sha256": "75f1fa272ee7c7420207797b8f293911e49e5cb90bfd47fa38539a4906022b10",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "affine-interval-tests-of-independent-centered-digits.md",
+      "source_link": "affine-orbit-traces-of-products-of-rational-phases.md",
+      "target_source_path": "affine-orbit-traces-of-products-of-rational-phases.md",
+      "archived_target_path": "research/2026-12-09/affine-orbit-traces-of-products-of-rational-phases.md",
+      "target_bytes": 15533,
+      "target_sha256": "3ce540ccd127543a47a1a08c2af3b05421bf675d37968678bb94bc31bcde7995"
+    },
+    {
+      "source_path": "affine-interval-tests-of-independent-centered-digits.md",
+      "source_link": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_source_path": "exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "archived_target_path": "research/2026-12-09-115855-220191Z-hourly-7c4ec8015896/exact-centered-norm-tests-with-up-to-four-distinct-primes.md",
+      "target_bytes": 9018,
+      "target_sha256": "8bd91dc5a8cc89b4cb360f0a214735c5bfeee02680b3b90d3df53d2e3defa316"
+    },
+    {
+      "source_path": "arithmetic-progressions-and-canonical-exponents-of-the-centered-norm.md",
+      "source_link": "coarse-high-digit-bins-of-the-centered-conic-norm.md",
+      "target_source_path": "coarse-high-digit-bins-of-the-centered-conic-norm.md",
+      "archived_target_path": "research/2026-12-09-111528-615699Z-hourly-618e2400d9ca/coarse-high-digit-bins-of-the-centered-conic-norm.md",
+      "target_bytes": 9548,
+      "target_sha256": "d98292ac40f286ee6ce8fee6925a5acd9755247f8bec94128c93a298017bb104"
+    },
+    {
+      "source_path": "arithmetic-progressions-and-canonical-exponents-of-the-centered-norm.md",
+      "source_link": "crt-compatible-gcd-readouts-of-centered-norm-tests.md",
+      "target_source_path": "crt-compatible-gcd-readouts-of-centered-norm-tests.md",
+      "archived_target_path": "research/2026-12-09-115855-220191Z-hourly-7c4ec8015896/crt-compatible-gcd-readouts-of-centered-norm-tests.md",
+      "target_bytes": 6791,
+      "target_sha256": "0890de35521fa4a56a40f7cd4ba512e375b09090c281efe640334e9725002e2f"
+    },
+    {
+      "source_path": "normalized-hopf-line-conditioning-of-quaternion-frames.md",
+      "source_link": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_bytes": 14743,
+      "target_sha256": "7050d7dc4e1b082ff5d06b73b9ed16b75a7df366c94b1c63e063a736e384900c"
+    },
+    {
+      "source_path": "normalized-hopf-line-conditioning-of-quaternion-frames.md",
+      "source_link": "primitive-coordinate-selectors-by-content-inversion.md",
+      "target_source_path": "primitive-coordinate-selectors-by-content-inversion.md",
+      "archived_target_path": "research/2026-12-09-111528-615699Z-hourly-618e2400d9ca/primitive-coordinate-selectors-by-content-inversion.md",
+      "target_bytes": 12052,
+      "target_sha256": "40850c8af23a395daddb962e18df38ea356ad162e5b152db27f2ad234edf5960"
+    },
+    {
+      "source_path": "normalized-hopf-line-conditioning-of-quaternion-frames.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "normalized-hopf-line-conditioning-of-quaternion-frames.md",
+      "source_link": "uniform-physical-two-row-quaternion-frames.md",
+      "target_source_path": "uniform-physical-two-row-quaternion-frames.md",
+      "archived_target_path": "research/2026-12-09-104529-547871Z-hourly-da3d0da6977a/uniform-physical-two-row-quaternion-frames.md",
+      "target_bytes": 17537,
+      "target_sha256": "3977ce193c9419be6e429814dced4632e839d94f71b2c575f2d1c96615cc87d3"
+    }
+  ]
+}
