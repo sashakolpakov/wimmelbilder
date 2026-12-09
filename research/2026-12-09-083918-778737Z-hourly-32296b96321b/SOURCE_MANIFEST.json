@@ -1,0 +1,69 @@
+{
+  "title": "Research archive, 09 December 2026 at 08:39 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T08:39:18.778737+00:00",
+  "base_commit": "1f44b555cc76a5c396e1cce9f2503e3a7a69d9b2",
+  "previous_snapshot": "../2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/README.md",
+  "previous_cutoff_utc": "2026-12-09T08:30:07.002938+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1294,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 25495,
+  "files": [
+    {
+      "relative_path": "quaternion-preserving-integralization.md",
+      "title": "Quaternion-preserving integralization",
+      "bytes": 15476,
+      "sha256": "fc1d3d946fd2a3804e008288c5bd327be3353bb5a6f2157a0234840ebdb5747a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "title": "Three-block quaternionic integralization with an unfactored denominator",
+      "bytes": 10019,
+      "sha256": "2afe7d8acd11cea9be64afc832011a90e3c7f773885fd21b4ea2800639ac110c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "quaternion-preserving-integralization.md",
+      "source_link": "integralization-with-factored-small-prime-denominators.md",
+      "target_source_path": "integralization-with-factored-small-prime-denominators.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/integralization-with-factored-small-prime-denominators.md",
+      "target_bytes": 11456,
+      "target_sha256": "14fca76af84a512bc5384a2eb7fc18a004fa8d6d8e3fa1a79dadee06c75eddcc"
+    },
+    {
+      "source_path": "quaternion-preserving-integralization.md",
+      "source_link": "reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "target_source_path": "reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "archived_target_path": "research/2026-12-09-080251-168193Z-hourly-bdf26ced067b/reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "target_bytes": 8775,
+      "target_sha256": "5108c5ea6f37600b5226e3b20d2f0e4fa2a9fa90995e3d2776020930254f40a6"
+    },
+    {
+      "source_path": "quaternion-preserving-integralization.md",
+      "source_link": "small-rank-integralization-and-known-quaternion-line-deletion.md",
+      "target_source_path": "small-rank-integralization-and-known-quaternion-line-deletion.md",
+      "archived_target_path": "research/2026-12-09-082122-806284Z-hourly-e4d03931d661/small-rank-integralization-and-known-quaternion-line-deletion.md",
+      "target_bytes": 10212,
+      "target_sha256": "c3e3799bc323bd45e8942b029912ca8d4df6148acda5336e2390595db437db2b"
+    },
+    {
+      "source_path": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "source_link": "quaternion-preserving-integralization.md",
+      "target_source_path": "quaternion-preserving-integralization.md",
+      "archived_target_path": "research/2026-12-09-083918-778737Z-hourly-32296b96321b/quaternion-preserving-integralization.md",
+      "target_bytes": 15476,
+      "target_sha256": "fc1d3d946fd2a3804e008288c5bd327be3353bb5a6f2157a0234840ebdb5747a"
+    }
+  ]
+}
