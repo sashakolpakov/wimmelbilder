@@ -1,0 +1,112 @@
+{
+  "title": "Research archive, 09 December 2026 at 06:01 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T06:01:37.167927+00:00",
+  "base_commit": "7f442c86306ac2df0dcb82dbc44f76e84b07391f",
+  "previous_snapshot": "../2026-12-09-054619-138842Z-hourly-bd2a7c342c3d/README.md",
+  "previous_cutoff_utc": "2026-12-09T05:46:19.138842+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1245,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 43027,
+  "files": [
+    {
+      "relative_path": "binary-prime-power-shells-and-neighbor-prefixes.md",
+      "title": "Binary representations of powers of three and quaternary neighbor prefixes",
+      "bytes": 8408,
+      "sha256": "1b6cc2a94bfb2d90a516e7d580a47aade3123a9508a003708335229ac90554a5",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "compact-height-signs-in-quadratic-orders.md",
+      "title": "Compact height tests for signs in quadratic orders",
+      "bytes": 7524,
+      "sha256": "25ee2a6e8b4e3a29cd2b5acf12b7f1b746ea8ef6d4014664493905e05526c146",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "saturated-frame-completion-with-a-fixed-orientation.md",
+      "title": "A priced oriented completion of a saturated three-frame in eight coordinates",
+      "bytes": 7871,
+      "sha256": "0f4c6fd16fc0fb12afb5da67ef27780148a48bdccf2a498011f5d8a853bd0f9b",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "title": "Sparse orthogonality constraints with four free completing coordinates",
+      "bytes": 9855,
+      "sha256": "2d8c9e1960ac762419ee0a0a7af7f3476131f71c186b7b31dee37c8a87647e87",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "title": "A direct uniform sampler for two orthogonal shells with a primitive short core",
+      "bytes": 9369,
+      "sha256": "b7f592476f095e3cc2f1e91a34a7deab03459d47414f7dfd05951c1459644ea2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "binary-prime-power-shells-and-neighbor-prefixes.md",
+      "source_link": "single-prime-power-addresses-for-a-quaternary-shell.md",
+      "target_source_path": "single-prime-power-addresses-for-a-quaternary-shell.md",
+      "archived_target_path": "research/2026-12-09-054619-138842Z-hourly-bd2a7c342c3d/single-prime-power-addresses-for-a-quaternary-shell.md",
+      "target_bytes": 10785,
+      "target_sha256": "15c5def4521cb89bd326278a45705707b7887680bf5ca4f9a5a4fa7c9cc5e965"
+    },
+    {
+      "source_path": "compact-height-signs-in-quadratic-orders.md",
+      "source_link": "single-prime-power-addresses-for-a-quaternary-shell.md",
+      "target_source_path": "single-prime-power-addresses-for-a-quaternary-shell.md",
+      "archived_target_path": "research/2026-12-09-054619-138842Z-hourly-bd2a7c342c3d/single-prime-power-addresses-for-a-quaternary-shell.md",
+      "target_bytes": 10785,
+      "target_sha256": "15c5def4521cb89bd326278a45705707b7887680bf5ca4f9a5a4fa7c9cc5e965"
+    },
+    {
+      "source_path": "saturated-frame-completion-with-a-fixed-orientation.md",
+      "source_link": "uniform-primitive-three-frames-in-seven-coordinates.md",
+      "target_source_path": "uniform-primitive-three-frames-in-seven-coordinates.md",
+      "archived_target_path": "research/2026-12-09-frames-and-gluing/uniform-primitive-three-frames-in-seven-coordinates.md",
+      "target_bytes": 12979,
+      "target_sha256": "45b34736c8ef20d569cb7c450edc686721fa370a1ed7e45c2d4c44b1169a522a"
+    },
+    {
+      "source_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "source_link": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_bytes": 16782,
+      "target_sha256": "5a612d9eef76bf75650c81d40e3f69fd2dbf8fdca31158d9314e1c70775afcfa"
+    },
+    {
+      "source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "source_link": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_bytes": 11158,
+      "target_sha256": "9726a03973ed647340925a2f457cb2026370237c6392becfac12e5b8198df6ee"
+    },
+    {
+      "source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "source_link": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_source_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_bytes": 9855,
+      "target_sha256": "2d8c9e1960ac762419ee0a0a7af7f3476131f71c186b7b31dee37c8a87647e87"
+    }
+  ]
+}
