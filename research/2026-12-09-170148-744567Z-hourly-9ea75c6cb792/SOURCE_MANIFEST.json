@@ -1,0 +1,77 @@
+{
+  "title": "Research archive, 09 December 2026 at 17:01 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T17:01:48.744567+00:00",
+  "base_commit": "b7ce046941366e130f4e3029d6120238e6b7ff79",
+  "previous_snapshot": "../2026-12-09-164537-498428Z-hourly-38e42d6534bd/README.md",
+  "previous_cutoff_utc": "2026-12-09T16:45:37.498428+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1495,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 21634,
+  "files": [
+    {
+      "relative_path": "critical-width-cauchy-couplings-of-two-phase-laws.md",
+      "title": "Exact sampling of Cauchy couplings at the grid-spacing scale",
+      "bytes": 12094,
+      "sha256": "258009f11c22be95e7547850ac28d330dd0ebf2a4c4d4a71791bace36e3af9a8",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "matched-rational-residuals-on-affine-phase-grids.md",
+      "title": "Matched rational residuals on affine phase grids",
+      "bytes": 9540,
+      "sha256": "b9a39c746b99e9ed9384e3b2232605947a319ebe90861b8117f47d5865bd3542",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "critical-width-cauchy-couplings-of-two-phase-laws.md",
+      "source_link": "exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "target_source_path": "exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "target_bytes": 15402,
+      "target_sha256": "f6f993ef18df91649b57c077a98457c34efd0488185c5de3bc1dbf17875c6767"
+    },
+    {
+      "source_path": "critical-width-cauchy-couplings-of-two-phase-laws.md",
+      "source_link": "matched-rational-residuals-on-affine-phase-grids.md",
+      "target_source_path": "matched-rational-residuals-on-affine-phase-grids.md",
+      "archived_target_path": "research/2026-12-09-170148-744567Z-hourly-9ea75c6cb792/matched-rational-residuals-on-affine-phase-grids.md",
+      "target_bytes": 9540,
+      "target_sha256": "b9a39c746b99e9ed9384e3b2232605947a319ebe90861b8117f47d5865bd3542"
+    },
+    {
+      "source_path": "matched-rational-residuals-on-affine-phase-grids.md",
+      "source_link": "affine-orbit-traces-of-products-of-rational-phases.md",
+      "target_source_path": "affine-orbit-traces-of-products-of-rational-phases.md",
+      "archived_target_path": "research/2026-12-09/affine-orbit-traces-of-products-of-rational-phases.md",
+      "target_bytes": 15533,
+      "target_sha256": "3ce540ccd127543a47a1a08c2af3b05421bf675d37968678bb94bc31bcde7995"
+    },
+    {
+      "source_path": "matched-rational-residuals-on-affine-phase-grids.md",
+      "source_link": "exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "target_source_path": "exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/exact-sampling-of-rational-products-on-affine-cyclic-grids.md",
+      "target_bytes": 15402,
+      "target_sha256": "f6f993ef18df91649b57c077a98457c34efd0488185c5de3bc1dbf17875c6767"
+    },
+    {
+      "source_path": "matched-rational-residuals-on-affine-phase-grids.md",
+      "source_link": "growing-dimension-traces-and-sampling-of-affine-rational-products.md",
+      "target_source_path": "growing-dimension-traces-and-sampling-of-affine-rational-products.md",
+      "archived_target_path": "research/2026-12-09-164537-498428Z-hourly-38e42d6534bd/growing-dimension-traces-and-sampling-of-affine-rational-products.md",
+      "target_bytes": 14611,
+      "target_sha256": "28ef85fc53c7f0171644d421c74e2df39627a1dd81825ea19cba94ea07fae82f"
+    }
+  ]
+}
