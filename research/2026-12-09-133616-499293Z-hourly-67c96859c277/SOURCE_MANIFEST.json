@@ -1,0 +1,95 @@
+{
+  "title": "Research archive, 09 December 2026 at 13:36 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T13:36:16.499293+00:00",
+  "base_commit": "d47bd60a12ca3dd11f9fa5499b8f34abde7a2e76",
+  "previous_snapshot": "../2026-12-09-133003-867409Z-hourly-e348190e4e74/README.md",
+  "previous_cutoff_utc": "2026-12-09T13:30:03.867409+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1427,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 39490,
+  "files": [
+    {
+      "relative_path": "finite-grid-residue-fairness-of-powered-cosine-windows.md",
+      "title": "Residue fairness of a powered cosine window on a finite grid",
+      "bytes": 7238,
+      "sha256": "c461d1fa72c1d26673930fc649de1f9b29a20c501f873b9b3088740635a8355b",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "hidden-unit-gray-words-and-modal-residue-marks.md",
+      "title": "Gray words and residue marks at one hidden uniform unit",
+      "bytes": 10140,
+      "sha256": "56eca8ab178289fc8ab8a41bd80f2559a1182f0b672f7a88866dff8cf411697a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "reciprocal-multiplier-comparisons-at-small-denominators.md",
+      "title": "Reciprocal-multiplier comparisons at small denominators",
+      "bytes": 11843,
+      "sha256": "7de63c1c9b3580b388364b79dbe44b1f74efc99729516f42e63063bd4858addf",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "undoubled-coarse-digits-at-intermediate-equality-powers.md",
+      "title": "Undoubled coarse digits at intermediate equality powers",
+      "bytes": 10269,
+      "sha256": "9dd8e7bb63b7addd54080bb61c0eb8ba7959df47c54c5ad0b68cc9499c908810",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "finite-grid-residue-fairness-of-powered-cosine-windows.md",
+      "source_link": "warm-coarse-joint-digits-from-prime-bands.md",
+      "target_source_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/warm-coarse-joint-digits-from-prime-bands.md",
+      "target_bytes": 10067,
+      "target_sha256": "87920df6050598ae7e60cc5ad23acfe97bcdcea4377032887e4faca81ffca844"
+    },
+    {
+      "source_path": "hidden-unit-gray-words-and-modal-residue-marks.md",
+      "source_link": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "target_source_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "target_bytes": 10742,
+      "target_sha256": "20c3f904b5c6c4a3962617f685c24e9bd34a5b3b544aa1f6edeffa61da6c626f"
+    },
+    {
+      "source_path": "reciprocal-multiplier-comparisons-at-small-denominators.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "reciprocal-multiplier-comparisons-at-small-denominators.md",
+      "source_link": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "target_source_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "target_bytes": 10742,
+      "target_sha256": "20c3f904b5c6c4a3962617f685c24e9bd34a5b3b544aa1f6edeffa61da6c626f"
+    },
+    {
+      "source_path": "undoubled-coarse-digits-at-intermediate-equality-powers.md",
+      "source_link": "warm-coarse-joint-digits-from-prime-bands.md",
+      "target_source_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/warm-coarse-joint-digits-from-prime-bands.md",
+      "target_bytes": 10067,
+      "target_sha256": "87920df6050598ae7e60cc5ad23acfe97bcdcea4377032887e4faca81ffca844"
+    }
+  ]
+}
