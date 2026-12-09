@@ -1,0 +1,134 @@
+{
+  "title": "Research archive, 09 December 2026 at 20:27 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T20:27:10.930404+00:00",
+  "base_commit": "419f51112edd8ac4647222303fc321ac4f4f901c",
+  "previous_snapshot": "../2026-12-09-202442-660324Z-hourly-3b75938359ad/README.md",
+  "previous_cutoff_utc": "2026-12-09T20:24:42.660324+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1570,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 34307,
+  "files": [
+    {
+      "relative_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "title": "Gaussian generation by two elliptic sections at split prime powers",
+      "bytes": 18252,
+      "sha256": "14b93c98007e013727fd3986d4576e6f75b165957e8a8e987e5d56b1a89d788e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "rational-two-torsion-translations-of-three-class-addresses.md",
+      "title": "Rational two-torsion translations of three-class addresses",
+      "bytes": 9144,
+      "sha256": "27a4b4f2ef4740e7dc3fe2a63cde55968dfd35fd8269fb766edde3b1ae25da28",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "title": "When two local signs repair an elliptic generation defect",
+      "bytes": 6911,
+      "sha256": "285e23435793b624a63555731496c6d2653347be8eebcc5e6e78fc01e633b5a2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md#an-explicit-point-from-the-address",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md#exact-unit-and-additive-updates",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md#counting-seeds-with-prescribed-classes",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "gaussian-generation-by-two-sections-at-split-prime-powers.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md#two-prime-powers",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "rational-two-torsion-translations-of-three-class-addresses.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "rational-two-torsion-translations-of-three-class-addresses.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    },
+    {
+      "source_path": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "source_link": "rational-two-torsion-translations-of-three-class-addresses.md",
+      "target_source_path": "rational-two-torsion-translations-of-three-class-addresses.md",
+      "archived_target_path": "research/2026-12-09-202710-930404Z-hourly-3d2a3eba7e88/rational-two-torsion-translations-of-three-class-addresses.md",
+      "target_bytes": 9144,
+      "target_sha256": "27a4b4f2ef4740e7dc3fe2a63cde55968dfd35fd8269fb766edde3b1ae25da28"
+    },
+    {
+      "source_path": "when-two-local-signs-repair-an-elliptic-generation-defect.md",
+      "source_link": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_source_path": "two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "archived_target_path": "research/2026-12-09-202442-660324Z-hourly-3b75938359ad/two-elliptic-sections-generating-witness-addresses-at-inert-semiprimes.md",
+      "target_bytes": 17784,
+      "target_sha256": "294ade5b849ff9b58f9ede4cdb58fbc8d2461d4091315c379f846967f4c200ef"
+    }
+  ]
+}
