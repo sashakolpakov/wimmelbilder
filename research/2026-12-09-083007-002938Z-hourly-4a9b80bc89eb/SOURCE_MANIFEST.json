@@ -1,0 +1,135 @@
+{
+  "title": "Research archive, 09 December 2026 at 08:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T08:30:07.002938+00:00",
+  "base_commit": "d8415295cb1ce7614d8286b8423fc57de4e71bd2",
+  "previous_snapshot": "../2026-12-09-082122-806284Z-hourly-e4d03931d661/README.md",
+  "previous_cutoff_utc": "2026-12-09T08:21:22.806284+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1292,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 38329,
+  "files": [
+    {
+      "relative_path": "binomial-divisibility-at-reciprocal-sites.md",
+      "title": "Binomial divisibility at reciprocal sites across two prime-square thresholds",
+      "bytes": 9727,
+      "sha256": "9bf4952cd2c48a9fe758f524c3775027a05e1d7f1b37f89d85c278db5fc61277",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "title": "Counts and positive-site sampling around the midpoint of a semiprime",
+      "bytes": 7331,
+      "sha256": "6a124b797018b270ffc2b8603f968ebd2b80822ea264716e94f1fc842c467c7a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "title": "Factoring from unlabelled reflected binomial equalities on nonempty suffixes",
+      "bytes": 6461,
+      "sha256": "5c4b095c969914ea088e50c53d2b1d281b23407ceab5847133990d97baea9a50",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "upper-carry-breakpoints-and-local-density-templates.md",
+      "title": "Locating upper carry breakpoints and listing local density profiles",
+      "bytes": 14810,
+      "sha256": "48e49b7d72679d55962d2497d178bb44265f47172c0f2e9a916bcf337e16595a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "binomial-divisibility-at-reciprocal-sites.md",
+      "source_link": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_source_path": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_bytes": 7418,
+      "target_sha256": "6727724739f9313b4afd6eaf676e6e84e42d4c8cb7f413138064cc4403344b2f"
+    },
+    {
+      "source_path": "binomial-divisibility-at-reciprocal-sites.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "source_link": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_source_path": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_bytes": 7418,
+      "target_sha256": "6727724739f9313b4afd6eaf676e6e84e42d4c8cb7f413138064cc4403344b2f"
+    },
+    {
+      "source_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "source_link": "passive-single-window-counts-for-semiprime-binomial-divisibility.md",
+      "target_source_path": "passive-single-window-counts-for-semiprime-binomial-divisibility.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/passive-single-window-counts-for-semiprime-binomial-divisibility.md",
+      "target_bytes": 8969,
+      "target_sha256": "522b91d3e0d9db40af2165faec8f1776b263394a043ab75b6bbee429951899d3"
+    },
+    {
+      "source_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "source_link": "central-binomial-divisibility-and-integer-factorization.md",
+      "target_source_path": "central-binomial-divisibility-and-integer-factorization.md",
+      "archived_target_path": "research/2026-12-09-071528-634563Z-hourly-c9723b0d6019/central-binomial-divisibility-and-integer-factorization.md",
+      "target_bytes": 9825,
+      "target_sha256": "af3482fc162dd9462626a84b2fa082cacade1f1e51d4612e9f06e7710aa84882"
+    },
+    {
+      "source_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "source_link": "central-reflection-and-positive-binomial-window-sampling.md",
+      "target_source_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "archived_target_path": "research/2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/central-reflection-and-positive-binomial-window-sampling.md",
+      "target_bytes": 7331,
+      "target_sha256": "6a124b797018b270ffc2b8603f968ebd2b80822ea264716e94f1fc842c467c7a"
+    },
+    {
+      "source_path": "upper-carry-breakpoints-and-local-density-templates.md",
+      "source_link": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_source_path": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_bytes": 7418,
+      "target_sha256": "6727724739f9313b4afd6eaf676e6e84e42d4c8cb7f413138064cc4403344b2f"
+    },
+    {
+      "source_path": "upper-carry-breakpoints-and-local-density-templates.md",
+      "source_link": "equidistribution-of-finitely-many-low-carries-on-long-intervals.md",
+      "target_source_path": "equidistribution-of-finitely-many-low-carries-on-long-intervals.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/equidistribution-of-finitely-many-low-carries-on-long-intervals.md",
+      "target_bytes": 5685,
+      "target_sha256": "ebc44839c5afff103f1b7af8cc1aff0b26f15daefdf2f9007d1397a4a6c875f7"
+    },
+    {
+      "source_path": "upper-carry-breakpoints-and-local-density-templates.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    }
+  ]
+}
