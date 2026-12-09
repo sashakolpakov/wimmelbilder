@@ -1,0 +1,159 @@
+{
+  "title": "Research archive, 09 December 2026 at 19:47 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T19:47:28.777179+00:00",
+  "base_commit": "f10842d290c516428f070d342a37a3b4078b155e",
+  "previous_snapshot": "../2026-12-09-194253-153918Z-hourly-eedc0215e190/README.md",
+  "previous_cutoff_utc": "2026-12-09T19:42:53.153918+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1560,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 42277,
+  "files": [
+    {
+      "relative_path": "exact-unit-scalars-in-gaussian-quotients-of-unknown-period.md",
+      "title": "Exact unit scalars in Gaussian quotients of unknown period",
+      "bytes": 7578,
+      "sha256": "eae3a89f9bea14604748b05fee4949622f1212db092708a57340165940e5e479",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "title": "Gaussian elliptic orbits of a three-square-class witness",
+      "bytes": 10573,
+      "sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "quadratic-algebra-addresses-of-a-three-square-class-witness.md",
+      "title": "Quadratic-algebra addresses of a three-square-class witness",
+      "bytes": 13357,
+      "sha256": "c9bfadc99434d9fe6bdee6102a992c11a67a952b81157b51c221aba74506a2f0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "title": "Ramified quadratic banks on an unfactored critical line",
+      "bytes": 10769,
+      "sha256": "dc3a557950a608e62957a525356c7d9212728fdecddb5df9417ade702e58e9f0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exact-unit-scalars-in-gaussian-quotients-of-unknown-period.md",
+      "source_link": "exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "target_source_path": "exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-uniform-generators-of-a-subgroup-of-unknown-order.md",
+      "target_bytes": 7075,
+      "target_sha256": "99811a58842059dc9b756e2ca72a89f3b8125238f3c23ef1bfbe8024984753da"
+    },
+    {
+      "source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "source_link": "exact-unit-scalars-in-gaussian-quotients-of-unknown-period.md",
+      "target_source_path": "exact-unit-scalars-in-gaussian-quotients-of-unknown-period.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/exact-unit-scalars-in-gaussian-quotients-of-unknown-period.md",
+      "target_bytes": 7578,
+      "target_sha256": "eae3a89f9bea14604748b05fee4949622f1212db092708a57340165940e5e479"
+    },
+    {
+      "source_path": "quadratic-algebra-addresses-of-a-three-square-class-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "quadratic-algebra-addresses-of-a-three-square-class-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md#an-explicit-point-from-the-address",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "quadratic-algebra-addresses-of-a-three-square-class-witness.md",
+      "source_link": "exact-elliptic-orbits-of-a-three-square-class-witness.md#odd-multiples-including-nongenerators",
+      "target_source_path": "exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-193004-566300Z-hourly-df4a8118fb0d/exact-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 12187,
+      "target_sha256": "798e3996d7c2555cda0605e3237a991f1fd053943031f86384ff78b82fc68055"
+    },
+    {
+      "source_path": "quadratic-algebra-addresses-of-a-three-square-class-witness.md",
+      "source_link": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_source_path": "gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "archived_target_path": "research/2026-12-09-194728-777179Z-hourly-32f929f562d6/gaussian-elliptic-orbits-of-a-three-square-class-witness.md",
+      "target_bytes": 10573,
+      "target_sha256": "de28d60fc7d3f23acf3a61e0a1198ee24a69ac5f28ae6ceea0c858e75ccebf76"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "binary-quadratic-values-on-a-critical-projective-line.md",
+      "target_source_path": "binary-quadratic-values-on-a-critical-projective-line.md",
+      "archived_target_path": "research/2026-12-09-184744-614879Z-hourly-a9da32745bf5/binary-quadratic-values-on-a-critical-projective-line.md",
+      "target_bytes": 11994,
+      "target_sha256": "f16f9bdcf04a25f1f53a79174f479598c9a683cddd27566b1c3c65d2a0b9e820"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "coherent-interval-banks-of-one-relative-generator-scale.md",
+      "target_source_path": "coherent-interval-banks-of-one-relative-generator-scale.md",
+      "archived_target_path": "research/2026-12-09-192920-436351Z-hourly-c13c4575a03d/coherent-interval-banks-of-one-relative-generator-scale.md",
+      "target_bytes": 8416,
+      "target_sha256": "ed495254625eb68aeb3381c3fa8f0eae60a3391a244759f2d9d5f52177407ab3"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "linear-observations-of-independent-generators-on-one-critical-line.md",
+      "target_source_path": "linear-observations-of-independent-generators-on-one-critical-line.md",
+      "archived_target_path": "research/2026-12-09-184744-614879Z-hourly-a9da32745bf5/linear-observations-of-independent-generators-on-one-critical-line.md",
+      "target_bytes": 11283,
+      "target_sha256": "ddc68078e03b2f95130b636506225a2cb4f15a854f6c426beb27110655822805"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "linear-observations-of-independent-generators-on-one-critical-line.md#opening-the-exceptional-primes",
+      "target_source_path": "linear-observations-of-independent-generators-on-one-critical-line.md",
+      "archived_target_path": "research/2026-12-09-184744-614879Z-hourly-a9da32745bf5/linear-observations-of-independent-generators-on-one-critical-line.md",
+      "target_bytes": 11283,
+      "target_sha256": "ddc68078e03b2f95130b636506225a2cb4f15a854f6c426beb27110655822805"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "linear-observations-of-independent-generators-on-one-critical-line.md#recovering-the-union-of-the-visible-components",
+      "target_source_path": "linear-observations-of-independent-generators-on-one-critical-line.md",
+      "archived_target_path": "research/2026-12-09-184744-614879Z-hourly-a9da32745bf5/linear-observations-of-independent-generators-on-one-critical-line.md",
+      "target_bytes": 11283,
+      "target_sha256": "ddc68078e03b2f95130b636506225a2cb4f15a854f6c426beb27110655822805"
+    },
+    {
+      "source_path": "ramified-quadratic-banks-on-an-unfactored-critical-line.md",
+      "source_link": "semiprime-recovery-2026-12-01/cyclic-ideal-coordinates-and-prescribed-depths.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/cyclic-ideal-coordinates-and-prescribed-depths.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/cyclic-ideal-coordinates-and-prescribed-depths.md",
+      "target_bytes": 9900,
+      "target_sha256": "5155e309bcea8f8acb5a1ed53a608a677e56ee37d658375515101db11a4104d0"
+    }
+  ]
+}
