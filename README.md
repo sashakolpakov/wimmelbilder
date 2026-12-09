@@ -44,6 +44,11 @@ prove a capped factor-or-unit-or-new-support worker with polynomial cost
 in its explicit cap, together with 16 finite Lean theorems. The joint
 useful-before-cap estimate remains open.
 
+The [9 December follow-up](research/2026-12-09-followup/README.md) adds the
+latest lattice-shell, neighbor and frame manuscripts, with exact source pins.
+It includes the fixed five-dimensional sampling reduction; acquiring that
+sampler at the target cost remains open.
+
 The [9 December archival research snapshot](research/2026-12-09/README.md)
 brings the manuscript record up to date, with byte-preserved sources, a
 portable index and explicit review scope. The all-input quarter-scale
