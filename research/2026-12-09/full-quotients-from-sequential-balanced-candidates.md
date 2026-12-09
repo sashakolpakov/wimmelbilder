@@ -1,0 +1,30 @@
+# Full quotients from sequential balanced candidates
+
+Fix distinct primes \(p,q\in[R,2R)\), \(N=pq\). Draw integer candidates \(a_i\in[R,2R)\) and retain their full quotients \(z_i=\lfloor N/a_i\rfloor\). These readings also determine the full division remainders \(N-a_i z_i\). Suppose that, conditional on \(N\) and every reachable prefix of earlier candidates, every possible next integer has probability at most \(K/R\). Uniform draws have \(K=1\) for integer \(R\). The law can depend on all previous divisions.
+
+We bound polynomial zero tests on these readings. The proof retains their dependence on the same \(N\) and pays no factor proportional to the number of draws in the probability estimate. An algorithm using the readings still pays for obtaining them.
+
+## A conditional polynomial bound for any fixed balanced input
+
+Let \(\ell\) be prime and take an integer \(2\le H\le\ell\) with \(H^6\le R\). For a nonzero formal polynomial \(P\) over \(\mathbb F_\ell\) in \(r\) pairs of variables, of total degree \(d\),
+
+\[
+ \Pr\{P(a_1,z_1,\ldots,a_r,z_r)=0\bmod\ell\mid N\}
+ \le \min(1,CKd/H)
+\]
+
+with an absolute constant \(C\). For \(d=0\) the probability is zero. Indeed \(f(x)=N/x\) has \(|f'|\le4\) and \(1/(4R)\le f''\le8/R\) on the candidate band. The [whole-tile estimate for rounded curves](polynomial-exponents-in-a-product-and-its-rounded-square-root.md#polynomial-zeros-along-a-rounded-curve) applies to a single candidate with \(|z-f(a)|<1\).
+
+For the induction select a nonzero coefficient polynomial of a monomial of largest degree \(j\) in the final variable pair. That coefficient has degree at most \(d-j\) in the earlier pairs. By induction its probability of vanishing is at most \(CK(d-j)/H\). Otherwise the final specialized polynomial is nonzero and has degree at most \(j\). For \(j\ge1\) the curve estimate counts \(O(jR/H)\) possible last integers, whose total conditional mass is at most \(CKj/H\). For \(j=0\) there is no further loss. Adding the two bounds proves the claim.
+
+## Local order hits and direct gcds
+
+Use a fixed catalog of rational expressions \(P/D\) in \(N\) and the candidate pairs. The numerators and denominators are integer polynomials. Substitute \(N-a_i z_i\) for any remainder variable before charging the degrees and coefficient heights. An expression is used where all of its arithmetic is defined and its value is an integer. Discard formally zero outputs from nonzero exponent tests. Their direct gcd with \(N\) is \(N\) wherever defined. Let \(d\) be the aggregate total degree of all remaining numerators and denominators and \(A\) the sum of their base-two log coefficient \(\ell_1\) norms. Catalog selection may use the observed readings. Every selectable expression must be included in these budgets.
+
+Write \(L=\log R\), \(s=\sqrt{L\log L/2}\), \(Y=e^s\). For each numerator choose one formally nonzero coefficient polynomial \(C(N)\) in its expansion in the candidate variables. Their aggregate degree is at most \(d\) and their aggregate log content is at most \(A\). If \(\log(2+A+d)=o(s)\), the [univariate prime-pair count](local-order-multiples-and-polynomial-exponent-coverage.md#coverage-on-balanced-prime-pairs-for-full-input-polynomial-proposals) leaves all but at most an \(e^{-(1-o(1))s}\) fraction of balanced prime pairs with the following property. For each \(u=p,q\), some \(\ell_u>Y\) divides \(u-1\) and misses every selected coefficient value. These primes may depend on \(N\). They are fixed before any candidate draws.
+
+On each such \(N\) every numerator is a nonzero formal polynomial in the candidate pairs modulo \(\ell_u\). Apply the conditional bound with \(H=\lceil Y\rceil\) and sum degrees over the catalog. Except with probability \(O(Kd/Y)\), neither marker divides any evaluated numerator. Thus neither divides any nonzero integer output or any product of them, even after adding prime factors at most \(Y\). For a uniform tested unit \(g\bmod N\), a local identity \(g^E=1\bmod u\) for one of these nonzero exponents then forces the image of \(g\) in the quotient of order \(\ell_u\) to be trivial. The probability of any such hit at either prime is at most \(O(Kd/Y)+2/Y\). The two probability estimates use a union bound, so they require the stated marginal and conditional-draw laws but no independence between the final choice of exponent and \(g\).
+
+For direct gcds, expand each formally nonzero numerator and denominator in powers of the formal input \(X=N\). Denote its first nonzero term by \(X^v P_v(a_1,z_1,\ldots,a_r,z_r)\). The coefficient polynomials have aggregate log content at most \(A\). A fraction \(O(A/R)\) of prime pairs has \(p\) or \(q\) dividing one of these contents: each band prime costs at least \(\log_2 R\) in the sum, and the band has \(\asymp R/L\) primes. On each other input apply the conditional bound at \(\ell=p,q\) with \(H=\lfloor R^{1/6}\rfloor\). Except on candidate words of conditional mass \(O(KdR^{-1/6})\), each first coefficient remains nonzero at both primes. Hence both valuations of each evaluated polynomial equal \(v\). Every defined integer quotient then has equal valuations at \(p,q\), so none gives a proper direct gcd. [Valuation argument for exact quotients](short-arithmetic-transcripts-for-exponents-and-gcd-tests.md#direct-gcds-for-the-rounded-square-root-interface)
+
+For \(K,d,A=\exp(O(Q_N))\), \(Q_N=(\log N)^{1/4}(\log\log N)^{3/4}\), these conditional rates are below \(\exp(-O(Q_N))\) in the sense that they are \(o(\exp(-cQ_N))\) for every fixed \(c>0\). The same bounds cover success on a subevent where the algorithm accepts the candidate record. Quoting a success probability conditional on acceptance requires its acceptance probability as well. Concentrated candidate selection can have large \(K\), and a signed sum of readings over an entire band is a different observable. A known reciprocal-phase calculation prices certain such sums through their pole count and phase approximation. [Consecutive quotient readings by reciprocal phase blocks](semiprime-recovery-2026-12-01/consecutive-quotient-readings-by-reciprocal-phase-blocks.md)

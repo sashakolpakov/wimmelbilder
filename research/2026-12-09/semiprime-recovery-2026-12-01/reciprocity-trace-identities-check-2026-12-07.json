@@ -1,0 +1,9 @@
+{
+  "source": "check-reciprocity-trace-identities.py",
+  "source_sha256": "7e1d831d34dd0500811728d1be68e350081a4d6971e14d490ab2edc5b276348c",
+  "exact_dyadic_cases": 296,
+  "exact_summatory_cases": 24,
+  "stdout": "checked 296 local/floor dyadic cases and 24 summatory recurrence cases\n",
+  "exit_code": 0,
+  "scope": "Fixed toy moduli. Trial factorizations provide the reference Jacobi values and divisor sums. Tests verify the dyadic identities and quotient recurrence, not the asymptotic implementation or runtime."
+}

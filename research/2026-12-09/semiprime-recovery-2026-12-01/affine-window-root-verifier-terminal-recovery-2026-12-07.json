@@ -1,0 +1,58 @@
+{
+  "scope": "Narrow recovery of retained public root verifier6779 launch and terminal receipt. No verifier rerun, ledger mutation, private reasoning inspection or sealed-value decoding. Frozen154 bounds unchanged.",
+  "created_utc": "2026-12-08T00:57:42.898923+00:00",
+  "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+  "trace_path": "/Users/sasha/.codex/sessions/2026/12/06/rollout-2026-12-06T22-35-16-01a24e91-f095-7901-9bcd-6ce96cb22e5d.jsonl",
+  "session_id": 6779,
+  "launch": {
+    "call_id": "call_f128f55c5e7c437cb3bc7ff64c0eaf4a",
+    "call_line": 32687,
+    "receipt_line": 32689,
+    "source_sha256": "35741088629dd359e739f75a288c94444e230f5e89fb98e8319ef9777401f527",
+    "receipt_sha256": "91e0f8f9db68772d02264b1e161665b5b459a1440eed20c3e56fa8cee4d4e1fd",
+    "chunk_id": "92231c",
+    "session_id": 6779
+  },
+  "terminal": {
+    "call_id": "call_c6213c2f99ff462bb61f778c75bf8d0d",
+    "call_line": 32719,
+    "receipt_line": 32722,
+    "source_bytes": 1024,
+    "source_sha256": "268c13ed08cb0f0d91e759232a545fd7f34a3148e18f287233f236472db9a31c",
+    "receipt_bytes": 833,
+    "receipt_sha256": "39f05f41984b73024829fffcbcdadb4f85d541623a1de23346037f570e55033c",
+    "chunk_id": "53321f",
+    "exit_code": 0
+  },
+  "indexed_command_metadata": {
+    "database": "/Users/sasha/.codex/thread_history_1.sqlite",
+    "item_type": "commandExecution",
+    "item_id": "exec-bad4d631-f2d5-4376-a2e9-13fa5a80f63d",
+    "rollout_ordinal": 32692,
+    "status": "completed",
+    "exitCode": 0
+  },
+  "report": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-independent-verification-2026-12-07.json",
+    "bytes": 297265,
+    "sha256": "1346f3a38b1ce169e440de52d1bf5f65d0a979efd33b0da85d9163e66aedf988"
+  },
+  "verifier": {
+    "path": "/tmp/rumor-affine-window-independent-verify-v1.py",
+    "bytes": 31018,
+    "sha256": "f57ed745ba7abbb70ed68d042880819b34947b731e903e736fa0cbcb149fbeb1"
+  },
+  "configuration": {
+    "path": "/tmp/rumor-affine-window-independent-config-v1.json",
+    "bytes": 1243,
+    "sha256": "ce12815c77915ec347825bc6ba0e5bcba3b9dfe919abe1952f2f9112d3819fb8"
+  },
+  "missing_old_plus_frozen_rows_at_verification": 5232,
+  "ledger_unchanged": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/interruption-reconciliation-2026-12-06.md",
+    "bytes": 508156,
+    "sha256": "d59a2b791e5951f6e6e5be0d7cc4449c182e701bb693cd373cbc375bd59ea406"
+  },
+  "discovery_limit": "One public-item discovery query also displayed unrelated ordinary public tool-message fields; they were not used for this recovery. No reasoning or sealed plaintext was inspected. Subsequent extraction was restricted to exact public session call/receipt IDs.",
+  "publication_limit": "Frozen publication-agent cap ends at line336/1712776 bytes before any git mutation. Parent reports separate successful80ecb05 commit/push after that cap; no additional publication trace is recovered or imported here."
+}

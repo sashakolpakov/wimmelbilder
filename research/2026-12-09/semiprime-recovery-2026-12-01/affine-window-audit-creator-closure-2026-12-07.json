@@ -1,0 +1,2327 @@
+{
+  "scope": "Bounded154 closure: exact pending receipts, yielded sessions, ordinary status meanings and preflighted literal versions. Public metadata only; no reasoning/sealed plaintext/stopped content inspection or source execution.",
+  "created_utc": "2026-12-08T00:45:48.626705+00:00",
+  "checkpoint": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-continuation-audit-2026-12-07.json",
+    "bytes": 1517180,
+    "sha256": "6c6b15131095be19c2f33c1386c104018ecb3cbd45f48c4e19af2f1e3b1ee4ad"
+  },
+  "audit_helper": {
+    "path": "/tmp/rumor-affine-window-continuation-audit-v1.py",
+    "bytes": 28518,
+    "sha256": "3af7edb9fb458eb675847061b85afc2e9bfbfe363f629f2f854c4550a48a7820",
+    "configuration_path": "/tmp/rumor-affine-window-continuation-audit-config-v1.json",
+    "configuration_bytes": 30743,
+    "configuration_sha256": "54d9a7daf5083e79c6e77496c711d0f1b853799954f183fed710c2c30249c050"
+  },
+  "closure_helper": {
+    "path": "/tmp/rumor-affine-window-creator-closure-v1.py",
+    "bytes": 14497,
+    "sha256": "5a15214b06ca6f42c32666bc1c626088c271991da1521fba6bc78f873143f16a"
+  },
+  "creator_session": 20097,
+  "creator_launch": {
+    "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+    "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+    "call_id": "call_f0f698e3e247455aae5ecb573e9cfda7",
+    "name": "exec",
+    "namespace": null,
+    "call_line": 3174,
+    "timestamp": "2026-12-08T00:42:34.920Z",
+    "source_bytes": 213,
+    "source_sha256": "39bd0e4c301fa9f469f25bf39e0a9df9a6a47434a5c0ee5086507db07436d78b",
+    "receipt_line": 3176,
+    "receipt_timestamp": "2026-12-08T00:42:36.140Z",
+    "receipt_bytes": 243,
+    "receipt_sha256": "c15c58b3ece6abc93e56b86533f26beb079dc33dc94ab87c4a83ee5a5faff008",
+    "aborted_before_dispatch": false,
+    "empty_acknowledgement": false,
+    "nested_exec_metadata": [
+      {
+        "chunk_id": "578c07",
+        "session_id": 20097,
+        "original_token_count": 0
+      }
+    ],
+    "nonzero_exec_exit": false,
+    "script_syntax_error": false,
+    "output_truncated": false,
+    "truncated_exec_chunks": [],
+    "agent_capacity_limit": false,
+    "agent_not_found": false,
+    "script_running_cell_ids": []
+  },
+  "creator_terminal": {
+    "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+    "call_id": "call_6214043e9f0b4d6b971027d0802a60cb",
+    "name": "exec",
+    "namespace": null,
+    "call_line": 3181,
+    "timestamp": "2026-12-08T00:42:38.483Z",
+    "source_bytes": 106,
+    "source_sha256": "d2d208638f31f98adf6684e36760ed141e9b8e6f38e0bae766f3e683895a62a0",
+    "receipt_line": 3183,
+    "receipt_timestamp": "2026-12-08T00:42:38.529Z",
+    "receipt_bytes": 1093,
+    "receipt_sha256": "f636925291c41684d7b2ca951e2616d23a19d3b97420d1b373d703691c10ed19",
+    "aborted_before_dispatch": false,
+    "empty_acknowledgement": false,
+    "nested_exec_metadata": [
+      {
+        "chunk_id": "7b211b",
+        "exit_code": 0,
+        "original_token_count": 169
+      }
+    ]
+  },
+  "pending_call_closures": [],
+  "additional_session_poll_bindings": [
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "call_id": "call_6214043e9f0b4d6b971027d0802a60cb",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 3181,
+      "timestamp": "2026-12-08T00:42:38.483Z",
+      "source_bytes": 106,
+      "source_sha256": "d2d208638f31f98adf6684e36760ed141e9b8e6f38e0bae766f3e683895a62a0",
+      "receipt_line": 3183,
+      "receipt_timestamp": "2026-12-08T00:42:38.529Z",
+      "receipt_bytes": 1093,
+      "receipt_sha256": "f636925291c41684d7b2ca951e2616d23a19d3b97420d1b373d703691c10ed19",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "7b211b",
+          "exit_code": 0,
+          "original_token_count": 169
+        }
+      ]
+    }
+  ],
+  "remaining_snapshot_unmatched_calls": [],
+  "closure_trace_prefixes": [
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "path": "/Users/sasha/.codex/sessions/2026/12/07/rollout-2026-12-07T12-50-08-01a251a0-9694-73e1-a933-d493c3d78ba0.jsonl",
+      "snapshot_lines": 3183,
+      "snapshot_bytes": 9763445,
+      "snapshot_sha256": "a773ed396e0b2fb75b299dd5e6e2cabbc667d57409d00926ddf3f3023b5d162d",
+      "frozen_prefix_matches": true,
+      "scope": "Only the exact20097 creator poll and terminal added beyond frozen self cap; later work excluded."
+    }
+  ],
+  "yielded_sessions": [
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "session_id": 16485,
+      "launch": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_bb1c59a88e75423488720ce6340ff418",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 32260,
+        "timestamp": "2026-12-08T00:33:34.388Z",
+        "source_bytes": 154,
+        "source_sha256": "c35b099f28b6eef07a2a8e29ba7f7fdcc8f7b26056d8258047c388dab01e345b",
+        "receipt_line": 32262,
+        "receipt_timestamp": "2026-12-08T00:33:35.548Z",
+        "receipt_bytes": 245,
+        "receipt_sha256": "505fbdab610992c14ea519462f6bf009a8026a81236d3c9011318064edce978c",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "11f488",
+            "session_id": 16485,
+            "original_token_count": 0
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+          "call_id": "call_92308a22433e40b6a020a5c5b546f8ca",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 32269,
+          "timestamp": "2026-12-08T00:33:48.083Z",
+          "source_bytes": 106,
+          "source_sha256": "199b3e0ec118396ef980774f2756530a96004f1c1d330286d211c5254734a4ac",
+          "receipt_line": 32271,
+          "receipt_timestamp": "2026-12-08T00:33:48.097Z",
+          "receipt_bytes": 677,
+          "receipt_sha256": "7b6ca1ee55341d1550e144069023f040b125e637bf51061e19f14ba34c2487b3",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "65e168",
+              "exit_code": 0,
+              "original_token_count": 91
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+          "call_id": "call_92308a22433e40b6a020a5c5b546f8ca",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 32269,
+          "timestamp": "2026-12-08T00:33:48.083Z",
+          "source_bytes": 106,
+          "source_sha256": "199b3e0ec118396ef980774f2756530a96004f1c1d330286d211c5254734a4ac",
+          "receipt_line": 32271,
+          "receipt_timestamp": "2026-12-08T00:33:48.097Z",
+          "receipt_bytes": 677,
+          "receipt_sha256": "7b6ca1ee55341d1550e144069023f040b125e637bf51061e19f14ba34c2487b3",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "65e168",
+              "exit_code": 0,
+              "original_token_count": 91
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": false,
+          "truncated_exec_chunks": [],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "65e168",
+      "terminal_matching_rule": "Exact recorded chunk and exit code. Compound receipt siblings are separate operations."
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "session_id": 31240,
+      "launch": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+        "call_id": "call_140a301835124bd3afb87f980b1d6892",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 3135,
+        "timestamp": "2026-12-08T00:41:26.456Z",
+        "source_bytes": 195,
+        "source_sha256": "53d0542f717f946466e26ff3343ef248784a6a9c8f6b099d3640a04ae1bf1ab2",
+        "receipt_line": 3137,
+        "receipt_timestamp": "2026-12-08T00:41:27.660Z",
+        "receipt_bytes": 244,
+        "receipt_sha256": "f8b19a1498233367042bf947fc722a696f149058be06c5aaf9a4f03022f77b6b",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "758b92",
+            "session_id": 31240,
+            "original_token_count": 0
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+          "call_id": "call_cb6f0f2072214cad82f39a9bb5aaf67c",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 3142,
+          "timestamp": "2026-12-08T00:41:30.565Z",
+          "source_bytes": 106,
+          "source_sha256": "e87de074e0b68272e3ae050af6ab5ffdca39f24289ecfc8c48440731b93f42c4",
+          "receipt_line": 3144,
+          "receipt_timestamp": "2026-12-08T00:41:30.667Z",
+          "receipt_bytes": 7380,
+          "receipt_sha256": "031cbc0129ddea17b5343c9f82bf7605a054e279490f67282e2c4e12b2690e61",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "938086",
+              "exit_code": 0,
+              "original_token_count": 1748
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": true,
+          "truncated_exec_chunks": [
+            "938086"
+          ],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+          "call_id": "call_cb6f0f2072214cad82f39a9bb5aaf67c",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 3142,
+          "timestamp": "2026-12-08T00:41:30.565Z",
+          "source_bytes": 106,
+          "source_sha256": "e87de074e0b68272e3ae050af6ab5ffdca39f24289ecfc8c48440731b93f42c4",
+          "receipt_line": 3144,
+          "receipt_timestamp": "2026-12-08T00:41:30.667Z",
+          "receipt_bytes": 7380,
+          "receipt_sha256": "031cbc0129ddea17b5343c9f82bf7605a054e279490f67282e2c4e12b2690e61",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "938086",
+              "exit_code": 0,
+              "original_token_count": 1748
+            }
+          ],
+          "nonzero_exec_exit": false,
+          "script_syntax_error": false,
+          "output_truncated": true,
+          "truncated_exec_chunks": [
+            "938086"
+          ],
+          "agent_capacity_limit": false,
+          "agent_not_found": false,
+          "script_running_cell_ids": []
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "938086",
+      "terminal_matching_rule": "Exact recorded chunk and exit code. Compound receipt siblings are separate operations."
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "session_id": 20097,
+      "launch": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+        "call_id": "call_f0f698e3e247455aae5ecb573e9cfda7",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 3174,
+        "timestamp": "2026-12-08T00:42:34.920Z",
+        "source_bytes": 213,
+        "source_sha256": "39bd0e4c301fa9f469f25bf39e0a9df9a6a47434a5c0ee5086507db07436d78b",
+        "receipt_line": 3176,
+        "receipt_timestamp": "2026-12-08T00:42:36.140Z",
+        "receipt_bytes": 243,
+        "receipt_sha256": "c15c58b3ece6abc93e56b86533f26beb079dc33dc94ab87c4a83ee5a5faff008",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "578c07",
+            "session_id": 20097,
+            "original_token_count": 0
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "polls": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "call_id": "call_6214043e9f0b4d6b971027d0802a60cb",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 3181,
+          "timestamp": "2026-12-08T00:42:38.483Z",
+          "source_bytes": 106,
+          "source_sha256": "d2d208638f31f98adf6684e36760ed141e9b8e6f38e0bae766f3e683895a62a0",
+          "receipt_line": 3183,
+          "receipt_timestamp": "2026-12-08T00:42:38.529Z",
+          "receipt_bytes": 1093,
+          "receipt_sha256": "f636925291c41684d7b2ca951e2616d23a19d3b97420d1b373d703691c10ed19",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "7b211b",
+              "exit_code": 0,
+              "original_token_count": 169
+            }
+          ]
+        }
+      ],
+      "terminal_receipts": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "call_id": "call_6214043e9f0b4d6b971027d0802a60cb",
+          "name": "exec",
+          "namespace": null,
+          "call_line": 3181,
+          "timestamp": "2026-12-08T00:42:38.483Z",
+          "source_bytes": 106,
+          "source_sha256": "d2d208638f31f98adf6684e36760ed141e9b8e6f38e0bae766f3e683895a62a0",
+          "receipt_line": 3183,
+          "receipt_timestamp": "2026-12-08T00:42:38.529Z",
+          "receipt_bytes": 1093,
+          "receipt_sha256": "f636925291c41684d7b2ca951e2616d23a19d3b97420d1b373d703691c10ed19",
+          "aborted_before_dispatch": false,
+          "empty_acknowledgement": false,
+          "nested_exec_metadata": [
+            {
+              "chunk_id": "7b211b",
+              "exit_code": 0,
+              "original_token_count": 169
+            }
+          ]
+        }
+      ],
+      "terminal_found": true,
+      "expected_terminal_exit_code": 0,
+      "expected_terminal_chunk_id": "7b211b",
+      "terminal_matching_rule": "Exact recorded chunk and exit code. Compound receipt siblings are separate operations."
+    }
+  ],
+  "counts_at_freeze": {
+    "direct_agent_metadata_records": 212,
+    "prior_pins": 152,
+    "new_files": 2,
+    "total_proof_pins": 154,
+    "prior_prefixes": 22,
+    "traces": 23,
+    "public_pairs": 253,
+    "unmatched_calls": 0,
+    "orphan_receipts": 0,
+    "aborted_before_dispatch": 28,
+    "empty_acknowledgements": 73,
+    "nonzero_exec": 4,
+    "syntax_errors": 0,
+    "agent_capacity_errors": 0,
+    "prior_log_rows_now_absent": 4443
+  },
+  "required_trace_checks": [
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "included": true
+    },
+    {
+      "thread": "01a252d0-aca3-7e83-9eb7-bb3316d72ebf",
+      "included": true
+    },
+    {
+      "thread": "01a252f9-c7e6-7652-80c2-708eabb363a8",
+      "included": true
+    },
+    {
+      "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+      "included": true
+    }
+  ],
+  "external_read_snapshots": [],
+  "known_nonzero_interpretations": [
+    {
+      "public_binding": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_ecfe1be463d14d748e8d4dc6eb96e20d",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 32120,
+        "timestamp": "2026-12-08T00:28:57.678Z",
+        "source_bytes": 1079,
+        "source_sha256": "f03623036988cf092f0be6a1174c2e446ae5601de655726dd0bc84e318934934",
+        "receipt_line": 32124,
+        "receipt_timestamp": "2026-12-08T00:28:57.732Z",
+        "receipt_bytes": 615,
+        "receipt_sha256": "ef9ac2b9862094103bb1ce2c784c633d54d94ae8143fde0ad33fbf4475711c14",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "3f079f",
+            "exit_code": 1,
+            "original_token_count": 51
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "nonzero_chunks": [
+        {
+          "chunk_id": "3f079f",
+          "exit_code": 1,
+          "original_token_count": 51,
+          "meaning": "Read-only ls found152 candidate helper/config absent. Companion-message sibling succeeded; no file mutation."
+        }
+      ],
+      "work_loss_limit": "Failed guards or absent-path reads do not establish deletion or lost work. No recorded code replay."
+    },
+    {
+      "public_binding": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a2530c-aa33-7762-b328-eb6ddf97da97",
+        "call_id": "call_a0c468d0b16f4ecab2126a6b5bc6b984",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 3083,
+        "timestamp": "2026-12-08T00:30:59.045Z",
+        "source_bytes": 16259,
+        "source_sha256": "189b30c5d473033c2973296a9b697f32e15a48378ec45c78da2d1bfb11806e3b",
+        "receipt_line": 3086,
+        "receipt_timestamp": "2026-12-08T00:30:59.171Z",
+        "receipt_bytes": 470,
+        "receipt_sha256": "b29c47e4aa0e02b7fb0a14d0041ab6dfd2976b575b4758b510343c96fca9f235",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "c1bb3b",
+            "exit_code": 1,
+            "original_token_count": 51
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "nonzero_chunks": [
+        {
+          "chunk_id": "c1bb3b",
+          "exit_code": 1,
+          "original_token_count": 51,
+          "meaning": "Candidate generator guard found two replacement anchors instead of one, before output-file opens. Corrected generation7fe087 succeeded; candidate not executed by audit."
+        }
+      ],
+      "work_loss_limit": "Failed guards or absent-path reads do not establish deletion or lost work. No recorded code replay."
+    },
+    {
+      "public_binding": {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_bcf89ca018fe4611b132cf739213890e",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 214,
+        "timestamp": "2026-12-08T00:38:16.196Z",
+        "source_bytes": 622,
+        "source_sha256": "40de989c73145ffd47a3b9107a7c3b62b38e17739b6a579e9838f883841b3240",
+        "receipt_line": 220,
+        "receipt_timestamp": "2026-12-08T00:38:16.410Z",
+        "receipt_bytes": 1486,
+        "receipt_sha256": "d81ffb19fc38093e93da77d4f0ef15e8eb597bf75c30f8040015b78d29bd0fcf",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "24deda",
+            "exit_code": 128,
+            "original_token_count": 18
+          },
+          {
+            "chunk_id": "0b8965",
+            "exit_code": 128,
+            "original_token_count": 18
+          },
+          {
+            "chunk_id": "5f2556",
+            "exit_code": 0,
+            "original_token_count": 92
+          },
+          {
+            "chunk_id": "e449b4",
+            "exit_code": 128,
+            "original_token_count": 18
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "nonzero_chunks": [
+        {
+          "chunk_id": "24deda",
+          "exit_code": 128,
+          "original_token_count": 18,
+          "meaning": "Read-only git status failed outside a repository; no git mutation."
+        },
+        {
+          "chunk_id": "0b8965",
+          "exit_code": 128,
+          "original_token_count": 18,
+          "meaning": "Read-only git log failed outside a repository; no git mutation."
+        },
+        {
+          "chunk_id": "e449b4",
+          "exit_code": 128,
+          "original_token_count": 18,
+          "meaning": "Read-only git branch failed outside a repository; no git mutation."
+        }
+      ],
+      "work_loss_limit": "Failed guards or absent-path reads do not establish deletion or lost work. No recorded code replay."
+    },
+    {
+      "public_binding": {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_30fda6594178473190298883e2285593",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 325,
+        "timestamp": "2026-12-08T00:40:58.540Z",
+        "source_bytes": 3258,
+        "source_sha256": "8780c014adc375522f1497dd6a3b37fea54e911139cc7f19c352366b811102ce",
+        "receipt_line": 328,
+        "receipt_timestamp": "2026-12-08T00:40:58.902Z",
+        "receipt_bytes": 346,
+        "receipt_sha256": "b946aeb1f63c37879547507fbbb863d76652e91b39ff997105cc1f3b598190a0",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "bd311c",
+            "exit_code": 1,
+            "original_token_count": 24
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "nonzero_chunks": [
+        {
+          "chunk_id": "bd311c",
+          "exit_code": 1,
+          "original_token_count": 24,
+          "meaning": "Publication inventory guard found50 notes instead of49, before its planned write. This invocation wrote no inventory and establishes no commit/push."
+        }
+      ],
+      "work_loss_limit": "Failed guards or absent-path reads do not establish deletion or lost work. No recorded code replay."
+    }
+  ],
+  "known_tool_error_interpretations": [],
+  "ordinary_add_attempts": [
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+      "call_line": 32287,
+      "receipt_line": 32289,
+      "aborted_before_dispatch": true,
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "target_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "path_resolution": "literal_absolute",
+      "decoded_bytes": 3354,
+      "decoded_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+      "target_exists": true,
+      "target_bytes": 3354,
+      "target_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+      "matches_current_target": true,
+      "explicit_artifact_mapping": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01-observed-current.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+        },
+        "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+          "call_line": 32295,
+          "receipt_line": 32298
+        }
+      ]
+    },
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+      "call_line": 32295,
+      "receipt_line": 32298,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "target_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "path_resolution": "literal_absolute",
+      "decoded_bytes": 3354,
+      "decoded_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+      "target_exists": true,
+      "target_bytes": 3354,
+      "target_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+      "matches_current_target": true,
+      "explicit_artifact_mapping": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1-observed-current.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+        },
+        "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+          "call_line": 32295,
+          "receipt_line": 32298
+        }
+      ]
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "call_id": "call_b63e7f095b9244379773db27fb781f76",
+      "call_line": 3026,
+      "receipt_line": 3029,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+      "target_path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+      "path_resolution": "literal_absolute",
+      "decoded_bytes": 12946,
+      "decoded_sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+      "target_exists": true,
+      "target_bytes": 12946,
+      "target_sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+      "matches_current_target": true,
+      "explicit_artifact_mapping": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "call_id": "call_b63e7f095b9244379773db27fb781f76",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "artifact_path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+          "bytes": 12946,
+          "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76-observed-current.py.txt",
+          "bytes": 12946,
+          "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+        },
+        "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "call_id": "call_b63e7f095b9244379773db27fb781f76",
+          "call_line": 3026,
+          "receipt_line": 3029
+        }
+      ]
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+      "call_line": 2277,
+      "receipt_line": 2280,
+      "aborted_before_dispatch": false,
+      "literal_header": "*** Add File: /tmp/rumor-affine-outside-window-v1.md",
+      "literal_target": "/tmp/rumor-affine-outside-window-v1.md",
+      "target_path": "/tmp/rumor-affine-outside-window-v1.md",
+      "path_resolution": "literal_absolute",
+      "decoded_bytes": 10389,
+      "decoded_sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+      "target_exists": true,
+      "target_bytes": 10389,
+      "target_sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+      "matches_current_target": true,
+      "explicit_artifact_mapping": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+        "literal_target": "/tmp/rumor-affine-outside-window-v1.md",
+        "artifact_path": "/tmp/rumor-affine-outside-window-v1.md",
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+          "bytes": 10389,
+          "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+        },
+        "observed_current_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08-observed-current.md",
+          "bytes": 10389,
+          "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+        },
+        "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+        "matches": true
+      },
+      "literal_snapshot_matches_decoded": true,
+      "same_literal_nonaborted_receipts": [
+        {
+          "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+          "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+          "call_line": 2277,
+          "receipt_line": 2280
+        }
+      ]
+    }
+  ],
+  "ordinary_draft_recovery_manifests": [],
+  "literal_version_reconciliation": [
+    {
+      "public_binding": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 32287,
+        "timestamp": "2026-12-08T00:34:15.069Z",
+        "source_bytes": 3515,
+        "source_sha256": "a2e9fb5af6dfee86b54a4278499127b55dc1c04809475338ac4ce9ec86fb6152",
+        "receipt_line": 32289,
+        "receipt_timestamp": "2026-12-08T00:34:15.072Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": [
+          {
+            "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+            "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+            "call_line": 32295,
+            "receipt_line": 32298
+          }
+        ]
+      },
+      "frozen_attempt": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+        "call_line": 32287,
+        "receipt_line": 32289,
+        "aborted_before_dispatch": true,
+        "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "target_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 3354,
+        "decoded_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "target_exists": true,
+        "target_bytes": 3354,
+        "target_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "matches_current_target": true,
+        "explicit_artifact_mapping": {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+          "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+          "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+            "bytes": 3354,
+            "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+          },
+          "observed_current_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01-observed-current.md",
+            "bytes": 3354,
+            "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+          },
+          "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+            "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+            "call_line": 32295,
+            "receipt_line": 32298
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01-observed-current.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "current_matches_original_literal": true,
+      "current_matches_freeze_observation": true,
+      "scope": "Original literal, immutable observed version, and current artifact are distinguished. No cwd or causation inference; administrative provenance only."
+    },
+    {
+      "public_binding": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+        "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 32295,
+        "timestamp": "2026-12-08T00:34:35.649Z",
+        "source_bytes": 3515,
+        "source_sha256": "a2e9fb5af6dfee86b54a4278499127b55dc1c04809475338ac4ce9ec86fb6152",
+        "receipt_line": 32298,
+        "receipt_timestamp": "2026-12-08T00:34:35.659Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+        "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+        "call_line": 32295,
+        "receipt_line": 32298,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "target_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 3354,
+        "decoded_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "target_exists": true,
+        "target_bytes": 3354,
+        "target_sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+        "matches_current_target": true,
+        "explicit_artifact_mapping": {
+          "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+          "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+          "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+          "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+            "bytes": 3354,
+            "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+          },
+          "observed_current_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1-observed-current.md",
+            "bytes": 3354,
+            "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+          },
+          "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+          "bytes": 3354,
+          "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+            "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+            "call_line": 32295,
+            "receipt_line": 32298
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1-observed-current.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "current_matches_original_literal": true,
+      "current_matches_freeze_observation": true,
+      "scope": "Original literal, immutable observed version, and current artifact are distinguished. No cwd or causation inference; administrative provenance only."
+    },
+    {
+      "public_binding": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "turn": "01a252fc-1507-77b0-b956-a96d069b3fe3",
+        "call_id": "call_b63e7f095b9244379773db27fb781f76",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 3026,
+        "timestamp": "2026-12-08T00:21:14.223Z",
+        "source_bytes": 13326,
+        "source_sha256": "963d8e161e0e38df0f69552903a5c8dec43594164a00f2681fc8808499ec5a2e",
+        "receipt_line": 3029,
+        "receipt_timestamp": "2026-12-08T00:21:14.352Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "41b8d2df38dc01d8ea53e7e5f54c3c5823f1780bb211a920601a7443bf9e6fee",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+        "call_id": "call_b63e7f095b9244379773db27fb781f76",
+        "call_line": 3026,
+        "receipt_line": 3029,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: /tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "literal_target": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "target_path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 12946,
+        "decoded_sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+        "target_exists": true,
+        "target_bytes": 12946,
+        "target_sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+        "matches_current_target": true,
+        "explicit_artifact_mapping": {
+          "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+          "call_id": "call_b63e7f095b9244379773db27fb781f76",
+          "literal_target": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+          "artifact_path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+            "bytes": 12946,
+            "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+          },
+          "observed_current_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76-observed-current.py.txt",
+            "bytes": 12946,
+            "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+          },
+          "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+          "bytes": 12946,
+          "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+            "call_id": "call_b63e7f095b9244379773db27fb781f76",
+            "call_line": 3026,
+            "receipt_line": 3029
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76-observed-current.py.txt",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+      },
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+      },
+      "current_matches_original_literal": true,
+      "current_matches_freeze_observation": true,
+      "scope": "Original literal, immutable observed version, and current artifact are distinguished. No cwd or causation inference; administrative provenance only."
+    },
+    {
+      "public_binding": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "turn": "01a25313-844c-7353-88a7-3f2b5a482d3f",
+        "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 2277,
+        "timestamp": "2026-12-08T00:36:45.380Z",
+        "source_bytes": 10694,
+        "source_sha256": "1bb6f29f2c782fc8e9915d32c9a3282479da5b347f263203cb458f713576ac00",
+        "receipt_line": 2280,
+        "receipt_timestamp": "2026-12-08T00:36:45.401Z",
+        "receipt_bytes": 124,
+        "receipt_sha256": "5a154456a8c968956c451279cb1ee1263e0d9d96be26d84f06299426e722567d",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      "frozen_attempt": {
+        "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+        "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+        "call_line": 2277,
+        "receipt_line": 2280,
+        "aborted_before_dispatch": false,
+        "literal_header": "*** Add File: /tmp/rumor-affine-outside-window-v1.md",
+        "literal_target": "/tmp/rumor-affine-outside-window-v1.md",
+        "target_path": "/tmp/rumor-affine-outside-window-v1.md",
+        "path_resolution": "literal_absolute",
+        "decoded_bytes": 10389,
+        "decoded_sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+        "target_exists": true,
+        "target_bytes": 10389,
+        "target_sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+        "matches_current_target": true,
+        "explicit_artifact_mapping": {
+          "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+          "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+          "literal_target": "/tmp/rumor-affine-outside-window-v1.md",
+          "artifact_path": "/tmp/rumor-affine-outside-window-v1.md",
+          "literal_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+            "bytes": 10389,
+            "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+          },
+          "observed_current_snapshot": {
+            "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08-observed-current.md",
+            "bytes": 10389,
+            "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+          },
+          "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+        },
+        "literal_snapshot": {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+          "bytes": 10389,
+          "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271",
+          "matches": true
+        },
+        "literal_snapshot_matches_decoded": true,
+        "same_literal_nonaborted_receipts": [
+          {
+            "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+            "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+            "call_line": 2277,
+            "receipt_line": 2280
+          }
+        ]
+      },
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+      },
+      "literal_snapshot_matches_decoded": true,
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08-observed-current.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+      },
+      "current_artifact_at_closure": {
+        "path": "/tmp/rumor-affine-outside-window-v1.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+      },
+      "current_matches_original_literal": true,
+      "current_matches_freeze_observation": true,
+      "scope": "Original literal, immutable observed version, and current artifact are distinguished. No cwd or causation inference; administrative provenance only."
+    }
+  ],
+  "relative_literal_reconciliation": [],
+  "superseded_literal_snapshots": [],
+  "literal_artifact_mappings": [
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_82d67b92c7c842a18b2134247abd7f01",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_82d67b92c7c842a18b2134247abd7f01-observed-current.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+    },
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "call_id": "call_54e4ba5b697647ee956fec9d166c6eb1",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-ledger-addition-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_54e4ba5b697647ee956fec9d166c6eb1-observed-current.md",
+        "bytes": 3354,
+        "sha256": "3fbd193fcbb1a8d8dbecd5dc436d07a54beb7cd548329054bf8fa6f92024446b"
+      },
+      "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "call_id": "call_b63e7f095b9244379773db27fb781f76",
+      "literal_target": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+      "artifact_path": "/tmp/rumor-post-affine-gate-excess-creator-closure-v1.py",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76.py.txt",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_b63e7f095b9244379773db27fb781f76-observed-current.py.txt",
+        "bytes": 12946,
+        "sha256": "d0f6884a7264dcf5fc042efd28101344dd32ec0d23cfef414636afaa273b8d9a"
+      },
+      "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "call_id": "call_6d5b93f504b84aea9ca26b18049a6f08",
+      "literal_target": "/tmp/rumor-affine-outside-window-v1.md",
+      "artifact_path": "/tmp/rumor-affine-outside-window-v1.md",
+      "literal_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+      },
+      "observed_current_snapshot": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-snapshots-2026-12-07/call_6d5b93f504b84aea9ca26b18049a6f08-observed-current.md",
+        "bytes": 10389,
+        "sha256": "d86b99b51eff9bcd40fc4b73c4d26b8dd947994e8a9e94b4dbb720f049405271"
+      },
+      "scope": "Exact public literal decoded as DATA only; current observed version stored separately. No source replay."
+    }
+  ],
+  "source_provenance_artifacts": [
+    {
+      "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-literal-provenance-2026-12-07.json",
+      "bytes": 15488,
+      "sha256": "be013458d0da2a9e31fbfe1ab9c0a85420fee6b75274e27a08d68f2c6dfb2745"
+    }
+  ],
+  "supplemental_literal_artifact_mappings": [],
+  "remaining_unresolved_literal_paths": [],
+  "postfreeze_administrative_session_failures": [],
+  "preserved_candidate_generation_failure": {
+    "public_binding": {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "turn": "01a2530c-aa33-7762-b328-eb6ddf97da97",
+      "call_id": "call_a0c468d0b16f4ecab2126a6b5bc6b984",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 3083,
+      "timestamp": "2026-12-08T00:30:59.045Z",
+      "source_bytes": 16259,
+      "source_sha256": "189b30c5d473033c2973296a9b697f32e15a48378ec45c78da2d1bfb11806e3b",
+      "receipt_line": 3086,
+      "receipt_timestamp": "2026-12-08T00:30:59.171Z",
+      "receipt_bytes": 470,
+      "receipt_sha256": "b29c47e4aa0e02b7fb0a14d0041ab6dfd2976b575b4758b510343c96fca9f235",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "c1bb3b",
+          "exit_code": 1,
+          "original_token_count": 51
+        }
+      ],
+      "nonzero_exec_exit": true,
+      "script_syntax_error": false,
+      "output_truncated": false,
+      "truncated_exec_chunks": [],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    },
+    "nonzero_chunks": [
+      {
+        "chunk_id": "c1bb3b",
+        "exit_code": 1,
+        "original_token_count": 51,
+        "meaning": "Candidate generator guard found two replacement anchors instead of one, before output-file opens. Corrected generation7fe087 succeeded; candidate not executed by audit."
+      }
+    ],
+    "work_loss_limit": "Failed guards or absent-path reads do not establish deletion or lost work. No recorded code replay."
+  },
+  "publication_task_public_scope": {
+    "authorization": "User explicitly authorized commit/push; audit inspects public receipts only.",
+    "frozen_trace": {
+      "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+      "path": "/Users/sasha/.codex/sessions/2026/12/07/rollout-2026-12-07T19-38-04-01a25316-0e95-7c73-bfee-9c28f001a0f7.jsonl",
+      "first_new_line": 202,
+      "audit_start_line": 202,
+      "snapshot_lines": 336,
+      "snapshot_bytes": 1712776,
+      "snapshot_sha256": "aa25164ab14721b4890026dcae2f4e60dfa83738cbc3541ead635f2fb738ef72",
+      "size_at_open": 1832371,
+      "fixed_preflight_cap": {
+        "snapshot_bytes": 1712776,
+        "snapshot_lines": 336,
+        "snapshot_sha256": "aa25164ab14721b4890026dcae2f4e60dfa83738cbc3541ead635f2fb738ef72"
+      },
+      "bytes_outside_bound_at_open": 119595,
+      "own_indexed_first_turn_line": 202,
+      "trailing_partial_bytes_excluded": 0,
+      "public_record_count": 32,
+      "event_type_counts": {
+        "task_started": 1,
+        "item_completed": 42,
+        "token_count": 16
+      },
+      "nonpublic_records_not_inspected": {
+        "response_item/message": 5,
+        "world_state/None": 1,
+        "turn_context/None": 1,
+        "inter_agent_communication_metadata/None": 3,
+        "response_item/agent_message": 3,
+        "response_item/reasoning": 15,
+        "token_usage_record/None": 16
+      },
+      "stopped_metadata_only": false,
+      "last_record_timestamp": "2026-12-08T00:41:03.658Z"
+    },
+    "public_call_receipt_bindings": [
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_bcf89ca018fe4611b132cf739213890e",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 214,
+        "timestamp": "2026-12-08T00:38:16.196Z",
+        "source_bytes": 622,
+        "source_sha256": "40de989c73145ffd47a3b9107a7c3b62b38e17739b6a579e9838f883841b3240",
+        "receipt_line": 220,
+        "receipt_timestamp": "2026-12-08T00:38:16.410Z",
+        "receipt_bytes": 1486,
+        "receipt_sha256": "d81ffb19fc38093e93da77d4f0ef15e8eb597bf75c30f8040015b78d29bd0fcf",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "24deda",
+            "exit_code": 128,
+            "original_token_count": 18
+          },
+          {
+            "chunk_id": "0b8965",
+            "exit_code": 128,
+            "original_token_count": 18
+          },
+          {
+            "chunk_id": "5f2556",
+            "exit_code": 0,
+            "original_token_count": 92
+          },
+          {
+            "chunk_id": "e449b4",
+            "exit_code": 128,
+            "original_token_count": 18
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_673289989eb249bb8fc1230134b55e90",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 224,
+        "timestamp": "2026-12-08T00:38:22.513Z",
+        "source_bytes": 500,
+        "source_sha256": "70bc052ddf6e0b7bce40af816885dfaac1a97b6ea5dce7fa5f5588043709d138",
+        "receipt_line": 227,
+        "receipt_timestamp": "2026-12-08T00:38:22.651Z",
+        "receipt_bytes": 449,
+        "receipt_sha256": "65980195bb7ef3907a85eb696f3a194e046c4d5e7d782107f682f728b99ff9d3",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "6bf436",
+            "exit_code": 0,
+            "original_token_count": 50
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_4a31a18b7ec249f4905840a3094a214a",
+        "name": "send_message",
+        "namespace": "collaboration",
+        "call_line": 231,
+        "timestamp": "2026-12-08T00:38:27.383Z",
+        "source_bytes": 599,
+        "source_sha256": "b0118c793298d52fb5299e12de75d48f9f862318872e939648521f51cf91e1f5",
+        "target": "/root",
+        "task_name": null,
+        "receipt_line": 234,
+        "receipt_timestamp": "2026-12-08T00:38:27.418Z",
+        "receipt_bytes": 0,
+        "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": true,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_65bfb05e23da4b90bcf58d2d544e3e3f",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 236,
+        "timestamp": "2026-12-08T00:38:37.391Z",
+        "source_bytes": 1194,
+        "source_sha256": "920dce34730c96ab44516d86eb4f4bc5807dacfb8449a3661e381cf4d08a070e",
+        "receipt_line": 243,
+        "receipt_timestamp": "2026-12-08T00:38:38.049Z",
+        "receipt_bytes": 5822,
+        "receipt_sha256": "bf50ab34b682f30f5bcfa675db55735c730ccbf0eb1141ddfa69412152b48f79",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "15a345",
+            "exit_code": 0,
+            "original_token_count": 765
+          },
+          {
+            "chunk_id": "d4af1b",
+            "exit_code": 0,
+            "original_token_count": 0
+          },
+          {
+            "chunk_id": "6d70be",
+            "exit_code": 0,
+            "original_token_count": 0
+          },
+          {
+            "chunk_id": "769422",
+            "exit_code": 0,
+            "original_token_count": 0
+          },
+          {
+            "chunk_id": "1c35c5",
+            "exit_code": 0,
+            "original_token_count": 363
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_6b37e4d86a4045979c160ce992b64478",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 247,
+        "timestamp": "2026-12-08T00:38:45.112Z",
+        "source_bytes": 692,
+        "source_sha256": "75a450178e22fc213de74b988d39f61ce1f3ccd1c399a7b3ec520e96288651a2",
+        "receipt_line": 253,
+        "receipt_timestamp": "2026-12-08T00:38:45.207Z",
+        "receipt_bytes": 9511,
+        "receipt_sha256": "230323f8786945889d4312814eddbb9d6932b4a5af70785b76b80f493060ba4e",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "a7c445",
+            "exit_code": 0,
+            "original_token_count": 546
+          },
+          {
+            "chunk_id": "036cc8",
+            "exit_code": 0,
+            "original_token_count": 189
+          },
+          {
+            "chunk_id": "684c03",
+            "exit_code": 0,
+            "original_token_count": 1226
+          },
+          {
+            "chunk_id": "587e21",
+            "exit_code": 0,
+            "original_token_count": 50
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_0b29417e48744271b9b2d7c88fa096f1",
+        "name": "send_message",
+        "namespace": "collaboration",
+        "call_line": 257,
+        "timestamp": "2026-12-08T00:39:02.580Z",
+        "source_bytes": 1323,
+        "source_sha256": "b7524b648fbbec777bb4154eadd0d6e40d10e1bf4b3c97662bf90ddf37c435cb",
+        "target": "/root",
+        "task_name": null,
+        "receipt_line": 260,
+        "receipt_timestamp": "2026-12-08T00:39:02.585Z",
+        "receipt_bytes": 0,
+        "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": true,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_ebb7ebd0b4574c62985a75cfd763f255",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 264,
+        "timestamp": "2026-12-08T00:39:19.167Z",
+        "source_bytes": 1065,
+        "source_sha256": "9ae00683fd5fd9a228dd9b85f01eff8a1adb83c7e675c2c7834c089428a4a6d3",
+        "receipt_line": 267,
+        "receipt_timestamp": "2026-12-08T00:39:19.405Z",
+        "receipt_bytes": 1460,
+        "receipt_sha256": "9af8c77f68194f2de7fe4c88fcab9db33e8f8a763e0b369f42903e8fd8621266",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "661c9e",
+            "exit_code": 0,
+            "original_token_count": 301
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_6c492b0dda214d2b954599c92b36589a",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 271,
+        "timestamp": "2026-12-08T00:39:24.420Z",
+        "source_bytes": 377,
+        "source_sha256": "83b5abac86dde03a5e90d47060d4b70387384b05b9e76050ed95e6a0fdd6d4e3",
+        "receipt_line": 274,
+        "receipt_timestamp": "2026-12-08T00:39:24.523Z",
+        "receipt_bytes": 1209,
+        "receipt_sha256": "a20723b9c95a6e2757c39ef30eb5581265a78be3fce556e232d42446a7be0883",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "6b4005",
+            "exit_code": 0,
+            "original_token_count": 232
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_9de8e8bf7405410ba65271b9be9fa433",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 278,
+        "timestamp": "2026-12-08T00:39:28.946Z",
+        "source_bytes": 187,
+        "source_sha256": "cc023fb2e8103af6ffacb07b9ef51502f6b2fe6936fad4c6bb93a7ef607247d4",
+        "receipt_line": 281,
+        "receipt_timestamp": "2026-12-08T00:39:29.341Z",
+        "receipt_bytes": 302,
+        "receipt_sha256": "a1909deb7c227d49543e2cf9e3e8a8b46914b49e5e7fecab19187c807f6e23bd",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "b01186",
+            "exit_code": 0,
+            "original_token_count": 15
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_cf9b7cddbafe45a380e98abb705d53d8",
+        "name": "send_message",
+        "namespace": "collaboration",
+        "call_line": 285,
+        "timestamp": "2026-12-08T00:39:34.342Z",
+        "source_bytes": 963,
+        "source_sha256": "5e27cb6ed5f51d3aa77bd250b1905241e75a923a7fbdc711fce5dbdaa171be93",
+        "target": "/root",
+        "task_name": null,
+        "receipt_line": 288,
+        "receipt_timestamp": "2026-12-08T00:39:34.351Z",
+        "receipt_bytes": 0,
+        "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": true,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_8bf8644030ff48799c320fbb85e3bd77",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 294,
+        "timestamp": "2026-12-08T00:39:44.529Z",
+        "source_bytes": 683,
+        "source_sha256": "ee56b80df93f8702b1fe7d1fe4ffe8fb979c97381dce777c52abc9eab3e2ccfc",
+        "receipt_line": 297,
+        "receipt_timestamp": "2026-12-08T00:39:44.663Z",
+        "receipt_bytes": 2992,
+        "receipt_sha256": "813063e1e2e2fdc00d6468d24a9edeee08d5188a918eb65a6338100b54c4375c",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "23d364",
+            "exit_code": 0,
+            "original_token_count": 663
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_5638dff09e4b4f4f9269f51696e63049",
+        "name": "wait_agent",
+        "namespace": "collaboration",
+        "call_line": 301,
+        "timestamp": "2026-12-08T00:39:48.745Z",
+        "source_bytes": 20,
+        "source_sha256": "cca428700bd0ca10a53960e042b27d423e4245274e9a166c2d70c50ce3fb1a0c",
+        "receipt_line": 304,
+        "receipt_timestamp": "2026-12-08T00:39:49.422Z",
+        "receipt_bytes": 47,
+        "receipt_sha256": "c5036fa363edd4e81ed171ea55d46d3f9a341014c27a26814313b4c5c1ffaf82",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_d49ec4538fac4c68aac60342d81c4295",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 312,
+        "timestamp": "2026-12-08T00:40:19.225Z",
+        "source_bytes": 445,
+        "source_sha256": "ceaeeead3bfdd648b25403bfdceca190d58b616f1fcc1757f089c73db0a1376d",
+        "receipt_line": 314,
+        "receipt_timestamp": "2026-12-08T00:40:19.231Z",
+        "receipt_bytes": 23,
+        "receipt_sha256": "70f42c38db3ab199be36d3551e08f2e0cc9c30bcff06a3cc86ddfa7ce2896e0c",
+        "aborted_before_dispatch": true,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": [],
+        "same_source_nonaborted_receipts": [
+          {
+            "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+            "call_id": "call_0fd4368d466244eaa0b062869548d6a6",
+            "call_line": 318,
+            "receipt_line": 321
+          }
+        ]
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_0fd4368d466244eaa0b062869548d6a6",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 318,
+        "timestamp": "2026-12-08T00:40:25.013Z",
+        "source_bytes": 445,
+        "source_sha256": "ceaeeead3bfdd648b25403bfdceca190d58b616f1fcc1757f089c73db0a1376d",
+        "receipt_line": 321,
+        "receipt_timestamp": "2026-12-08T00:40:25.138Z",
+        "receipt_bytes": 4576,
+        "receipt_sha256": "14fe960ca60e4cb08b20d923b456edac6bd1520fda16e04e9b15b63e089d3589",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "6bbe23",
+            "exit_code": 0,
+            "original_token_count": 1066
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_30fda6594178473190298883e2285593",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 325,
+        "timestamp": "2026-12-08T00:40:58.540Z",
+        "source_bytes": 3258,
+        "source_sha256": "8780c014adc375522f1497dd6a3b37fea54e911139cc7f19c352366b811102ce",
+        "receipt_line": 328,
+        "receipt_timestamp": "2026-12-08T00:40:58.902Z",
+        "receipt_bytes": 346,
+        "receipt_sha256": "b946aeb1f63c37879547507fbbb863d76652e91b39ff997105cc1f3b598190a0",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "bd311c",
+            "exit_code": 1,
+            "original_token_count": 24
+          }
+        ],
+        "nonzero_exec_exit": true,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      },
+      {
+        "thread": "01a25316-0e95-7c73-bfee-9c28f001a0f7",
+        "turn": "01a25316-0ec0-7a01-b8ae-14fdc4302001",
+        "call_id": "call_edc778b3fada41d089f217631241bcd1",
+        "name": "exec",
+        "namespace": null,
+        "call_line": 332,
+        "timestamp": "2026-12-08T00:41:03.526Z",
+        "source_bytes": 316,
+        "source_sha256": "b3cceda267fc9e8bee2df6b4791136f9a0bed84b68b7f28236f5a55bb4084cf4",
+        "receipt_line": 335,
+        "receipt_timestamp": "2026-12-08T00:41:03.658Z",
+        "receipt_bytes": 629,
+        "receipt_sha256": "60e15ff3e36cbe7f8f5054fd12bdedc499092474d72b21042a997fde31468507",
+        "aborted_before_dispatch": false,
+        "empty_acknowledgement": false,
+        "nested_exec_metadata": [
+          {
+            "chunk_id": "66cc5a",
+            "exit_code": 0,
+            "original_token_count": 95
+          }
+        ],
+        "nonzero_exec_exit": false,
+        "script_syntax_error": false,
+        "output_truncated": false,
+        "truncated_exec_chunks": [],
+        "agent_capacity_limit": false,
+        "agent_not_found": false,
+        "script_running_cell_ids": []
+      }
+    ],
+    "result_limit": "Fixed cap contains read-only git inspections and failed pre-write inventory guard; no commit/push outcome is asserted. Later outcomes are outside the checkpoint."
+  },
+  "log_cohort_scope_note": "Immediate152 parent log cohort checked for retention at final read time. New log ID/time bounds fixed at preserved154 preflight. Other historical or root-independent old-plus-frozen cohorts are separate.",
+  "ledger_unchanged": {
+    "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/interruption-reconciliation-2026-12-06.md",
+    "bytes": 508156,
+    "sha256": "d59a2b791e5951f6e6e5be0d7cc4449c182e701bb693cd373cbc375bd59ea406"
+  },
+  "historical_scope_exceptions": {
+    "artifact": "progression-jacobi-interval-audit-creator-closure-2026-12-07.json",
+    "known_diagnostics": [
+      "d3909f",
+      "1fa701"
+    ],
+    "scope": "Historical ciphertext-prefix display exceptions preserved by reference. No new sealed values displayed, decrypted, or interpreted by this continuation helper."
+  },
+  "independent_pin_check_report": {
+    "status": "No independent full checkpoint pass claimed; root verification remains separate.",
+    "narrow_status_review": "Existing pin_check child checked four nonzero calls/six chunks and publication-agent actions within the fixed cap; no edits. No full independent audit pass claimed."
+  },
+  "truncated_output_bindings": [
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "turn": "01a252fc-1507-77b0-b956-a96d069b3fe3",
+      "call_id": "call_e4a3f0dbf8d14c6e933fbd2a4b7c9c1a",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 2972,
+      "timestamp": "2026-12-08T00:18:53.016Z",
+      "source_bytes": 105,
+      "source_sha256": "d82240c632f6b6f1829d01de0d914afc44d1ac92ba9c0e14607f3d92346f02c1",
+      "inherited_pending": true,
+      "receipt_line": 2975,
+      "receipt_timestamp": "2026-12-08T00:18:54.615Z",
+      "receipt_bytes": 7898,
+      "receipt_sha256": "004435338dae04431470ef105eb8c8d0a36aa2b6bc1dc96bf60f0418fa33fefb",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "6cf103",
+          "exit_code": 0,
+          "original_token_count": 2156
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "6cf103"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    },
+    {
+      "thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "turn": "01a252e3-9d92-7712-b628-da90bbca2e5e",
+      "call_id": "call_14c18359ac98425ca0b13ee6dad57493",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 32094,
+      "timestamp": "2026-12-08T00:28:25.903Z",
+      "source_bytes": 1086,
+      "source_sha256": "d1113cb88e689cd25799856d4ec423a44c8b17ff2c85e0c6e7ba465f55bd7e89",
+      "receipt_line": 32098,
+      "receipt_timestamp": "2026-12-08T00:28:26.033Z",
+      "receipt_bytes": 20912,
+      "receipt_sha256": "46befd19e015f9c7c271716dcff0efbfebbf03e3fbedb5c0debf571ec8d192d6",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "4b688a",
+          "exit_code": 0,
+          "original_token_count": 11903
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "4b688a"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    },
+    {
+      "thread": "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "turn": "01a25318-1981-7bb0-9f29-97f86c877ce6",
+      "call_id": "call_cb6f0f2072214cad82f39a9bb5aaf67c",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 3142,
+      "timestamp": "2026-12-08T00:41:30.565Z",
+      "source_bytes": 106,
+      "source_sha256": "e87de074e0b68272e3ae050af6ab5ffdca39f24289ecfc8c48440731b93f42c4",
+      "receipt_line": 3144,
+      "receipt_timestamp": "2026-12-08T00:41:30.667Z",
+      "receipt_bytes": 7380,
+      "receipt_sha256": "031cbc0129ddea17b5343c9f82bf7605a054e279490f67282e2c4e12b2690e61",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "938086",
+          "exit_code": 0,
+          "original_token_count": 1748
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "938086"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "turn": "01a25309-cb84-7ab0-ad77-87f0bb0d9078",
+      "call_id": "call_7b784c92aaf54d1fa3837b005aa85111",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 2082,
+      "timestamp": "2026-12-08T00:24:53.035Z",
+      "source_bytes": 573,
+      "source_sha256": "fbbfc142dfc4ee2b3b5478429bb993d760f548822faccb65012520fe678c826a",
+      "receipt_line": 2087,
+      "receipt_timestamp": "2026-12-08T00:24:53.425Z",
+      "receipt_bytes": 28054,
+      "receipt_sha256": "da20df082639b1d6b1bcddb4808220591f05eceae67dff055a05dadfb01031be",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "94e953",
+          "exit_code": 0,
+          "original_token_count": 16538
+        },
+        {
+          "chunk_id": "e18516",
+          "exit_code": 0,
+          "original_token_count": 1783
+        },
+        {
+          "chunk_id": "7e2fb2",
+          "exit_code": 0,
+          "original_token_count": 891
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "94e953"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    },
+    {
+      "thread": "01a2527a-096d-7610-94d1-12cf678df490",
+      "turn": "01a25309-cb84-7ab0-ad77-87f0bb0d9078",
+      "call_id": "call_eb3d3e71ec344e5ea6cf8223295fb57b",
+      "name": "exec",
+      "namespace": null,
+      "call_line": 2122,
+      "timestamp": "2026-12-08T00:26:17.309Z",
+      "source_bytes": 636,
+      "source_sha256": "4cf09c34cd3912024dd9206604c5b7e45ed77f0b33d221c89f5d46c9980b420b",
+      "receipt_line": 2127,
+      "receipt_timestamp": "2026-12-08T00:26:17.356Z",
+      "receipt_bytes": 37713,
+      "receipt_sha256": "dcbaf88c7d60072a3c6947271decad1469f2fa9fc72da6223e9a91dcd7079aa8",
+      "aborted_before_dispatch": false,
+      "empty_acknowledgement": false,
+      "nested_exec_metadata": [
+        {
+          "chunk_id": "85724a",
+          "exit_code": 0,
+          "original_token_count": 3311
+        },
+        {
+          "chunk_id": "6c6067",
+          "exit_code": 0,
+          "original_token_count": 1794
+        },
+        {
+          "chunk_id": "a9deed",
+          "exit_code": 0,
+          "original_token_count": 4950
+        }
+      ],
+      "nonzero_exec_exit": false,
+      "script_syntax_error": false,
+      "output_truncated": true,
+      "truncated_exec_chunks": [
+        "a9deed"
+      ],
+      "agent_capacity_limit": false,
+      "agent_not_found": false,
+      "script_running_cell_ids": []
+    }
+  ],
+  "agent_delivery_metadata_scope": {
+    "count": 212,
+    "scope": "Structural delivery and opaque record hashes only."
+  },
+  "inherited_session_exceptions": [
+    {
+      "session_id": 47261,
+      "thread": "01a25195-1ac1-7ea3-8e7a-f1996f544d4c",
+      "closure": {
+        "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/small-residue-factor-moments-audit-creator-closure-2026-12-07.json",
+        "bytes": 34688,
+        "sha256": "e8bda31991215b6039ac0fc062a3b8621b9a7e789ef8bfbe6bf2ba254ae3855d"
+      },
+      "status": "stop_requested_no_terminal_receipt",
+      "scope": "Inherited read-only file enumeration stop evidence; no terminal receipt or complete enumeration is asserted. Current root process-status check is separately classified from its public receipt."
+    }
+  ],
+  "bounded_preflight": {
+    "artifact": {
+      "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-window-preflight-2026-12-07.json",
+      "bytes": 1453772,
+      "sha256": "47373df974492155423bc105fcc4e851842b6552b11f9a08ecb5d46349bf7801"
+    },
+    "content_threads": [
+      "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+      "01a24e92-b7b9-7c53-b3f6-87a40ecbd63a",
+      "01a24e92-c0c0-70e1-ac95-16c2942965ee",
+      "01a24e92-c9a5-7e91-802c-e3773b5a8018",
+      "01a24fc5-7687-7e90-ba1e-22379e12ba45",
+      "01a21464-91c8-75c0-8de2-0c67f5168ad8",
+      "01a250fc-da6b-7e43-aa23-02df25ed6d69",
+      "01a250e9-0ac3-7ea3-82a0-dd76b63000b7",
+      "01a25185-299e-7513-95ec-588f0abdf51b",
+      "01a25185-6e49-74d3-8f20-9b5a89b311f5",
+      "01a25191-db96-7fe2-b999-d7ce8c739846",
+      "01a25195-1ac1-7ea3-8e7a-f1996f544d4c",
+      "01a251a0-9694-73e1-a933-d493c3d78ba0",
+      "01a251a1-0114-7993-9ac7-e8d9e30fe529",
+      "01a25201-92b0-7a01-bb3d-18ed4720c200",
+      "01a25202-0243-7732-ad1e-a901fdc4db3f",
+      "01a2526d-67ef-7022-8763-7353a1a207ca",
+      "01a2527a-096d-7610-94d1-12cf678df490",
+      "01a2527a-b25e-7f43-8a4b-af0a79afdc9c",
+      "01a252d0-aca3-7e83-9eb7-bb3316d72ebf",
+      "01a252f9-c7e6-7652-80c2-708eabb363a8",
+      "01a252fa-1411-75a2-a0b9-45d55bb0dcbe",
+      "01a25316-0e95-7c73-bfee-9c28f001a0f7"
+    ],
+    "fixed_trace_caps": {
+      "01a24e91-f095-7901-9bcd-6ce96cb22e5d": {
+        "snapshot_bytes": 105060853,
+        "snapshot_lines": 32479,
+        "snapshot_sha256": "52a1c9f4930933aead394c99c91ebbea942aeca8b34e73bd51a68caac5726c43"
+      },
+      "01a24e92-b7b9-7c53-b3f6-87a40ecbd63a": {
+        "snapshot_bytes": 36193537,
+        "snapshot_lines": 11561,
+        "snapshot_sha256": "0e1ce7462b84ea060abd1b9e9861e5dc4c37c9ab1d706d52b2a4cc8277b6d631"
+      },
+      "01a24e92-c0c0-70e1-ac95-16c2942965ee": {
+        "snapshot_bytes": 29834392,
+        "snapshot_lines": 9010,
+        "snapshot_sha256": "ae0f7d3600a938dcf1bf5577bc4a06cef4fddfb991fb21974d241c495d9efe84"
+      },
+      "01a24e92-c9a5-7e91-802c-e3773b5a8018": {
+        "snapshot_bytes": 10321367,
+        "snapshot_lines": 3082,
+        "snapshot_sha256": "70e79dc57737c5713aedf06e51747d83bc3bda837b89b3e38dcbdf4041c6d533"
+      },
+      "01a24fc5-7687-7e90-ba1e-22379e12ba45": {
+        "snapshot_bytes": 26393931,
+        "snapshot_lines": 7732,
+        "snapshot_sha256": "92054974a9933339cf53719abd823dbbeabf56cc8798a290a6cc585e4bcbeadc"
+      },
+      "01a21464-91c8-75c0-8de2-0c67f5168ad8": {
+        "snapshot_bytes": 1204883068,
+        "snapshot_lines": 336921,
+        "snapshot_sha256": "f41da20546439057d39da913ddbbd9756d6850c8f998d770c061a917487d502a"
+      },
+      "01a250fc-da6b-7e43-aa23-02df25ed6d69": {
+        "snapshot_bytes": 13120952,
+        "snapshot_lines": 3491,
+        "snapshot_sha256": "93045c4ea490c30231dc6959adebb3d9a6c6205b7b53ec1400a0cfcd82671731"
+      },
+      "01a250e9-0ac3-7ea3-82a0-dd76b63000b7": {
+        "snapshot_bytes": 8457476,
+        "snapshot_lines": 3138,
+        "snapshot_sha256": "87ffbdb86f8fbdb7bdf7dc7be910a7fb09ef4e17f800e2bb3f465dbe98cbe5e7"
+      },
+      "01a25185-299e-7513-95ec-588f0abdf51b": {
+        "snapshot_bytes": 6372500,
+        "snapshot_lines": 2073,
+        "snapshot_sha256": "e993ec689788e51c435c923f40bc3162953b4fbbe0fac56ad23fc0c967bdf652"
+      },
+      "01a25185-6e49-74d3-8f20-9b5a89b311f5": {
+        "snapshot_bytes": 1014727,
+        "snapshot_lines": 403,
+        "snapshot_sha256": "6d31847be32401eaf9e4b5a43b8a6ea95f20ba3f641ba2c931eb91fad3d406b4"
+      },
+      "01a25191-db96-7fe2-b999-d7ce8c739846": {
+        "snapshot_bytes": 704272,
+        "snapshot_lines": 253,
+        "snapshot_sha256": "97a03e87ba1aed3225dc9ecacb158fd2c892f9cd5541e9dff34f22b51ffda0c6"
+      },
+      "01a25195-1ac1-7ea3-8e7a-f1996f544d4c": {
+        "snapshot_bytes": 9036063,
+        "snapshot_lines": 3032,
+        "snapshot_sha256": "e6b235153f09ea09c6ef2638326e89092e9855565574682dcd5ca00e243a23c5"
+      },
+      "01a251a1-0114-7993-9ac7-e8d9e30fe529": {
+        "snapshot_bytes": 881628,
+        "snapshot_lines": 442,
+        "snapshot_sha256": "faeaba889aa638b075ebbbabf6dbf196d98bf88235cbf185c0d0e1cfd8581485"
+      },
+      "01a25201-92b0-7a01-bb3d-18ed4720c200": {
+        "snapshot_bytes": 10940190,
+        "snapshot_lines": 2387,
+        "snapshot_sha256": "029d0b51d521af43d84b072554266b1437c07ea3be82d8bef6b32b429a8a9cdb"
+      },
+      "01a25202-0243-7732-ad1e-a901fdc4db3f": {
+        "snapshot_bytes": 1703642,
+        "snapshot_lines": 375,
+        "snapshot_sha256": "f444ae9995297d2001582c637fbf2194ede44a5de051fbf3d8381413c0d117e3"
+      },
+      "01a2526d-67ef-7022-8763-7353a1a207ca": {
+        "snapshot_bytes": 704971,
+        "snapshot_lines": 355,
+        "snapshot_sha256": "d68f3d4c6ff6719d6a4ce9754049356677fb5194366df878e39a6dad5817aae9"
+      },
+      "01a2527a-096d-7610-94d1-12cf678df490": {
+        "snapshot_bytes": 11989142,
+        "snapshot_lines": 2297,
+        "snapshot_sha256": "640ce04ca0e59907ea18f40146827990ea4e89012f64540eec212102e244127e"
+      },
+      "01a2527a-b25e-7f43-8a4b-af0a79afdc9c": {
+        "snapshot_bytes": 1187319,
+        "snapshot_lines": 416,
+        "snapshot_sha256": "0edd92c10c900ee3ae52960a3e691f184c0af2b00c687879c6642df29b4ca92f"
+      },
+      "01a252d0-aca3-7e83-9eb7-bb3316d72ebf": {
+        "snapshot_bytes": 4989985,
+        "snapshot_lines": 936,
+        "snapshot_sha256": "aaa242e7a05da5a5314dad79c0dfb6548764898f377645a14ad07ebf1696cc99"
+      },
+      "01a252f9-c7e6-7652-80c2-708eabb363a8": {
+        "snapshot_bytes": 1101441,
+        "snapshot_lines": 526,
+        "snapshot_sha256": "2d92ecef37b8c90bbe5c05cecd14f6d1c055a77a24dab0c8e125bf6100860e89"
+      },
+      "01a252fa-1411-75a2-a0b9-45d55bb0dcbe": {
+        "snapshot_bytes": 622142,
+        "snapshot_lines": 318,
+        "snapshot_sha256": "6a43948245fc6011a8e0d8b9e06628914887c5e178fa2961d3b4818ad978b7d2"
+      },
+      "01a25316-0e95-7c73-bfee-9c28f001a0f7": {
+        "snapshot_bytes": 1712776,
+        "snapshot_lines": 336,
+        "snapshot_sha256": "aa25164ab14721b4890026dcae2f4e60dfa83738cbc3541ead635f2fb738ef72"
+      }
+    },
+    "fixed_log_bound": {
+      "maximum_id": 588760347,
+      "through_ts": 1796690489
+    },
+    "scope": "Non-self public content and application-log ID/time bounds fixed before literal preflight; self administrative trace remains live until creator snapshot. State/status observations and retention presence are read-time metadata. Later non-self bytes are explicitly outside this checkpoint."
+  },
+  "schema_notes": [
+    "Additive bounded_preflight and per-trace fixed_preflight_cap/bytes_outside_bound_at_open fields disclose fixed non-self content limits. size_at_open remains actual physical size. Parent proof/prefix/public-pair schema unchanged.",
+    "ordinary_add_attempts preserves literal_header and literal_target separately from target_path. Relative headers are never resolved against an assumed cwd.",
+    "Relative target_path is either an explicit configured artifact mapping or null with path_resolution=unresolved_relative.",
+    "A literal_snapshot can preserve original body bytes even when the explicitly observed current artifact differs; equality is stated separately and does not infer write causation.",
+    "Three yielded sessions closed with expected exit0; creator poll beyond cap is added in additional_session_poll_bindings.",
+    "Four literal originals preflighted before freeze, all matching current snapshots. Prior152 nine originals remain immutable inherited pins.",
+    "No frozen pending calls; exactly the already-launched creator20097 poll/terminal is added. Published153 and154 are the two new proof pins."
+  ],
+  "limits": [
+    "Retained coverage only;4443 absent rows concern immediate152 log cohort, not every historical cohort.",
+    "Historical47261 missing-terminal exception remains unchanged; process absence is not a terminal receipt.",
+    "Five frozen truncated outputs do not imply execution failure.",
+    "Two published files integrity-pinned; no mathematical evaluator or source theorem established by this audit.",
+    "No lost-work conclusion beyond retained evidence; no recorded source executed.",
+    "Closure creator terminal is separately observed after this sidecar is written."
+  ]
+}

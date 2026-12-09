@@ -1,0 +1,43 @@
+# A compact joint four-track construction
+
+Let \(N\) be odd and sufficiently large, and let \(\alpha,\beta\in\mathbf Z^4\) each have squared norm \(N\). Each has either a unique odd coordinate (\(N\equiv1\bmod4\)) or a unique even coordinate (\(N\equiv3\bmod4\)). Assume these exceptional coordinates have different indices. Every equal-norm orthogonal pair on this shell meets the assumption: equal exceptional indices would give \(\alpha\cdot\beta\equiv1\bmod2\).
+
+There is one block layout depending only on \(N\) with the following two realizations. A site in either output word is a signed coordinate vector. Both words have length \(N\) and their sums are \(\alpha,\beta\). Write \(B(x)=[F(x),G(x)]\), and take cyclic shifts. For \(b\gg N/\log N\):
+
+1. One realization has \(F(x)\cdot G(x)=0\) at every site and zero individual autocorrelations at every \(0<|s|<b\).
+2. Another realization has the **entire two-by-two correlation matrix**
+   \[
+   \sum_{x\bmod N} B(x)^{\mathsf T} B(x+s)=
+   \begin{cases}NI_2&s=0,\\0&0<|s|<b.\end{cases}
+   \]
+   The two columns at one site can then be parallel.
+
+Either description and any indexed site can be computed in polynomially many bit operations in \(\log N\). In particular, the joint short-shift orthogonality in the second conclusion accommodates arbitrary prescribed shell vectors of the indicated parity types. Their scalar product after summing all sites can be nonzero.
+
+## Blocks and one fixed layout
+
+Use the [dyadic Golay construction and separated-block proof](/Users/sasha/butson_towers/theory/proofs/cyclic_zero_correlation_zone.md). A length-\(d=2^a\) binary Golay pair \(A,B\) gives the signed coordinate word \(G=((A+B)/2,(A-B)/2)^{\mathsf T}\) in a two-coordinate plane. Its mate \(H=v^{d-1}(-G_2^*,G_1^*)^{\mathsf T}\) reverses and turns the word. With \(M=[G,H]\) and star denoting transpose and \(v\mapsto v^{-1}\), one has \(M^*M=dI_2\) as Laurent polynomials. If \(d=q^2\) with \(q\) a power of two then \(M(1)\) is \(q\) times a signed permutation matrix. Indeed an integral pair of squared length \(4^j\) has exactly one nonzero coordinate, by division by four until its squared length is one. Orthogonality assigns the other column to the other axis.
+
+Fix \(C=128\), let \(b\) be the largest power of four at most \(N/(C\lceil\log_2(2N)\rceil)\), and put \(L=\sqrt b=2^s\), \(K=\lceil\sqrt N/(2L)\rceil\). Work first with abstract coordinate labels partitioned into two planes \(P,Q\). For each of the four labels reserve two tiles of length \(q^2\) for each \(q=1,2,\ldots,2^{s-1}\) ranging over powers of two. Also reserve \(K\) pairs at \(q=L\) for each label. The type of these tiles is the plane of the label. In addition reserve one singleton of type \(Q\), and, for \(N\equiv3\bmod4\), two singletons of type \(P\).
+
+The length \(W\) reserved so far is odd and at most \(8(b/3+Kb)+3=O(\sqrt{Nb}+b)=o(N)\). Take \(a=2\lfloor(N-W)/(4b)\rfloor\) large tiles of length \(b\) in each plane, each run having even size. The unfilled length \(r=N-W-2ab\) is even and below \(4b\). Write \(r/2\) in binary, using at most one copy of \(b\) and smaller powers of two. Reserve a pair of filler tiles of that length for each summand, of type \(P\).
+
+Put the large tiles on the circle in the order \(P^aQ^a\). Place each smaller reserved tile (including both members of a pair, even when their length equals \(b\)) in its own interior gap between two large tiles of the opposite type. There are enough gaps: the number of reserved tiles is at most \(8(K+s)+3+2(1+\log_2 b)\), bounded by \(6\log_2(2N)+O(\sqrt{\log N})\), while \(a\ge(C/2)(1-o(1))\log_2(2N)-2\). Choose a fixed order for this placement. Each gap contains at most one tile. Two distinct small tiles are separated by a whole large tile. These assertions concern the geometry in both realizations.
+
+## Encoding and orthogonality
+
+For the two-by-two assertion, identify abstract \(Q\) with the span of the two exceptional axes; \(P\) uses the remaining axes. For either parity type each target has one odd coordinate in \(Q\); these two odd axes are distinct. The reserved \(Q\) singleton contributes the corresponding signed unit in each output. If \(N\equiv3\bmod4\), the two positions in \(P\) carry its two odd units in each target, in opposite axis orders for the two outputs. The two singleton columns at each of these sites are perpendicular. Use the signs of the required coordinates.
+
+Pair channel \(i\) in the first word with \(\pi(i)\) in the second, where \(\pi\) exchanges the two axes within each plane. In each pair of length-\(q^2\) tiles reserved for \(i\), the two matrix columns have sums along \(i,\pi(i)\), respectively. The independent column signs on the two tiles permit independent contributions \(0,+2q,-2q\) on these two axes. For each coordinate, write the half-magnitude after reserving the odd unit as a quotient by \(L\) and its binary remainder. The \(K\) largest digit pairs suffice since the initial magnitude is at most \(\sqrt N\). Use the resulting digits and coordinate signs independently in both outputs. Opposite signs in unused slots cancel. The large tiles within a run alternate the signs of one canonical \(M\) embedded in its plane. Use opposite copies of a common \(M\) in each pair of filler tiles. Their total sums vanish.
+
+The correlation of the matrix columns within one tile is supported at zero by \(M^*M=dI_2\), also valid when permuting or negating the columns. A singleton has the same identity in its own two-plane. Distinct tiles in opposite planes have identically zero cross correlations. For two consecutive large tiles in the same plane the cross Laurent product is constant, even after sign choices. Their start positions differ by at least \(b\), including when a reserved tile separates them, so their contribution is zero at \(0<|s|<b\). Other tile pairs with a large tile between their ends on both arcs cannot meet at these lags. Sum these contributions to obtain the stated two-by-two equation.
+
+For the sitewise version, instead identify the exceptional axis of \(\alpha\) with a coordinate in \(Q\) and the exceptional axis of \(\beta\) with one in \(P\), possible since they differ. At tiles of nominal type \(P\), use the plane \(P\) for \(F\) and \(Q\) for \(G\). At nominal \(Q\) tiles, use \(Q\) for \(F\) and \(P\) for \(G\). Both words now have the required one odd singleton in their own plane corresponding to nominal \(Q\); if \(N\equiv3\bmod4\) the two others belong to their plane corresponding to nominal \(P\). Match the two channels of each nominal plane with the two channels for the second word by an arbitrary bijection. Independent single-column Golay blocks encode the same digits as above. For each word use equal canonical single-column blocks up to sign throughout each large run. The scalar autocorrelation proof on its own planes is the preceding tile-pair argument applied to one column. At each site the words use orthogonal coordinate planes. This establishes the first realization.
+
+The number of tiles is \(O(\log N)\). The explicit binary recursion halves the length when looking up an entry of either binary Golay word; for a mate first reverse the supplied index. Block positions, digit choices and both channel maps use polynomially many bits. Sums can be evaluated from the tile data, and site lookup with these data takes polynomial time in \(\log N\). Neither operation expands a length-\(N\) word.
+
+## The paid sampling law
+
+For distinct odd primes \(p,q\) with \(N=pq\), the [uniform shell and twin counts](uniform-four-square-and-orthogonal-twins.md) give an expected-polynomial-bit sampler on \(8(p+1)(q+1)\) points. Coordinate symmetry makes each exceptional index equally probable. For a given \(\alpha\), independently draw \(\beta\) from that shell and repeat until its exceptional index differs, with acceptance \(3/4\). Conditional on \(\alpha\), this samples exactly uniformly among \(6(p+1)(q+1)\) points. Compile the resulting pair using either of the layouts above.
+
+Every shell twin survives the parity selection. Testing for a twin first and then applying the two coordinate gcds has joint successful-twin probability between \(4/[6(p+1)(q+1)]\) and \(24/[6(p+1)(q+1)]\) on each fixed \(\alpha\). For \(p,q\equiv3\bmod4\), the twelve successful twins give exactly \(2/[(p+1)(q+1)]\). These bounds count the declared twin event and allow the reference shell sampler to reject early gcd flags. The new compiler prices the descriptions and realizes the correlations, while the acquisition law still uses order \(N\) independent trials for a successful twin. Conditional uniform sampling directly among the twins remains open.

@@ -1,0 +1,21 @@
+{
+  "source": "check-trace-product-divisor-expansion.py",
+  "source_sha256": "5ed0c1c526e8282e78687378043ed423e632c8fd691200fe9230ab0e009638db",
+  "recovered_from_aborted_public_call": "call_27a15ac4791049be81f593063d5ed2f9",
+  "original_public_call_sha256": "d8612d14e0ef08db9ca1ec090d11265191f6e667d380c108f2aa779fa720fa92",
+  "exact_cases": 216,
+  "precision_bits": 8,
+  "moduli": [
+    9,
+    15,
+    21,
+    35,
+    45,
+    75,
+    81,
+    105
+  ],
+  "stdout": "216 exact full precision product divisor checks\n",
+  "exit_code": 0,
+  "scope": "Fixed toy fixtures check equation (4) modulo 256 and all supplied-divisor floor counts. Direct divisor enumeration and gcd counts are reference calculations, not target-cost acquisition."
+}

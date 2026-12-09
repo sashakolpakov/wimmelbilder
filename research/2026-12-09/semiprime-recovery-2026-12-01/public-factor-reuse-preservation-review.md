@@ -1,0 +1,17 @@
+# Public factor reuse: preservation and scope review
+
+Verdict: PASS, no correction. This is a preservation and ordinary scope review, not a new theorem or formal verification.
+
+The ledger `/Users/sasha/rumor/semiprime-recovery-2026-12-01/public-factor-reuse-review-2026-12-06.json` is 9,066 bytes, SHA256 `a11e7ca2f7834293370de5e6672f394f8c1bccc89668d565aeb4eeb0571bb553`. Its hash was checked before and after review.
+
+All seven payload sizes and hashes match. The three current source/destination pairs are byte-for-byte equal. Both completed inputs match. The prior receiving ledger is exact; its seven distinct direct bindings equal the current revalidated list, and its copy pair is correctly recorded and byte-for-byte exact. Altogether 25 bound observations covering 19 distinct paths passed, besides the current ledger. All eight local Markdown link occurrences in the seven payloads resolve. This is direct prior-binding verification, not a recursive audit of every older checkpoint.
+
+I read ENTIRE the ROOT review (4,555 bytes, SHA256 `0bafb3c6c5146e95f16cae72413867ae1e75e715a120f3eeb09218f4a411b47d`), final expected-cost addendum (6,735 bytes, SHA256 `b1bc1df9d251dec624635defc0042fd2d10bf67b7060c10603a0fcac51b09995`), and its saved whole review (4,099 bytes, SHA256 `0c85d20966800b8c971b830ab0ad4e9ff8112599a0febe4471aac99596dbe4dd`). The application `32560a9ae084668c2f1741772121a4f12ccfea114ae2482e524b09f3bbb812cb` and its review remain unchanged. I authored the application and checked the expected-call coupling before the addendum was written; these contributions are disclosed, not independent invention. Both source inputs were previously read ENTIRE during this application. No fresh full-primary-proof audit is claimed.
+
+The expected-cost statement counts every started fixed-input, fresh-tape exact invocation, including abandoned or suppressed outputs. Latent completions are probability-space definitions, not resumed executions. Relation labels are original invocation/sign indices after cancellation. The bound delta^3 <= 18 a_N (E U)^2 does not require a preserved private-root law after private stopping; the odd-word half-reader retains its separate public-selection hypotheses. Other factor exits, changed samplers, intermediate candidates, extra calibrated rows, and other relation targets remain excluded.
+
+The old 6,661-byte file has SHA256 `c0251569ff96825f309918c67210d3ebd619ed33054ed3c3fed8a458afe2e17d`; its 3,252-byte diff has SHA256 `4e67dfa818d5bb1b63eb17e85574d84cd7c85a0dfe726d1978127c6b2e32bcd2`. I read the literal diff and reproduced it exactly from old and final text. Exactly two replacements occur: explicitly require composite N >= 4, and pad a never-started invocation even if the controller stalls. No estimate or other text changed.
+
+The subsequent early-factor check is attributed in the ledger to expected_lattice_transfer and ROOT's bounded primary reading. I checked that attribution and the narrow diagnostic scope, without independently re-auditing Kalai's primary or promoting the report to a separate theorem. The earlier ROOT review correctly describes that audit as then pending. Neither record claims a general factor-success bound or a completed expected-quarter factoring algorithm.
+
+No ledger, subject, input, copy, or preserved version was modified. This receipt is the sole new file. No source/factoring execution, build, Git command, stopped-file access, or process resumption occurred.

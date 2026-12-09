@@ -1,0 +1,44 @@
+# Curve methods at the quarter scale
+
+Write \(Q_N=(\log N)^{1/4}(\log\log N)^{3/4}\). This note records an input reduction using Zhou's recent hyperelliptic preprint and proves an upper bound for a separate class of fixed linear-relation tests. The former covers small prime factors on individual inputs. The latter concerns a probability law on random finite abelian groups. Neither supplies an all-input \(\exp(O(Q_N))\) factorization.
+
+## Pointwise small-factor reduction from the recent preprint
+
+Theorem 1 of Zhou's *From Two Thirds to One Half* states a Las Vegas bound at scale \(L_p[1/2]\operatorname{poly}(\log N)\) to split a non-prime-power composite \(N\), where \(p\) is its least prime factor and need not be supplied. Corollary 2 uses a *public* cutoff \(Y\) and returns all primes \(p\le Y\) in \(N\) with their multiplicities with probability at least \(1/2\). For the cutoff used below, import the already audited bounded implementation in the repository. Its time is \(\exp(O(\sqrt{\log Y\log\log Y}))\operatorname{poly}(\log N)\) on every fixed input. That audit corrects the preprint's quotation of Lenstra–Pila–Pomerance's Theorem 1.1, whose denominator contains \((\log p)^2(\log\log p)^2\). It retains the extra loss at the other prime and in the bounded schedule. The polynomial prefactor printed in Zhou's manuscript is therefore unnecessary here. [Zhou, Theorem 1 and Corollary 2, pinned manuscript](https://raw.githubusercontent.com/OctopusTide/hyperelliptic-curve-method/1bc6e25591a3465725a9bd8251af59bab1b9f73b/paper/tex/main.tex) · [Existing bounded implementation audit](../wimmelbilder/notes/bounded-smooth-complete-descent.md#replacing-the-recursive-calls)
+
+The new analytic input is Zhou's short-interval lower estimate, derived from a fixed zero-free half-plane and used at interval length \(\asymp x^{3/4}\). With the published half-plane claim it is stated without RH. This interval length is available in the genus-two Jacobian order count of Lenstra, Pila and Pomerance. The corresponding elliptic Hasse window has length \(\asymp x^{1/2}\), outside this theorem. We checked the statements and substitution, and take the preprint theorems as mathematical inputs. [Zhou, short-interval Theorem 3](https://arxiv.org/html/2611.22290v1#S3) · [Zero-free half-plane preprint](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026) · [Lenstra–Pila–Pomerance, Theorem 1.1](https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/2002b/art.pdf#page=2)
+
+Fix a positive cutoff parameter and take \(\log Y\asymp\sqrt{\log N\log\log N}\). A public integer choice is \(Y=2^j\), where \(j\) is the ceiling of a fixed positive rational multiple of \(\sqrt{b\ell}\), \(b\) is the bit length of \(N\), and \(\ell=\lceil\log_2(b+2)\rceil\). This needs only integer arithmetic on the bit lengths. Since \(\log\log Y=O(\log\log N)\),
+\[
+  \sqrt{\log Y\log\log Y}=O(Q_N).
+\]
+The repaired cutoff worker therefore clears this range in bounded \(\exp(O(Q_N))\) work per call. Independent repeats reduce the probability of missing any cutoff prime to \(2^{-r}\) after \(r\) calls. Every returned prime and exponent can be verified by deterministic primality testing and division, so collecting the verified factors cannot introduce a false one. Taking \(r=\lceil\log_2\log N\rceil\) preserves the work exponent and gives an inverse-logarithmic failure bound. If \(N\) has at most one distinct prime divisor above \(Y\), a successful call leaves one or a prime power, including a prime with exponent one. Exact perfect-power recognition and verification of the prime base certify completion. Repeating until that certificate is obtained gives an expected \(\exp(O(Q_N))\) complete factorization on this promised class. For a balanced semiprime the cutoff has \(\log Y=o(\log p)\) and grants no split.
+
+This increases the pointwise small-factor range available from the older \(L_Y[2/3,O(1)]\) theorem. Substitution in that theorem gives \(\log Y=O((\log N)^{3/8}(\log\log N)^{5/8})\) at quarter work, by solving \((\log Y)^{2/3}(\log\log Y)^{1/3}=O(Q_N)\). Both ranges are small-factor reductions. [Lenstra–Pila–Pomerance, Corollary 1.2](https://hdl.handle.net/1887/3840#page=2)
+
+## Upper bound for a prescribed set of scalar relations
+
+Fix \(0<\theta<1\), \(C>0\) and \(K>0\), and let \(X\) tend to infinity. Draw a finite abelian group \(G\) with order \(m\) in \([X-CX^\theta,X+CX^\theta]\), where every order atom has mass at most \(M_X/X^\theta\) and \(M_X=(\log X)^{O(1)}\). Conditional on the group, let the marked points be independent and uniform. The proof also works for independent uniform nonidentity marks. Fix a prime set \(S\) and a list of \(L\) nonzero integral relation vectors before observing the random group or the marks, with \(|S|,L\le\exp(KQ_X)\). For each vector at least one nonzero coefficient has absolute value supported on \(S\), allowing coefficients \(\pm1\). Other coordinates need no size or support bound. Then the probability that at least one vector gives a zero linear combination is
+\[
+   \exp\bigl[-\Omega((\log X)^{3/4}(\log\log X)^{1/4})\bigr].
+\tag{1}
+\]
+The primes of \(S\) can be arbitrarily large. The result extends the support estimate used for the earlier [small-scalar curve calculation](small-scalar-stage-one-elliptic-curves.md).
+
+Let \(Y=X^\theta\) and let \(s_S(m)\) be the largest divisor of \(m\) supported on \(S\). If \(s_S(m)\ge Y\), multiply its prime factors with multiplicity until the first product \(D\ge Y\). Write \(D=d\ell\), with \(d<Y\) and \(\ell\in S\). Each such \(D\) divides at most \(1+\lfloor2C\rfloor\) numbers in the order interval, even if \(\ell>Y\). Write \(r=|S|\). There are at most \(\Psi(Y,p_r)\) possible prefixes \(d\), where \(p_r\) is the \(r\)-th prime. Indeed, replacing the \(i\)-th prime in \(S\), in increasing order, by the \(i\)-th prime among all primes produces an injective map on their products and can only lower the product. The case \(r=0\) has no high-support orders. For \(r>0\), the high-support mass is at most
+\[
+    (1+\lfloor2C\rfloor) M_X\,r\,\Psi(Y,p_r)/Y .
+\tag{2}
+\]
+This divisor-cover argument can be applied to every fixed set \(S\), without any hypothesis about how its primes lie relative to the order interval.
+
+For clarity, choose \(B=\exp((K+1)Q_X)\); for large \(X\) this exceeds \(p_r\) by \(p_r\ll r\log(2r)\). Write \(u=\log X/\log B\), \(\delta=(\log u-\log\log u)/\log B\), \(\sigma=1-\delta\). Rankin's inequality gives
+\[
+   \Psi(Y,B)\le Y^\sigma\prod_{\ell\le B,\ \ell\ \mathrm{prime}}
+                                           (1-\ell^{-\sigma})^{-1} .
+\]
+The prime terms in the logarithm of the product are at most \(B^\delta\sum_{\ell\le B}1/\ell\), which is \(O(u)\) since \(B^\delta=u/\log u\) and \(\log\log B=O(\log u)\). The higher powers contribute \(O(1)\) since \(\sigma>3/4\) eventually. Thus \(\Psi(Y,B)/Y\le\exp[-(\theta-o(1))u\log u]\). Here \(u\log u\asymp(\log X)^{3/4}(\log\log X)^{1/4}\) and \(\log(M_Xr)=o(u\log u)\), giving (1) for the mass in (2).
+
+On the complementary orders, condition on the group and all marks except one having a nonzero \(S\)-supported coefficient \(a\) in the relation being tested. The solutions for that mark are empty or a coset of \(G[a]\), the kernel of multiplication by \(a\). By primary decomposition \(|G[a]|\le s_S(m)<Y\). The probability of the relation is at most \(Y/(m-1)=O(X^{\theta-1})\), also for the nonidentity law. Summing over the \(L\) vectors adds at most \(O(LX^{\theta-1})\), smaller than the upper bound (1). The proof does not require independence between the relation events. It also handles any independent randomized choice of the list by averaging the fixed-list bound. A list of \(\exp(O(Q_X))\) vectors with \(\exp(O(Q_X))\)-bit coefficients satisfies the support-size premise automatically if one takes the prime divisors of one nonzero entry per relation. It is enough to count those divisors. The proof does not need to compute them.
+
+For the uniformly drawn elliptic model and a uniform affine mark, the order atom premise at \(\theta=1/2\) follows from Lenstra's isomorphism-class bound and the model count. A uniform curve-and-affine-point triple adds the bounded relative weight \(m-1\asymp X\) before normalization, which gives the same order atom bound. The abstract statement does not apply to a list selected using the actual curve order or other information determined by the random group or marks. Nor has the uniform-mark premise been established for points embedded in genus-two Jacobians from the curve. The pointwise small-factor reduction above and this upper bound therefore concern different hypotheses. [Lenstra, Proposition (1.9)(a) and model count preceding (1.16)](https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf#page=10)

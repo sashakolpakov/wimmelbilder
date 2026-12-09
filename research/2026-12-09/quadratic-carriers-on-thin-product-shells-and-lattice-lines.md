@@ -1,0 +1,50 @@
+# Quadratic carriers on thin product shells and lattice lines
+
+Let \(X,Y\ge1\) be dyadic, \(r=x/X,\ t=y/Y\), and \(1\le r,t\le2\). Consider the sum of \(e^{i\gamma\sqrt{rt}}\) over a supplied affine lattice of physical integer pairs clipped to a bounded rational polygon in this box. Write \(S=1+|\gamma|\). A rational polynomial mark is allowed. The frequency may be rational or supplied with a polynomial-bit algorithm for its requested absolute precision. The costs below count pieces, each costing polynomial bit work in the input length, the numerical mark degree, \(b+1\), and \(\log(2SXY)\) for absolute error \(2^{-b}\). Triangulation with disjoint boundary ownership handles nonconvex polygons. The unrestricted linear-carrier construction takes \(O(\sqrt S)\) pieces. [Angular construction](bessel-sums-on-dyadic-operand-rectangles.md#removing-the-linear-oscillation)
+
+## One quadratic on a thin shell
+
+Suppose the sites satisfy a supplied rational product bound \(n=rt\in[l,u]\subset[1,4]\) of width \(\omega=u-l\) with \(S\omega^2\le1\). Write \(n_0=(l+u)/2\). Use the carrier
+\[
+ A(n)=\sqrt{n_0}+\frac{n-n_0}{2\sqrt{n_0}} .
+\]
+This is a physical quadratic because \(n=xy/(XY)\). On the complex disk \(|n-n_0|\le\omega\), one has \(\Re n\ge n_0-\omega\ge1/2\) since \(\omega\le1\). The second derivative of the principal square root is bounded there, giving \(|\sqrt n-A(n)|\le C\omega^2\). Thus the analytic amplitude \(e^{i\gamma(\sqrt n-A(n))}\) is bounded by an absolute constant on a fixed enlarged Bernstein ellipse. Degree \(O(p+1)\) Chebyshev interpolation in the single variable \(n\) gives pointwise error \(2^{-p}\). At \(\omega=0\) use the constant value directly.
+
+On a supplied polygon for which the product bound is valid at every lattice site, this costs one marked quadratic contraction. Substitute \(rt\) in the polynomial, multiply by the written mark, and approximate the coefficients of \(\gamma A/(2\pi)\) by rationals, including the constant phase. Choose \(p\) larger than \(b\) by the logarithms of the number of sites and a bound on the absolute mark, with fixed slack. The physical containing box and coefficient heights give such bounds. Real interpolation nodes, phase reduction and conversion to monomials require polynomially many guard bits, including the written interval length in bits. The terminal accepts rational quadratic phases and marks of numerical polynomial degree on the actual lattice polygon. [Marked phase terminal](semiprime-recovery-2026-12-01/quadratic-phases-at-the-integer-energy-scale.md#numerical-degree-polynomial-marks-on-a-quadratic-character)
+
+If the two rational product bounds are **additional guards** on an arbitrary polygon, they also have a paid implementation. For a full-rank lattice of physical determinant \(\Delta\), set \(\delta=\Delta/(XY)\), its determinant in normalized coordinates. Divide \(1\le r\le2\) into \(O(1+\delta^{-1/3})\) vertical slabs of equal width \(w\) with \(4w^3\le\delta/4\). For either boundary \(t=v/r\), \(v=l,u\), the left tangent and the secant enclose a triangle of area \(v w^3/(2r_0^2r_1)<\delta/2\) in the slab \([r_0,r_1]\). Its lattice sites are collinear. Coordinate extremes found by planar integer optimization give the line or the sole point. On the line one quadratic inequality gives at most two integer intervals. Above and below the triangle the sign is already fixed by linear inequalities. Apply this partition for both boundaries, intersecting their constant numbers of polygons, segments and points with disjoint ownership. This costs
+\[
+ O\bigl(1+(XY/\Delta)^{1/3}\bigr)
+\]
+pieces for the entire narrow shell, including its curved edges. Rank-one supports can be clipped directly by the two univariate quadratics, and a singleton takes two comparisons. Allocate the terminal summation error across the pieces using their count, which adds only logarithmically many precision bits. A wider product interval can be split into \(O(1+\omega\sqrt S)\) such shells, charging the boundary work for each. The shell estimate is useful when its radial range or lattice density makes this invoice favorable. [Lattice strip construction](binary-order-centered-product-resolvents-on-dyadic-progressions.md#a-sign-partition-with-a-thin-middle-strip)
+
+## A broad region with few parallel lattice lines
+
+In the normalized coordinates write the lattice as \(z_0+B\mathbb Z^2\). For any primitive \(h\in\mathbb Z^2\) the covector \(B^{-T}h\) gives integral levels after subtracting the offset. Let \(W\) count the candidate levels between its extrema on the polygon, including empty levels in the invoice. Rational linear optimization gives their range, and the extended Euclidean algorithm parameterizes each level. A short vector of the normalized dual lattice can be obtained by planar Gauss reduction after clearing denominators. On the whole dyadic rectangle its level count is at most \(1+\|B^{-T}h\|_1\). Any other supplied direction can be tested against this bound or the actual polygon widths. [Planar reduction and width computation](cofactor-orders-in-row-dependent-modular-coordinates.md)
+
+On each nonempty clipped line take the first and last sites and normalize their interval to \(0\le z\le1\), handling a singleton directly. Write \(r=r_0+r_1z,\ t=t_0+t_1z,\ R=\sqrt{rt}\), and \(D=r_1t_0-r_0t_1\). Since \(r,t\in[1,2]\), both slopes have magnitude at most one. Direct differentiation gives
+\[
+ R''=-\frac{D^2}{4R^3},\qquad R'''=\frac{3D^2R'}{4R^4}.
+\]
+On a fixed small complex neighborhood of \([0,1]\) the factors \(r,t\) stay away from zero, \(|R'|\le C\), and \(|R'''|\le C D^2\). Partition into subintervals of length at most \(c(1+S D^2)^{-1/3}\) and take the quadratic Taylor polynomial for \(R\) at each midpoint. On the concentric disk of twice the real half-width, the phase remainder times \(|\gamma|\) is bounded. The same interpolation and quadratic terminal now work on each integer line interval. The piece count, including the preliminary level checks, is
+\[
+ O\!\left(W+\sum_{\rm nonempty\ lines}(S D^2)^{1/3}\right)
+ \ \le\ O\!\left(W(1+S^{1/3})\right).
+\]
+A radial line has \(D=0\) and needs one piece. The bound improves the full-box angular inventory whenever \(W=o(S^{1/6})\) as \(S\) grows. This condition can hold even for long rows with many lattice sites.
+
+Both constructions extend to the Bessel amplitude in the angular construction linked above. There the carrier frequency is the imaginary part of \(-\zeta\), \(\zeta=\lambda\sqrt{XY}\). The additional factors depend analytically on \(n=rt\) through \(\sqrt n\), a fixed power, \(e^{-\Re(\zeta)\sqrt n}\), and the bounded normalized Bessel factor \(J(\zeta\sqrt n)\), with the original polynomial mark in \(x\). Taking the interpolation neighborhoods a fixed factor smaller keeps \(\Re\sqrt n>c\), \(|\arg\sqrt n|<\pi/4\), and \(|\zeta\sqrt n|>1\) for the specified Bessel parameters. The same bounds and real-node evaluation cost apply. [Bessel amplitude and its evaluation](bessel-sums-on-dyadic-operand-rectangles.md#a-bounded-bessel-factor)
+
+## Cost of approximating the real phase throughout a thick box
+
+For angular coordinates \(a=(r+\theta t)/2,\ v=(r-\theta t)/2\) with \(1/2\le\theta\le2\), one has \(\sqrt{rt}=\theta^{-1/2}\sqrt{a^2-v^2}\). On \(|a-a_0|\le w,\ |v|\le h\) with \(a_0\asymp1\) and small \(w,h\), removing \(\theta^{-1/2}(a-v^2/(2a_0))\) leaves \(O(h^2w+h^4)\) on fixed enlarged boxes. Thus the pure transverse cubic vanishes. However \(\partial_a\partial_v^2\sqrt{a^2-v^2}=a(a^2+2v^2)/(a^2-v^2)^{5/2}\) is positive and bounded below there. A second difference in \(v\) followed by a first difference in \(a\) annihilates any quadratic. Integrating this mixed derivative over the difference steps gives a necessary error of at least \(c|\gamma| h^2w\) for a real-phase approximation on the entire box.
+
+In fact every convex cell \(C\subset[1,2]^2\) has
+\[
+ \inf_{\deg Q\le2}\ \|\sqrt{rt}-Q\|_{\infty,C}\ \ge c\,\operatorname{area}(C)^2 .
+\]
+For positive area take an inscribed ellipse \(z_0+M\mathbb B_2\) of area comparable to that of \(C\). For example a maximum-area inscribed triangle has this property after placing a fixed ellipse in its affine reference triangle. Every point of \(C\) has barycentric coordinates of absolute value at most one in that triangle, since replacing a vertex otherwise increases its area. Closure leaves the supremum and area unchanged. In unit disk coordinates let \(\alpha=(\Delta r/r_0+\Delta t/t_0)/2,\ \beta=(\Delta r/r_0-\Delta t/t_0)/2\). The cubic Taylor part of \(\sqrt{rt}\) is \(\sqrt{r_0t_0}\alpha\beta^2/2\). The two linear forms have bounded norms, and the determinant of their rows has magnitude comparable to \(|\det M|\). Consequently \(\|\alpha\|\|\beta\|\ge c|\det M|\) and \(\|\beta\|\ge c|\det M|\). The supremum of \(|\alpha\beta^2|\) on unit directions is at least \(c\|\alpha\|\|\beta\|^2\), by compactness for normalized pairs of nonzero forms. A third directional derivative therefore has magnitude at least \(c\,\operatorname{area}(C)^2\).
+
+If a quadratic \(Q\) approximates \(\sqrt{rt}\) to error \(\epsilon<1/2\), the quartic \(rt-Q^2\) has supremum \(O(\epsilon)\) on the ellipse. On each diameter its first three derivatives at the center are \(O(\epsilon)\), by the one-dimensional fixed-degree Markov inequality. Along the same diameter the reciprocal of \(\sqrt{rt}+Q\) has bounded derivatives through order three at the center, since the denominator is bounded below and its derivatives are bounded in the normalized coordinates. Division shows that every third directional derivative of \(\sqrt{rt}-Q\) is \(O(\epsilon)\). This proves the bound. Larger \(\epsilon\) is immediate since the ambient area is one.
+
+Hence a cover of the full dyadic rectangle by convex cells, with a physical quadratic on each and uniform real-phase remainder at most \(P\ge1\), needs \(\Omega(\sqrt{|\gamma|/P})\) cells. The proof tests the entire real cell. Algorithms working only at discrete sites, reducing phases modulo \(2\pi\), or combining oscillatory contributions from different cells have different hypotheses.

@@ -1,0 +1,111 @@
+from pathlib import Path
+import json,hashlib,re,datetime
+B=Path('/Users/sasha/rumor/semiprime-recovery-2026-12-01')
+AP=B/'post-affine-gate-excess-continuation-audit-2026-12-07.json'
+OUT=B/'post-affine-gate-excess-audit-creator-closure-2026-12-07.json'
+SELF='01a251a0-9694-73e1-a933-d493c3d78ba0'
+def sha(b):return hashlib.sha256(b).hexdigest()
+def pin(p):
+ p=Path(p);b=p.read_bytes();return {'path':str(p),'bytes':len(b),'sha256':sha(b)}
+def norm(x):return x if isinstance(x,str) else json.dumps(x,ensure_ascii=False)
+def metadata(x):
+ out=[]
+ def walk(v):
+  if isinstance(v,str):
+   try:walk(json.loads(v))
+   except (ValueError,TypeError):
+    for l in v.splitlines():
+     if l.lstrip().startswith(('{','[')):
+      try:walk(json.loads(l))
+      except (ValueError,TypeError):pass
+  elif isinstance(v,list):
+   for z in v:walk(z)
+  elif isinstance(v,dict):
+   if 'exit_code' in v or 'session_id' in v:
+    out.append({k:v[k] for k in ('chunk_id','exit_code','session_id','original_token_count') if k in v});return
+   for k in ('text','content','value','result'):
+    if k in v:walk(v[k])
+ walk(x);return out
+a=json.loads(AP.read_bytes());assert pin(AP)['sha256']=='518eb530520e1a707d8aafac2aa4ca37c05242b430c47df4a17643db630b1918'
+assert a['counts']['total_proof_pins']==152 and not a['orphan_receipts']
+parent=json.loads((B/a['parent']['path']).read_bytes());old={t['thread']:t for t in parent['traces']}
+pairs=list(a['public_call_receipts']);sources={};selected={};traces={t['thread']:t for t in a['traces']}
+for p in pairs+a['unmatched_calls']:selected.setdefault(p['thread'],set()).add(p['call_line'])
+for tid,wanted in selected.items():
+ t=traces[tid];assert not t['stopped_metadata_only'];base=old.get(tid)
+ offset=base['snapshot_bytes'] if base and min(wanted)>base['snapshot_lines'] else 0
+ start=base['snapshot_lines'] if offset else 0
+ with Path(t['path']).open('rb') as f:
+  f.seek(offset)
+  for line,raw in enumerate(f,start+1):
+   if line>max(wanted):break
+   if line not in wanted:continue
+   q=json.loads(raw)['payload'];assert q['type'] in ('function_call','custom_tool_call')
+   sources[tid,line]=norm(q.get('input',q.get('arguments','')))
+for p in pairs+a['unmatched_calls']:assert sha(sources[p['thread'],p['call_line']].encode())==p['source_sha256']
+assert {p['call_id'] for p in a['unmatched_calls']}=={'call_56756f56055d43ce8e5643b9685eb982','call_e4a3f0dbf8d14c6e933fbd2a4b7c9c1a'}
+closed=[];remaining=[];prefixes=[]
+for tid in {p['thread'] for p in a['unmatched_calls']}:
+ t=traces[tid];wanted={p['call_id']:p for p in a['unmatched_calls'] if p['thread']==tid};h=hashlib.sha256();used=0;line=0
+ with Path(t['path']).open('rb') as f:
+  left=t['snapshot_bytes']
+  while left:
+   chunk=f.read(min(left,1<<20));assert chunk;left-=len(chunk);used+=len(chunk);h.update(chunk)
+  assert h.hexdigest()==t['snapshot_sha256'];line=t['snapshot_lines'];cap=Path(t['path']).stat().st_size
+  while used<cap and wanted:
+   raw=f.readline(cap-used)
+   if not raw.endswith(b'\n'):break
+   used+=len(raw);line+=1;h.update(raw);z=json.loads(raw);q=z.get('payload',{})
+   if z.get('type')!='response_item' or q.get('type') not in ('function_call_output','custom_tool_call_output') or q.get('call_id') not in wanted:continue
+   p=wanted.pop(q['call_id']);value=q.get('output','');txt=norm(value)
+   closed.append({**p,'receipt_line':line,'receipt_timestamp':z.get('timestamp'),'receipt_bytes':len(txt.encode()),'receipt_sha256':sha(txt.encode()),'aborted_before_dispatch':txt=='aborted before dispatch','empty_acknowledgement':txt=='','nested_exec_metadata':metadata(value)})
+ remaining.extend(wanted.values());prefixes.append({'thread':tid,'path':t['path'],'snapshot_lines':line,'snapshot_bytes':used,'snapshot_sha256':h.hexdigest(),'frozen_prefix_matches':True,'scope':'Only exact receipts of already-frozen pending calls inspected beyond content cap; intervening raw bytes hashed, later calls not added.'})
+pairs+=closed
+assert not remaining
+expected={58760:('489a77',0),52701:('fd844e',1),75974:('592ca4',0),76528:('02cb71',0),3293:('6cf103',0)}
+sessions=[];seen=set()
+for p in a['public_call_receipts']:
+ for m in p['nested_exec_metadata']:
+  sid=m.get('session_id')
+  if not sid or (p['thread'],sid) in seen:continue
+  seen.add((p['thread'],sid));assert sid in expected
+  polls=[q for q in pairs if q['thread']==p['thread'] and q['call_line']>p['call_line'] and 'tools.write_stdin' in sources.get((q['thread'],q['call_line']),'') and re.search(r'session_id["\s]*:\s*'+str(sid)+r'\b',sources[q['thread'],q['call_line']])]
+  chunk,code=expected[sid];terminal=[q for q in polls if any(v.get('chunk_id')==chunk and v.get('exit_code')==code for v in q['nested_exec_metadata'])];assert len(terminal)==1,(sid,terminal)
+  sessions.append({'thread':p['thread'],'session_id':sid,'launch':p,'polls':polls,'terminal_receipts':terminal,'terminal_found':True,'expected_terminal_exit_code':code,'expected_terminal_chunk_id':chunk,'terminal_matching_rule':'Exact recorded chunk and exit code. Compound receipt siblings are separate operations.'})
+assert {s['session_id'] for s in sessions}==set(expected)
+creator=next(s for s in sessions if s['session_id']==3293)
+meanings={
+ '421311':('Read-only ls found the draft path absent. The companion-message sibling succeeded; the enclosing call did not wholly fail.','rumor-post-affine-gate-excess-v1.md'),
+ 'fd844e':('Poll of failed151 closure creator52701: unresolved_relative guard assertion before the exclusive sidecar write. Helper and failed terminal retained; no v1 closure output created.','52701'),
+ '8d2324':('Preflight argparse rejected positional config because --config is required. This failed invocation did not create a preflight output; corrected invocation76528 completed.','preflight-v1.py'),
+ '6c9758':('Read-only wc/shasum found the operand-projections draft absent. Parallel rg succeeded; no artifact mutation.','rumor-operand-projections-v1.md'),
+ '9b09b7':('Read-only cat found the operand-projections draft absent; no saved draft established by this read.','rumor-operand-projections-v1.md'),
+ 'ac6938':('Read-only ls found the post-affine draft absent; no file mutation.','rumor-post-affine-gate-excess-v1.md')}
+known=[]
+for p in a['interruptions']['nonzero_exec']:
+ ss=sources[p['thread'],p['call_line']];chunks=[]
+ for m in p['nested_exec_metadata']:
+  if m.get('exit_code') in (None,0):continue
+  meaning,needle=meanings[m['chunk_id']];assert needle in ss;chunks.append({**m,'meaning':meaning})
+ known.append({'public_binding':p,'nonzero_chunks':chunks,'filesystem_mutation_requested':False if all(c['chunk_id']!='fd844e' for c in chunks) else 'Polling an earlier sidecar creator; its guard precedes output creation.','work_loss_limit':'Missing-file receipts establish observed absence only, not deletion or lost work. No recorded code replay.'})
+assert len(known)==5 and sum(len(x['nonzero_chunks']) for x in known)==6
+failedhelper=Path('/tmp/rumor-full-cube-carry-marker-creator-closure-v1.py');fh=failedhelper.read_text();assert fh.index("assert not [x for x in a['ordinary_add_attempts']")<fh.index("with OUT.open('x')")
+assert not (B/'full-cube-carry-marker-audit-creator-closure-2026-12-07.json').exists()
+capacity=a['interruptions']['agent_capacity_errors'];assert len(capacity)==1 and capacity[0]['call_id']=='call_db9026ce1c704630bccb37fffa2cdc20'
+tools=[{'public_binding':capacity[0],'meaning':'followup_task targeting analytic_supplier_review was rejected: agent thread limit reached. Not a delivered assignment or empty acknowledgement. No artifact mutation.'}]
+assert not a['interruptions']['syntax_errors']
+provpath=B/'post-affine-gate-excess-literal-provenance-2026-12-07.json';prov=json.loads(provpath.read_bytes());versions=[]
+for e in prov['entries']:
+ m=e['mapping'];r=next(x for x in a['ordinary_add_attempts'] if x['thread']==m['thread'] and x['call_id']==m['call_id']);assert r['literal_snapshot_matches_decoded']
+ src=sources[r['thread'],r['call_line']];match=re.search(r'apply_patch\(("(?:\\.|[^"\\])*")\)',src);assert match;patch=json.loads(match.group(1));rows=patch.splitlines();assert rows[1]==r['literal_header']
+ body=('\n'.join(x[1:] for x in rows[2:-1])+'\n').encode();s=pin(m['literal_snapshot']['path']);assert s['bytes']==len(body)==r['decoded_bytes'] and s['sha256']==sha(body)==r['decoded_sha256']
+ observed=pin(m['observed_current_snapshot']['path']);current=pin(m['artifact_path'])
+ versions.append({'public_binding':e['public_binding'],'frozen_attempt':r,'literal_snapshot':s,'literal_snapshot_matches_decoded':True,'observed_current_snapshot':observed,'current_artifact_at_closure':current,'current_matches_original_literal':current['sha256']==s['sha256'],'current_matches_freeze_observation':current['sha256']==r['target_sha256'],'scope':'Original literal, immutable observed version, and current artifact are distinguished. No cwd or causation inference; administrative provenance only.'})
+assert len(versions)==9 and not [r for r in a['ordinary_add_attempts'] if r['path_resolution']=='unresolved_relative']
+ledger=pin(B/a['ledger']['path']);assert ledger['bytes']==504802 and ledger['sha256']=='8b9a3e11e1ef9e99f97caecd877dd9284cd7c146af1856c0c32e8b56d3d975e6'
+out={'scope':'Bounded152 closure: exact pending receipts, yielded sessions, ordinary status meanings and preflighted literal versions. Public metadata only; no reasoning/sealed plaintext/stopped content inspection or source execution.',
+ 'created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'checkpoint':pin(AP),'audit_helper':a['audit_helper'],'closure_helper':pin(__file__),'creator_session':3293,'creator_launch':creator['launch'],'creator_terminal':creator['terminal_receipts'][0],'pending_call_closures':closed,'remaining_snapshot_unmatched_calls':remaining,'closure_trace_prefixes':prefixes,'yielded_sessions':sessions,'counts_at_freeze':a['counts'],'required_trace_checks':a['required_trace_checks'],'external_read_snapshots':a['external_dependencies'],'known_nonzero_interpretations':known,'known_tool_error_interpretations':tools,'ordinary_add_attempts':a['ordinary_add_attempts'],'ordinary_draft_recovery_manifests':a['ordinary_draft_recovery_manifests'],'literal_version_reconciliation':versions,'relative_literal_reconciliation':[v for v in versions if v['frozen_attempt']['path_resolution']=='explicit_artifact_mapping'],'superseded_literal_snapshots':[v for v in versions if not v['frozen_attempt'].get('matches_current_target')],'literal_artifact_mappings':a['literal_artifact_mappings'],'source_provenance_artifacts':[pin(provpath)],'supplemental_literal_artifact_mappings':[],'remaining_unresolved_literal_paths':[],'postfreeze_administrative_session_failures':[],'preserved_prior_failed_helper':pin(failedhelper),'log_cohort_scope_note':a['log_cohort_scope_note'],'ledger_unchanged':ledger,'historical_scope_exceptions':a['historical_scope_exceptions'],'independent_pin_check_report':{'status':'No independent full checkpoint pass claimed; root verification remains separate.','narrow_status_review':'Existing pin_check child checked exact public bindings and classified five nonzero calls/six chunks plus capacity receipt; no edits.'},'truncated_output_bindings':a['interruptions']['truncated_outputs'],'agent_delivery_metadata_scope':{'count':len(a['direct_agent_message_metadata']),'scope':'Structural delivery and opaque record hashes only.'},'inherited_session_exceptions':a['inherited_session_exceptions'],'bounded_preflight':a['bounded_preflight'],'schema_notes':a['schema_notes']+['Five yielded sessions are closed with explicit expected codes;52701 is the preserved prior guard failure, expected exit1.','Nine literal originals and observed-current snapshots preflighted before final freeze; no supplemental path fix needed.','Two frozen pending calls closed; later live calls and153 proof publication are excluded.'],
+ 'limits':['Retained coverage only;1795 absent rows concern immediate151 log cohort, not every historical cohort.','Historical47261 missing-terminal exception remains unchanged; process absence is not a terminal receipt.','Seven frozen truncated outputs and truncated creator display do not imply execution failure.','Late operand-projection draft appears only as administrative literal provenance;152 has exactly one new proof.','No lost-work conclusion beyond retained evidence; no recorded source executed.','Closure creator terminal is separately observed after this sidecar is written.']}
+assert [x['session_id'] for x in out['inherited_session_exceptions']]==[47261]
+with OUT.open('x') as f:json.dump(out,f,indent=2,ensure_ascii=False);f.write('\n')
+print(json.dumps({'closure':pin(OUT),'helper':pin(__file__),'closed_sessions':[(s['session_id'],s['expected_terminal_chunk_id'],s['expected_terminal_exit_code']) for s in sessions],'pending_closed':len(closed),'remaining_pending':len(remaining),'literal_versions':len(versions),'nonzero_calls':len(known),'nonzero_chunks':6,'ledger_unchanged':True}))

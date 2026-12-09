@@ -1,0 +1,47 @@
+# Projected traces, bulk subtraction, and residual filters — 2026-12-08 20:45 UTC
+
+The target is classical complete factorization of every input in expected exp(O(Q_N)) bit work, where Q_N=(log N)^(1/4)(log log N)^(3/4). It remains **unachieved and active**. The evidence cutoff is the actual clock reading 2026-12-08 20:45:52 UTC. The [19:57 checkpoint](correlated-modes-and-sampled-gaussian-rows-audit-2026-12-08-1957Z.md) is unchanged. This checkpoint records proof and source reviews, not a replacement target or a completed factoring algorithm.
+
+Root has read every file below in full, including the independent dependencies expressly discussed here. The packet and bridge have separate whole-file peer reviews; the new residual theta detector also has an independent mathematical audit. The Euler file's explicit integer-Delta wording was read again after its eight-byte update. Source pins were checked after the cutoff; they bind those reviewed statements. No arithmetic target runs, numerical experiments, git operations, or edits to frozen predecessor files were used.
+
+| Reviewed file | Bytes / lines | SHA256 |
+|---|---:|---|
+| [projected-heat-traces-and-correlated-divisor-modes.md](projected-heat-traces-and-correlated-divisor-modes.md) | 7748 / 123 | `ab7a32bb95c050ff4139633c33f9445e4a69ffeea16cbe1cee7dfb2583473ed3` |
+| [complete-inverse-class-packets-and-cusp-cylinder-contrasts.md](complete-inverse-class-packets-and-cusp-cylinder-contrasts.md) | 12987 / 183 | `ef9c83c15828a7156562fa78fcbde1e27d6ff1801ef735b5ae5f28c64986820c` |
+| [whole-residue-classes-of-modes-in-a-large-gaussian-cusp-row.md](../whole-residue-classes-of-modes-in-a-large-gaussian-cusp-row.md) | 13164 / 96 | `e1943d131e4b809a87de43f62f9d89a104d4b2dec1a64c58d182dafa69855129` |
+| [factor-sum-predictions-from-a-full-table-of-product-residues.md](../factor-sum-predictions-from-a-full-table-of-product-residues.md) | 13424 / 72 | `befccb0079dca8c8a8f73dbdb9f300895bf4ea1bcc43c8396c33c546e1adf935` |
+| [physical-divisor-subtraction-and-squared-cusp-readings.md](../physical-divisor-subtraction-and-squared-cusp-readings.md) | 7841 / 43 | `49f0816a9ed7bf91f5da109c72d3d92b07973c4a28bac32ab23f0d02f8cef13f` |
+| [physical-cusp-phase-filters-and-off-target-divisor-pairs.md](../physical-cusp-phase-filters-and-off-target-divisor-pairs.md) | 8174 / 72 | `27128101ab0b16287bb07df37f61ad7d02cb6a8d533e2b08eab15f9bb2c8f17f` |
+| [euler-pentagonal-filters-for-projected-heat-marginals.md](../euler-pentagonal-filters-for-projected-heat-marginals.md) | 7626 / 63 | `21f7e3b98077e4254f11dc39ef9c83b206ac964ba7d4023b4a760e7ea1421835` |
+| [shifted-theta-tests-and-surviving-divisor-mass.md](../shifted-theta-tests-and-surviving-divisor-mass.md) | 9609 / 84 | `1e2c2cdfef8ca416377c706f8419577b064fc1e9f2b45731a4e488c7bf009e15` |
+| [bulk-subtraction-of-small-factors-in-a-positive-heat-bump.md](../bulk-subtraction-of-small-factors-in-a-positive-heat-bump.md) | 8759 / 84 | `e0acbb696740802ad8d4ce661723fde806ede26303e0e2a1f5d06fba08d5c8b0` |
+
+## What the trace identity actually supplies
+
+The bridge identifies the whole projected heat T_{J,N}(w), for a known factored odd J and Re(w)>0, with an elementary local product minus a single absolutely convergent sum of the correlated coefficients C_{J,B}(N). The latter collect all divisors d of J with d^2 dividing B, retaining every conductor. The already acquired normalized coefficient C_{J,B}/sigma(B) requires only binary B and the local valuations at known primes of J; the unknown coprime part's divisor sum cancels. The remaining infinite sum still carries sigma(B). A normalized finite reading does not supply that arithmetic weight or contract the B inventory.
+
+There are genuinely acquired whole traces at the small-rational-slope cylinder nodes in the whole-class note. In particular an entire B residue class, with sigma(B) included, is acquired for a supplied cheap inverse-root slope; q=2M fixes the alias parameter at N. The missing operation is the coarse packet or the aggregate over those classes in the factor-recovery regime, not every projected trace. At native bounded inverse slopes the displayed dual cutoff is small; at generic slopes or the K=3 coarse inverse transform it becomes numerical.
+
+The bridge also proves a conditional single-child calibration. For M the first power of nine above N and 3 not dividing N, one fixed linear combination of the two K=3 packets gives sigma(N), a known exponentially weighted sigma(N-2M/3) when that positive child exists, and a tail below 1/32. The child is less than N/3. Raw packet accuracy 2^(-64m), with m=ceil(log2(2M)), and O(m) arithmetic guards suffice. Acquiring that coarse packet within the target cost would preserve the target through the logarithmic-depth recursion. The packet itself remains unacquired; a paid singleton and the already small zero-sum contrasts do not provide it. The classical randomized polynomial-time reduction from an exact divisor sum to complete factorization is unconditional. [Bach–Miller–Shallit, Theorem 2](https://www.cs.cmu.edu/~glmiller/Publications/Papers/BMS86.pdf#page=8)
+
+## Actual subtraction, and what it preserves
+
+The physical correction source sums all unordered divisor pairs with smaller operand at most D using O(D) geometric series per retained offset, including the diagonal once. This is a genuine subtraction from an acquired half-row; its price includes numerical D. Its residue-table and intensity consequences are limited to the specified direct prediction classes, not arbitrary arithmetic use of the readings.
+
+The new beta-bump source is a stronger bulk operation. With M=dH, H comparable to sqrt(N), numerical d charged, and K at least a sufficiently large multiple of b+log N, it evaluates to absolute error 2^(-b) the positive sum over xy=N mod M with BOTH operands greater than A=floor(N/(MK)). It uses K+1 positive heat times with a signed coefficient budget 8^K, then a row-Poisson zero mode, Mobius inversion and harmonic sums to remove all small rows together. The overlap square is explicitly bounded. Its bit work is polynomial in numerical d,K,b and log N, with no loop through A.
+
+For d,K=exp(O(Q_N)), this A is N^(1/2-o(1)). The operation also deletes every true pair with smaller operand at most A. Consequently it is not all-input target-preserving preprocessing unless a separate recovery treats those deleted rows. Knowing their smoothed bulk sum does not recover their central coefficient. For the standard K comparable to log N bump, the written residual contains off-center positive mass at least a constant times N sqrt(K) phi(M)/M. This is an actual mass estimate for that bump; it is not a bound for every subsequent signed bank.
+
+## What the detector proofs rule out
+
+Euler's pentagonal series gives a bounded integral perturbation invisible at exponentially small scale to the stated near-rational, small-height marginal readings. The competing histogram need not itself be a divisor sequence. This distinction is explicit in the proof.
+
+The disjoint-dilation argument is stronger in another direction: it bounds the actual divisor-weighted absolute mass of a stable filter normalized at the center. In the shifted construction, the negative detector sites all have a forced divisor p>D and a cofactor above D, so those contributions survive the real small-pair subtraction. The exact zero mean modulo 2cp permits Gaussian Poisson decay, and disjoint large-prime dilations force off-target residual mass N H^(1-o(1)). Under the specified positivity hypothesis the center has at most H^(-1+o(1)) of the positive mass. The separate finite-rank/CRT argument controls signed absolute mass at arbitrary phases under its stated parameter condition.
+
+These statements charge the written coefficient budget, heights, widths, and joint guards. They do not prevent cancellation in the signed arithmetic trace. A product of two scalar readings also does not acquire their product at the same physical index. The shifted residual theorem takes D=H^o(1); it does not cover the new bulk cutoff A=N^(1/2-o(1)). The explicit remaining-mass estimate for the standard bump must not be substituted for such a general extension.
+
+## Current source search
+
+The concrete norm/CM check did not supply the missing trace. The published fast norm algorithm retains numerical dependence on field degree; its inverse-trace reduction by dual numbers does not remove that degree. [Bernstein, Fast norm computation in smooth-degree Abelian number fields](https://doi.org/10.1007/s40993-022-00402-0) For the coarse points tau=a/M+4im/M, a=1,2 and M a power of nine, the primitive quadratic equation has discriminant -4(4mM)^2. The quadratic field is fixed but the order conductor grows; the dense class-polynomial output has numerical degree. This diagnoses those source contracts, not all possible compact algorithms.
+
+A balanced two-operand window contractor and its individual-operand congruence extension were still under independent review at this cutoff and are not claimed as acquired here. For the current direct heat contractor, product width about N/sqrt(K), modulus dH and dual cutoff about d^2 K give a numerical cutoff when used to suppress every adjacent product alias. This is an invoice for that construction only. The decisive open operation remains an acquired signed aggregate or other all-input factor selector within exp(O(Q_N)) bit work.

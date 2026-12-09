@@ -1,0 +1,27 @@
+{
+  "cases": [
+    {
+      "modulus": 9,
+      "unit_cases": 6,
+      "precision_bits": 7
+    },
+    {
+      "modulus": 15,
+      "unit_cases": 8,
+      "precision_bits": 7
+    },
+    {
+      "modulus": 21,
+      "unit_cases": 12,
+      "precision_bits": 8
+    },
+    {
+      "modulus": 35,
+      "unit_cases": 24,
+      "precision_bits": 9
+    }
+  ],
+  "total_exact_cases": 50,
+  "scope": "Dense integer determinants on fixed toy moduli; no target-cost evaluator is tested.",
+  "all_passed": true
+}

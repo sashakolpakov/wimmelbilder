@@ -1,0 +1,16 @@
+# Complete curve-listing proofs and continuity check
+
+The open factoring target is an expected exponent of \(1/4\) for each fixed input, with the expectation over the algorithm's own randomness. The stronger bound \(\exp(O((\log N)^{1/4}(\log\log N)^{3/4}))\) would suffice. The exponent-only target also permits an expected bit bound \(\exp((\log N)^{1/4+o(1)})\) uniform in the input. The completed results below concern the cost of listing points on supplied curves. The original same-draw probability for matching and the saved-root conditions remains open. [Expected work and retained states](expected-work-with-retained-records-2026-12-05.md) · [Original probability requirement](interruption-recovery-and-joint-bound-status-2026-12-05.md#what-the-probability-work-still-needs)
+
+| Proof or preserved file | SHA-256 |
+| --- | --- |
+| [Complete listing by auxiliary primes](complete-bounded-plane-curve-listing-by-auxiliary-primes-2026-12-05.md) | `2b037778de3858f24d48f3df2df7ef7084e6ee35510bf1a8d716905ec4803e5a` |
+| [Unequal-box listing](unequal-box-plane-curve-listing-2026-12-05.md) | `5c22aca4bc61f1f1a8c1f47d88d688186d95ca182b19f7b450680f8d35a2e044` |
+| [Unequal-box proof before typesetting correction](evidence/unequal-box-plane-curve-listing-pre-typesetting-2026-12-05.md) | `81da1d020003944b012b71b64ab98a1476be755600294e57a61b4934dee938bd` |
+| [Deterministic projective and affine listing by prime powers](deterministic-plane-curve-listing-by-prime-powers-2026-12-05.md) | `73ec2e8784598e375f14f0b2b743341c91ce08f3119d39aea7daa38caee8e76d` |
+| [Completed genus-zero parametrization proof](genus-zero-parametrization-from-lattice-cover-seeds-2026-12-05.md) | `228a39fd1f7d95cd3aa02e790d367febb302154b6006bd4d1985d8146602387c` |
+| [Historical continuity handoff](interruption-continuity-lattice-listing-handoff-2026-12-05.md) | `a69d896d4f265791c41f1ad9c66fee04f36c2574409beddf3046766438d5d887` |
+
+Three side agents whole-read the auxiliary-prime proof. Two independently checked the unequal-box derivation. The corrected file deletes one stray comma in equation (2), as verified against the exact preserved predecessor. Two agents whole-read the deterministic proof at the listed hash. The latter proof gives projective work at the unequal-box scale and affine work at the smaller fixed-coordinate scale, including \(H^{1/d}\) for the square integer box. The projective scale for equal bounds is \(H^{2/d}\).
+
+A separate read-only side audit matched the four local inputs of the auxiliary-prime proof, all seven pins in the historical handoff, and all six later reviewed notes checked against their delivered hashes. It found every completed file in that scope. The genus-zero result listed as pending in the earlier handoff now has the completed proof linked above. The exact older `a747e485…` version mentioned in the handoff remains unverified. Its delivered and corrected successors remain preserved. Records of automatic cybersecurity review stops and holds are still in the earlier ledger. The audit used their visible status only. Unsaved material outside the visible record remains unverifiable. [Earlier handoff and unavailable predecessor](interruption-continuity-lattice-listing-handoff-2026-12-05.md#completed-work-and-preservation) · [Recorded review stops](interruption-continuity-latest-review-stop-2026-12-05.md)

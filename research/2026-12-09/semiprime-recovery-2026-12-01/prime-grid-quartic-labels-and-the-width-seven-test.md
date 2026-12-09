@@ -1,0 +1,43 @@
+# Quartic labels on prime grids and the width-seven test
+
+Let \(N=pq\) for distinct odd primes and let \(\ell\) be an auxiliary odd prime. Screen \(\gcd(\ell,N)\) first. In the coprime case put \(G=\mathbb F_\ell^\times\) and let \(\chi_\ell\) be its quadratic character. In the shared-ordinal reference law the bin pair is \(X\) uniform on \(\mathbb F_\ell\), \(Y=vX\), where \(v=q/p\bmod\ell\) in the indicated orientation. This law is compatible with both exact padded Fourier-power marginals. The spatial records are available classically. Below we identify particular joint mask readings that can be sampled from public data and particular ones equivalent to arithmetic decisions. The earlier small-grid proof supplies the padding, the width-three simulator and the Jacobi-positive width-five decision. Quadratic-coset conditioning and oriented quartic character tables also occur in earlier work. [Small prime grids](two-labeled-readings-on-small-prime-grids.md) · [Two-tag spatial source](padding-two-character-spectra-and-reading-their-ratio.md) · [Coset conditioning](simultaneous-local-labelled-grid-bound.md) · [Quartic tables](bounded-degree-cyclotomic-trace-targets.md)
+
+## Naming a prime and sampling a quotient of the joint law
+
+Suppose \(\chi_\ell(N)=-1\). Put \(d=(-1)^{(\ell-1)/2}\ell\bmod N\). Quadratic reciprocity gives \((d/p)=\chi_\ell(p)\) and \((d/q)=\chi_\ell(q)\). Name \(p\) by \(\chi_\ell(p)=+1\), so \(q\) has sign \(-1\). Choose a uniform unit \(u\) of positive Jacobi symbol and use the spatial table with columns \(d,u\). Its sign bits at \(p,q\) are respectively the rows of
+\[
+  \begin{pmatrix}0&e\\1&e\end{pmatrix}.
+\]
+Here \(e\) is fair by CRT, and the table has rank two exactly when \(e=1\). On that event, for the same public bit vector \(b=(b_1,b_2)\) the signs \((-1)^{b_1+b_2}\) and \((-1)^{b_2}\) select the conductors \(q,p\), respectively. Assign them to the \(X,Y\) arms in that order. The harmonic scales are consequently \(N/q=p\) on \(X\) and \(N/p=q\) on \(Y\). The table construction includes nonunit spatial positions as in the prior proof.
+
+The slope satisfies \(v=N/p^2\in N G^4\) because \(p\) is square modulo \(\ell\). Draw a public uniform \(X\) and put \(Y'=NX\bmod\ell\). For \(X\ne0\), \(Y\) and \(Y'\) lie in exactly the same fourth-power coset, and both vanish at \(X=0\). This generates the exact joint answers for arbitrary masks on \(X\) and masks on \(Y\) that are constant on those cosets with a separate value at zero. It applies in particular to all readings on the two quotient coordinates. Sampling these answers costs polynomial work in \(\ell,\log N\) for explicit masks. The sampler uses no rank test and satisfies the stated spatial-table interpretation on every good table; independent fresh \(u\)'s give a good table with probability \(1/2\) per draw. Naming by another auxiliary prime may interchange the factors.
+
+For \(\ell=5\), \(G^4=\{1\}\), so this samples the entire folded pair on the Jacobi-negative branch. For \(\ell=13\) the known coset has three slopes. In general, as the possible \(p\bmod\ell\) run through \(G\) with \(q=N/p\), the slopes fill \(N G^2\) with \((\ell-1)/2\) elements. Restricting \(p\) to the squares leaves \((\ell-1)/\gcd(4,\ell-1)\) slopes. These are counts of residue possibilities for the given product class. Swapping the arm order inverts \(v\). The number of unordered possibilities before naming is \(((\ell-1)/2+f)/2\), where \(f\) counts the elements of \(\{1,-1\}\) in \(N G^2\).
+
+## A binary quartic reading equivalent to one quadratic decision
+
+Suppose \(\ell\equiv1\bmod4\) and \(\chi_\ell(N)=+1\). Both primes now have the same sign \(\sigma=\chi_\ell(p)=\chi_\ell(q)\), independent of their ordering. Fix a quartic character \(\psi\) on \(G\). It can be tabulated from a generator for a small explicit grid. Since \(\psi^2=\chi_\ell\),
+\[
+          \psi(v/N)=\psi(p^{-2})=\sigma .
+\]
+Knowing \(\sigma\) gives the entire fourth-power coset of \(v\), so the preceding public sampler works on choosing any representative of that coset. Conversely set \(f(0)=1\), and on \(G\) give \(f\) value \(+1\) when \(\psi\in\{1,i\}\), value \(-1\) otherwise. Request the two bits \(f(X),f(N^{-1}Y)\). Their product has mean one for \(\sigma=+1\) and \(-1+2/\ell\) for \(\sigma=-1\). The \(2/\ell\) correction accounts for the common zero. Total variation error \(1/16\) changes this mean by at most \(1/8\), leaving a constant gap around zero.
+
+By reciprocity and CRT, \(\sigma=+1\) is equivalent to \(\ell\) being a square modulo \(N\). At width five the decision therefore supplies the full folded law; at greater prime widths it supplies the quotient law above. The three-table procedure below converts the converse reading into a bounded-error decision even when bad tables answer arbitrarily. The earlier width-five proof gives a two-table calibration tailored to that decision.
+
+## A width-seven cubic test
+
+Take \(\ell=7\) and \(N\equiv c\in\{1,-1\}\bmod7\). Then \(v=c\) is equivalent to \(p^2=1\bmod7\), hence to both \(p,q\) belonging to \(\{1,-1\}\bmod7\). This event is invariant under the two possible orders. It is also equivalent to the existence modulo \(N\) of a root of
+\[
+                    F(Z)=Z^3+Z^2-2Z-1 .
+\]
+Indeed at a prime \(r\ne7\) its three roots in the algebraic closure are \(\zeta^j+\zeta^{-j}\), \(j=1,2,3\), for a primitive seventh root \(\zeta\). The equation follows by summing the seven powers of \(\zeta^j\). Two such sums agree exactly when their exponents agree up to sign, by the quadratic polynomial with root pair \(\zeta^j,\zeta^{-j}\). Frobenius fixes one precisely if \(r\equiv\pm1\bmod7\), in which case it fixes all three. Apply this separately at \(p,q\) and use CRT.
+
+The singleton interval readings \(1_{X=1},1_{Y=c}\) have marginal probabilities \(1/7\) and intersection probability \(1/7\) or zero according to the cubic decision. Thus a supplied decision determines the whole two-bit law; it need not furnish a root. Conversely, joint TV error at most \(1/16\) leaves the observed intersection probability at least \(9/112\) or at most \(7/112\). Threshold \(1/14\) separates them. More is possible if one is allowed to interchange the arms with an independent fair coin on each draw. The three candidate slopes \(cG^2=c\{1,2,4\}\) consist of \(c\) and one inverse pair. The decision determines the exact swap-randomized folded law by using \(c\) on a positive decision and sampling the inverse pair uniformly otherwise. A fixed ordering on the latter branch requires choosing the actual member.
+
+## Confidence with unidentified good tables
+
+For either orientation-invariant decision above draw a Jacobi-negative unit \(d\) and two independent uniform Jacobi-positive units \(u,w\). Use the tables \((d,u),(d,w),(d,uw)\), with tags \((1,1),(0,1)\) as above, naming the primes by the local signs of \(d\). The two common local sign bits \(e_u,e_w\) are independent fair bits. The tables are good when \(e_u,e_w,e_u+e_w\bmod2\), respectively, equal one. With probability \(3/4\) exactly two are good. In the other case none are good. Each unit draw uses public rejection with polynomial expected work. A proper gcd found during sampling supplies the two primes and resolves the decision directly.
+
+Assume fresh joint replies satisfy the stated accuracy at each good table. Use enough independent trials at each table for an individual decision error at most \(1/100\). For the smaller width-seven probability gap, \(\lceil112^2\log(200)/2\rceil\) trials suffice by Hoeffding; the same count suffices for the bounded quartic sign product with its larger gap. If a good call has uniform expected cost at most \(C\) and uncapped TV error at most \(1/32\), cap each call at \(\lceil32(C+1)\rceil\) steps, giving a fixed two-bit reply on timeout. The capped good-call TV error is at most \(1/16\); bad tables use the same cap. Take the majority of the three decisions. Conditional on two good tables, the chance both are correct is at least \(0.98\) by a union bound. One round thus succeeds with probability at least \(0.735\), irrespective of bad-table replies. Independent rounds and majority reduce error to \(\epsilon\) in \(O(\log(1/\epsilon))\) rounds. The conditional work charges every call on all three tables.
+
+The public quartic-quotient sampler on the Jacobi-negative branch is an acquired joint reading. The Jacobi-positive quartic test and the cubic test identify exactly which arithmetic decisions the indicated readings would supply. No lower bound on Fourier contrast at a factor frequency, or efficient source for the width-seven decision, follows from these finite laws.

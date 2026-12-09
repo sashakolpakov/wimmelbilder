@@ -1,0 +1,36 @@
+{
+  "fixture_prime_pairs": [
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      11,
+      13
+    ]
+  ],
+  "dyadic_precisions": [
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "orientation_precision_cases": 50,
+  "coefficient_comparisons": 8730,
+  "unit_correction_bits": 448,
+  "result": "all exact comparisons passed",
+  "scope": "Fixed toy identities; no acquisition-time claim."
+}

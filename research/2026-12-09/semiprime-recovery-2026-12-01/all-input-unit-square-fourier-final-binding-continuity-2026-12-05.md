@@ -1,0 +1,9 @@
+# Independent final verification of the all-input Fourier reduction
+
+I read the full [final proof](all-input-unit-square-fourier-reduction-2026-12-05.md) and verified its SHA-256 as \(\texttt{eb69295456f9454fef3a996fda7e259714df6f0f8681a72c3d458287883af404}\). It contains 162 lines and 15,272 bytes.
+
+I independently reproduced the [saved diff](all-input-fourier-audit-2026-12-05/input-domain-and-node-bound.diff) byte for byte from the [preserved original](all-input-fourier-audit-2026-12-05/c35c179c0bf8-before-input-domain-clarification.md) and the final proof. The only difference is line 152. It makes the input domain explicit as positive integers \(N\ge2\) and gives the recursion count used in the [original independent review](all-input-unit-square-fourier-independent-review-continuity-2026-12-05.md). The original proof and review retain their SHA-256 values \(\texttt{c35c179c0bf8d7e2cdd3714ae33619cb345de689e823a6bd5ee583113e8f284b}\) and \(\texttt{dce7d384ba5c160066100249c6ccbabe2057f09ea9092e7be5202b557ac97f8e}\).
+
+The new paragraph is sound. Multiplicity \(\Omega\) is additive on a binary split. Each unary compression decreases the total active multiplicity by at least one, and recording a prime or stripping factors of two can only decrease it. There are at most \(\Omega(N)\) prime leaves. A recursion tree with unary and binary internal vertices has one fewer binary vertex than leaves, so the total node count is \(O(\log N)\). This makes explicit the count behind the conditional expectation in the original review.
+
+The final proof passes the same whole-proof review. Its \(L_N[1/4,O(1)]\) conclusion still requires the classical Fourier-power sampler specified in Section 6. No such sampler or unconditional quarter-exponent algorithm is supplied. I read only the completed proof and its preserved review material and ran no source or factoring experiments.
