@@ -91,7 +91,7 @@ The [critical path](notes/crown-jewel-critical-path.md) identifies the
 active construction, its exact remaining estimate and alternative routes.
 
 <!-- scheduled-research-snapshot -->
-[Latest scheduled research snapshot](research/2026-12-09-124604-658656Z-hourly-bc2d8e94a378/README.md) — Research archive, 09 December 2026 at 12:46 UTC.
+[Latest scheduled research snapshot](research/2026-12-09-125601-429166Z-hourly-4ac37804acad/README.md) — Research archive, 09 December 2026 at 12:56 UTC.
 <!-- /scheduled-research-snapshot -->
 
 ## Read the mathematics
