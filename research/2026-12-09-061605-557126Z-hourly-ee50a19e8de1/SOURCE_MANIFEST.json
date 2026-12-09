@@ -1,0 +1,144 @@
+{
+  "title": "Research archive, 09 December 2026 at 06:16 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T06:16:05.557126+00:00",
+  "base_commit": "955c3912cf79204aa465f8e946b95e0c5cc639a5",
+  "previous_snapshot": "../2026-12-09-060137-167927Z-hourly-ff69d210c677/README.md",
+  "previous_cutoff_utc": "2026-12-09T06:01:37.167927+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1250,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 37596,
+  "files": [
+    {
+      "relative_path": "exponent-parity-of-the-unitary-closest-divisor-height.md",
+      "title": "Exponent parity of the unitary closest-divisor height",
+      "bytes": 4992,
+      "sha256": "92d526bdd066bd31ccf547f767c855510d49aec284ad6adcf27e22ffa020c1f3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "least-denominators-on-the-scaled-rational-sphere.md",
+      "title": "Least denominators on the scaled rational sphere",
+      "bytes": 5963,
+      "sha256": "9e2db351c435486828bd19a911f38dd124e793b9bb4fe33e48ee70228656141a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "title": "A primitive-point census and adjustable-rank stationary shell conditionals",
+      "bytes": 8999,
+      "sha256": "219f9c275e71d48a0c2a3fa1be5708907e5cf6d2ed1ccf1c19dc7ea7a0290d45",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "title": "A reversible short-vector bridge on the uniform integer sphere",
+      "bytes": 7857,
+      "sha256": "8dbbf63ce5a51c7abc428ac44b1f6f6c30ce70566fce4f0a9c4b0186a444515d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "title": "Stationary expected work for both primitive-core shell conditionals",
+      "bytes": 9785,
+      "sha256": "cd9f469a62e6c256fabf1e5f2271add3f8b342789b3769862d4c0bac77880575",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exponent-parity-of-the-unitary-closest-divisor-height.md",
+      "source_link": "least-denominators-on-the-scaled-rational-sphere.md",
+      "target_source_path": "least-denominators-on-the-scaled-rational-sphere.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/least-denominators-on-the-scaled-rational-sphere.md",
+      "target_bytes": 5963,
+      "target_sha256": "9e2db351c435486828bd19a911f38dd124e793b9bb4fe33e48ee70228656141a"
+    },
+    {
+      "source_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "source_link": "semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/high-rank-short-pairs-and-cyclic-discriminant-readout.md",
+      "target_bytes": 8312,
+      "target_sha256": "6287d9ac206d1918084a9efbde15fec0e048ccec1ec0ca5780fe728a14ca48a0"
+    },
+    {
+      "source_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "source_link": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "target_source_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "target_bytes": 9785,
+      "target_sha256": "cd9f469a62e6c256fabf1e5f2271add3f8b342789b3769862d4c0bac77880575"
+    },
+    {
+      "source_path": "primitive-shell-census-and-quarter-rank-stationary-gibbs.md",
+      "source_link": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_bytes": 9369,
+      "target_sha256": "b7f592476f095e3cc2f1e91a34a7deab03459d47414f7dfd05951c1459644ea2"
+    },
+    {
+      "source_path": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "source_link": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+      "target_bytes": 11158,
+      "target_sha256": "9726a03973ed647340925a2f457cb2026370237c6392becfac12e5b8198df6ee"
+    },
+    {
+      "source_path": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "source_link": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_source_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_bytes": 9855,
+      "target_sha256": "2d8c9e1960ac762419ee0a0a7af7f3476131f71c186b7b31dee37c8a87647e87"
+    },
+    {
+      "source_path": "reversible-short-vector-bridges-on-the-uniform-integer-sphere.md",
+      "source_link": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "target_source_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "archived_target_path": "research/2026-12-09-061605-557126Z-hourly-ee50a19e8de1/stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "target_bytes": 9785,
+      "target_sha256": "cd9f469a62e6c256fabf1e5f2271add3f8b342789b3769862d4c0bac77880575"
+    },
+    {
+      "source_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "source_link": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_bytes": 16782,
+      "target_sha256": "5a612d9eef76bf75650c81d40e3f69fd2dbf8fdca31158d9314e1c70775afcfa"
+    },
+    {
+      "source_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "source_link": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_source_path": "sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/sparse-orthogonality-shells-with-four-free-coordinates.md",
+      "target_bytes": 9855,
+      "target_sha256": "2d8c9e1960ac762419ee0a0a7af7f3476131f71c186b7b31dee37c8a87647e87"
+    },
+    {
+      "source_path": "stationary-gibbs-updates-for-primitive-core-orthogonal-shells.md",
+      "source_link": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_source_path": "uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "archived_target_path": "research/2026-12-09-060137-167927Z-hourly-ff69d210c677/uniform-joint-orthogonal-shells-with-a-primitive-short-core.md",
+      "target_bytes": 9369,
+      "target_sha256": "b7f592476f095e3cc2f1e91a34a7deab03459d47414f7dfd05951c1459644ea2"
+    }
+  ]
+}
