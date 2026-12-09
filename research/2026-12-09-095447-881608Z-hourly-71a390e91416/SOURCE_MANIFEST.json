@@ -1,0 +1,235 @@
+{
+  "title": "Research archive, 09 December 2026 at 09:54 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T09:54:47.881608+00:00",
+  "base_commit": "ab84424e5bf00e1ab528304cb147564eefddaf3d",
+  "previous_snapshot": "../2026-12-09-093538-313407Z-hourly-abac298b2688/README.md",
+  "previous_cutoff_utc": "2026-12-09T09:35:38.313407+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1330,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 8,
+  "new_source_bytes": 95243,
+  "files": [
+    {
+      "relative_path": "correlated-ternary-shifts-of-gaussian-determinant-pairs.md",
+      "title": "Correlated ternary shifts of Gaussian determinant pairs",
+      "bytes": 13546,
+      "sha256": "c176bab9f4b9fc694d09a41793cb29dc73fae0a572c9e43c6e5570cd24dc7c10",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "title": "Paired period centers of a determinant Gaussian at a semiprime",
+      "bytes": 13819,
+      "sha256": "adf613afdd25e7d951ed5bb89bf5ae7541df137443f095eb4eba69f627b70417",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "title": "Prescribed four-square endpoints through unimodular lattice changes",
+      "bytes": 7220,
+      "sha256": "4d4bfa2cb36a341f9b0d8e0d32584130abf01d078a0469cb7d49ed6f14a7c8b4",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "title": "Primitive direction lengths in a Gaussian determinant sampler",
+      "bytes": 11903,
+      "sha256": "934f4748af27cbb024fecb5c2ce3e7cc2827079bb44fc91f06fdd4546a1a3923",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "shifted-gaussian-pairs-with-zero-integer-determinant.md",
+      "title": "Shifted Gaussian pairs with zero integer determinant",
+      "bytes": 12529,
+      "sha256": "9387fcc1598c758deee99a539f5e54833d0362fc9a35031979cb776883189a00",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "title": "Two-row Hurwitz frames with a small first norm",
+      "bytes": 15135,
+      "sha256": "ccb0c621933a6e13f56d69c89af0ca5e831b0e5962eb1bb79cf604dac8f831c0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "uniform-affine-quadratic-roots-at-prime-powers.md",
+      "title": "Uniform affine quadratic roots at prime powers",
+      "bytes": 5521,
+      "sha256": "52b00bb7dc8f2416c10ce850d275d934078dc1f92386f9f0004972285440c4f2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "unit-denominator-compression-of-marked-hurwitz-lattices.md",
+      "title": "Unit-denominator compression of marked Hurwitz lattices",
+      "bytes": 15570,
+      "sha256": "9173627e552b352311fd99f8fce0537dfe3a1ace19d0a74d15bcdd3311d77bd0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "correlated-ternary-shifts-of-gaussian-determinant-pairs.md",
+      "source_link": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "target_source_path": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "archived_target_path": "research/2026-12-09-095447-881608Z-hourly-71a390e91416/paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "target_bytes": 13819,
+      "target_sha256": "adf613afdd25e7d951ed5bb89bf5ae7541df137443f095eb4eba69f627b70417"
+    },
+    {
+      "source_path": "correlated-ternary-shifts-of-gaussian-determinant-pairs.md",
+      "source_link": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "target_source_path": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "archived_target_path": "research/2026-12-09-095447-881608Z-hourly-71a390e91416/primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "target_bytes": 11903,
+      "target_sha256": "934f4748af27cbb024fecb5c2ce3e7cc2827079bb44fc91f06fdd4546a1a3923"
+    },
+    {
+      "source_path": "correlated-ternary-shifts-of-gaussian-determinant-pairs.md",
+      "source_link": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_bytes": 9538,
+      "target_sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13"
+    },
+    {
+      "source_path": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "source_link": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_bytes": 12977,
+      "target_sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f"
+    },
+    {
+      "source_path": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "source_link": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_bytes": 9538,
+      "target_sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13"
+    },
+    {
+      "source_path": "prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "source_link": "discriminant-components-and-rational-spinor-norms.md",
+      "target_source_path": "discriminant-components-and-rational-spinor-norms.md",
+      "archived_target_path": "research/2026-12-09-spinor-shells/discriminant-components-and-rational-spinor-norms.md",
+      "target_bytes": 17320,
+      "target_sha256": "0454d8da3f24036ce2a4ce071d6647bfdf769d6fb1d2d8309429c6b3baca3f78"
+    },
+    {
+      "source_path": "prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "source_link": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_bytes": 11557,
+      "target_sha256": "75887683cb40a4185471ed506adf54e9790ba6aa2ad9267bd967da8582b1e053"
+    },
+    {
+      "source_path": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "source_link": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_bytes": 12977,
+      "target_sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f"
+    },
+    {
+      "source_path": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "source_link": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_bytes": 9538,
+      "target_sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13"
+    },
+    {
+      "source_path": "primitive-direction-lengths-in-a-gaussian-determinant-sampler.md",
+      "source_link": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_bytes": 5971,
+      "target_sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5"
+    },
+    {
+      "source_path": "shifted-gaussian-pairs-with-zero-integer-determinant.md",
+      "source_link": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_bytes": 12977,
+      "target_sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f"
+    },
+    {
+      "source_path": "shifted-gaussian-pairs-with-zero-integer-determinant.md",
+      "source_link": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_bytes": 9538,
+      "target_sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13"
+    },
+    {
+      "source_path": "two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "source_link": "small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "target_source_path": "small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "archived_target_path": "research/2026-12-09-072515-156774Z-hourly-d196be537ee2/small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "target_bytes": 16303,
+      "target_sha256": "711d28d2a75d180b4d0751133785a734f21d950bbfca1db710b082576d12633c"
+    },
+    {
+      "source_path": "two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "source_link": "two-row-hurwitz-gram-completions.md",
+      "target_source_path": "two-row-hurwitz-gram-completions.md",
+      "archived_target_path": "research/2026-12-09-093006-562390Z-hourly-eb2fa61815b5/two-row-hurwitz-gram-completions.md",
+      "target_bytes": 10644,
+      "target_sha256": "733946585db883638777edf61f062a258fe0b8af0742bb327728ba29cd9e2485"
+    },
+    {
+      "source_path": "uniform-affine-quadratic-roots-at-prime-powers.md",
+      "source_link": "affine-singular-series-for-quaternion-kernel-shells.md",
+      "target_source_path": "affine-singular-series-for-quaternion-kernel-shells.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/affine-singular-series-for-quaternion-kernel-shells.md",
+      "target_bytes": 8649,
+      "target_sha256": "1c1ea4f8cf494d1f8972cc48361199c8a883d95c7a21b142c9e68da3b29059c0"
+    },
+    {
+      "source_path": "unit-denominator-compression-of-marked-hurwitz-lattices.md",
+      "source_link": "prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "target_source_path": "prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "archived_target_path": "research/2026-12-09-095447-881608Z-hourly-71a390e91416/prescribed-four-square-endpoints-through-unimodular-lattice-changes.md",
+      "target_bytes": 7220,
+      "target_sha256": "4d4bfa2cb36a341f9b0d8e0d32584130abf01d078a0469cb7d49ed6f14a7c8b4"
+    },
+    {
+      "source_path": "unit-denominator-compression-of-marked-hurwitz-lattices.md",
+      "source_link": "semiprime-recovery-2026-12-01/uniform-four-square-and-orthogonal-twins.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/uniform-four-square-and-orthogonal-twins.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/uniform-four-square-and-orthogonal-twins.md",
+      "target_bytes": 13456,
+      "target_sha256": "f137c8f88c959f86c0302f65cec7004aab802f65d22968a800e7f2ffe132a517"
+    },
+    {
+      "source_path": "unit-denominator-compression-of-marked-hurwitz-lattices.md",
+      "source_link": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "target_source_path": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "archived_target_path": "research/2026-12-09-083918-778737Z-hourly-32296b96321b/three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "target_bytes": 10019,
+      "target_sha256": "2afe7d8acd11cea9be64afc832011a90e3c7f773885fd21b4ea2800639ac110c"
+    }
+  ]
+}
