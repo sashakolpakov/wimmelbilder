@@ -90,6 +90,10 @@ every trial charged.
 The [critical path](notes/crown-jewel-critical-path.md) identifies the
 active construction, its exact remaining estimate and alternative routes.
 
+<!-- scheduled-research-snapshot -->
+[Latest scheduled research snapshot](research/2026-12-09-054619-138842Z-hourly-bd2a7c342c3d/README.md) — Research archive, 09 December 2026 at 05:46 UTC.
+<!-- /scheduled-research-snapshot -->
+
 ## Read the mathematics
 
 The [manuscript](manuscript/conditional-annihilators-and-feedback.md)
