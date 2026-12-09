@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 09 December 2026 at 22:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T22:30:04.633944+00:00",
+  "base_commit": "ef217abcd5b6b7fc549a9d711aaa42b7a9485545",
+  "previous_snapshot": "../2026-12-09-222807-236397Z-hourly-f57c0b679583/README.md",
+  "previous_cutoff_utc": "2026-12-09T22:28:07.236397+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1610,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 7344,
+  "files": [
+    {
+      "relative_path": "central-zero-count-windows-on-a-semiprime-menon-grid.md",
+      "title": "Central zero-count windows on a semiprime Menon grid",
+      "bytes": 7344,
+      "sha256": "c3dbaf2718ae003016e3eb46e0c7e189a567db75b5d68f65dad263aff5648b55",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "central-zero-count-windows-on-a-semiprime-menon-grid.md",
+      "source_link": "binary-count-conditions-on-shared-elliptic-roots.md#sampling-a-binary-sized-binomial-count",
+      "target_source_path": "binary-count-conditions-on-shared-elliptic-roots.md",
+      "archived_target_path": "research/2026-12-09-212831-978616Z-hourly-6c34220d4988/binary-count-conditions-on-shared-elliptic-roots.md",
+      "target_bytes": 9932,
+      "target_sha256": "60c0dc0bd513abee42c8cdeef3a05e2fdcee77091fd1d26e73e2ca6552a19c65"
+    },
+    {
+      "source_path": "central-zero-count-windows-on-a-semiprime-menon-grid.md",
+      "source_link": "factoring-from-a-binary-zero-count-on-one-menon-grid.md#one-fresh-threshold-bit-at-jn-for-a-semiprime",
+      "target_source_path": "factoring-from-a-binary-zero-count-on-one-menon-grid.md",
+      "archived_target_path": "research/2026-12-09-222807-236397Z-hourly-f57c0b679583/factoring-from-a-binary-zero-count-on-one-menon-grid.md",
+      "target_bytes": 7543,
+      "target_sha256": "67ac38ccd2dd18788984844e4a5b3ca941e27e997854016399720878cd40f17a"
+    }
+  ]
+}
