@@ -1,0 +1,144 @@
+{
+  "title": "Research archive, 09 December 2026 at 09:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T09:30:06.562390+00:00",
+  "base_commit": "f3218f3af9caf2210ea290c7e22ca2ce698470f7",
+  "previous_snapshot": "../2026-12-09-092155-173125Z-hourly-0426b0ae1c09/README.md",
+  "previous_cutoff_utc": "2026-12-09T09:21:55.173125+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1318,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 49232,
+  "files": [
+    {
+      "relative_path": "certified-large-dyadic-core-grids.md",
+      "title": "Certified large dyadic core grids from an actual sphere law",
+      "bytes": 11959,
+      "sha256": "952d18e2af188bf0c286e595e8e5f677b59360df862c7445651184bc36ed1294",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-narrow-leading-digits-in-a-hidden-prime-base.md",
+      "title": "Factoring from narrow leading digits in a hidden prime base",
+      "bytes": 6466,
+      "sha256": "63ad8fc6d7bc4e331768bd39e534802d11821f03d309d2e93e76fcdff4afe155",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "lifted-tiles-for-two-digit-semiprime-cofactors.md",
+      "title": "Lifted divisor searches for two-digit semiprime cofactors",
+      "bytes": 11358,
+      "sha256": "1e0091449e8fdbda0a330eef1a6b050225ae6501e54229b6a9d89b2d92005d34",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "prime-power-component-counts-and-dyadic-windows-for-reflected-products.md",
+      "title": "Prime-power component counts and dyadic windows for reflected binomial products",
+      "bytes": 8805,
+      "sha256": "3e40597aaa82b86683d0c4fac25cbc56a8b0033385a214f7158642e3bc06e83d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-row-hurwitz-gram-completions.md",
+      "title": "Exact two-row Hurwitz Gram completions",
+      "bytes": 10644,
+      "sha256": "733946585db883638777edf61f062a258fe0b8af0742bb327728ba29cd9e2485",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "certified-large-dyadic-core-grids.md",
+      "source_link": "dyadic-rational-cores-with-physical-long-shells.md",
+      "target_source_path": "dyadic-rational-cores-with-physical-long-shells.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/dyadic-rational-cores-with-physical-long-shells.md",
+      "target_bytes": 10949,
+      "target_sha256": "8d53245832199cb79d2f9206caa392b43ed6db4c9d45003fa637e816ff51369a"
+    },
+    {
+      "source_path": "certified-large-dyadic-core-grids.md",
+      "source_link": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/flatness-and-uniform-shells-with-four-free-squares.md",
+      "target_bytes": 16782,
+      "target_sha256": "5a612d9eef76bf75650c81d40e3f69fd2dbf8fdca31158d9314e1c70775afcfa"
+    },
+    {
+      "source_path": "factoring-from-narrow-leading-digits-in-a-hidden-prime-base.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "factoring-from-narrow-leading-digits-in-a-hidden-prime-base.md",
+      "source_link": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_bytes": 5971,
+      "target_sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5"
+    },
+    {
+      "source_path": "lifted-tiles-for-two-digit-semiprime-cofactors.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "lifted-tiles-for-two-digit-semiprime-cofactors.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "lifted-tiles-for-two-digit-semiprime-cofactors.md",
+      "source_link": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_bytes": 5971,
+      "target_sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5"
+    },
+    {
+      "source_path": "prime-power-component-counts-and-dyadic-windows-for-reflected-products.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "two-row-hurwitz-gram-completions.md",
+      "source_link": "full-binary-hurwitz-frames-with-cyclic-discriminant.md",
+      "target_source_path": "full-binary-hurwitz-frames-with-cyclic-discriminant.md",
+      "archived_target_path": "research/2026-12-09-092155-173125Z-hourly-0426b0ae1c09/full-binary-hurwitz-frames-with-cyclic-discriminant.md",
+      "target_bytes": 12377,
+      "target_sha256": "8eee8eddefb6b8bfa12dfb232afefa3b27781c80fc84b92d926c08f235ed89e1"
+    },
+    {
+      "source_path": "two-row-hurwitz-gram-completions.md",
+      "source_link": "uniform-primitive-binary-hurwitz-frames.md",
+      "target_source_path": "uniform-primitive-binary-hurwitz-frames.md",
+      "archived_target_path": "research/2026-12-09-091548-394057Z-hourly-08b20ae0f802/uniform-primitive-binary-hurwitz-frames.md",
+      "target_bytes": 14713,
+      "target_sha256": "90dd1491f39d04c495e2fad53e7c4bb91ffda9dc90a5f66fb9ddd9f28e3b4d35"
+    }
+  ]
+}
