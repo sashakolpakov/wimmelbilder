@@ -44,6 +44,11 @@ prove a capped factor-or-unit-or-new-support worker with polynomial cost
 in its explicit cap, together with 16 finite Lean theorems. The joint
 useful-before-cap estimate remains open.
 
+The [frame and gluing update](research/2026-12-09-frames-and-gluing/README.md)
+archives exact primitive-frame sampling, discriminant readouts, and their
+mass and collision costs. Polynomial-time frame or genus sampling does not
+by itself close the all-input quarter-scale bound.
+
 The [spinor and shell update](research/2026-12-09-spinor-shells/README.md)
 archives the latest class-mass samplers, modular norm-shell operations and
 constrained coordinate updates. The factor-revealing integer-shell sampler
