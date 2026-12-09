@@ -1,0 +1,103 @@
+{
+  "title": "Research archive, 09 December 2026 at 13:05 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T13:05:55.306161+00:00",
+  "base_commit": "c23c456c2378be63fa9110a7d727543f26d93b6c",
+  "previous_snapshot": "../2026-12-09-125601-429166Z-hourly-4ac37804acad/README.md",
+  "previous_cutoff_utc": "2026-12-09T12:56:01.429166+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1409,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 38807,
+  "files": [
+    {
+      "relative_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "title": "Factoring a semiprime from independent modal lifts",
+      "bytes": 9607,
+      "sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "fixed-menu-admission-for-quadratic-unit-remainders.md",
+      "title": "Fixed-menu admission for quadratic unit remainders",
+      "bytes": 8482,
+      "sha256": "b44f9fbce3676160e5d8381402408d1523b6a4741a645bb02e7f5d0a6a91f7e0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "title": "One transverse high digit at binary equality powers",
+      "bytes": 10357,
+      "sha256": "b580189a5cc74364e2fae39ef623b76cb453d14faa8aaf793990c80902734187",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "title": "Passive modal lifts with a bounded number of prime factors",
+      "bytes": 10361,
+      "sha256": "7feb0c9242cda53e74890b990c3381420fe885668a25f2fd6ecae5ad8cb5235f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "source_link": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_source_path": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_bytes": 12414,
+      "target_sha256": "8306c465eecbfe30d0944ad1a42df6af141e1dc8ce49cf1998ac59e5691393b9"
+    },
+    {
+      "source_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "source_link": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_bytes": 9607,
+      "target_sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71"
+    },
+    {
+      "source_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    }
+  ]
+}
