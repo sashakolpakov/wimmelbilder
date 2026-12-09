@@ -1,0 +1,243 @@
+{
+  "title": "Research archive, 09 December 2026 at 08:53 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T08:53:16.913788+00:00",
+  "base_commit": "9e3e9585782e68295e9ae88e06435d8f42bb9728",
+  "previous_snapshot": "../2026-12-09-083918-778737Z-hourly-32296b96321b/README.md",
+  "previous_cutoff_utc": "2026-12-09T08:39:18.778737+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1302,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 8,
+  "new_source_bytes": 73322,
+  "files": [
+    {
+      "relative_path": "auxiliary-prime-power-sums-of-reflected-binomial-products.md",
+      "title": "Exact reflected binomial sums modulo an auxiliary prime power",
+      "bytes": 8755,
+      "sha256": "7d98f7e6fb945a00d4d51a09c9bd9cacdc8bfeebc4747fd681ccd15e99e7af20",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "cyclic-binomial-traces-and-quadratic-torus-tests.md",
+      "title": "Cyclic binomial traces and quadratic torus tests",
+      "bytes": 7951,
+      "sha256": "84f1e3f4856dc0a9ea4e05a17e969f7dbc7204a8637e68138044221731545e82",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "endpoint-profiles-of-reflected-binomial-divisibility.md",
+      "title": "Endpoint counts for reflected binomial divisibility",
+      "bytes": 6589,
+      "sha256": "0139fdf32deec326e2438e2d5369f8d873ee01bf98d731d558637c9a064169a0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "exact-sampling-of-reflected-binomial-equalities-for-factored-semiprimes.md",
+      "title": "Exact sampling of reflected binomial equalities for factored semiprimes",
+      "bytes": 10232,
+      "sha256": "126ee20511750c5e930b2a29a5dea9917647b3f972e80c4a0bc7b5a867c6bebf",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "title": "Factoring from a single failure of reflected binomial product divisibility",
+      "bytes": 9212,
+      "sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "physical-coordinate-repair-of-quaternionic-pairs.md",
+      "title": "Physical-coordinate repair of quaternionic pairs",
+      "bytes": 13613,
+      "sha256": "2dc3ace77ae3d55f1a5372af7c2cc6c0873b621cfd184b4588fe5c9664dcc898",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "title": "Counting and sampling reflected binomial product failures on translated progressions",
+      "bytes": 5971,
+      "sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "title": "Zero-axis glue and scaled four-square reconditioning",
+      "bytes": 10999,
+      "sha256": "37e2d4968b5d955f217ec6588a5d65967768b34a973229158b2380b6f1feba17",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "auxiliary-prime-power-sums-of-reflected-binomial-products.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "cyclic-binomial-traces-and-quadratic-torus-tests.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "endpoint-profiles-of-reflected-binomial-divisibility.md",
+      "source_link": "central-reflection-and-positive-binomial-window-sampling.md",
+      "target_source_path": "central-reflection-and-positive-binomial-window-sampling.md",
+      "archived_target_path": "research/2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/central-reflection-and-positive-binomial-window-sampling.md",
+      "target_bytes": 7331,
+      "target_sha256": "6a124b797018b270ffc2b8603f968ebd2b80822ea264716e94f1fc842c467c7a"
+    },
+    {
+      "source_path": "endpoint-profiles-of-reflected-binomial-divisibility.md",
+      "source_link": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_source_path": "coarse-window-averages-of-two-low-binomial-carries.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/coarse-window-averages-of-two-low-binomial-carries.md",
+      "target_bytes": 7418,
+      "target_sha256": "6727724739f9313b4afd6eaf676e6e84e42d4c8cb7f413138064cc4403344b2f"
+    },
+    {
+      "source_path": "endpoint-profiles-of-reflected-binomial-divisibility.md",
+      "source_link": "factoring-from-reflected-binomial-equality-distances.md",
+      "target_source_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "archived_target_path": "research/2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/factoring-from-reflected-binomial-equality-distances.md",
+      "target_bytes": 6461,
+      "target_sha256": "5c4b095c969914ea088e50c53d2b1d281b23407ceab5847133990d97baea9a50"
+    },
+    {
+      "source_path": "endpoint-profiles-of-reflected-binomial-divisibility.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "exact-sampling-of-reflected-binomial-equalities-for-factored-semiprimes.md",
+      "source_link": "factoring-from-reflected-binomial-equality-distances.md",
+      "target_source_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "archived_target_path": "research/2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/factoring-from-reflected-binomial-equality-distances.md",
+      "target_bytes": 6461,
+      "target_sha256": "5c4b095c969914ea088e50c53d2b1d281b23407ceab5847133990d97baea9a50"
+    },
+    {
+      "source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "source_link": "factoring-from-reflected-binomial-equality-distances.md",
+      "target_source_path": "factoring-from-reflected-binomial-equality-distances.md",
+      "archived_target_path": "research/2026-12-09-083007-002938Z-hourly-4a9b80bc89eb/factoring-from-reflected-binomial-equality-distances.md",
+      "target_bytes": 6461,
+      "target_sha256": "5c4b095c969914ea088e50c53d2b1d281b23407ceab5847133990d97baea9a50"
+    },
+    {
+      "source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "physical-coordinate-repair-of-quaternionic-pairs.md",
+      "source_link": "quaternion-preserving-integralization.md",
+      "target_source_path": "quaternion-preserving-integralization.md",
+      "archived_target_path": "research/2026-12-09-083918-778737Z-hourly-32296b96321b/quaternion-preserving-integralization.md",
+      "target_bytes": 15476,
+      "target_sha256": "fc1d3d946fd2a3804e008288c5bd327be3353bb5a6f2157a0234840ebdb5747a"
+    },
+    {
+      "source_path": "physical-coordinate-repair-of-quaternionic-pairs.md",
+      "source_link": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "target_source_path": "three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "archived_target_path": "research/2026-12-09-083918-778737Z-hourly-32296b96321b/three-block-quaternionic-integralization-with-an-unfactored-denominator.md",
+      "target_bytes": 10019,
+      "target_sha256": "2afe7d8acd11cea9be64afc832011a90e3c7f773885fd21b4ea2800639ac110c"
+    },
+    {
+      "source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "source_link": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_source_path": "factoring-from-failures-of-a-reflected-binomial-product.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/factoring-from-failures-of-a-reflected-binomial-product.md",
+      "target_bytes": 9212,
+      "target_sha256": "df064078d980b39efddb72fa769b139a2a89173a71e37764fcde0a80803fe832"
+    },
+    {
+      "source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "source_link": "quaternion-preserving-integralization.md",
+      "target_source_path": "quaternion-preserving-integralization.md",
+      "archived_target_path": "research/2026-12-09-083918-778737Z-hourly-32296b96321b/quaternion-preserving-integralization.md",
+      "target_bytes": 15476,
+      "target_sha256": "fc1d3d946fd2a3804e008288c5bd327be3353bb5a6f2157a0234840ebdb5747a"
+    },
+    {
+      "source_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "source_link": "reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "target_source_path": "reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "archived_target_path": "research/2026-12-09-080251-168193Z-hourly-bdf26ced067b/reconditioning-after-a-dyadic-four-frame-deletion.md",
+      "target_bytes": 8775,
+      "target_sha256": "5108c5ea6f37600b5226e3b20d2f0e4fa2a9fa90995e3d2776020930254f40a6"
+    },
+    {
+      "source_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "source_link": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_bytes": 11557,
+      "target_sha256": "75887683cb40a4185471ed506adf54e9790ba6aa2ad9267bd967da8582b1e053"
+    },
+    {
+      "source_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "source_link": "semiprime-recovery-2026-12-01/scaled-four-square-summands-on-affine-congruence-charts.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/scaled-four-square-summands-on-affine-congruence-charts.md",
+      "archived_target_path": "research/2026-12-09-followup/semiprime-recovery-2026-12-01/scaled-four-square-summands-on-affine-congruence-charts.md",
+      "target_bytes": 11185,
+      "target_sha256": "b70bea251be5cfa06c8b6720de2935409bee01ab88707393415b07000913ba2f"
+    },
+    {
+      "source_path": "zero-axis-glue-and-scaled-four-square-reconditioning.md",
+      "source_link": "small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "target_source_path": "small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "archived_target_path": "research/2026-12-09-072515-156774Z-hourly-d196be537ee2/small-modulus-four-square-completions-and-quaternionic-affine-shells.md",
+      "target_bytes": 16303,
+      "target_sha256": "711d28d2a75d180b4d0751133785a734f21d950bbfca1db710b082576d12633c"
+    }
+  ]
+}
