@@ -1,0 +1,76 @@
+{
+  "title": "Research archive, 09 December 2026 at 16:32 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T16:32:30.773583+00:00",
+  "base_commit": "865069d7c510a7c9a8ac32646b6a97beeabea373",
+  "previous_snapshot": "../2026-12-09-162942-239997Z-hourly-2d392c2de591/README.md",
+  "previous_cutoff_utc": "2026-12-09T16:29:42.239997+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1492,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 10745,
+  "files": [
+    {
+      "relative_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "title": "Factoring from signed unit lows at power \\(n\\,2^{O(\\sqrt{\\log n})}\\)",
+      "bytes": 10745,
+      "sha256": "444626aca24b220e6f011cbc26de7a4fc051ecf747b93a3d8b9f0426e5ff3971",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_source_path": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_bytes": 10466,
+      "target_sha256": "006bba949ffbaac861e4fb924a2f390b046b11a9c4717a797e6482f77fdfbe95"
+    },
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md#a-primitive-row-span-at-unequal-widths",
+      "target_source_path": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_bytes": 10466,
+      "target_sha256": "006bba949ffbaac861e4fb924a2f390b046b11a9c4717a797e6482f77fdfbe95"
+    },
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md#verification-of-a-split",
+      "target_source_path": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_bytes": 10466,
+      "target_sha256": "006bba949ffbaac861e4fb924a2f390b046b11a9c4717a797e6482f77fdfbe95"
+    },
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md#correcting-a-uniform-low-on-the-remaining-cofactor",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "cube-sections-and-signed-unit-lows-at-near-linear-powers.md",
+      "source_link": "unit-low-row-bounds-and-a-two-draw-factorization.md#uniform-bounds-on-a-signed-row",
+      "target_source_path": "unit-low-row-bounds-and-a-two-draw-factorization.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/unit-low-row-bounds-and-a-two-draw-factorization.md",
+      "target_bytes": 6997,
+      "target_sha256": "97156826e46d4b563b8aeb186c53095c9d2a196a7fedb20436f233a737cfbee6"
+    }
+  ]
+}
