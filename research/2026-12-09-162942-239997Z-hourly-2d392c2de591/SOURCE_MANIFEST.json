@@ -1,0 +1,109 @@
+{
+  "title": "Research archive, 09 December 2026 at 16:29 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T16:29:42.239997+00:00",
+  "base_commit": "1c265e6a4ac8c0043eeaba37e77cfc75b102544f",
+  "previous_snapshot": "../2026-12-09-162637-918701Z-hourly-34fd3d326469/README.md",
+  "previous_cutoff_utc": "2026-12-09T16:26:37.918701+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1491,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 24619,
+  "files": [
+    {
+      "relative_path": "collisions-of-independent-squared-globally-tilted-lows.md",
+      "title": "Collisions of two independent squared globally tilted lows",
+      "bytes": 9754,
+      "sha256": "e7cb1edd8dfe7944c1a27627ecf7dba4ca3d2e6b781a07c774efa4de1532d8f8",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "title": "Factoring from squared common lows at subquadratic powers",
+      "bytes": 14865,
+      "sha256": "bcc46f49a88a41ddf0c065e6b3a054ba7e30013eb557370e8e9b771c619f9896",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "collisions-of-independent-squared-globally-tilted-lows.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "collisions-of-independent-squared-globally-tilted-lows.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md#the-local-row-law",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "collisions-of-independent-squared-globally-tilted-lows.md",
+      "source_link": "sampling-two-physical-lags-at-one-hidden-low.md#drawing-the-labels-without-a-numerical-m-inventory",
+      "target_source_path": "sampling-two-physical-lags-at-one-hidden-low.md",
+      "archived_target_path": "research/2026-12-09-143006-065435Z-hourly-bdbb840f09ec/sampling-two-physical-lags-at-one-hidden-low.md",
+      "target_bytes": 11978,
+      "target_sha256": "2b238d22ddc21d533bebb56dbb37c711d3e0fb21e1d797c0c23005f31a2b18b9"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_source_path": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_bytes": 10466,
+      "target_sha256": "006bba949ffbaac861e4fb924a2f390b046b11a9c4717a797e6482f77fdfbe95"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md#a-primitive-row-span-at-unequal-widths",
+      "target_source_path": "factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-globally-tilted-unit-lows-at-near-linear-powers.md",
+      "target_bytes": 10466,
+      "target_sha256": "006bba949ffbaac861e4fb924a2f390b046b11a9c4717a797e6482f77fdfbe95"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "factoring-from-two-squared-lows-on-a-dyadic-power-menu.md#a-central-lower-bound-for-either-row-law",
+      "target_source_path": "factoring-from-two-squared-lows-on-a-dyadic-power-menu.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-two-squared-lows-on-a-dyadic-power-menu.md",
+      "target_bytes": 5628,
+      "target_sha256": "12cc6001f29aa13ad9443e5cbb399edb8ff3c4b5a1216fedeee250eacd526edf"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "factoring-from-two-squared-lows-on-a-dyadic-power-menu.md#matching-squares-on-one-component-and-separating-them-on-another",
+      "target_source_path": "factoring-from-two-squared-lows-on-a-dyadic-power-menu.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/factoring-from-two-squared-lows-on-a-dyadic-power-menu.md",
+      "target_bytes": 5628,
+      "target_sha256": "12cc6001f29aa13ad9443e5cbb399edb8ff3c4b5a1216fedeee250eacd526edf"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "factoring-from-squared-common-lows-at-subquadratic-powers.md",
+      "source_link": "unit-low-row-bounds-and-a-two-draw-factorization.md#uniform-bounds-on-a-signed-row",
+      "target_source_path": "unit-low-row-bounds-and-a-two-draw-factorization.md",
+      "archived_target_path": "research/2026-12-09-162637-918701Z-hourly-34fd3d326469/unit-low-row-bounds-and-a-two-draw-factorization.md",
+      "target_bytes": 6997,
+      "target_sha256": "97156826e46d4b563b8aeb186c53095c9d2a196a7fedb20436f233a737cfbee6"
+    }
+  ]
+}
