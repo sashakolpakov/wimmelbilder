@@ -1,0 +1,169 @@
+{
+  "title": "Research archive, 09 December 2026 at 17:04 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T17:04:53.358747+00:00",
+  "base_commit": "6b06b31e9288be54b3420932b355d02f825b655e",
+  "previous_snapshot": "../2026-12-09-170148-744567Z-hourly-9ea75c6cb792/README.md",
+  "previous_cutoff_utc": "2026-12-09T17:01:48.744567+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1501,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 6,
+  "new_source_bytes": 57470,
+  "files": [
+    {
+      "relative_path": "counts-and-projections-of-several-modular-lines.md",
+      "title": "Counts and projections of several modular lines",
+      "bytes": 10132,
+      "sha256": "71573116b850ec974bd2e1d70e1b88b21b3b6a8b0125dd4aadf971cdb7f097e9",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "full-projected-words-at-square-root-replication.md",
+      "title": "Full projected words at square-root replication",
+      "bytes": 8187,
+      "sha256": "526cd16eb9eda2fd164c0625770742be2aafc9e7f56668691e0a892241ed4f9c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "title": "Linear projections of square collisions on squarefree moduli",
+      "bytes": 7070,
+      "sha256": "6e5f72264a0b33e9f989f0463385138683f55ee9fc886a6a6a0be72831794e06",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "projected-square-coincidences-at-prescribed-content.md",
+      "title": "Projected square coincidences at prescribed content",
+      "bytes": 9846,
+      "sha256": "64cea08bf936e78676521a2a40e4bc6f22553c37e7a1e2c63183dc719a49a765",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "repeated-primes-from-one-common-square-after-an-equality.md",
+      "title": "Repeated primes from one common square after an equality",
+      "bytes": 10190,
+      "sha256": "c4dcc8a232cf9cc1815b358c09aac0374f38b1c0b15e8f0bee980c7dd924a9fd",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "title": "Saturated modular lines and recorded prime thresholds",
+      "bytes": 12045,
+      "sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "counts-and-projections-of-several-modular-lines.md",
+      "source_link": "projected-square-coincidences-at-prescribed-content.md#a-common-exact-coin-for-every-power-of-the-modulus",
+      "target_source_path": "projected-square-coincidences-at-prescribed-content.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/projected-square-coincidences-at-prescribed-content.md",
+      "target_bytes": 9846,
+      "target_sha256": "64cea08bf936e78676521a2a40e4bc6f22553c37e7a1e2c63183dc719a49a765"
+    },
+    {
+      "source_path": "counts-and-projections-of-several-modular-lines.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "full-projected-words-at-square-root-replication.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "full-projected-words-at-square-root-replication.md",
+      "source_link": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_bytes": 12045,
+      "target_sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740"
+    },
+    {
+      "source_path": "full-projected-words-at-square-root-replication.md",
+      "source_link": "saturated-modular-lines-and-recorded-prime-thresholds.md#removing-the-higher-prime-power-digits",
+      "target_source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "target_bytes": 12045,
+      "target_sha256": "f9b0923769f89e0c08ebb8c3e5d4dd5b9fbcd9d0021cef44ae5e3d7124f7c740"
+    },
+    {
+      "source_path": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md#correcting-a-uniform-low-on-the-remaining-cofactor",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "projected-square-coincidences-at-prescribed-content.md",
+      "source_link": "sampling-the-globally-tilted-common-low-at-binary-power.md#the-local-row-law",
+      "target_source_path": "sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "archived_target_path": "research/2026-12-09-161326-917389Z-hourly-2a82dfa7334d/sampling-the-globally-tilted-common-low-at-binary-power.md",
+      "target_bytes": 7328,
+      "target_sha256": "219eb223179e9da7c9d413eccca8c67cd4d399389573892b4b1a9d3dec6d4191"
+    },
+    {
+      "source_path": "repeated-primes-from-one-common-square-after-an-equality.md",
+      "source_link": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "target_source_path": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "target_bytes": 7070,
+      "target_sha256": "6e5f72264a0b33e9f989f0463385138683f55ee9fc886a6a6a0be72831794e06"
+    },
+    {
+      "source_path": "repeated-primes-from-one-common-square-after-an-equality.md",
+      "source_link": "linear-projections-of-square-collisions-on-squarefree-moduli.md#exact-weights-and-gcd-costs",
+      "target_source_path": "linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/linear-projections-of-square-collisions-on-squarefree-moduli.md",
+      "target_bytes": 7070,
+      "target_sha256": "6e5f72264a0b33e9f989f0463385138683f55ee9fc886a6a6a0be72831794e06"
+    },
+    {
+      "source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "source_link": "counts-and-projections-of-several-modular-lines.md#consecutive-offsets-with-binary-multiplicity",
+      "target_source_path": "counts-and-projections-of-several-modular-lines.md",
+      "archived_target_path": "research/2026-12-09-170453-358747Z-hourly-27187f41f57f/counts-and-projections-of-several-modular-lines.md",
+      "target_bytes": 10132,
+      "target_sha256": "71573116b850ec974bd2e1d70e1b88b21b3b6a8b0125dd4aadf971cdb7f097e9"
+    },
+    {
+      "source_path": "saturated-modular-lines-and-recorded-prime-thresholds.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    }
+  ]
+}
