@@ -1,0 +1,128 @@
+{
+  "title": "Research archive, 09 December 2026 at 10:15 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T10:15:04.292350+00:00",
+  "base_commit": "7781ed77fbab14a6ebb2f2e6592c439f36a8ebdc",
+  "previous_snapshot": "../2026-12-09-100320-745473Z-hourly-cb7183866007/README.md",
+  "previous_cutoff_utc": "2026-12-09T10:03:20.745473+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1339,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 5,
+  "new_source_bytes": 57143,
+  "files": [
+    {
+      "relative_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "title": "Factorization from magnitudes of square-modulus Kloosterman sums",
+      "bytes": 10746,
+      "sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "title": "Full two-row Hurwitz frames with odd determinant",
+      "bytes": 14743,
+      "sha256": "7050d7dc4e1b082ff5d06b73b9ed16b75a7df366c94b1c63e063a736e384900c",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "title": "Factorization from one-bit square-modulus Kloosterman comparisons",
+      "bytes": 12339,
+      "sha256": "f83a43b15309f984e36824d78d4abaaa9dd2f9af40c530f9237febb92a211dca",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "title": "Three-coordinate projections of complementary determinant pairs",
+      "bytes": 8004,
+      "sha256": "b7e789e6f2b1edebbb4739d5150050e976edee8d68fbd453923ee1c3ea3a3bb7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "unit-marked-gaussians-and-affine-closest-vectors.md",
+      "title": "Sampling a shifted lattice Gaussian subject to an affine unit condition",
+      "bytes": 11311,
+      "sha256": "2693d66f0a56152a9dcb9748c94f9da7211dc3ef47eca4ada64a62e3780d9042",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "source_link": "full-two-row-hurwitz-frames-from-central-content.md",
+      "target_source_path": "full-two-row-hurwitz-frames-from-central-content.md",
+      "archived_target_path": "research/2026-12-09-100320-745473Z-hourly-cb7183866007/full-two-row-hurwitz-frames-from-central-content.md",
+      "target_bytes": 6440,
+      "target_sha256": "84adae9aada16f0ad73e8949403ccd414265fe3a7c65f9a037df995281cdaa31"
+    },
+    {
+      "source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "source_link": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/primitive-seeds-and-uniform-four-square-conditionals.md",
+      "target_bytes": 11557,
+      "target_sha256": "75887683cb40a4185471ed506adf54e9790ba6aa2ad9267bd967da8582b1e053"
+    },
+    {
+      "source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "source_link": "two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "target_source_path": "two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "archived_target_path": "research/2026-12-09-095447-881608Z-hourly-71a390e91416/two-row-hurwitz-frames-with-a-small-first-norm.md",
+      "target_bytes": 15135,
+      "target_sha256": "ccb0c621933a6e13f56d69c89af0ca5e831b0e5962eb1bb79cf604dac8f831c0"
+    },
+    {
+      "source_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "source_link": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "target_source_path": "paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "archived_target_path": "research/2026-12-09-095447-881608Z-hourly-71a390e91416/paired-period-centers-of-the-semiprime-determinant-gaussian.md",
+      "target_bytes": 13819,
+      "target_sha256": "adf613afdd25e7d951ed5bb89bf5ae7541df137443f095eb4eba69f627b70417"
+    },
+    {
+      "source_path": "three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "source_link": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_source_path": "sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/sampling-gaussian-pairs-with-vanishing-determinant-on-a-semiprime.md",
+      "target_bytes": 9538,
+      "target_sha256": "e148622bbcb5ef505591959d4c2d33347882b0c94509b758b7b8005fd11b1c13"
+    },
+    {
+      "source_path": "unit-marked-gaussians-and-affine-closest-vectors.md",
+      "source_link": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_source_path": "gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "archived_target_path": "research/2026-12-09-093538-313407Z-hourly-abac298b2688/gaussian-determinant-frequencies-and-the-semiprime-projection.md",
+      "target_bytes": 12977,
+      "target_sha256": "5d822d8a0b71ac95464840fa0ffd243ec70215c72175ad0c3ee80f51bbfa321f"
+    },
+    {
+      "source_path": "unit-marked-gaussians-and-affine-closest-vectors.md",
+      "source_link": "three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "target_source_path": "three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/three-coordinate-projections-of-complementary-determinant-pairs.md",
+      "target_bytes": 8004,
+      "target_sha256": "b7e789e6f2b1edebbb4739d5150050e976edee8d68fbd453923ee1c3ea3a3bb7"
+    }
+  ]
+}
