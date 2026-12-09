@@ -1,0 +1,414 @@
+{
+  "title": "Research archive, 09 December 2026 at 13:26 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T13:26:16.168262+00:00",
+  "base_commit": "3ff15644c3166e57c14ad14daa63dbf7406b166f",
+  "previous_snapshot": "../2026-12-09-130555-306161Z-hourly-85b5fe52b308/README.md",
+  "previous_cutoff_utc": "2026-12-09T13:05:55.306161+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1420,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 11,
+  "new_source_bytes": 120909,
+  "files": [
+    {
+      "relative_path": "a-second-projection-after-one-conic-projection-agrees.md",
+      "title": "A second projection after one conic projection agrees",
+      "bytes": 10457,
+      "sha256": "0e30c0defab06f15a951a23232286f6225b6f0554de39ec063c98775ec693d67",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "coarse-joint-projections-at-concentrated-equality-powers.md",
+      "title": "Coarse joint projections at concentrated equality powers",
+      "bytes": 11662,
+      "sha256": "f57ae6304f455ef4878c18ee5db5cfd320ef602d42d83492291810003c1017c6",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "title": "Coarse observable digits of independent modal lifts",
+      "bytes": 6588,
+      "sha256": "054d58d12a74d7cb84f741e0e0e6e22b9a1ae70aa79cf51584ae6950a3628c3a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "coarse-observed-high-digits-at-doubled-square-lows.md",
+      "title": "Factoring from coarse observed high digits at doubled square lows",
+      "bytes": 10541,
+      "sha256": "5d35e17c0829bc92c96e9dfe80d45b3434fab798b5f2a4a222e593bf9c137388",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "title": "Equality and two projections of a conic Fourier frequency",
+      "bytes": 15229,
+      "sha256": "f245a2405f7b4e5d7f211c0215355f378f256e598205d6b78c70c64c1a01959a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-dithered-latent-high-digits.md",
+      "title": "Factoring a balanced semiprime from subtractively dithered latent high digits",
+      "bytes": 12625,
+      "sha256": "cb01469d341f5237a31693924638b67486b28b4f12f773b735a131a3c90b9400",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-from-partial-conic-projections-at-a-squared-modulus.md",
+      "title": "Factoring from partial conic projections at a squared modulus",
+      "bytes": 9743,
+      "sha256": "1cf6bb5546a374fecdae991fcc627cd0ac4578690231450cd2111b5736413386",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "title": "One half-bin of an undoubled concentrated normal",
+      "bytes": 10415,
+      "sha256": "71674ea4fa67a5c72dcf294878193cff27cf1fccc4669120d5106482e0b11977",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "title": "Parity of a modal lift from coarse conic projections",
+      "bytes": 10742,
+      "sha256": "20c3f904b5c6c4a3962617f685c24e9bd34a5b3b544aa1f6edeffa61da6c626f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "projection-agreement-at-nonunit-conic-lows.md",
+      "title": "Projection agreement at nonunit conic lows",
+      "bytes": 12840,
+      "sha256": "b515bd4c497c64a8a6637aa74eb9a2a372871c83bb5d7c6466a2083fc0155755",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "title": "Warm coarse joint digits from prime bands",
+      "bytes": 10067,
+      "sha256": "87920df6050598ae7e60cc5ad23acfe97bcdcea4377032887e4faca81ffca844",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "a-second-projection-after-one-conic-projection-agrees.md",
+      "source_link": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_source_path": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_bytes": 12414,
+      "target_sha256": "8306c465eecbfe30d0944ad1a42df6af141e1dc8ce49cf1998ac59e5691393b9"
+    },
+    {
+      "source_path": "a-second-projection-after-one-conic-projection-agrees.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "coarse-joint-projections-at-concentrated-equality-powers.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "coarse-joint-projections-at-concentrated-equality-powers.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "coarse-joint-projections-at-concentrated-equality-powers.md",
+      "source_link": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "target_source_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/one-transverse-high-digit-at-binary-equality-powers.md",
+      "target_bytes": 10357,
+      "target_sha256": "b580189a5cc74364e2fae39ef623b76cb453d14faa8aaf793990c80902734187"
+    },
+    {
+      "source_path": "coarse-joint-projections-at-concentrated-equality-powers.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "source_link": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_bytes": 9607,
+      "target_sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71"
+    },
+    {
+      "source_path": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "source_link": "passive-modal-lifts-with-bounded-prime-support.md",
+      "target_source_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/passive-modal-lifts-with-bounded-prime-support.md",
+      "target_bytes": 10361,
+      "target_sha256": "7feb0c9242cda53e74890b990c3381420fe885668a25f2fd6ecae5ad8cb5235f"
+    },
+    {
+      "source_path": "coarse-observed-high-digits-at-doubled-square-lows.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "coarse-observed-high-digits-at-doubled-square-lows.md",
+      "source_link": "passive-carry-counts-and-simultaneous-noisy-multiples.md",
+      "target_source_path": "passive-carry-counts-and-simultaneous-noisy-multiples.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/passive-carry-counts-and-simultaneous-noisy-multiples.md",
+      "target_bytes": 8526,
+      "target_sha256": "6d3823c2f5e95d409f5e7686d0fec0170b52fe4fc08efc15d55a0466051ae3fd"
+    },
+    {
+      "source_path": "coarse-observed-high-digits-at-doubled-square-lows.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "source_link": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_source_path": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_bytes": 12414,
+      "target_sha256": "8306c465eecbfe30d0944ad1a42df6af141e1dc8ce49cf1998ac59e5691393b9"
+    },
+    {
+      "source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "source_link": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_bytes": 9607,
+      "target_sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71"
+    },
+    {
+      "source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "factoring-from-dithered-latent-high-digits.md",
+      "source_link": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "target_source_path": "coarse-observable-digits-of-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/coarse-observable-digits-of-independent-modal-lifts.md",
+      "target_bytes": 6588,
+      "target_sha256": "054d58d12a74d7cb84f741e0e0e6e22b9a1ae70aa79cf51584ae6950a3628c3a"
+    },
+    {
+      "source_path": "factoring-from-dithered-latent-high-digits.md",
+      "source_link": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_bytes": 9607,
+      "target_sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71"
+    },
+    {
+      "source_path": "factoring-from-dithered-latent-high-digits.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "factoring-from-dithered-latent-high-digits.md",
+      "source_link": "passive-modal-lifts-with-bounded-prime-support.md",
+      "target_source_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/passive-modal-lifts-with-bounded-prime-support.md",
+      "target_bytes": 10361,
+      "target_sha256": "7feb0c9242cda53e74890b990c3381420fe885668a25f2fd6ecae5ad8cb5235f"
+    },
+    {
+      "source_path": "factoring-from-partial-conic-projections-at-a-squared-modulus.md",
+      "source_link": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "target_source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "target_bytes": 15229,
+      "target_sha256": "f245a2405f7b4e5d7f211c0215355f378f256e598205d6b78c70c64c1a01959a"
+    },
+    {
+      "source_path": "factoring-from-partial-conic-projections-at-a-squared-modulus.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "factoring-from-partial-conic-projections-at-a-squared-modulus.md",
+      "source_link": "passive-modal-lifts-with-bounded-prime-support.md",
+      "target_source_path": "passive-modal-lifts-with-bounded-prime-support.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/passive-modal-lifts-with-bounded-prime-support.md",
+      "target_bytes": 10361,
+      "target_sha256": "7feb0c9242cda53e74890b990c3381420fe885668a25f2fd6ecae5ad8cb5235f"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_source_path": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_bytes": 12414,
+      "target_sha256": "8306c465eecbfe30d0944ad1a42df6af141e1dc8ce49cf1998ac59e5691393b9"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_source_path": "factoring-a-semiprime-from-independent-modal-lifts.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/factoring-a-semiprime-from-independent-modal-lifts.md",
+      "target_bytes": 9607,
+      "target_sha256": "b2607511f459b894d9dab0a83eec59e78240107dffa8e7f5ee4aa66633e9ca71"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "one-half-bin-of-an-undoubled-concentrated-normal.md",
+      "source_link": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "target_source_path": "one-transverse-high-digit-at-binary-equality-powers.md",
+      "archived_target_path": "research/2026-12-09-130555-306161Z-hourly-85b5fe52b308/one-transverse-high-digit-at-binary-equality-powers.md",
+      "target_bytes": 10357,
+      "target_sha256": "b580189a5cc74364e2fae39ef623b76cb453d14faa8aaf793990c80902734187"
+    },
+    {
+      "source_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "source_link": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "target_source_path": "equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/equality-and-two-projections-of-a-conic-fourier-frequency.md",
+      "target_bytes": 15229,
+      "target_sha256": "f245a2405f7b4e5d7f211c0215355f378f256e598205d6b78c70c64c1a01959a"
+    },
+    {
+      "source_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "source_link": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_source_path": "factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/factoring-from-doubled-lows-of-a-concentrated-centered-norm.md",
+      "target_bytes": 8604,
+      "target_sha256": "6c38c59e7005af66a4e027046ae25773a6be7bf9def7380b2149e8135ecff739"
+    },
+    {
+      "source_path": "parity-of-a-modal-lift-from-coarse-conic-projections.md",
+      "source_link": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_source_path": "mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "archived_target_path": "research/2026-12-09-122810-463251Z-hourly-540645113dfa/mixed-fourier-frequencies-from-uniform-address-scores.md",
+      "target_bytes": 9976,
+      "target_sha256": "913326090aaafc675f33aaabed90e623cc5a2939f7c1147c7d2dd3d197d2dcc2"
+    },
+    {
+      "source_path": "projection-agreement-at-nonunit-conic-lows.md",
+      "source_link": "a-second-projection-after-one-conic-projection-agrees.md",
+      "target_source_path": "a-second-projection-after-one-conic-projection-agrees.md",
+      "archived_target_path": "research/2026-12-09-132616-168262Z-hourly-da2b5603c620/a-second-projection-after-one-conic-projection-agrees.md",
+      "target_bytes": 10457,
+      "target_sha256": "0e30c0defab06f15a951a23232286f6225b6f0554de39ec063c98775ec693d67"
+    },
+    {
+      "source_path": "projection-agreement-at-nonunit-conic-lows.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "source_link": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_source_path": "equality-powers-of-centered-digits-and-physical-differences.md",
+      "archived_target_path": "research/2026-12-09-125601-429166Z-hourly-4ac37804acad/equality-powers-of-centered-digits-and-physical-differences.md",
+      "target_bytes": 12414,
+      "target_sha256": "8306c465eecbfe30d0944ad1a42df6af141e1dc8ce49cf1998ac59e5691393b9"
+    },
+    {
+      "source_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "source_link": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_source_path": "one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "archived_target_path": "research/2026-12-09-110151-087965Z-hourly-aa0b211b433a/one-complete-high-digit-of-the-conic-fourier-intensity.md",
+      "target_bytes": 15923,
+      "target_sha256": "da9db2672801cfa969a5aa6c4b84ad65c288a3ffa7a7c23be6fff70aba306045"
+    },
+    {
+      "source_path": "warm-coarse-joint-digits-from-prime-bands.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md#revealing-prime-divisors-only-on-selected-ranges",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    }
+  ]
+}
