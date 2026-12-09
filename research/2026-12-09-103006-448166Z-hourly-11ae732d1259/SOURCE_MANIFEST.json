@@ -1,0 +1,151 @@
+{
+  "title": "Research archive, 09 December 2026 at 10:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-09T10:30:06.448166+00:00",
+  "base_commit": "eb86c071a0248262d45a1d7d7ae0d5dd10b3243b",
+  "previous_snapshot": "../2026-12-09-102620-038630Z-hourly-781f28ab3bb4/README.md",
+  "previous_cutoff_utc": "2026-12-09T10:26:20.038630+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1348,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 45587,
+  "files": [
+    {
+      "relative_path": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "title": "Factoring from Kloosterman comparisons at one prescribed low digit",
+      "bytes": 9261,
+      "sha256": "5b2b6ffe65336b29912914f69eeb75d0c814adff69d2a58851be23d435cae967",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "title": "Matrix traces and coarse sampling of a square-modulus Kloosterman spectrum",
+      "bytes": 10564,
+      "sha256": "aa5282f27c21a90102068a80fb4f7980f42708658a33999bfce679e4585b2924",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "title": "Short frequency windows in powers of square-modulus Kloosterman sums",
+      "bytes": 9181,
+      "sha256": "18d44864ee385bc569099e857c33fd1d6ae2bc9036dfa6dda1f20f542938d760",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "window-statistics-on-semiprime-kloosterman-progressions.md",
+      "title": "Window statistics on semiprime Kloosterman progressions",
+      "bytes": 16581,
+      "sha256": "851ba9d45e6a99a78729242e69d3be93ea2cd5d195e6adb9145f0be39b268235",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "source_link": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_source_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_bytes": 12557,
+      "target_sha256": "5399b94d22aa6ca0f50b771984be7068e1d04e5a5374e563f2b526244d2c8035"
+    },
+    {
+      "source_path": "factoring-from-kloosterman-comparisons-at-one-prescribed-low-digit.md",
+      "source_link": "square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "target_source_path": "square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "target_bytes": 10242,
+      "target_sha256": "7adb526bc895d0f6c761fb903b2e5825cf2d976c6fb8031d1eaa185949b49c3f"
+    },
+    {
+      "source_path": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "source_link": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_source_path": "full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/full-two-row-hurwitz-frames-with-odd-determinant.md",
+      "target_bytes": 14743,
+      "target_sha256": "7050d7dc4e1b082ff5d06b73b9ed16b75a7df366c94b1c63e063a736e384900c"
+    },
+    {
+      "source_path": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "source_link": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_source_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_bytes": 12557,
+      "target_sha256": "5399b94d22aa6ca0f50b771984be7068e1d04e5a5374e563f2b526244d2c8035"
+    },
+    {
+      "source_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "source_link": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "target_source_path": "matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "archived_target_path": "research/2026-12-09-103006-448166Z-hourly-11ae732d1259/matrix-traces-and-coarse-sampling-of-the-square-kloosterman-spectrum.md",
+      "target_bytes": 10564,
+      "target_sha256": "aa5282f27c21a90102068a80fb4f7980f42708658a33999bfce679e4585b2924"
+    },
+    {
+      "source_path": "short-frequency-windows-in-square-modulus-kloosterman-powers.md",
+      "source_link": "square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "target_source_path": "square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/square-modulus-kloosterman-thresholds-averaged-over-the-high-digit.md",
+      "target_bytes": 10242,
+      "target_sha256": "7adb526bc895d0f6c761fb903b2e5825cf2d976c6fb8031d1eaa185949b49c3f"
+    },
+    {
+      "source_path": "window-statistics-on-semiprime-kloosterman-progressions.md",
+      "source_link": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_source_path": "factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "archived_target_path": "research/2026-12-09-101504-292350Z-hourly-24e88a20d4e4/factorization-from-magnitudes-of-square-modulus-kloosterman-sums.md",
+      "target_bytes": 10746,
+      "target_sha256": "a3da1216e0b731133e8d9f4595898170033f54591f5d6ab78bb4c4688fdaab85"
+    },
+    {
+      "source_path": "window-statistics-on-semiprime-kloosterman-progressions.md",
+      "source_link": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_source_path": "one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "archived_target_path": "research/2026-12-09-102528-809282Z-hourly-0514d2700dfc/one-bit-square-modulus-kloosterman-comparisons-and-factorization.md",
+      "target_bytes": 12557,
+      "target_sha256": "5399b94d22aa6ca0f50b771984be7068e1d04e5a5374e563f2b526244d2c8035"
+    },
+    {
+      "source_path": "window-statistics-on-semiprime-kloosterman-progressions.md",
+      "source_link": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_source_path": "translated-progressions-of-reflected-binomial-product-failures.md",
+      "archived_target_path": "research/2026-12-09-085316-913788Z-hourly-25eed6fc5cae/translated-progressions-of-reflected-binomial-product-failures.md",
+      "target_bytes": 5971,
+      "target_sha256": "7b5ef30dd61cef688c3710a9953f03b644dfdaef27beb15d13c18d7dc0a0abb5"
+    }
+  ]
+}
