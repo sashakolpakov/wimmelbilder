@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 12:54 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T12:54:24.830279+00:00",
+  "base_commit": "efe7fea5896ece1de8865e29ccbe95042fee5e26",
+  "previous_snapshot": "../2026-12-10-125030-148986Z-hourly-70d6a1aa4338/README.md",
+  "previous_cutoff_utc": "2026-12-10T12:50:30.148986+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1850,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 10606,
+  "files": [
+    {
+      "relative_path": "conductor-exponents-and-square-zero-order-repairs.md",
+      "title": "Conductor exponents and square-zero order repairs",
+      "bytes": 10606,
+      "sha256": "d35ac98d52049175451d3509418a0bc846e9078bc8fca01d52662987afd1d604",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "conductor-exponents-and-square-zero-order-repairs.md",
+      "source_link": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_source_path": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "archived_target_path": "research/2026-12-10-101336-478506Z-hourly-6bf47d397298/all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_bytes": 16593,
+      "target_sha256": "b29859026a8bff196d496df05ec3c36ac48418ce96fa46023b7a07a5b415061f"
+    },
+    {
+      "source_path": "conductor-exponents-and-square-zero-order-repairs.md",
+      "source_link": "regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "target_source_path": "regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "archived_target_path": "research/2026-12-10-124329-324161Z-hourly-815bcf56078c/regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "target_bytes": 13018,
+      "target_sha256": "8bfcc9c3e1cb43caabbb475a1ee231a6b6ff629b510917afdf81609fdbf6ca6f"
+    }
+  ]
+}
