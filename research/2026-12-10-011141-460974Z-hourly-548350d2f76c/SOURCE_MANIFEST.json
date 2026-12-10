@@ -1,0 +1,76 @@
+{
+  "title": "Research archive, 10 December 2026 at 01:11 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T01:11:41.460974+00:00",
+  "base_commit": "7a294d871b8e067a2c6e40398b073327a197bf6e",
+  "previous_snapshot": "../2026-12-10-010537-211807Z-hourly-28913e56b37c/README.md",
+  "previous_cutoff_utc": "2026-12-10T01:05:37.211807+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1662,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 20824,
+  "files": [
+    {
+      "relative_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "title": "Arbitrary written dilation banks certified by local order tests",
+      "bytes": 20824,
+      "sha256": "94e7bd818e616d586085f630a1500e443222f7725d7a91da30168217ce67d545",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "aligned-integer-pilot-dilations-on-a-two-dimensional-torus.md",
+      "target_source_path": "aligned-integer-pilot-dilations-on-a-two-dimensional-torus.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/aligned-integer-pilot-dilations-on-a-two-dimensional-torus.md",
+      "target_bytes": 11801,
+      "target_sha256": "65a0de34d2c9c1db6d2e25c64f754aab15a9fad223e03dbd4df146980e56591a"
+    },
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "critical-shared-menon-lags-and-a-gaussian-comparison.md#a-local-gaussian-coupling-for-two-count-laws",
+      "target_source_path": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "archived_target_path": "research/2026-12-10-002211-512170Z-hourly-640687fab374/critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_bytes": 13881,
+      "target_sha256": "903149d3a5c139a980ab9c8a1b14142c61eb283d9a280e3acdc1970bcad712f0"
+    },
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "individual-integer-dilations-of-one-retained-pair-clock.md",
+      "target_source_path": "individual-integer-dilations-of-one-retained-pair-clock.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/individual-integer-dilations-of-one-retained-pair-clock.md",
+      "target_bytes": 11161,
+      "target_sha256": "9c3b852c0cb93f854ee5f085c1ef0e66cd41bf7ca9bb7399981eeaa3d3bd1cfb"
+    },
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "individual-integer-dilations-of-one-retained-pair-clock.md#conditional-simulation-at-the-requested-multiple",
+      "target_source_path": "individual-integer-dilations-of-one-retained-pair-clock.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/individual-integer-dilations-of-one-retained-pair-clock.md",
+      "target_bytes": 11161,
+      "target_sha256": "9c3b852c0cb93f854ee5f085c1ef0e66cd41bf7ca9bb7399981eeaa3d3bd1cfb"
+    },
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "arbitrary-written-dilation-banks-certified-by-local-order-tests.md",
+      "source_link": "shared-process-pair-count-increments-at-elapsed-success-offsets.md#exact-finite-law-correction-when-reference-atoms-can-vanish",
+      "target_source_path": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "archived_target_path": "research/2026-12-10-004625-575795Z-hourly-01edc34b7a78/shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_bytes": 11588,
+      "target_sha256": "0338b7c47db3361b1b400077fce6c8324456ae41551a4388953d3863b7e39d09"
+    }
+  ]
+}
