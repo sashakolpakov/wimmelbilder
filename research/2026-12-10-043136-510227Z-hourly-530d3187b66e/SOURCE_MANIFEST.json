@@ -1,0 +1,143 @@
+{
+  "title": "Research archive, 10 December 2026 at 04:31 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T04:31:36.510227+00:00",
+  "base_commit": "b627d8f20e9c9d8049d5a28000b5ab195a5946f9",
+  "previous_snapshot": "../2026-12-10-041859-167206Z-hourly-570a50551f32/README.md",
+  "previous_cutoff_utc": "2026-12-10T04:18:59.167206+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1727,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 46052,
+  "files": [
+    {
+      "relative_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "title": "Revealing a pair total before choosing a modular interval partition",
+      "bytes": 9404,
+      "sha256": "6e944a3c9c5cef26c8e002161b639231733b8dc8e7d0dcc10c010f79f8f577fb",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "finite-support-conditioning-and-squareclass-tests-for-replacement-fields.md",
+      "title": "Finite-support conditioning and squareclass tests for replacement fields",
+      "bytes": 13726,
+      "sha256": "97c62ed0ff41a7dd68606c45afb9acf956f60cbb1fdb98d331fa665e4d3739a9",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "monic-replacement-banks-retaining-prescribed-old-values.md",
+      "title": "Monic replacement banks retaining prescribed old values",
+      "bytes": 9465,
+      "sha256": "c82485b5bc3434577e880605e47664e2d2088acf8851bf8d7b27083844281b4a",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "same-field-child-lists-from-root-lattice-transvections.md",
+      "title": "Complete same-field child lists from root-lattice transvections",
+      "bytes": 13457,
+      "sha256": "0a7671db7e6b6358bdd99387c90d27d7d392ac3c3bce44855d6c17d31ee054f0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "centered-native-waiting-times-at-binary-quotas.md#one-geometric-wait-including-its-moving-endpoint",
+      "target_source_path": "centered-native-waiting-times-at-binary-quotas.md",
+      "archived_target_path": "research/2026-12-10-031001-993241Z-hourly-eb329f03bbf2/centered-native-waiting-times-at-binary-quotas.md",
+      "target_bytes": 10987,
+      "target_sha256": "022182d6c5f0c2108362c5cc55e93b9a61a11c59bff622e1221996189d145034"
+    },
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "exact-translation-extrema-for-a-modular-rotation.md#computing-the-extrema",
+      "target_source_path": "exact-translation-extrema-for-a-modular-rotation.md",
+      "archived_target_path": "research/2026-12-09/exact-translation-extrema-for-a-modular-rotation.md",
+      "target_bytes": 9918,
+      "target_sha256": "4b336852b74fec5967a250c8aa258affc20d3d7d94314d075e7f32652222aaf8"
+    },
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "finite-partition-labels-on-two-modular-intervals.md#a-single-signed-observation-for-any-cell",
+      "target_source_path": "finite-partition-labels-on-two-modular-intervals.md",
+      "archived_target_path": "research/2026-12-10-040435-785777Z-hourly-86da4cbc04b1/finite-partition-labels-on-two-modular-intervals.md",
+      "target_bytes": 8086,
+      "target_sha256": "f14f646cf7e2e321ce8c786ac7dccb078b5b60300bde077f872d7dbccbb5ceda"
+    },
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "full-first-residue-and-a-conditional-second-interval.md#conditional-distribution-of-the-survivor",
+      "target_source_path": "full-first-residue-and-a-conditional-second-interval.md",
+      "archived_target_path": "research/2026-12-10-040622-054231Z-hourly-408ba01931a8/full-first-residue-and-a-conditional-second-interval.md",
+      "target_bytes": 14060,
+      "target_sha256": "90da3b55e8647c77b4523295a237258cc2d3ae47fe41b4dbb9e51e178e0647dd"
+    },
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "two-modulus-minimum-intervals-and-totient-recovery.md#what-the-two-readings-measure",
+      "target_source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "archived_target_path": "research/2026-12-10-034431-610131Z-hourly-40337cd5a713/two-modulus-minimum-intervals-and-totient-recovery.md",
+      "target_bytes": 9883,
+      "target_sha256": "cc806b2b7bd940876ee62cd8f0c5a6f75427aac0b43cfa54c9d21e0d4bd86640"
+    },
+    {
+      "source_path": "a-geometric-pair-total-for-modular-interval-readings.md",
+      "source_link": "unconditional-costs-for-critical-mixed-clock-residues.md#one-threshold-and-complete-small-prime-searches",
+      "target_source_path": "unconditional-costs-for-critical-mixed-clock-residues.md",
+      "archived_target_path": "research/2026-12-10-023005-337102Z-hourly-2e46b8fdc223/unconditional-costs-for-critical-mixed-clock-residues.md",
+      "target_bytes": 11752,
+      "target_sha256": "75b996a327df9919e06a2b71c1266c657a701caae327e4c3878bbb2d34242020"
+    },
+    {
+      "source_path": "finite-support-conditioning-and-squareclass-tests-for-replacement-fields.md",
+      "source_link": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_source_path": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "archived_target_path": "research/2026-12-10-041859-167206Z-hourly-570a50551f32/monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_bytes": 9904,
+      "target_sha256": "047a9923327a5ce4cebfc47d21b50f8378fa1ed130200ee4f17edf761c080e42"
+    },
+    {
+      "source_path": "monic-replacement-banks-retaining-prescribed-old-values.md",
+      "source_link": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_source_path": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "archived_target_path": "research/2026-12-10-041859-167206Z-hourly-570a50551f32/monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_bytes": 9904,
+      "target_sha256": "047a9923327a5ce4cebfc47d21b50f8378fa1ed130200ee4f17edf761c080e42"
+    },
+    {
+      "source_path": "same-field-child-lists-from-root-lattice-transvections.md",
+      "source_link": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_source_path": "monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "archived_target_path": "research/2026-12-10-041859-167206Z-hourly-570a50551f32/monic-radix-replacement-fields-with-two-prescribed-values.md",
+      "target_bytes": 9904,
+      "target_sha256": "047a9923327a5ce4cebfc47d21b50f8378fa1ed130200ee4f17edf761c080e42"
+    },
+    {
+      "source_path": "same-field-child-lists-from-root-lattice-transvections.md",
+      "source_link": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "target_bytes": 10419,
+      "target_sha256": "8997ce3eab6745ff18e9d7e617e4b05853332e02a7c37b1a09b1e94dd6237c63"
+    },
+    {
+      "source_path": "same-field-child-lists-from-root-lattice-transvections.md",
+      "source_link": "small-degree-radix-banks-and-complete-two-form-lists.md",
+      "target_source_path": "small-degree-radix-banks-and-complete-two-form-lists.md",
+      "archived_target_path": "research/2026-12-10-041825-123994Z-hourly-9669f86262f3/small-degree-radix-banks-and-complete-two-form-lists.md",
+      "target_bytes": 12680,
+      "target_sha256": "78131c3df4671b471c4103feb565f3a2c449f92e46395b05686d8ddfd12b1715"
+    }
+  ]
+}
