@@ -1,0 +1,60 @@
+{
+  "title": "Research archive, 10 December 2026 at 00:02 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T00:02:32.761987+00:00",
+  "base_commit": "5a7e64fdf734cfcae40ee94046cd6bf84b9190f2",
+  "previous_snapshot": "../2026-12-10-000157-580385Z-hourly-5bdc56ea843c/README.md",
+  "previous_cutoff_utc": "2026-12-10T00:01:57.580385+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1639,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 14962,
+  "files": [
+    {
+      "relative_path": "exact-four-bit-sampling-at-one-shared-menon-lag.md",
+      "title": "Exact four-bit sampling at one shared Menon lag",
+      "bytes": 14962,
+      "sha256": "a7b1ed4550be54aba2f2f3b0b6fec272e660a6e5a1b6a355c617b6a8a2fcf4cc",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exact-four-bit-sampling-at-one-shared-menon-lag.md",
+      "source_link": "joint-half-period-bits-at-two-central-menon-hitting-times.md#paying-for-the-correction",
+      "target_source_path": "joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "archived_target_path": "research/2026-12-09-232227-198590Z-hourly-93a81d8295e3/joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "target_bytes": 9060,
+      "target_sha256": "6f39eef772a99c6aa96bee9a3fe77a4ce608c13ba97454f024265c8e5c101ec9"
+    },
+    {
+      "source_path": "exact-four-bit-sampling-at-one-shared-menon-lag.md",
+      "source_link": "joint-half-period-bits-at-two-central-menon-hitting-times.md#the-first-time-and-the-two-larger-grids",
+      "target_source_path": "joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "archived_target_path": "research/2026-12-09-232227-198590Z-hourly-93a81d8295e3/joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "target_bytes": 9060,
+      "target_sha256": "6f39eef772a99c6aa96bee9a3fe77a4ce608c13ba97454f024265c8e5c101ec9"
+    },
+    {
+      "source_path": "exact-four-bit-sampling-at-one-shared-menon-lag.md",
+      "source_link": "shared-quota-gaps-in-four-menon-observations.md#four-equally-spaced-observations-can-distinguish-the-two-gap-laws",
+      "target_source_path": "shared-quota-gaps-in-four-menon-observations.md",
+      "archived_target_path": "research/2026-12-10-000023-698121Z-hourly-920065234a27/shared-quota-gaps-in-four-menon-observations.md",
+      "target_bytes": 13145,
+      "target_sha256": "093c1352947f7475e72b4d344b82c5db51646145e5d7920e871fcaef944fadad"
+    },
+    {
+      "source_path": "exact-four-bit-sampling-at-one-shared-menon-lag.md",
+      "source_link": "stationary-menon-intervals-from-a-reciprocal-divisor-count-coin.md#selecting-a-changed-cell-with-the-original-coin",
+      "target_source_path": "stationary-menon-intervals-from-a-reciprocal-divisor-count-coin.md",
+      "archived_target_path": "research/2026-12-09-222045-615427Z-hourly-f159ca024720/stationary-menon-intervals-from-a-reciprocal-divisor-count-coin.md",
+      "target_bytes": 9728,
+      "target_sha256": "7904d83d2600c69f64c84823deaf1a21c0f7e680f11fb5ad5cd63304dcec17bf"
+    }
+  ]
+}
