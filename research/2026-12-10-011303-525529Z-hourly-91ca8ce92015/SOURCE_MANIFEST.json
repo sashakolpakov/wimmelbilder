@@ -1,0 +1,271 @@
+{
+  "title": "Research archive, 10 December 2026 at 01:13 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T01:13:03.525529+00:00",
+  "base_commit": "4022fb8a0a94e93a9fe42351e10e31407ab16642",
+  "previous_snapshot": "../2026-12-10-011141-460974Z-hourly-548350d2f76c/README.md",
+  "previous_cutoff_utc": "2026-12-10T01:11:41.460974+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1666,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 49324,
+  "files": [
+    {
+      "relative_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "title": "Comparing interleaved finite Menon pilot transcripts",
+      "bytes": 11995,
+      "sha256": "ac4f6ffe0aab18417b4f21329764cd7932b5e26cc216ce4cd9a98195068d6a49",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "title": "Factoring on one modulus from pilots on natural Menon grids",
+      "bytes": 10134,
+      "sha256": "c6e4036ace7e1b893c0c38eef3dc04efe913394b3e0d14db708b23356cddf471",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "title": "Gaussian smoothing for adaptive dilations of one finite pilot",
+      "bytes": 13318,
+      "sha256": "556f124d5c4a3f7b63873180b1b1b14765c449fb94e6bbf322d872c4ec70a31e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "title": "Native unit trials and factor recovery from finite pilot dilations",
+      "bytes": 13877,
+      "sha256": "c28f50cc7914b545ccbfa84e2ab2d31294df6dff860c840337d6c9a2d09e597f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "source_link": "capped-dilations-on-one-finite-menon-pilot.md#the-factorization-invoice",
+      "target_source_path": "capped-dilations-on-one-finite-menon-pilot.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/capped-dilations-on-one-finite-menon-pilot.md",
+      "target_bytes": 8580,
+      "target_sha256": "2d99ab1b9012dd0f052c4bbd278a692476a76d55e22a1f0cf7d53ddb9191ee1a"
+    },
+    {
+      "source_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "source_link": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md#smoothing-one-phase-and-returning-its-variance",
+      "target_source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "target_bytes": 13318,
+      "target_sha256": "556f124d5c4a3f7b63873180b1b1b14765c449fb94e6bbf322d872c4ec70a31e"
+    },
+    {
+      "source_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "source_link": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md#the-discrete-phase-on-a-full-block",
+      "target_source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "target_bytes": 13318,
+      "target_sha256": "556f124d5c4a3f7b63873180b1b1b14765c449fb94e6bbf322d872c4ec70a31e"
+    },
+    {
+      "source_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "source_link": "individual-integer-dilations-of-one-retained-pair-clock.md#conditional-simulation-at-the-requested-multiple",
+      "target_source_path": "individual-integer-dilations-of-one-retained-pair-clock.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/individual-integer-dilations-of-one-retained-pair-clock.md",
+      "target_bytes": 11161,
+      "target_sha256": "9c3b852c0cb93f854ee5f085c1ef0e66cd41bf7ca9bb7399981eeaa3d3bd1cfb"
+    },
+    {
+      "source_path": "comparing-interleaved-finite-menon-pilot-transcripts.md",
+      "source_link": "native-unit-trials-and-finite-pilot-factor-recovery.md#uniform-comparison-for-the-native-trial",
+      "target_source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "target_bytes": 13877,
+      "target_sha256": "c28f50cc7914b545ccbfa84e2ab2d31294df6dff860c840337d6c9a2d09e597f"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "all-zero-endpoints-and-conditioned-menon-grids.md#1-the-exact-grid-sizes",
+      "target_source_path": "all-zero-endpoints-and-conditioned-menon-grids.md",
+      "archived_target_path": "research/2026-12-09-224819-440481Z-hourly-5e33193c4a1e/all-zero-endpoints-and-conditioned-menon-grids.md",
+      "target_bytes": 11343,
+      "target_sha256": "eadd5fe255221d53af34a1b03b61f2ea6f7b6015210fc0bb721e09f671347c2f"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md#a-written-finite-mesh-and-constant-success-per-session",
+      "target_source_path": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "target_bytes": 12582,
+      "target_sha256": "a5f40dd9f6fdae37faf009b486585ac2a9732b105789e0fbefccfe748c518569"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md#the-same-frequency-and-amplitude-across-all-scales",
+      "target_source_path": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "target_bytes": 12582,
+      "target_sha256": "a5f40dd9f6fdae37faf009b486585ac2a9732b105789e0fbefccfe748c518569"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "local-order-multiples-and-polynomial-exponent-coverage.md#converting-a-hit-probability-into-a-divisibility-guarantee",
+      "target_source_path": "local-order-multiples-and-polynomial-exponent-coverage.md",
+      "archived_target_path": "research/2026-12-09/local-order-multiples-and-polynomial-exponent-coverage.md",
+      "target_bytes": 9608,
+      "target_sha256": "112b0cffed9b94fb640d479fc32ac5182ca5e4f3d71b5cb08686d83c469232a7"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "periodic-lag-labels-for-two-menon-hitting-times.md#a-uniform-anchor-and-its-physical-correction",
+      "target_source_path": "periodic-lag-labels-for-two-menon-hitting-times.md",
+      "archived_target_path": "research/2026-12-09-233443-068539Z-hourly-390f67262492/periodic-lag-labels-for-two-menon-hitting-times.md",
+      "target_bytes": 14153,
+      "target_sha256": "9a197f4b91681152a45b7cbd5ae34cf298180cf869dbc6c104ef735c6a3d2d3f"
+    },
+    {
+      "source_path": "factoring-on-one-modulus-from-pilots-on-natural-menon-grids.md",
+      "source_link": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "target_source_path": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "target_bytes": 9547,
+      "target_sha256": "854d41e501dc830bc73097e127b8d1a263e26d066202527207e8243b149ba97e"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "capped-dilations-on-one-finite-menon-pilot.md",
+      "target_source_path": "capped-dilations-on-one-finite-menon-pilot.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/capped-dilations-on-one-finite-menon-pilot.md",
+      "target_bytes": 8580,
+      "target_sha256": "2d99ab1b9012dd0f052c4bbd278a692476a76d55e22a1f0cf7d53ddb9191ee1a"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "capped-dilations-on-one-finite-menon-pilot.md#rounding-one-phase-across-all-requested-scales",
+      "target_source_path": "capped-dilations-on-one-finite-menon-pilot.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/capped-dilations-on-one-finite-menon-pilot.md",
+      "target_bytes": 8580,
+      "target_sha256": "2d99ab1b9012dd0f052c4bbd278a692476a76d55e22a1f0cf7d53ddb9191ee1a"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "capped-dilations-on-one-finite-menon-pilot.md#the-factorization-invoice",
+      "target_source_path": "capped-dilations-on-one-finite-menon-pilot.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/capped-dilations-on-one-finite-menon-pilot.md",
+      "target_bytes": 8580,
+      "target_sha256": "2d99ab1b9012dd0f052c4bbd278a692476a76d55e22a1f0cf7d53ddb9191ee1a"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "critical-shared-menon-lags-and-a-gaussian-comparison.md#a-local-gaussian-coupling-for-two-count-laws",
+      "target_source_path": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "archived_target_path": "research/2026-12-10-002211-512170Z-hourly-640687fab374/critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_bytes": 13881,
+      "target_sha256": "903149d3a5c139a980ab9c8a1b14142c61eb283d9a280e3acdc1970bcad712f0"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "persistent-pilot-records-on-one-pair-count-grid.md#correcting-and-retaining-the-physical-pilot",
+      "target_source_path": "persistent-pilot-records-on-one-pair-count-grid.md",
+      "archived_target_path": "research/2026-12-10-003717-317234Z-hourly-4da6adbb69bf/persistent-pilot-records-on-one-pair-count-grid.md",
+      "target_bytes": 12836,
+      "target_sha256": "9e9b293c6a43be4227be29d88d7d4da31811f33eb6fd4d4df5874a3bbcb84019"
+    },
+    {
+      "source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "critical-shared-menon-lags-and-a-gaussian-comparison.md#a-local-gaussian-coupling-for-two-count-laws",
+      "target_source_path": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "archived_target_path": "research/2026-12-10-002211-512170Z-hourly-640687fab374/critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_bytes": 13881,
+      "target_sha256": "903149d3a5c139a980ab9c8a1b14142c61eb283d9a280e3acdc1970bcad712f0"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md#amplitude-calibration-and-a-reduced-denominator",
+      "target_source_path": "factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/factor-recovery-from-dilations-of-one-hidden-integer-pilot.md",
+      "target_bytes": 12582,
+      "target_sha256": "a5f40dd9f6fdae37faf009b486585ac2a9732b105789e0fbefccfe748c518569"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "target_source_path": "gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/gaussian-smoothing-for-adaptive-dilations-of-one-finite-pilot.md",
+      "target_bytes": 13318,
+      "target_sha256": "556f124d5c4a3f7b63873180b1b1b14765c449fb94e6bbf322d872c4ec70a31e"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "individual-integer-dilations-of-one-retained-pair-clock.md#conditional-simulation-at-the-requested-multiple",
+      "target_source_path": "individual-integer-dilations-of-one-retained-pair-clock.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/individual-integer-dilations-of-one-retained-pair-clock.md",
+      "target_bytes": 11161,
+      "target_sha256": "9c3b852c0cb93f854ee5f085c1ef0e66cd41bf7ca9bb7399981eeaa3d3bd1cfb"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "target_source_path": "joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "archived_target_path": "research/2026-12-09-232227-198590Z-hourly-93a81d8295e3/joint-half-period-bits-at-two-central-menon-hitting-times.md",
+      "target_bytes": 9060,
+      "target_sha256": "6f39eef772a99c6aa96bee9a3fe77a4ce608c13ba97454f024265c8e5c101ec9"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "persistent-menon-dilations-of-one-real-pilot.md#correcting-the-current-word-while-retaining-the-real-pilot",
+      "target_source_path": "persistent-menon-dilations-of-one-real-pilot.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/persistent-menon-dilations-of-one-real-pilot.md",
+      "target_bytes": 14922,
+      "target_sha256": "6e745ce19633b77324dd7c25e74fa652224fe777401221dc1edee1fbfdee78d4"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "persistent-menon-dilations-of-one-real-pilot.md#paying-for-floors-chosen-after-earlier-records",
+      "target_source_path": "persistent-menon-dilations-of-one-real-pilot.md",
+      "archived_target_path": "research/2026-12-10-005832-231017Z-hourly-cc6b78743263/persistent-menon-dilations-of-one-real-pilot.md",
+      "target_bytes": 14922,
+      "target_sha256": "6e745ce19633b77324dd7c25e74fa652224fe777401221dc1edee1fbfdee78d4"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "target_source_path": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "target_bytes": 9547,
+      "target_sha256": "854d41e501dc830bc73097e127b8d1a263e26d066202527207e8243b149ba97e"
+    },
+    {
+      "source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "source_link": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md#a-lattice-for-the-common-denominator",
+      "target_source_path": "simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "archived_target_path": "research/2026-12-10-010537-211807Z-hourly-28913e56b37c/simultaneous-phase-recovery-from-independently-reset-menon-pilots.md",
+      "target_bytes": 9547,
+      "target_sha256": "854d41e501dc830bc73097e127b8d1a263e26d066202527207e8243b149ba97e"
+    }
+  ]
+}
