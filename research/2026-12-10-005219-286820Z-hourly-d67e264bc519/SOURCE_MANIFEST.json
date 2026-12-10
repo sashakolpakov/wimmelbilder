@@ -1,0 +1,93 @@
+{
+  "title": "Research archive, 10 December 2026 at 00:52 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T00:52:19.286820+00:00",
+  "base_commit": "561ea9a8cb311b71e3f549255e361c229710922a",
+  "previous_snapshot": "../2026-12-10-004745-392542Z-hourly-78446fa90ad8/README.md",
+  "previous_cutoff_utc": "2026-12-10T00:47:45.392542+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1654,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 24819,
+  "files": [
+    {
+      "relative_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "title": "Factor recovery from deterministic offsets on a shared pair-count process",
+      "bytes": 15127,
+      "sha256": "92f9df00349fc5232e3024e0f13ee13dcb0e95fb31166095b60a2f9fd4d491ec",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "palm-weighted-half-bits-of-a-shared-pair-count-increment.md",
+      "title": "Palm-weighted half-bits of a shared pair-count increment",
+      "bytes": 9692,
+      "sha256": "66c969df4496d86671bc5fb7e7b7d4302a163588ccdbd5dbdda734bbc8a21c2d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "source_link": "factor-recovery-from-narrow-pilot-windows-on-a-pair-count-clock.md",
+      "target_source_path": "factor-recovery-from-narrow-pilot-windows-on-a-pair-count-clock.md",
+      "archived_target_path": "research/2026-12-10-003717-317234Z-hourly-4da6adbb69bf/factor-recovery-from-narrow-pilot-windows-on-a-pair-count-clock.md",
+      "target_bytes": 13008,
+      "target_sha256": "e747e9008331fe3a2f4813171c21913d96976db0faf8cac5e2d096edc013a0a7"
+    },
+    {
+      "source_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "source_link": "first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "target_source_path": "first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "archived_target_path": "research/2026-12-09-235003-604970Z-hourly-ee1e94623a7f/first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "target_bytes": 9486,
+      "target_sha256": "5de03f538fda26f6730a35b7edc9c486264846b0362add85a13bc4846d8aa377"
+    },
+    {
+      "source_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "source_link": "periodic-lag-labels-for-two-menon-hitting-times.md#a-uniform-anchor-and-its-physical-correction",
+      "target_source_path": "periodic-lag-labels-for-two-menon-hitting-times.md",
+      "archived_target_path": "research/2026-12-09-233443-068539Z-hourly-390f67262492/periodic-lag-labels-for-two-menon-hitting-times.md",
+      "target_bytes": 14153,
+      "target_sha256": "9a197f4b91681152a45b7cbd5ae34cf298180cf869dbc6c104ef735c6a3d2d3f"
+    },
+    {
+      "source_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "source_link": "semiprime-factorization-from-constant-accuracy-long-window-densities.md#completing-the-approximate-divisor",
+      "target_source_path": "semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "archived_target_path": "research/2026-12-09-081504-600657Z-hourly-8c92c8a5c609/semiprime-factorization-from-constant-accuracy-long-window-densities.md",
+      "target_bytes": 12399,
+      "target_sha256": "f1e9231588e6d38bb654b3e498b93e2edcfce3302c5fc4739b7442716570b14e"
+    },
+    {
+      "source_path": "factor-recovery-from-deterministic-offsets-on-a-shared-pair-count-process.md",
+      "source_link": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_source_path": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "archived_target_path": "research/2026-12-10-004625-575795Z-hourly-01edc34b7a78/shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_bytes": 11588,
+      "target_sha256": "0338b7c47db3361b1b400077fce6c8324456ae41551a4388953d3863b7e39d09"
+    },
+    {
+      "source_path": "palm-weighted-half-bits-of-a-shared-pair-count-increment.md",
+      "source_link": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_source_path": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "archived_target_path": "research/2026-12-10-004625-575795Z-hourly-01edc34b7a78/shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_bytes": 11588,
+      "target_sha256": "0338b7c47db3361b1b400077fce6c8324456ae41551a4388953d3863b7e39d09"
+    },
+    {
+      "source_path": "palm-weighted-half-bits-of-a-shared-pair-count-increment.md",
+      "source_link": "shared-process-pair-count-increments-at-elapsed-success-offsets.md#exact-finite-law-correction-when-reference-atoms-can-vanish",
+      "target_source_path": "shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "archived_target_path": "research/2026-12-10-004625-575795Z-hourly-01edc34b7a78/shared-process-pair-count-increments-at-elapsed-success-offsets.md",
+      "target_bytes": 11588,
+      "target_sha256": "0338b7c47db3361b1b400077fce6c8324456ae41551a4388953d3863b7e39d09"
+    }
+  ]
+}
