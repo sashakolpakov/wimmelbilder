@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 13:37 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T13:37:09.294888+00:00",
+  "base_commit": "e2d2811e3b8c650e37d1bd633cfc2b0094ffc181",
+  "previous_snapshot": "../2026-12-10-125424-830279Z-hourly-89325dac22e2/README.md",
+  "previous_cutoff_utc": "2026-12-10T12:54:24.830279+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1851,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 15297,
+  "files": [
+    {
+      "relative_path": "prime-power-relation-kernels-by-bounded-root-lifting.md",
+      "title": "Prime-power relation kernels by bounded-root lifting",
+      "bytes": 15297,
+      "sha256": "ebf9f5db6cce43304d195ceead034602d5701582af8fa85d275d1c93724106dc",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "prime-power-relation-kernels-by-bounded-root-lifting.md",
+      "source_link": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_source_path": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "archived_target_path": "research/2026-12-10-122526-159854Z-hourly-0551cd53ad48/growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_bytes": 20065,
+      "target_sha256": "109f1c409a8028b2a8972837f514591669a8c11eb3a52eb613f61c420ca10296"
+    },
+    {
+      "source_path": "prime-power-relation-kernels-by-bounded-root-lifting.md",
+      "source_link": "local-characters-for-circuit-squareclasses.md",
+      "target_source_path": "local-characters-for-circuit-squareclasses.md",
+      "archived_target_path": "research/2026-12-10-122217-448337Z-hourly-09151b79dda4/local-characters-for-circuit-squareclasses.md",
+      "target_bytes": 10473,
+      "target_sha256": "a48a5979d4fa8937a727395aa65ccbd232a9f05891beead377728b13f2154a49"
+    }
+  ]
+}
