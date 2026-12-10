@@ -1,0 +1,94 @@
+{
+  "title": "Research archive, 10 December 2026 at 10:06 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T10:06:42.326365+00:00",
+  "base_commit": "7115ad8b3147f6c6104c21ff9c9cc2a05d951319",
+  "previous_snapshot": "../2026-12-10-100415-091119Z-hourly-e50068ceafaa/README.md",
+  "previous_cutoff_utc": "2026-12-10T10:04:15.091119+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1827,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 29195,
+  "files": [
+    {
+      "relative_path": "polynomial-parameter-policies-for-square-roots-of-nonmonic-units.md",
+      "title": "Square roots in a nonmonic pencil with a polynomial parameter policy",
+      "bytes": 13192,
+      "sha256": "a540966c6f8c9bf47bf6f0ce6137ec1c0ad3cb3626f8a778f60f525d59035728",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "short-conductor-multipliers-for-marked-relative-units.md",
+      "title": "Short conductor multipliers for marked relative units",
+      "bytes": 8345,
+      "sha256": "2cbe8f90ee457ee0ea5d59d78e55fd7a1ebb783213c8e329201fc80aa0d16347",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-interpolations-in-a-marked-overorder.md",
+      "title": "Two interpolations in a marked overorder",
+      "bytes": 7658,
+      "sha256": "d5f8810bf9315ddded6876d30c10fa6a5f89eb7bb378ce6efc3745e19a043011",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "polynomial-parameter-policies-for-square-roots-of-nonmonic-units.md",
+      "source_link": "nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "target_source_path": "nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "archived_target_path": "research/2026-12-10-091256-436634Z-hourly-eec2b2dd8f8a/nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "target_bytes": 15011,
+      "target_sha256": "27b561ab563737a9f4a694487a97939ef62f68517ff6530e31185f588cae1b67"
+    },
+    {
+      "source_path": "polynomial-parameter-policies-for-square-roots-of-nonmonic-units.md",
+      "source_link": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "target_source_path": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "archived_target_path": "research/2026-12-10-092551-235030Z-hourly-e7168097dea9/polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "target_bytes": 29067,
+      "target_sha256": "1e3b98966722ed2e6e80b458b9871fa4faca7f84b3e8dc9d1401d9e030227682"
+    },
+    {
+      "source_path": "polynomial-parameter-policies-for-square-roots-of-nonmonic-units.md",
+      "source_link": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_source_path": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "archived_target_path": "research/2026-12-10-094835-723176Z-hourly-b8827951cd99/unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_bytes": 9475,
+      "target_sha256": "354bd853cbb8efe2dbf3b9c170fd5db889f5856c1e528d748866bb96d27010ca"
+    },
+    {
+      "source_path": "short-conductor-multipliers-for-marked-relative-units.md",
+      "source_link": "growing-orders-and-complete-maximal-unit-sign-images.md",
+      "target_source_path": "growing-orders-and-complete-maximal-unit-sign-images.md",
+      "archived_target_path": "research/2026-12-10-094608-742545Z-hourly-d50c13df1ca8/growing-orders-and-complete-maximal-unit-sign-images.md",
+      "target_bytes": 22673,
+      "target_sha256": "016cd1a3dc43f7ce7420fd2cd081b74f2d996612aecab3771ebe9168b9f73c51"
+    },
+    {
+      "source_path": "short-conductor-multipliers-for-marked-relative-units.md",
+      "source_link": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_source_path": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "archived_target_path": "research/2026-12-10-094835-723176Z-hourly-b8827951cd99/unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_bytes": 9475,
+      "target_sha256": "354bd853cbb8efe2dbf3b9c170fd5db889f5856c1e528d748866bb96d27010ca"
+    },
+    {
+      "source_path": "two-interpolations-in-a-marked-overorder.md",
+      "source_link": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_source_path": "unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "archived_target_path": "research/2026-12-10-094835-723176Z-hourly-b8827951cd99/unit-signs-for-arbitrarily-spaced-integer-slopes.md",
+      "target_bytes": 9475,
+      "target_sha256": "354bd853cbb8efe2dbf3b9c170fd5db889f5856c1e528d748866bb96d27010ca"
+    }
+  ]
+}
