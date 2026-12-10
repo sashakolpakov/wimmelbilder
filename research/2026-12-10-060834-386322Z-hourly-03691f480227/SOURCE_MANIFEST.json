@@ -1,0 +1,69 @@
+{
+  "title": "Research archive, 10 December 2026 at 06:08 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T06:08:34.386322+00:00",
+  "base_commit": "7bf3980b6fd94b368e97c93acb47df4c59b2d082",
+  "previous_snapshot": "../2026-12-10-060108-068620Z-hourly-f8ca0a4783c2/README.md",
+  "previous_cutoff_utc": "2026-12-10T06:01:08.068620+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1772,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 22904,
+  "files": [
+    {
+      "relative_path": "divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "title": "Divisor residue classes and logarithmic arcs in one multiplier",
+      "bytes": 14094,
+      "sha256": "6639e45fdd0b5271534ff6c94a5bde4f67419ca83133ea1e406388ee06311bc2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "multiscale-divisor-coverage-in-residue-classes-and-logarithmic-arcs.md",
+      "title": "A multiscale divisor cover for residue classes and logarithmic arcs",
+      "bytes": 8810,
+      "sha256": "e9e6537cf60c78f91bf7432eac6c6c4cab49fe36cbf7c23ea64c67622ca8d6b4",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "source_link": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md#one-multiplier-in-the-reciprocal-coefficient-family",
+      "target_source_path": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "archived_target_path": "research/2026-12-10-054846-270062Z-hourly-fd83f29e59bd/multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "target_bytes": 16906,
+      "target_sha256": "8baade576b4dbd1baf9e13519d6a407e13960a360f036d09069d122b44f5c343"
+    },
+    {
+      "source_path": "divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "source_link": "prime-suppliers-from-a-fixed-zero-free-half-plane.md#2-a-smooth-character-estimate-with-no-hidden-conductor-constants",
+      "target_source_path": "prime-suppliers-from-a-fixed-zero-free-half-plane.md",
+      "archived_target_path": "research/2026-12-10-054846-270062Z-hourly-fd83f29e59bd/prime-suppliers-from-a-fixed-zero-free-half-plane.md",
+      "target_bytes": 12863,
+      "target_sha256": "d6c6b32d4fb2e070f736cd8c6ceb7ad0686ef5496975d06e82724ee21b8e48e1"
+    },
+    {
+      "source_path": "multiscale-divisor-coverage-in-residue-classes-and-logarithmic-arcs.md",
+      "source_link": "divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "target_source_path": "divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "archived_target_path": "research/2026-12-10-060834-386322Z-hourly-03691f480227/divisor-residue-classes-and-logarithmic-arcs-in-one-multiplier.md",
+      "target_bytes": 14094,
+      "target_sha256": "6639e45fdd0b5271534ff6c94a5bde4f67419ca83133ea1e406388ee06311bc2"
+    },
+    {
+      "source_path": "multiscale-divisor-coverage-in-residue-classes-and-logarithmic-arcs.md",
+      "source_link": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md#the-divisor-cover",
+      "target_source_path": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "archived_target_path": "research/2026-12-10-054846-270062Z-hourly-fd83f29e59bd/multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "target_bytes": 16906,
+      "target_sha256": "8baade576b4dbd1baf9e13519d6a407e13960a360f036d09069d122b44f5c343"
+    }
+  ]
+}
