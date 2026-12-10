@@ -1,0 +1,85 @@
+{
+  "title": "Research archive, 10 December 2026 at 04:50 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T04:50:58.772672+00:00",
+  "base_commit": "4ceef9c1a6442758243e543b5d8cf62d70f61948",
+  "previous_snapshot": "../2026-12-10-044549-202035Z-hourly-ac318dadfc48/README.md",
+  "previous_cutoff_utc": "2026-12-10T04:45:49.202035+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1744,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 18364,
+  "files": [
+    {
+      "relative_path": "factoring-with-partial-agreement-on-symmetric-window-parities.md",
+      "title": "Factoring with partial agreement on symmetric-window parities",
+      "bytes": 9989,
+      "sha256": "27703710c42e9721e19b9332e7bbf747262a3f68f844da01210b207c57283fad",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "joint-conditioning-of-geometric-waits-on-a-public-polyhedron.md",
+      "title": "Joint conditioning of geometric waits on a public polyhedron",
+      "bytes": 8375,
+      "sha256": "9f8b7210da9f338adb663aae0f94e501f2a279d41f7a37994c52a838c688b4c4",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "factoring-with-partial-agreement-on-symmetric-window-parities.md",
+      "source_link": "factor-recovery-from-relative-harmonic-normalizations.md#a-divisor-agreeing-with-enough-lists",
+      "target_source_path": "factor-recovery-from-relative-harmonic-normalizations.md",
+      "archived_target_path": "research/2026-12-09/factor-recovery-from-relative-harmonic-normalizations.md",
+      "target_bytes": 9380,
+      "target_sha256": "f462b2285ba7312b3026220d35defa15cbc4ed5e455238bcb8fef3dffbeb0de6"
+    },
+    {
+      "source_path": "factoring-with-partial-agreement-on-symmetric-window-parities.md",
+      "source_link": "factoring-from-an-unshifted-half-bit-on-symmetric-windows.md#obtaining-the-lists-from-one-bit",
+      "target_source_path": "factoring-from-an-unshifted-half-bit-on-symmetric-windows.md",
+      "archived_target_path": "research/2026-12-10-044126-823631Z-hourly-ee953b549938/factoring-from-an-unshifted-half-bit-on-symmetric-windows.md",
+      "target_bytes": 8155,
+      "target_sha256": "0b94de974d6cb2e6e6533aa9f09d4b5c8477f756905379b3070882081774e101"
+    },
+    {
+      "source_path": "factoring-with-partial-agreement-on-symmetric-window-parities.md",
+      "source_link": "factoring-from-an-unshifted-half-bit-on-symmetric-windows.md#the-conditional-law-and-its-two-monotone-arcs",
+      "target_source_path": "factoring-from-an-unshifted-half-bit-on-symmetric-windows.md",
+      "archived_target_path": "research/2026-12-10-044126-823631Z-hourly-ee953b549938/factoring-from-an-unshifted-half-bit-on-symmetric-windows.md",
+      "target_bytes": 8155,
+      "target_sha256": "0b94de974d6cb2e6e6533aa9f09d4b5c8477f756905379b3070882081774e101"
+    },
+    {
+      "source_path": "factoring-with-partial-agreement-on-symmetric-window-parities.md",
+      "source_link": "factoring-from-parity-conditioned-on-a-first-residue.md#verifying-and-restarting",
+      "target_source_path": "factoring-from-parity-conditioned-on-a-first-residue.md",
+      "archived_target_path": "research/2026-12-10-044126-823631Z-hourly-ee953b549938/factoring-from-parity-conditioned-on-a-first-residue.md",
+      "target_bytes": 8617,
+      "target_sha256": "fd61856a21fc622cc3c10328f408d3b1d90dc76998149d1cf3da9de6092efc31"
+    },
+    {
+      "source_path": "joint-conditioning-of-geometric-waits-on-a-public-polyhedron.md",
+      "source_link": "a-centered-wait-conditioned-on-binary-modular-windows.md#exact-probability-comparisons",
+      "target_source_path": "a-centered-wait-conditioned-on-binary-modular-windows.md",
+      "archived_target_path": "research/2026-12-10-044258-571140Z-hourly-adc0ac98c2f2/a-centered-wait-conditioned-on-binary-modular-windows.md",
+      "target_bytes": 11162,
+      "target_sha256": "91db9893a24fdebbb21a4dbb39e354841ad3e678f9b03d3b4f58105e4586c543"
+    },
+    {
+      "source_path": "joint-conditioning-of-geometric-waits-on-a-public-polyhedron.md",
+      "source_link": "parities-of-two-geometric-waits-at-a-fixed-total.md",
+      "target_source_path": "parities-of-two-geometric-waits-at-a-fixed-total.md",
+      "archived_target_path": "research/2026-12-10-044258-571140Z-hourly-adc0ac98c2f2/parities-of-two-geometric-waits-at-a-fixed-total.md",
+      "target_bytes": 10189,
+      "target_sha256": "a06ed852c38d37cc284afe247101c122b76889351b156838f8af99dcd56c8fc3"
+    }
+  ]
+}
