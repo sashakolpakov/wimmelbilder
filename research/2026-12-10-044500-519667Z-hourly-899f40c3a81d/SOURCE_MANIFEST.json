@@ -1,0 +1,36 @@
+{
+  "title": "Research archive, 10 December 2026 at 04:45 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T04:45:00.519667+00:00",
+  "base_commit": "3d50e6a05d8a86613045b9eb84d645326e66ff4a",
+  "previous_snapshot": "../2026-12-10-044258-571140Z-hourly-adc0ac98c2f2/README.md",
+  "previous_cutoff_utc": "2026-12-10T04:42:58.571140+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1741,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 16040,
+  "files": [
+    {
+      "relative_path": "reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "title": "Reciprocal radix fields, integral units, and square-test support",
+      "bytes": 16040,
+      "sha256": "fca168d377a15b6f1446b63cc00725c82eb941008cda8a39e3d1a411f4992170",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "source_link": "finite-support-conditioning-and-squareclass-tests-for-replacement-fields.md",
+      "target_source_path": "finite-support-conditioning-and-squareclass-tests-for-replacement-fields.md",
+      "archived_target_path": "research/2026-12-10-043136-510227Z-hourly-530d3187b66e/finite-support-conditioning-and-squareclass-tests-for-replacement-fields.md",
+      "target_bytes": 13726,
+      "target_sha256": "97c62ed0ff41a7dd68606c45afb9acf956f60cbb1fdb98d331fa665e4d3739a9"
+    }
+  ]
+}
