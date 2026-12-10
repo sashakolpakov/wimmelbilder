@@ -1,0 +1,60 @@
+{
+  "title": "Research archive, 10 December 2026 at 05:30 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T05:30:04.630454+00:00",
+  "base_commit": "7c6cf8ceeda03204644845ff1594785bef970350",
+  "previous_snapshot": "../2026-12-10-052618-252548Z-hourly-48c1ab908990/README.md",
+  "previous_cutoff_utc": "2026-12-10T05:26:18.252548+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1757,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 15104,
+  "files": [
+    {
+      "relative_path": "a-fixed-alphabet-source-for-reciprocal-global-square-candidates.md",
+      "title": "A fixed-radix source for reciprocal global-square candidates",
+      "bytes": 15104,
+      "sha256": "46cc1b47acbd2d61f5016815c89ef1055bf8aae64f52084052b7b3269466da1e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "a-fixed-alphabet-source-for-reciprocal-global-square-candidates.md",
+      "source_link": "coefficient-height-census-for-reciprocal-global-squares.md#3-height-and-the-total-number-of-candidates",
+      "target_source_path": "coefficient-height-census-for-reciprocal-global-squares.md",
+      "archived_target_path": "research/2026-12-10-052428-317028Z-hourly-6d0ff5c9c681/coefficient-height-census-for-reciprocal-global-squares.md",
+      "target_bytes": 9170,
+      "target_sha256": "3348e7dc5a25f9dca0c151f1a4c7c671cc98150b9308aa7e7d32caba878497de"
+    },
+    {
+      "source_path": "a-fixed-alphabet-source-for-reciprocal-global-square-candidates.md",
+      "source_link": "global-square-members-in-bounded-reciprocal-fibers.md#2-the-exact-two-evaluation-lattice",
+      "target_source_path": "global-square-members-in-bounded-reciprocal-fibers.md",
+      "archived_target_path": "research/2026-12-10-051618-470932Z-hourly-2dc6a2002078/global-square-members-in-bounded-reciprocal-fibers.md",
+      "target_bytes": 19208,
+      "target_sha256": "2effc74e170b7f56fce3395eb3a8cd17aad3be0e463243bb3d2e100f5842528b"
+    },
+    {
+      "source_path": "a-fixed-alphabet-source-for-reciprocal-global-square-candidates.md",
+      "source_link": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md#one-multiplier-in-the-reciprocal-coefficient-family",
+      "target_source_path": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "archived_target_path": "research/2026-12-10-051813-046736Z-hourly-3d4d8edd177f/multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "target_bytes": 11910,
+      "target_sha256": "1385fb907d7942f288a33a38941b01f223cc80fa556803b0c87b4c1ecbf5cc10"
+    },
+    {
+      "source_path": "a-fixed-alphabet-source-for-reciprocal-global-square-candidates.md",
+      "source_link": "reciprocal-radix-fields-and-global-square-factor-tests.md#5-a-global-square-gives-a-factor-at-a-square-evaluation-point",
+      "target_source_path": "reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "archived_target_path": "research/2026-12-10-044500-519667Z-hourly-899f40c3a81d/reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "target_bytes": 16040,
+      "target_sha256": "fca168d377a15b6f1446b63cc00725c82eb941008cda8a39e3d1a411f4992170"
+    }
+  ]
+}
