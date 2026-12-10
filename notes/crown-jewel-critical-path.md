@@ -6,6 +6,8 @@ Recursive probes can call the new algorithm itself on strictly smaller
 integers. The complete bound must charge preparation, unsuccessful
 probes, useful-relation acquisition and final readout.
 
+**2026-12-10 — PR #4 integration.** The [post-merge audit](../local-research/reports/post-merge-audit.md) records exact per-field certificate methods and engineering components, while keeping the numerical summaries author-reported because raw results and run logs are not committed. The [conditional epoch interface](../local-research/reports/multidimensional-period-research.md#a-concrete-conditional-quarter-scale-target) makes their role explicit: a complete algorithm still needs useful-relation and nontrivial-readout probability bounds under its actual source law, with setup, rejected proposals, recursive work and reconstruction charged along every reached history. The all-input classical expected $L_N[1/4,O(1)]$ target remains open.
+
 The [integral-trace transition](quadratic-algebra-state-compression.md)
 now constructs a cubic model from a supplied reciprocal label without
 factoring that label. On accepted branches it preserves the full private

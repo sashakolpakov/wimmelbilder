@@ -4,7 +4,7 @@ This folder collects the experiments developed in this conversation. It is separ
 
 The original question is whether the complete classical expected factorization bound can be improved from the L_N[1/3] scale to L_N[1/4]. **None of the experiments here establishes that improvement.** Some are exact mathematical identities or checked certificates; others are small benchmarks or negative controls. These categories must not be conflated.
 
-The [post-merge audit](reports/post-merge-audit.md) binds the review to merge `1126f7220dbf766df6f49cfd998a790f73747cba` and separates exact identities and certificates from author-reported numerical results. It records the missing source-law and useful-relation bounds for the target. The audit did not rerun experiments or tests.
+The [post-merge audit](reports/post-merge-audit.md) binds the review to merge `1126f7220dbf766df6f49cfd998a790f73747cba` and separates exact identities and certificates from author-reported numerical results. It records the missing source-law and useful-relation bounds for the target. Numerical summaries below are author-reported; raw result files and test-run logs are not committed. The audit did not rerun experiments or tests.
 
 ## Folder map
 
@@ -31,7 +31,7 @@ The [post-merge audit](reports/post-merge-audit.md) binds the review to merge `1
 
 **Current repository state:** The upstream checkout already describes compatible factored values in one field and a two-class degree-13 construction. The unresolved point is a useful squareclass-rank drop under the *actual* source law, including original seed incidence and complete costs. [Repository critical path](https://github.com/sashakolpakov/wimmelbilder/blob/a33367d68a72ae601455b01ccdd9b9d6975db3b6/notes/crown-jewel-critical-path.md)
 
-**Our finite check:** [balanced_field.py](src/relation_study/balanced_field.py) constructs a deliberately small, conditioned toy specialization. For one fixed anchor batch and 100 fixed seeds it produced 97 fields and three verified direct-factor exits. Every produced field had two independent local nonsquare witnesses, excluding a useful binary square relation *for that field*. [verify_report.py](src/relation_study/verify_report.py) reconstructs the fields and checks the certificates. The toy anchor law is not the upstream source law and N is below the upstream source guard, so this is not an estimate of its rank-drop probability.
+**Author-reported finite check:** [balanced_field.py](src/relation_study/balanced_field.py) constructs a deliberately small, conditioned toy specialization. For one fixed anchor batch and 100 fixed seeds, the authors report 97 fields and three verified direct-factor exits, with two independent local nonsquare witnesses for every produced field. Valid witnesses of that kind exclude a useful binary square relation *for that field*; the individual field records are not committed and were not replayed in the audit. [verify_report.py](src/relation_study/verify_report.py) reconstructs the fields and checks the certificates. The toy anchor law is not the upstream source law and N is below the upstream source guard, so this is not an estimate of its rank-drop probability.
 
 **Details:** [Relation acquisition and next steps](reports/relation-acquisition-and-next-steps.md); tests in [test_balanced_field_study.py](tests/test_balanced_field_study.py); benchmark [benchmark_balanced_field_study.py](benchmarks/benchmark_balanced_field_study.py); generated `var/local-research/results/relations/`.
 
@@ -90,7 +90,7 @@ var/local-research/venv/bin/python local-research/run.py module five_hypotheses.
 
 All commands charge and report the work they actually execute; benchmarks document when input generation or I/O is outside a timed region. The runner changes to the checkout root so default result paths are stable. Optional CUDA tests run only when the locally compiled binaries and an NVIDIA GPU are available.
 
-The organized suite passed **103 tests** in both the project-local environment and a freshly created environment installed from the pinned requirements, including the available CUDA checks. The current count can grow as experiments are added.
+The authors report that the organized suite passed **103 tests** in both the project-local environment and a freshly created environment installed from the pinned requirements, including the available CUDA checks. No run logs are committed, and the audit did not rerun the suite. Static inspection confirms 103 declared test functions, which is an inventory rather than a pass result.
 
 For example, compile the fixed-width comparison with:
 
