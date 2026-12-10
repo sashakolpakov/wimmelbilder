@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 10:37 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T10:37:08.376809+00:00",
+  "base_commit": "43b177e6fa2a4f4faa24d511dd2de7879b094f62",
+  "previous_snapshot": "../2026-12-10-103631-182728Z-hourly-eb73a96184e8/README.md",
+  "previous_cutoff_utc": "2026-12-10T10:36:31.182728+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1835,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 12156,
+  "files": [
+    {
+      "relative_path": "supplied-principal-relations-and-marked-factor-readout.md",
+      "title": "Supplied principal relations and a polynomial marked-factor readout",
+      "bytes": 12156,
+      "sha256": "128bc4f9b96bbf35ad6af2336c2cb100c77783d3b88da9650412c4edd9ab655d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "supplied-principal-relations-and-marked-factor-readout.md",
+      "source_link": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "target_source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "archived_target_path": "research/2026-12-10-103631-182728Z-hourly-eb73a96184e8/binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "target_bytes": 17857,
+      "target_sha256": "bd32cee969a0af98d4551c0afb620fc9c3a82257fc0c7f45da2b72b5ac805cf5"
+    },
+    {
+      "source_path": "supplied-principal-relations-and-marked-factor-readout.md",
+      "source_link": "one-prime-denominators-and-marked-absolute-unit-images.md",
+      "target_source_path": "one-prime-denominators-and-marked-absolute-unit-images.md",
+      "archived_target_path": "research/2026-12-10-102630-272892Z-hourly-1070ec0b888b/one-prime-denominators-and-marked-absolute-unit-images.md",
+      "target_bytes": 14830,
+      "target_sha256": "4f22fe0ae9dab02dae4f885d37db984f76bb6f2767a42c1b67835d93f9047603"
+    }
+  ]
+}
