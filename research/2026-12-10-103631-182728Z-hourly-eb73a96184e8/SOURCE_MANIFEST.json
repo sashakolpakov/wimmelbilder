@@ -1,0 +1,93 @@
+{
+  "title": "Research archive, 10 December 2026 at 10:36 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T10:36:31.182728+00:00",
+  "base_commit": "1817807fe17e2ed1eb1f66483aa7eb64e3cab674",
+  "previous_snapshot": "../2026-12-10-102630-272892Z-hourly-1070ec0b888b/README.md",
+  "previous_cutoff_utc": "2026-12-10T10:26:30.272892+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1834,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 31204,
+  "files": [
+    {
+      "relative_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "title": "Binary ideal powers and absolute-unit marks at one prime",
+      "bytes": 17857,
+      "sha256": "bd32cee969a0af98d4551c0afb620fc9c3a82257fc0c7f45da2b72b5ac805cf5",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "title": "Selecting an auxiliary denominator prime by unramified quadratic characters",
+      "bytes": 13347,
+      "sha256": "017e0668b520f78339f28143005e553f96193477495993e90ca5915002ef50b2",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "source_link": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md#the-original-absolute-residues",
+      "target_source_path": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "archived_target_path": "research/2026-12-10-101336-478506Z-hourly-6bf47d397298/all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_bytes": 16593,
+      "target_sha256": "b29859026a8bff196d496df05ec3c36ac48418ce96fa46023b7a07a5b415061f"
+    },
+    {
+      "source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "source_link": "ideal-index-bounds-for-large-norms-on-clean-planes.md#the-packing-estimate",
+      "target_source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "archived_target_path": "research/2026-12-10-084949-188319Z-hourly-3d23f9cc568b/ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "target_bytes": 21478,
+      "target_sha256": "193800fecdaedae24b5b28a7369c641040a9a16d7ade9219c1fadb6f97663a75"
+    },
+    {
+      "source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "source_link": "one-prime-denominators-and-marked-absolute-unit-images.md#computing-the-bounded-image",
+      "target_source_path": "one-prime-denominators-and-marked-absolute-unit-images.md",
+      "archived_target_path": "research/2026-12-10-102630-272892Z-hourly-1070ec0b888b/one-prime-denominators-and-marked-absolute-unit-images.md",
+      "target_bytes": 14830,
+      "target_sha256": "4f22fe0ae9dab02dae4f885d37db984f76bb6f2767a42c1b67835d93f9047603"
+    },
+    {
+      "source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "source_link": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md#what-the-class-condition-buys",
+      "target_source_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "archived_target_path": "research/2026-12-10-103631-182728Z-hourly-eb73a96184e8/selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "target_bytes": 13347,
+      "target_sha256": "017e0668b520f78339f28143005e553f96193477495993e90ca5915002ef50b2"
+    },
+    {
+      "source_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "source_link": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md#the-dyadic-conductor-and-the-choice-of-order",
+      "target_source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "archived_target_path": "research/2026-12-10-103631-182728Z-hourly-eb73a96184e8/binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "target_bytes": 17857,
+      "target_sha256": "bd32cee969a0af98d4551c0afb620fc9c3a82257fc0c7f45da2b72b5ac805cf5"
+    },
+    {
+      "source_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "source_link": "one-prime-denominators-and-marked-absolute-unit-images.md",
+      "target_source_path": "one-prime-denominators-and-marked-absolute-unit-images.md",
+      "archived_target_path": "research/2026-12-10-102630-272892Z-hourly-1070ec0b888b/one-prime-denominators-and-marked-absolute-unit-images.md",
+      "target_bytes": 14830,
+      "target_sha256": "4f22fe0ae9dab02dae4f885d37db984f76bb6f2767a42c1b67835d93f9047603"
+    },
+    {
+      "source_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "source_link": "unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md#selecting-the-parameter-and-certifying-the-rank",
+      "target_source_path": "unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md",
+      "archived_target_path": "research/2026-12-10-102236-198457Z-hourly-647246e0d0d0/unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md",
+      "target_bytes": 13512,
+      "target_sha256": "c9406d7561c2fc5182996ae97aaa35f6643a402f8dfb9481ebaed075b528f0f0"
+    }
+  ]
+}
