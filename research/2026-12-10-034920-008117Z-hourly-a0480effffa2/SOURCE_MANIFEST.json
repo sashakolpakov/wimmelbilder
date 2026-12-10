@@ -1,0 +1,85 @@
+{
+  "title": "Research archive, 10 December 2026 at 03:49 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T03:49:20.008117+00:00",
+  "base_commit": "34a6c08666e791d6f46ab83ab85bd28aaa3a5e0e",
+  "previous_snapshot": "../2026-12-10-034826-886754Z-hourly-9c4752164bdc/README.md",
+  "previous_cutoff_utc": "2026-12-10T03:48:26.886754+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1716,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 26206,
+  "files": [
+    {
+      "relative_path": "affine-references-for-two-modular-minimum-intervals.md",
+      "title": "Affine references for two modular intervals beside a minimum",
+      "bytes": 8285,
+      "sha256": "c7f624255a9384e8d9f0a9adb585ac0bb40ee4ec24f68bf612eab489e6bd8c57",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "small-norm-child-support-for-two-conditional-radix-forms.md",
+      "title": "Small-norm child support for two conditional radix forms",
+      "bytes": 17921,
+      "sha256": "82a713eb01f5d801a460760076fcf33623d0b295c70b2231835165c7a9708b9d",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "affine-references-for-two-modular-minimum-intervals.md",
+      "source_link": "interval-sums-after-minimum-layers-and-cycle-recovery.md",
+      "target_source_path": "interval-sums-after-minimum-layers-and-cycle-recovery.md",
+      "archived_target_path": "research/2026-12-10-033004-591537Z-hourly-6b9bdd0bafef/interval-sums-after-minimum-layers-and-cycle-recovery.md",
+      "target_bytes": 12540,
+      "target_sha256": "5ba93796b1f2f3a1b6ca744ecae8f915b53a07c8ab1c23a6ba4798e6fabc584b"
+    },
+    {
+      "source_path": "affine-references-for-two-modular-minimum-intervals.md",
+      "source_link": "mixed-exact-and-modular-intervals-after-minimum-layers.md",
+      "target_source_path": "mixed-exact-and-modular-intervals-after-minimum-layers.md",
+      "archived_target_path": "research/2026-12-10-033605-903840Z-hourly-db99142dc2d7/mixed-exact-and-modular-intervals-after-minimum-layers.md",
+      "target_bytes": 10693,
+      "target_sha256": "bc61c3f863b9b26099104c6a13a038162f7c05c95a2355da3e8da55e2f0de43f"
+    },
+    {
+      "source_path": "affine-references-for-two-modular-minimum-intervals.md",
+      "source_link": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "target_source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "archived_target_path": "research/2026-12-10-034431-610131Z-hourly-40337cd5a713/two-modulus-minimum-intervals-and-totient-recovery.md",
+      "target_bytes": 9883,
+      "target_sha256": "cc806b2b7bd940876ee62cd8f0c5a6f75427aac0b43cfa54c9d21e0d4bd86640"
+    },
+    {
+      "source_path": "small-norm-child-support-for-two-conditional-radix-forms.md",
+      "source_link": "complete-small-norm-lists-in-an-inherited-root-lattice.md",
+      "target_source_path": "complete-small-norm-lists-in-an-inherited-root-lattice.md",
+      "archived_target_path": "research/2026-12-10-030501-416292Z-hourly-fab73099ce82/complete-small-norm-lists-in-an-inherited-root-lattice.md",
+      "target_bytes": 9551,
+      "target_sha256": "8fd233ad250570b0395cb0ebf95e4c60b75a21b1b5cd2d6cce7eaece10f89feb"
+    },
+    {
+      "source_path": "small-norm-child-support-for-two-conditional-radix-forms.md",
+      "source_link": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "target_bytes": 10419,
+      "target_sha256": "8997ce3eab6745ff18e9d7e617e4b05853332e02a7c37b1a09b1e94dd6237c63"
+    },
+    {
+      "source_path": "small-norm-child-support-for-two-conditional-radix-forms.md",
+      "source_link": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md#a-computable-height-limit-and-a-complete-listing",
+      "target_source_path": "semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/projective-resultant-count-and-complete-listing-2026-12-05.md",
+      "target_bytes": 10419,
+      "target_sha256": "8997ce3eab6745ff18e9d7e617e4b05853332e02a7c37b1a09b1e94dd6237c63"
+    }
+  ]
+}
