@@ -1,7 +1,7 @@
 # Critical path to unconditional classical semiprime factoring
 
-The main target is polynomial expected bit work, or
-$`n^{O(\log^{\ast}n)}`$, for a complete factoring algorithm.
+The current required milestone is a complete, all-input, unconditional
+classical factoring algorithm with expected bit work $L_N[1/4,O(1)]$.
 Recursive probes can call the new algorithm itself on strictly smaller
 integers. The complete bound must charge preparation, unsuccessful
 probes, useful-relation acquisition and final readout.
