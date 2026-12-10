@@ -1,0 +1,68 @@
+{
+  "title": "Research archive, 10 December 2026 at 03:44 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T03:44:31.610131+00:00",
+  "base_commit": "282cdc7734d3c4712ea9f45ab3a9a19593ab9310",
+  "previous_snapshot": "../2026-12-10-033805-529381Z-hourly-7710ca3f21fc/README.md",
+  "previous_cutoff_utc": "2026-12-10T03:38:05.529381+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1713,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 9883,
+  "files": [
+    {
+      "relative_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "title": "Totient recovery from two modular intervals beside a minimum",
+      "bytes": 9883,
+      "sha256": "cc806b2b7bd940876ee62cd8f0c5a6f75427aac0b43cfa54c9d21e0d4bd86640",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "source_link": "centered-native-waiting-times-at-binary-quotas.md#one-geometric-wait-including-its-moving-endpoint",
+      "target_source_path": "centered-native-waiting-times-at-binary-quotas.md",
+      "archived_target_path": "research/2026-12-10-031001-993241Z-hourly-eb329f03bbf2/centered-native-waiting-times-at-binary-quotas.md",
+      "target_bytes": 10987,
+      "target_sha256": "022182d6c5f0c2108362c5cc55e93b9a61a11c59bff622e1221996189d145034"
+    },
+    {
+      "source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "source_link": "compatible-interval-observations-after-revealing-the-minimum-layers.md",
+      "target_source_path": "compatible-interval-observations-after-revealing-the-minimum-layers.md",
+      "archived_target_path": "research/2026-12-10-033004-591537Z-hourly-6b9bdd0bafef/compatible-interval-observations-after-revealing-the-minimum-layers.md",
+      "target_bytes": 12484,
+      "target_sha256": "3710b320af001500bdee81a1e5d24d0414c3a72dea867435e3cc574098c03886"
+    },
+    {
+      "source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "source_link": "minimum-layers-and-the-surviving-centered-waiting-path.md",
+      "target_source_path": "minimum-layers-and-the-surviving-centered-waiting-path.md",
+      "archived_target_path": "research/2026-12-10-032213-890702Z-hourly-9497505d15b0/minimum-layers-and-the-surviving-centered-waiting-path.md",
+      "target_bytes": 8905,
+      "target_sha256": "ce32f6dce012261dfd1f4d80c71f5b81159e2f28eb8be67bca9ee3c04b044293"
+    },
+    {
+      "source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "source_link": "native-unit-trials-and-finite-pilot-factor-recovery.md#recovering-a-period-and-factoring-the-same-input",
+      "target_source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "target_bytes": 13877,
+      "target_sha256": "c28f50cc7914b545ccbfa84e2ab2d31294df6dff860c840337d6c9a2d09e597f"
+    },
+    {
+      "source_path": "two-modulus-minimum-intervals-and-totient-recovery.md",
+      "source_link": "sampling-product-congruences-by-prime-size.md",
+      "target_source_path": "sampling-product-congruences-by-prime-size.md",
+      "archived_target_path": "research/2026-12-09/sampling-product-congruences-by-prime-size.md",
+      "target_bytes": 14584,
+      "target_sha256": "10d86895cd049079228b8adc97496e2399b3fb9eed1d4a2fec386217f4b5fda1"
+    }
+  ]
+}
