@@ -1,0 +1,60 @@
+# Vertical square searches and a fixed trace on clean norm planes
+
+Two publicly verified versions of each clean rank-two plane suffice to search **any specified vertical line** in at least one version for every global square in a written field-height box. Both versions retain a field for each originally compatible divisor pair at the same horizontal coordinate. A second computation uses the signed trace shared by all the explicitly planted fields. It produces a plane curve, one of whose components is an explicit quartic carrying the divisor pairs. The geometric certificates and the trace specialization were developed with ROOT and the independent quadratic reviewer. [Clean rank-two planes](clean-rank-two-planes-for-fixed-critical-norm-fields.md) · [Fixed-critical line searches and their cost](reversible-global-square-line-updates-and-divisor-fibers.md#4-complete-signed-fibers-and-their-actual-cost)
+
+## The finite branch certificate
+
+Use the local prime, oriented register, and binary reduction of the clean plane. Write \(d=2k,\ k=3^j\ge9,\ h=k-2,\ Z=\xi(\xi-1),\ l=1+4Z,\ \delta=-1/4\). The input includes an odd nonsquare composite \(N\). The public \(S,E,z_0\) satisfy \(\deg S=h,\ \deg E=k\), both monic, \(S(0)=1,\ S(\delta)=\delta^h,\ E(0)=0,\ E(\delta)=2^{-d}\); \(2z_0\) is an odd integer. In coordinates \(u,H\) the plane is
+\[
+ F_{u,H}=E^2+NS^2l-z_0^2S^2l Z^2+2uSlE+HB,\qquad B=S^2l Z . \tag{1}
+\]
+First make \(S\) squarefree if necessary. Try \(S_t=S+2qt Zl\) for \(0\le t\le h+1\). Since \(S\) is coprime to \(Zl\), every bad \(t\) comes from a root of \(S'Zl-S(Zl)'\), a nonzero polynomial of degree at most \(h+1\). A passing \(S_t\) retains the required shape and both coefficient reductions. Recompute \(E,z_0\) as in the clean-plane construction. Next allow \(E_P=E+2q Zl P\), with \(P\) an integral polynomial of degree at most three. This changes each designated monic trace factor \(G\) by exactly \(2q ZlP\). Its endpoints, signed midpoint, reductions and coefficient of \(\xi^{d-1}\) are preserved. Use \(E_P\) in (1), raising the public field-height bound for the added coefficients.
+
+At fixed \(u,P\), suppose \(S\) and \(E_P\) are coprime. The degree-\(d\) rational map \(H=-F_{u,0}/B\) has simple poles at \(0,\delta\) and double poles at infinity and the \(h\) roots of \(S\). Thus infinity in the target accounts for \(h+1=k-1\) of the \(2d-2\) total ramification. The remaining \(e=3k-1\) units of ramification are finite. The polynomial \(\Delta(u,H)=\operatorname{disc}_Z F_{u,H}\) has precisely this degree in \(H\), counting multiplicities. Indeed at each finite fiber \(B\) is nonzero on its roots, so its discriminant order is the sum of the local ramification indices minus one for each point. Equivalently the finite critical points are the zeros of \((F'_{u,0}B-F_{u,0}B')/S\), of degree \(e\).
+
+The certificate checks coprimality, \([H^e]\Delta\ne0\), and squarefreeness of \(\Delta\) in \(H\). The finite branch permutations are then transpositions. They generate the transitive root group because their product is inverse to a loop at infinity. Hence the geometric root group is \(S_d\). Over the completed ordered-root field at infinity the ramification index is two, the least common multiple of the pole orders. In the corresponding uniformizer, \(1+4\alpha_i\) has order \(+2\) on the branch approaching \(\delta\), order \(-1\) on each of the two escaping branches, and order zero on every other branch. Over the complex Laurent series field all units are squares. Adjoining the square roots therefore gives a sign change on precisely the two escaping branches. Its conjugates under \(S_d\) generate all even sign changes, and \(\prod_i(1+4\alpha_i)=4^dF_{u,H}(\delta)=1\) excludes an odd sign change.
+
+## Two perturbations covering every horizontal coordinate
+
+For each fixed **complex** \(u\) there is a nonempty Zariski-open set of cubics \(P\) passing the certificate. To see this put \(w=E_P/S+ul\). Away from the poles the map to \(H\) is
+\[
+ f(Z)=4u^2+z_0^2Z+(u^2-N)/Z-w^2/(Zl).
+\]
+First exclude \(E_P=0\) at any root of \(S\). At a zero of \(w\) the derivative is \(z_0^2-(u^2-N)/Z^2\). This can vanish at at most two nonpole sites because \(z_0\ne0\). At each, the value of \(P\) can be chosen to exclude \(w=0\). On \(w\ne0\), the jets of \(f\) vary with the jets of \(P\) by a triangular differential with nonzero diagonal. At one nonpole site \(f'=f''=0\) gives two independent conditions with one moving site. At two distinct nonpole sites \(x,y\), the conditions \(f'(x)=f'(y)=0,\ f(x)=f(y)\) give three independent conditions with two moving sites. Cubics realize arbitrary jets through order two at one site and arbitrary values and first derivatives at two sites. These incidence varieties therefore have dimensions strictly below four after allowing the sites to move. Outside the closures of their projections all finite branch values are simple and distinct.
+
+For a bounded implementation define
+\[
+ C(P,u)=[H^e]\Delta\,\operatorname{Res}_H(\Delta,\partial_H\Delta)
+\]
+with the expected \(H\)-degrees \(e,e-1\). This is nonzero exactly at a passing vertical when \(\gcd(S,E_P)=1\). A common root of \(S,E_P\) would in fact make the entire pencil have a repeated root. In (1) the coefficients have total degree at most two in the four coefficients of \(P\) together with \(u,H\), and at most one in \(u,H\) for fixed \(P\). The discriminant in \(Z\) has coefficient degree at most \(2d-2\). The displayed product consequently has degrees at most \(D_u=2e(2d-2)\) in \(u\) and \(D_P=2e(4d-4)\) in the perturbation coefficients. In particular \(C(\cdot,u)\) is a nonzero polynomial for **each** \(u\).
+
+Draw \(P_1\) coefficientwise uniformly from \([0,4D_P]\cap\mathbb Z\) until \(C(P_1,0)\ne0\). Its exceptional polynomial in \(u\) has at most \(D_u\) roots. Draw \(P_2\) on the analogous grid with upper bound \(4(D_u+1)D_P\) until \(C(P_2,0)\ne0\) and the two actual exceptional polynomials have gcd one over \(\mathbb Q[u]\). The polynomial grid bound at the first exceptional roots and at zero gives acceptance at least \(3/4\) in the second loop and at least \(3/4\) in the first. Computing resultants and the univariate gcd takes polynomial bit work, since the number of indeterminates is fixed and all degrees and coefficient lengths are polynomial in the input. This chooses the pair once, before the requested horizontal coordinate is known.
+
+At a specified rational \(u\), select a passing version by evaluation. Integrality and the two coefficient reductions on the vertical in (1) impose one arithmetic progression on \(H\), possibly empty. A highest nonzero coefficient of \(B\) first places \(H\) on a rational arithmetic progression; the other coefficients give ordinary integer congruences there, solved by gcd and CRT. On a nonempty progression \(H=H_0+t j\) the fields form a monic integral pencil with integral nonzero slope. The height cut \(\|F\|_\infty\le H_F\) gives an integer interval in \(j\); translate it to start at zero, with length at most \(2H_F+1\). The two parity resolvents have degree \(D=2^{d-1}\) in the signed trace. The even-sign kernel acts transitively in each parity, and three pair flips on distinct indices separate the signed sums. The complete unequal-box algorithm, including singular specializations and the exact rational factor test on the pullback, gives every actual square in this interval in expected work
+\[
+ (2+2H_F)^{1/D}\exp(O(d))\operatorname{poly}(\text{written input length}).
+\]
+In particular a known \(u\) also lets one check the designated operands directly by testing whether \(u^2-N\) is an integer square. The vertical search includes other presentations. A choice of a horizontal coordinate with a useful field has a separate cost. [Parity resolvents and complete listing](complete-square-searches-on-norm-preserving-replacement-field-pencils.md)
+
+## The bivariate fixed-trace test
+
+For either retained version write \(E'\) for its \(E_P\). On the full conic \(v^2=u^2-N\), set \(H=4u^2-2z_0v\). The polynomial
+\[
+ G(\xi)=E'(Z)+uSl+(2\xi-1)S(v+z_0 Z)
+\]
+has norm (1). At compatible odd integer operands \(U=u-v,\ V=u+v\), it is the designated monic factor. The coefficient of \(\xi^{d-1}\) in \(G\) is \(-k+2z_0\), coming from \(Z^k\) and \(2\xi z_0 ZS\). Thus for the roots \(\xi_i\), including multiplicities,
+\[
+ \sum_i(2\xi_i-1)=-2[\xi^{d-1}]G-d=-4z_0,\qquad
+ \prod_i(2\xi_i-1)=2^dG(1/2)=1.                                  \tag{2}
+\]
+Each summand squares to \(1+4\alpha_i\). Let \(\mathcal R_+(u,H,Y)\) denote the positive-product parity resolvent, formed from the roots of \(4^d F_{u,H}((X-1)/4)\). Compute the bivariate polynomial \(R(u,H)=\mathcal R_+(u,H,-4z_0)\). It is nonzero because at the certified vertical \(u=0\) the positive-sector resolvent is irreducible over \(\mathbb C(H)\) of degree \(D>1\). The cosh/sinh–Newton construction works over \(\mathbb Q[u,H]\) just as over a univariate coefficient ring. It uses series length \(D\); the root power sum of order \(j\) has total parameter degree at most \(j\) because the monic coefficients are affine in \(u,H\). Total degrees, numerical coefficient counts and coefficient bit lengths are bounded by \(\exp(O(d))\) times a polynomial in the written inputs. [Explicit construction](complete-square-searches-on-norm-preserving-replacement-field-pencils.md#3-two-integral-parity-resolvents-constructed-without-a-splitting-field)
+
+By (2), \(R\) vanishes on the entire conic image over \(\mathbb Q(u,v)\). Hence
+\[
+                 (4u^2-H)^2-4z_0^2(u^2-N) \quad\mid\quad R(u,H).
+\]
+This quartic is absolutely irreducible, being quadratic in \(H\) with discriminant a nonzero square constant times \(u^2-N\), which has two simple roots. Its inverse on the conic image is \(v=(4u^2-H)/(2z_0)\). Listing its bounded integral points satisfying the operand congruences would in particular list the designated factorizations.
+
+There is a paid complementary list. Clear denominators and factor \(R\) over \(\mathbb Q\) in polynomial time in its dense length, ignoring constant factors. In a common integer-coordinate box of side bounds \(B_0,B_0,1\) after homogenization, an irreducible component of total degree \(j\) has an actual affine monomial of degree \(j\). The unequal-box scale is therefore \(B_0^{1/j}\). The designated plants have integral \(u,H\). To cover the entire integral field lattice one may use the coordinates \(8u,32H\): the center \(F_*\) in (1) is integral since the half-integral part of \(E'\) is an odd half multiple of \(ZS\), whose square cancels the quarter part of \(z_0^2S^2lZ^2\). The directions \(2SlE',S^2lZ\) are integral with leading coefficients eight and four in distinct degrees. The top two free field coefficients then give the stated denominator bounds. A written \(B_0\) follows from these same two coefficient equations and the field-height cut. The substitutions are invertible over \(\mathbb Q\), preserving component degrees. [Kaltofen's fixed-variable factorization theorem](https://doi.org/10.1137/0214035) · [Unequal-box point listing](semiprime-recovery-2026-12-01/unequal-box-plane-curve-listing-2026-12-05.md)
+
+With \(L=\log(2N),\ k\asymp(L/\log(2L))^{1/4}\) and \(Q=(L(\log(2L))^3)^{1/4}\), list all components with \(j\ge\max(1,\lceil\log(2B_0)/Q\rceil)\) within total expected \(\exp(O(Q))\operatorname{poly}(\text{written input length})\) work. Retain affine points, apply the true coefficient, height and local tests, and check the rational pullback for a global split and a proper divisor. Other lower-degree components can be returned by their exact equations alongside the quartic. The constant trace in (2) is guaranteed for the designated presentations. Completeness for arbitrary square traces holds on the specified certified vertical, while the bivariate list targets the displayed constant and degree range. The coverage theorem places the useful designated points on the quartic; it gives no guaranteed useful point on a high-degree component.
