@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 01:53 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T01:53:46.890883+00:00",
+  "base_commit": "b062d081364a580005a68370c78c627049f608f7",
+  "previous_snapshot": "../2026-12-10-014354-761676Z-hourly-b342e9007354/README.md",
+  "previous_cutoff_utc": "2026-12-10T01:43:54.761676+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1677,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 12874,
+  "files": [
+    {
+      "relative_path": "relative-hidden-grid-normalizers-from-heavy-fourier-coefficients.md",
+      "title": "Relative hidden-grid normalizers from heavy Fourier coefficients",
+      "bytes": 12874,
+      "sha256": "23571281c451b9bb2c5751d3ed1ab85ce0c8708d754b852dc25f2cd1820afd91",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "relative-hidden-grid-normalizers-from-heavy-fourier-coefficients.md",
+      "source_link": "continuous-dyadic-neighbor-posteriors-by-cell-mixtures.md",
+      "target_source_path": "continuous-dyadic-neighbor-posteriors-by-cell-mixtures.md",
+      "archived_target_path": "research/2026-12-10-014015-638979Z-hourly-550e0196d5cb/continuous-dyadic-neighbor-posteriors-by-cell-mixtures.md",
+      "target_bytes": 15914,
+      "target_sha256": "4d341365f87027b8611ff22482591ac3f278446d2ebc5d61b06f796bff17322b"
+    },
+    {
+      "source_path": "relative-hidden-grid-normalizers-from-heavy-fourier-coefficients.md",
+      "source_link": "random-fourier-coins-for-finite-pilot-dilation-banks.md",
+      "target_source_path": "random-fourier-coins-for-finite-pilot-dilation-banks.md",
+      "archived_target_path": "research/2026-12-10-012459-427542Z-hourly-c3e731419926/random-fourier-coins-for-finite-pilot-dilation-banks.md",
+      "target_bytes": 22212,
+      "target_sha256": "09f69d9067a7c2b1f2357dc1b32681c0f5eeac15049d6651c524d48aa1ac346b"
+    }
+  ]
+}
