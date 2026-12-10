@@ -1,0 +1,77 @@
+{
+  "title": "Research archive, 10 December 2026 at 14:26 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T14:26:06.351033+00:00",
+  "base_commit": "307b293bfba547a97791283d8ff40da71fb2304f",
+  "previous_snapshot": "../2026-12-10-141127-941064Z-hourly-d1524431aed9/README.md",
+  "previous_cutoff_utc": "2026-12-10T14:11:27.941064+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1860,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 22028,
+  "files": [
+    {
+      "relative_path": "affine-gaussian-prime-clusters-and-known-halves.md",
+      "title": "Affine Gaussian prime clusters and their known halves",
+      "bytes": 9614,
+      "sha256": "ebe9fd457a11e31b15fe0dbcb9c660975001b0ea2dd083b91882504bd49f5992",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "global-roots-and-carrier-adaptive-probes.md",
+      "title": "Global roots and two concrete carrier-adaptive probe tests",
+      "bytes": 12414,
+      "sha256": "0391ffa06e958b384d59c81fb626b27103a8d5cbc2a7a5df6c0315f305ae1c7e",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "global-roots-and-carrier-adaptive-probes.md",
+      "source_link": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_source_path": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "archived_target_path": "research/2026-12-10-101336-478506Z-hourly-6bf47d397298/all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_bytes": 16593,
+      "target_sha256": "b29859026a8bff196d496df05ec3c36ac48418ce96fa46023b7a07a5b415061f"
+    },
+    {
+      "source_path": "global-roots-and-carrier-adaptive-probes.md",
+      "source_link": "fixed-probes-and-factor-probability-in-common-carrier-slates.md",
+      "target_source_path": "fixed-probes-and-factor-probability-in-common-carrier-slates.md",
+      "archived_target_path": "research/2026-12-10-141127-941064Z-hourly-d1524431aed9/fixed-probes-and-factor-probability-in-common-carrier-slates.md",
+      "target_bytes": 10412,
+      "target_sha256": "8834b973d6f21cacdd8ac406169bfbf10695437df8f56290ca61ed93fe58ef19"
+    },
+    {
+      "source_path": "global-roots-and-carrier-adaptive-probes.md",
+      "source_link": "fixed-target-modular-power-hits-and-factor-extraction.md",
+      "target_source_path": "fixed-target-modular-power-hits-and-factor-extraction.md",
+      "archived_target_path": "research/2026-12-10-141127-941064Z-hourly-d1524431aed9/fixed-target-modular-power-hits-and-factor-extraction.md",
+      "target_bytes": 11102,
+      "target_sha256": "261aeb884babe77c0468adfc14d4c820b095901f45a4db2655c88c523ff2e3f3"
+    },
+    {
+      "source_path": "global-roots-and-carrier-adaptive-probes.md",
+      "source_link": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_source_path": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "archived_target_path": "research/2026-12-10-122526-159854Z-hourly-0551cd53ad48/growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_bytes": 20065,
+      "target_sha256": "109f1c409a8028b2a8972837f514591669a8c11eb3a52eb613f61c420ca10296"
+    },
+    {
+      "source_path": "global-roots-and-carrier-adaptive-probes.md",
+      "source_link": "local-characters-for-circuit-squareclasses.md",
+      "target_source_path": "local-characters-for-circuit-squareclasses.md",
+      "archived_target_path": "research/2026-12-10-122217-448337Z-hourly-09151b79dda4/local-characters-for-circuit-squareclasses.md",
+      "target_bytes": 10473,
+      "target_sha256": "a48a5979d4fa8937a727395aa65ccbd232a9f05891beead377728b13f2154a49"
+    }
+  ]
+}
