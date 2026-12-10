@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 12:43 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T12:43:29.324161+00:00",
+  "base_commit": "22de7b0ba293bd933e4242203dcd919f468a00f4",
+  "previous_snapshot": "../2026-12-10-122526-159854Z-hourly-0551cd53ad48/README.md",
+  "previous_cutoff_utc": "2026-12-10T12:25:26.159854+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1848,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 13018,
+  "files": [
+    {
+      "relative_path": "regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "title": "Regulator bounds and class-number annihilators from scalar intervals",
+      "bytes": 13018,
+      "sha256": "8bfcc9c3e1cb43caabbb475a1ee231a6b6ff629b510917afdf81609fdbf6ca6f",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "source_link": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_source_path": "all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "archived_target_path": "research/2026-12-10-101336-478506Z-hourly-6bf47d397298/all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md",
+      "target_bytes": 16593,
+      "target_sha256": "b29859026a8bff196d496df05ec3c36ac48418ce96fa46023b7a07a5b415061f"
+    },
+    {
+      "source_path": "regulator-bounds-and-class-number-annihilators-from-scalar-intervals.md",
+      "source_link": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_source_path": "growing-orders-and-polynomial-rank-principal-relations.md",
+      "archived_target_path": "research/2026-12-10-122526-159854Z-hourly-0551cd53ad48/growing-orders-and-polynomial-rank-principal-relations.md",
+      "target_bytes": 20065,
+      "target_sha256": "109f1c409a8028b2a8972837f514591669a8c11eb3a52eb613f61c420ca10296"
+    }
+  ]
+}
