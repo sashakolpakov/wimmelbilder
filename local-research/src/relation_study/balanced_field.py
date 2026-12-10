@@ -45,7 +45,11 @@ def anchors(n,max_denominators=100):
                     for j in range(4):
                         for k in range(j):
                             g=math.gcd(nodes[j]-nodes[k],n)
-                            if 1<g<n:return {'factor':g,'exit':'difference_gcd'}
+                            if 1<g<n:
+                                return {'N':n,'factor':g,'exit':'difference_gcd',
+                                        'h_enumerated':tested_h,'pair_tests':pair_tests,
+                                        'denominators_tested':counter,
+                                        'candidate_u_count':len(ordered)}
                             if g!=1:raise AssertionError('distinct short differences must be units or proper factors')
                     chosen={u:roots[u][0] for u in nodes if u!=v}
                     if any((v*h*h-u)%n for u,h in chosen.items()):raise AssertionError('bad root')

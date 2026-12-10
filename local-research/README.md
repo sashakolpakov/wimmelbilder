@@ -4,6 +4,8 @@ This folder collects the experiments developed in this conversation. It is separ
 
 The original question is whether the complete classical expected factorization bound can be improved from the L_N[1/3] scale to L_N[1/4]. **None of the experiments here establishes that improvement.** Some are exact mathematical identities or checked certificates; others are small benchmarks or negative controls. These categories must not be conflated.
 
+The [post-merge audit](reports/post-merge-audit.md) binds the review to merge `1126f7220dbf766df6f49cfd998a790f73747cba` and separates exact identities and certificates from author-reported numerical results. It records the missing source-law and useful-relation bounds for the target. The audit did not rerun experiments or tests.
+
 ## Folder map
 
 | Location | Contents |

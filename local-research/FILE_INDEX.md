@@ -139,6 +139,7 @@ This is a generated inventory of the organized local research files. For hypothe
 | [reports/five-structural-hypotheses.md](reports/five-structural-hypotheses.md) | Five structural hypotheses: controlled local experiments |
 | [reports/modular-phase-resonance-experiment.md](reports/modular-phase-resonance-experiment.md) | Quadratic modular phase: a gcd-free spectral control |
 | [reports/multidimensional-period-research.md](reports/multidimensional-period-research.md) | Period aggregation and dimensional experiments |
+| [reports/post-merge-audit.md](reports/post-merge-audit.md) | Post-merge audit of the factorization research experiments |
 | [reports/prime-index-resonance.md](reports/prime-index-resonance.md) | Prime-index coordinate experiment |
 | [reports/relation-acquisition-and-next-steps.md](reports/relation-acquisition-and-next-steps.md) | Relation acquisition: five current investigations |
 | [reports/semiprime-resonance-experiment.md](reports/semiprime-resonance-experiment.md) | Semiprime gcd signal and its spectrum |

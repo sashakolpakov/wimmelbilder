@@ -90,6 +90,13 @@ every trial charged.
 The [critical path](notes/crown-jewel-critical-path.md) identifies the
 active construction, its exact remaining estimate and alternative routes.
 
+The merged [factorization research experiments](local-research/README.md)
+add finite certificates, controls and implementation baselines. The
+[post-merge audit](local-research/reports/post-merge-audit.md) records their
+evidence limits and the conditional cost bounds still needed for the
+all-input quarter-scale target. Reported numerical results were not rerun
+during integration.
+
 <!-- scheduled-research-snapshot -->
 [Latest scheduled research snapshot](research/2026-12-10-040622-054231Z-hourly-408ba01931a8/README.md) — Research archive, 10 December 2026 at 04:06 UTC.
 <!-- /scheduled-research-snapshot -->
