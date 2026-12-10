@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 00:01 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T00:01:57.580385+00:00",
+  "base_commit": "4e7ca1d9f0cafcc397ca35345ac33149b6c819f4",
+  "previous_snapshot": "../2026-12-10-000023-698121Z-hourly-920065234a27/README.md",
+  "previous_cutoff_utc": "2026-12-10T00:00:23.698121+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1638,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 9555,
+  "files": [
+    {
+      "relative_path": "factor-recovery-from-coarse-first-harmonic-stride-prefixes.md",
+      "title": "Factor recovery from coarse first-harmonic stride prefixes",
+      "bytes": 9555,
+      "sha256": "84605371609b11d8da76154de46c7d1bfbab32f81d22e8a592a8dbe564ef14f0",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "factor-recovery-from-coarse-first-harmonic-stride-prefixes.md",
+      "source_link": "first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "target_source_path": "first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "archived_target_path": "research/2026-12-09-235003-604970Z-hourly-ee1e94623a7f/first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "target_bytes": 9486,
+      "target_sha256": "5de03f538fda26f6730a35b7edc9c486264846b0362add85a13bc4846d8aa377"
+    },
+    {
+      "source_path": "factor-recovery-from-coarse-first-harmonic-stride-prefixes.md",
+      "source_link": "first-harmonic-score-coins-for-menon-lag-progressions.md#searching-only-where-a-head-is-possible",
+      "target_source_path": "first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "archived_target_path": "research/2026-12-09-235003-604970Z-hourly-ee1e94623a7f/first-harmonic-score-coins-for-menon-lag-progressions.md",
+      "target_bytes": 9486,
+      "target_sha256": "5de03f538fda26f6730a35b7edc9c486264846b0362add85a13bc4846d8aa377"
+    }
+  ]
+}
