@@ -1,0 +1,85 @@
+{
+  "title": "Research archive, 10 December 2026 at 09:25 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T09:25:51.235030+00:00",
+  "base_commit": "e9cd4c5c1df8e8162b7cdf91457486bd67b86b9c",
+  "previous_snapshot": "../2026-12-10-091256-436634Z-hourly-eec2b2dd8f8a/README.md",
+  "previous_cutoff_utc": "2026-12-10T09:12:56.436634+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1818,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 44816,
+  "files": [
+    {
+      "relative_path": "finding-all-parameters-with-mixed-unit-signs-in-a-nonmonic-pencil.md",
+      "title": "Finding all parameters with mixed unit signs in a nonmonic pencil",
+      "bytes": 15749,
+      "sha256": "2a4092f194e090aec7e46e643c043d3aee77eb9c21425a9b00d80e7d1fbc4fe7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "title": "Testing unit residues when the slopes are polynomials in the input",
+      "bytes": 29067,
+      "sha256": "1e3b98966722ed2e6e80b458b9871fa4faca7f84b3e8dc9d1401d9e030227682",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "finding-all-parameters-with-mixed-unit-signs-in-a-nonmonic-pencil.md",
+      "source_link": "complete-square-searches-on-norm-preserving-replacement-field-pencils.md#3-two-integral-parity-resolvents-constructed-without-a-splitting-field",
+      "target_source_path": "complete-square-searches-on-norm-preserving-replacement-field-pencils.md",
+      "archived_target_path": "research/2026-12-10-052054-663711Z-hourly-36b8acc1d899/complete-square-searches-on-norm-preserving-replacement-field-pencils.md",
+      "target_bytes": 15638,
+      "target_sha256": "d7857a20a832508a5aba79742aeca4401e2497edaf0c70b93267b626cd9eb465"
+    },
+    {
+      "source_path": "finding-all-parameters-with-mixed-unit-signs-in-a-nonmonic-pencil.md",
+      "source_link": "nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "target_source_path": "nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "archived_target_path": "research/2026-12-10-091256-436634Z-hourly-eec2b2dd8f8a/nonmonic-fields-with-complete-all-height-unit-sign-images.md",
+      "target_bytes": 15011,
+      "target_sha256": "27b561ab563737a9f4a694487a97939ef62f68517ff6530e31185f588cae1b67"
+    },
+    {
+      "source_path": "finding-all-parameters-with-mixed-unit-signs-in-a-nonmonic-pencil.md",
+      "source_link": "semiprime-recovery-2026-12-01/unequal-box-plane-curve-listing-2026-12-05.md",
+      "target_source_path": "semiprime-recovery-2026-12-01/unequal-box-plane-curve-listing-2026-12-05.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/unequal-box-plane-curve-listing-2026-12-05.md",
+      "target_bytes": 7041,
+      "target_sha256": "5c22aca4bc61f1f1a8c1f47d88d688186d95ca182b19f7b450680f8d35a2e044"
+    },
+    {
+      "source_path": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "source_link": "modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md",
+      "target_source_path": "modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md",
+      "archived_target_path": "research/2026-12-10-085952-568375Z-hourly-c4c11cdf0947/modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md",
+      "target_bytes": 12412,
+      "target_sha256": "55d43b2637b6c33491dd6ac3fc13f5218d292007315a125f261d8b2630f89a9f"
+    },
+    {
+      "source_path": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "source_link": "modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md#a-uniform-bound-for-local-collisions",
+      "target_source_path": "modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md",
+      "archived_target_path": "research/2026-12-10-085952-568375Z-hourly-c4c11cdf0947/modular-squareclass-ranks-for-an-explicit-ramified-unit-family.md",
+      "target_bytes": 12412,
+      "target_sha256": "55d43b2637b6c33491dd6ac3fc13f5218d292007315a125f261d8b2630f89a9f"
+    },
+    {
+      "source_path": "polynomial-input-slopes-in-ramified-unit-sign-searches.md",
+      "source_link": "relative-unit-signs-at-ramified-midpoints.md",
+      "target_source_path": "relative-unit-signs-at-ramified-midpoints.md",
+      "archived_target_path": "research/2026-12-10-085253-789741Z-hourly-c4037fd285f0/relative-unit-signs-at-ramified-midpoints.md",
+      "target_bytes": 14276,
+      "target_sha256": "e654eb1021c7517a93981d572476f1a246062766697a7576641c34a081f33d4a"
+    }
+  ]
+}
