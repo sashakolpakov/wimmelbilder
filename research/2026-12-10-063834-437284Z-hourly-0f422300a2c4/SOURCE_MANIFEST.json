@@ -1,0 +1,69 @@
+{
+  "title": "Research archive, 10 December 2026 at 06:38 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T06:38:34.437284+00:00",
+  "base_commit": "6366af79bb4018196cc0ca7ed4c67fcbd1595b2d",
+  "previous_snapshot": "../2026-12-10-063546-438274Z-hourly-64640dae4ca9/README.md",
+  "previous_cutoff_utc": "2026-12-10T06:35:46.438274+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1787,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 17232,
+  "files": [
+    {
+      "relative_path": "exact-lattice-sampling-from-integer-support-and-residue-classes.md",
+      "title": "Exact lattice sampling from integer support and residue classes",
+      "bytes": 8234,
+      "sha256": "9ad4160f9f509108282b35d71231c108f6880d4b9df79061329167bd4e1a73d7",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "totally-real-consecutive-evaluation-fields-in-a-public-parallelepiped.md",
+      "title": "Totally real unit fields from a public coefficient parallelepiped",
+      "bytes": 8998,
+      "sha256": "31fd003852be5e24d8d2e5dc69642556d677eab633dde57816b2fc2292016a33",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exact-lattice-sampling-from-integer-support-and-residue-classes.md",
+      "source_link": "blocked-radix-affine-sections-for-consecutive-norm-fields.md",
+      "target_source_path": "blocked-radix-affine-sections-for-consecutive-norm-fields.md",
+      "archived_target_path": "research/2026-12-10-063004-586421Z-hourly-1c6ea7c601e5/blocked-radix-affine-sections-for-consecutive-norm-fields.md",
+      "target_bytes": 12561,
+      "target_sha256": "3511734a74806559214c0fc02edfe0f07229199b4e53b23a6b9742a6b45b829b"
+    },
+    {
+      "source_path": "exact-lattice-sampling-from-integer-support-and-residue-classes.md",
+      "source_link": "blocked-radix-affine-sections-for-consecutive-norm-fields.md#the-public-section",
+      "target_source_path": "blocked-radix-affine-sections-for-consecutive-norm-fields.md",
+      "archived_target_path": "research/2026-12-10-063004-586421Z-hourly-1c6ea7c601e5/blocked-radix-affine-sections-for-consecutive-norm-fields.md",
+      "target_bytes": 12561,
+      "target_sha256": "3511734a74806559214c0fc02edfe0f07229199b4e53b23a6b9742a6b45b829b"
+    },
+    {
+      "source_path": "totally-real-consecutive-evaluation-fields-in-a-public-parallelepiped.md",
+      "source_link": "norm-one-units-in-consecutive-evaluation-fields.md",
+      "target_source_path": "norm-one-units-in-consecutive-evaluation-fields.md",
+      "archived_target_path": "research/2026-12-10-063004-586421Z-hourly-1c6ea7c601e5/norm-one-units-in-consecutive-evaluation-fields.md",
+      "target_bytes": 10735,
+      "target_sha256": "950e168e6d5ed1192c64f8d71c4195c03f09f96ff572150229458dec75b5456e"
+    },
+    {
+      "source_path": "totally-real-consecutive-evaluation-fields-in-a-public-parallelepiped.md",
+      "source_link": "real-place-square-tests-on-consecutive-evaluation-fields.md",
+      "target_source_path": "real-place-square-tests-on-consecutive-evaluation-fields.md",
+      "archived_target_path": "research/2026-12-10-062651-849086Z-hourly-83a24532af0a/real-place-square-tests-on-consecutive-evaluation-fields.md",
+      "target_bytes": 8401,
+      "target_sha256": "7bf9544d06cf91c3b68094b3c8d8ccbfe17d2fedba3b623d9c70051c25cf1ee8"
+    }
+  ]
+}
