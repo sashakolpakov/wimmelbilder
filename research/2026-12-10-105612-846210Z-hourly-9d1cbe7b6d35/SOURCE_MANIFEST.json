@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 10:56 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T10:56:12.846210+00:00",
+  "base_commit": "44aea42625accc73463ed25e3abe98aa9775ee4d",
+  "previous_snapshot": "../2026-12-10-105511-750594Z-hourly-66a6950c7c0f/README.md",
+  "previous_cutoff_utc": "2026-12-10T10:55:11.750594+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1840,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 9933,
+  "files": [
+    {
+      "relative_path": "whole-block-returns-of-complementary-ideals.md",
+      "title": "Complete whole-block returns of an explicit complementary ideal",
+      "bytes": 9933,
+      "sha256": "06d9e34332e3b6462561dfe8791078da3984b4601436cf80e45fee49fd2662d4",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "whole-block-returns-of-complementary-ideals.md",
+      "source_link": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "target_source_path": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "archived_target_path": "research/2026-12-10-104650-247136Z-hourly-ede39cd14514/a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "target_bytes": 11459,
+      "target_sha256": "85ead34c1e86b904102a1d4c2808d26d6651f5310346307229c27525b1dc8fca"
+    },
+    {
+      "source_path": "whole-block-returns-of-complementary-ideals.md",
+      "source_link": "supplied-principal-relations-and-marked-factor-readout.md",
+      "target_source_path": "supplied-principal-relations-and-marked-factor-readout.md",
+      "archived_target_path": "research/2026-12-10-103708-376809Z-hourly-45ef3b35eebb/supplied-principal-relations-and-marked-factor-readout.md",
+      "target_bytes": 12156,
+      "target_sha256": "128bc4f9b96bbf35ad6af2336c2cb100c77783d3b88da9650412c4edd9ab655d"
+    }
+  ]
+}
