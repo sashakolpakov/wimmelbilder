@@ -1,0 +1,54 @@
+{
+  "title": "Research archive, 10 December 2026 at 06:17 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T06:17:39.743120+00:00",
+  "base_commit": "a6a614fbad083d24857151d0186865df09a76955",
+  "previous_snapshot": "../2026-12-10-061056-797044Z-hourly-f48d5ab06134/README.md",
+  "previous_cutoff_utc": "2026-12-10T06:10:56.797044+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1773,
+  "previously_archived_paths_with_new_current_bytes": [
+    "sampling-a-product-window-by-the-sum-of-its-operands.md"
+  ],
+  "new_source_count": 1,
+  "new_source_bytes": 14428,
+  "files": [
+    {
+      "relative_path": "sampling-a-product-window-by-the-sum-of-its-operands.md",
+      "title": "Sampling low product bits and a product window through the operand sum",
+      "bytes": 14428,
+      "sha256": "669e41c1116aed87d4aa17ce8d4ba10b3db2020034cd845cd78d0e7dcb0840de",
+      "status": "updated",
+      "previous_sha256": "5909aafb897cac4694ff76f7a7d30ad6b3e3acc0309b088a5479960387e92cf7",
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "sampling-a-product-window-by-the-sum-of-its-operands.md",
+      "source_link": "coprime-congruence-witnesses-in-balanced-divisor-windows.md#two-lifts-of-a-residue-suffice",
+      "target_source_path": "coprime-congruence-witnesses-in-balanced-divisor-windows.md",
+      "archived_target_path": "research/2026-12-09-063259-532667Z-hourly-1e4891b54049/coprime-congruence-witnesses-in-balanced-divisor-windows.md",
+      "target_bytes": 6217,
+      "target_sha256": "05482091413a9eafd768668ca353196dab8c0c9b6ca6eabb667cda31e30017c3"
+    },
+    {
+      "source_path": "sampling-a-product-window-by-the-sum-of-its-operands.md",
+      "source_link": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md#one-multiplier-in-the-reciprocal-coefficient-family",
+      "target_source_path": "multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "archived_target_path": "research/2026-12-10-054846-270062Z-hourly-fd83f29e59bd/multiscale-divisor-coverage-for-a-single-reciprocal-multiplier.md",
+      "target_bytes": 16906,
+      "target_sha256": "8baade576b4dbd1baf9e13519d6a407e13960a360f036d09069d122b44f5c343"
+    },
+    {
+      "source_path": "sampling-a-product-window-by-the-sum-of-its-operands.md",
+      "source_link": "sampling-reciprocal-coefficients-at-prescribed-evaluations.md",
+      "target_source_path": "sampling-reciprocal-coefficients-at-prescribed-evaluations.md",
+      "archived_target_path": "research/2026-12-10-051813-046736Z-hourly-3d4d8edd177f/sampling-reciprocal-coefficients-at-prescribed-evaluations.md",
+      "target_bytes": 17822,
+      "target_sha256": "53dd23d8bed754738b355b7a801e648c865395b978daa7d26b83107d1a92fb28"
+    }
+  ]
+}
