@@ -1,0 +1,142 @@
+{
+  "title": "Research archive, 10 December 2026 at 03:05 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T03:05:01.416292+00:00",
+  "base_commit": "f4408fd3008a86f815d6daa519edf5f18e6c5241",
+  "previous_snapshot": "../2026-12-10-030144-749380Z-hourly-aa196ddbb5d4/README.md",
+  "previous_cutoff_utc": "2026-12-10T03:01:44.749380+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1702,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 28981,
+  "files": [
+    {
+      "relative_path": "complete-small-norm-lists-in-an-inherited-root-lattice.md",
+      "title": "Complete small-norm lists in an inherited root lattice",
+      "bytes": 9551,
+      "sha256": "8fd233ad250570b0395cb0ebf95e4c60b75a21b1b5cd2d6cce7eaece10f89feb",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "sampling-the-centered-native-waiting-time.md",
+      "title": "Sampling the centered native waiting time",
+      "bytes": 7913,
+      "sha256": "5936133c3a4b23339e77892aef57ddc4d3ac5ec152dc46b148a77e40e282a378",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "title": "Two bin resolutions of one cancelled clock phase",
+      "bytes": 11517,
+      "sha256": "895e4fca0d2ebf28fe6c0f40420afdd9521cdb62996bcea1fb8ee12f8970e668",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "complete-small-norm-lists-in-an-inherited-root-lattice.md",
+      "source_link": "semiprime-recovery-2026-12-01/first-descent-from-preselected-binary-norms.md#how-many-primitive-rows-have-small-binary-norm",
+      "target_source_path": "semiprime-recovery-2026-12-01/first-descent-from-preselected-binary-norms.md",
+      "archived_target_path": "research/2026-12-09/semiprime-recovery-2026-12-01/first-descent-from-preselected-binary-norms.md",
+      "target_bytes": 6643,
+      "target_sha256": "eb655ee624a0977cc253852156e0745a68023ee87e06b66f4070b17b65d6fc77"
+    },
+    {
+      "source_path": "sampling-the-centered-native-waiting-time.md",
+      "source_link": "binary-count-conditions-on-shared-elliptic-roots.md#sampling-a-binary-sized-binomial-count",
+      "target_source_path": "binary-count-conditions-on-shared-elliptic-roots.md",
+      "archived_target_path": "research/2026-12-09-212831-978616Z-hourly-6c34220d4988/binary-count-conditions-on-shared-elliptic-roots.md",
+      "target_bytes": 9932,
+      "target_sha256": "60c0dc0bd513abee42c8cdeef3a05e2fdcee77091fd1d26e73e2ca6552a19c65"
+    },
+    {
+      "source_path": "sampling-the-centered-native-waiting-time.md",
+      "source_link": "critical-shared-menon-lags-and-a-gaussian-comparison.md#a-local-gaussian-coupling-for-two-count-laws",
+      "target_source_path": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "archived_target_path": "research/2026-12-10-002211-512170Z-hourly-640687fab374/critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_bytes": 13881,
+      "target_sha256": "903149d3a5c139a980ab9c8a1b14142c61eb283d9a280e3acdc1970bcad712f0"
+    },
+    {
+      "source_path": "sampling-the-centered-native-waiting-time.md",
+      "source_link": "factor-recovery-from-two-mixed-residues-of-one-waiting-time.md#a-pair-of-clock-periods-for-each-dyadic-frequency",
+      "target_source_path": "factor-recovery-from-two-mixed-residues-of-one-waiting-time.md",
+      "archived_target_path": "research/2026-12-10-021726-010825Z-hourly-fe8b424b6a7f/factor-recovery-from-two-mixed-residues-of-one-waiting-time.md",
+      "target_bytes": 8927,
+      "target_sha256": "4e0ef634007a3838e3d743e14afe5f4a50d753b71b4612f0b238bee3d3b4376e"
+    },
+    {
+      "source_path": "sampling-the-centered-native-waiting-time.md",
+      "source_link": "sampling-a-mixed-clock-residue-from-low-totient-bits.md#deterministic-partial-totients-and-a-single-random-comparison",
+      "target_source_path": "sampling-a-mixed-clock-residue-from-low-totient-bits.md",
+      "archived_target_path": "research/2026-12-10-021726-010825Z-hourly-fe8b424b6a7f/sampling-a-mixed-clock-residue-from-low-totient-bits.md",
+      "target_bytes": 7420,
+      "target_sha256": "949f02464f3cf3919c2c2f916e69cbfdcce4acd45034e38781143fbd720e85b3"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_source_path": "critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "archived_target_path": "research/2026-12-10-002211-512170Z-hourly-640687fab374/critical-shared-menon-lags-and-a-gaussian-comparison.md",
+      "target_bytes": 13881,
+      "target_sha256": "903149d3a5c139a980ab9c8a1b14142c61eb283d9a280e3acdc1970bcad712f0"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "factor-recovery-from-two-mixed-residues-of-one-waiting-time.md#a-pair-of-clock-periods-for-each-dyadic-frequency",
+      "target_source_path": "factor-recovery-from-two-mixed-residues-of-one-waiting-time.md",
+      "archived_target_path": "research/2026-12-10-021726-010825Z-hourly-fe8b424b6a7f/factor-recovery-from-two-mixed-residues-of-one-waiting-time.md",
+      "target_bytes": 8927,
+      "target_sha256": "4e0ef634007a3838e3d743e14afe5f4a50d753b71b4612f0b238bee3d3b4376e"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "native-unit-trials-and-finite-pilot-factor-recovery.md#recovering-a-period-and-factoring-the-same-input",
+      "target_source_path": "native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "archived_target_path": "research/2026-12-10-011303-525529Z-hourly-91ca8ce92015/native-unit-trials-and-finite-pilot-factor-recovery.md",
+      "target_bytes": 13877,
+      "target_sha256": "c28f50cc7914b545ccbfa84e2ab2d31294df6dff860c840337d6c9a2d09e597f"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "sampling-a-critical-clock-from-one-blurred-totient-phase.md#correction-to-the-physical-waiting-time",
+      "target_source_path": "sampling-a-critical-clock-from-one-blurred-totient-phase.md",
+      "archived_target_path": "research/2026-12-10-023005-337102Z-hourly-2e46b8fdc223/sampling-a-critical-clock-from-one-blurred-totient-phase.md",
+      "target_bytes": 13187,
+      "target_sha256": "f1c0ef0d3bf92038bf5db130e0e25ffbd4b34296b0fcd43d51c5c037d57618d4"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md#a-continuous-comparison-for-sharp-intervals",
+      "target_source_path": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "archived_target_path": "research/2026-12-10-030144-749380Z-hourly-aa196ddbb5d4/sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "target_bytes": 10837,
+      "target_sha256": "6f76d56e8954ac5c8eb974a9b88c5a3714ae8a3ba61b390cfced2f4544322c55"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md#exact-fine-comparisons-after-factoring",
+      "target_source_path": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "archived_target_path": "research/2026-12-10-030144-749380Z-hourly-aa196ddbb5d4/sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "target_bytes": 10837,
+      "target_sha256": "6f76d56e8954ac5c8eb974a9b88c5a3714ae8a3ba61b390cfced2f4544322c55"
+    },
+    {
+      "source_path": "two-bin-resolutions-of-one-cancelled-clock-phase.md",
+      "source_link": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md#one-threshold-and-a-binary-number-of-bins",
+      "target_source_path": "sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "archived_target_path": "research/2026-12-10-030144-749380Z-hourly-aa196ddbb5d4/sharp-intervals-of-a-cancelled-mixed-clock-phase.md",
+      "target_bytes": 10837,
+      "target_sha256": "6f76d56e8954ac5c8eb974a9b88c5a3714ae8a3ba61b390cfced2f4544322c55"
+    }
+  ]
+}
