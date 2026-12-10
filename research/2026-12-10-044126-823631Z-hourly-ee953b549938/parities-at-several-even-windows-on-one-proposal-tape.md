@@ -1,0 +1,51 @@
+# Parities at several even windows on one proposal tape
+
+Let \(n\ge3\) be odd, \(B=\varphi(n)\), \(\rho=1-1/B\), \(L=\lceil\log_2(2n)\rceil\), and \(\tau=n-B\). A positive geometric wait \(G\) of mean \(B\) gives the two residues \(U=[G-B]_n,\ Y=[G-2B]_2\), where brackets denote least nonnegative residues. Fix an even width \(w\ge2\) and starts \(0\le t_1\le\cdots\le t_k\le n-w\). Write \(d=t_k-t_1\). The following experiment specifies the joint randomness of the window readings.
+
+* Draw an iid tape of proposals \((J,D)\), with \(J\) uniform on \(0,\ldots,w-1\) and \(D\) independent with \(\Pr(D\ge x)=\rho^x\) for integers \(x\ge0\). Independently draw one \(T\) with \(\Pr(T\ge x)=\rho^{nx}\).
+* At start \(t_i\) let \(q_i(j)={\bf1}_{\{t_i+j>\tau\}}\), and let \(j_i\) be the offset at its first proposal satisfying \(D\ge J+n(1-q_i(J))\). Return \(Y_i=[t_i+j_i+q_i(j_i)+T]_2\). Every start uses the same proposal tape and the same \(T\). Only the \(k\) parity bits are returned.
+
+**Theorem.** On the unfactored input, the joint word has an exact sampler of expected bit cost \((1+d)\operatorname{poly}(k,L)\) for any fixed written bank. At a single start its law is \(Y\mid U\in[t_i,t_i+w-1]\). Conversely, a source for fresh two-start words with caller-chosen separation, just at width two, gives verified complete factorization in polynomial expected bit work and \(O(L\log(2L))\) expected source calls. One start in each pair may be fixed at \(n-2\).
+
+For the marginal, write \(z(u)=[u+B-1]_n=u+B-1-n{\bf1}_{\{u>\tau\}}\). A site \(u\) has probability proportional to \(\rho^{z(u)}\), and conditionally \(G=1+z(u)+nT\). At a fixed start the acceptance weight \(\rho^{j+n(1-q_i(j))}\) is a constant times \(\rho^{z(t_i+j)}\). Since \(n\) is odd and \(B\) even, the stated parity follows. The geometric excesses also have ordinary exact sources from nonnegative differences of independent centered waits, with \(T\) obtained by dividing an independent excess by \(n\) and taking its floor. The first-accepted proposal identities specify a coupling of the individual conditionings. [Conditional geometric law and centered excess](factoring-from-parity-conditioned-on-a-first-residue.md#an-exact-translation-of-a-geometric-draw)
+
+## Two common patterns
+
+Use \(P=(4L)^{300}\ge\rho^{-n}\) and \(\beta=n/(L+1)\le B\). On any even window the absolute sign mean is at most \(2P/w\). On a noncrossing ordinary window it is at most \(1/\beta\), since the magnitude is \(\delta=(1-\rho^n)/((1+\rho^n)(2B-1))\). Here crossing means that \(\tau,\tau+1\) occur in order inside the window. A streamed search of the first \(v-1\) sites of any length-\(v\) hull returns complete verified factors or certifies absence of a crossing in \(O(v\operatorname{poly}(L))\) expected bit work. The search uses the possible values \(n-u\) of the totient and a unit-group exponent test. Its crossing certificate works at either parity of \(v\). [Single-window bounds](sampling-raw-parity-on-even-first-residue-windows.md#two-bounds-on-the-conditional-bias) · [Streamed search](sampling-raw-parity-on-even-first-residue-windows.md#certifying-a-noncrossing-window)
+
+For \(a=0,1\), let \(s_a=([t_i+a]_2)_{i=1}^k\), and let \(\nu\) give each of these two words mass \(1/2\). A proposal offset at which the \(q_i\) differ must satisfy \(\tau-t_k<J\le\tau-t_1\), giving at most \(d\) such offsets. The first proposal with \(D\ge J+n\) ends all pending searches. Each fresh trial has probability at least \(\rho^{2n}\) of doing so. The probability of any exceptional offset up to and including this trial is at most \(P^2d/w\), by summing the reach probabilities before drawing each fresh offset. Without an exceptional offset all first acceptances coincide and the result belongs to the two common patterns. If \(\mu\) denotes the true word law, the first coordinate's sign bound consequently gives
+\[
+ p_a=\mu(s_a)\ \ge\ \frac12-\epsilon,\qquad
+ \epsilon=\frac{(1+d)P^2}{w}.
+\]
+If the hull is noncrossing, all \(q_i(j)\) have one constant value \(q\) throughout the tape. The common corrected parity then has signed mean \((-1)^q\delta\). This also follows by taking the ratio of the alternating and ordinary geometric sums in \(j\), using even \(w\).
+
+## Exact residual and its cost
+
+Take \(\gamma=\min(1,4\epsilon)\). With probability \(1-\gamma\) output \(\nu\). On the remaining branch run the hull search with fresh randomness. Its task on either outcome is to produce the probability law \(\lambda_\gamma=(\mu-(1-\gamma)\nu)/\gamma\). The lower bounds on \(p_a\) ensure nonnegativity. Because \(\gamma(w+d)\le4(1+d)P^2+d\), the expected search cost has the advertised bound.
+
+If the search obtains factors and \(\gamma=1\), draw the physical word directly. For \(\gamma<1\), repeatedly propose an actual word using the known \(B\). Retain every word outside \(\{s_0,s_1\}\); retain \(s_a\) with probability \(1-(1-\gamma)/(2p_a)\). The retained mass per trial is \(\gamma\), with conditional law \(\lambda_\gamma\). Each proposal takes at most \(P^2\) tape entries in expectation. Known-parameter comparisons and binary geometric sampling have polynomial expected cost, and the needed two probabilities are evaluated below. The outer opening probability pays for \(1/\gamma\) trials even if particular noncentral words have extremely small probabilities.
+
+If the search certifies a noncrossing hull, set \(\eta=\min(\gamma,2/\beta)\). With probability \(1-\eta/\gamma\) output \(\nu\). Otherwise factor \(n\) by trial division, compute \(q,\delta\), and draw from \(\lambda_\eta\), supported on the same two words with probability \(1/2+(-1)^q\delta/(2\eta)\) at \(s_0\). This is a probability by the noncrossing bound when \(\eta=2/\beta\), and by the preceding bound on \(p_a\) when \(\eta=\gamma\). Its mixture gives \(\lambda_\gamma\). The unconditional probability of the added factorization is at most \(\eta\), paying for its \(O(\sqrt n\operatorname{poly}(L))\) bit cost. Independent search randomness can discover factors even on a noncrossing hull; either outcome samples the required residual. All public gate probabilities have \(O(L+\log P)\)-bit rational descriptions.
+
+## Evaluating the two probabilities after factorization
+
+Fix \(a\) and the shared parity \(h=[T]_2\). The unresolved starts always form a prefix. Let \(F_i\) be the probability that a fresh suffix of the tape completes the first \(i\) starts with all their corrected parities equal to \(a\), and put \(F_0=1\). At a proposal offset \(j\), let \(b=b_i(j)\) count the starts amongst the first \(i\) with \(t_\ell+j\le\tau\). When \(D<j\) nothing happens. When \(j\le D<j+n\) the last \(i-b\) starts accept, all with corrected parity \([j+1+h]_2\). When \(D\ge j+n\) all \(i\) accept; write \(H_i(j)={\bf1}_{\{[j+q_\ell(j)+h]_2=a\ \forall\,\ell\le i\}}\). For \(i\ge1\), with expectation over uniform \(j\), the recursion is
+\[
+ F_i=
+ \frac{\mathbb E_j[\rho^{j+n}H_i(j)
+       +{\bf1}_{\{b<i\}}(\rho^j-\rho^{j+n}){\bf1}_{\{[j+1+h]_2=a\}}F_b]}
+      {\mathbb E_j[\rho^{j+n}+{\bf1}_{\{b<i\}}(\rho^j-\rho^{j+n})]} .
+\]
+The denominator is the probability of leaving state \(i\), at least \(P^{-2}\). On at most \(i+1\) consecutive ranges of \(j\) the index \(b\) is constant. Splitting each range by parity expresses all coefficients as finite geometric sums with binary endpoints. The weights of the two values of \(h\) are \(1/(1+\rho^n)\) and \(\rho^n/(1+\rho^n)\); averaging \(F_k\) yields \(p_a\). Binary powering and the geometric denominators \(1-\rho^2\ge1/B\) cost polynomially many operations in the requested precision, \(L,k\). In interval arithmetic, division by a denominator at least \(P^{-2}\) in each state costs at most \(O(\log(k+2)+\log P+L)\) guard bits beyond the preceding state. Allowing this loss at all \(k\) levels gives absolute error \(2^{-z}\) in \(\operatorname{poly}(k,L,z)\) bit operations. In the residual comparison with \(\gamma<1\), \(p_a\ge1/4\); comparison against a fresh uniform tape has a geometric excess precision tail. The noncrossing formula requires only \(O(L+\log P)\) extra bits for division by \(\eta\). These bounds also account for exact draws of a rare residual word.
+
+## A two-window receiver
+
+For \(n\ge5\), the units \(\pm1,\pm2\) give \(B\ge4\), so the width-two sentinel starting at \(n-2\) is wholly above \(\tau\). Compare its corrected bit \([Y-(n-2)]_2\) with that from the tested width-two start \(t\). If \(t>\tau\), the two acceptance decisions coincide at every proposal and the corrected bits always agree.
+
+If \(t+1\le\tau\), the sentinel requires \(D\ge J\), and the tested start requires \(D\ge J+n\). At the first sentinel acceptance the latter condition holds with probability \(\rho^n\), independent of the accepted offset. On simultaneous acceptance the two corrected bits differ. Otherwise the later accepted offset has the same distribution as the sentinel offset, proportional to \(\rho^j\), and is independent of it. The two corrected bits differ exactly when those two offsets have the same parity, since their values of \(q\) are opposite and the shared \(T\) cancels. If \(p\) is the probability of even parity under this offset law, the disagreement probability is
+\[
+ \rho^n+(1-\rho^n)\big(p^2+(1-p)^2\big)\ \ge\ 1/2.
+\]
+
+Bisect an inclusive bracket for \(\tau\) in \([0,n-2]\). At midpoint \(t\), a disagreement keeps the part beginning at \(t\); if all pairs agree keep the part ending at \(t\). At \(t=\tau\) both updates are valid. Stop when at most four candidates remain, choosing an interior midpoint at every earlier step. With \(O(\log(2L))\) independent pairs per step the bracket retains the threshold throughout with probability at least \(9/10\). Apply the capped verified unit-group factorization test to the product of the remaining positive candidate totients, and restart on failure. Conditional on retaining \(B\), the verifier has constant success probability. The case \(n=3\) is immediate. This readout uses fresh two-bit records at potentially large separation \(d\). The simulator's cost at short separations and the receiver's use of arbitrary separations thus apply to different request bounds. [Verified completion](factoring-from-parity-conditioned-on-a-first-residue.md#verifying-and-restarting)
