@@ -1,0 +1,44 @@
+{
+  "title": "Research archive, 10 December 2026 at 05:24 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T05:24:28.317028+00:00",
+  "base_commit": "c0e7c11fb66d41fd6cc134d791508aeb5cac772a",
+  "previous_snapshot": "../2026-12-10-052054-663711Z-hourly-36b8acc1d899/README.md",
+  "previous_cutoff_utc": "2026-12-10T05:20:54.663711+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1755,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 9170,
+  "files": [
+    {
+      "relative_path": "coefficient-height-census-for-reciprocal-global-squares.md",
+      "title": "A coefficient-height census for reciprocal global squares",
+      "bytes": 9170,
+      "sha256": "3348e7dc5a25f9dca0c151f1a4c7c671cc98150b9308aa7e7d32caba878497de",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "coefficient-height-census-for-reciprocal-global-squares.md",
+      "source_link": "complete-square-parameter-searches-on-reciprocal-padding-lines.md",
+      "target_source_path": "complete-square-parameter-searches-on-reciprocal-padding-lines.md",
+      "archived_target_path": "research/2026-12-10-045805-875604Z-hourly-e5847d494ea0/complete-square-parameter-searches-on-reciprocal-padding-lines.md",
+      "target_bytes": 14612,
+      "target_sha256": "2544edcc97b001d0039c2ad56a007c884017655123396673cfff6083e2f0226f"
+    },
+    {
+      "source_path": "coefficient-height-census-for-reciprocal-global-squares.md",
+      "source_link": "reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "target_source_path": "reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "archived_target_path": "research/2026-12-10-044500-519667Z-hourly-899f40c3a81d/reciprocal-radix-fields-and-global-square-factor-tests.md",
+      "target_bytes": 16040,
+      "target_sha256": "fca168d377a15b6f1446b63cc00725c82eb941008cda8a39e3d1a411f4992170"
+    }
+  ]
+}
