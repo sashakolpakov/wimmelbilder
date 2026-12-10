@@ -1,0 +1,95 @@
+{
+  "title": "Research archive, 10 December 2026 at 14:11 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T14:11:27.941064+00:00",
+  "base_commit": "2a5021d79de93cb17c0df190b07248f6e7648492",
+  "previous_snapshot": "../2026-12-10-135659-064762Z-hourly-2f757e750811/README.md",
+  "previous_cutoff_utc": "2026-12-10T13:56:59.064762+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1858,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 4,
+  "new_source_bytes": 49462,
+  "files": [
+    {
+      "relative_path": "common-carrier-prime-slates-at-arbitrary-binary-depth.md",
+      "title": "Common-carrier prime slates at arbitrary binary depth",
+      "bytes": 13215,
+      "sha256": "b01b392140e3bb11d006bffe3eaa38d15c920168b174c362485111573d12f2eb",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "direct-axis-prime-slates-at-a-square-gaussian-conductor.md",
+      "title": "Direct-axis prime slates at a square Gaussian conductor",
+      "bytes": 14733,
+      "sha256": "c69d2662af3407659c93f8369a9aebcb183434d391a338ce2e4f371afd2cb313",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "fixed-probes-and-factor-probability-in-common-carrier-slates.md",
+      "title": "Fixed probes and factor probability in common-carrier slates",
+      "bytes": 10412,
+      "sha256": "8834b973d6f21cacdd8ac406169bfbf10695437df8f56290ca61ed93fe58ef19",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "fixed-target-modular-power-hits-and-factor-extraction.md",
+      "title": "Fixed-target modular power hits and factor extraction",
+      "bytes": 11102,
+      "sha256": "261aeb884babe77c0468adfc14d4c820b095901f45a4db2655c88c523ff2e3f3",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "common-carrier-prime-slates-at-arbitrary-binary-depth.md",
+      "source_link": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_source_path": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "archived_target_path": "research/2026-12-10-135659-064762Z-hourly-2f757e750811/common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_bytes": 19093,
+      "target_sha256": "794c2fa39f58af2eb61712ee3da1356fab17066eb44f2b4091fdbe852196d09a"
+    },
+    {
+      "source_path": "direct-axis-prime-slates-at-a-square-gaussian-conductor.md",
+      "source_link": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_source_path": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "archived_target_path": "research/2026-12-10-135659-064762Z-hourly-2f757e750811/common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_bytes": 19093,
+      "target_sha256": "794c2fa39f58af2eb61712ee3da1356fab17066eb44f2b4091fdbe852196d09a"
+    },
+    {
+      "source_path": "fixed-probes-and-factor-probability-in-common-carrier-slates.md",
+      "source_link": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_source_path": "common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "archived_target_path": "research/2026-12-10-135659-064762Z-hourly-2f757e750811/common-carrier-prime-slates-with-exact-orientation-laws.md",
+      "target_bytes": 19093,
+      "target_sha256": "794c2fa39f58af2eb61712ee3da1356fab17066eb44f2b4091fdbe852196d09a"
+    },
+    {
+      "source_path": "fixed-target-modular-power-hits-and-factor-extraction.md",
+      "source_link": "direct-axis-prime-slates-at-a-square-gaussian-conductor.md",
+      "target_source_path": "direct-axis-prime-slates-at-a-square-gaussian-conductor.md",
+      "archived_target_path": "research/2026-12-10-141127-941064Z-hourly-d1524431aed9/direct-axis-prime-slates-at-a-square-gaussian-conductor.md",
+      "target_bytes": 14733,
+      "target_sha256": "c69d2662af3407659c93f8369a9aebcb183434d391a338ce2e4f371afd2cb313"
+    },
+    {
+      "source_path": "fixed-target-modular-power-hits-and-factor-extraction.md",
+      "source_link": "local-order-multiples-and-polynomial-exponent-coverage.md",
+      "target_source_path": "local-order-multiples-and-polynomial-exponent-coverage.md",
+      "archived_target_path": "research/2026-12-09/local-order-multiples-and-polynomial-exponent-coverage.md",
+      "target_bytes": 9608,
+      "target_sha256": "112b0cffed9b94fb640d479fc32ac5182ca5e4f3d71b5cb08686d83c469232a7"
+    }
+  ]
+}
