@@ -1,0 +1,157 @@
+{
+  "title": "Research archive, 10 December 2026 at 08:22 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T08:22:51.870289+00:00",
+  "base_commit": "13e2887ee336d95c08cc2632d7dc2070c62e6936",
+  "previous_snapshot": "../2026-12-10-080450-786931Z-hourly-36f6d32f568f/README.md",
+  "previous_cutoff_utc": "2026-12-10T08:04:50.786931+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1810,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 41276,
+  "files": [
+    {
+      "relative_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "title": "Listing large norm residues on clean planes using an ideal index",
+      "bytes": 17819,
+      "sha256": "48331c9cc78675395e6ecdb4abdc2a317131d24f407a9481f21a0dbbf2e72992",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "title": "Principal residue generators and simultaneous completeness on clean norm planes",
+      "bytes": 23457,
+      "sha256": "88958cc9a21ff24ed7eb9982cbf78a3b434ad2868194f63ba7373b476a72c371",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "clean-rank-two-planes-for-fixed-critical-norm-fields.md#two-independent-field-directions",
+      "target_source_path": "clean-rank-two-planes-for-fixed-critical-norm-fields.md",
+      "archived_target_path": "research/2026-12-10-070422-846334Z-hourly-7660fea3a7b5/clean-rank-two-planes-for-fixed-critical-norm-fields.md",
+      "target_bytes": 10777,
+      "target_sha256": "92d2d1d2348db39dbc8845b2872ed6082a6a319a4b8239b95bd76980d5b20fa8"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "target_source_path": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "archived_target_path": "research/2026-12-10-075844-958897Z-hourly-4b23dac3a495/input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "target_bytes": 14259,
+      "target_sha256": "fb6d684b63108baca5174d11ed1a708d169c84c05c322e28c68f15fd99d1ab43"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md#complete-search-outside-the-quartic-on-the-held-input",
+      "target_source_path": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "archived_target_path": "research/2026-12-10-075844-958897Z-hourly-4b23dac3a495/input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "target_bytes": 14259,
+      "target_sha256": "fb6d684b63108baca5174d11ed1a708d169c84c05c322e28c68f15fd99d1ab43"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md#two-finite-field-draws",
+      "target_source_path": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "archived_target_path": "research/2026-12-10-075844-958897Z-hourly-4b23dac3a495/input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "target_bytes": 14259,
+      "target_sha256": "fb6d684b63108baca5174d11ed1a708d169c84c05c322e28c68f15fd99d1ab43"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_source_path": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "archived_target_path": "research/2026-12-10-073004-714291Z-hourly-555151aa0993/listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_bytes": 10906,
+      "target_sha256": "497704ca2cdef92a469aee2e9914626af0424f876aad939727386ab4019b32ec"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "listing-integral-norm-residues-on-clean-field-planes.md#a-listing-theorem-for-squarefree-monic-quotients",
+      "target_source_path": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "archived_target_path": "research/2026-12-10-073004-714291Z-hourly-555151aa0993/listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_bytes": 10906,
+      "target_sha256": "497704ca2cdef92a469aee2e9914626af0424f876aad939727386ab4019b32ec"
+    },
+    {
+      "source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "source_link": "listing-integral-norm-residues-on-clean-field-planes.md#the-small-norm-and-height-on-the-whole-plane",
+      "target_source_path": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "archived_target_path": "research/2026-12-10-073004-714291Z-hourly-555151aa0993/listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_bytes": 10906,
+      "target_sha256": "497704ca2cdef92a469aee2e9914626af0424f876aad939727386ab4019b32ec"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "clean-rank-two-planes-for-fixed-critical-norm-fields.md#two-independent-field-directions",
+      "target_source_path": "clean-rank-two-planes-for-fixed-critical-norm-fields.md",
+      "archived_target_path": "research/2026-12-10-070422-846334Z-hourly-7660fea3a7b5/clean-rank-two-planes-for-fixed-critical-norm-fields.md",
+      "target_bytes": 10777,
+      "target_sha256": "92d2d1d2348db39dbc8845b2872ed6082a6a319a4b8239b95bd76980d5b20fa8"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "target_source_path": "ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "archived_target_path": "research/2026-12-10-082251-870289Z-hourly-2de94c13abb2/ideal-index-bounds-for-large-norms-on-clean-planes.md",
+      "target_bytes": 17819,
+      "target_sha256": "48331c9cc78675395e6ecdb4abdc2a317131d24f407a9481f21a0dbbf2e72992"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md#complete-search-outside-the-quartic-on-the-held-input",
+      "target_source_path": "input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "archived_target_path": "research/2026-12-10-075844-958897Z-hourly-4b23dac3a495/input-dependent-moduli-with-a-fixed-small-norm-in-rank-two-planes.md",
+      "target_bytes": 14259,
+      "target_sha256": "fb6d684b63108baca5174d11ed1a708d169c84c05c322e28c68f15fd99d1ab43"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "listing-integral-norm-residues-on-clean-field-planes.md#a-listing-theorem-for-squarefree-monic-quotients",
+      "target_source_path": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "archived_target_path": "research/2026-12-10-073004-714291Z-hourly-555151aa0993/listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_bytes": 10906,
+      "target_sha256": "497704ca2cdef92a469aee2e9914626af0424f876aad939727386ab4019b32ec"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "listing-integral-norm-residues-on-clean-field-planes.md#the-small-norm-and-height-on-the-whole-plane",
+      "target_source_path": "listing-integral-norm-residues-on-clean-field-planes.md",
+      "archived_target_path": "research/2026-12-10-073004-714291Z-hourly-555151aa0993/listing-integral-norm-residues-on-clean-field-planes.md",
+      "target_bytes": 10906,
+      "target_sha256": "497704ca2cdef92a469aee2e9914626af0424f876aad939727386ab4019b32ec"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "one-clean-norm-plane-with-complete-vertical-searches.md",
+      "target_source_path": "one-clean-norm-plane-with-complete-vertical-searches.md",
+      "archived_target_path": "research/2026-12-10-075256-502689Z-hourly-ec80d3a49a36/one-clean-norm-plane-with-complete-vertical-searches.md",
+      "target_bytes": 18703,
+      "target_sha256": "13ddd6bb9b9e7e10e720708b70ab50488dad10c62918f58082207dfcb33d785d"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "unit-resultant-clean-norm-planes-with-large-public-coefficients.md#2-a-certified-morse-pencil-for-every-endpoint-pair",
+      "target_source_path": "unit-resultant-clean-norm-planes-with-large-public-coefficients.md",
+      "archived_target_path": "research/2026-12-10-075844-958897Z-hourly-4b23dac3a495/unit-resultant-clean-norm-planes-with-large-public-coefficients.md",
+      "target_bytes": 14201,
+      "target_sha256": "837e5459795ef442e114354cc008460951b8d37ed4de612723a4bcd57264c196"
+    },
+    {
+      "source_path": "principal-residue-generators-and-simultaneous-clean-bank-completeness.md",
+      "source_link": "unit-resultant-norm-planes-with-complete-vertical-searches.md",
+      "target_source_path": "unit-resultant-norm-planes-with-complete-vertical-searches.md",
+      "archived_target_path": "research/2026-12-10-080450-786931Z-hourly-36f6d32f568f/unit-resultant-norm-planes-with-complete-vertical-searches.md",
+      "target_bytes": 14073,
+      "target_sha256": "dc3af288ad22c107d982d1bea0e1cf6d103747ddadb73dbe571c7d1149e092b7"
+    }
+  ]
+}
