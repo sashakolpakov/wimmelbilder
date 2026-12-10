@@ -1,0 +1,67 @@
+# Constructing unramified squareclasses and testing unit roots in a nonmonic pencil
+
+For every odd integer \(N>1\) which is not a perfect power, and every odd \(h\ge5\), a deterministic polynomial-time construction gives a totally real field \(F\) of degree \(h\) and an explicitly presented everywhere-unramified elementary abelian extension of degree \(2^{(h-1)/2}\). Every prime of \(F\) over \(2N\) splits completely in that extension. The input \(N\) occurs unchanged in the field equation. The construction returns the parameter and a squareclass-independence certificate, without requiring the factorization of \(N\). For \(h\ge27\) the ordinary Hilbert 2-class field tower of \(F\) is infinite. A second construction uses a fixed parameter and slopes and returns either a proper factor of \(N\) or a lower bound on the rank of the same class-group quotient.
+
+The field is the [nonmonic absolute-unit pencil](all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md). The archive discussion supplied the parameter selection, the square-gap alternative and the norm calculation. The sister parameter team independently supplied the affine-ratio factor test, the \(r=J=1\) case below.
+
+## Irreducibility, signs and local splitting
+
+Write \(m=h-1\), \(d=2h\). Take increasing odd positive sites \(1=b_1<\cdots<b_m\), \(Q(y)=\prod_{i=1}^m(y-b_i^2)\), and a positive \(k\equiv-1\bmod16\). Define
+\[
+ \Phi(z)=1+N(z^2+k)Q(z^2),\qquad y=z^2,\quad U=(z+1)/(z-1),\quad T=U-1 .
+\]
+The monic polynomial of \(T\) is
+\[
+ T^d+N\big((T+2)^2+kT^2\big)\prod_i\big((T+2)^2-b_i^2T^2\big).
+\]
+The correction has degree less than \(d\) since \(b_1=1\), and its constant term before multiplication by \(N\) is \(2^d\). For any odd \(p^e\parallel N\) the only possible \(p\)-adic valuation of a root is \(e/d\). Indeed the polynomial reduces to \(T^d\) modulo \(p\); at a root of positive valuation the parenthesized correction is a unit. Thus a monic rational factor of degree \(j\) has constant term of valuation \(je/d\), an integer. Since the exponents \(e\) over all \(p\mid N\) have gcd one, \(d\mid j\). This proves irreducibility for every such \(k\). In particular \(K=\mathbb Q(z)\) has degree \(d\), and \(F=\mathbb Q(y)\) has degree \(h\).
+
+The polynomial in \(y\) has one root below \(-k\) and one within \(1/8\) of each \(b_i^2\). At the endpoints of each positive bracket \(N|(y+k)Q(y)|>1\) and its signs change. This follows from \(k\ge15\), positive squared-site spacing at least eight, and \(N\ge3\). There are already \(h\) distinct roots. All positive roots lie where \(Q(y)<0\), thus in the open intervals \((b_1^2,b_2^2),(b_3^2,b_4^2),\ldots,(b_{m-1}^2,b_m^2)\).
+
+Put \(D_b=(y-b^2)/(y-1)\) and \(\theta=(U-1)^2/U\). Each \(D_b\) is a unit integral in \(\mathbb Z[U]\): it is the product of the two integral affine factors \((z\pm b)/(z-1)\), divided by the unit \(U\). The affine factors and \(U\) have absolute norm one by evaluating \(\Phi\) at the sites. The identity \(1/(y-1)=\theta/4\) gives \(D_b=1+(1-b^2)\theta/4\). Also \(W=(y+k)/(y-1)\) is a unit: it is the ratio of the integral unit \((z^2+k)/(z-1)^2\) and \(U\), by the same norm calculation at the roots of \(z^2+k\). All these ratios are in \(F\).
+
+For the consecutive sites \(b_i=2i-1\), take \(E_i=D_{b_i}/D_{b_{i+1}}\) for even \(i=2,4,\ldots,h-3\), and take \(W\). All are totally positive: no real root lies between the sites of any chosen pair, and the negative root is less than \(-k\). The gap \(b_{i+1}^2-b_i^2=8i\) and the integer \(k+1\) are divisible by 16. For every chosen unit \(u\), therefore, \((u-1)/4\) is an integral multiple of \(\theta\) in \(\mathcal O_F\). The same holds for arbitrary increasing sites when the selected even pairs have gaps divisible by 16. At every prime over \(2N\), \(T\) reduces to zero: above \(p\mid N\) this follows from the displayed polynomial, and at 2 the odd sites make its correction identically zero modulo 2. Thus \(\theta\) vanishes at these primes as well. At a dyadic place \(X^2+X-(u-1)/4\) has a simple residue root zero; at an odd place above \(N\), \(X^2-u\) has a simple residue root one. Hensel lifting gives local squares there. Elsewhere above odd primes a quadratic extension by a unit is unramified, and all real places split by positivity.
+
+## Selecting the parameter and certifying the rank
+
+There are \(t=(h-1)/2\) units including \(W\). Work over good odd primes \(q\nmid N\) larger than \(100(h+1)^2\), so the squared sites are distinct. For any \(Y\in\mathbb F_q\) outside their set, arrange a root at \(Y\) by taking
+\[
+ k_q=-Y-\frac1{NQ(Y)}.
+\]
+The fractions \(E_i(Y)\) keep their written values and \(W(Y)=-1/[N(Y-1)Q(Y)]\). Every nonzero binary mask is a geometric nonsquare as a rational function of \(Y\). Without \(W\), a chosen even pair has a simple zero at its first site and is disjoint from all the other pairs. With \(W\), the otherwise unused last site \(b_m^2\) has odd valuation. Thus a nonzero mask has nonsquare values at \(q/2-O(h\sqrt q+h)\) inputs. Explicitly, after removing squares and clearing a squared denominator the character is that of a nonzero constant times a squarefree product of at most \(m\) linear factors; the quadratic Weil bound is \((m-1)\sqrt q\), and one discards the \(m\) sites. To make the root simple additionally discard the at most \(2m\) roots of \(NQ(Y)^2-Q'(Y)\), a nonzero polynomial. A nonsquare value remains.
+
+Start with an empty matrix. Choose a nonzero vector in its binary kernel, scan \(Y\) at a fresh good prime until that mask is nonsquare at a simple root, and append the row of all \(t\) individual Legendre bits. Each row raises rank by one. After \(t\) rows use CRT to choose the least positive \(k\) with these residues and \(k\equiv-1\bmod16\). For the resulting field each simple rational root lifts to \(\mathbb Q_q\); irreducibility then embeds \(F\) in \(\mathbb Q_q\). Every square relation in \(F\) would be annihilated by all rows, so none exists. The certificate consists of the rows' primes and input sites; their validity can be checked directly.
+
+Writing \(L=\log(2N)\), a sieve through \(C(h+L+2)^4\) supplies enough primes for an absolute sufficiently large \(C\), since \(N\) has at most \(L/\log2\) distinct prime divisors. Trial gcds skip those without needing their full list. The scans, CRT and binary elimination take polynomial bit work in \(h+L\), and \(\log(2k)=O(h\log(h+L+2))\). The polynomial equations and the \(t\) radicands specify the full multiquadratic extension succinctly. By the ordinary Hilbert class field correspondence these independent classes give a quotient of \(\mathrm{Cl}(F)/\langle[\mathfrak p]:\mathfrak p\mid2N\rangle\) of 2-rank \(t\). For \(h\ge27\) we have \(t\ge2+2\sqrt{h+1}\); Dirichlet's unit theorem gives \(h\) for the 2-rank of the units modulo squares, so the ordinary 2-class tower is infinite by Golod–Shafarevich. The explicit splitting assertion concerns the constructed elementary layer. [Hilbert class field correspondence, Example 3.9](https://williamjayed.github.io/CFT.J.S.Milne.pdf#page=168) · [Ordinary tower criterion, Benjamin, p. 257](https://msp.org/pjm/2001/201-2/pjm-v201-n2-p01-s.pdf#page=2)
+
+At a parameter held in advance, a weaker hypothesis gives a related certificate. If a nonempty product of the \(E_i\) is square in \(F\), normalize \(\prod_i(z+b_i)/(z+b_{i+1})\) over its selected pairs by that square root. Its quadratic norm is then one, and its square is the product of the corresponding relative units \((z+b_i)/(z-b_i)\) divided by those of the paired sites. This is a nonzero relative square mask after removal of even powers. Absence of these field-valued relative roots implies independence of all \((h-3)/2\) ratios. Absence of absolute first masks adds \(W\) independently, since \(W=C_k/U\) has odd exponent on the quadratic generator \(C_k\) and the ratios do not involve it.
+
+## The norm test for a root
+
+Allow the general sites above and \(k>0,\ k\equiv3\bmod4\). Let \(A,B\in\mathbb Z[Z]\) be monic products of \(Z-a\) at signed sites and \(Z^2+k\), of the same degree \(r\), with \(\Delta=B-A\ne0\), \(\Delta(z)\ne0\), and \(J=r-\deg\Delta\). Suppose \(g^\ell=A(z)/B(z)\) in \(K\), for a prime \(\ell\). The ratio is an integral unit: divide each linear factor by \(z-1\) and each quadratic by \((z-1)^2\). Thus \(g\) is an integral unit. For \(O=\mathbb Z[U,g]\) compute the additive Smith invariants of \(O/(N,T)\). They multiply to \(N\); if noncyclic they exhibit a proper factor. On the cyclic branch there is a unital mark \(\psi:O\to\mathbb Z/N\). For every \(p\mid N\) there is exactly one maximal ideal of \(O\) above \(p\), because \(T\) is nilpotent modulo \(p\) and \(O/(p,T)=\mathbb F_p\). In this order the determinant identity is \(\mathrm N_{K/\mathbb Q}(x)\equiv\psi(x)^d\bmod N\) for \(x\in O\), by the \(T\)-power filtration in the [absolute-unit theorem](all-absolute-unit-residues-at-a-ramified-nonmonic-parameter.md). That proof uses \(T^d=-N B_0(T)\) with \(B_0(0)=2^d\), hence applies to the present sites too. For an acquired root, \(O\) is generated additively by \(\sum_{j<\ell}g^j\mathbb Z[U]\); order and Smith arithmetic have polynomial cost in the expanded polynomial, root and degree lengths.
+
+By evaluation at each primitive factor, \(\mathrm N_K B(z)=N^{-r}\). Consequently the signed identity is
+\[
+ H_1 H_2=N^J\operatorname{Res}(\Phi,\Delta),\qquad
+ H_1=\mathrm N_K(1-g),\qquad H_2=\mathrm N_K(1+g+\cdots+g^{\ell-1}).
+\]
+Here and below \(\mathrm N_K\) is the norm to \(\mathbb Q\). At a prime \(p\mid N\) not dividing \(\ell\) the two norm factors cannot both vanish modulo \(p\): the unique residue field would have both \(g=1\) and \(1+g+\cdots+g^{\ell-1}=0\). If \(\ell\mid N\), \(\gcd(\ell,N)\) already suffices on composite inputs. Otherwise, if both nonzero \(|H_i|<N^J\), neither norm alone can carry the required powers of every \(p\mid N\). Computing their gcds with \(N\) returns a proper divisor.
+
+For a public size test put \(S=2+b_m+\sqrt{k+1}\). The real roots are in the site brackets, and at the negative root \(y=-s\) one has \(N(s-k)\prod_i(s+b_i^2)=1\), hence \(s<k+1\). At each conjugate \(z\) the modulus of each linear factor is at most \(2S\), and the quadratic factor is bounded by \((2S)^2\). It follows that
+\[
+ M=\prod_\sigma\max(1,|g^\ell|_\sigma)\le N^r(2S)^{dr},\qquad
+ |H_1|\le2^d M^{1/\ell},\quad |H_2|\le\ell^d M^{(\ell-1)/\ell}.
+\]
+In particular the strict criterion is \(\ell^d(2S)^{dr(\ell-1)/\ell}<N^{J-r(\ell-1)/\ell}\). It gives an actual factor conditional on a root whenever it holds. For \(r=2J,\ell=2\) put \(H_*=2^d(2S)^{dr/2}\). Absent a factor from Smith reduction or the mark of \(g\), choose \(\epsilon=\pm1\) so that \(\psi(\epsilon g)=1\): the original monic equal-degree ratio has mark one and every square root of one modulo an odd prime power is a sign. Then
+\[
+ m_0=N^{-J}\mathrm N_K(1-\epsilon g)\in\mathbb Z,\qquad
+ |m_0|\le H_*,\qquad m_0\mid\operatorname{Res}(\Phi,\Delta),\qquad
+ 2^d m_0\equiv\operatorname{lc}(\Delta)^d\pmod N .
+\]
+Indeed \(\mathrm N_K(1+\epsilon g)\equiv2^d\bmod N\) is coprime to \(N\). Modulo \(N\) the fixed-degree resultant is \(\operatorname{lc}(\Delta)^d\), by the product over the roots of \(\Delta\) and \(\Phi\equiv1\). This locates the possible scalar in a single progression. If its leading coefficient is even and \(H_*+(|\operatorname{lc}(\Delta)|/2)^d<N\), the sole possibility is the literal integer \((\operatorname{lc}(\Delta)/2)^d\). This is a necessary divisibility test for synchronized signs.
+
+## Equal gaps at a fixed parameter
+
+Put \(u=(h-3)/2\) and \(M_0=4(2u+1)^4\prod_{i=1}^u(2i-1)\), \(D=4M_0\). For each odd \(a=1,3,\ldots,2u-1\), let \(v_a=M_0/a\) and use the pair of odd positive slopes \(v_a-a,\ v_a+a\). Their squared difference is \(D\). The slope intervals are disjoint since two different centers differ by at least \(2M_0/(2u+1)^2>4u\). Order these pairs, insert a leading site 1 and an odd terminal site two greater than the last slope. This makes \(h-1\) sites and each selected pair occupies an even and the following odd position. Set \(k=D-1\). All the preceding real-place and local splitting statements apply, including to \(W\).
+
+We obtain \(u+1\) units \(E=1+D/(y-d_j)\) with distinct poles \(d_j\): one for each squared upper site and one for \(W\) at \(d_j=1\). Each individual ratio on the \(z\)-line has \(r=J=2\); for two distinct ratios, their quotient has \(r=J=4\), since its two monic quartics differ by the nonzero constant \(D(d_i-d_j)\) up to sign. For instance \(N>2^d(2S)^{2d}\) suffices for the strict square-root criterion for both sizes. This holds eventually at native \(h\), as \(\log(2S)=O(h\log(2h))\). Under this guard any zero class or any equality of two classes in \(F^\times/F^{\times2}\) supplies a proper factor. Test the \(O(h^2)\) square equations in \(F\). Their radicands are integral units and exact polynomial factoring in number fields is polynomial time. If all these tests are negative, the \(u+1\) classes are nonzero and distinct, so their span has dimension at least \(\lceil\log_2(u+2)\rceil\). One can exhibit that many independent classes by greedy selection, testing the span of the retained classes while it has size below \(2(u+2)\). This gives the claimed fixed-parameter factor alternative, with polynomial arithmetic and the same complete splitting above \(2N\). [A. K. Lenstra, polynomial factorization over algebraic number fields](https://ir.cwi.nl/pub/2541/2541D.pdf#page=9)
