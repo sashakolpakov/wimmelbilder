@@ -1,0 +1,52 @@
+{
+  "title": "Research archive, 10 December 2026 at 10:46 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T10:46:50.247136+00:00",
+  "base_commit": "e8ba6b6f1679f55d000313cd013cbf17dfd2c7bf",
+  "previous_snapshot": "../2026-12-10-103708-376809Z-hourly-45ef3b35eebb/README.md",
+  "previous_cutoff_utc": "2026-12-10T10:37:08.376809+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1836,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 11459,
+  "files": [
+    {
+      "relative_path": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "title": "A principal base ideal with a visible split orientation",
+      "bytes": 11459,
+      "sha256": "85ead34c1e86b904102a1d4c2808d26d6651f5310346307229c27525b1dc8fca",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "source_link": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md#the-dyadic-conductor-and-the-choice-of-order",
+      "target_source_path": "binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "archived_target_path": "research/2026-12-10-103631-182728Z-hourly-eb73a96184e8/binary-ideal-powers-and-absolute-unit-marks-at-one-prime.md",
+      "target_bytes": 17857,
+      "target_sha256": "bd32cee969a0af98d4551c0afb620fc9c3a82257fc0c7f45da2b72b5ac805cf5"
+    },
+    {
+      "source_path": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "source_link": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "target_source_path": "selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "archived_target_path": "research/2026-12-10-103631-182728Z-hourly-eb73a96184e8/selecting-an-auxiliary-prime-by-unramified-quadratic-characters.md",
+      "target_bytes": 13347,
+      "target_sha256": "017e0668b520f78339f28143005e553f96193477495993e90ca5915002ef50b2"
+    },
+    {
+      "source_path": "a-principal-base-ideal-with-a-visible-split-orientation.md",
+      "source_link": "unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md#selecting-the-parameter-and-certifying-the-rank",
+      "target_source_path": "unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md",
+      "archived_target_path": "research/2026-12-10-102236-198457Z-hourly-647246e0d0d0/unramified-squareclasses-and-factor-tests-in-a-nonmonic-pencil.md",
+      "target_bytes": 13512,
+      "target_sha256": "c9406d7561c2fc5182996ae97aaa35f6643a402f8dfb9481ebaed075b528f0f0"
+    }
+  ]
+}
