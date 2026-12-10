@@ -1,0 +1,51 @@
+# Factoring from one unshifted agreement at each clock level
+
+Let \(n\ge3\) be odd, \(B=\varphi(n)\), \(L=\lceil\log_2(2n)\rceil\), and \(d\) the least power of two at least \(L^2\). Use the original native quota \(K\) and the \(L\) public odd periods \(q_j\equiv1\bmod d\). At level \(j\) the oracle takes a fresh time \(W\) of the \(K\)-th success of independent rate-\(1/B\) trials and returns only
+\[
+   M_j(W)=f(W/d)\,f(s_j W/q_j),\qquad s_j=(q_j-1)/d ,
+\]
+where \(f=+1\) on \([0,1/2)\bmod1\) and \(-1\) elsewhere. The two signs use the same timestamp and both literal rotations are zero. Every repeated call has a fresh waiting path. Write \(A_j=dq_j\), \(e(u)=\exp(2\pi i u)\). The original parameters have \(O(L)\)-bit descriptions and satisfy, for all large inputs,
+\[
+ 32n\sqrt K\le A_j\le128n\sqrt K,\qquad K\gg n^4,\qquad
+ K/A_j=t+2^{-j}+\xi_j,\quad t\in\mathbb Z,\quad|\xi_j|\le C d^2/n^2 .
+\]
+A fixed finite initial range uses ordinary factorization and direct draws. [Original quota and period construction](factor-recovery-from-two-mixed-residues-of-one-waiting-time.md#a-pair-of-clock-periods-for-each-dyadic-frequency)
+
+For every \(1\le j\le L-1\), the marks at \(j\) and \(j+1\) suffice to sample the full residue \([W]_{A_j}\) exactly in expected \(\operatorname{poly}(L)\) bit work and oracle calls. Across the menu, this one mark type per level suffices for complete verified factorization. The receiver below can fix its entire set of calls before a batch and uses \(O(Ld^2\log(2L))\) calls per batch. Both results assume the stated joint binary mark at each requested level. The separately available individual clock residues have different sampling contracts.
+
+## The orientation left by the two grid boundaries
+
+Put
+\[
+     \delta_j=\frac1{2d}-\frac1{4q_j},\qquad
+     c_j(x)=\xi_jx+\delta_j,\qquad \theta_j=B/2^j+c_j(B).
+\]
+For one literal mark type at \(j\), the finite Fourier transform has, at every odd \(h\), a real even amplitude times \(e(h\delta_j)\), and vanishes at even frequencies. The single-rotation part of the smoothed-triangle inverse therefore yields a signed bit of mean \(\cos(2\pi\theta_j)/4\) in expected polynomial work and calls to this mark alone. Specifically that construction straightens the physical head probability at this rotation, then applies the inverse Chebyshev series and its coin factory to this one head probability. The second rotation in the earlier two-rotation result was used to obtain the other component. [Finite transform and one-coordinate inverse](two-fixed-rotations-on-a-critical-native-clock.md#two-literal-marks-with-the-common-rotation-fixed-at-zero)
+
+At adjacent levels,
+\[
+      2\theta_{j+1}=\theta_j+\lambda_j(B),\qquad
+      \lambda_j(x)=2\delta_{j+1}-\delta_j+(2\xi_{j+1}-\xi_j)x.
+\]
+The constant term is \(1/(2d)-1/(2q_{j+1})+1/(4q_j)\). Uniformly for \(0\le x\le n\), the distance of \(\lambda_j(x)\) from \(1/(2d)\) is \(O(1/q_j+1/q_{j+1}+d^2/n)=o(1/d)\). Thus \(1/(4d)\le\lambda_j(x)\le3/(4d)\) on every level for sufficiently large \(n\). In particular its sine in turns, \(\sin(2\pi\lambda_j(x))\), is at least \(1/d\). This public boundary displacement provides the orientation even when \(\cos(2\pi\theta_j)\) is near zero.
+
+Take three independent inverse outputs, one at \(j\) and two at \(j+1\), and multiply each sign by four. Call the resulting real variables \(C,C',C''\) in that order. Form
+\[
+ S_x=\frac{C\cos(2\pi\lambda_j(x))-2C'C''+1}{\sin(2\pi\lambda_j(x))},
+ \qquad V_x=e(-c_j(x))(C+iS_x).
+\]
+Independence gives \(\mathbb E[2C'C''-1]=\cos(4\pi\theta_{j+1})\). The cosine addition formula at the actual \(x=B\) gives \(\mathbb E S_B=\sin(2\pi\theta_j)\) and hence \(\mathbb E V_B=e(B/2^j)\). Both components of \(V_x\) have magnitude at most \(C_0d\) on the whole interpolation interval \(n/(L+1)\le x\le n\). Their derivatives are bounded by \(C_1 d^4/n^2\), from the denominator squared, \(|\lambda_j'|\le C d^2/n^2\), and \(|c_j'|\le C d^2/n^2\). These bounds hold for every realized triple of signs.
+
+Choose a public integer \(J_0=O(d)\) with \(J_0\ge\max(16,2C_0d)\). For either desired component compare one fresh uniform threshold to \((1+\Re V_B/J_0)/2\) or \((1+\Im V_B/J_0)/2\). To implement this, keep the triple and threshold fixed and strip all prime bases up to cutoffs \(X=1,2,4,\ldots\), capped at the first power of two at least \(n\). The integer partial totient \(x_X=n\prod_{p\mid n,\ p\le X}(1-1/p)\) has \(0\le x_X-B\le n L/X\). At \(x_X\) evaluate the threshold to error at most \(1/X\) with a further \(\operatorname{poly}(L)/X\) guard from the derivative. The rational phases and the lower sine bound allow polynomial bit work in \(L\) and the precision. Conditional on the fixed signs before looking at the uniform threshold, the probability of another doubling is at most \(\min(1,\operatorname{poly}(L)/X)\). This pays trial division through each next cutoff. Once the factors are known, refine the same comparison, whose unconditional excess precision has a geometric tail. The bit obtained has mean \(p=(1+v/J_0)/2\) for the corresponding component \(v\) of \(e(B/2^j)\). [Held-threshold partial totients](sampling-a-mixed-clock-residue-from-low-totient-bits.md#deterministic-partial-totients-and-a-single-random-comparison)
+
+To obtain fixed attenuation \(1/8\), set \(D=J_0/8\), \(a=(D-1)/(2D)\), and target \(q=D(p-a)=(1+v/8)/2\). First amplify \(1-p\) by \(1/(1-a)\), giving \(1-q/[D(1-a)]\). Its upper gap is at least \(c/D\). Complement and amplify by \(D(1-a)\) to get \(q\), whose upper gap is at least \(7/16\). These two linear factories have polynomial expected bit work and input calls. Explicitly for multiplier \(C=O(J_0)\) and an upper gap at least \(1/W_0\) with public \(W_0=O(J_0)\), the bounded odds walk uses stage barriers \(128W_0\,2^i\) and stage inflation ratios \(1+2^{-i-3}/W_0\). In the down-step race use its current inflation times \(C\) against weight one and test the input coin on the first branch. This costs \(O(1+C)\) expected rounds per step. The drift is \(\Omega(1/W_0)\) and the probability of continuation at a barrier is at most \(e^{-14}\). The stage costs including rational arithmetic are summable. Use fresh independent sign triples for each requested input bit. The resulting pair of first-harmonic coins at \(j\) supplies the full residue at that level by the positive single-level sampler. [Detailed odds walk](sampling-a-critical-clock-from-one-blurred-totient-phase.md#from-the-log-score-to-the-reference-law) · [First harmonics to the full mixed clock](sampling-a-mixed-clock-from-two-first-harmonic-coins.md#inserting-the-observation-into-the-clock-sampler)
+
+## A fixed batch for the factor receiver
+
+Here is a direct statistical implementation with a stated count of the original one-bit calls. For \(z=B/n\), let \(D^*_{j,z}\) be the odd Chebyshev map in the finite-transform proof. Uniformly in \(j\) and all trial \(1/(L+1)\le z\le1\), it has derivative in its cosine argument at least an absolute \(c_2>0\) on \([-1,1]\), and parameter derivative at most an effective polynomial \(P(L)\). Its evaluation to \(b\) bits costs \(\operatorname{poly}(L+b)\). At the actual parameter, the mean of \(M_j(W)\) differs from \(D^*_{j,z}(\cos(2\pi\theta_j))\) by at most \(O(L/\sqrt K+A_j e^{-cK})\). [Finite-series bounds and inversion](two-fixed-rotations-on-a-critical-native-clock.md#two-literal-marks-with-the-common-rotation-fixed-at-zero)
+
+Fix a sufficiently small absolute \(a_0>0\). Use trial division to a public cutoff of order \(1+Ld(1+P(L))/(a_0c_2)\), taking the complete totient if the cutoff reaches \(n\). Its partial parameter \(x_X/n\) changes the map values by at most \(a_0c_2/(10d)\) on increasing the cutoff constant. Take \(C d^2\log(2L)\) independent raw marks at each \(1\le j\le L\). Hoeffding's inequality and a union bound put all sample means within \(a_0c_2/(10d)\) of their true means with probability at least \(0.95\). The native approximation error is also below that tolerance on large inputs. Clip each estimated mean to the range of \(D^*_{j,x_X/n}\), and invert it by guarded bisection. Clipping toward the range cannot increase its distance to the map value at the true cosine. The lower derivative bound gives estimates \(\widehat C_j\) of \(\cos(2\pi\theta_j)\) with all errors at most \(a_0/d\), allowing another such fixed fraction of this error for numerical evaluation. This includes the extrema at the two ends of the range.
+
+For each \(j<L\) use the real formula for \(S_x\) with \(C=\widehat C_j,\ C'=C''=\widehat C_{j+1}\) and the public angle \(\lambda_j(0)\). At \(x=B\) the cosine errors change the quotient by \(O(a_0)\), since its denominator is at least \(1/d\). Replacing \(\lambda_j(B)\) by \(\lambda_j(0)\) costs \(O(d^4/n)\) by the same derivative bound on \([0,n]\). Rotate the resulting complex pair by \(e(-\delta_j)\). The omitted angle \(\xi_j B=O(d^2/n)\) is smaller than the fixed tolerance for large inputs. With \(a_0\) small and ordinary guarded precision, both components of every resulting \(e(B/2^j)\) estimate are within \(1/4\) of their true values.
+
+Starting with the known residue modulo one, decode one bit at each level through \(L-1\). A known \(b=B\bmod 2^{j-1}\) gives two possible unit complex numbers \(e(b/2^j)\) and its negative. Choose the sign matching the estimated component for which the first alternative has larger absolute component, at least \(1/\sqrt2\). Thus on the simultaneous accuracy event every bit is correct. Since \(B<n\le 2^{L-1}\), the levels \(j\le L-1\) recover the complete integer, and the largest neighboring level used is \(L\). Reject decoded candidates outside \([1,n)\). Use capped modular squaring ladders, primality tests, perfect-power handling and product verification to split \(n\) from a candidate. A true totient completes this procedure with constant probability using polynomial work, and independent restarts handle failure. This yields the claimed verified receiver with one fixed unshifted sign per level and the stated number of fresh calls per batch. [Verified completion from a candidate totient](factor-recovery-from-two-mixed-residues-of-one-waiting-time.md#reading-the-two-half-intervals)
