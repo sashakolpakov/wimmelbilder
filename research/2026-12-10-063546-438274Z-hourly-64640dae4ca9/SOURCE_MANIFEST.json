@@ -1,0 +1,60 @@
+{
+  "title": "Research archive, 10 December 2026 at 06:35 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-10T06:35:46.438274+00:00",
+  "base_commit": "0dbc69e294f195be1cce90d909786dc6186e3076",
+  "previous_snapshot": "../2026-12-10-063004-586421Z-hourly-1c6ea7c601e5/README.md",
+  "previous_cutoff_utc": "2026-12-10T06:30:04.586421+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1785,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 1,
+  "new_source_bytes": 7946,
+  "files": [
+    {
+      "relative_path": "full-adjacent-norm-covers-and-integral-lifts.md",
+      "title": "The full adjacent norm cover, its signed critical base, and integral lifts",
+      "bytes": 7946,
+      "sha256": "b4a99a06ef3ce27fb4befcc7cf88dcb7a6754d4f84bf4ec5ac2f5bdce77ecb83",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "full-adjacent-norm-covers-and-integral-lifts.md",
+      "source_link": "adjacent-planted-factors-and-square-selector-components.md",
+      "target_source_path": "adjacent-planted-factors-and-square-selector-components.md",
+      "archived_target_path": "research/2026-12-10-062651-849086Z-hourly-83a24532af0a/adjacent-planted-factors-and-square-selector-components.md",
+      "target_bytes": 16418,
+      "target_sha256": "bde4bb57e331f3acd5b23e997b88aac918a91e2a3ff082056d437f41a4596285"
+    },
+    {
+      "source_path": "full-adjacent-norm-covers-and-integral-lifts.md",
+      "source_link": "consecutive-evaluations-in-an-exact-quadratic-norm-field.md",
+      "target_source_path": "consecutive-evaluations-in-an-exact-quadratic-norm-field.md",
+      "archived_target_path": "research/2026-12-10-061915-631369Z-hourly-4458d20ccfad/consecutive-evaluations-in-an-exact-quadratic-norm-field.md",
+      "target_bytes": 10179,
+      "target_sha256": "c8da03858caef93f686ebe0e8821bc9e78d56628d4bcdf76a47ffd9f66d0e8ca"
+    },
+    {
+      "source_path": "full-adjacent-norm-covers-and-integral-lifts.md",
+      "source_link": "removing-trivial-factors-from-consecutive-evaluation-norms.md",
+      "target_source_path": "removing-trivial-factors-from-consecutive-evaluation-norms.md",
+      "archived_target_path": "research/2026-12-10-061915-631369Z-hourly-4458d20ccfad/removing-trivial-factors-from-consecutive-evaluation-norms.md",
+      "target_bytes": 12824,
+      "target_sha256": "de1f767257f24cdef0aa4aa9b69cde8b632fa7a7f1ccedd93a66bde60d3700a0"
+    },
+    {
+      "source_path": "full-adjacent-norm-covers-and-integral-lifts.md",
+      "source_link": "sampling-an-integral-square-at-the-critical-value-of-a-quadratic-norm.md",
+      "target_source_path": "sampling-an-integral-square-at-the-critical-value-of-a-quadratic-norm.md",
+      "archived_target_path": "research/2026-12-10-061915-631369Z-hourly-4458d20ccfad/sampling-an-integral-square-at-the-critical-value-of-a-quadratic-norm.md",
+      "target_bytes": 8993,
+      "target_sha256": "56c6430428a6598afa2358f48b140da75c8d74244862b4ffc37b95cf9e70a6b1"
+    }
+  ]
+}
