@@ -4,7 +4,13 @@
 
 *Thanksgiving, 2026*
 
-**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript has reached §338 and the registered development has 290 modules. This document does not supersede those later results or their current research targets. The later additions in §§6.1–6.3 give ordinary proofs outside the historical Lean and prototype selection. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
+**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript had reached §338 and the registered development had 290 modules. This document does not supersede those later results or their current research targets. The later additions in §§6.1–6.3 give ordinary proofs outside the historical Lean and prototype selection. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
+
+## Reader’s guide
+
+The historical selection ends at §237, “One marked contraction recovers the factor sum.” The development continues through [MS420, “Native joint sources and factor-revealing selection”](../../manuscript/conditional-annihilators-and-feedback.md#ms420-native-joint-sources-and-factor-revealing-selection). For a polynomial $F$ of positive mass on a fixed number of norm tori, MS420 gives an algorithm that either finds a factor or samples a tuple with probability proportional to $|F|^2$. A separate reduction recovers a factor if a procedure can replace two quaternion rows of length two by two rows of length one with the same real Gram matrix. Route V adds examples involving a shared divisor, nearby factorizations, and propagated square roots. For a comparison of the cost of acquiring relations and the cost of turning them into divisors, see the technical edition, [*Conditional Relation Acquisition and Factor Recovery for Semiprimes*](../../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf).
+
+The separate paper [*Deterministic listing of bounded points on plane curves*](../../manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf) gives exact algorithms in “Integer points in an affine box” and “Rational points in a projective box.” Both start with a supplied curve and box. A factoring application must also construct them and show how a listed point yields a divisor.
 
 ---
 
