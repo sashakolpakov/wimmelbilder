@@ -4,7 +4,7 @@
 
 *Thanksgiving, 2026*
 
-**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript has reached §338 and the registered development has 290 modules. This document does not supersede those later results or their current research targets. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
+**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript has reached §338 and the registered development has 290 modules. This document does not supersede those later results or their current research targets. The later shared-predecessor subsection in Route V records two ordinary proofs archived at commit `33aaf2a`. It is outside the historical Lean and prototype selection. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
 
 ---
 
@@ -173,6 +173,50 @@ $$
 $$
 
 A window of length $W$ costs $\widetilde O(1+\sqrt W)$ including acquisition of the guarded base; doubling to the first successful window gives the displayed instance-sensitive upper bound since $\sqrt q+\sqrt p\ge2N^{1/4}$. There is no square root on $q-p$ in that bound. The rejection count is ordinary CRT counting: if $g=\gcd(p-1,q-1)$ then $\sum_{d\mid g}\varphi(d)^2\le g^2$, and distinct positive integers $(p-1)/g,(q-1)/g$ give $N\ge2g^2+3g+1$, so $1+g^2\le N/2$. The named Lean module checks exponent and interval-coverage identities, not this probability or cost. Operational caps in a prototype may return a resource/no-factor outcome, not an exhausted unlimited search. See [the complete weighted-sum analysis](../../notes/weighted-sum-search.md) and [Harvey's primary paper](https://arxiv.org/abs/2010.05450) for the separate general fifth-root fallback; that fallback is not assigned to this prototype.
+
+### Recovery from a multiple of a shared divisor
+
+This December 2026 addition uses ordinary proofs from the archived [overlap theorem](https://github.com/sashakolpakov/wimmelbilder/blob/33aaf2a9b697fd6c088202fb7ce5f29864b515d1/research/2026-12-11-202232-017080Z-hourly-c471a1a37f92/factor-sum-recovery-from-an-unfactored-shared-predecessor-multiple.md) and [balanced-prime family](https://github.com/sashakolpakov/wimmelbilder/blob/33aaf2a9b697fd6c088202fb7ce5f29864b515d1/research/2026-12-11-202232-017080Z-hourly-c471a1a37f92/balanced-prime-pairs-with-a-large-common-predecessor-prime.md). Let $N=pq$ with distinct odd primes $p<q\le Cp$, where $C$ is fixed, and put $G=\gcd(p-1,q-1)$, $L=\log N$ and $Q_N=L^{1/4}(\log(2+L))^{3/4}$.
+
+**Proposition ([Recovery with supplied overlap]).** Given integers $2\le D\le S$ with $\log S=O(L)$, a deterministic algorithm returns verified factors whenever $\gcd(S,G)\ge D$, in
+
+$$
+\left(1+\frac{\sqrt N}{Y}\right)\mathrm{poly}(L+\log S)
+\quad\text{bit work},\qquad
+Y=\exp\!\left(\frac{2(\log D)^2}{\log S}\right).
+$$
+
+The same time bound holds if the overlap premise fails. The algorithm does not require a factorization of $S$ or a certificate of the premise.
+
+*Proof sketch.* The true sum $s=p+q$ lies in a known interval of length $O_C(\sqrt N)$ and satisfies
+
+$$
+\gcd\bigl(S^2,N+1-s\bigr)\ge\gcd(S,G)^2.
+$$
+
+A monic linear small-root lattice over the unknown divisor of $S^2$ lists all such sums in windows of length a constant multiple of $Y$. The archived proof gives an explicit LLL construction and integer inequalities for choosing the window, including unsuccessful calls. Testing whether $s^2-4N$ is a square verifies each candidate. For divisors $S$ of $N-1$ this gives the exact identity
+
+$$
+\gcd\bigl(S^2,N+1-p-q\bigr)=\gcd(S,G)^2.
+$$
+
+Indeed, writing $p-1=Ga$, $q-1=Gb$ with $\gcd(a,b)=1$ gives $(N-1)/G=Gab+a+b$, which is coprime to $ab$. Comparing prime valuations proves the identity.
+
+A supplied $d\mid G$ gives the simpler congruence $s\equiv N+1\pmod{d^2}$ and a scan of $O(1+\sqrt N/d^2)$ candidate sums. For an overlapping multiple, write $x=\log\gcd(S,G)$ and $z=\log S-x$. At $\log G=L/4+O(Q_N)$, the exponent $2x^2/(x+z)$ reaches $L/2-O(Q_N)$ precisely when $\log G-x=O(Q_N)$ and $z=O(Q_N)$. Public bounds on these two losses give a public threshold $D$ and an $\exp(O(Q_N))=L_N[1/4,O(1)]$ completion. For a specified input class, the article acquires such multiples by trial-factoring a smooth part of $N-1$, taking its radical when $G$ is squarefree, and enumerating a bounded menu of deletions of extraneous primes. Both the trial cutoff and the menu size are charged. No all-input guarantee on the two losses follows from $G\mid N-1$.
+
+The companion article shows that the useful part of $G$ can be a large prime even for well-separated balanced factors. For a sufficiently large fixed $c$, let $R=\sqrt X/(\log X)^c$. There are
+
+$$
+\gg\frac{X^2}{R(\log X)^3}
+$$
+
+distinct semiprimes with $X<p\le5X/4$, $3X/2<q\le7X/4$, and a prime $R<t\le2R$ such that
+
+$$
+t\parallel N-1,\qquad G=th,\qquad 1\le h\le(\log X)^4.
+$$
+
+Bombieri–Vinogradov supplies the prime pairs. Elementary gcd-tail and valuation exclusions give the stated $h$ and exact divisibility. Thus $G=N^{1/4}(\log N)^{O(1)}$, but its part supported on primes below $t$ is only polylogarithmic. Supplying $t$, or a factorization of $N-1$ from which it can be selected, gives polynomial-bit recovery. Ordinary unskipped Fermat search takes $\Omega(X)$ steps on this family because $q-p\gg X$. The count applies at each sufficiently large scale. For inputs at the critical scale of $G$, obtaining a suitable multiple within the target cost remains open. Inputs with smaller $G$ need a separate argument because their overlap cannot reach the required threshold.
 
 ## 7. Proved Obstructions and Open Problems
 
