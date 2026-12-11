@@ -1,0 +1,61 @@
+{
+  "title": "Research archive, 11 December 2026 at 20:08 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-11T20:08:29.996177+00:00",
+  "base_commit": "1c505e39482c0da378463c04b523f4ec813855a0",
+  "previous_snapshot": "../2026-12-11-195544-726484Z-hourly-cc202aadad01/README.md",
+  "previous_cutoff_utc": "2026-12-11T19:55:44.726484+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1876,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 25121,
+  "files": [
+    {
+      "relative_path": "binomial-chains-before-random-shift-norm-tests.md",
+      "title": "Binomial chains before random-shift norm tests",
+      "bytes": 14631,
+      "sha256": "7b82ac15e65ba95e810f8b1a6bef9486925d779d9647f1a2ba3f4dcef5bc4eff",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "factoring-tests-with-a-canonical-lift-as-the-exponent.md",
+      "title": "Factoring tests with a canonical lift as the exponent",
+      "bytes": 10490,
+      "sha256": "f72f10422e79332e06dc4f659ab364b35b4fdda2a807616d942b0174443515e5",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "binomial-chains-before-random-shift-norm-tests.md",
+      "source_link": "exponent-differences-in-sparse-sums-of-several-random-powers.md",
+      "target_source_path": "exponent-differences-in-sparse-sums-of-several-random-powers.md",
+      "archived_target_path": "research/2026-12-09/exponent-differences-in-sparse-sums-of-several-random-powers.md",
+      "target_bytes": 10171,
+      "target_sha256": "51161030a7e78fd9332ea34812d2edf92f7cd7bc5eacc5bdb4a26db2e7a2dd0d"
+    },
+    {
+      "source_path": "binomial-chains-before-random-shift-norm-tests.md",
+      "source_link": "power-exponents-and-balanced-pairs-in-random-shift-norm-tests.md",
+      "target_source_path": "power-exponents-and-balanced-pairs-in-random-shift-norm-tests.md",
+      "archived_target_path": "research/2026-12-11-195544-726484Z-hourly-cc202aadad01/power-exponents-and-balanced-pairs-in-random-shift-norm-tests.md",
+      "target_bytes": 4936,
+      "target_sha256": "2b53ede1eaa7b4645fb225a98ebf76a968758e58eac9ebb3f235248d550ae6c1"
+    },
+    {
+      "source_path": "binomial-chains-before-random-shift-norm-tests.md",
+      "source_link": "random-scalar-shifts-in-finite-algebra-power-tests.md",
+      "target_source_path": "random-scalar-shifts-in-finite-algebra-power-tests.md",
+      "archived_target_path": "research/2026-12-11-195115-685053Z-hourly-16213bab0720/random-scalar-shifts-in-finite-algebra-power-tests.md",
+      "target_bytes": 12261,
+      "target_sha256": "5ba0063218e682f2c009b783a2b3304a047a7414259d9e44fdcb0cf9b04f4a53"
+    }
+  ]
+}
