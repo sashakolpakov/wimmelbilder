@@ -52,6 +52,9 @@ We also construct positive affine relations with prescribed factored
 divisors using only smaller residual factorization calls. On balanced
 inputs, a short adaptive bank from this construction has no square
 relation among its numerical entries with probability tending to one.
+We also construct a short conic representation from a supplied modular
+root and identify the independent rational-point problem that would
+turn this construction into a factor comparison.
 \end{abstract}
 
 \section{What information can yield a factor?}\label{sec:setting}
@@ -98,6 +101,9 @@ a different descent that attains an exponent of $1/3$.
 Section~\ref{sec:affine} gives an all-input positive affine-relation
 source and explains why its available square roots do not by themselves
 close a square relation.
+Section~\ref{sec:signedconic} gives a short conic representation that
+preserves a supplied root, together with the distinct recovery
+interface in which that root is withheld.
 
 \section{From local order support to a global exponent}\label{sec:relations}
 
@@ -1035,6 +1041,128 @@ cancel. This excludes the square-relation strategy for this source
 and size of bank. It does not exclude other uses of the affine
 identities or the transported modular roots.
 
+\section{Short conic representations from a supplied root}\label{sec:signedconic}
+
+Two distinct primes can turn a modular square-root relation into an
+exact representation of a signed copy of the input. The construction
+uses the certificate lattice of Cremona--Rusin
+\cite{cremonarusin,signedconic}. The following direct argument retains
+the full modulus, including repeated native prime powers.
+
+\begin{theorem}[A short representation preserving the root]\label{thm:signedconic}
+Let $N>1$ be odd and nonsquare. Let $r,t$ be distinct known primes,
+both $3\bmod8$, with $\gcd(rt,N)=1$ and $2\max(r,t)<N$.
+Supply a unit $X$ satisfying $X^2=r/t\bmod N$. A public sign
+$e\in\{1,-1\}$ can be computed in polynomial bit time. Given $X$,
+one can then compute either a proper factor of $N$ or a primitive
+integer point with
+\[
+ ta^2-rb^2=eNc^2,\qquad a/b=X\pmod N,
+\]
+\[
+ 0<|a|\le\sqrt{Nr},\qquad
+ 0<|b|\le\sqrt{Nt},\qquad
+ 0<|c|\le\sqrt{rt},\qquad \gcd(b,N)=1.
+\]
+The point construction has polynomial bit cost and uses no
+factorization of $N$.
+\end{theorem}
+
+\begin{proof}
+The supplied square implies equality of the Jacobi symbols
+$(r/N)=(t/N)$. Reciprocity gives
+$\chi=(N/r)=(N/t)$ and $\delta=(t/r)=-(r/t)$.
+Set $e=\chi\delta$. Then $eN/t$ is a square modulo $r$, and
+$-eN/r$ is a square modulo $t$. Compute roots
+$v^2=eN/t\bmod r$ and $w^2=-eN/r\bmod t$ at these known
+prime moduli.
+
+Take the lattice defined by
+\[
+ a=Xb\pmod N,\qquad a=vc\pmod r,\qquad b=wc\pmod t,
+ \qquad a+b+c=0\pmod2.
+\]
+Its index is $2Nrt$. The first three congruences have index $Nrt$
+by CRT, and adding $(Nrt,0,0)$ changes parity. On this lattice
+$Q=ta^2-rb^2-eNc^2$ is divisible by $2Nrt$. The positive form
+$G=ta^2+rb^2+Nc^2$ gives weighted covolume $2(Nrt)^{3/2}$.
+The three-dimensional Hermite bound $\gamma_3=2^{1/3}$ therefore
+gives a shortest nonzero vector with $G\le2Nrt$.
+
+Every shortest vector has $Q=0$. Otherwise $|Q|\le G$ and
+divisibility force $Q=\pm G=\pm2Nrt$. For $e=1$, $Q=G$
+forces $b=c=0$, hence $Nr\mid a$, which is too long.
+The equality $Q=-G$ forces $a=0$, hence $N\mid b$.
+A nonzero $b$ gives $G\ge rN^2>2Nrt$. If $b=0$,
+the two prime certificates force $rt\mid c$, again too long.
+For $e=-1$, the negative axis forces $Nt\mid b$.
+The other boundary has $b=0$ and $N\mid a$.
+The inequality $N>2r$ excludes a nonzero $a$, after which
+$rt\mid c$ gives the same contradiction.
+
+On an isotropic vector $G$ is twice its single-sign term, yielding
+the three displayed bounds. Distinct-prime valuations exclude
+$c=0$ and exclude either of the other coordinates being zero.
+An integral basis is obtained by HNF. Exact LLL with parameter
+$3/4$ followed by the 175 coefficient tuples in
+$[-3,3]\times[-2,2]^2$ finds a shortest vector in the weighted
+Gram matrix. For the squared Gram--Schmidt lengths $\ell_i$, the bounds
+$\ell_2\ge\ell_1/2$, $\ell_3\ge\ell_1/4$ and size reduction
+give these coefficient bounds for every shortest vector.
+
+Since $0<|b|<N$, a nonunit $\gcd(b,N)$ is proper.
+Otherwise the common integer content of the coordinates is a unit
+modulo $N$. Dividing by it preserves $a/b=X$ at every native
+prime power and gives the required primitive point.
+\end{proof}
+
+For $r,t\asymp\sqrt N$, the first two coordinates are
+$O(N^{3/4})$ and the third is $O(N^{1/2})$. Their complete
+factorizations can therefore be requested in a reduction that
+explicitly allows adaptive factorizations of inputs below $N^\alpha$
+for a fixed $\alpha>3/4$. These calls are unnecessary for constructing
+the point itself. The equation has signed squarefree carry $e$.
+Its acquisition is correlated with $X$, so a rarity estimate for
+independently sampled numerical rows does not apply.
+
+\begin{proposition}[Recovery from a point found without the root]
+\label{prop:unmarkedconic}
+Suppose $N$ has at least two distinct prime divisors, and the supplied
+$X$ is uniform on its full root fiber conditional on the public
+$N,r,t,e,v,w$ and any other disclosed data. Withhold $X$.
+A procedure that returns a verified nonzero rational point of the
+conic with probability $\eta$, using only this public input and
+independent coins, yields a proper factor with probability at least
+$\eta(1-2^{1-\omega(N)})\ge\eta/2$.
+The source, failed calls, written output and verification are charged.
+\end{proposition}
+
+\begin{proof}
+Clear denominators and divide out the integer content. Test the gcd
+of each coordinate with $N$. If none is proper and $b$ were a
+nonunit, then $N\mid b$. The equation would imply
+$\rad(N)\mid a$, so absence of a proper gcd would give $N\mid a$.
+It would then imply $N\mid c^2$, and the same gcd test would give
+$N\mid c$, contradicting primitivity. Thus $b$ is a unit and
+$Y=a/b$ is a root of $r/t$ modulo $N$. Conditional on the
+returned point, $X$ remains uniform among its $2^{\omega(N)}$
+roots. Except for the two choices $X=\pm Y$, a gcd of $X-Y$
+or $X+Y$ separates native prime powers.
+\end{proof}
+
+For example, take $N=4028033=2003\cdot2011$, $r=131$, $t=139$.
+The public sign is $e=-1$. Both $(303,358,1)$ and $(843,1234,5)$
+satisfy $139a^2-131b^2=-Nc^2$. Their native roots are
+$348797$ and $2810484$, whose difference and sum have gcds
+$2003$ and $2011$ with $N$. These are exact identities, with no
+claim about the frequency of independently finding such points.
+
+Theorem~\ref{thm:signedconic} obtains a point by using $X$ in its
+lattice. Disclosing that point reveals $X=a/b$. Proposition
+\ref{prop:unmarkedconic} instead requires a point constructed while
+$X$ remains withheld. An all-input implementation of this independent
+recovery interface at total cost $\exp(O(Q_N))$ remains open.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
@@ -1084,6 +1212,10 @@ remains open.
 Theorem~\ref{thm:affine} supplies positive relations using shrinking
 cofactors, but its balanced-input limitation leaves the acquisition
 of a useful cancellation or a new CRT sign comparison unresolved.
+Theorem~\ref{thm:signedconic} additionally supplies exact signed-input
+representations. Its independent point-recovery interface in
+Proposition~\ref{prop:unmarkedconic} remains a separate acquisition
+problem.
 
 \appendix
 \section{Repair of a smooth local target on a rational quadric}\label{sec:repair}
@@ -1204,6 +1336,13 @@ Sections 1--2.
 \emph{Positive Affine Relations with Prescribed Divisors and
 Protected Square Roots}, research note, 11 December 2026.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/57c411fb41fe844348e20058475dfd67247eb244/research/2026-12-11-231330-454531Z-hourly-2fe4ba96d4df/positive-affine-relations-with-prescribed-divisors-and-protected-square-roots.md}{Archived statement and proof}, Sections 1--5.
+\bibitem{cremonarusin} J. E. Cremona and D. Rusin,
+\emph{Efficient Solution of Rational Conics}, Sections 2.2 and 2.6.
+\url{https://johncremona.github.io/papers/conics.pdf}.
+\bibitem{signedconic} Semiprime Research Project,
+\emph{Short Representations of a Signed Input from Marked Prime Ratios},
+research note, 11 December 2026, Sections 1--3.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/f0a0741379a3dacb3c23c7cec8c7d683b2bf5c73/research/2026-12-11-234423-044140Z-hourly-c323c68cdc6e/short-representations-of-a-signed-input-from-marked-prime-ratios.md}{Archived statement and proof}.
 
 \end{thebibliography}
 \end{document}
