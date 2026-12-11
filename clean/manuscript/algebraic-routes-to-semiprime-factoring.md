@@ -4,7 +4,7 @@
 
 *Thanksgiving, 2026*
 
-**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript has reached §338 and the registered development has 290 modules. This document does not supersede those later results or their current research targets. The later shared-predecessor subsection in Route V records two ordinary proofs archived at commit `33aaf2a`. It is outside the historical Lean and prototype selection. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
+**Historical scope.** This is a selected synthesis of commit `a4af522`, through §237 of the development manuscript. Its 55-module extraction is a historical subset, not the full current formalization. At review baseline `5e9fff8`, the main manuscript has reached §338 and the registered development has 290 modules. This document does not supersede those later results or their current research targets. The later shared-predecessor subsection in Route V records ordinary proofs from the linked archive articles. It is outside the historical Lean and prototype selection. The summaries below distinguish ordinary proofs, literal finite Lean statements, and supplied Python prototypes.
 
 ---
 
@@ -217,6 +217,8 @@ t\parallel N-1,\qquad G=th,\qquad 1\le h\le(\log X)^4.
 $$
 
 Bombieri–Vinogradov supplies the prime pairs. Elementary gcd-tail and valuation exclusions give the stated $h$ and exact divisibility. Thus $G=N^{1/4}(\log N)^{O(1)}$, but its part supported on primes below $t$ is only polylogarithmic. Supplying $t$, or a factorization of $N-1$ from which it can be selected, gives polynomial-bit recovery. Ordinary unskipped Fermat search takes $\Omega(X)$ steps on this family because $q-p\gg X$. The count applies at each sufficiently large scale. For inputs at the critical scale of $G$, obtaining a suitable multiple within the target cost remains open. Inputs with smaller $G$ need a separate argument because their overlap cannot reach the required threshold.
+
+The follow-up [smooth-overlap article](https://github.com/sashakolpakov/wimmelbilder/blob/e545c437e4bf6073b3ef494c4f44236c211f000e/research/2026-12-11-203841-913619Z-hourly-d6dc5e9a486e/smooth-overlap-among-critical-shared-predecessors.md) studies the uniform population of all prime pairs in these bands conditioned on $R\le G\le2R(\log X)^4$, with no prescribed residue classes. Writing $m_B$ for the full $B$-smooth part and $H=(N-1)/G$, it proves $\Pr(G_B>B^u)+\Pr(H_B>B^u)\ll e^{-u}$ for $B\ge e^4$, $u\ge0$ and $B^{u+1}\le X^{1/10}$. At $B=\exp(cQ_N)$ for fixed $c>0$, this gives $\log G_B=o(\log N)$ and $\log(N-1)_B=o(\log N)$ with probability $1-o(1)$. On those inputs, every subproduct of the raw smooth part fails the overlap threshold needed by the target-cost overlap bound. Keeping the whole remaining cofactor gives $S=N^{1-o(1)}$ and $Y\le N^{1/8+o(1)}$, even granting all of $G$ as overlap. These statements concern that completion bound and leave other uses of the data open.
 
 ## 7. Proved Obstructions and Open Problems
 
