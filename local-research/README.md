@@ -2,7 +2,7 @@
 
 This folder collects the experiments developed in this conversation. It is separate from the original `wimmelbilder` repository sources. The experiments were developed against commit `a33367d68a72ae601455b01ccdd9b9d6975db3b6`; upstream notes and formalizations remain in their original locations. Everything described here is research, not a released package.
 
-The original question is whether the complete classical expected factorization bound can be improved from the L_N[1/3] scale to L_N[1/4]. **None of the experiments here establishes that improvement.** Some are exact mathematical identities or checked certificates; others are small benchmarks or negative controls. These categories must not be conflated.
+The research goal is an all-input classical expected-time factorization algorithm in L_N[1/4,O(1)], improving on the heuristic NFS scale L_N[1/3,c]. **None of the experiments here establishes that improvement.** Some are exact mathematical identities or checked certificates; others are small benchmarks or negative controls. These categories must not be conflated.
 
 The [post-merge audit](reports/post-merge-audit.md) binds the review to merge `1126f7220dbf766df6f49cfd998a790f73747cba` and separates exact identities and certificates from author-reported numerical results. It records the missing source-law and useful-relation bounds for the target. Numerical summaries below are author-reported; raw result files and test-run logs are not committed. The audit did not rerun experiments or tests.
 
