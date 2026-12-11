@@ -1,6 +1,6 @@
 # Source and review index
 
-The archived files preserve their original bytes, including original local links. Use this index to locate those dependencies portably. The current companion manuscript cites the reviewed sources directly.
+The archived files preserve their original bytes, including original local links. Use this index to locate those dependencies portably. The current companion manuscript cites the reviewed sources directly. The [recovery manifest](RECOVERY_MANIFEST.json) records this archive’s distinct provenance schema.
 
 - [a-canonical-clifford-overorder-for-a-ternary-smith-one-n-n-lattice-discussion.md](sources/a-canonical-clifford-overorder-for-a-ternary-smith-one-n-n-lattice-discussion.md) — 11074 bytes; SHA-256 `8438f838edd52622f57a41797019b6edff9d3f763594546e0f889389a9acd6a9`.
 - [a-free-hyperbolic-eight-block-from-a-native-ternary-seed-discussion.md](sources/a-free-hyperbolic-eight-block-from-a-native-ternary-seed-discussion.md) — 7248 bytes; SHA-256 `43ffb42bdff038d0aa055c608e712af4cb74d07e1fb15931e5562d5ab37e3b79`.

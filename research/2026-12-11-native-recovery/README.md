@@ -1,6 +1,6 @@
 # Native sources and interruption recovery, 11 December 2026
 
-This snapshot preserves the current native quaternion and finite-torus sources, their review receipts and linked local Markdown dependencies. The [index](INDEX.md) supplies portable locations; the [manifest](SOURCE_MANIFEST.json) records original paths, byte counts and SHA-256 hashes. Original source bytes, including original local links, are preserved.
+This snapshot preserves the current native quaternion and finite-torus sources, their review receipts and linked local Markdown dependencies. The [index](INDEX.md) supplies portable locations; the [manifest](RECOVERY_MANIFEST.json) records original paths, byte counts and SHA-256 hashes. Original source bytes, including original local links, are preserved.
 
 The current [reference manuscript, MS420](../../manuscript/conditional-annihilators-and-feedback.md#ms420-native-joint-sources-and-factor-revealing-selection) and [preprint-style companion](../../manuscript/native-quaternion-sources-and-factor-recovery.pdf), with [LaTeX source](../../manuscript/native-quaternion-sources-and-factor-recovery.tex), explain the reviewed results. They do not claim a complete all-input expected L[1/4,O(1)] factoring algorithm.
 
