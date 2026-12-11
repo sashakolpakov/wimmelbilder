@@ -38,7 +38,10 @@ Hamilton order produces a promised one-row real-Gram compression
 problem: every instance has a short native solution, but one solution
 reveals a nontrivial square-root comparison with constant probability.
 The last reduction uses separately proved exact-norm and smooth-repair
-algorithms, whose contracts are stated explicitly. These results identify
+algorithms, whose contracts are stated explicitly. An indexed extension
+shows that finding any unit square root in a short random interval also
+suffices, with the cost measured conditionally on nonempty intervals.
+These results identify
 constructive sources and precise remaining operations. They do not
 establish an all-input classical expected $\Lquarter$ factoring algorithm.
 \end{abstract}
@@ -456,11 +459,92 @@ $\prod_{p\mid N}(1-2/(p-1))$. For $p\geq5$ each factor is at least
 $(1-1/p)^4$, and \eqref{eq:card} bounds their product below by
 $(L+1)^{-4}$. Thus no rare private preprocessing is hidden.
 
+\subsection{An indexed extension of the private-root comparison}
+
+The compression proof compares a returned root with a private root of
+the same public residue. The following extension lets a finder choose
+which member of a short interval to solve. It extends the classical
+square-root reduction \cite[Section 12.5.3]{shoup}.
+
+\begin{theorem}[Finding any root in a short interval]\label{thm:interval}
+Fix an odd $N$ with $d=\omega(N)\geq2$ and a width $1\leq W\leq N$.
+A finder receives only $N,W$ and a start $b$ for the cyclic interval
+$b+\{0,\ldots,W-1\}\pmod N$, whose stride is fixed at one.
+A valid output is an index $i$ and a unit residue $y$ satisfying
+$0\leq i<W$ and $y^2=b+i\pmod N$.
+Suppose that, over uniform starts conditioned on the interval containing
+a unit square, its success probability is at least $\tau>0$ and its
+mean bit cost is at most $T$, with fresh internal randomness.
+Its behavior on empty intervals is unrestricted.
+
+Then expected work
+\[
+ O\!\left(\frac{W(T+\operatorname{poly}(L))}{\tau}\right)
+\]
+produces one independent fair CRT sign comparison. Expected
+$O(\log(2+L))$ such comparisons give full verified factorization
+using this finder at the same modulus $N$. Thus
+$W,T,1/\tau\leq\exp(O(Q_N))$ suffice for the quarter-scale target,
+if such a finder is acquired. No distribution on its returned indices
+or root orientations is assumed.
+\end{theorem}
+
+\begin{proof}
+Let $z_b$ count the soluble indices, and write
+\[
+ r=2^d,\qquad \beta=\frac{\varphi(N)}{Nr},\qquad
+ \alpha=\Pr_b(z_b>0),\qquad
+ P_+=\Pr_b(\text{valid output})\geq\alpha\tau,
+\]
+where $b$ is uniform in these probabilities. Every unit square has
+exactly $r$ unit roots, and $\E_bz_b=W\beta$.
+Choose a private uniform unit $x$ and an independent uniform
+$j\in\{0,\ldots,W-1\}$. Submit $b=x^2-j\pmod N$.
+The resulting start has density $z_b/(W\beta)$ relative to uniform
+starts. Given $b$, the index $j$ is uniform among its soluble indices.
+Given both, $x$ is uniform among the roots at that index, independently
+of the finder's output. Consequently the density cancels exactly:
+\begin{equation}\label{eq:interval-match}
+ \Pr(\text{valid output and }i=j)
+ =\E_b\frac{z_b}{W\beta}
+       \frac{\Pr(\text{valid output}\mid b)}{z_b}
+ =\frac{P_+}{W\beta}.
+\end{equation}
+The summand is zero when $z_b=0$. The planted experiment never calls
+the finder there.
+
+Since $z_b\leq W$, the mean cost of a planted call is at most
+$\alpha T/\beta$. Its sampling and verification overhead is absorbed
+by $\alpha\operatorname{poly}(L)/\beta$, because $\alpha\geq\beta$.
+Fresh trials until a match therefore cost at most the claimed ratio
+of mean attempt cost to match probability. This renewal calculation
+does not require duration and success within one attempt to be
+independent, nor a uniform cost bound on individual starts.
+
+At a match, $xy^{-1}$ is uniform among the square roots of one,
+conditional on the public interval and the returned answer. Thus
+$\gcd(x-y,N)$ retains each full prime-power component independently
+with probability $1/2$. It is proper with probability $1-2/r\geq1/2$.
+For independent matches, any two distinct supports have identical
+comparison histories after $k$ matches with probability $2^{-k}$.
+A union bound gives expected $O(\log(2+d))$ matches until all supports
+are separated. Primality and integer-root tests certify the resulting
+prime-power blocks. Powers of two and inputs with only one prime
+support are handled by ordinary preprocessing.
+\end{proof}
+
+Both reductions use the hidden CRT signs of a private root.
+Theorem~\ref{thm:compression} obtains a comparison from a promised
+one-row output. Theorem~\ref{thm:interval} obtains one when a finder
+produces a verified root at the planted index. Constructing either
+output at quarter-scale cost remains open.
+
 \section{The remaining quarter-scale step}
 
 Theorem~\ref{thm:poly} is a constructed joint source with a paid
-numerical-degree bound. Theorems~\ref{thm:filter} and
-\ref{thm:compression} are precise receiver reductions. They identify
+numerical-degree bound. Theorems~\ref{thm:filter},
+\ref{thm:compression}, and \ref{thm:interval} are precise receiver
+reductions. They identify
 operations whose acquisition within $\exp(O(Q_N))$ would settle the
 all-input target, but provide no such acquisition. In particular:
 \begin{itemize}
@@ -499,6 +583,8 @@ Promised one-row compression source & \texttt{5cff433bc0121881}
 The explicit-$C$ existence proof in Theorem~\ref{thm:compression}
 uses the reviewer-suggested adjugate construction, avoiding a separate
 small-zero theorem needed for a more general unknown-isometry version.
+The proof of Theorem~\ref{thm:interval} is given above. Its archived
+source has SHA-256 prefix \texttt{6ce7b2d118c8c6ce}.
 
 \begin{thebibliography}{99}
 \bibitem{aem} L. M. Adleman, D. R. Estes, and K. S. McCurley,
@@ -516,6 +602,9 @@ Erd\H{o}s--Tur\'an--Koksma inequality.
 \bibitem{pollack} P. Pollack, \emph{Not Always Buried Deep},
 Theorem 4.9, three-square theorem.
 \url{https://www.pollack-math.net/NABDofficial.pdf}.
+\bibitem{shoup} V. Shoup, \emph{A Computational Introduction to
+Number Theory and Algebra}, version 2.1, Section 12.5.3.
+\url{https://www.shoup.net/ntb/ntb-v2_1.pdf}.
 \bibitem{torus} Research archive, \emph{Joint Polynomial Tilts of
 Native Residual Norm Tori}.
 \href{../research/2026-12-11-native-recovery/sources/joint-polynomial-tilts-of-native-residual-norm-tori-discussion.md}{Archived source and proof}.
