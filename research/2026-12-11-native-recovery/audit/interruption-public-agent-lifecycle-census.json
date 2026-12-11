@@ -1,0 +1,1689 @@
+{
+  "source": "/Users/sasha/.codex/sessions/2026/12/06/rollout-2026-12-06T22-35-16-01a24e91-f095-7901-9bcd-6ce96cb22e5d.jsonl",
+  "source_bytes_at_start": 571030234,
+  "lines_streamed": 152447,
+  "malformed_lines": 0,
+  "filter": "Only public SubAgentActivity lifecycle fields and inter-agent handoff messages; reasoning and summaries excluded.",
+  "agents": {
+    "native_class_correlation": {
+      "agent_path": "/root/native_class_correlation",
+      "threads": {
+        "01a262e3-26a7-75c2-8183-0ff7baed7044": {
+          "first_seen": "2026-12-11T02:16:24.336Z",
+          "last_seen": "2026-12-11T06:56:42.295Z",
+          "kinds": {
+            "started": 1,
+            "interacted": 99,
+            "completed": 15
+          }
+        }
+      },
+      "public_messages": 189,
+      "first_public_timestamp": "2026-12-11T02:17:33.466Z",
+      "last_public_timestamp": "2026-12-11T06:55:51.588Z",
+      "referenced_paths": [
+        {
+          "path": "/tmp/a-free-hyperbolic-eight-block-from-a-native-ternary-seed-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/common-principal-padding-kernels-and-native-determinant-ratios-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/comparing-two-public-compressions-of-one-native-determinant-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/dot-product-readouts-from-full-real-four-gram-fibers-native-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/exact-relative-picard-classes-and-native-triangle-relations-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factored-genus-presentations-and-orientation-diamonds-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factored-source-comparisons-and-split-pole-projections-in-a-native-ideal-bank-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factoring-from-a-few-certified-odd-power-captures-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/full-native-glues-with-a-factored-discriminant-correction-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/gcd-free-native-ideal-banks-and-their-certified-vertex-relations-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/native-genus-lifts-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/native-two-cayley-lifts-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/partial-hermitian-gluing-and-factored-short-line-support-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/pr4-pairing-and-incidence-aware-native-carrier-relations-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/radical-short-vectors-and-small-corrections-for-a-native-determinant-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/real-four-dimensional-gram-sampling-and-its-picard-translation-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/same-ruling-native-glues-and-their-corrected-spinor-halves-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/short-lines-in-the-acquired-rank-two-native-hermitian-lattice-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-joint-marks-native-independent-whole-review.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-11T06:51:12.493Z",
+          "message_id": "amsg_01a263de-c0ed-71d0-946f-1ce5dd4d6e39",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:26.562Z",
+          "message_id": "amsg_01a263e0-cca2-7460-9743-14fd64967d27",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:54:15.972Z",
+          "message_id": "amsg_01a263e1-8da4-72d3-8366-f309a46113dd",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:55:15.538Z",
+          "message_id": "amsg_01a263e2-7652-7453-b7f3-8d985d8ea2dc",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:55:44.933Z",
+          "message_id": "amsg_01a263e2-e924-7713-b321-34f93457725f",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:55:51.588Z",
+          "message_id": "amsg_01a263e3-0324-7c52-bada-1355651eef60",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/native_class_correlation\nPayload:\n\n"
+        }
+      ]
+    },
+    "quadratic_square_root_supplier": {
+      "agent_path": "/root/quadratic_square_root_supplier",
+      "threads": {
+        "01a262f6-45bf-7170-ba65-eaa2f7aa8058": {
+          "first_seen": "2026-12-11T02:37:18.660Z",
+          "last_seen": "2026-12-11T06:55:28.554Z",
+          "kinds": {
+            "started": 1,
+            "completed": 18,
+            "interacted": 92
+          }
+        }
+      },
+      "public_messages": 198,
+      "first_public_timestamp": "2026-12-11T02:38:26.574Z",
+      "last_public_timestamp": "2026-12-11T06:56:07.392Z",
+      "referenced_paths": [
+        {
+          "path": "/tmp/a-canonical-clifford-overorder-for-a-ternary-smith-one-n-n-lattice-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/cayley-quaternions-and-the-native-radical-depth-test-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/closure-compatible-octonion-gluing-of-a-native-hermitian-shape-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/coherent-doubled-reference-quadratic-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/coherent-rulings-principal-triality-quadratic-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/compression-ledger-and-phase-loops-quadratic-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/decoding-a-native-denominator-crossing-in-the-canonical-quaternion-order-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factored-genus-presentations-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factored-source-comparisons-independent-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/factoring-from-full-odd-rank-quadratic-stable-overlattices-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/fixed-bank-certificates-for-native-class-halving-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/free-ramified-rank-three-hermitian-shapes-with-a-dependent-third-row-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/gcd-free-native-ideal-banks-stopping-corollary-receipt.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/known-root-conic-parametrization-audit-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/known-support-phase-reflections-of-a-partially-glued-hermitian-lattice-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/ordinary-geometric-half-comparison-quadratic-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/oriented-class-halving-independent-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/pr4-integration-independent-static-receipt.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/private-native-square-roots-independent-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/quadratic-hermitian-projection-of-a-stable-hurwitz-completion-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rational-orthogonal-gauge-changes-and-corrected-native-spinor-halves-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/scalar-and-known-prime-resets-of-partially-glued-hermitian-metrics-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/simultaneous-quadratic-stability-in-two-row-hurwitz-completions-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/trace-constrained-normalizer-couplings-and-forced-quinary-cancellation-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-cayley-native-lift-quadratic-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-joint-marks-and-one-right-projector-in-stable-modules-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-written-poles-and-their-exact-quaternion-contraction-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/uniform-skew-charts-in-the-native-quinary-intersection-discussion.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-11T06:51:47.976Z",
+          "message_id": "amsg_01a263df-4b88-7960-b702-98f1c26b626a",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:52:18.295Z",
+          "message_id": "amsg_01a263df-c1f7-7fc2-9720-0922c121af19",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:52:57.368Z",
+          "message_id": "amsg_01a263e0-5a98-76c0-929f-315c73effe4b",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:54:58.971Z",
+          "message_id": "amsg_01a263e2-359b-73e3-9463-b4a26e017f64",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:55:44.931Z",
+          "message_id": "amsg_01a263e2-e923-7d52-97fe-aec744085578",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:56:07.392Z",
+          "message_id": "amsg_01a263e3-40e0-7253-9bb9-8abd4665520a",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/quadratic_square_root_supplier\nPayload:\n\n"
+        }
+      ]
+    },
+    "ramified_sector_supplier": {
+      "agent_path": "/root/ramified_sector_supplier",
+      "threads": {
+        "01a262d9-9498-7810-a2e3-3a1154a94b30": {
+          "first_seen": "2026-12-11T02:05:56.950Z",
+          "last_seen": "2026-12-11T06:52:40.876Z",
+          "kinds": {
+            "started": 1,
+            "interacted": 89,
+            "completed": 27
+          }
+        }
+      },
+      "public_messages": 217,
+      "first_public_timestamp": "2026-12-11T02:07:59.169Z",
+      "last_public_timestamp": "2026-12-11T06:56:54.526Z",
+      "referenced_paths": [
+        {
+          "path": "/tmp/boundary-and-interior-quaternion-paths-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/canonical-clifford-overorder-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/coherent-doubled-references-and-their-absolute-pure-spinor-lines-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/coherent-rulings-and-principal-triality-planes-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/compact-pure-spinor-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/direct-rational-norm-dependency-census-independent-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/even-path-likelihoods-on-paid-odd-path-randomness-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/even-rank-uniform-submodules-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/exact-native-quaternion-normalizers-from-smooth-quinary-targets-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/five-variable-isotropy-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/forced-quinary-minimization-at-native-quaternion-norms-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/free-hyperbolic-eight-block-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/growing-star-and-shared-projection-graph-exact-byte-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/growing-star-samplers-and-content-sector-updates-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/left-row-and-right-row-restrictions-in-quaternion-frames-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/legendre-encoded-path-window-independent-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/literal-pfaffian-ideal-square-roots-and-conductor-guards-audit.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/mixed-and-ramified-stability-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/multiple-short-norm-representatives-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/paid-two-block-gibbs-steps-for-ramified-three-row-marks-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/pr4-pairing-and-incidence-aware-native-carrier-relations-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/prescribed-native-ray-carriers-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/radical-pfaffian-small-correction-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/ramified-sign-selectors-and-a-paid-mixed-torus-sampler-author-receipt.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/ramified-sign-selectors-and-a-paid-mixed-torus-sampler.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rational-gauge-corrected-halves-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/real-unit-neighbors-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/scalar-hermitian-reset-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/simultaneous-quadratic-stability-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/ternary-chart-choices-after-forced-quinary-minimization-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/triality-plane-from-an-integral-quadratic-complex-structure-discussion.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-cayley-native-lift-ramified-sector-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/two-mark-projector-independent-whole-review.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/unary-squareclasses-through-norm-one-deflation-audit.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/unrestricted-prime-or-two-prime-progression-audit.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-11T06:49:46.428Z",
+          "message_id": "amsg_01a263dd-70bc-7060-ba71-d54a381c08e1",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:52:18.297Z",
+          "message_id": "amsg_01a263df-c1f9-7320-8ba4-d77cafab92c4",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:52:36.510Z",
+          "message_id": "amsg_01a263df-d42e-7be0-bdc6-bdc172a15a4b",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\nWhole-file audits passed for the correlated-square glue, conic coupling tests, and final joint polynomial tilt (`12050B / 0864750d`).\n\nThe tilt is genuinely acquired, with density bounded by \\(2^r(D+1)^{4r}\\). For fixed \\(r\\), quarter-budget degree cannot amplify the tested zero-norm incidence from \\(O(1/p)\\) to the required rate.\n\nThe paid conic path cancels interior corrections and incidences together, leaving the endpoint correction. No odd-incidence cancellation or all-input factoring bound was obtained."
+        },
+        {
+          "timestamp": "2026-12-11T06:53:42.139Z",
+          "message_id": "amsg_01a263e1-097b-7de0-ae47-85d521c7d03f",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:55:51.587Z",
+          "message_id": "amsg_01a263e3-0322-7480-9f03-a51f3d13e410",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-11T06:56:54.526Z",
+          "message_id": "amsg_01a263e3-f8fe-7af3-a6db-f04b2e4e6e35",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/ramified_sector_supplier\nPayload:\n\n"
+        }
+      ]
+    },
+    "analytic_supplier_review": {
+      "agent_path": "/root/analytic_supplier_review",
+      "threads": {
+        "01a252d0-aca3-7e83-9eb7-bb3316d72ebf": {
+          "first_seen": "2026-12-07T23:22:17.146Z",
+          "last_seen": "2026-12-09T05:19:59.206Z",
+          "kinds": {
+            "started": 1,
+            "completed": 174,
+            "interacted": 456,
+            "interrupted": 1
+          }
+        }
+      },
+      "public_messages": 793,
+      "first_public_timestamp": "2026-12-07T23:23:01.596Z",
+      "last_public_timestamp": "2026-12-09T05:19:59.240Z",
+      "referenced_paths": [
+        {
+          "path": "/Users/sasha/rumor/fine-relative-sums-of-signed-binary-powers-on-an-integer-interval.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/full-product-relations-and-outside-bit-lists.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/local-order-multiples-and-polynomial-exponent-coverage.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-class-masks/pooled-class-number-congruences.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-class-masks/predecessor-exponent-acquisition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-fixed-input-torsion/bounded-local-order-search.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-cosets-of-product-phase-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/apr-subgroup-small-divisor-height.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/beta-prime-bump-kernels-and-the-remaining-product-phase.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/binary-power-aggregate-sources-and-shift-recurrences.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/binary-power-real-affine-sums-by-midpoint-abel-plana.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/complete-character-batches-for-a-dyadic-affine-feature.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/complete-inverse-graph-contractions-with-multiplicative-characters.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/confluent-cauchy-power-determinants-and-factor-candidates.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/convex-cubic-residual-selectors-without-coefficient-height.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/correlated-gaussian-modes-over-divisors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/digit-valuation-pruning-for-sparse-dwork-contractions.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/exact-feature-spans-on-convex-lattice-caps.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/explicit-short-bases-for-rational-evaluation-lattices.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/explicit-visible-profiles-on-a-dyadic-product-guard.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-candidates-from-log-convex-digit-profiles.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-candidates-from-signed-common-power-reciprocals.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-recovery-from-one-unmodulated-window-mass.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-recovery-from-positive-affine-resolvents.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factored-resonances-with-an-input-dependent-even-modulus.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/galois-point-counting-and-unfactored-composite-coefficients.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/high-cusps-of-the-original-inverse-heat-table.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/implicit-gram-mixing-and-prime-agreement-moments.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/local-order-hits-from-rounded-fermat-exponents.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/low-conductor-parts-of-free-carry-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/metric-and-dimension-of-product-gram-algebras.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/normalized-dyadic-divisor-jets.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/odd-modulus-cancellation-for-completed-cusp-modes.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/one-global-weighted-binary-power-sum-and-factorization.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/periodic-inverse-kernels-and-weighted-phase-baseline.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/positive-gamma-expansions-and-hybrid-affine-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/quasiconvex-weights-on-folded-digit-rectangles.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/ramanujan-rows-and-eisenstein-coefficient-extraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/rational-product-weights-and-exact-source-height.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/relative-counting-and-boundary-transfer-for-four-free-squares.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/sharp-gaussian-moments-and-prime-agreement-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/sieving-the-row-and-the-quotient-in-labeled-fourier-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/sparse-dual-contrasts-of-broad-resolvents.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/summing-a-full-line-of-displaced-factor-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/uniform-integer-sphere-sampling-in-variable-dimension.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/weighted-divisor-coefficients-and-singleton-primes.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/carry-state-compiler-path.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/gaussian-mask-quadratic-acquisition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/rational-gaussian-theta-acquisition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/single-carry-lattice-generating-function.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/squared-product-gaussian-target.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-affine-outside-window-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-approximate-beta-word-transition-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-beta-mixture-of-convex-affine-queries-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-binary-power-aggregate-source-audit-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-discovering-affine-seeds-for-product-closure-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-discovering-sparse-product-observables-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-fractionally-tilted-quaternion-ideal-intersections-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-full-cylinder-exclusions-for-product-energy-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-joint-numerator-fejer-refreshes-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-local-frequency-groups-for-full-product-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-low-key-modular-fiber-census-appendix-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-marked-quaternary-receiver-and-ternary-mass-invoices-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-nonzero-numerator-conditioning-v3.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-phase-weighted-quasiconvex-energies-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-polynomial-operations-on-full-residue-profiles-v4.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-positive-gamma-expansions-and-hybrid-affine-sums-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-primitive-seeds-and-uniform-four-square-conditionals-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-relative-cubic-moments-of-the-reciprocal-trace-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-single-weighted-scalar-from-binary-powers-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-symmetric-grade-moment-factor-receiver-v2.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-09T05:10:19.702Z",
+          "message_id": "amsg_01a25934-92d8-77e2-a4f8-ef98d4bdc36b",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\nFrozen draft: [marked receiver and mass invoices](/tmp/rumor-marked-quaternary-receiver-and-ternary-mass-invoices-v1.md), **12127 B**, SHA `8616a3ad\u2026`; root whole-pass, independent review pending.\n\nChecked results:\n\n- Exact marked receiver-genus sampling costs expected polynomial bit work, including even \\(H\\).\n- Conditioning on the original quaternary lattice succeeds at most \\(n^{-3/2+o(1)}\\).\n- The frame-complement mass is \\(n^{1+o(1)}\\); independent birthday collisions require \\(n^{1/2+o(1)}\\) samples.\n- Exact saturated-frame count: \\(80\\kappa_nJ_2(n)\\).\n\nBeta\u2019s collision draft independently whole-passed unchanged. No experiments or edits to published sources. The all-input \\(L[1/4,O(1)]\\) target remains unachieved."
+        },
+        {
+          "timestamp": "2026-12-09T05:13:32.271Z",
+          "message_id": "amsg_01a25938-9d6f-7ac0-b6ef-a9e29d9998f6",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:13:46.521Z",
+          "message_id": "amsg_01a25938-a196-7762-88b2-a43c61195e19",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\nIndependent **WHOLE v4 + exact v1\u2192v4 diff PASS**.\n\nBound bytes: **19960 B /195 lines**, SHA256 `7f07ba6df8dac08eefcb38e9e091d01ec8ecd57efd29196addba43adc54b1aae`.\n\nThe new automorphism count, prime-power Smith argument, mass normalization, collision bounds and restricted certificate scope check. All three links and pins resolve. No corrections, edits or experiments."
+        },
+        {
+          "timestamp": "2026-12-09T05:19:18.519Z",
+          "message_id": "amsg_01a2593d-e5f7-71d0-a5e6-6629e37f00dc",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:19:42.243Z",
+          "message_id": "amsg_01a2593e-42a1-7ec0-acde-740b2a5e0416",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:19:59.240Z",
+          "message_id": "amsg_01a2593e-84ec-7640-998f-3c287f83498b",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/analytic_supplier_review\nPayload:\n**Principalization does not supply the missing mixed signs.** For a supplied principal ideal \\(I=\\mathcal O\\alpha\\), finding \\(\\alpha\\) is already deterministic polynomial-bit work through fixed-rank shortest vectors. Any other generator is \\(u\\alpha\\), with \\(\\operatorname{Nrd}(u)=1\\), so its norm squareclass is unchanged. This recovers the supplied transport rather than creating a new local branch. [Kirschmer\u2013Voight, Algorithm 6.3 and Proposition 6.9](https://arxiv.org/pdf/0808.3833)\n\nThe local formula checks at odd \\(p^a\\parallel n\\):\n\\[\nv_p(\\operatorname{sn}g)\\equiv\na\\,\\mathbf1_{\\det(g|A_{K,p})=-1}\\pmod2.\n\\]\nConsequently, on squarefree \\(n\\), good-norm principal returns retain all-positive signs; the norm-\\(n\\) branch gives all-negative signs.\n\nThe inspected algorithms do not acquire the needed mixed return:\n\n- Original KLPT uses a known prime-discriminant maximal order and prime-distribution heuristics. [Primary](https://arxiv.org/pdf/1406.0981)\n- Wesolowski gives GRH-conditional polynomial algorithms connecting supplied maximal-order types in \\(B_{p,\\infty}\\); this does not preserve or select the unknown level-\\(n\\) structure automatically. [Primary](https://arxiv.org/pdf/2111.01481)\n- Eriksen\u2013Leroux supplies a genuinely factor-free polynomial operation from **two supplied optimal orientations**. Its fixed-norm extension assumes a factorization oracle and heuristics. [Algorithm 4, Proposition 7 and Proposition 8](https://opencryptology.org/2024/146/versions/20240202T085726Z.pdf)\n\nThe remaining operation is constructing a marked principal return with a proper subset of bad-prime signs. No \\(L[1/4]\\) supplier for that operation emerged. No files changed or experiments run."
+        }
+      ]
+    },
+    "arith_route": {
+      "agent_path": "/root/arith_route",
+      "threads": {
+        "01a24e92-b7b9-7c53-b3f6-87a40ecbd63a": {
+          "first_seen": "2026-12-07T03:36:07.910Z",
+          "last_seen": "2026-12-07T19:29:43.204Z",
+          "kinds": {
+            "started": 1,
+            "completed": 145,
+            "interacted": 230
+          }
+        }
+      },
+      "public_messages": 488,
+      "first_public_timestamp": "2026-12-07T03:37:06.746Z",
+      "last_public_timestamp": "2026-12-07T19:29:46.046Z",
+      "referenced_paths": [
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/a-labelled-sample-for-one-mixed-root.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/affine-quadratic-conditioning-of-multiplication-phases.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/antidiagonal-carries-and-binary-rank-aggregates.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/artin-hasse-reparametrizations-and-modular-prefixes.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/artin-schreier-packing-of-integer-multiplication.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/binomial-elimination-for-weighted-character-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/canonical-idempotent-bits-by-crt-padding.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/canonical-lift-of-the-selected-character-projector.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/carry-means-and-public-controls.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/carry-spectrum-and-linear-last-square-control.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/centered-theta-duplication-and-the-first-carry-digit.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/cheap-jets-and-parity-sections-of-cyclic-quotients.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/compact-lifts-by-cardinal-spline-weights.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/composite-theta-coefficient-source-interface.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/constant-error-canonical-bit-receiver.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/cubic-naming-tables-and-reciprocity-grids.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/cyclic-norms-of-damped-theta-products.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/decoding-supplied-apr-tag-subgroups.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/digit-valuation-pruning-for-sparse-dwork-contractions.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/dyadic-gcd-products-and-factorial-batching.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/dyadic-group-ring-involutions-and-coefficient-cost.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/dyadic-resultant-receivers-for-the-cyclic-quotient.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/eta-logarithms-and-root-lattice-coefficient-recovery.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/exponent-row-compression-for-finite-field-counts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factored-pads-and-canonical-wrap-bits.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/fejer-width-transport-and-center-refresh.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/finite-fiber-divided-counts-and-torus-orbits.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/finite-index-toric-gauss-sums-at-binary-precision.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/finite-product-ratios-and-primitive-projectors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/folded-residue-permutations-and-conic-parity.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/frobenius-digit-states-for-the-gauss-determinant.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/galois-point-counting-and-unfactored-composite-coefficients.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/gaussian-interval-products-and-local-zero-removal.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/genus-densities-and-weyl-profiles-for-root-lattice-shells.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/global-and-modular-relations-for-gauss-columns.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/grouped-partial-products-and-dyadic-parity-gauges.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/holonomic-unit-counts-and-modular-window-isolation.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/idempotent-lifts-and-monomial-state-counts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/integral-carry-polynomials-and-proper-divisors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/integrating-a-prescribed-cell-of-the-periodized-square-power.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/inverse-arm-transfer-for-quadratic-unit-counts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/linear-lifts-and-zero-filters-for-quadratic-unit-counts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/low-weight-lifts-and-dyadic-states-for-the-divisor-sum.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/modular-unit-quadric-count-receivers.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/nilpotent-stride-interval-products-and-modulus-transfer.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/normalized-carry-family-product-jets.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/one-constant-coefficient-for-all-odd-inputs.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/orbit-parity-of-the-binary-norm-count.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/paired-source-lift-height-and-admission.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/parametric-carry-polynomials-and-specialization.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/parity-contractions-of-untagged-idempotent-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/periodized-quadratic-power-and-fejer-sampling.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/precision-and-walsh-receivers-for-quadratic-unit-counts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/prescribed-lag-samples-for-a-fixed-quadratic-conductor.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/prime-power-periods-and-quadratic-unit-count-coefficients.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/quadratic-folds-of-the-complete-slope-product.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/ramanujan-rows-and-eisenstein-coefficient-extraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/ramanujan-systems-and-finite-precision-coefficient-ambiguity.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/raw-hnf-residue-masses-and-hecke-actions.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/raw-square-interval-cross-term-bounds.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/real-part-variance-of-the-idempotent-parity-contraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/reciprocity-and-dirichlet-quotients-for-the-gauss-trace.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/same-record-folded-masks-and-local-character-signs.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/shared-chart-lift-band-estimates.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/shared-lag-estimates-for-spline-band-power.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/sharp-witt-sections-and-kloosterman-alias-contraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/short-factorial-and-geometric-multiples-of-divisor-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/tiny-quadratic-unit-count-ratios-and-local-characters.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/two-factored-offsets-in-a-prescribed-residue-class.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/unequal-fejer-parity-and-conditional-coarse-sampling.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/uniform-finite-field-point-counts-and-encoding-costs.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/unreduced-square-peaks-and-resolving-band-power.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/variance-of-sketched-fejer-power.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/weighted-divisor-coefficients-and-singleton-primes.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/weighted-input-coefficients-and-wire-elimination.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/weighted-residue-tags-and-apr-grids.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/weil-words-and-the-cyclic-quotient.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/witt-digit-sections-and-inverse-carry-counts.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-07T19:26:45.261Z",
+          "message_id": "amsg_01a251f8-cfe6-7860-9746-a2890eb2f25a",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/arith_route\nPayload:\nThe 6,533-byte draft passes the rank, probability, and strict-example checks. SHA-256 `bb208df72c89a7374b62463bf8034d2124ba03ebf1e297b5079ae0fe33df6721`.\n\nTwo interface details should be explicit before publication. Candidate bits must start as named coordinates or affine readouts so prefix constraints remain affine. Polynomial work should charge the number of active variables, or remove unused declared variables before counting. Neither clarification changes the theorem or its probability bound. No edits or target runs."
+        },
+        {
+          "timestamp": "2026-12-07T19:27:14.306Z",
+          "message_id": "amsg_01a251f9-7b82-7e50-a5df-1c76d4bd0cc0",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arith_route\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-07T19:27:14.308Z",
+          "message_id": "amsg_01a251f9-76cb-7af2-8e49-f4aca415494f",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/arith_route\nPayload:\nFinal version passes at 6,760 bytes, 47 lines, SHA-256 `1be6ac907f3912b63a6574e40e8e2ecf1c1d6607aba3a6d4e0c8ae5fe3323251`. The sole changed paragraph charges all listed variables and specifies affine candidate readouts. No edits or target runs."
+        },
+        {
+          "timestamp": "2026-12-07T19:29:14.560Z",
+          "message_id": "amsg_01a251fb-5140-7960-8dd4-913cc0a44107",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arith_route\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-07T19:29:35.445Z",
+          "message_id": "amsg_01a251fb-a2d5-7203-b571-3d312aec79f0",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arith_route\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-07T19:29:46.046Z",
+          "message_id": "amsg_01a251fb-c127-77b0-9bc6-6db7e45adb3c",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/arith_route\nPayload:\nA one-bit restriction can eliminate every Jacobi subcircuit on a surviving-prime branch. Compute \\(r=N\\bmod c\\) with a safe denominator on invalid inputs, and let \\(\\zeta\\) be its zero flag. When \\(\\zeta=1\\), the progression signs are automatically positive for eligible \\(c\\). Route a fixed safe denominator into the Jacobi circuits on that branch so exact gate propagation fixes and removes their entire computation. The guarded circuit still computes the original predicate.\n\nThe remaining branch is exactly the eligible divisors of \\(N\\), and it contains every prime divisor. Restoring division and square-root testing give an explicit \\(O(L^2)\\) residual quadratic-rank ceiling. Every branch witness gives a proper gcd, independently of the record law. The unpaid step is reducing the rank or directly solving this divisor core in \\(\\exp(O(Q_N))\\) bit work. No edits or target runs."
+        }
+      ]
+    },
+    "arithmetic_support_structure": {
+      "agent_path": "/root/arithmetic_support_structure",
+      "threads": {
+        "01a2527a-096d-7610-94d1-12cf678df490": {
+          "first_seen": "2026-12-07T21:47:39.595Z",
+          "last_seen": "2026-12-08T01:23:48.252Z",
+          "kinds": {
+            "started": 1,
+            "completed": 30,
+            "interacted": 53
+          }
+        }
+      },
+      "public_messages": 84,
+      "first_public_timestamp": "2026-12-07T21:50:06.326Z",
+      "last_public_timestamp": "2026-12-08T01:23:58.518Z",
+      "referenced_paths": [
+        {
+          "path": "/Users/sasha/rumor/deriving-affine-relations-on-a-boolean-tree-decomposition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/full-product-relations-and-outside-bit-lists.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/binomial-elimination-for-weighted-character-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/composing-marked-carry-blocks-and-their-rank-limits.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/consecutive-quotient-readings-by-reciprocal-phase-blocks.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/crossed-modular-inverse-fourier-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/direct-sparse-dwork-sums-at-fixed-precision.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/discovering-grouped-syndrome-decompositions.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-recovery-from-one-unmodulated-window-mass.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/inverse-coordinate-ranges-and-boolean-degree.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/inverse-paired-square-window-labels.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/normalized-gauss-determinant-quotient-recurrence.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/random-affine-isolation-of-the-divisor-core.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/rational-diagonals-and-torsion-orbit-rows.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/row-dependent-reference-phases-and-the-centered-residue.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/sharp-witt-sections-and-kloosterman-alias-contraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/small-residue-moments-for-exact-factor-rectangles.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/adder-presentations.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/affine-case-closure.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/boolean-linear-closure.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/bounded-bilinear-character-acquisition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/carry-column-system.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/carry-mask-composition.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/carry-state-compiler-path.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/incremental-quadratic-saturation.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/wimmelbilder/notes/selector-fiber-path.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-affine-outside-window-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-full-cube-carry-marker-background-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-local-frequency-groups-for-full-product-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-operand-projections-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-post-affine-gate-excess-v1.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-08T01:07:53.926Z",
+          "message_id": "amsg_01a25331-5dc6-7be1-9df8-a59e4612f8b6",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-08T01:08:47.713Z",
+          "message_id": "amsg_01a25332-2fe1-7cd3-aacf-f64c34014585",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-08T01:15:01.859Z",
+          "message_id": "amsg_01a25337-e563-7fd0-84a2-1580ce4b5ab3",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-08T01:15:01.863Z",
+          "message_id": "amsg_01a25337-61a3-73e3-85b9-4c944d113afc",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\nFinal observable-note **PASS**: 10006 bytes / 116 lines, SHA256 `38b36fc3c3c525ba0a4cf0268ed02ddea18cabb16aa905355c92e7783bd5ba23`.\n\nPrepared the separate [local-group draft](/tmp/rumor-local-frequency-groups-for-full-product-v1.md): 10575 bytes / 91 lines, SHA256 `c11a8c74db0112741c68ea2b5960bbc0924edb78b60d9103c6097849c4365ffc`. Sent directly to the independent reviewer. It includes paid LP acquisition, exact contraction and discovery costs, and the raw-product width obstruction. Unpublished; no arithmetic runs."
+        },
+        {
+          "timestamp": "2026-12-08T01:21:48.721Z",
+          "message_id": "amsg_01a2533e-1ab1-7443-948f-654661ac4145",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-08T01:23:58.518Z",
+          "message_id": "amsg_01a2533f-ed9d-7a52-9762-437de37acd54",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/arithmetic_support_structure\nPayload:\nRevised [draft](/tmp/rumor-local-frequency-groups-for-full-product-v1.md): **13544 bytes / 112 lines**, SHA256 `2efff2787274b5e4442c70d9296c97f47a9f796959c17001df92ffea2be4f6af`.\n\nAdded slack-budget exclusions, pattern-specific LPs, and exception-set affine branches with explicit binomial costs. Requested analytic final review. Unpublished; no arithmetic runs."
+        }
+      ]
+    },
+    "averaged_score_supplier": {
+      "agent_path": "/root/averaged_score_supplier",
+      "threads": {
+        "01a25ac7-eb9d-7c20-9d4c-fc4b352640e8": {
+          "first_seen": "2026-12-09T12:29:42.304Z",
+          "last_seen": "2026-12-09T12:38:57.782Z",
+          "kinds": {
+            "started": 1,
+            "completed": 2,
+            "interacted": 1
+          }
+        }
+      },
+      "public_messages": 7,
+      "first_public_timestamp": "2026-12-09T12:31:41.245Z",
+      "last_public_timestamp": "2026-12-09T12:39:12.343Z",
+      "referenced_paths": [],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-09T12:34:27.940Z",
+          "message_id": "amsg_01a25acc-4be4-76a2-9a2c-290016d0cb1b",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T12:34:27.945Z",
+          "message_id": "amsg_01a25acc-4be9-7312-9d5e-08cd61b88df2",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T12:35:04.153Z",
+          "message_id": "amsg_01a25acc-c5b1-7592-b3c4-db16805f0214",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\nNo contractor meeting the averaged bounded-score interface was established.\n\nThe quadratic inner operation is genuinely paid without factorization. Define\n\\[\nG(a,t)=\\sum_{z\\bmod n}e_n(az^2+tz),\\qquad\nR(t)=\\sum_{z^2=1\\bmod n}e_n(tz).\n\\]\nThen\n\\[\nR(t)=n^{-1}\\sum_a e_n(-a)G(a,t).\n\\]\nEach \\(G\\) has a polynomial-bit algorithm. [Cai\u2013Chen\u2013Lipton\u2013Lu](https://arxiv.org/abs/1005.2632)\n\nHowever, uniform sampling of the outer index gives the exact identities\n\\[\n\\mathbb E_{a,t}|e_n(-a)G(a,t)|^2=n,\\qquad\n\\mathbb E_t|R(t)|^2=2^{\\omega(n)}.\n\\]\nThus its address-averaged MSE is \\(n-2^{\\omega(n)}\\). Address-independent importance sampling has second moment at least \\(n\\); for unit \\(t\\), even optimal termwise sampling has second moment \\(\\varphi(n)^2/n\\).\n\nThe precise unpaid operation remains **joint cancellation of reciprocal outer terms before producing the score**. Cheap Gauss evaluations and uniform-address averaging do not pay it.\n\nThe existing averaged-threshold contractor supplies a marginal histogram, not the required address-conditioned mean. Independent Haar replacements give a constant mean, whose semiprime mean-\\(L^1\\) error is at least the missing singleton coefficient \\(1/4\\), exceeding \\(1/16\\).\n\nThese conclusions concern the audited constructions, not a general lower bound. No experiments or additional manuscript were produced."
+        },
+        {
+          "timestamp": "2026-12-09T12:39:12.334Z",
+          "message_id": "amsg_01a25ad0-a2ce-7a01-a9df-64ad4c1b6b80",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T12:39:12.341Z",
+          "message_id": "amsg_01a25ad0-a2d5-73b0-aa33-a280b794d414",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T12:39:12.343Z",
+          "message_id": "amsg_01a25ad0-69fb-7832-b66d-ad39a5c59c5c",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/averaged_score_supplier\nPayload:\nThe likelihood-ratio candidate retains \\(t\\), but produces the normalized target divided by \\(n\\).\n\nLet \\(u\\) be fresh uniform, and use \\(r\\) independent same-low digit pairs. A Fourier-channel bit \\(B\\in\\{-1,1\\}\\) with conditional mean\n\\[\n\\mathbb E[B\\mid u,t]\n=\\Re\\!\\left[e_n(-2ut)|m_1(u)|^{2r}\\right]\n\\]\nis genuinely acquired: its carriers are fixed, and only its phase depends on \\(u,t\\). Fourier inversion gives\n\\[\n\\mathbb E[B\\mid t]=g_n(t)/n.\n\\]\nConditioning on its own positive output has probability \\(1/2+g_n(t)/(2n)\\); it does not remove the factor \\(1/n\\).\n\nThere is also an exact general check. At a distinct semiprime, for every unit carrier \\(k\\),\n\\[\n\\mathbb E_u|m_k(u)|=4/n.\n\\]\nFor an output-selected normalized likelihood with at most \\(s\\) frequencies, constant coefficient one, and proposal/list independent of \\(u\\), its likelihood ratio \\(R_o(u)\\) therefore satisfies\n\\[\n\\mathbb E_u|R_o(u)-1|\\le\\delta:=4(s-1)/n.\n\\]\nConsequently the own-output posterior differs from uniform by at most \\(\\delta/(1-\\delta)\\). A tiny proposal probability \\(q_o\\) cancels from this calculation. The bound also covers sparse channels on independent measurements sharing \\(u\\).\n\nA listed carrier with proper gcd already supplies a factor. Otherwise the attempted amplification must pay for a numerical frequency inventory, introduce a low-dependent carrier to fix a spectral label, or condition on/subtract and normalize the rare matched contribution. That last operation is the missing inverse-probability step. The acquired positive channel cannot simply delete its reference constant term."
+        }
+      ]
+    },
+    "beta_support_acquisition": {
+      "agent_path": "/root/beta_support_acquisition",
+      "threads": {
+        "01a2548a-c8e0-7ee0-bcc8-11954714adc5": {
+          "first_seen": "2026-12-08T07:25:12.093Z",
+          "last_seen": "2026-12-09T05:27:43.166Z",
+          "kinds": {
+            "started": 1,
+            "interacted": 305,
+            "completed": 106
+          }
+        }
+      },
+      "public_messages": 615,
+      "first_public_timestamp": "2026-12-08T07:26:15.114Z",
+      "last_public_timestamp": "2026-12-09T05:27:45.872Z",
+      "referenced_paths": [
+        {
+          "path": "/Users/sasha/rumor/coherent-endpoint-banks-on-the-full-product-cap.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/finding-factor-pairs-with-implicit-marked-operators.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/fine-relative-grams-for-real-affine-powers-on-lattice-polygons.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/arithmetic-exceptions-in-compact-prefix-vectors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/auxiliary-shell-complements-and-discriminant-gluing.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/binary-order-gamma-radial-terminals.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/complete-inverse-class-packets-and-cusp-cylinder-contrasts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/completed-cusp-mode-rows-at-prime-square-moduli.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/compressed-sinc-stencils-for-broad-divisor-readings.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/computable-bank-selection-on-the-folded-digit-rectangle.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/confluent-cauchy-power-determinants-and-factor-candidates.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/coverage-of-smooth-resonant-cusp-denominators.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/cyclic-interval-families-of-cusp-mode-rows.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/even-modulus-conductors-and-factored-neighbors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/exact-sampling-of-a-reciprocal-inverse-graph.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-recovery-from-bounded-exponential-contrasts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-recovery-from-modular-label-hits.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factor-windows-from-quasiconvex-cell-facets.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/factored-resonances-and-signed-complements-audit-2026-12-08-1920Z.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/fine-continuation-of-high-symmetric-derivatives.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/fine-frames-for-integer-phase-exponential-banks.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/first-normalized-dyadic-divisor-jets-by-affine-charts.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/fixed-height-resolvents-and-phase-quadrature.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/frame-collisions-and-discriminant-factor-readout.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/galois-point-counting-and-unfactored-composite-coefficients.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/geometric-mean-bridges-and-factor-receivers.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/global-polynomial-banks-on-folded-inverse-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/horizontal-bessel-contours-and-contracted-periods.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/joint-dyadic-gamma-sums-by-stationary-slices.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/prime-residue-isolation-preserving-fine-gaussian-sums.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/projected-heat-traces-and-correlated-divisor-modes.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/ramanujan-rows-and-eisenstein-coefficient-extraction.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/ramanujan-systems-and-finite-precision-coefficient-ambiguity.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/residual-ideal-concave-parameter-selection.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/semiprime-recovery-2026-12-01/second-sinc-channels-with-repeated-prime-factors.md",
+          "exists": true
+        },
+        {
+          "path": "/Users/sasha/rumor/stable-two-profile-cauchy-power-grams.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-affine-feature-heatbath-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-complete-unit-traces-and-the-canonical-product-carry-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-computable-bank-selection-on-the-folded-digit-rectangle-v4.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-confluent-cauchy-power-determinants-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-coverage-of-smooth-resonant-cusp-denominators-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-endpoint-bridges-and-primitive-row-gibbs-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-even-modulus-conductors-and-factored-neighbors-v4.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-factored-coordinate-plane-updates-on-scaled-shells-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-factored-resonances-and-signed-complements-audit-2026-12-08-1915Z-v1.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-fine-continuation-of-high-symmetric-derivatives-v3.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-fine-high-symmetric-derivatives-at-the-endpoint-v3.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-forced-three-neighbors-and-quaternion-cross-isometries-v3.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-nonzero-numerator-conditioning-v4.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-prime-residue-isolation-with-fine-gaussian-sums-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-primitive-seeds-and-uniform-four-square-conditionals-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-projected-heat-traces-and-correlated-divisor-modes-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-shared-sibuya-times-for-the-primitive-row-kernel-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-two-exponential-profiles-by-positive-integrals-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-two-half-divisor-readings-with-one-even-valuation-v2.md",
+          "exists": true
+        },
+        {
+          "path": "/tmp/rumor-variational-and-pooled-christoffel-sums-v6.md",
+          "exists": true
+        }
+      ],
+      "latest_public_handoffs": [
+        {
+          "timestamp": "2026-12-09T05:13:46.579Z",
+          "message_id": "amsg_01a25938-cb2c-7e13-b26f-cda245d01280",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\nPublished and independently verified: [frame collision source](/Users/sasha/rumor/semiprime-recovery-2026-12-01/frame-collisions-and-discriminant-factor-readout.md).\n\nAll three reviews passed; published bytes match frozen v4. The independent birthday strategy costs \\(n^{1/2+o(1)}\\) samples. The quarter-exponential goal remains open."
+        },
+        {
+          "timestamp": "2026-12-09T05:19:01.768Z",
+          "message_id": "amsg_01a2593d-a488-7db0-92e0-50eba6540fbe",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:22:39.057Z",
+          "message_id": "amsg_01a25940-f551-7c52-81a2-9f85c8c10d0f",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:26:47.309Z",
+          "message_id": "amsg_01a25944-bf0b-7f23-a578-be5991299be0",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:27:35.394Z",
+          "message_id": "amsg_01a25945-7ae2-7151-a30f-4d0655a2898b",
+          "text": "Message Type: MESSAGE\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\n\n"
+        },
+        {
+          "timestamp": "2026-12-09T05:27:45.872Z",
+          "message_id": "amsg_01a25945-9940-71a3-84ba-7ec511f0cee6",
+          "text": "Message Type: FINAL_ANSWER\nTask name: /root\nSender: /root/beta_support_acquisition\nPayload:\nCommitted and pushed **[cd2014163046a0ad7eca7e3713bf22cb808e2b5f](https://github.com/sashakolpakov/wimmelbilder/commit/cd2014163046a0ad7eca7e3713bf22cb808e2b5f)** to `origin/main`; remote hash matches and working tree is clean.\n\n- **Cutoff:** 2026-12-09T05:24:51.822918Z.\n- **Inventory:** 10 manuscripts, three snapshot metadata files, root README\u201414 changed files.\n- **Validated:** 115,784 source bytes, exact hashes, 37 local references, generated links and clean control bytes.\n- Previous archives unchanged; no prior pins needed refreshing.\n- Drafts, transcripts, private reasoning, experiments and post-cutoff work excluded.\n\n[Complete inventory and pins](https://github.com/sashakolpakov/wimmelbilder/blob/main/research/2026-12-09-frames-and-gluing/INDEX.md). The README explicitly states the all-input \\(L[1/4]\\) goal remains unproved."
+        }
+      ]
+    }
+  }
+}

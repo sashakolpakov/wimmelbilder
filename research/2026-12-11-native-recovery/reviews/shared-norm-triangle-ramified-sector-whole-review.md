@@ -1,0 +1,5 @@
+# Independent whole-file review: shared factored norm triangles
+
+ENTIRE literal read of `/tmp/shared-factored-norm-triangles-and-their-original-incidence-discussion.md`: 3818 bytes, 48 lines, SHA256 `9e324cdb4a5208a2526baae621c75584ddca12e252b2af99ecc95dfe7fd6c39a`. PASS, no corrections. Static algebra only.
+
+The products have the literal ideal and integer square identities. For three predeclared independent square labels, eliminating the other two carrier residues gives exactly p squared equals a1 a2/a3; a written root of that equation is already the odd-incidence receiver input. Its supplied-root converse uses ordinary independent J-only calls and does not assume a simultaneous prime-pattern theorem. In the reverse-order acquired family, private roots uv, uw, vw have the stated three even-cycle incidence rows, and their product equals the public norm root pqr. Carrier orientations and factorizations do not add new independent seed signs. The two-row variant correctly transports the existing incidence to the third correction rather than creating a fresh private row.

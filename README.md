@@ -103,6 +103,13 @@ during integration.
 
 ## Read the mathematics
 
+The [11 December update](research/2026-12-11-native-recovery/README.md)
+adds reviewed native joint samplers, promised compression and rational-filter
+readouts, with an interruption-recovery record. Read its current
+[preprint-style companion](manuscript/native-quaternion-sources-and-factor-recovery.pdf)
+or [LaTeX source](manuscript/native-quaternion-sources-and-factor-recovery.tex).
+These results leave the all-input quarter-scale factoring bound open.
+
 The [manuscript](manuscript/conditional-annihilators-and-feedback.md)
 contains the mathematical development. Proof sources are in `formalization/`,
 executable work and saved results in `code/`, and working derivations in `notes/`.

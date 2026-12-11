@@ -1,0 +1,7 @@
+# Independent whole-file review: shared two-row norm lift
+
+ENTIRE literal read of `/tmp/shared-norm-lifts-in-two-quaternion-rows-and-the-pure-compression-condition-discussion.md`: 7023 bytes, 84 lines, SHA256 `18b2f6243837571ad6b7579acb2b82c31594294a08080c9921d047a40ee75f8b`. PASS, no corrections. Static algebra only.
+
+The factor-or-gamma contract is inherited correctly from the exact native unit-norm lift. B=(0,gamma), A=(1,gamma) have the stated exact positive norms, real Gram and scalar quaternionic cross term without using either private root. Section 2 explicitly asks only to preserve that REAL Gram in one row; preserving the full quaternionic Hermitian Gram would be stronger and already obstructed by quaternionic rank. For the stated real compression, D=A'-B' has norm one, and bar(D)B' is pure of norm b with native-unit denominator. The converse 1+v,v has precisely the same real Gram. Multiplication order and local inverse integrality are correct.
+
+The full-modulus rank-one native reduction gives c z squared equals b modulo N, not merely modulo its radical. The scalar-free norm equation has only four variables, and the smooth-target contract does not impose exact scalar zero. The b=7 rational obstruction follows from the primitive denominator parity argument. Thus native compatibility and global rational representability are both correctly retained as separate data; no unprovided isometry, trace conditioning, or useful incidence rate is inferred.

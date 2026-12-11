@@ -1,0 +1,538 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Nm}{\operatorname{Nm}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\E}{\mathbb E}
+\newcommand{\bits}{\operatorname{bits}}
+\newcommand{\Kl}{\operatorname{Kl}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Lquarter}{L_N[1/4,O(1)]}
+\title{Native Quaternion Sources and Factor Recovery:\\
+Joint Polynomial Sampling, Rational Trace Filters,\\
+and a Promised One-Row Compression}
+\author{Semiprime Research Project}
+\date{Thanksgiving, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give three complementary results about finite norm tori and native
+quaternion coordinates. First, a fixed number of finite norm tori admits
+exact joint sampling under a polynomial squared-amplitude weight, with
+expected cost polynomial in its numerical degree and input length.
+Second, a single rational function of canonical trace gives an all-input
+factoring equivalence for normalized sampling or fine normalized
+expectation. Its cheap raw-total approximation on semiprimes does not
+provide either normalization interface. Third, an explicit integral
+Hamilton order produces a promised one-row real-Gram compression
+problem: every instance has a short native solution, but one solution
+reveals a nontrivial square-root comparison with constant probability.
+The last reduction uses separately proved exact-norm and smooth-repair
+algorithms, whose contracts are stated explicitly. These results identify
+constructive sources and precise remaining operations. They do not
+establish an all-input classical expected $\Lquarter$ factoring algorithm.
+\end{abstract}
+
+\section{Scope, cost, and source contracts}
+
+Put $L=\bits(N)$ and
+\[
+ Q_N=(\log N)^{1/4}(\log\log(N+3))^{3/4}.
+\]
+The target is an all-input classical randomized factoring algorithm with
+expected cost $\exp(O(Q_N))$, including all acquisition, precision, and
+output costs. Polynomial work in $L$ is an acceptable overhead; replacing
+an $O(L)$-bit input by an unspecified polynomial-size input to a
+subexponential oracle need not preserve this target.
+
+All finite residues below are represented canonically by integers in
+$[0,N)$. ``Native-unit denominators'' means that written rational
+coordinate denominators are coprime to $N$. It imposes no integrality
+condition at other primes. A factor-or-output algorithm may return a
+verified proper divisor instead of its specified output. This is a
+successful branch in a factoring reduction.
+
+The finite sampler uses the classical randomized polynomial-time
+algorithm for unit-input quadratic congruences, including
+$x^2+d y^2=c\pmod N$ with $c,d$ units. Adleman--Estes--McCurley remove
+the unproved hypothesis from the earlier congruence algorithm; McCurley's
+survey states the reduction to unit binary norm equations
+\cite{aem,mccurley}. This modular result is distinct from rational
+isotropy over $\Q$.
+
+The quaternion part additionally uses the following independently
+reviewed constructive contracts from the research archive
+\cite{repair,normlift,quinary}.
+\begin{enumerate}
+\item An indefinite nonsingular rational quadratic form in five
+variables has an acquired rational zero, with expected polynomial bit
+cost in this fixed-rank interface.
+\item Given a rational zero of a nonsingular integral quadratic form
+and a written smooth isotropic affine target modulo an odd modulus,
+smooth-target repair gives an exact rational zero with that target and
+native-unit affine denominator. Smoothness means that a specified
+gradient coordinate is a unit. The input target precision in this case
+is the stated modulus, not an unavailable higher lift.
+\item In a written Hamilton order with pure Gram matrix $G$ of Smith
+profile $(1,N,N)$ and determinant $N^2$, a positive written rational
+native unit $b$ admits a factor-or-quaternion algorithm giving
+$\Nm(\gamma)=b$ with native-unit denominators. It accepts any supplied
+norm-$b$ residue. In fixed rank, the compact inputs used here and their
+outputs have $O(L)$-bit height.
+\end{enumerate}
+The third contract follows by applying the first two to
+$s^2+x^TGx-bY^2$: a unit modular norm solution supplies a target with
+$Y=1$, and the $Y$ derivative is $-2b$. We treat the reviewed quinary
+and repair proofs as explicit dependencies, not as consequences of the
+classical modular congruence theorem. The stronger operation of
+prescribing $s=0$ is not included in any of these contracts.
+
+\section{An acquired joint polynomial law on finite norm tori}
+
+For units $c,d\pmod N$, with $N$ odd, write
+\[
+ T(c,d)=\{(x,y)\in[0,N)^2\cap\Z^2:x^2+d y^2=c\pmod N\}.
+\]
+The coordinates in a real polynomial weight are $x/N,y/N$, rather
+than unspecified lifts or wrapped arithmetic expressions.
+
+\begin{theorem}[Exact joint polynomial sampling]\label{thm:poly}
+Fix $r$. Supply $r$ unit-input tori $T_i=T(c_i,d_i)$ and a rational
+complex polynomial $F$ in their $2r$ normalized coordinates, of degree
+at most $D$ in each coordinate. There is an expected algorithm,
+polynomial in $D,L$, and the coefficient data, returning a proper factor
+of $N$ or an exact draw from
+\[
+ \Pr_F(z)=\frac{|F(z)|^2}{\sum_{w\in\prod_iT_i}|F(w)|^2}.
+\]
+It reports \textnormal{\textsc{Empty}} if the denominator vanishes. The exponent in
+the complexity polynomial may depend on fixed $r$; numerical $D$ is
+charged.
+\end{theorem}
+
+\subsection{Uniform residues and low Fourier coefficients}
+
+A modular unit norm solver supplies a seed on each torus. In
+$R=(\Z/N)[\eta]/(\eta^2+d)$, multiply this seed by $A/\bar A$ for a
+uniform unit $A\in R^\times$. At every odd prime power, this quotient
+map reaches the entire norm-one group with equal fibers. Consequently
+the result is uniform on $T(c,d)$, independently of the seed. Unit
+rejection and seed acquisition have expected polynomial cost. Neither
+the factorization nor the cardinality is computed.
+
+For analysis, with $\chi_p=(-d/p)$,
+\begin{equation}\label{eq:card}
+ |T(c,d)|=N\prod_{p\mid N}(1-\chi_p/p)
+ \geq\varphi(N)\geq N/(L+1).
+\end{equation}
+If $\gcd(h,k,N)=1$, additive orthogonality and completion of squares
+give
+\begin{equation}\label{eq:kl}
+ \sum_{(x,y)\in T(c,d)}e_N(hx+ky)
+ =\left(\frac{-d}{N}\right)
+ \Kl_N\!\left(-c,-\frac{h^2+d^{-1}k^2}{4}\right).
+\end{equation}
+Indeed a nonunit multiplier in the orthogonality sum makes one Gauss
+factor vanish, and for unit multipliers the product of Gauss factors
+has the displayed constant sign. The first Kloosterman parameter is a
+unit, so the all-modulus Weil bound gives absolute value at most
+$\tau(N)\sqrt N$ \cite[Corollary 11.12]{ik}.
+
+If every prime divisor exceeds $\max(H,16)$, every nonzero mode of
+supremum norm at most $H$ is primitive, and
+$\tau(N)\leq N^{1/4}$, since $a+1\leq2^a\leq p^{a/4}$ for $p\geq17$.
+The two-dimensional Erd\H{o}s--Tur\'an--Koksma inequality therefore
+gives anchored box discrepancy
+\begin{equation}\label{eq:disc}
+ \Delta\leq C\{H^{-1}+(L+1)N^{-1/4}B_H^2\},
+ \qquad B_H=2+\bits(H),
+\end{equation}
+for one fixed effective constant $C$ \cite[Theorem 3.5]{gunturk}.
+This uses Kloosterman bounds analytically and does not presume an
+algorithm to evaluate those sums.
+
+\subsection{A relative Gram bound and exact rejection}
+
+For a polynomial $f$ of coordinatewise degree at most $D$, let
+$Z(f)=\int_{[0,1]^2}|f|^2$. Tensor shifted Legendre polynomials give
+\begin{equation}\label{eq:gram}
+ \|f\|_\infty^2\leq K_D Z(f),\qquad
+ \operatorname{Var}_{HK}(|f|^2)\leq V_D Z(f),
+ \quad K_D=(D+1)^4,\quad V_D=24(D+1)^8.
+\end{equation}
+For the first inequality, the one-variable reproducing-kernel diagonal
+is at most $\sum_{j=0}^D(2j+1)=(D+1)^2$. For the second, the shifted
+Legendre derivative bound $j(j+1)$, Cauchy--Schwarz, and the product
+rule bound the two boundary first derivatives and the mixed derivative
+of $|f|^2$ by the stated constant times $Z(f)$.
+
+Choose
+\[
+ H=\max(17,\lceil8CV_D\rceil),\qquad
+ A=8CV_D(L+1)B_H^2.
+\]
+If $N<A^4$, direct finite enumeration of the fixed-$r$ product is
+polynomial in the charged inputs. It detects every zero-mass case.
+Otherwise trial-strip primes at most $H$, retaining any proper factor
+as output. On the remaining branch, \eqref{eq:disc},
+\eqref{eq:gram}, and integration by parts imply, simultaneously for
+every coefficient vector,
+\[
+ \tfrac12 Z(f)\leq\E_T|f|^2\leq\tfrac32 Z(f).
+\]
+Tensoring these positive Gram inequalities yields
+\[
+ 2^{-r}Z\leq\E_{\prod T_i}|F|^2\leq(3/2)^r Z,
+ \qquad Z=\int_{[0,1]^{2r}}|F|^2.
+\]
+The box integral $Z$ is exactly rational and computable from the
+written coefficients. If $Z=0$, then $F$ is identically zero; report
+\textsc{Empty}. For $Z>0$, accept a uniform finite tuple with
+the exact rational probability
+\[
+ \frac{|F|^2}{K_D^r Z}.
+\]
+The pointwise bound makes this a valid coin, and its expected proposal
+count is at most $2^rK_D^r$. This proves Theorem~\ref{thm:poly},
+without evaluating the weighted finite normalizer.
+
+For a native residual algebra, complete this finite draw before
+attaching smooth exact norm-one quaternion lifts. A supplied
+norm-$N$ normalizer then yields normalizers with the sampled relative
+residues. Retain the completed finite tuple together with the later
+factor-or-lift outcome. Conditioning on the absence of a possibly
+residue-dependent factor exit is not asserted to preserve the law.
+For polynomial dependence on canonical trace use $T(4,d)$ and lift
+$(x+y\eta)/2$; the trace is then $x$. The wrapped map $[2x]_N$ is not
+treated as a low-degree real polynomial.
+
+\subsection{What the sampler does not select}
+
+On its large branch, for every event $E$,
+\begin{equation}\label{eq:density}
+ \Pr_F(E)\leq 2^r(D+1)^{4r}\Pr_{\rm unmarked}(E).
+\end{equation}
+For balanced $N=pq$, a named nonsingular full trace has at most four
+points, and a trace incidence at either prime has unmarked probability
+$O(1/p+1/q)$. The same bound applies to a fixed relative-trace test
+between two operands by conditioning on one operand. Thus fixed $r$
+and $D=\exp(O(Q_N))$ do not make these particular events occur with
+probability $\exp(-O(Q_N))$. This is a statement about this positive
+polynomial interface, not about every use of its outputs. A canonical
+univariate exact trace selector exists by Lagrange interpolation, but
+has degree $N-1$; on balanced split semiprimes any such selector needs
+degree $\Omega(N)$ because each trace fiber has at most four points.
+
+\section{A rational filter whose normalization is arithmetic}
+
+Use the explicitly split torus
+\[
+ T=T(4,-1),\qquad t=(x+y)/2\pmod N,
+ \qquad x=t+t^{-1},\quad y=t-t^{-1}.
+\]
+It is in bijection with $(\Z/N)^\times$. Strip $2,3$ and handle prime
+powers by ordinary integer-root and primality algorithms. Set
+\[
+ \tau=[5/2]_N,\qquad \eps=N^{-2},\qquad
+ W(x,y)=\frac{\eps^2}{\eps^2+(x-\tau)^2},
+\]
+where the subtraction is of ordinary canonical integers.
+The numerical rational degree is two and all coefficients have
+$O(L)$-bit height.
+
+\begin{theorem}[Two all-input normalization interfaces]\label{thm:filter}
+For this fixed family, either of the following operations suffices for
+full factoring with polynomial expected additional work and
+$O(L)$-bit oracle instances:
+\begin{enumerate}
+\item an exact draw on $T$ with probability proportional to $W$;
+\item an approximation to $\mu=\E_{\rm uniform(T)}W$ with absolute
+error at most $1/(64N^2)$.
+\end{enumerate}
+Conversely, supplied factors implement each operation in polynomial
+expected work. Neither operation is supplied by Theorem~\ref{thm:poly}.
+\end{theorem}
+
+\begin{proof}
+The critical trace satisfies
+$(t-2)(t-1/2)=0\pmod N$. Because $3/2$ is a unit, its roots consist of
+independent choices of these two values at every prime power. There
+are $C=2^{\omega(N)}$ roots. Writing $Z=\sum_TW$, the ordinary trace
+gap gives
+\begin{equation}\label{eq:raw}
+ W\leq\mathbf1_{\rm critical}+\eps^2,
+ \qquad Z=C+\delta,\quad 0\leq\delta\leq N^{-3}.
+\end{equation}
+A weighted draw is critical with probability at least
+$C/(C+N^{-3})$, and its critical CRT choices are uniform. Hence
+$\gcd(t-2,N)$ is proper with conditional probability
+$1-2/C\geq1/2$ whenever two distinct primes divide $N$. Verified gcds,
+fresh draws, and recursion give the sampler reduction.
+
+For the scalar reduction, $E=\varphi(N)/C$ is an integer for odd $N$.
+Since $\mu\geq2/N$, an approximation $\widetilde\mu$ of the stated
+accuracy obeys
+\[
+ |\widetilde\mu^{-1}-\mu^{-1}|\leq1/128,
+ \qquad |\mu^{-1}-E|\leq N^{-2}/4.
+\]
+Rounding $1/\widetilde\mu$ therefore recovers $E$. The written integer
+$M=2^L E$ is a multiple of $\varphi(N)$ and has $O(L)$ bits. The
+standard repeated-squaring algorithm factors using this multiple:
+write $M=2^s m$ with $m$ odd and start from a uniform unit $a$.
+At each odd prime-power component, $a^m$ is uniform in its cyclic
+$2$-primary subgroup. The largest atom in its order distribution is
+at most $1/2$. For two distinct components their orders differ with
+probability at least $1/2$, exposing a nontrivial square root of one
+along the squaring ladder. The same $M$ works for recursive divisors.
+
+With the factors supplied, use the envelope in \eqref{eq:raw}.
+Its two mixture masses are $C$ and $\eps^2\varphi(N)$. Draw a critical
+root by independent prime-power CRT choices, or a uniform torus point,
+and accept with probability $W/(\mathbf1_{\rm critical}+\eps^2)$.
+Its acceptance is at least $C/(C+N^{-3})$. No list of the $C$ roots is
+written. For the scalar interface, return $C/\varphi(N)$: its error is
+at most $N^{-4}$, below the stated tolerance on preprocessed inputs;
+the finitely many smaller cases are direct.
+\end{proof}
+
+The distinction from a raw scalar is concrete. For a product of two
+distinct primes, every trace fiber has at most four points, so for
+arbitrary written $0<\eps\leq1/4$,
+\[
+ 4\leq Z\leq4+4\eps^2\sum_{k\ne0}k^{-2}
+ <4+14\eps^2.
+\]
+Returning $4$ is a cheap certified raw approximation. Making $\eps$
+smaller changes the filter; it does not evaluate a fixed filter to
+arbitrary accuracy. The conversion to $\mu=Z/\varphi(N)$ needs the
+unknown cardinality, while unmarked rejection has acceptance
+$\Theta(1/N)$. For general prime powers the raw constant $4$ is not
+claimed: only \eqref{eq:raw} applies.
+
+Existing rational trace algorithms on written cyclic grids require a
+short acquired image histogram or another specified summation
+interface. Canonical torus trace is a nonlinear push-forward involving
+modular inversion; its inexpensive pointwise evaluation supplies
+neither a normalized law nor that histogram. Similarly a residual
+critical-trace idempotent lies in the algebra modulo $N$, not in the
+rational Hamilton division algebra.
+
+\section{A promised native compression that reveals a square root}
+
+We now construct the entire input order, without a hidden isometry.
+Work in the standard rational Hamilton algebra, with norm
+$s^2+x_1^2+x_2^2+x_3^2$ and pure multiplication given by the usual
+dot and cross products. A modular unit norm solver gives
+$u^2+v^2=-1\pmod N$, or a factor. Choose canonical $u,v$ and put
+\begin{equation}\label{eq:C}
+ C=\begin{pmatrix}1&0&0\\0&1&0\\-u&-v&N\end{pmatrix},
+ \quad G=C^TC,\quad
+ \Lambda=C\Z^3=\{a:(u,v,1)\cdot a=0\pmod N\}.
+\end{equation}
+Let $w(x)$ denote the pure quaternion with standard vector $Cx$, and
+let $\mathcal O=\Z+w(\Z^3)$.
+
+\begin{lemma}[The public native order]\label{lem:order}
+$\mathcal O$ is an integral order, $G$ has Smith invariants
+$(1,N,N)$, and $\det G=N^2$. Over the full ring $\Z/N$,
+\begin{equation}\label{eq:minus}
+ x^TGx=-(v x_1-u x_2)^2.
+\end{equation}
+The rational isometry $C$ to the standard pure norm is explicitly
+known.
+\end{lemma}
+
+\begin{proof}
+Expansion using $u^2+v^2=-1$ proves \eqref{eq:minus}.
+The vector $(v,-u,0)$ has norm $-1$ modulo $N$. Thus the entries of
+$G$ have gcd one; any other possible common prime is excluded by
+$\det G=N^2$. All $2$-minors are divisible by $N$, while the minors
+include $Nu,-Nv,N^2$. Since $\gcd(u,v,N)=1$, their gcd is exactly
+$N$, proving the Smith profile.
+If $c_i$ are the columns of $C$, then
+\[
+ c_1\times c_2=C\left(u,v,\frac{1+u^2+v^2}{N}\right),\quad
+ c_2\times c_3=C(N,0,u),\quad
+ c_3\times c_1=C(0,N,v).
+\]
+All three displayed vectors are integral, so dot and cross products
+prove order closure. Although $C$ is a known rational isometry,
+$C^{-1}$ has denominators involving $N$ and does not preserve native
+integrality.
+\end{proof}
+
+For quaternion rows use the real inner product
+$\langle A,B\rangle=\operatorname{Re}\sum_i\bar A_i B_i$.
+The compression requested below preserves only this real Gram, not a
+specified distribution and not an additional quaternion-valued Gram.
+
+\begin{theorem}[One promised row compression]\label{thm:compression}
+There is an all-input factor reduction with polynomial expected
+overhead and $O(L)$-bit instances to the following operation:
+given the order \eqref{eq:C} and two quaternion rows of length two,
+return two rows of length one with the same real Gram and native-unit
+coordinate denominators. Every instance submitted by the reduction
+has such an output of $O(L)$-bit height. A proper-factor output is also
+allowed. One successful compression gives a proper factor with
+probability at least $1/2$ on a non-prime-power input.
+
+The reduction uses the exact-norm and smooth-repair contracts of
+Section~1. It does not acquire the compression operation.
+\end{theorem}
+
+\begin{proof}
+First strip $2,3$, test primality, and extract perfect powers, treating
+prime powers directly and recursing on a smaller base when appropriate.
+On the remaining non-prime-power input choose a private uniform unit $r\pmod N$,
+requiring $1-r^2$ to be a unit; a proper gcd is retained as a factor.
+Rejection has inverse-polynomial probability. Let the public $b$ be
+the unique integer satisfying
+\[
+ 0<b<8N,\qquad b=-r^2\pmod N,\qquad b=1\pmod8.
+\]
+Then $b$ and $b+1$ are native units. Conditional on this public $b$,
+the signs of $r$ at the distinct prime powers are independent and
+uniform. All subsequent public constructions use only $b$ and fresh
+randomness, never $r$.
+
+Acquire a quaternion $\gamma$ of exact norm $b$ with native-unit
+denominators. Submit
+\[
+ A=(1,\gamma),\quad B=(0,\gamma),\qquad
+ \operatorname{Gram}_{\mathbb R}(A,B)
+ =\begin{pmatrix}b+1&b\\b&b\end{pmatrix}.
+\]
+For any returned one-row pair $A',B'$, let $D=A'-B'$. Then
+$\Nm D=1$, and $q=\bar D B'$ has real part zero and norm $b$.
+Write $q=w(x)$ in the native pure coordinates. Its denominators are
+units modulo $N$, so \eqref{eq:minus} gives
+\[
+ s=vx_1-ux_2\pmod N,\qquad s^2=-b=r^2\pmod N.
+\]
+Conditional on the entire public construction and any compressor
+randomness, $s$ is fixed while the private CRT signs of $r$ are still
+uniform. Therefore $\gcd(s-r,N)$ is proper with probability
+$1-2^{1-\omega(N)}\geq1/2$. Fresh trials and recursion finish the
+factor reduction.
+
+It remains to verify the promise without supplying its witness.
+Since $b=1\pmod8$, the three-square theorem gives an integer vector
+$a$ with $a^Ta=b$ and $|a_i|\leq\sqrt b$
+\cite[Theorem 4.9]{pollack}. Hence
+\[
+ (x,Y)=(\operatorname{adj}(C)a,N)
+\]
+is an existential rational zero of $x^TGx-bY^2$, with $O(L)$-bit
+coordinates. For the local target, the proof-only vector
+$x_0=(-vr,ur,0)$ satisfies $vx_{0,1}-ux_{0,2}=r\pmod N$ and
+$x_0^TGx_0=b\pmod N$. Thus $(x_0,1)$ is a smooth target: its
+$Y$ derivative is the unit $-2b$. Applying the general smooth-repair
+existence theorem to this rational zero and this target proves the
+existence of a native-unit-denominator pure quaternion $q$ of norm
+$b$, still of $O(L)$-bit height. Then $A'=1+q,B'=q$ has the required
+real Gram.
+
+This use of the three-square vector and the private target establishes
+existence only. Neither is supplied to the compressor. The acquired
+five-variable norm solver retains its scalar coordinate; imposing
+scalar zero leaves a four-variable problem and is exactly the extra
+operation under test.
+\end{proof}
+
+The inverse-polynomial rejection assertion can be made explicit. For
+a uniform unit $r$, the admissible fraction is
+$\prod_{p\mid N}(1-2/(p-1))$. For $p\geq5$ each factor is at least
+$(1-1/p)^4$, and \eqref{eq:card} bounds their product below by
+$(L+1)^{-4}$. Thus no rare private preprocessing is hidden.
+
+\section{The remaining quarter-scale step}
+
+Theorem~\ref{thm:poly} is a constructed joint source with a paid
+numerical-degree bound. Theorems~\ref{thm:filter} and
+\ref{thm:compression} are precise receiver reductions. They identify
+operations whose acquisition within $\exp(O(Q_N))$ would settle the
+all-input target, but provide no such acquisition. In particular:
+\begin{itemize}
+\item an acquired raw rational total is not a normalized expectation
+or an exact normalized draw;
+\item existence of a short native pure vector is not an algorithm to
+find it, even when a rational isometry and an unrestricted norm vector
+are supplied;
+\item low-degree positive polynomial tilting does not supply a sharp
+trace selector, and the stated density estimate is not a general
+lower bound on signed or rational contractors.
+\end{itemize}
+The unresolved work is a constructive all-input contractor for one of
+these stronger interfaces, with the complete quarter-scale invoice.
+No numerical experiments are used in the results of this companion.
+
+\appendix
+\section{Source and review provenance}
+
+This companion records the recovered December 2026 additions to the
+larger reference manuscript. Its title date is retained by the archive's
+publication convention. It does not replace the historical selection
+\emph{Algebraic Routes to Semiprime Factoring}. The four main frozen
+sources below were read in full; their independent review receipts and
+full hashes are stored with the recovery archive. Paths are relative to
+the publication checkout. Abbreviated SHA-256 values identify the
+reviewed versions:
+\begin{center}\small
+\begin{tabular}{ll}
+Joint polynomial torus source & \texttt{1ba4547a78563ac7}\\
+Rational critical-trace source & \texttt{9f262d5ba14831cd}\\
+Exact native norm source & \texttt{9d2a9548cd3eb48a}\\
+Promised one-row compression source & \texttt{5cff433bc0121881}
+\end{tabular}
+\end{center}
+The explicit-$C$ existence proof in Theorem~\ref{thm:compression}
+uses the reviewer-suggested adjugate construction, avoiding a separate
+small-zero theorem needed for a more general unknown-isometry version.
+
+\begin{thebibliography}{99}
+\bibitem{aem} L. M. Adleman, D. R. Estes, and K. S. McCurley,
+\emph{Solving bivariate quadratic congruences in random polynomial time},
+Mathematics of Computation \textbf{48} (1987), 17--28.
+\bibitem{mccurley} K. S. McCurley, \emph{Odds and Ends from
+Computational Number Theory}, Section 3, pp.~152--153.
+\url{https://www.mccurley.org/papers/oddsends.pdf}.
+\bibitem{ik} H. Iwaniec and E. Kowalski, \emph{Analytic Number Theory},
+Corollary 11.12 and equation (11.16).
+\url{https://people.math.ethz.ch/~kowalski/ik-ant-exp-sums.pdf}.
+\bibitem{gunturk} C. S. G\"unt\"urk, dissertation, Theorem 3.5,
+Erd\H{o}s--Tur\'an--Koksma inequality.
+\url{https://math.nyu.edu/~gunturk/thesis_CSG.pdf}.
+\bibitem{pollack} P. Pollack, \emph{Not Always Buried Deep},
+Theorem 4.9, three-square theorem.
+\url{https://www.pollack-math.net/NABDofficial.pdf}.
+\bibitem{torus} Research archive, \emph{Joint Polynomial Tilts of
+Native Residual Norm Tori}.
+\href{../research/2026-12-11-native-recovery/sources/joint-polynomial-tilts-of-native-residual-norm-tori-discussion.md}{Archived source and proof}.
+\bibitem{filter} Research archive, \emph{A Rational Critical-Trace
+Filter and Its Two Normalization Interfaces}.
+\href{../research/2026-12-11-native-recovery/sources/a-rational-critical-trace-filter-and-its-two-normalization-interfaces-discussion.md}{Archived source and proof}.
+\bibitem{compression} Research archive, \emph{Promised Native One-Row
+Compressions and Private Root Recovery}.
+\href{../research/2026-12-11-native-recovery/sources/promised-native-one-row-compressions-and-private-root-recovery-discussion.md}{Archived source and proof}.
+\bibitem{normlift} Research archive, \emph{Exact Native Quaternion
+Normalizers from Smooth Quinary Targets}.
+\href{../research/2026-12-11-native-recovery/sources/exact-native-quaternion-normalizers-from-smooth-quinary-targets-discussion.md}{Archived source and proof}.
+\bibitem{repair} Research archive, \emph{Ramified Congruence Conditions
+on Binary Hermitian Unit Vectors}, section on arbitrary smooth targets.
+\href{../research/2026-12-11-native-recovery/sources/ramified-congruence-conditions-on-binary-hermitian-unit-vectors-discussion.md}{Archived source and proof}.
+\bibitem{quinary} Research archive, \emph{Five-Variable Isotropy from a
+Two-Prime Border and a Binary Discriminant Form}.
+\href{../research/2026-12-11-native-recovery/sources/five-variable-isotropy-from-a-two-prime-border-and-a-binary-discriminant-form-discussion.md}{Archived source and proof}.
+\end{thebibliography}
+\end{document}

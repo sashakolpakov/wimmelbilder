@@ -1,0 +1,67 @@
+# Canonical ideal class representatives from a written full-rank unit subgroup
+
+Let \(K\) be a degree-\(d\) number field, \(O\) a written order, and \(I\) an invertible fractional \(O\)-ideal in a fixed basis of \(K\). Suppose we have \(r_1+r_2-1\) independent units of \(O\), written as field elements. They can generate a subgroup of arbitrary finite index. There is a deterministic algorithm producing the same binary key for two ideals exactly when they represent the same class in \(\operatorname{Pic}(O)\). It can also return the field element relating two representatives assigned the same key.
+
+Let \(S\ge 2\) bound the bit length of the field, order and written units, and \(A\) the bit length of the input ideal. With a monic defining equation and a rational basis for the order, a bound for the bit work is
+\[
+                   (d S)^{O(d)}\operatorname{poly}(A+S).
+\]
+In particular the exponent of the raw ideal bit length is absolute. The construction uses the classical archimedean minima of an ideal. A feasibility test on a smaller box before listing any points in a larger box gives the stated dependence on the input sizes. The field discriminant, taken as a number, does not multiply the running time. [Minima and reduced ideals, definitions in §2](https://download.hrz.tu-darmstadt.de/pub/FB20/Dekanat/Publikationen/CDC/TI-04-01.qalg_unit_group.pdf#page=7)
+
+## Minima and the invariant finite set
+
+Scale the fractional ideal by a positive rational denominator to take \(I\subset O\). Keep the scale to recover a principalizer for the original ideals. Write \(q=[O:I]\) and \(D=|\operatorname{disc}(O)|\). Take one embedding per real place and one per complex conjugate pair. Give the places weights \(w_j=1\) or \(2\) respectively, and use the ordinary complex modulus at a complex place. A nonzero \(\mu\in I\) is a minimum when there is no nonzero \(\nu\in I\) with \(|\sigma_j\nu|<|\sigma_j\mu|\) for every place. At least one exists, by starting with any nonzero element and minimizing its absolute norm among the finitely many nonzero lattice points in its closed product of intervals and discs. A strict dominator would have smaller norm.
+
+For every minimum,
+\[
+                  1\le q_\mu=|\mathrm N\mu|/q
+                         =[I:\mu O]\le (2/\pi)^{r_2}\sqrt D .
+\]
+Indeed the open centrally symmetric convex product of these intervals and discs contains no nonzero ideal point. Its volume is \(2^{r_1}\pi^{r_2}|\mathrm N\mu|\), and the lattice covolume is \(q2^{-r_2}\sqrt D\). Apply Minkowski's first theorem, or shrink the radii before applying its closed-set version. The index identity follows from multiplication by \(\mu\).
+
+If \(I'=\gamma I\), multiplication by \(\gamma\) is a bijection on the two sets of minima by coordinatewise multiplicativity of absolute values. Consequently the set of fractional ideals
+\[
+                  \mathcal M(I)=\{\mu^{-1}I:\mu\text{ a minimum of }I\}
+\]
+is the same for \(I\) and \(I'\). Conversely any shared member gives an equality by a field scalar. Each member \(J\) contains \(O\), and \([J:O]=q_\mu\). In particular \(q_\mu J\subset O\). Represent \(J\) by its least positive denominator \(t\) relative to the fixed order basis and the integral column Hermite normal form of \(tJ\). These are computed by exact rational and integer matrix operations. This representation is unique and has polynomial bit length in \(d,\log(2D)\) alone: \(t\le q_\mu\) and the index of \(tJ\) in \(O\) is \(t^d/q_\mu\). Choose the lexicographically least such tuple as the class key. Store a minimizing element giving this key. For integral inputs \(I,J\) with matched keys from minima \(\mu,\nu\), respectively, \(I=(\mu/\nu)J\).
+
+## Balancing by known units
+
+Use base-two logarithms here. The log absolute values of the written units span the real hyperplane \(\sum w_j x_j=0\) as a lattice of full rank in that hyperplane. For a minimum \(\mu\) subtract the vector with all entries \(d^{-1}\log |\mathrm N\mu|\) from its log vector. Translate the difference into a centered fundamental parallelepiped of the written subgroup. This amounts to multiplying \(\mu\) by a unit, preserving both minimality and \(\mu^{-1}I\). Consequently every member of \(\mathcal M(I)\) is represented by a minimum with each log lying within
+\[
+           U=1+\sum_i\max_j |\log |\sigma_j u_i|| 
+\]
+of that mean. Existence of the translate suffices. No logarithmic integer rounding is used to decide an exact boundary. A computable integer upper bound for \(U\) is polynomial in \(d,S\), by bounding conjugate sizes of each written unit and its inverse in the defining equation. Also \(\log D\) is polynomial in \(d,S\).
+
+Put \(b=\lfloor\lfloor\log q\rfloor/d\rfloor\). The integer parts of all the balanced log coordinates fall in \([b-T,b+T]\), with \(T=\lceil U+\log(2D)+3\rceil\) or any larger integer bound of the preceding size. Enumerate all dyadic radius tuples \(R_j=2^{k_j}\) in this range. For each tuple seek candidates whose true place moduli lie in \([R_j,2R_j)\). The count of tuples is at most \((2T+1)^{r_1+r_2}\), independently of \(A\). Large \(q\) translates the log box and contributes to the binary precision needed in each call.
+
+## Rational polytopes and the empty inner box
+
+In integral lattice coordinates on \(I\), write \(M\) for the real embedding matrix, giving one real coordinate at a real place and real and imaginary coordinates at a complex place. It is nonsingular. A power of two \(H\) with polynomial bit length in \(S,A,d\) can be chosen so that
+\[
+  \|M v\|_\infty\le 10\max_j R_j\quad\Longrightarrow\quad
+  \|v\|_\infty\le H .
+\]
+For example bound its adjugate by a factorial times a power of an entry majorant obtained from a defining-polynomial root bound and the ideal basis. Use \(|\det M|=q2^{-r_2}\sqrt D\ge2^{-d}\) for the inverse. Approximate the entries by a rational matrix \(M'\) to error at most \(\min_j R_j/(128dH)\). Polynomial root refinement and rational arithmetic suffice with this bit precision. The two matrices differ on \(\|v\|_\infty\le H\) by at most \(R_j/64\) on each coordinate assigned to place \(j\).
+
+Test if a nonzero integral \(v\) exists in the rational polytope \(\|v\|_\infty\le H\) with all corresponding coordinates of \(M'v\) of absolute value \(\le R_j/8\). Nonzeroness can be tested by the union of \(2d\) axis half-spaces. A witness has true complex or real modulus strictly less than \(R_j\) at every place, so it strictly dominates all potential minima in this tuple. Discard the tuple immediately in this case. A discarded box can contain many lattice points and requires only feasibility tests.
+
+If no such witness exists, there is no nonzero lattice point whose true real coordinates are bounded by \(R_j/16\), since the inverse bound puts its coefficients in the tested box. Now list integral points in the rational outer polytope \(\|v\|_\infty\le H\), \(|(M'v)_a|\le4R_j\) for each real coordinate \(a\) assigned to place \(j\). Every true candidate and all of its possible strict dominators lie here. Every outer point maps under the true matrix into a rectangle with bounds \((4+1/64)R_j\). Divide its axes into intervals of width at most \(R_j/32\), choosing half-open endpoints where needed. Two distinct outer points in the same cell would have a nonzero difference with true coordinates bounded by \(R_j/16\), which the inner test excluded. Thus the number of outer points is at most \(300^d\). This argument also covers a real pair representing one complex modulus.
+
+Integer feasibility in rational polytopes costs \(d^{O(d)}\) times a polynomial in the encoding size. Bisect the integer coordinate ranges of the outer polytope, retaining only feasible nodes and splitting until each point is isolated. Depth is \(O(d\log(2H))\), with at most two children per feasible node. The enumeration has the same dimension dependence times \(300^d\) and a polynomial in the written data. [Kannan, *Minkowski’s Convex Body Theorem and Integer Programming*](https://doi.org/10.1287/moor.12.3.415)
+
+For each nonzero outer point in the exact dyadic ranges, compare it against all nonzero listed points for strict domination at every place. Squared moduli suffice. These are exact real algebraic comparisons, including equality. For a complex root \(\theta_j\) in the chosen defining model, the squared modulus of a field expression lies in \(\mathbb Q(\theta_j,\overline{\theta_j})\) of degree at most \(d^2\). Both roots have specified isolating boxes. Arithmetic and real sign comparisons in this field, or isolating its resultant values and checking equality, use polynomial degree and polynomial precision in \(d,S,A\). Alternatively one may compute the normal closure of the defining equation once at \(d^{O(d)}\operatorname{poly}(S)\) cost and perform these exact comparisons there. The enumeration used rational polytopes only, so ties of true complex absolute values affect solely these final exact comparisons. The resulting set consists of actual minima and covers every member of \(\mathcal M(I)\). Computing the fractional ideal quotients and taking the least key proves the bound.
+
+## Transported congruence marks
+
+The same argument applies to a pointed ideal \((I,c\bmod\mathfrak m I)\), with scalar equivalence carrying the mark along with the ideal. Normalize the pairs \((I/\mu,(c/\mu)\bmod\mathfrak m(I/\mu))\) and choose the least canonical pair. Use lattice normal forms for the residue in its fractional ideal. For this version the supplied balancing units must all preserve the original residue \(c\bmod\mathfrak m I\), so translating by these units preserves the normalized pair. The unmarked bound applies to their actual log heights and the polynomial input cost includes the mark and modulus. Small unmarked units alone establish the ordinary class-key statement. For an integral ideal coprime to an integral modulus take \(c\equiv1\pmod{\mathfrak m}\) in \(I\), possible by ideal CRT. Here scalar equivalence preserving those marks is the usual finite ray condition, since locally at the modulus both ideals are the full order. The ordinary key alone suffices for ordinary principality tests.
+
+## Collisions in the image of a class group map
+
+Let \(G\) be the Picard group of the given order and \(f:G\to G\) a homomorphism whose value at a written ideal has an affordable ideal representative. For example \(f=F(1-\iota)\) for an order involution \(\iota\) and a written integer \(F\), when binary class-group powering and reduction are available. Put \(R=|f(G)|\) and \(B_0=\ker f\). For independent Haar draws in \(G\), sort the keys for their \(f\)-values. If two agree, the ratio of the original draws represents an element of \(B_0\). For the first pair selected by a fixed rule on indices and keys alone, that element is uniform on \(B_0\) conditional on the keys and collision. Indeed, conditional on each exact image, the original draws are independent and uniform in the corresponding coset. Ratios from separate successful blocks are conditionally independent and uniform.
+
+For an integer bound \(R_0\ge R\), blocks of \(2+\lceil2\sqrt{R_0}\rceil\) draws have collision probability bounded below by an absolute constant, by the elementary birthday product for uniform independent keys. With \(b\ge\log_2|G|\), use \(O(1+b+\log(1/\epsilon))\) independent blocks, taking at most one ratio per block. The binomial tail bound gives \(b+\lceil\log_2(2/\epsilon)\rceil\) successful ratios except with probability at most \(\epsilon/2\), with a suitable absolute constant. Their images span \(B_0/2B_0\) except with probability at most \(\epsilon/2\) by union bounding its nontrivial linear characters. A fixed bank at joint total variation distance \(\eta\) from Haar changes the total failure probability by at most \(\eta\). Sorting requires only quasilinear many key comparisons in the bank size. In the absence of a verified bound on \(R\), the same finite computation with a declared cap has the stated success guarantee on the inputs where the cap holds. Key construction is exact on every input. The cost in this last step depends on \(\sqrt{R_0}\); the key algorithm by itself places no upper bound on \(R\).
+
+## Binary ideal products using the same representatives
+
+The key includes a fractional ideal in the input class and its ordinary HNF length is bounded solely by the order data. Consequently it supplies reduction during binary powering. Multiply two current fractional ideals and recompute the canonical representative; for inverse inputs compute the ideal inverse by the multiplication table and integer lattice arithmetic. Invertibility ensures this is the ordinary group inverse. A product or inverse of two field-bounded bases has polynomial bit length in the order data. After the first reduction of any large input, every intermediate HNF in binary powering has this bound. For an order-preserving written involution, applying it to the ideal basis has the same cost. Computing an ordinary key for the class of \((I/\iota I)^F\) therefore takes one reduction of the input and \(O(1+\log(2+|F|))\) field-bounded reductions. The integer exponent is charged by its written bit length. The successive scaling elements from the key construction, combined according to the binary addition chain, give a multiplicative circuit for the principal correction if wanted. Thus ordinary binary class keys require no separate ideal reduction procedure.
