@@ -1,0 +1,70 @@
+{
+  "title": "Research archive, 11 December 2026 at 22:39 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-11T22:39:21.391897+00:00",
+  "base_commit": "49764c5474d6ee2ad91e0cdb5be63c7dd57d90bb",
+  "previous_snapshot": "../2026-12-11-212623-410241Z-hourly-3b118e7ef05c/README.md",
+  "previous_cutoff_utc": "2026-12-11T21:26:23.410241+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1890,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 3,
+  "new_source_bytes": 39040,
+  "files": [
+    {
+      "relative_path": "exact-protected-principal-genus-sampling-in-two-fixed-orders.md",
+      "title": "Exact protected sampling in the principal genus of two quadratic orders",
+      "bytes": 8214,
+      "sha256": "a5b0157b83ae951a0d4805ddd445ec238ea15b00c0c875fdb1ee71171249c63b",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "title": "Protected imaginary ideal classes from shrinking rational parents",
+      "bytes": 19635,
+      "sha256": "56b68f6a679b8d302f1695eed90f0817ec1002eee0d58f8913c621b099e89910",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-odd-image-collisions-in-orders-of-discriminant-minus-four-u-n.md",
+      "title": "Two collisions in the odd part of a quadratic class group",
+      "bytes": 11191,
+      "sha256": "b317871b4ab9d8869b81997b73d64cb716e1c92b4851e91be739c25ee5177e79",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "exact-protected-principal-genus-sampling-in-two-fixed-orders.md",
+      "source_link": "protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "target_source_path": "protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "archived_target_path": "research/2026-12-11-223921-391897Z-hourly-226b9a02b5b2/protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "target_bytes": 19635,
+      "target_sha256": "56b68f6a679b8d302f1695eed90f0817ec1002eee0d58f8913c621b099e89910"
+    },
+    {
+      "source_path": "exact-protected-principal-genus-sampling-in-two-fixed-orders.md",
+      "source_link": "two-odd-image-collisions-in-orders-of-discriminant-minus-four-u-n.md",
+      "target_source_path": "two-odd-image-collisions-in-orders-of-discriminant-minus-four-u-n.md",
+      "archived_target_path": "research/2026-12-11-223921-391897Z-hourly-226b9a02b5b2/two-odd-image-collisions-in-orders-of-discriminant-minus-four-u-n.md",
+      "target_bytes": 11191,
+      "target_sha256": "b317871b4ab9d8869b81997b73d64cb716e1c92b4851e91be739c25ee5177e79"
+    },
+    {
+      "source_path": "two-odd-image-collisions-in-orders-of-discriminant-minus-four-u-n.md",
+      "source_link": "protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "target_source_path": "protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "archived_target_path": "research/2026-12-11-223921-391897Z-hourly-226b9a02b5b2/protected-imaginary-ideal-classes-from-shrinking-rational-parents.md",
+      "target_bytes": 19635,
+      "target_sha256": "56b68f6a679b8d302f1695eed90f0817ec1002eee0d58f8913c621b099e89910"
+    }
+  ]
+}

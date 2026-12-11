@@ -1,0 +1,226 @@
+# Protected imaginary ideal classes from shrinking rational parents
+
+Local mathematical draft, December 11, 2026. This is a conditional sampler with an explicit shrinking-factorization invoice. It does not assume a class-group oracle, a principalizer, or a factorization of the target N. It does use full factorizations of sampled integers smaller than N. The receiver that could turn its output into all-input quarter-scale factorization is separate.
+
+## 1. Statement and conventions
+
+Let N be odd and nonsquare, and put L=ceil(log2(2N)), computed exactly from the binary length. A preliminary polynomial-time trial division may return a factor of N. In the remaining case assume that every prime divisor of N exceeds L³. Finitely many small N can be handled directly.
+
+For u in {1,2}, write
+
+    O_u = Z[theta],  theta²=−uN,  Delta_u=−4uN,
+    G_u = Pic(O_u),  H_u=|G_u|.
+
+These are proper invertible ideal classes, also when the order is nonmaximal. Every class has integral invertible representatives of norm prime to N. Their norm squareclass defines a homomorphism
+
+    gamma_u : G_u -> (Z/NZ)^× / ((Z/NZ)^×)²,
+    Gamma_u = ker(gamma_u).                                  (1)
+
+Write k=omega(N). The quotient on the right has order 2^k, so |Gamma_u|≥H_u/2^k. A principal equivalence between native-unit ideals has a multiplier that is a unit in the localization of O_u at primes dividing N. Its norm modulo N is the square of its scalar coefficient, proving that (1) is well defined. Existence of native-unit representatives follows by choosing a local generator at each of the finitely many native primes and using the Chinese remainder theorem on the ideal lattice. This is an existence argument for (1), not a factorization step in the algorithm.
+
+Choose integers
+
+    T ≍ N^(7/8),       s ≍ N^(3/16),       Z ≍ N^(3/10).        (2)
+
+The constants and harmless integer rounding are fixed independently of N. There is a randomized procedure using polynomially many full-factorization calls on integers in [T,2T], and otherwise expected polynomial bit work, with the following guarantee. For at least one of the two fixed helpers u, a polynomial number of trials yields an output with probability at least 2/3, unless a verified factor of N has already been returned. An output consists of factored parents a,b, primitive oriented ideals J_a,J_b of norms a,b, their integral product
+
+    I = J_a bar(J_b),              Norm(I)=ab,
+
+and a protected unit z modulo N satisfying z²=ab. Its class is in Gamma_u. For the analytically good helper, conditioned on an output, every g in Gamma_u has probability between c/|Gamma_u| and C/|Gamma_u| for absolute constants c,C>0.
+
+Conditional on all public output data, including both oriented parents, z is exactly uniform among the 2^k square roots of ab modulo N. Fresh runs have independent protected choices. Every public decision and auxiliary random choice uses only public data, never a choice of the protected root over its square.
+
+The procedure need not identify the good helper. It can run a fixed polynomial trial block for each helper and return the labelled outputs that occur. No unbounded wait on a possibly exceptional helper is required. All queried parents satisfy 2T<N^alpha for any fixed alpha>7/8 and sufficiently large N. Thus the theorem provides a concrete shrinking-input interface, rather than unconditional polynomial-time factoring of these parents.
+
+## 2. Ideals represented by primitive lattice vectors
+
+For n prime to 2N, let n_o(n) be the number of primitive integral invertible O_u-ideals of norm n. It is zero if any prime divisor of n is inert in the quadratic field, regardless of that prime's exponent. If every prime divisor splits, then
+
+    n_o(n)=2^omega(n)≤tau(n).                                (3)
+
+A factorization of n supplies one root of −uN at each prime, its Hensel lift, and two choices of orientation for the full prime power. Their CRT combination gives an ideal (n,w+theta), w²=−uN modulo n. Selecting the local signs independently samples a uniform orientation without enumerating all combinations. The relevant primes are odd and unramified because (n,2N)=1. Standard prime-field square-root algorithms and Hensel lifting have expected polynomial bit cost after the factorization is supplied.
+
+Here is the lattice-to-ideal fact needed for counting, including nonmaximal orders. If J is invertible and alpha∈J, then K=(alpha)J^−1 is integral and invertible. For every integer d≥1,
+
+    K⊆dO_u  iff  (alpha)⊆dJ  iff  alpha∈dJ.                  (4)
+
+Thus alpha has coprime coordinates in a Z-basis of J exactly when K is primitive as an integral ideal. Conversely every primitive integral invertible ideal in [J]^−1 arises this way. The only generator multiplicity is the finite unit group, which has bounded size and in the present orders is {±1}.
+
+For a primitive reduced form [A,2B,C] of discriminant −4uN, take J=(A,B+theta). Then J bar(J)=AO_u because the quotient ideal is generated by A, B+theta, B−theta, C and contains the integer gcd of A,2B,C. This gcd is one. In particular J is invertible even when A meets the conductor. The norm in (4) is represented by
+
+    F(x,y)=A x²+2Bxy+C y²
+          =A(x+(B/A)y)²+(uN/A)y².                          (5)
+
+One may use a form in the inverse class when labelling the counted ideal class. This permutation of the classes has no effect on any bounds below.
+
+## 3. Uniform class weights and a large set of good classes
+
+For c∈G_u define W_c to be the number of primitive integral ideals in class c whose norm n satisfies
+
+    T≤n≤2T,      (n,2N)=1,      tau(n)≤L^12.               (6)
+
+Put V=T/sqrt(uN), so V≍N^(3/8). We prove
+
+    W_c≤C_0 V for every c,
+    W_c≥c_0 V for all but o(H_u) classes,                  (7)
+
+provided H_u≥c sqrt(N)/L². The proof is uniform in the conductor.
+
+For a reduced form in (5), |B|≤A/2 and A≤2sqrt(uN)/sqrt(3). Set
+
+    X=sqrt(T/A),       Y=sqrt(TA/(uN)),       XY=V.
+
+The region F≤2T has y-length O(Y) and, on every horizontal row, x-length O(X). Also Y/X≤2/sqrt(3) and X grows at least as a constant times N^(3/16). If Y is bounded below by a positive constant, the total row count is O(XY)=O(V). If Y is smaller than a fixed sufficiently small constant, only y=0 is possible, and only x=±1 can be primitive. The remaining bounded range of Y is covered by the first estimate. Equation (4) proves the uniform upper bound in (7), even before the filters in (6).
+
+### Thin classes
+
+For any integer d, let rho_d(A) count roots of B²=d modulo A. Elementary prime-power root counts give
+
+    rho_d(A) ≤ 2 sum_{j²|gcd(A,d)} j·2^omega(A/j²).         (8)
+
+Indeed a singular depth j is extracted at each prime. The remaining unit equation has at most two roots at an odd prime and at most four at 2. The single leading factor two covers the dyadic exception. Since sum_{m≤U}2^omega(m)≪U log(2U), summing (8) gives
+
+    sum_{A≤Z}rho_d(A) ≪ Z log²(2Z),                       (9)
+
+uniformly in d, without factoring d or extracting its square part. A reduced form has at most two B representatives per root modulo A. Hence at most O(N^(3/10)L²) classes have a reduced representative with A<Z. Under the stated lower bound for H_u this is o(H_u).
+
+### A rectangle in every thick class
+
+For A≥Z, the short scale satisfies Y≫N^(7/80). The rectangle
+
+    1.08 X≤x≤1.13 X,           0.01 Y≤y≤0.02 Y            (10)
+
+lies in T≤F(x,y)≤2T. This follows directly from (5), |B|/A≤1/2 and Y/X≤2/sqrt(3). Its area is a fixed positive multiple of V.
+
+If A is odd, impose x odd and y even. If A is even, primitivity forces C odd, and impose x even and y odd. In either case the norm is odd. Odd-divisor Möbius inversion counts primitive points in this fixed parity class. Its main term is the area times
+
+    (1/4) sum_{j odd} mu(j)/j² = 2/pi².
+
+The error is O((X+Y)log(2Y)+Y+X), from counting points divisible by each odd j up to the positive y-range. The omitted main-term tail is O(X). Because Y grows as a fixed positive power of N, these errors are o(V). Thus (10) contains at least a fixed positive multiple of V primitive odd-norm points.
+
+For an odd p|N, the primitive form modulo p has determinant zero and rank one. Its zero set is one line. That line meets the rectangle in at most O(V/p+X+Y+1)=O(V/p+X) integer points. This estimate follows by solving for the coordinate with nonzero coefficient and counting it row by row; the coefficient-zero case is covered by the other coordinate. Summing over native primes, all larger than L³, removes only
+
+    O(V·L/L³ + L X)=o(V).
+
+The parity, primitivity and native-unit filters therefore leave at least c_1 V ideals in every thick class. Points in the positive rectangle cannot be opposite generators of the same ideal, so their unit multiplicity causes at most an absolute constant.
+
+### The divisor-count cutoff
+
+The total number of oriented ideals lost by tau(n)>L^12 is at most
+
+    sum_{n≤2T} tau(n)·1_{tau(n)>L^12}
+      ≤ L^−12 sum_{n≤2T}tau(n)²
+      ≪ T L^−9.                                          (11)
+
+The last estimate follows from tau(n)²≤d_4(n) and the elementary four-divisor summatory bound. Hence only O(sqrt(N)L^−9) classes lose a fixed positive fraction of V. This is o(H_u), and (7) follows. No unknown prime or class is located during this counting argument.
+
+## 4. A fixed padded lattice ticket
+
+For a unit r modulo N let
+
+    Lambda_r={(a,b)∈Z²:a=r b mod N},
+
+of determinant N, and let lambda_r be its shortest Euclidean length. Gauss reduction computes a shortest vector and a reduced basis in polynomial bit time. Declare an address good when lambda_r>s.
+
+For a good address, the two basis lengths are comparable to lambda_r and N/lambda_r. Both are o(T), since lambda_r≫s and N/s=N^(13/16)≪T. Express the four corners of [T,2T]² in that basis and take the smallest integer coefficient rectangle containing them. Its number of integer slots is at most
+
+    C (T/lambda_r+1)(T lambda_r/N+1) ≤ C' T²/N.            (12)
+
+Choose once and for all an integer K≍T²/N larger than this bound for every good address. It can be a fixed power of two. Draw one of K slots uniformly. If its index exceeds the actual rectangle's slot count, reject. Otherwise map it to the corresponding lattice point and reject unless that point lies in [T,2T]². Every physical point in the square then has exactly probability 1/K on this trial. Padding avoids any address-dependent normalizer. All coefficient bounds, slot selection and membership checks use only O(log N)-bit integers, despite the numerical size of K.
+
+For arbitrary r, the elementary two-dimensional lattice count is
+
+    M_r := #(Lambda_r∩[T,2T]²)
+       ≪ T²/N+T/lambda_r+1.                               (13)
+
+We need a total bound for the bad addresses, rather than an unjustified uniform lower for every r.
+
+If U<N and lambda_r≤U, take a nonzero short vector (a,b). Neither coordinate is zero. For unit r, d=gcd(a,N)=gcd(b,N). For each d|N there are O((U/d)²) possible divided vectors, and each determines at most d lifts of r modulo N. Therefore
+
+    #{r unit:lambda_r≤U} ≪ U² sum_{d|N}1/d ≪ L U².        (14)
+
+The last harmonic bound is elementary and valid with repeated prime powers. Dyadically summing (13) using (14) yields
+
+    sum_{r unit:lambda_r≤s} M_r
+       ≪ L(s²T²/N+sT+s²).                                (15)
+
+With (2), the first two exponents are 9/8 and 17/16. These are strictly below 5/4, the exponent of sqrt(N)·V².
+
+## 5. The exact sampler and its class law
+
+One trial for a fixed helper u is as follows.
+
+1. Draw a uniform unit h modulo N and compute r=h² modulo N. For the probability model, draw uniform residues and reject every nonunit, ignoring the gcd beyond this rejection. An implementation may instead return a proper factor encountered during this process. This optional early exit is coupled to the same unit-sampling process up to its termination and does not enter the per-trial probability (16).
+2. Compute lambda_r. Reject if lambda_r≤s. At a good address use the fixed K-slot ticket of Section 4.
+3. Reject a point outside [T,2T]² or with a or b even. Test gcd(a,N) and gcd(b,N). A nonunit value in this interval gives a proper factor because 2T<N; it can be returned. Otherwise fully factor a and b using the stipulated shrinking-input calls.
+4. Compute tau(a),tau(b) and reject if either exceeds L^12. Compute n_o(a),n_o(b), and accept this stage with exact probability n_o(a)n_o(b)/L^24. Zero values mean rejection. Conditional on acceptance choose independent uniform local orientations to obtain J_a,J_b.
+5. Output u, the public factored oriented parents and I=J_a bar(J_b), together with the protected z=hb modulo N.
+
+All trial decisions after computing r use r and public quantities only. The orientation count in (3) means that, for a fixed physical pair (a,b), every oriented pair has probability exactly 1/L^24 at step 4, including the local-sign choices. For any allowed norm-square pair there are exactly 2^k unit h with h²=a/b. Thus each oriented ideal pair at a good address has probability
+
+    w_0 = 2^k / (phi(N) K L^24)                            (16)
+
+per trial. The protected h, conditional on that public pair, is uniform over its full root fiber. Multiplication by the unit b gives the asserted exact protected law for z. A proper-gcd early exit may be returned instead of continuing; it does not turn an invalid point into an output. Conditioned on the sampler's output rather than a factor, (16) still determines its distribution.
+
+Before deleting bad addresses, the number of eligible oriented pairs whose class ratio is a fixed g∈Gamma_u is exactly
+
+    P_g = sum_{c∈G_u} W_c W_{c g^−1}.                     (17)
+
+The native-square condition is automatic in (17) by (1), and conversely every sampled pair has its ratio in Gamma_u. By (7), for every g,
+
+    c_2 H_u V² ≤ P_g ≤ C_2 H_u V².                        (18)
+
+For the lower bound, both class factors are good for H_u−o(H_u) choices of c.
+
+Each physical pair has at most L^24 oriented lifts after the divisor-count caps. Equations (15) and (2) show that the total number of oriented pairs deleted by bad addresses, across all classes together, is at most
+
+    O(L^25(s²T²/N+sT+s²)) = o(H_u V²)                     (19)
+
+whenever H_u≥c sqrt(N)/L². Thus the lower and upper comparisons in (18) hold for every g after pruning. Combining them with the exact constant (16) and normalizing proves constant comparison with uniform measure on Gamma_u.
+
+The acceptance probability at a good helper is at least
+
+    c · [2^k/(phi(N) K L^24)] · |Gamma_u| H_u V²
+      ≥ c' H_u²/(phi(N)L^24)
+      ≥ c'' L^−28.                                       (20)
+
+Here |Gamma_u|≥H_u/2^k, V²/K≍1, and H_u≥c sqrt(N)/L². The native squareclass index cancels; no restriction to a bounded number of prime factors is used. Proper-factor exits can only terminate the requested factoring branch earlier.
+
+A fixed sufficiently large polynomial trial block, for example L^40 after increasing a finite small-input cutoff, gives an accepted output from the good helper with probability at least 2/3 unless a factor has been returned. The first accepted output within a block has the same conditional law as one accepted trial. Running such a block for each u is a uniformly capped procedure; it does not need to recognize which helper is good.
+
+The bit work outside parent factorizations is expected polynomial in L. There are at most polynomially many parent queries, each at most 2T. No class number, conductor factorization, class identity, generic class-group relation, or enumeration of orientation combinations is used by the algorithm.
+
+## 6. At least one fixed helper has enough classes
+
+Write Delta_u=f_u² delta_u, where delta_u is a fundamental negative discriminant. This decomposition is used only in the proof. The two fields Q(sqrt(−N)) and Q(sqrt(−2N)) are distinct, so their primitive real quadratic characters are distinct. Moreover |delta_u|≤8N.
+
+Tatuzawa's original Theorem 1 states, for every epsilon>0, the effective bound
+
+    L(1,chi) > epsilon/(10 k^epsilon)
+
+for a nonprincipal primitive real character of conductor k, with at most one exception. Use epsilon=1/log(8N). For at least one of the two helpers this gives L(1,chi_{delta_u})≥c/L. This uses Theorem 1, which has no lower-conductor threshold; Theorem 2's stronger constant comes with such a threshold and is unnecessary here. [Tatuzawa, On a Theorem of Siegel, printed p.164, Theorem 1](https://www.jstage.jst.go.jp/article/jjm1924/21/0/21_0_163/_pdf/-char/en#page=2)
+
+The ordinary order class-number formula and the imaginary quadratic field formula give
+
+    H_u ≍ sqrt(|Delta_u|) L(1,chi_{delta_u})
+           · product_{p|f_u}(1−chi_{delta_u}(p)/p).         (21)
+
+The bounded unit factors are included in the absolute comparison constants. This is valid even when the fundamental field is small and the conductor is large. [Cox, Primes of the Form x²+ny², Theorem 7.24](https://www.math.utoronto.ca/~ila/Cox-Primes_of_the_form_x2%2Bny2.pdf#page=158)
+
+For distinct primes p_1<...<p_j, p_i≥i+1, so
+
+    product_i (1−1/p_i)^−1 ≤ product_i (i+1)/i = j+1.
+
+Since omega(f_u)+1=O(L), the product in (21) is at least c/L. Hence the good helper satisfies H_u≥c sqrt(N)/L², exactly the lower bound used above. The exceptional character need never be identified algorithmically.
+
+## 7. Relation to earlier sources
+
+The earlier workspace manuscript *Visible split primes and smooth class orders in imaginary quadratic twists* provides the unmarked held-order class sampler and the two-helper use of Tatuzawa. The archived *Imaginary canonical source continuation* provides a conditional protected long-prime-parent construction under its explicitly pinned analytic hypothesis. The present construction retains the protected root fiber but uses two shrinking factored rational parents and a fixed lattice ticket. Its class comparison follows from the elementary convolution and skew-address bounds above. It does not import the earlier analytic hypothesis or the earlier receiver's class-order conditions.
+
+The identifiable source paths are `visible-split-primes-and-smooth-class-orders-in-imaginary-quadratic-twists.md` and `semiprime-recovery-2026-12-01/alpha-priority-2026-12-02/imaginary-canonical-source-continuation.md`. This attribution concerns their stated interfaces; their distinct hypotheses remain attached to those earlier results.
+
+## 8. The acquired interface and its limits
+
+The output supplies actual public ideals, their factored shrinking parents, and private square roots of their norms. Its class law is constant-comparable to uniform on a specified norm kernel for at least one of two fixed orders. The index cancellation in (20) retains this statement for arbitrary odd nonsquare N, including repeated factors and many distinct primes, after the polynomial trial-division preprocessing.
+
+The theorem is conditional on the explicitly counted full factorizations of the smaller parents. It does not label the output class, test equality of unrelated classes, produce a principal multiplier, find an odd class relation, or guarantee a useful native sign after a later norm reduction. It also does not claim constant class number or a quarter-cost generic collision search. Such a receiver and the complete recursive factoring accounting must be proved separately before concluding an all-input L_N[1/4,O(1)] algorithm.
