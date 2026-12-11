@@ -48,6 +48,10 @@ short randomly translated interval. These results separate the
 distributions and certificates that can be constructed from the
 stronger operations still needed for an all-input quarter-scale
 factoring algorithm.
+We also construct positive affine relations with prescribed factored
+divisors using only smaller residual factorization calls. On balanced
+inputs, a short adaptive bank from this construction has no square
+relation among its numerical entries with probability tending to one.
 \end{abstract}
 
 \section{What information can yield a factor?}\label{sec:setting}
@@ -91,6 +95,9 @@ private-root results incorporate the earlier technical edition
 \cite{native} and the interval extension \cite{interval}. The complexity comparison in
 Section~\ref{sec:boundary} specifies the arithmetic hypotheses of
 a different descent that attains an exponent of $1/3$.
+Section~\ref{sec:affine} gives an all-input positive affine-relation
+source and explains why its available square roots do not by themselves
+close a square relation.
 
 \section{From local order support to a global exponent}\label{sec:relations}
 
@@ -896,6 +903,138 @@ e^{O(Q_N)},\ (a,N)=1\}$ covers at most $WN^{-1/2}e^{O(Q_N)}$ by
 the same counting argument. These bounds apply to the specified pools;
 the finder in Theorem~\ref{thm:interval} may use other arithmetic data.
 
+\section{Positive affine relations with prescribed divisors}\label{sec:affine}
+
+An identity $a+c=b$ can be constructed with all three entries positive,
+with specified divisors, and with square roots of two associated ratios
+modulo $N$. The entries need not be smaller than $N$: it is their
+remaining cofactors that enter recursive factorization calls. The
+following source applies to every odd input after small-prime
+preprocessing \cite{affinerelations}.
+Here preprocessing removes prime divisors at most $L^3$ by trial
+division; any such divisor is already a verified factor. Finitely many
+small inputs can be factored directly.
+
+\begin{theorem}[Positive relations with shrinking cofactors]\label{thm:affine}
+Fix a rational $0<\delta\le1/2$, and let $N$ be sufficiently large after this
+preprocessing. Let $A_1,A_2,A_3$ be supplied pairwise
+coprime positive integers, with their factorizations, and assume
+$\gcd(A_1A_2A_3,N)=1$. Put
+\[
+ P=A_1A_2A_3,\qquad D=\sqrt{NP},\qquad H_i=D/A_i,
+ \qquad \max_i H_i\le N^{1-\delta}.
+\]
+Let $C_0,D_0$ be public unit squares modulo $N$. There is a randomized
+algorithm with expected polynomial overhead in $\log N$ that returns
+positive integers $a,b,c$ and residues $s,t$, all coprime to $N$, such that
+\[
+ \begin{gathered}
+ a+c=b,\qquad A_1\mid a,\quad A_2\mid b,\quad A_3\mid c,\\
+ C_0s^2+D_0t^2=1\pmod N,\qquad
+ a/b=C_0s^2,\quad c/b=D_0t^2\pmod N.
+ \end{gathered}
+\]
+The cofactors satisfy
+\[
+ a/A_1,\ b/A_2,\ c/A_3=O(N^{1-3\delta/4}).
+\]
+Consequently their complete factorizations require only three
+smaller-input calls, together with the supplied factorizations.
+The sampler uses no square roots of $C_0,D_0$. If protected roots
+$z_0^2=C_0$ and $w_0^2=D_0$ are retained separately, it transports
+them to $z_0sb$ and $w_0tb$, whose squares are respectively $ab$ and
+$bc$ modulo $N$.
+\end{theorem}
+
+\begin{proof}[Construction and cost]
+Set $\varepsilon=\delta/4$, $T=DN^\varepsilon$ and
+$S=DN^{-\varepsilon/2}$, using rational or integer approximations
+within fixed constant factors. First sample the public conic
+$C_0s^2+D_0t^2=1$ uniformly, conditioned on $s,t$ being units.
+This step does not require a private base point. The bivariate norm
+algorithm \cite{aem,mccurley} supplies a public point on
+$x^2-dy^2=m$, with $d=-D_0/C_0$ and $m=C_0^{-1}$.
+In the quadratic algebra $E=(\Z/N\Z)[\theta]/(\theta^2-d)$,
+multiply that point by $z/\bar z$ for a uniform $z\in E^\times$.
+The map $z\mapsto z/\bar z$ has equal fibers and image the
+norm-one group at every odd prime power, so this gives the exact
+uniform conic law. The unit test for $z$ has probability at least
+$(\varphi(N)/N)^2$. After preprocessing, both this acceptance
+probability and that of conditioning the two coordinates to be units
+are $1-o(1)$.
+
+Put $U=C_0s^2$. The integer pairs satisfying
+\[
+ a=Ub\pmod N,\qquad a=0\pmod{A_1},\quad
+ b=0\pmod{A_2},\quad b-a=0\pmod{A_3}
+\]
+form a lattice of determinant $NP=D^2$. Gauss reduction provides
+a basis. Reject addresses with shortest vector at most $S$; for
+the other addresses use the rectangle
+\[
+ T\le a\le5T/4,\qquad 2T\le b\le9T/4.
+\]
+It gives $3T/4\le c=b-a\le5T/4$. In reduced-basis coordinates
+the rectangle has $O(T^2/D^2)$ integer slots: both basis lengths
+are $o(T)$, since the longer is $O(D^2/S)$.
+Pad to one fixed power-of-two number of slots and reject tickets
+outside the physical rectangle. Every retained physical point has
+the same raw ticket probability, independent of $U$; no enumeration
+of the slots is needed. Finally retain only entries coprime to $N$.
+On any rejection restart the entire trial with a fresh conic point.
+
+The lattice count in \cite{affinerelations} bounds the rejected
+short-vector addresses by a fraction $N^{-\varepsilon+o(1)}$ and
+proves a constant lower bound for raw acceptance. In each good lattice
+the number of eligible points is
+$(1/16+o(1))T^2/D^2$. The argument uses $H_i\ge N^\delta$, which
+follows from $H_iH_j=NA_k\ge N$ and the upper bounds on $H_j$.
+All tickets, lattice coordinates and modular operations have
+$O(\log N)$ bit length. Dividing the displayed box bounds by $A_i$
+gives $O(H_iN^\varepsilon)=O(N^{1-3\delta/4})$.
+The two transported-root identities follow by multiplying the
+ratio congruences by $b^2$.
+\end{proof}
+
+For $A_1=A_2=A_3=1$ this produces three entries of size
+$O(N^{1/2+\varepsilon})$. The theorem also permits all three
+prescribed divisors to have size comparable to $\sqrt N$, for any
+fixed $\delta<1/4$; in that
+case the entries themselves can exceed $N$, while each new cofactor
+still has a fixed power saving. Public sampling and acceptance do
+not inspect protected roots. They therefore preserve the conditional
+law of any earlier private marks. This is preservation of their
+existing dependence, rather than a source of new independent marks.
+
+There is a precise limitation for balanced $N=pq$. Consider at most
+$\exp(CQ_N)$ adaptive calls, with the prescribed divisors chosen
+from already known prime supports of total size at most
+$\exp(CQ_N)$. Use fresh sampler coins for each call. With probability
+$1-o(1)$, every returned entry has an odd-valuation prime absent
+from all earlier entries, from the prescribed supports, and from
+the other two entries of its row. Thus no nonempty product of a
+subset of these numerical entries is an integer square
+\cite{affinerelations}. This conclusion allows adaptive choices of
+the prescribed factors.
+
+For the count, take a cutoff $Y=\exp(BQ_N)$ with $B$ sufficiently
+larger than $C$. The rectangular lattice law makes a specified
+prime divide an unintended entry with probability
+$O(1/Y+N^{-\delta-\varepsilon})$ when that prime exceeds $Y$.
+A Rankin bound controls the alternative in which a cofactor has no
+odd-valuation prime above $Y$: its probability is at most
+\[
+ \exp\!\left(-c_\delta\frac{\log N}{\log Y}
+                  +O(\log Y)\right),
+\]
+apart from the corresponding boundary and repeated-prime errors.
+These estimates remain summable over the stated adaptive bank.
+In any proposed nonempty square product, choose its latest row;
+a selected entry in that row has a new odd prime, which cannot
+cancel. This excludes the square-relation strategy for this source
+and size of bank. It does not exclude other uses of the affine
+identities or the transported modular roots.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
@@ -942,6 +1081,9 @@ polynomial torus sampler of Theorem~\ref{thm:poly} is an available
 source, with its degree and density bounds. Whether any of these
 routes supplies complete factoring in expected $\exp(O(Q_N))$ work
 remains open.
+Theorem~\ref{thm:affine} supplies positive relations using shrinking
+cofactors, but its balanced-input limitation leaves the acquisition
+of a useful cancellation or a new CRT sign comparison unresolved.
 
 \appendix
 \section{Repair of a smooth local target on a rational quadric}\label{sec:repair}
@@ -1058,6 +1200,10 @@ earlier technical edition, Sections 2--4.1.
 \bibitem{interval} Semiprime Research Project,
 \archivelink{research/2026-12-11-193303-369496Z-hourly-caa563304315/factoring-from-any-square-root-in-a-short-random-interval.md}{Factoring from any square root in a short random interval},
 Sections 1--2.
+\bibitem{affinerelations} Semiprime Research Project,
+\emph{Positive Affine Relations with Prescribed Divisors and
+Protected Square Roots}, research note, 11 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/57c411fb41fe844348e20058475dfd67247eb244/research/2026-12-11-231330-454531Z-hourly-2fe4ba96d4df/positive-affine-relations-with-prescribed-divisors-and-protected-square-roots.md}{Archived statement and proof}, Sections 1--5.
 
 \end{thebibliography}
 \end{document}
