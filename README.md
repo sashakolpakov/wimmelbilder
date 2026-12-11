@@ -6,6 +6,12 @@ Lean-checked mathematics.
 Write $N=pq$ and $n=\lceil\log_2N\rceil$. Complexity bounds concern
 each fixed semiprime; expectation is over the algorithm's randomness.
 
+## Manuscripts
+
+1. Start with the five routes to semiprime factorization. The survey compares their algorithms and obstructions, then points to later results in the technical edition. [Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization (PDF)](clean/manuscript/algebraic-routes-to-semiprime-factoring.pdf)
+2. Read the technical edition for the conditions under which relations yield factors, the proofs for quaternion and finite-torus constructions, and the reduction from finding a square root in a short interval. The all-input quarter-scale factoring bound remains open. [Conditional Relation Acquisition and Factor Recovery for Semiprimes (PDF)](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) · [LaTeX source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex)
+3. For the independent geometric theorem, see the deterministic algorithms for listing all bounded rational projective points or affine integer points on a supplied plane curve irreducible over the rationals. [Deterministic Listing of Bounded Points on Plane Curves (PDF)](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf)
+
 ## Complete factorization bound
 
 Under the arithmetic estimates used in the multilevel descent and bounded
@@ -101,18 +107,9 @@ during integration.
 [Latest scheduled research snapshot](research/2026-12-11-212623-410241Z-hourly-3b118e7ef05c/README.md) — Research archive, 11 December 2026 at 21:26 UTC.
 <!-- /scheduled-research-snapshot -->
 
-## Read the mathematics
+## Proofs and working notes
 
-The [11 December update](research/2026-12-11-native-recovery/README.md)
-adds reviewed native joint samplers, promised compression and rational-filter
-readouts, with an interruption-recovery record. Read its current
-[preprint-style companion](manuscript/native-quaternion-sources-and-factor-recovery.pdf)
-or [LaTeX source](manuscript/native-quaternion-sources-and-factor-recovery.tex).
-These results leave the all-input quarter-scale factoring bound open.
-
-The [manuscript](manuscript/conditional-annihilators-and-feedback.md)
-contains the mathematical development. Proof sources are in `formalization/`,
-executable work and saved results in `code/`, and working derivations in `notes/`.
+The 11 December archive preserves the quaternion and finite-torus derivations, their review records, and the earlier editions. Formal proofs are in `formalization/`, executable work and saved results in `code/`, and working derivations in `notes/`. [11 December source archive](research/2026-12-11-native-recovery/README.md)
 
 For odd primes $p\lt q$, a deterministic search takes $N=pq$ and a product
 $B$ of chosen prime powers with primes congruent to $3\bmod 4$. Its work

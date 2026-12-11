@@ -2,7 +2,7 @@
 
 This package collects selected algebraic, geometric, and tensor approaches to classical semiprime factorization from snapshot `a4af522`, whose reference manuscript ended at Section 237. It includes a dependency-closed selection of Lean proofs and standalone Python examples.
 
-This is a historical selection, not a replacement for the [current project overview](../README.md), [full reference manuscript](../manuscript/conditional-annihilators-and-feedback.md), or [current critical path](../notes/polynomial-critical-step.md). Its open problems are not an exhaustive list of the project's present targets. Packaging these results does not establish a new factoring bound or an unconditional polynomial-time algorithm.
+For the subsequent relation-acquisition results, including the quaternion proofs and short-interval square-root reduction, see the technical edition. The project overview gives the current complexity bounds and open targets. [Conditional Relation Acquisition and Factor Recovery for Semiprimes (PDF)](../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) · [Project overview](../README.md) · [Current critical path](../notes/polynomial-critical-step.md)
 
 Mathematical algorithm bounds, finite Lean statements, and supplied reference implementations have different scopes. In particular, the Python selector uses sequential polynomial products and Horner evaluation, and the Gaussian examples use floating-point evaluation; the faster and certified analytic algorithms discussed in the manuscript are not implemented by those routines.
 
