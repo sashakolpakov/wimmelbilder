@@ -1,0 +1,25 @@
+# Preregistered exact controls: compact squarefree cutoff front
+
+Date: 2026-12-12. This protocol is written before the implementation is run. Work is confined to this directory; no archive or Git files are changed.
+
+## Scope and arithmetic
+
+Test the proposed dynamic replacement of the successive-small-prime padding in `factor-recovery-from-coarse-first-cutoffs-with-distinct-prime-padding.md`. Use A=9867, D0=3710369067405 and the eleven distinct odd primes through 37. At D<A sqrt(n), set R=min(floor(D/(2A^2)),floor(floor(n^(2/3))/D)); draw candidate integers in [ceil(R/2),R], reject composites and used primes, and take a proper gcd exit against n before multiplying D. All thresholds, roots, divisors and probabilities in the controls use exact integers or rational numbers. Certified primality uses installed python-flint `fmpz.is_prime`; random replay seeds are fixed and illustrative.
+
+The asymptotic theorem permits a fixed finite initial range. The controlled full-construction fixtures will be above the explicit conservative threshold (1000 A)^6. Below-threshold inputs are marked for direct handling, not asserted to satisfy the dynamic prime-supply proof. Synthetic one-step boundary tests may separately exercise the exact formulas below that threshold.
+
+## Declared checks
+
+1. Enumerate the 2048 base divisors independently; verify the central endpoints A,D0/A and all 26/25 adjacent gaps. After every successful dynamic step independently regenerate the complete divisor list from the distinct prime inventory. Check squarefreeness, exact product, D<=floor(n^(2/3)), central endpoints and all central adjacent gaps. Verify overlap and the uncapped growth bound 5A^2 D_new>=D_old^2. On a capped terminal step check 27 D_new^3>=n^2 and D_new^2>=A^2 n. Record number of additions and verify 2^additions<=bitlen(n) on the declared fixtures; this finite assertion is not the asymptotic proof.
+
+2. Full native fixtures use the first certified prime at or above 2^b+c, with prespecified (b,c) pairs. Include distinct-prime products at (80,101)/(80,10001), (96,101)/(128,10001), (128,101)/(128,10001), and (192,101)/(256,10001); a cube of the (64,101) prime; a squared (64,101) prime times the (96,10001) prime; and the product of the squares of the (64,101) and (80,10001) primes. Known native factors are used only by the independent oracle emulator and checks. The generator receives n alone. Fixed replay seeds are 2026121200 plus the fixture index. A seed/input may produce a legitimate proper-gcd exit; disclose it rather than replace the fixture.
+
+3. Duplicate-prime rejection is forced in a separate declared test: choose the first eligible prime in the initial uncapped range as r1, set D1=D0*r1, and choose an odd n coprime to D1 with floor(floor(n^(2/3))/D1)=r1, adjusting upward from ceil(sqrt((D1*r1)^3)) if needed. At that next selection supply the already-used prime r1 first, then a composite in the allowed range, then an eligible fresh prime. Check the two rejected categories and successful completion of that selection. A separate forced proper-gcd test takes a native prime in a later uncapped selection range and multiplies it by a large known prime; it must return a verified split without modifying D.
+
+4. At the final D draw an unused prime ell in the inclusive integer interval [ceil(W/(nD)),floor((W+B)/(nD))], where t=floor(n/2), W=floor(99t^2/100), B=floor(t^2/200). Reject primes already in D and split on a proper gcd with n. Set k=D*ell and w=n*k. Verify k is squarefree and coprime to n, the written shell endpoints, odd nonsquareness of w, and squarefreeness of w exactly when the native fixture is squarefree. Enumerate the now polynomial-sized supplied divisor list of k.
+
+5. Independently enumerate all divisors of w from the known fixture factorization and obtain its true global first cutoff J. Check J<=t, J^2<2w, the exact square discriminant, and a proper native gcd. Separately verify the proof witness: for the least native prime p, find b|D with 25/26<=b/(p sqrt(k/n))<=1 using squared integer inequalities, and verify its pair meets t. Compare the minimum recovered by d=u*v with u|k, v|n to the independent full divisor minimum, including repeated powers.
+
+6. Coarse operational recovery is a finite control, not an implementation of the scalar supplier. Choose two fresh auxiliary primes r<s above 100(t+1)^2 by a deterministic prime scan; require s-r<=r/(100(t+1)). Enumerate base pairs and compute the earliest scaled cutoff from the two assignments of r,s; separately check the force-splitting inequality. Feed both signed rational errors +/-r/8 to y=J(rsw), divide by r, round, and verify that the original integer J and proper gcd are recovered. Record the exact interval sandwich. These finite errors test rounding but do not assert the prospective asymptotic noise or bad-modulus density hypothesis.
+
+No timing claim, scalar solver, or empirical factoring improvement will be inferred. Any changed fixture scope, failed assertion or protocol amendment will be preserved and disclosed before a revised run. Results will be deterministic sorted JSON, with a separate byte-identical replay.

@@ -1,0 +1,681 @@
+{
+  "base": {
+    "A": 9867,
+    "D": "3710369067405",
+    "central_divisors": 1530,
+    "divisors": 2048,
+    "max_adjacent_ratio": "20387/19635"
+  },
+  "fixtures": [
+    {
+      "D": "75363044041378359638365447759305",
+      "D_bits": 106,
+      "D_divisor_count": 16384,
+      "J": "728014172400775133103003954956883372855682727771",
+      "coarse_auxiliary_prime_bits": [
+        325,
+        325
+      ],
+      "coarse_rounding_gcds": [
+        "1208925819614629174716233",
+        "1208925819614629174716233"
+      ],
+      "dynamic_additions": 3,
+      "ell": "4811957196880591",
+      "ell_range": [
+        "4799721930563127",
+        "4823962950414455"
+      ],
+      "ell_rejected": {
+        "composite": 4,
+        "duplicate": 0
+      },
+      "k_divisor_count": 32768,
+      "known_factor_pairs_examined": 65536,
+      "label": "balanced_80",
+      "mesh_gap_checks": 28644,
+      "n": "1461501637330902918216127097251756783122010869763",
+      "native_bits": 161,
+      "native_factorization": {
+        "1208925819614629174706411": 1,
+        "1208925819614629174716233": 1
+      },
+      "proof_witness_b": "599184114036432910991841",
+      "proper_gcd": "1208925819614629174716233",
+      "small_bound_passed": true,
+      "squarefree_native": true,
+      "steps": [
+        {
+          "D_after": "53982159561675345",
+          "D_before": "3710369067405",
+          "R_cap": "34709558813570424329",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3578,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "14549",
+          "rejected": {
+            "composite": 1,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "10693004415847760191019835",
+          "D_before": "53982159561675345",
+          "R_cap": "2385700653898578",
+          "R_uncapped": "277236241",
+          "capped": false,
+          "central_count": 7674,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "198084043",
+          "rejected": {
+            "composite": 6,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "75363044041378359638365447759305",
+          "D_before": "10693004415847760191019835",
+          "R_cap": "12043881",
+          "R_uncapped": "54916075585194715",
+          "capped": true,
+          "central_count": 15866,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "7047883",
+          "rejected": {
+            "composite": 47,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 318
+    },
+    {
+      "D": "320764098962992499915376564179636415916245",
+      "D_bits": 138,
+      "D_divisor_count": 16384,
+      "J": "13441699622580959782602430712880042687101886331461984673694799164879",
+      "coarse_auxiliary_prime_bits": [
+        453,
+        453
+      ],
+      "coarse_rounding_gcds": [
+        "340282366920938463463374607431768221479",
+        "340282366920938463463374607431768221479"
+      ],
+      "dynamic_additions": 3,
+      "ell": "20893116634553073401275331",
+      "ell_range": [
+        "20802162154966162116822017",
+        "20907223579991243743674653"
+      ],
+      "ell_rejected": {
+        "composite": 44,
+        "duplicate": 0
+      },
+      "k_divisor_count": 32768,
+      "known_factor_pairs_examined": 65536,
+      "label": "unbalanced_96_128",
+      "mesh_gap_checks": 28644,
+      "n": "26959946667150639794667015128193797865174571382080355680438579265903",
+      "native_bits": 225,
+      "native_factorization": {
+        "340282366920938463463374607431768221479": 1,
+        "79228162514264337593543950457": 1
+      },
+      "proof_witness_b": "39465627538592049683737194997",
+      "proper_gcd": "340282366920938463463374607431768221479",
+      "small_bound_passed": true,
+      "squarefree_native": true,
+      "steps": [
+        {
+          "D_after": "48416605960567845",
+          "D_before": "3710369067405",
+          "R_cap": "242323523453663784489485777971296",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3578,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "13049",
+          "rejected": {
+            "composite": 29,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "9308582133055247423866485",
+          "D_before": "48416605960567845",
+          "R_cap": "18570275381536039887308282471",
+          "R_uncapped": "248653221",
+          "capped": false,
+          "central_count": 7674,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "192260113",
+          "rejected": {
+            "composite": 26,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "320764098962992499915376564179636415916245",
+          "D_before": "9308582133055247423866485",
+          "R_cap": "96589329381784145145",
+          "R_uncapped": "47806096409371669",
+          "capped": false,
+          "central_count": 15866,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "34458964252347617",
+          "rejected": {
+            "composite": 8,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 446
+    },
+    {
+      "D": "2160999845169712170985271287822840582682767944656985",
+      "D_bits": 171,
+      "D_divisor_count": 32768,
+      "J": "57634583485294230738471055486482927083380994471106142281074142598079161661866",
+      "coarse_auxiliary_prime_bits": [
+        517,
+        517
+      ],
+      "coarse_rounding_gcds": [
+        "340282366920938463463374607431768221479",
+        "340282366920938463463374607431768221479"
+      ],
+      "dynamic_additions": 4,
+      "ell": "13274943814977586371755233",
+      "ell_range": [
+        "13261704830888169568340681",
+        "13328683138114877495453512"
+      ],
+      "ell_rejected": {
+        "composite": 77,
+        "duplicate": 0
+      },
+      "k_divisor_count": 65536,
+      "known_factor_pairs_examined": 131072,
+      "label": "balanced_128",
+      "mesh_gap_checks": 60885,
+      "n": "115792089237316195423570985008687911320066738856161629804318084522767669607459",
+      "native_bits": 257,
+      "native_factorization": {
+        "340282366920938463463374607431768211621": 1,
+        "340282366920938463463374607431768221479": 1
+      },
+      "proof_witness_b": "169367138225498404841686972736631794643",
+      "proper_gcd": "340282366920938463463374607431768221479",
+      "small_bound_passed": true,
+      "squarefree_native": true,
+      "steps": [
+        {
+          "D_after": "36573107897411085",
+          "D_before": "3710369067405",
+          "R_cap": "640278348345303360503177483588900285757",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3576,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "9857",
+          "rejected": {
+            "composite": 10,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "4053736690699603243541205",
+          "D_before": "36573107897411085",
+          "R_cap": "64956715871492681394255603488779576",
+          "R_uncapped": "187828554",
+          "capped": false,
+          "central_count": 7672,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "110839273",
+          "rejected": {
+            "composite": 5,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "61635626331208521848193514144384386134565",
+          "D_before": "4053736690699603243541205",
+          "R_cap": "586044225240386423269445329",
+          "R_uncapped": "20818780377477957",
+          "capped": false,
+          "central_count": 15864,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "15204644759640593",
+          "rejected": {
+            "composite": 12,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "2160999845169712170985271287822840582682767944656985",
+          "D_before": "61635626331208521848193514144384386134565",
+          "R_cap": "38543763074",
+          "R_uncapped": "316542159968528637980475862283380",
+          "capped": true,
+          "central_count": 32248,
+          "divisor_count": 32768,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "35060888869",
+          "rejected": {
+            "composite": 5,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 510
+    },
+    {
+      "D": "50699107743314105534626982699252908847408520014324342922225864856277813445",
+      "D_bits": 245,
+      "D_divisor_count": 32768,
+      "J": "361701504899988905928770917668813513111166235395636132665744604786935767778288587145048121298283540301496426507290948450282885678346093",
+      "coarse_auxiliary_prime_bits": [
+        901,
+        901
+      ],
+      "coarse_rounding_gcds": [
+        "6277101735386680763835789423207666416102355444464034513029",
+        "6277101735386680763835789423207666416102355444464034513029"
+      ],
+      "dynamic_additions": 4,
+      "ell": "3550255819445380334433369861520707231985017642566102693595979",
+      "ell_range": [
+        "3548239648988415604650288701950609391438607964950234763355539",
+        "3566160051256033865279835614586723580284257500126751100544202"
+      ],
+      "ell_rejected": {
+        "composite": 28,
+        "duplicate": 0
+      },
+      "k_divisor_count": 65536,
+      "known_factor_pairs_examined": 131072,
+      "label": "unbalanced_192_256",
+      "mesh_gap_checks": 60893,
+      "n": "726838724295606890549323807888004534353641360687318060296890547049202342168024881130250444600004738275495617097074086553117907865597551",
+      "native_bits": 449,
+      "native_factorization": {
+        "115792089237316195423570985008687907853269984665640564039457584007913129650019": 1,
+        "6277101735386680763835789423207666416102355444464034513029": 1
+      },
+      "proof_witness_b": "3107616209401299851860793293505931104854539164417769980723",
+      "proper_gcd": "6277101735386680763835789423207666416102355444464034513029",
+      "small_bound_passed": true,
+      "squarefree_native": true,
+      "steps": [
+        {
+          "D_after": "40187007369063555",
+          "D_before": "3710369067405",
+          "R_cap": "217875431863168970813763183035654216847269654874644179944083338402722545044762",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3578,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "10831",
+          "rejected": {
+            "composite": 15,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "5740417301995323035523435",
+          "D_before": "40187007369063555",
+          "R_cap": "20115910983581291737952468196441161189850397458650556730134183215097640572",
+          "R_uncapped": "206388461",
+          "capped": false,
+          "central_count": 7674,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "142842617",
+          "rejected": {
+            "composite": 13,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "111491842695391941515406479633852334695385",
+          "D_before": "5740417301995323035523435",
+          "R_cap": "140825696182682593514458421021796045572662656122091047450735120703",
+          "R_uncapped": "29481068013001638",
+          "capped": false,
+          "central_count": 15866,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "19422253963424971",
+          "rejected": {
+            "composite": 95,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "50699107743314105534626982699252908847408520014324342922225864856277813445",
+          "D_before": "111491842695391941515406479633852334695385",
+          "R_cap": "7250739097937787565385914601962535776278379381353",
+          "R_uncapped": "572588790061522215853986014570725",
+          "capped": false,
+          "central_count": 32250,
+          "divisor_count": 32768,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "454733786056704446375581469258957",
+          "rejected": {
+            "composite": 94,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 894
+    },
+    {
+      "D": "317784987272860445295479675817167088585",
+      "D_bits": 128,
+      "D_divisor_count": 16384,
+      "J": "3127515511315308751528421095559559609112052488340692116736",
+      "coarse_auxiliary_prime_bits": [
+        389,
+        389
+      ],
+      "coarse_rounding_gcds": [
+        "340282366920938468665356436217861787049",
+        "340282366920938468665356436217861787049"
+      ],
+      "dynamic_additions": 3,
+      "ell": "4903498290590558299",
+      "ell_range": [
+        "4888785630940606079",
+        "4913476467460508129"
+      ],
+      "ell_rejected": {
+        "composite": 100,
+        "duplicate": 0
+      },
+      "k_divisor_count": 32768,
+      "known_factor_pairs_examined": 65536,
+      "label": "prime_cube_64",
+      "mesh_gap_checks": 28644,
+      "n": "6277101735386680907775230630764637561328971176360777795093",
+      "native_bits": 193,
+      "native_factorization": {
+        "18446744073709551757": 3
+      },
+      "proof_witness_b": "9182431357063506815",
+      "proper_gcd": "340282366920938468665356436217861787049",
+      "small_bound_passed": true,
+      "squarefree_native": false,
+      "steps": [
+        {
+          "D_after": "41782466068047705",
+          "D_before": "3710369067405",
+          "R_cap": "91711191188570631815798643",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3578,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "11261",
+          "rejected": {
+            "composite": 0,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "6177673526522972543434365",
+          "D_before": "41782466068047705",
+          "R_cap": "8144142721656214529420",
+          "R_uncapped": "214582261",
+          "capped": false,
+          "central_count": 7674,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "147853253",
+          "rejected": {
+            "composite": 10,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "317784987272860445295479675817167088585",
+          "D_before": "6177673526522972543434365",
+          "R_cap": "55082607628904",
+          "R_uncapped": "31726685328998372",
+          "capped": true,
+          "central_count": 15866,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "51440884000829",
+          "rejected": {
+            "composite": 23,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 382
+    },
+    {
+      "D": "1221632464466343928233308896031201581083495",
+      "D_bits": 140,
+      "D_divisor_count": 16384,
+      "J": "13421104312379124778392537455748077434202738136086280625170429837781",
+      "coarse_auxiliary_prime_bits": [
+        453,
+        453
+      ],
+      "coarse_rounding_gcds": [
+        "79228162514264337593543960369",
+        "79228162514264337593543960369"
+      ],
+      "dynamic_additions": 3,
+      "ell": "5469111950556381854934407",
+      "ell_range": [
+        "5462024785854578727405588",
+        "5489610769621521044210665"
+      ],
+      "ell_rejected": {
+        "composite": 76,
+        "duplicate": 0
+      },
+      "k_divisor_count": 32768,
+      "known_factor_pairs_examined": 98304,
+      "label": "square_times_prime_64_96",
+      "mesh_gap_checks": 28644,
+      "n": "26959946667150640206810480228387242499987022314142804295131173461081",
+      "native_bits": 225,
+      "native_factorization": {
+        "18446744073709551757": 2,
+        "79228162514264337593543960369": 1
+      },
+      "proof_witness_b": "9169939057240615913",
+      "proper_gcd": "79228162514264337593543960369",
+      "small_bound_passed": true,
+      "squarefree_native": false,
+      "steps": [
+        {
+          "D_after": "68949788379587115",
+          "D_before": "3710369067405",
+          "R_cap": "242323523453663786959126089566574",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3578,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "18583",
+          "rejected": {
+            "composite": 0,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "21105394185059142976122105",
+          "D_before": "68949788379587115",
+          "R_cap": "13040064761000042348335903221",
+          "R_uncapped": "354105510",
+          "capped": false,
+          "central_count": 7674,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "306098027",
+          "rejected": {
+            "composite": 15,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "1221632464466343928233308896031201581083495",
+          "D_before": "21105394185059142976122105",
+          "R_cap": "42600943523886360588",
+          "R_uncapped": "108390998193574330",
+          "capped": false,
+          "central_count": 15866,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "57882475624698719",
+          "rejected": {
+            "composite": 23,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 446
+    },
+    {
+      "D": "3185478763087488350270401581071629250906353301436047344605",
+      "D_bits": 192,
+      "D_divisor_count": 32768,
+      "J": "247818847804492343001224314055805103969978004351292515255717948865671233335664408763777",
+      "coarse_auxiliary_prime_bits": [
+        581,
+        581
+      ],
+      "coarse_rounding_gcds": [
+        "1461501637330902918228001166652011670876073710289",
+        "1461501637330902918228001166652011670876073710289"
+      ],
+      "dynamic_additions": 4,
+      "ell": "38766375711147555171342789149",
+      "ell_range": [
+        "38640188858807855577526150504",
+        "38835341327791733635998504798"
+      ],
+      "ell_rejected": {
+        "composite": 9,
+        "duplicate": 0
+      },
+      "k_divisor_count": 65536,
+      "known_factor_pairs_examined": 294912,
+      "label": "two_prime_squares_64_80",
+      "mesh_gap_checks": 60885,
+      "n": "497323236409786649766361627949790975962172264187576992545201025731051415944209438247161",
+      "native_bits": 289,
+      "native_factorization": {
+        "1208925819614629174716233": 2,
+        "18446744073709551757": 2
+      },
+      "proof_witness_b": "9178408197712491595",
+      "proper_gcd": "1461501637330902918228001166652011670876073710289",
+      "small_bound_passed": true,
+      "squarefree_native": false,
+      "steps": [
+        {
+          "D_after": "35667777844964265",
+          "D_before": "3710369067405",
+          "R_cap": "1691772872550608943100997187601312757420587459",
+          "R_uncapped": "19055",
+          "capped": false,
+          "central_count": 3576,
+          "divisor_count": 4096,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "9613",
+          "rejected": {
+            "composite": 9,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "3985420872386124962906115",
+          "D_before": "35667777844964265",
+          "R_cap": "175988023775159569655778340538990196340433",
+          "R_uncapped": "183179049",
+          "capped": false,
+          "central_count": 7672,
+          "divisor_count": 8192,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "111737291",
+          "rejected": {
+            "composite": 1,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "69276761360459857815410371854573246060105",
+          "D_before": "3985420872386124962906115",
+          "R_cap": "1575016023747699142408762536931293",
+          "R_uncapped": "20467930747545399",
+          "capped": false,
+          "central_count": 15864,
+          "divisor_count": 16384,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "17382545928953027",
+          "rejected": {
+            "composite": 42,
+            "duplicate": 0
+          }
+        },
+        {
+          "D_after": "3185478763087488350270401581071629250906353301436047344605",
+          "D_before": "69276761360459857815410371854573246060105",
+          "R_cap": "90609052907738491",
+          "R_uncapped": "355784746289837764202734782737977",
+          "capped": true,
+          "central_count": 32248,
+          "divisor_count": 32768,
+          "max_adjacent_ratio": "20387/19635",
+          "prime": "45981923815878901",
+          "rejected": {
+            "composite": 33,
+            "duplicate": 0
+          }
+        }
+      ],
+      "w_bits": 574
+    }
+  ],
+  "protocol_sha256": "592359f940db1b84e46a91a82645e9c7491373ad73dc306552a47f68ee01c830",
+  "rejection_controls": {
+    "duplicate_R": "9533",
+    "duplicate_native": "6191764717136315624606346892151",
+    "duplicate_rejections": {
+      "composite": 1,
+      "duplicate": 1
+    },
+    "first_dynamic_prime": "9533",
+    "forced_gcd_input_bits": 283,
+    "forced_proper_gcd": "90827323",
+    "fresh_after_rejections": "4783",
+    "small_input_fallback": true
+  },
+  "summary": {
+    "capped_steps": 4,
+    "coarse_rounding_cases": 14,
+    "fixtures": 7,
+    "full_fronts": 7,
+    "known_factor_pairs_examined": 851968,
+    "mesh_gap_checks": 298768,
+    "proper_exits": 0,
+    "uncapped_steps": 20
+  }
+}
