@@ -9346,6 +9346,47 @@ A complete finite census checked 21,492 signed coset vectors.
 The fixed-deletion direction guarantee and the hidden mixture's
 absolute precision are separate hypotheses.
 
+\paragraph{Recovering a factor from directions of hidden means.}
+Suppose the supplier can predict the sign of the full hidden-pad mean
+on each input whenever that mean is nonzero. Another prime padding
+before the hidden draw turns these directions into multiplicative
+translates of two public tables. Write \([x]\) for the least
+nonnegative residue and put
+\[
+ G_\delta(y)=\sum_{\chi_\ell(v)=-\delta}[yv]\,\chi_\ell(1+v),
+ \qquad \delta\in\{-1,1\}.
+\]
+For an original input \(n=pq\) and a prime pad \(r_0>n\),
+the direction at \(nr_0\) is the sign of
+\(-\chi_\ell(1+p)G_{\chi_\ell(p)}((q r_0)^{-1})\).
+When \(\ell\mid p+1\), the public residue \(-n\) already equals
+\(q\bmod\ell\). On the other arms, compare the supplied directions with
+every multiplicative translate of \(G_\delta\), retaining the shifts
+whose absolute correlation exceeds a fixed fraction of
+\(\mathbb E|G_\delta|\). A fourth-moment bound gives
+\(\mathbb E|G_\delta|\gg\ell^{3/2}\); retaining a fixed number of additive Fourier modes approximates
+every shifted correlation closely enough that Parseval bounds the
+number of retained shifts by an absolute constant. Observing one
+member of each pair \(y,-y\) suffices because the two template
+magnitudes differ by at most \(\ell\). Prime arms of order \(\log n\) then suffice for
+CRT and monic small-root recovery. The padded inputs keep
+\(O(\log n)\) bits. Independent direction predictions with a fixed
+advantage over one half can be amplified. An independent Bernoulli
+sampler also suffices if its error improves by a fixed fraction over
+the fair bit's error on each individual nonzero native mean.
+A numerical reading within \(c\ell^{-3/2}\) for sufficiently small
+absolute \(c\) also suffices. A wrong direction then occurs only at
+template entries too small to remove the true shift from the list.
+An unconditional exact bit sampler factors the input on a branch of
+probability \(O(\log(2\ell)/\ell^{3/2})\). At the informative primes
+this saves a polynomial factor in the bit length. Obtaining the
+direction or numerical guarantee within the target cost remains open.
+
+Exact checks covered 732,648 underlying shift evaluations. On the 239-bit
+fixture a blind decoder used 127,962 supplied directions at 121 arms
+and verified the cofactor. On an 88-bit fixture it also corrected three
+deliberately false arms by continued fractions. The known factors
+generated the directions and graded the result.
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

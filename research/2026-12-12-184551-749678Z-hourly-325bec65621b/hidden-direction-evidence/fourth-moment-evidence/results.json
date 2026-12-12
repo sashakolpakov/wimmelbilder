@@ -1,0 +1,93 @@
+{
+  "exact_normalized_extrema": {
+    "absolute_mean_squared": {
+      "maximum": {
+        "delta": -1,
+        "prime": 19,
+        "value": "96721/2222316"
+      },
+      "minimum": {
+        "delta": 1,
+        "prime": 7,
+        "value": "4/343"
+      }
+    },
+    "fourth": {
+      "maximum": {
+        "delta": -1,
+        "prime": 19,
+        "value": "465827/44569782"
+      },
+      "minimum": {
+        "delta": 1,
+        "prime": 7,
+        "value": "2/7203"
+      }
+    },
+    "second": {
+      "maximum": {
+        "delta": -1,
+        "prime": 19,
+        "value": "419/6498"
+      },
+      "minimum": {
+        "delta": 1,
+        "prime": 7,
+        "value": "2/147"
+      }
+    },
+    "spectral_fourth": {
+      "maximum": {
+        "delta": -1,
+        "prime": 139,
+        "value": "157456361989/7109145024804"
+      },
+      "minimum": {
+        "delta": 1,
+        "prime": 7,
+        "value": "4/7203"
+      }
+    }
+  },
+  "largest_fourth_inequality_ratio": "1323/1510",
+  "maximum_actual_half_mean_lists": {
+    "constant": 42,
+    "flipped_fifths": 9,
+    "legendre": 0,
+    "native": 12
+  },
+  "off_diagonal_weight_checks": 9680,
+  "primes": [
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    47,
+    59,
+    67,
+    71,
+    79,
+    83,
+    103,
+    107,
+    127,
+    131,
+    139,
+    151,
+    163,
+    167,
+    179,
+    191,
+    199,
+    211,
+    239,
+    419,
+    811,
+    1019
+  ],
+  "raw_template_word_correlations": 38944,
+  "templates": 56,
+  "tested_words": 224
+}

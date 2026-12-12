@@ -1,0 +1,152 @@
+{
+  "census": {
+    "below_quarter": [
+      [
+        11,
+        -1,
+        "5/21"
+      ],
+      [
+        23,
+        -1,
+        "109/443"
+      ]
+    ],
+    "checked_by_delta": {
+      "-1": 24,
+      "1": 24
+    },
+    "minimum": {
+      "-1": "5/21",
+      "1": "1/2"
+    },
+    "ties": {
+      "-1": 0,
+      "1": 1192
+    }
+  },
+  "hostile": [
+    {
+      "arms": 56,
+      "bits": 88,
+      "blind_result": [
+        8796093110239,
+        17592186220507
+      ],
+      "corrupt_retained": [
+        19,
+        23,
+        31
+      ],
+      "directions": 8306,
+      "erasures": [],
+      "global_requested": true,
+      "native_exceptional": [
+        19,
+        23,
+        31
+      ],
+      "range": [
+        19,
+        619
+      ],
+      "raw_sizes": {
+        "1": 30,
+        "2": 26
+      },
+      "retained_bits": 437,
+      "square_sizes": {
+        "1": 56
+      },
+      "trials": [
+        {
+          "den": 13547,
+          "square": true,
+          "square_candidate": 309485016016996365227337049
+        }
+      ]
+    },
+    {
+      "arms": 8,
+      "bits": 239,
+      "blind_result": null,
+      "corrupt_retained": [],
+      "directions": 1232,
+      "erasures": [],
+      "global_requested": false,
+      "native_exceptional": [],
+      "range": [
+        263,
+        359
+      ],
+      "raw_sizes": {
+        "1": 5,
+        "2": 3
+      },
+      "retained_bits": 67,
+      "square_sizes": {
+        "1": 8
+      },
+      "trials": []
+    }
+  ],
+  "literal": {
+    "certified_pads": 41,
+    "ell": 83,
+    "fraction_of_full_mass": "4748/9433",
+    "h": 20,
+    "n": 35,
+    "odd_proposals": 220,
+    "present_square_residues": [
+      49
+    ],
+    "prime_pads": [
+      29881,
+      23819,
+      15601,
+      21991,
+      26731,
+      26981,
+      19249,
+      26153,
+      27067,
+      29123,
+      25741,
+      29287,
+      22921,
+      28649,
+      15287,
+      21149,
+      21397,
+      21977,
+      16249,
+      25667,
+      24091,
+      17657,
+      26417,
+      21023,
+      15629,
+      24179,
+      15797,
+      23627,
+      17293,
+      21467,
+      23873,
+      23789,
+      16633,
+      15887,
+      19457,
+      22291,
+      17891,
+      16057,
+      26267,
+      28429,
+      20543
+    ],
+    "signed_class_counts": {
+      "larger": 19,
+      "smaller": 22
+    },
+    "true_q_square": 49
+  }
+}
