@@ -1,0 +1,22 @@
+{
+  "one_row": {
+    "endpoint_abel_checks": 15,
+    "low_reconstructions": 6,
+    "low_translates": 6,
+    "max_abel_error": 3.360144595992222e-15,
+    "max_coefficient_envelope_ratio": 0.2593483893284482,
+    "max_envelope_in_units_of_P_over_d": 3.06268310546875,
+    "max_kernel_envelope_ratio": 0.6544117647058824,
+    "max_reconstruction_error": 1.7176329675537712e-15,
+    "max_translate_error": 8.0503132006544e-16
+  },
+  "protocol_sha256": "a140985270138a2a29898a252f6d6f8f052c5f8cdfcdf282095a69fa4c26754e",
+  "two_rows": {
+    "bounds_checked": 36,
+    "lifted_period": 360360,
+    "max_actual_to_bound_ratio": 0.8218358109192947,
+    "max_lift_error": 1.8076000545553277e-17,
+    "max_off_lift_support": 3.0419219186476333e-18,
+    "radical_period": 120120
+  }
+}
