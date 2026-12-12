@@ -1,0 +1,120 @@
+[
+  {
+    "rows": [
+      105,
+      1001
+    ],
+    "private": [
+      [
+        3,
+        5
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "period": 120120,
+    "results": [
+      {
+        "signs": [
+          -1,
+          -1
+        ],
+        "maximum_coefficient_error": 8.79157285124043e-18,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.55605911742271e-16
+      },
+      {
+        "signs": [
+          -1,
+          1
+        ],
+        "maximum_coefficient_error": 1.0382956210440147e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.5564049543882173e-16
+      },
+      {
+        "signs": [
+          1,
+          -1
+        ],
+        "maximum_coefficient_error": 8.885640555234777e-18,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.5566830625687145e-16
+      },
+      {
+        "signs": [
+          1,
+          1
+        ],
+        "maximum_coefficient_error": 1.1629270309111487e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.551428082111362e-16
+      }
+    ]
+  },
+  {
+    "rows": [
+      630,
+      429
+    ],
+    "private": [
+      [
+        5,
+        7
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "period": 120120,
+    "results": [
+      {
+        "signs": [
+          -1,
+          -1
+        ],
+        "maximum_coefficient_error": 1.0141053101085543e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.560958985900337e-16
+      },
+      {
+        "signs": [
+          -1,
+          1
+        ],
+        "maximum_coefficient_error": 1.412554028139318e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.558269050273989e-16
+      },
+      {
+        "signs": [
+          1,
+          -1
+        ],
+        "maximum_coefficient_error": 1.0141053101085543e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.560958985900337e-16
+      },
+      {
+        "signs": [
+          1,
+          1
+        ],
+        "maximum_coefficient_error": 1.412554028139318e-17,
+        "parseval_error": 0.0,
+        "gaussian_fibers": 18,
+        "maximum_fiber_error": 2.558269050273989e-16
+      }
+    ]
+  }
+]
