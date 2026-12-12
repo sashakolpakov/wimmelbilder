@@ -1,0 +1,158 @@
+{
+  "congruences": {
+    "integer_range": [
+      -647,
+      1032
+    ],
+    "primes": [
+      7,
+      11,
+      19,
+      23,
+      31,
+      43,
+      47,
+      59,
+      67,
+      71,
+      79,
+      83,
+      103,
+      107,
+      127,
+      131
+    ],
+    "shifts_by_coset": {
+      "-1": 992,
+      "1": 992
+    }
+  },
+  "large": {
+    "arms": [
+      523,
+      547,
+      563,
+      571,
+      587,
+      599,
+      607,
+      619,
+      631,
+      643,
+      647,
+      659,
+      683,
+      691,
+      719,
+      727,
+      739,
+      743,
+      751,
+      787,
+      811,
+      823,
+      827,
+      839,
+      859,
+      863,
+      883,
+      887,
+      907,
+      911,
+      919,
+      947,
+      967,
+      971,
+      983,
+      991,
+      1019,
+      1031,
+      1039,
+      1051,
+      1063,
+      1087,
+      1091,
+      1103,
+      1123,
+      1151,
+      1163,
+      1171,
+      1187,
+      1223
+    ],
+    "conceptual_records_per_sampled_stream": "596634023070907193344",
+    "exceptional_arms": 0,
+    "max_scaled_binary64_mean_errors": [
+      "167720831/4503599627370496",
+      "3171499/140737488355328"
+    ],
+    "n": "662567649291894123593736562778652219327064249535459777947332706732860013",
+    "n_bits": 239,
+    "odd_proposals": 20393,
+    "pad_class_counts": [
+      54,
+      46
+    ],
+    "paired_prime_pads": 100,
+    "product_bits": 486,
+    "runs": [
+      {
+        "correct_q": true,
+        "max_numerator_error": "1/4",
+        "model": "exact-plus-quarter",
+        "returned_factor": "996920996838686904677855295210326351",
+        "verified": true,
+        "wrong_numerators": []
+      },
+      {
+        "correct_q": true,
+        "max_numerator_error": "1/4",
+        "model": "exact-minus-quarter",
+        "returned_factor": "996920996838686904677855295210326351",
+        "verified": true,
+        "wrong_numerators": []
+      },
+      {
+        "correct_q": true,
+        "max_numerator_error": "96869705/701571504",
+        "model": "sampled-clean",
+        "returned_factor": "996920996838686904677855295210326351",
+        "verified": true,
+        "wrong_numerators": []
+      },
+      {
+        "correct_q": true,
+        "max_numerator_error": "9401239607/29983188608",
+        "model": "sampled-perturbed",
+        "returned_factor": "996920996838686904677855295210326351",
+        "verified": true,
+        "wrong_numerators": []
+      }
+    ]
+  },
+  "native": {
+    "arms": [
+      7,
+      11,
+      19,
+      23,
+      31,
+      43
+    ],
+    "exceptional_arms": 1,
+    "input_arm_pairs": 49,
+    "inputs": [
+      15,
+      25,
+      27,
+      35,
+      45,
+      49,
+      77,
+      121,
+      67591
+    ],
+    "native_shift_terms": 31050,
+    "paired_residue_classes": 1114
+  }
+}

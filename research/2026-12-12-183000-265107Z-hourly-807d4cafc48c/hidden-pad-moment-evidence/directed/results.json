@@ -1,0 +1,80 @@
+{
+  "census": {
+    "arbitrary_tie_vectors": 14328,
+    "directed_vectors": 21492,
+    "maximum_first_moment_list": 6,
+    "prime_arms": 29,
+    "small_list_cases": {
+      "7": 36,
+      "11": 60
+    },
+    "unique_recoveries": 21396
+  },
+  "exceptional": {
+    "actual_q_mod": 5,
+    "coset": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11,
+      16,
+      17
+    ],
+    "ell": 19,
+    "inferred_shift": 1,
+    "moments": [
+      18,
+      5,
+      1
+    ],
+    "n": 1591,
+    "reported_directions": [
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "true_shift": 4,
+    "true_signed_bias_numerators": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wrong_q_mod": 1
+  },
+  "integrated": {
+    "CRT_product": 35911298411018876300600985640971051210631,
+    "arms": 21,
+    "bits": 88,
+    "corrupt_prime_product": 13547,
+    "incorrect_arms": [
+      19,
+      23,
+      31
+    ],
+    "n": 154742508008243095913471173,
+    "range": [
+      19,
+      199
+    ],
+    "trial_division_candidates": 1,
+    "verified": [
+      8796093110239,
+      17592186220507
+    ]
+  }
+}

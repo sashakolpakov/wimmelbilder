@@ -9306,6 +9306,46 @@ is obtained by counting points on
 correction improved the average on the stated prior and increased
 the error on an explicit native input.
 
+\paragraph{Reading a factor residue from a hidden weighted pad.}
+The fixed-deletion bit above has a different use if its prime pad is
+hidden and the probability of each padding residue can be chosen.
+Write \(n=pq\) with \(p\) its least prime, choose an eligible prime
+\(\ell\equiv3\bmod4\), and put
+\(m=(\ell-1)/2\), \(\kappa=-\chi_\ell(n)\).
+Draw \(t\) from the coset \(\chi_\ell(t)=\kappa\) with probability
+\([t]/W\), where \([t]\in\{1,\ldots,\ell-1\}\) and
+\(W=\sum_t[t]\). Draw the prime pad from its two possible classes
+\(t,-t\). Their exceptional real-character terms cancel, so rejection
+from these two progressions has polynomial expected cost when
+\(\ell\asymp\log n\) and \(\ell\ge2\operatorname{bitlen}(n)+10\).
+Return only the deletion bit. Its mean is \(C/D\) with
+\(D=W(\ell-2)\), \(s=q^{-1}\bmod\ell\), and
+\(C=o\sum_t[t]\chi_\ell(t+s)\), where
+\(o=-\chi_\ell((1+p)q)\). In the expansion of
+\(t(t+s)^m\) only the exponent \(m\) survives the coset sum.
+Thus \(C\equiv o m^2\kappa s\pmod\ell\). A scalar reading with
+absolute error at most \(1/(4D)\) gives the integer \(C\) by rounding.
+When \(C\ne0\bmod\ell\), squaring removes the unknown orientation
+and gives \(q^2\bmod\ell\). Otherwise \(p=-1\bmod\ell\) and the
+answer is \(n^2\bmod\ell\). Ordinary CRT with product exceeding
+\(n^2\) recovers the cofactor. An additional public prime padding
+can select the arm from the input bit length alone. For
+independent bit samples, estimating the required scalar costs
+\(O(D^2\log(K/\delta))\) calls per arm for \(K\) arms and failure
+probability \(\delta\). Producing that scalar from an unfactored
+input at the target cost remains open.
+
+Known-factor checks covered 31,050 small native evaluations. On a
+239-bit fixture, two simulated binomial streams recovered the cofactor
+from 50 arm means. A separate test recovered it from 43 input-selected
+arms using perturbed rational readings. If the pad residue remains
+visible and each nonzero bias direction can be amplified separately,
+the zeroth, first and second moments over its coset identify the
+translated character even when the sign at its zero is arbitrary.
+A complete finite census checked 21,492 signed coset vectors.
+The fixed-deletion direction guarantee and the hidden mixture's
+absolute precision are separate hypotheses.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
