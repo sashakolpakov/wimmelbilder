@@ -1,0 +1,5 @@
+# Finite tests of repeated quadratic observations
+
+This design was recorded before running the checks. Use the full sets of coefficients, targets and free addresses at local moduli 3, 5, 7, 9 and 25. For each field value enumerate both branches of square scrambling or uniform zero replacement by direct residue counts. Compare the resulting one-observation law to the discriminant formula at each coefficient and target.
+
+On moduli 9, 15, 25, 35, 45 and 77, for every target unit and k in {1,2,3,3 bitlength(N)}, enumerate every discriminant and aggregate the independently computed local likelihoods. Verify normalization, individual prime incidence, mixed gcd probability, and the exact k=3 formula. Record the smallest and largest mixed-sign-target split fractions at the long setting where opposite signs occur. The composite calculations reuse the enumerated field laws, adding prime 11 in the local reference table. This check compares exact finite laws and does not time large-modulus factor searches.
