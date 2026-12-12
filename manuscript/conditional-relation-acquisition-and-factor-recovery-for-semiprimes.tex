@@ -6411,6 +6411,78 @@ The largest simultaneous prefix-error certificate is below
 \(3.54\times10^{-9}\). These finite fixtures retain their small primes
 to test the higher digits directly.
 
+\paragraph{Repeated Fej\'er reports and products across distinct rows.}
+The latent may instead be one fixed aligned value \(F\), uniform on a
+length-\(q\) progression after conditioning on the hidden plus state and
+the generic minus parent. A client may adapt subsequent bandwidths \(D_j\)
+and stop after seeing earlier reports of that same \(F\). Use one common
+uniform residue as the simulated latent, with fresh Fej\'er noise on
+each report. This reproduces the complete transcript exactly whenever
+every path has \(\sum_j(D_j-1)<q\). Indeed a leaf likelihood is
+\(|\sum_s c_y(s)e_n(-sF)|^2\), whose frequencies lie between the negative
+and positive sums of the bandwidth contributions; its two grid averages
+then coincide.
+
+More generally, if \(V=\max_y\sum_j(D_j-1)^2\le q^2\), the total
+variation is at most \(C\exp(-(q-1)^2/(4V))\), with exact equality of
+the laws at \(V=0\). Upon posting residue \(z\) at bandwidth \(D\),
+orthogonality gives
+\(\sum_z|c_{yz}(s)|^2=D^{-1}\sum_{a<D}|c_y(s-a)|^2\), where
+\(0\le a<D\). Center the ordinary frequency on each path at
+\(\sum_j(D_j-1)/2\). The exponential moment for an increment of
+range \(D-1\) costs at most \(\exp(\lambda^2(D-1)^2/8)\), including at
+adaptive nodes. Truncate each leaf amplitude to the nearest \(q\)
+consecutive frequencies, whose two grid norms agree. Weighted
+Cauchy--Schwarz in each congruence class bounds the omitted squared
+norms, summed over leaves, by
+\(4\exp(\lambda^2V/8-\lambda(q-1)/2)/(1-e^{-\lambda q})\).
+Taking \(\lambda=2(q-1)/V\) and square roots gives the bound.
+For repeated common bandwidth \(D\), one coarse anchor and \(r\) noisy
+measurements of the harmonic of order \(\max(1,\lfloor D/100\rfloor)\)
+locate the latent to circular error \(O(n/(D\sqrt r)+1)\) with
+probability at least \(3/4\); a statistical test at this resolution
+uses the stipulated native progression. A two-point Hellinger bound
+\(\operatorname{TV}(P_x,P_{x+d})\le C |d|\sqrt V/n\) follows by
+multiplying the per-step affinities under their normalized geometric-mean
+transition kernels.
+
+A different statistic uses \(r=5L\) \emph{distinct} rows of the exact
+bit-averaged sampler at \(h=24L\) and \(D=2\), with no balance premise.
+Its sample and the numerical score
+\[
+ T=\prod_{i=1}^r [1+\cos(2\pi(Z_i-S_i)/n)],\qquad \mu=\mathbb E T ,
+\]
+are available in expected polynomial bit cost at any polynomial
+number of score bits. Yet an absolute \(1/4\) estimate of \(\mu\)
+would split the semiprime. When the minus parent is generic the reports
+are independent uniform given the posted values and the plus state, so
+the conditional mean is one. The minus parent coincides with probability
+\(1/(q-1)\). If the plus parent also coincides, each independent factor
+has mean \(3/2\). The chance of plus exception is at most
+\(n(5/3)^{-24L}\), while \(T\le2^{5L}\). It follows that
+\[
+ \left|\mu-1-\frac{(3/2)^{5L}-1}{q-1}\right|<1/16 .
+\]
+Neighboring integer predictions differ by more than two. Binary search
+and a division check thus recover \(q\). Conditioning on the rare
+minus coincidence gives \(\operatorname{Var}(T)\ge(q-2)(\mu-1)^2\).
+For \(s\) independent samples, the probability their mean reaches
+\(\mu/2\) is at most \(s/(q-1)+2/\mu\), by a union bound and Markov's
+inequality. On balanced inputs this probability tends to zero when
+\(s=o(\sqrt n)\). The exact simulator supplies each draw; the required
+accuracy for its unnormalized expectation is a separate condition.
+
+The standalone implementation accepts only \(n,g,h,D\) and uses rational
+sine enclosures by default. Direct finite checks cover 1,962 joint local
+entries; 5,328 independent comparisons against the Fourier polynomial
+also check its noise coins. An exact two-report adaptive example at
+\(n=35,q=7\) agrees on all 1,225 leaves below the additive threshold,
+while 595 leaves differ when a selected path reaches it. A separate
+enumeration after the distinct-row proof tests 105,960 parent/coefficient
+states across six oriented fixtures and recovers the stated prime at
+both error endpoints. These checks use known small factors for reference;
+the executable accepts no factors.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
