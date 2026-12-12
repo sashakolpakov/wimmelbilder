@@ -7470,6 +7470,191 @@ one input split by the initial gcd. With the final choice of \(S\),
 the subtraction removed 80 of 5,663 factor pairs; all 11,336
 jump and boundary checks agreed with direct enumeration.
 
+\subsection{Removing the auxiliary query by ranking divisors}
+
+The relative window just proved can be retained with a single fixed
+energy modulus per recursive block. The auxiliary operation becomes
+an unconditional algorithm that counts divisors of a specially
+constructed integer up to any given cutoff. Let
+\(L=\lfloor\log_2 n\rfloor\), choose the largest \(k\ge3\) with
+\(4k(32k+50)\le L\), and put \(m_0=8k+10,\ B=3^{m_0}\).
+Smaller inputs are bounded. Pick distinct primes \(P_i\) with
+\[
+   \delta_i=\log(P_i/B),\qquad
+   \big|\delta_i-2^{-i}\log4\big|\le2^{-k}/(64k),\quad 1\le i\le k.
+\]
+To generate them, start at \(x_0=4B\), set
+\(x_i=\lfloor\sqrt{Bx_{i-1}}\rfloor\), and draw integers uniformly
+from the last \(\lfloor x_i^{2/3}\rfloor\) positions up to \(x_i\)
+until a primality test succeeds. Rounding shifts the center by less
+than two, and the prescribed logarithmic error exceeds the relative
+width for sufficiently large \(k\). The prime number theorem for
+short intervals with exponent \(2/3>7/12\) gives success
+\(\gg1/\log B\); proper prime powers contribute
+\(O(\sqrt{x_i}\log^2x_i)\) to the von Mangoldt sum.
+Thus setup takes polynomial expected bit work with certified primes.
+See \href{https://doi.org/10.4153/CJM-1982-095-9}{Heath-Brown's short-interval theorem}
+and \href{https://doi.org/10.4007/annals.2004.160.781}{Agrawal, Kayal and Saxena}.
+
+Let \(M=B^k\prod_iP_i\le n^{1/4}\). The possible divisor ratios
+\(D/E\), \(DE=M\), obtained by putting \(P_i\) or a copy of \(B\)
+on the first side independently at each position have log ratios
+\(\sum_i\pm\delta_i\). The ideal sums with
+\(\delta_i=2^{-i}\log4\) form an equally spaced grid containing
+\([-\log3,\log3]\) between its endpoints. The half-step plus total
+perturbation is less than \(2^{1-k}\), as required above.
+
+For a nonnegative exponent \(E_0\) write
+\(v=3^{E_0}\prod_iP_i\), \(R_v(X)=\#\{d\mid v:d\le X\}\).
+The divisor \(3^a\prod_{i\in I}P_i\) equals
+\(3^\ell r_I\) with \(\ell=a+m_0|I|\) and
+\(r_I=\prod_{i\in I}(P_i/B)\in[1,4)\).
+The first differing digit in the binary mask of \(I\) fixes the
+order of these products, since
+\(\delta_i>\sum_{j>i}\delta_j\); the ideal excess
+\(2^{-k}\log4\) exceeds the total perturbation. At
+\(b=\lfloor\log_3 X\rfloor\) all the layers \(\ell\le b-2\) lie
+below \(X\), and those above \(b\) lie above \(X\). The fully
+included layers contribute
+\[
+  \sum_{z=0}^k {k\choose z}
+  \max\bigl(0,\min(E_0+1,b-1-m_0z)\bigr).
+\]
+In the remaining layers \(\ell=b-1,b\), binary-search the ordered
+masks using exact rational products. Count those up to the cutoff
+whose weight \(z\) satisfies \(0\le\ell-m_0z\le E_0\)
+by summing binomial suffix counts at the one digits. This is
+polynomial bit work for an exact rank even when the cutoff equals
+a divisor. For lexicographic indexing see
+\href{https://isl.stanford.edu/~cover/papers/transIT/0073cove.pdf}{Cover, \emph{Enumerative source encoding}}.
+
+After the pad gcd check use the same odd \(S\) as above and take
+\(\kappa=3^SM,\ w=n\kappa<27n^{9/4}\).
+Each \(P_i\) has exponent one in \(w\), so \(w\) is nonsquare.
+For \(H=\lfloor\sqrt{j^2-w}\rfloor\) the factor-revealing count is
+\[
+       C_w(j)-R_\kappa(j+H)+R_\kappa(j-H-1).
+\]
+Every pair revealing no proper factor has exactly one coprime
+operand, a divisor of \(\kappa\), because \((n,\kappa)=1\).
+The range shown includes that operand on either side of \(\sqrt w\).
+For a proof of positivity write \(n=pq\) with \(p\) prime and
+\(p\le q\); choose odd \(1\le s\le S\) so
+\(q/(p3^s)\in[1/3,3]\). Approximate its logarithm by \(\log(D/E)\).
+Then \(p3^{(S+s)/2}D\) and \(q3^{(S-s)/2}E\) have log ratio of
+absolute value at most \(2^{1-k}\) and give a split at the upper
+cutoff, also for repeated primes. Binary search and verified gcds
+work as before; only the main energy is queried.
+An implementation checked 6,156 exact divisor cutoffs, and a
+31,231-bit pad with 249,242,320,896 divisors passed 128 reciprocal
+rank checks. On four inputs with supplied factorizations for the
+test oracle, 10,095 perturbed main-energy calls recovered four
+proper factors; a fifth input split immediately by gcd.
+
+\paragraph{Allowing exceptional moduli.}
+Fix \(0<\gamma\le1\). Suppose that in each dyadic interval
+\([X,2X)\) at most \(O_\gamma(X^{1-\gamma})\) moduli are
+exceptional. On every other odd nonsquare \(w\), assume an
+absolute-error-one reading at each integer in
+\(1\le j^2/w\le1+\exp(-c_*\sqrt{\gamma\log w})\).
+A uniform \(L_w[1/4,O_\gamma(1)]\) time cap including exceptions
+then suffices for verified all-input factoring at the same scale.
+
+In the preceding construction take the least odd
+\(S\ge\lceil\log_3(2n)\rceil+1\) and call the base pad \(K=3^SM\).
+Draw two distinct primes \(R_1>R_2\) uniformly without replacement
+in \([Y,2Y]\), with \(Y=n^{\lceil3/\gamma\rceil+2}\);
+use \(\kappa=KR_1R_2\) and \(w=n\kappa\). Sum the four ranks
+\(R_K(\lfloor X/d\rfloor)\), \(d=1,R_1,R_2,R_1R_2\), to obtain
+the exact auxiliary rank. For \(n=pq,\ p\le q\), assign \(R_2\)
+to the operand containing \(p\) and \(R_1\) to the other. The
+target ratio \(qR_1/(pR_2)\) is in \([1,2n]\), so the preceding
+balance and gcd proofs apply. The modulus has
+\(O(\gamma^{-1}\log n)\) bits, giving the displayed dependence of
+the window on \(\gamma\).
+Conditionally on \(K\), unique factorization gives
+\(\gg Y^2/\log^2Y\) equiprobable moduli in at most four dyadic
+blocks. Their exceptional fraction is therefore
+\[
+ O_\gamma\big((nK)^{1-\gamma}Y^{-2\gamma}\log^2Y\big)=o(1).
+\]
+Amplify pointwise success \(2/3\) on good moduli to error
+\(O((1+\log w)^{-2})\) per fresh call. Cap each search, verify its
+gcd and redraw the two primes if it fails.
+
+For comparison, the integer-only baseline \(1+4j\) has failing
+fraction with logarithm
+\(-\tfrac b2\sqrt{\log X}+O_b(\log\log X)\) for shell constant
+\(b>0\). A failing modulus is a product of two integers with gap
+\(O(\sqrt X e^{-b\sqrt{\log X}/2})\), giving the upper bound by
+counting pairs. For the lower bound, partition
+\([\sqrt X,1.1\sqrt X]\) into intervals of sufficiently small
+constant times this length (using \(2X\) inside the logarithm).
+Cauchy--Schwarz on their prime populations gives
+\(\gg X e^{-b\sqrt{\log(2X)}/2}/\log^2X\) distinct products of
+different primes inside the shell. Thus the baseline falls short
+of the power saving in exceptional density used by the reduction.
+
+A finite check with a small fixed pad and 253 unordered prime
+pairs on each of seven inputs verified all 1,771 balancing
+cases and all 21 selected factor recoveries. For a synthetic
+exception set the bad probability was \(37/253\), within the
+dyadic counting bound \(74/253\). These counts test the reduction
+and distinguish its sampled support from the entire dyadic block.
+
+\paragraph{Computing a prime-power grid of quadratic sums.}
+Write \(P=p^a\) for a supplied odd prime power. For two integer
+intervals \(I,K\), define
+\(H(\alpha)=\sum_{i\in I,u\in K}(-1)^{i-u}
+ e^{2\pi i\alpha(i^2-u^2)}\).
+The average \(H_P(\alpha)=P^{-1}\sum_{r\bmod P}H(\alpha+r/P)\)
+keeps exactly the pairs with \(P\mid(i-u)(i+u)\).
+Split by \(v_p(i-u)=d<a\) and \(P\mid i-u\).
+Each exact valuation is the difference of two divisibility tests;
+after dividing \(i,u\) by the common prime power, the only
+constraint is \(y\equiv\pm x\bmod p^b\). Its lattice
+parametrization leaves a rational quadratic phase on a bounded
+polygon. The rational-polygon quadratic sum algorithm therefore
+evaluates the entire translated grid to \(b'\) absolute bits in
+time polynomial in the input lengths and \(b'\).
+At \(\alpha=1/(2P)\) every surviving term has sign \(+1\).
+Counting each pair of matching residues in two cyclic intervals
+gives the exact integer in \(O(a+1)\) interval counts.
+
+For odd nonsquare \(w\) with \(P\mid w\), take
+\(0\le\Delta=j^2-w<w/2\),
+\(I=[\lceil\sqrt w\rceil,j]\), and
+\(K=[1,\lfloor\sqrt\Delta\rfloor]\). The remaining frequencies lie
+in \([w-\Delta,w+\Delta]\). Demodulate by \(w\) and average at
+\(\alpha=b/(P T)\) for \(0\le b<T=1+\lfloor\Delta/P\rfloor\).
+Only frequency \(w\) survives, giving \(-C_w(j)\) in
+\(O((1+\Delta/P)\operatorname{polylog}w)\) bit work.
+For uniform grid sampling the complex variance is
+\(\sum_{P\mid s,\,s\ne w}c_s^2\), where \(c_s\) is the number of
+rectangle pairs with difference of squares \(s\).
+On the earlier \(n^2\kappa\) pad, even after removing every pair
+whose two coordinates are multiples of \(n\), the top endpoint and
+\(P=3^S\) leave variance at least \(n^{2-o(1)}\):
+each remaining \(u\) with \(n\nmid u\) has at least
+\(\lfloor |I|/P\rfloor\) matches \(i\equiv u\bmod P\), and at
+most \(\tau(w)\) target pairs are excluded. The complete grid is
+computable; averaging these particular samples to fixed
+mean-square error has a separate cost.
+
+For the one-modulus pad \(w=n\kappa\), the full public 3-part
+\(P=3^S B^k\) satisfies \(P\asymp\sqrt w\). Both unhelpful
+congruences \(n\mid i-u\) or \(n\mid i+u\) can be deleted in
+each grid computation by inclusion-exclusion and CRT. Nevertheless,
+\(g=3^{\lceil v_3(P)/2\rceil}\mid i,u\) suffices for
+\(P\mid i^2-u^2\), with \(P\le g^2\le3P\).
+Among the \(X\) first and \(Y\) second coordinates on this
+sublattice the exclusions leave at least
+\(Y(X-2\lceil X/n\rceil)\) matches. At the top endpoint this gives
+residual complex variance \(\gg(w/P)8^{-k}-O(\tau(w))\),
+at least \(n^{1-o(1)}\). Direct tests checked the centered
+quadrature on 54 cases and the simultaneous exclusions on 350
+rectangles.
+
 \subsection{The original reciprocal-lag phase on squarefull moduli}
 
 For an odd squarefull \(n\) and a unit \(A\), the unnormalized
