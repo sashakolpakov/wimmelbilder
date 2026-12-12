@@ -1,0 +1,3 @@
+# Supplement for search without a supplied row pair
+
+This supplement was written after the original finite census and before running the additional search. Retain its selected public modulus 3713. Generate all rows with the same three monic quadratics and shifts n+s, 0<|s|≤8. Try every pair with distinct quadratics and coprime public moduli in lexicographic order until the previously frozen interval solver returns a proper divisor. The code receives the integer n alone. This demonstrates the degree-two menu entry point; a small lattice may return extra verified divisors even when its score guarantee is inapplicable.

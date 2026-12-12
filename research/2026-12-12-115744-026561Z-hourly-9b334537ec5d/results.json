@@ -1,0 +1,81 @@
+{
+  "census": {
+    "above_threshold": true,
+    "combined": 4.367917343985661,
+    "n": 3713,
+    "public_lattice_calls": 54,
+    "rows": [
+      [
+        -1,
+        -5,
+        3708,
+        309,
+        2.885233009594939
+      ],
+      [
+        1,
+        8,
+        3721,
+        61,
+        1.4826843343907214
+      ]
+    ],
+    "threshold": 2.964592399963685,
+    "verified": [
+      47
+    ]
+  },
+  "direct": [
+    {
+      "bound": 13,
+      "enumeration": [
+        [
+          191,
+          13,
+          24
+        ]
+      ],
+      "index": 3,
+      "lattice": [
+        191
+      ],
+      "n": 71243,
+      "named_block_start": 184
+    },
+    {
+      "bound": 41,
+      "enumeration": [
+        [
+          2861,
+          41,
+          60
+        ]
+      ],
+      "index": 4,
+      "lattice": [
+        2861
+      ],
+      "n": 9901921,
+      "named_block_start": 2856
+    },
+    {
+      "bound": 43,
+      "enumeration": [
+        [
+          1297,
+          43,
+          120
+        ]
+      ],
+      "index": 6,
+      "lattice": [
+        1297
+      ],
+      "n": 2092061,
+      "named_block_start": 1296
+    }
+  ],
+  "ordered_congruences": 1404,
+  "overlapping_block": [],
+  "pairs_scored": 5108
+}
