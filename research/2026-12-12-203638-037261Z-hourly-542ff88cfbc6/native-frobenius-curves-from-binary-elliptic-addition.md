@@ -1,0 +1,78 @@
+# Native Frobenius curves from binary elliptic addition
+
+Alexander Kolpakov — Thanksgiving 2026
+
+Let \(n\) be a public odd composite, with primes at most three removed. For a smooth short Weierstrass curve \(E:y^2=x^3+Ax+B\) over \(\mathbb Z/n\) or a quadratic étale algebra over it, we construct a rational parametrization by a circuit of \(O(\log n)\) field operations. At every prime divisor \(r\) of \(n\), its image has smooth projective model \(E^{(r)}\), the elliptic curve obtained by applying native Frobenius to the coefficients. In particular its invariant is \(j(E)^r\). The same circuit works at every native characteristic, without its factorization as an input. It evaluates image coordinates on regular charts. Extracting the invariant of the implicitly specified image at the target cost remains open.
+
+## Computing the parametrization
+
+For two affine points let \(s(P,Q)\) be their chord slope, with the usual tangent when they coincide. Compute the multiple \([m]P\) by a binary addition chain, carrying a rational function \(b_m(P)\) along the chain. Set \(b_1=0\) and use
+\[
+ b_{i+j}(P)=b_i(P)+b_j(P)+s([i]P,[j]P).
+\]
+This gives the three output coordinates \((x([n]P),y([n]P),b_n(P))\). The size counts additions, multiplications and divisions as rational operations in the input coordinates. At a numerical input each unit-denominator operation has polynomial bit cost. A proper nonunit gcd already supplies a factor. A chart pole at both native sites can require another chart or a different evaluation point. The theorem concerns the rational image, so it does not require a chosen point to avoid every chart pole.
+
+Here are three identities for the slope coordinate. Write \(D x=2y\), \(D y=3x^2+A\). Then
+\[
+\begin{split}
+ D b_m(P)&=m\bigl(x(P)-x([m]P)\bigr),\\
+ b_{ij}(P)&=b_j([i]P)+j b_i(P),\\
+ b_m(P+Q)-b_m(P)-b_m(Q)&=s([m]P,[m]Q)-m s(P,Q).
+\end{split}
+\]
+For a derivation over characteristic zero, take \(x=\wp(z)\), \(2y=\wp'(z)\). The addition formula for \(\zeta\) identifies \(b_m=\zeta(mz)-m\zeta(z)\), and \(\zeta'=-\wp\) gives the first identity. Equivalently \(m b_m=D\psi_m/\psi_m\) for the normalized division polynomial \(\psi_m\). All three displayed identities are rational identities for the slope circuit with integral group-law formulas. They specialize in characteristic greater than three: two distinct positive multipliers induce distinct maps even in residue characteristic, and each tangent or ordinary chord used at the generic point has a denominator that is a nonzero rational function. In particular the circuit never divides by \(m\). Voloch gives the characteristic-prime zeta function and identifies the elliptic subgroup of the universal vector extension with the Frobenius twist. We use this classical geometry together with the public composite-index circuit. [Voloch, *An analogue of the Weierstrass ζ-function in characteristic p*, §§2, 4](https://www.math.canterbury.ac.nz/~f.voloch/Pdfs/zeta3.pdf)
+
+## Identifying the image at each prime
+
+Fix a perfect native field \(k\) of characteristic \(r\mid n\), and put \(L=k(E)\). At \(m=r\) the first identity gives \(D b_r=0\). In this one-variable function field the kernel of the nonzero invariant derivation is \(L^r\). This subfield is the pullback of the function field of \(E^{(r)}\) along relative Frobenius. Multiplication \([r]\) factors as Frobenius followed by Verschiebung, both of degree \(r\), so
+\[
+                 [\,L^r:[r]^*L\,]=r.
+\]
+
+We claim \(b_r\notin [r]^*L\). Otherwise write \(b_r=b\circ[r]\). By the addition identity and dominance of multiplication by \(r\),
+\[
+                b(S+T)-b(S)-b(T)=s(S,T).
+\]
+Extend constants to the algebraic closure and fix a generic \(T\). As a function of \(S\) the slope has just two simple poles, at \(O\) and \(-T\). At \(S=T\) it extends as the tangent slope. The poles of \(b(S+T)\) are generic translates of the poles of \(b(S)\), so the two lists do not cancel. Any pole of \(b\) must therefore be at \(O\), with order at most one. Riemann–Roch on the elliptic curve gives \(\dim L(O)=1\), which forces \(b\) to be constant and contradicts the displayed slope. This proves the claim. The intermediate degree is prime, hence
+\[
+           k(x([r]P),y([r]P),b_r(P))=L^r.
+\]
+
+For \(n=r m\) the second identity gives \(b_n=b_r\circ[m]\) in characteristic \(r\), and \([n]=[r]\circ[m]\). The map \([m]\) is dominant also when \(r\mid m\). Precomposing with it preserves the image, proving the result for every native prime including repeated factors. The map from the input curve to the normalized image factors as \([m]\) followed by relative Frobenius. Its degree is \(m^2r=n^2/r\), and the projection of the normalized image to the original curve has degree \(r\).
+
+This gives a usable point test as well. For two regular evaluations at \(P\) and \(P+T\), the triples agree over an algebraically closed native field exactly when \([n/r]T=O\). Indeed the map from \(E^{(r)}\) to the image is the usual elliptic subgroup of the universal vector extension. On the affine chart above \(E-\{O\}\) the third coordinate is its additive coordinate. This is an embedding there, and relative Frobenius is injective on geometric points. Equivalently the criterion follows by translating the input and using the embedding, including extensions of the test across chart boundaries. This implements a test for annihilation by an unprovided cofactor on such supplied points. Producing points with useful native order on arbitrary input moduli is a separate problem.
+
+## Reading the additive coordinate over the identity
+
+One can implement the cofactor decision for a supplied finite point \(T\) even when \([n]T=O\) at all sites. On the chart away from \(O\) use the addition law \((P,z)+(Q,w)=(P+Q,z+w+s(P,Q))\) above. Above \(O\) use the regular coordinate \(z+y(P)/x(P)\): the polar parts of \(\zeta(u)\) and \(y(u)/x(u)\) at \(u=0\) cancel. In these coordinates a point \((O,c)\) just adds \(c\) to the other coordinate. The sum of \((P,z)\) and \((-P,w)\) is \((O,z+w)\). This also specifies the double of a point above nonzero 2-torsion. The inverse rule follows from oddness of the zeta coordinate. The formulas are integral rational identities after the unit chart denominators have been inverted.
+
+Thus double and add the lift \((T,0)\) using the public positive integer \(n\). At each equality and inversion, a proper gcd already splits the input. Otherwise the same affine or identity rule works at the native primes. This statement also applies with powers in \(n\): a nonzero element of \(R\) divisible by all the primes of \(n\) still gives a proper gcd unless it is zero in \(R\). For points over the base ring, the resulting triple is the identity at a native prime \(r\) precisely when \([n/r]T=O\) there. The lift used at each site has no effect on the answer, because \(n\) kills the additive kernel. In particular this is an actual polynomial-bit factor test whenever the supplied point has different native answers.
+
+There is an independent implementation with division polynomials. Write \(x([n]P)=\phi_n/\psi_n^2\). On the finite chart, \(b_n=2y\psi_n'/(n\psi_n)\), and on the identity chart the regular coordinate is \(y\phi_n'/(n\phi_n)\). The second equality follows by logarithmically differentiating the abscissa and using the invariant differential. For odd \(n\), both numerators' polynomial derivatives are divisible by \(n\) coefficientwise. Indeed Cassels's congruence gives \(n\mid(\psi_n^2)'\), and \(\psi_n\) is primitive at each odd prime by evaluating at the nonzero 2-torsion section \((0,0)\) of \(y^2=x^3+x\), where its value is a unit. The content formula for polynomial multiplication then gives \(n\mid\psi_n'\). The invariant differential identity gives \(\phi_n'\psi_n-2\phi_n\psi_n'=nW_n\), with the integral ordinate polynomial \(W_n\) in the normalization \(y([n]P)=yW_n/\psi_n^3\). This yields \(n\mid\phi_n'\) as well. Binary division-polynomial recurrences with the even factors \(2y\) removed can therefore evaluate a derivative by dual numbers modulo \(n^2\), then divide its representative by \(n\). Coefficientwise divisibility makes the resulting residue independent of the chosen lifts. [Erdoğan, §3, on Cassels's congruence](https://inmabb.criba.edu.ar/revuma/pdf/v56n1/v56n1a04.pdf#page=5)
+
+On \(E:y^2=x^3+8x+5\bmod55\), the public point \(T=(6,7)\) is killed by 55 at both primes. For \(P=(8,14)\) and \(P+T=(12,27)\), the ordinary \(\psi_{55}\) values are identical units, both 28. The extra coordinates are 36 and 47, so the gcd of the difference is 11. Independent grading gives order five for \(T\) at both primes. Consequently the hidden cofactor kills it at 11 alone. A second, deliberately planted example takes \(n=11009\), \(E:y^2=x^3+x+32\), \(T=(1418,6777)\) of order 101 at both native primes. With \(P=(0,Y)\), \(Y^2=32\), the public coordinates differ by the base scalar 8284 and its gcd gives 109. These examples demonstrate arithmetic with supplied points. The rational-point hypothesis limits their factoring significance. If \(n=pq\), \(p<q\), and \(p\mid\#E(\mathbb F_q)\), then some \(k\) satisfies \(|kp-q|\le2\sqrt q+1\). Consequently \(s=kp+q\) is within seven of \(2\sqrt{kn}\), by the difference-of-squares identity for \((\sqrt{kp}-\sqrt q)^2\). For each \(k\), testing this constant range for a square \(s^2-4kn\) finds the factors whenever \(kp\ne q\), as holds for distinct primes. Enumerating \(k\) increasingly thus costs \(O((1+q/p)\operatorname{poly}(\log n))\) and already includes all balanced inputs with this kind of rational witness. The same estimate applies to \(p\)-torsion over \(\mathbb F_{q^2}\) when the curve descends to \(\mathbb F_q\): the quadratic-extension order factors into the orders of that curve and its quadratic twist over \(\mathbb F_q\). The measured gain in the examples is the extra coordinate's ability to distinguish a common annihilation, with the origin of the witness fully charged.
+
+## What an invariant reader would recover
+
+Take \(R=\mathbb Z/n\), draw a uniform unit \(a\), and set \(S=R[t]/(t^2-a)\). Use \(j=t\) and choose \(E\) of that invariant, for example with \(k_0=j/(1728-j)\), \(A=3k_0\), \(B=2k_0\). A gcd of \(a-1728^2\) with \(n\) guards this chart. On an input with two distinct prime divisors, a split and an inert prime coexist with constant probability; primality, small prime and perfect-power tests handle the preliminary cases. For a product of two distinct odd primes one can force opposite types by requiring the readily computed Jacobi symbol \((a/n)=-1\).
+
+At an inert prime \(r\) the image invariant is \(-t\). At a split prime it is \(t\) in both embeddings. If \(J\in S\) agrees with the image invariant at each native residue field, \(\gcd(n,\operatorname{Norm}_{S/R}(J+t))\) contains each inert prime and excludes every split prime, since \(2t\) is a unit. This needs only reduction modulo the native primes. Thus evaluating this one invariant in expected \(L_n[1/4,O(1)]\) time would give verified factorization within that bound by recursion. Conversely, the factorization computes a valid residue by native powering and CRT, using any lifts to the prime powers. No independent estimate of either native trace is required.
+
+The implicit presentation matters. Over the projected field \(k(x([n]P),y([n]P))\), the third coordinate has algebraic degree exactly \(r\). A polynomial relation over that field of degree below \(r\) in the third coordinate cannot describe the image. A complete elimination or an ordinary small-degree interpolation in this coordinate has no quarter-time bound from the compactness of the parametrization. This is a degree assertion about a particular presentation. Binary exponents or another choice of functions are legitimate alternatives. In particular the abstract normalized curve admits degree-two coordinates; constructing one over the composite input is a concrete outstanding operation.
+
+Prime-to-characteristic torsion offers a check on this distinction. In the ambient universal vector extension \(0\to\mathbb G_a\to E^\natural\to E\to0\), projection induces an isomorphism \(E^\natural[d]\to E[d]\) whenever \(d\) is a unit. The elliptic image contains all this torsion at each native prime with \(r\nmid d\). Indeed the projection on its \(d\)-torsion has degree-one kernel and both groups have order \(d^2\). Thus the embedded geometric torsion sets for a fixed invertible \(d\) already come from \(E\). Recovering an intrinsic degree-two function on the image, or local Frobenius information on those sets, requires more than their point inventory.
+
+
+## The degree cost of changing coordinates
+
+One can quantify the difference between the projected coordinate and a degree-two function intrinsic to the normalized elliptic image. Work over algebraically closed constants \(k\) of characteristic \(r>3\), write \(C=E^{(r)}\), and let \(K=V^*k(E)\), where \(V:C\to E\) is Verschiebung. Write \(z\) for the third coordinate on \(C\), so \(k(C)=K(z)\) with degree \(r\). If \(f\) is any function of degree two on \(C\), then the least possible numerical degree \(d\) of a rational expression \(f=R(z)\) over \(K\) satisfies
+\[
+                   \lceil r/4\rceil\le d\le (r-1)/2 .
+\]
+Here degree means the larger of the numerator and denominator degrees after cancellation. Arbitrary rational functions in the projected coordinates are allowed as coefficients.
+
+For the lower bound take a nonzero translation-invariant derivation \(\partial\) on \(C\). Then \(\partial K\subset K\), since pushforward under \(V\) is invariant, possibly zero. Also \(\partial z\in K\). In the ordinary case translations by the étale kernel of \(V\) add constants to \(z\) because the kernel lies in the additive direction of the extension. Thus \(\partial z\) is invariant under the deck group. In the supersingular case \(dV=0\); differentiating the slope addition identity on \(C\) shows that \(\partial z\) is constant. The identity on \(C\) is Voloch's addition formula above, or follows from the formula for \(b_r\) by dominance of relative Frobenius.
+
+After a fractional-linear change of \(f\) and a translation on \(C\), its double pole can be taken at the origin. This uses separability of the degree-two map and a branch value over \(k\). Equivalently, keep \(z,K\) in place and choose the group origin when describing \(f\). The field \(k(f,\partial f)\) then has a smooth genus-one Weierstrass equation \((\partial f)^2=P_3(f)\) for a separable cubic, allowing a nonzero constant scaling. Indeed the space of functions with only that double pole is spanned by 1 and the translated Weierstrass abscissa. A fractional-linear change preserves the numerical degree in \(z\).
+
+Lift \(\partial\) to \(K(Z)\) using its action on coefficients and \(\partial Z=\partial z\in K\). If \(f=R(z)\), clearing the fourth power of the denominator in \((\partial R(Z))^2-P_3(R(Z))\) gives degree at most \(4d\). It vanishes at \(Z=z\). If \(4d<r\), the polynomial is identically zero. Since degree two is not a multiple of \(r\), \(f\notin K\) and \(R\) is nonconstant. Thus \((R(Z),\partial R(Z))\) would give a nonconstant rational map from a projective line to a geometrically integral curve of genus one, impossible by Lüroth's theorem. For the upper bound use the \(r+1\) elements \(1,z,\ldots,z^d,f,fz,\ldots,fz^d\) with \(d=(r-1)/2\). Linear dependence over \(K\) yields the desired rational expression, since the first \(d+1\) monomials are independent. The bound measures numerical degree. It leaves open the possibility of a small arithmetic circuit of high degree, or extraction of the invariant without constructing this coordinate.
