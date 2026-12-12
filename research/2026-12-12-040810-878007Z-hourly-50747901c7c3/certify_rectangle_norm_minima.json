@@ -1,0 +1,664 @@
+{
+  "input_sha256": "b4169981b58fff51e9711f36ffe9bbae0ec64a853aecb61e5fe281752e869997",
+  "ratio_certificate": "67 < 2 * 61",
+  "orientation_count": 28,
+  "raw_witnesses_up_to_overall_sign": 148,
+  "channels": {
+    "left": [
+      {
+        "signs": [
+          1,
+          1
+        ],
+        "helper_root": 3459001498934321,
+        "reduced_basis": [
+          [
+            789874021,
+            -29359301
+          ],
+          [
+            -2156809593,
+            -13580620
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          31
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1
+        ],
+        "helper_root": 10705754369123250,
+        "reduced_basis": [
+          [
+            -1003149632,
+            -24603599
+          ],
+          [
+            -1990060887,
+            25007975
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1
+        ],
+        "helper_root": 63343646598524263,
+        "reduced_basis": [
+          [
+            -1003149632,
+            24603599
+          ],
+          [
+            -1990060887,
+            -25007975
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1
+        ],
+        "helper_root": 70590399468713192,
+        "reduced_basis": [
+          [
+            789874021,
+            29359301
+          ],
+          [
+            -2156809593,
+            13580620
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          31
+        ]
+      }
+    ],
+    "center": [
+      {
+        "signs": [
+          1,
+          1
+        ],
+        "helper_root": 19716095163313062,
+        "reduced_basis": [
+          [
+            -2087208519,
+            -9677005
+          ],
+          [
+            -327798869,
+            -36997526
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1
+        ],
+        "helper_root": 15115715380793261,
+        "reduced_basis": [
+          [
+            1708442336,
+            -11721719
+          ],
+          [
+            1273739615,
+            34604049
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1
+        ],
+        "helper_root": 58933724774023388,
+        "reduced_basis": [
+          [
+            1708442336,
+            11721719
+          ],
+          [
+            1273739615,
+            -34604049
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1
+        ],
+        "helper_root": 54333344991503587,
+        "reduced_basis": [
+          [
+            -2087208519,
+            9677005
+          ],
+          [
+            -327798869,
+            36997526
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      }
+    ],
+    "right": [
+      {
+        "signs": [
+          1,
+          1
+        ],
+        "helper_root": 50581479249862001,
+        "reduced_basis": [
+          [
+            -86080541,
+            31824701
+          ],
+          [
+            2299577587,
+            10061626
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          19
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1
+        ],
+        "helper_root": 33801220801430591,
+        "reduced_basis": [
+          [
+            1094686238,
+            -7144257
+          ],
+          [
+            -1882457673,
+            -55358984
+          ]
+        ],
+        "binary_min_over_C": 19,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          44
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1
+        ],
+        "helper_root": 40248258540565562,
+        "reduced_basis": [
+          [
+            1094686238,
+            7144257
+          ],
+          [
+            1882457673,
+            -55358984
+          ]
+        ],
+        "binary_min_over_C": 19,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          44
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1
+        ],
+        "helper_root": 23468000092134152,
+        "reduced_basis": [
+          [
+            -86080541,
+            -31824701
+          ],
+          [
+            2299577587,
+            -10061626
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          19
+        ]
+      }
+    ],
+    "crossed": [
+      {
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "helper_root": 1533788960720573535430021960024096,
+        "reduced_basis": [
+          [
+            267907118244946909,
+            1976054932818183
+          ],
+          [
+            421037557450198711,
+            -17361712056814864
+          ]
+        ],
+        "binary_min_over_C": 16,
+        "raw_witnesses_up_to_overall_sign": 15,
+        "shortest_absolute_denominators": [
+          4
+        ]
+      },
+      {
+        "signs": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "helper_root": 911181828545233371874232172428842,
+        "reduced_basis": [
+          [
+            580149680893719943,
+            1874376258202509
+          ],
+          [
+            143183827791316001,
+            9914165505962386
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      },
+      {
+        "signs": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "helper_root": 1893715256362608224859160723682361,
+        "reduced_basis": [
+          [
+            -95403522415810433,
+            -9145409647215669
+          ],
+          [
+            -627249865284827215,
+            -2653333708647562
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      },
+      {
+        "signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "helper_root": 1271108124187268061303370936087107,
+        "reduced_basis": [
+          [
+            114987024847189307,
+            4269806178702015
+          ],
+          [
+            -1126602061036942615,
+            5852374622104952
+          ]
+        ],
+        "binary_min_over_C": 16,
+        "raw_witnesses_up_to_overall_sign": 15,
+        "shortest_absolute_denominators": [
+          4
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "helper_root": 1439184151854315756676706251823732,
+        "reduced_basis": [
+          [
+            -491437531017990304,
+            -1991244212273179
+          ],
+          [
+            -246346336440136483,
+            10159549394299533
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "helper_root": 816577019678975593120916464228478,
+        "reduced_basis": [
+          [
+            -485835652691038431,
+            -2826280004066360
+          ],
+          [
+            -87009624209257895,
+            10780201076572119
+          ]
+        ],
+        "binary_min_over_C": 49,
+        "raw_witnesses_up_to_overall_sign": 9,
+        "shortest_absolute_denominators": [
+          7
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "helper_root": 1799110447496350446105845015481997,
+        "reduced_basis": [
+          [
+            419293725435508297,
+            -5667110472272855
+          ],
+          [
+            406110478120422323,
+            7588586355496092
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          31
+        ]
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "helper_root": 1176503315321010282550055227886743,
+        "reduced_basis": [
+          [
+            322538620825770929,
+            -7048275197134417
+          ],
+          [
+            428003953898246399,
+            7647549085406914
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          43
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "helper_root": 4306816271919994173635598678130746,
+        "reduced_basis": [
+          [
+            322538620825770929,
+            7048275197134417
+          ],
+          [
+            428003953898246399,
+            -7647549085406914
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          43
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "helper_root": 3684209139744654010079808890535492,
+        "reduced_basis": [
+          [
+            419293725435508297,
+            5667110472272855
+          ],
+          [
+            406110478120422323,
+            -7588586355496092
+          ]
+        ],
+        "binary_min_over_C": 56,
+        "raw_witnesses_up_to_overall_sign": 2,
+        "shortest_absolute_denominators": [
+          31
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "helper_root": 4666742567562028863064737441789011,
+        "reduced_basis": [
+          [
+            -485835652691038431,
+            2826280004066360
+          ],
+          [
+            -87009624209257895,
+            -10780201076572119
+          ]
+        ],
+        "binary_min_over_C": 49,
+        "raw_witnesses_up_to_overall_sign": 9,
+        "shortest_absolute_denominators": [
+          7
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "helper_root": 4044135435386688699508947654193757,
+        "reduced_basis": [
+          [
+            -491437531017990304,
+            1991244212273179
+          ],
+          [
+            -246346336440136483,
+            -10159549394299533
+          ]
+        ],
+        "binary_min_over_C": 47,
+        "raw_witnesses_up_to_overall_sign": 5,
+        "shortest_absolute_denominators": [
+          11
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "helper_root": 4212211463053736394882282969930382,
+        "reduced_basis": [
+          [
+            114987024847189307,
+            -4269806178702015
+          ],
+          [
+            -1126602061036942615,
+            -5852374622104952
+          ]
+        ],
+        "binary_min_over_C": 16,
+        "raw_witnesses_up_to_overall_sign": 15,
+        "shortest_absolute_denominators": [
+          4
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "helper_root": 3589604330878396231326493182335128,
+        "reduced_basis": [
+          [
+            95403522415810433,
+            -9145409647215669
+          ],
+          [
+            627249865284827215,
+            -2653333708647562
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "helper_root": 4572137758695771084311421733588647,
+        "reduced_basis": [
+          [
+            580149680893719943,
+            -1874376258202509
+          ],
+          [
+            143183827791316001,
+            -9914165505962386
+          ]
+        ],
+        "binary_min_over_C": 64,
+        "raw_witnesses_up_to_overall_sign": 3,
+        "shortest_absolute_denominators": [
+          16
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "helper_root": 3949530626520430920755631945993393,
+        "reduced_basis": [
+          [
+            267907118244946909,
+            -1976054932818183
+          ],
+          [
+            421037557450198711,
+            17361712056814864
+          ]
+        ],
+        "binary_min_over_C": 16,
+        "raw_witnesses_up_to_overall_sign": 15,
+        "shortest_absolute_denominators": [
+          4
+        ]
+      }
+    ]
+  }
+}

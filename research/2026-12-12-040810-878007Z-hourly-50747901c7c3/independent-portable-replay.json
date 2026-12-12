@@ -1,0 +1,31 @@
+{
+  "source_sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43",
+  "source_path": "research/2026-12-12-035935-058714Z-hourly-f722367e7439/source_census.json",
+  "source_commit": "471ebda807aadc3d9cf07fbc9e49a860406c4e9d",
+  "all_bytes_reproduced": [
+    {
+      "script": "check_rectangle_short_norm_orientations.py",
+      "args": [
+        "exhaustive_results.json"
+      ],
+      "json": "check_rectangle_short_norm_orientations.json",
+      "sha256": "b4169981b58fff51e9711f36ffe9bbae0ec64a853aecb61e5fe281752e869997"
+    },
+    {
+      "script": "certify_rectangle_norm_minima.py",
+      "args": [
+        "check_rectangle_short_norm_orientations.json"
+      ],
+      "json": "certify_rectangle_norm_minima.json",
+      "sha256": "7ad56614cec2233f6f57e6f9bf556e7bfea5fb1f6162be91560d96624c4b698e"
+    },
+    {
+      "script": "check_rectangle_short_norm_orientations_pari_independent.py",
+      "args": [
+        "check_rectangle_short_norm_orientations.json"
+      ],
+      "json": "check_rectangle_short_norm_orientations_pari_independent.json",
+      "sha256": "369ad02cf3a0f31c69d286bd4fde268f69b7b31e77e88b79dcb62c8b65bae699"
+    }
+  ]
+}

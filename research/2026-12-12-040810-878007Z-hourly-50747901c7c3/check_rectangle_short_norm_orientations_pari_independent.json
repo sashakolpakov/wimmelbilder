@@ -1,0 +1,325 @@
+{
+  "scope": "Independent exhaustive replay of the saved fixed N=4087 Hermite balls; no new source sampling. Negative inherited native sign follows by (E,W,D)->(-E,-W,D).",
+  "input_file": "check_rectangle_short_norm_orientations.json",
+  "input_sha256": "b4169981b58fff51e9711f36ffe9bbae0ec64a853aecb61e5fe281752e869997",
+  "engine": "PARI qflllgram and robust qfminim flag 2 at 128 decimal digits, independently reconstructed certificate basis",
+  "initial_attempt": "Default qfminim precision failed before producing any counts; replay increased precision and used robust flag 2.",
+  "orientation_count": 28,
+  "total_vectors_up_to_sign_with_orientation_multiplicity": 148,
+  "all_match": true,
+  "records": [
+    {
+      "channel": "left",
+      "helper_signs": [
+        1,
+        1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "left",
+      "helper_signs": [
+        1,
+        -1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "left",
+      "helper_signs": [
+        -1,
+        1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "left",
+      "helper_signs": [
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "center",
+      "helper_signs": [
+        1,
+        1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "center",
+      "helper_signs": [
+        1,
+        -1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "center",
+      "helper_signs": [
+        -1,
+        1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "center",
+      "helper_signs": [
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "right",
+      "helper_signs": [
+        1,
+        1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "right",
+      "helper_signs": [
+        1,
+        -1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "right",
+      "helper_signs": [
+        -1,
+        1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "right",
+      "helper_signs": [
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "up_to_sign_count": 15,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 15,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "up_to_sign_count": 9,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        1,
+        1,
+        1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "up_to_sign_count": 2,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "up_to_sign_count": 9,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 5,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "up_to_sign_count": 15,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "up_to_sign_count": 3,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    },
+    {
+      "channel": "crossed",
+      "helper_signs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "up_to_sign_count": 15,
+      "all_vectors_match": true,
+      "all_native_denominators_unit": true
+    }
+  ],
+  "gp_stderr": "  ***   Warning: new maximum stack size = 1000013824 (953.688 Mbytes).\n"
+}

@@ -1,0 +1,76 @@
+{
+  "fixture": "First solved_no_proper_gcd rectangle, N=4087, b=269484779, s=1, v=3.",
+  "public_census": "https://github.com/sashakolpakov/wimmelbilder/tree/494925d6c4a674fb2208e5ecd6433a2a48f85a2f/research/2026-12-12-034420-885038Z-hourly-33b9f171fe9f",
+  "source": {
+    "name": "exhaustive_results.json",
+    "size": 81854,
+    "sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43"
+  },
+  "files": [
+    {
+      "name": "check_rectangle_short_norm_orientations.py",
+      "size": 4850,
+      "sha256": "9ea768f5c04f920b82d2ffab960d5d0da1c9fe9087872426501948468897296b"
+    },
+    {
+      "name": "check_rectangle_short_norm_orientations.json",
+      "size": 51120,
+      "sha256": "b4169981b58fff51e9711f36ffe9bbae0ec64a853aecb61e5fe281752e869997"
+    },
+    {
+      "name": "certify_rectangle_norm_minima.py",
+      "size": 2258,
+      "sha256": "3ceb9eca2b6aab8bc665638d11265c27568455e1b4398d771b5141b3a00ed376"
+    },
+    {
+      "name": "certify_rectangle_norm_minima.json",
+      "size": 13854,
+      "sha256": "7ad56614cec2233f6f57e6f9bf556e7bfea5fb1f6162be91560d96624c4b698e"
+    },
+    {
+      "name": "check_rectangle_short_norm_orientations_pari_independent.py",
+      "size": 2954,
+      "sha256": "4e533b5501b7d3390b097e05ea6d2c9c150e985dbed9a3fbe71f5185a293e580"
+    },
+    {
+      "name": "check_rectangle_short_norm_orientations_pari_independent.json",
+      "size": 6785,
+      "sha256": "369ad02cf3a0f31c69d286bd4fde268f69b7b31e77e88b79dcb62c8b65bae699"
+    }
+  ],
+  "verification": [
+    {
+      "program": "check_rectangle_short_norm_orientations.py",
+      "input": "exhaustive_results.json",
+      "output": "check_rectangle_short_norm_orientations.json",
+      "stdout_matches": true
+    },
+    {
+      "program": "certify_rectangle_norm_minima.py",
+      "input": "check_rectangle_short_norm_orientations.json",
+      "output": "certify_rectangle_norm_minima.json",
+      "stdout_matches": true
+    },
+    {
+      "program": "check_rectangle_short_norm_orientations_pari_independent.py",
+      "input": "check_rectangle_short_norm_orientations.json",
+      "output": "check_rectangle_short_norm_orientations_pari_independent.json",
+      "stdout_matches": true
+    }
+  ],
+  "counts": {
+    "left": 14,
+    "center": 16,
+    "right": 10,
+    "crossed": 108,
+    "total": 148,
+    "orientations": 28,
+    "proper_gcd_denominators": 0
+  },
+  "min_binary_norm_over_C": {
+    "left": 47,
+    "center": 47,
+    "right": 19,
+    "crossed": 16
+  }
+}
