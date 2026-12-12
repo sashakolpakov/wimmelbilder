@@ -1,0 +1,305 @@
+{
+  "crt": {
+    "cases": [
+      {
+        "exact_match": true,
+        "k": 2,
+        "n": 15,
+        "positive_joint_outputs": 12
+      },
+      {
+        "exact_match": true,
+        "k": 3,
+        "n": 15,
+        "positive_joint_outputs": 24
+      },
+      {
+        "exact_match": true,
+        "k": 2,
+        "n": 77,
+        "positive_joint_outputs": 24
+      },
+      {
+        "exact_match": true,
+        "k": 3,
+        "n": 77,
+        "positive_joint_outputs": 56
+      },
+      {
+        "exact_match": true,
+        "k": 2,
+        "n": 221,
+        "positive_joint_outputs": 24
+      },
+      {
+        "exact_match": true,
+        "k": 3,
+        "n": 221,
+        "positive_joint_outputs": 72
+      }
+    ],
+    "physical_sites": 626
+  },
+  "jackson": {
+    "cases": [
+      {
+        "D": 1,
+        "exact_haar_mod_p": true,
+        "n": 9,
+        "normalizer": 9,
+        "p_reference": 3,
+        "rms_numeric": 2.581988897,
+        "squared_rms_upper": "20/3",
+        "support": 0,
+        "upper_over_n": "20/27"
+      },
+      {
+        "D": 1,
+        "exact_haar_mod_p": true,
+        "n": 15,
+        "normalizer": 15,
+        "p_reference": 3,
+        "rms_numeric": 4.320493799,
+        "squared_rms_upper": "56/3",
+        "support": 0,
+        "upper_over_n": "56/45"
+      },
+      {
+        "D": 2,
+        "exact_haar_mod_p": true,
+        "n": 25,
+        "normalizer": 150,
+        "p_reference": 5,
+        "rms_numeric": 3.536204293,
+        "squared_rms_upper": "530401/7200",
+        "support": 2,
+        "upper_over_n": "530401/180000"
+      },
+      {
+        "D": 2,
+        "exact_haar_mod_p": true,
+        "n": 27,
+        "normalizer": 162,
+        "p_reference": 3,
+        "rms_numeric": 3.819100929,
+        "squared_rms_upper": "223739/2592",
+        "support": 2,
+        "upper_over_n": "223739/69984"
+      },
+      {
+        "D": 2,
+        "exact_haar_mod_p": true,
+        "n": 35,
+        "normalizer": 210,
+        "p_reference": 5,
+        "rms_numeric": 4.950686899,
+        "squared_rms_upper": "1918417/13440",
+        "support": 2,
+        "upper_over_n": "1918417/470400"
+      },
+      {
+        "D": 3,
+        "exact_haar_mod_p": true,
+        "n": 45,
+        "normalizer": 855,
+        "p_reference": 3,
+        "rms_numeric": 4.340337422,
+        "squared_rms_upper": "119349/1064",
+        "support": 4,
+        "upper_over_n": "13261/5320"
+      },
+      {
+        "D": 4,
+        "exact_haar_mod_p": true,
+        "n": 77,
+        "normalizer": 3388,
+        "p_reference": 7,
+        "rms_numeric": 5.491900942,
+        "squared_rms_upper": "45659281/243936",
+        "support": 6,
+        "upper_over_n": "45659281/18783072"
+      },
+      {
+        "D": 5,
+        "exact_haar_mod_p": true,
+        "n": 125,
+        "normalizer": 10625,
+        "p_reference": 5,
+        "rms_numeric": 7.132182406,
+        "squared_rms_upper": "515425/1632",
+        "support": 8,
+        "upper_over_n": "20617/8160"
+      },
+      {
+        "D": 7,
+        "exact_haar_mod_p": true,
+        "n": 221,
+        "normalizer": 51051,
+        "p_reference": 13,
+        "rms_numeric": 8.935074196,
+        "squared_rms_upper": "3099980881/6126120",
+        "support": 12,
+        "upper_over_n": "3099980881/1353872520"
+      },
+      {
+        "D": 50,
+        "exact_haar_mod_p": true,
+        "n": 10403,
+        "normalizer": 867090050,
+        "p_reference": 101,
+        "rms_numeric": 57.602483351,
+        "squared_rms_upper": "15668041809763281/721418921600",
+        "support": 98,
+        "upper_over_n": "15668041809763281/7504921041404800"
+      }
+    ],
+    "independent_quadruples": 3413
+  },
+  "larger_prime": {
+    "cases": [
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 2,
+        "n": 15,
+        "residual": 2,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 2,
+        "tickets": 2,
+        "trial_divisions": 2
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 3,
+        "n": 15,
+        "residual": 2,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 2,
+        "tickets": 2,
+        "trial_divisions": 2
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 2,
+        "n": 77,
+        "residual": 8,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 8,
+        "tickets": 8,
+        "trial_divisions": 24
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 3,
+        "n": 77,
+        "residual": 8,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 8,
+        "tickets": 8,
+        "trial_divisions": 24
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 2,
+        "n": 221,
+        "residual": 8,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 8,
+        "tickets": 8,
+        "trial_divisions": 48
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 3,
+        "n": 221,
+        "residual": 8,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 8,
+        "tickets": 8,
+        "trial_divisions": 48
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 2,
+        "n": 133897,
+        "residual": 256,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 256,
+        "tickets": 256,
+        "trial_divisions": 32768
+      },
+      {
+        "discovered_then_fair": 0,
+        "exact_match": true,
+        "k": 3,
+        "n": 133897,
+        "residual": 256,
+        "residual_probability": "1",
+        "search_probability": "1",
+        "searched": 256,
+        "tickets": 256,
+        "trial_divisions": 32768
+      },
+      {
+        "discovered_then_fair": 768,
+        "exact_match": true,
+        "k": 2,
+        "n": 16843009,
+        "residual": 256,
+        "residual_probability": "1/16",
+        "search_probability": "1/4",
+        "searched": 1024,
+        "tickets": 4096,
+        "trial_divisions": 131072
+      },
+      {
+        "discovered_then_fair": 2304,
+        "exact_match": true,
+        "k": 3,
+        "n": 16843009,
+        "residual": 768,
+        "residual_probability": "3/16",
+        "search_probability": "3/4",
+        "searched": 3072,
+        "tickets": 4096,
+        "trial_divisions": 393216
+      }
+    ],
+    "no_search": 4096,
+    "residual": 1572,
+    "searched": 4644,
+    "tickets": 8740
+  },
+  "sparse": {
+    "cases": 465,
+    "failing_witness": {
+      "coefficient_at_7": 1,
+      "frequencies": [
+        1,
+        6
+      ],
+      "n": 35,
+      "native_uniform": {
+        "5": false,
+        "7": false
+      },
+      "normalizing_coefficient": 4
+    },
+    "nonunit_biased": 224,
+    "nonunit_but_uniform": 0,
+    "unit_support": 241
+  }
+}

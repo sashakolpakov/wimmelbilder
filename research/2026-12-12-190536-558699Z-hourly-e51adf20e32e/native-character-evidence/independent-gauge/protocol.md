@@ -1,0 +1,17 @@
+# Registered optional common-T gauge controls
+
+Registration precedes implementation and execution. This is separate from the frozen hidden-prime common-T suite. No files in that suite will change.
+
+## Jackson noise and sparse products
+
+For n = 9,15,25,27,35,45,77,125,221,10403, use D=max(1,isqrt(n)//2). Compute the integer Laurent coefficients of |sum_{a=0}^{D-1} z^a|^4 by convolution. Check the exact coefficient at zero (2D^3+D)/3, support |h|<=2(D-1), no wrap, and absence of all nonzero frequencies divisible by n/p for the independently known least prime p. This is the exact finite-Fourier certificate that the noise modulo p is uniform. For D<=7 independently enumerate all four indices to grade the convolution. Verify its total coefficient mass D^4 and normalization n*c_0. Evaluate the centered RMS by a floating-point sine formula as a separately labelled numerical diagnostic, and also record the exact rational upper bound obtained from |S_D(j)|<=min(D,n/(2|j|)). Do not treat the numerical RMS as an exact symbolic comparison.
+
+For n=35,77,143 enumerate ordered lists of length 1,2,3 with frequencies in {1,2,3,4,6}. Multiply the public nonnegative factors 2+z^a+z^-a as sparse cyclic polynomials. Whenever every nonzero support frequency is a unit modulo n, verify that every native prime projection is uniform by exact Fourier support. Also record nonsufficient cases, including a deliberate failing list (1,6) at n=35, without claiming the unit-support sufficient condition is necessary. This tests listed Fourier products, not arbitrary succinct products with exponentially many terms.
+
+## Raw native words and the larger-prime gate
+
+The sampler receives bare promised distinct odd-semiprime n and k, not a reference factor. For n=15,77,221,257*521,257*65537 and k=2,3, use the raw ternary common-T law and a binary-uniform baseline. Use B_raw=2k2^k, g_j=min(1,B_raw/2^floor(j/2)). With one uniform ticket at the finest grid j<=floor(log2 n), search for the least factor only when U<=g_floor(log2(isqrt(n))). Use disclosed trial search through isqrt(n), stopping at the first divisor; after discovery calculate q=n/p and open the residual branch iff U<=g_floor(log2 q). Otherwise return the binary-uniform baseline. Verify discovery and residual events separately, their exact probabilities, nonnegative residuals over the whole ternary alphabet, and the resulting true q-field law. Enumerate all dyadic tickets; exact branch-law arithmetic is cached only after the actual search.
+
+At the small semiprimes 15,77,221 independently compare the product of the raw p and q word laws with direct uniform-X enumeration modulo n, then return the raw p word together with the product signs, using a fresh independent fair coin at each coordinate where either local sign is zero. Compare the full joint output histogram, not just marginal signs. Larger cases grade the q mixture against direct field enumeration without enumerating n ambient points. Repeated prime factors are deliberately excluded from this semiprime CRT construction; the earlier suite already covers powers for the least-prime-only law.
+
+All distribution and support comparisons use exact integers or Fractions. The finite implementation uses trial division and field enumeration; it is not a benchmark of the asymptotic arithmetic backends or a certified-trigonometric noise sampler. Save deterministic code, results and a scoped public receipt.
