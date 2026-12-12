@@ -1,0 +1,7 @@
+# Prespecified exact mixed-word controls
+
+No randomness or arithmetic-target instances. Enumerate p=3,5,7, k=2,3,4, every nonzero field parent U, every monic coefficient vector, and every target Legendre-sign word. Weight each coefficient by the product of local relative observation likelihoods (1 at an evaluation zero, 2 for a matching nonzero sign, 0 otherwise). Compare its exact D=z1-z2 distribution with the independently constructed address-block product distribution. Classify each order/word as collapsed, two-pure (Haar approximation), or one-pure (signed shell approximation), and verify TV bounds 0,3/p,1/p respectively. Check that flipping every target sign preserves the collapsed/Haar/shell status and flips each shell sign.
+
+For n=9 and25, enumerate each unit parent at k=2, each monic coefficient pair and each common unit scale c; verify the monic transformation f'=cf+(1-c)H_U is a permutation on coefficients and sends both evaluations to c times their originals. Separately enumerate local z,V,W,c,a and check the actual square-or-fill observation transforms by c*a^2. These tests cover repeated prime powers, including filled zero components and arbitrary units c, without enumerating a global factored target.
+
+Freeze deterministic JSON and compare a fresh replay byte for byte. The five-colour Weil argument and asymptotic acquisition cost remain proof statements, not finite conclusions.

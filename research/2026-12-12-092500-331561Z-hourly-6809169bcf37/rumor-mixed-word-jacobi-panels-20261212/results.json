@@ -1,0 +1,52 @@
+{
+  "field": [
+    {
+      "coefficient_parent_pairs": 234,
+      "conditional_laws": 56,
+      "maximum_H_TV": "26/75",
+      "maximum_S_TV": "1/3",
+      "p": 3,
+      "types": {
+        "C": 32,
+        "H": 12,
+        "S": 12
+      }
+    },
+    {
+      "coefficient_parent_pairs": 3100,
+      "conditional_laws": 112,
+      "maximum_H_TV": "28/135",
+      "maximum_S_TV": "1/5",
+      "p": 5,
+      "types": {
+        "C": 32,
+        "H": 68,
+        "S": 12
+      }
+    },
+    {
+      "coefficient_parent_pairs": 16758,
+      "conditional_laws": 168,
+      "maximum_H_TV": "174/1183",
+      "maximum_S_TV": "1/7",
+      "p": 7,
+      "types": {
+        "C": 32,
+        "H": 108,
+        "S": 28
+      }
+    }
+  ],
+  "ring": [
+    {
+      "coefficient_bijection_checks": 2916,
+      "n": 9,
+      "observation_checks": 11664
+    },
+    {
+      "coefficient_bijection_checks": 250000,
+      "n": 25,
+      "observation_checks": 4000000
+    }
+  ]
+}
