@@ -7602,6 +7602,154 @@ exception set the bad probability was \(37/253\), within the
 dyadic counting bound \(74/253\). These counts test the reduction
 and distinguish its sampled support from the entire dyadic block.
 
+\paragraph{Exceptional cutoffs on the same modulus.}
+The preceding random prime padding also allows errors indexed
+jointly by \((w,j)\). For fixed \(0<\gamma\le1\), suppose there
+are at most \(O_\gamma(X^{3/2-\gamma})\) bad shell pairs in each
+dyadic modulus band. Require an absolute-error-one value with pointwise \(2/3\) success elsewhere
+and the uniform time cap. Use \(H_0=nK\), \(w=H_0R_1R_2\) and
+\(Y=n^{\lceil3/\gamma\rceil+2}\) as above, decreasing the
+absolute shell constant to admit \(j^2/w\le1+3\eta\),
+\(\eta=4^{1-k}\). Conditional on \(K\), the expected number \(B_w\)
+of bad cutoffs on the sampled modulus is
+\(O_\gamma((H_0Y^2)^{3/2-\gamma}\log^2Y/Y^2)\).
+
+Start at \(\lfloor\sqrt w\rfloor\), where the count is zero.
+Set \(J_d=\lfloor\sqrt{w(1+d\eta)}\rfloor\). Draw the upper
+endpoint uniformly from \([J_2,J_3]\), where the true revealing
+count is positive. At a uniform middle-third cutoff, round \((1+4j-A_w(j))/8\)
+and subtract the known nonsplitting pairs by the four pad ranks. Use this
+corrected count to retain a bracket for the first revealing jump. Stop at width
+\(T=\lfloor Y^2/(1000\lceil\sqrt w\rceil)\rfloor
+\asymp Y/\sqrt{H_0}\). Every query draws from \(\gg T\) possible
+indices, conditionally on any transcript. Thus the probability of
+ever choosing a bad cutoff is
+\[
+ O_\gamma\bigl(\log w\,H_0^{2-\gamma}Y^{-2\gamma}\log^2Y\bigr)=o(1).
+\]
+Median amplification controls the other errors. If \(u\) is the
+upper endpoint and \(i\) an entering index in the terminal bracket,
+\(f(x)=x+\sqrt{x^2-w}\) satisfies
+\(f(u)-f(i)\le T+\sqrt{2uT}<Y/3\), even at the first integer above
+\(\sqrt w\). The two known primes cannot lie on the same operand,
+because \(R_1R_2>3\sqrt w\). Try the last multiple of each known
+prime below or equal to \(\lfloor f(u)\rfloor\) and verify the
+quotient and gcd. This gives an all-input verified reduction at
+the same expected cost without requiring a complete set of
+accurate cutoffs at any sampled modulus.
+In a finite stress test with a fixed bad band of
+\(\lfloor T/2\rfloor\) indices, 662 of 896 seeded attempts visited
+a bad cutoff. All 896 returned a verified split from 43,732
+logical queries to the simulated main-energy source.
+
+\paragraph{Deciding a native divisor interval from one bit.}
+A different reduction redraws the modulus and cutoff for each
+reading. It only needs the bit
+\(B_w(t)={\bf1}\{A_w(t)<1+4t\}\), with the same capped cost and
+exceptional-pair budget. For an odd native \(v\ge5\) and integer
+\(1\le a\le b\le v\), take
+\(A=a-1/v,\ B=b+1/v,\ Y=v^{\lceil32/\gamma\rceil+16}\), and
+\(H=\lfloor Y/(100v^5)\rfloor\). Draw a prime \(r\) uniformly
+from \([Y,2Y]\), a different prime \(s\) uniformly in
+\([rAB/v-H,rAB/v]\), and an integer \(t\) uniformly in
+\([r(A+B)/2,r(A+B)/2+H]\). Put \(w=vrs\).
+The short-prime-interval theorem used above applies uniformly
+since \(H\gg(vY)^{2/3}\). Both large primes cannot occupy the
+same operand in a pair with sum at most \(2t\).
+Writing the operand containing \(r\) as \(rx\), for \(x\mid v\)
+the half-sum inequality is
+\[
+        x^2-2tx/r+vs/r\le0 .
+\]
+Its left side differs from \((x-A)(x-B)\) by at most
+\(3/(100v^4)\), whereas the magnitude of the latter is at least
+\(1/v^2\) at every integer. Thus \(C_w(t)\) is exactly the number
+of divisors in \([a,b]\). The bit detects nonemptiness and the
+energy value recovers the count. The one-sided choices imply
+\(t^2\ge w\), and for \(b/a\le2\) one has
+\(t^2/w-1\ll(b/a-1)^2+v^{-2}\).
+Since \(\gamma\log w\le104\log v+O(1)\), every interval with
+\(b/a-1\le\exp(-8c\sqrt{\log v})\) lies in the shell
+\(t^2/w\le1+\exp(-c\sqrt{\gamma\log w})\) for sufficiently
+large \(v\). Each output pair has
+probability \(O(\log^2(vY)/(YH^2))\), since \(w/v\) specifies at
+most two orderings of its primes. For each fixed interval the moduli lie within fixed factors
+of \(ABY^2=O(v^2Y^2)\), giving probability
+\(O_\gamma(v^{13-2\gamma}Y^{-2\gamma}\log^2(vY))=o(1)\) of a
+bad pair. Fresh independent encodings allow amplification even for
+adaptively requested native intervals.
+
+To factor \(n\), use \(v=n\kappa\) from the ranked pad. Its
+balanced operand interval contains a revealing divisor and has
+logarithmic width \(O(2^{-k})\). In every one of the boundedly
+many intersected layers, distinct ideal logs of the subset
+products differ by at least \(2^{-k}\log4\), and the perturbation
+per mask is at most \(2^{-k}/64\). Thus only \(O(1)\) pad divisors
+lie in the interval, and likewise in its reciprocal interval.
+Use the exact ranks to list those divisors and their complements
+that belong to the search interval. Deleting these finitely many
+integer sites removes precisely the divisors with gcd \(1\) or
+\(n\). Some remaining interval therefore contains a divisor.
+Bisect with the amplified nonemptiness bit and verify the resulting
+factor. The resulting all-input reduction uses only the bit, with
+expected cost \(L_n[1/4,O_\gamma(1)]\) under the uniform time cap.
+Across nine small native inputs, 18,525 encoded readings returned
+exact counts on 6,175 intervals. Five binary clients recovered
+proper factors from fixture readings. On a separate 110,911-bit
+ranked-pad fixture, six deleted sites accounted for every trivial
+divisor in the target interval although the pad had 36,689,674,240
+divisors. The finite checks used known factorizations to supply or
+verify the inputs to the client. Independent integer enumeration
+matched all 37,920 encoded pair counts, including 34,104 in the
+first-alias range.
+
+\paragraph{Computing the full mean after removing supplied factors.}
+There is an unconditional algorithm for every odd nonsquare \(w\)
+when a prime power \(P\mid w\) and its prime base are supplied.
+For \(J^2<2w\) it constructs the list of all jumps up to \(J\) in
+\[
+       O\!\left(\left(1+\frac{\sqrt{(J-\sqrt w)_+}}{P^{1/4}}\right)
+                        \operatorname{polylog}(2w)\right)
+\]
+deterministic bit operations. One rank lookup then gives the
+absolute mean at any cutoff \(j\le J\) via \(1+4j-8C_w(j)\).
+
+For \(J^2\ge w\), put \(\Delta=J^2-w\),
+\(L_0=J-\lfloor\sqrt\Delta\rfloor\), \(U_0=\lfloor\sqrt w\rfloor\).
+More generally let \(B\mid w\) have a supplied factorization and
+write \(r=w/B\). For each \(g\mid B\), list divisors \(x\mid r\)
+in \([\lceil L_0/g\rceil,\lfloor U_0/g\rfloor]\).
+Keep \(gx\) if \(\gcd(x,B/g)=1\). This selects each operand once
+because \(g=\gcd(gx,B)\), including when \(B\) and \(r\) share
+a prime. For \(r>1\) let \(b_r=\lfloor\log_2r\rfloor+1\).
+The monic linear divisor-search lemma lists every divisor of \(r\)
+in a block of \(2^{\lfloor a^2/b_r\rfloor}\) integers in the band
+\([2^a,2^{a+1})\) in polynomial bit work. Each nonempty interval
+meets boundedly many bands with \(2^a\asymp\sqrt w/g\).
+Putting \(\rho=\sqrt{\Delta/w}\), it contains \(O(1+\rho\,2^a)\)
+integers per band, and \(a-a^2/b_r\le b_r/4\). Thus the total
+cost is \(O(\tau(B)(1+\rho r^{1/4})\operatorname{polylog}(2w))\).
+Check \(r=1\) directly. Taking \(B=P\) gives the displayed bound.
+
+For \(w=w_0R_1R_2\) with known distinct primes \(R_i\in[Y,2Y]\)
+coprime to \(w_0\), assume \(R_1R_2>J+\sqrt{J^2-w}\).
+Label the operand divisible by \(R_1\). At \(j^2\ge w\), \(C_w(j)\)
+is the number of divisors of \(w_0\) in
+\([(j-h_j)/R_1,(j+h_j)/R_1]\), \(h_j=\lfloor\sqrt{j^2-w}\rfloor\).
+If the log ratios of the primes vary over width \(\lambda\) and
+\(\rho\le\rho_*\), these intervals fit in a common enclosure of length
+\(O(1+(\lambda+\rho_*)\sqrt{w_0})\), within constant factors of
+\(\sqrt{w_0}\). One native list, reproducible in
+\(O((1+(\lambda+\rho_*)w_0^{1/4})\operatorname{polylog}(2w_{\max}))\)
+operations, supplies all the absolute ranks. For a fixed modulus,
+two endpoint strips give every increment between \(j_1,j_2\) at
+cost \(O((1+(f(j_2)-f(j_1))/(Yw_0^{1/4}))\operatorname{polylog}(2w))\),
+where \(f(j)=j+\sqrt{j^2-w}\). This prices the changes across
+\(Y\exp(O(Q_w))\) adjacent indices. The starting value is a separate
+absolute lookup. Finite checks found agreement in 14,660 direct
+signed means, 177,474 two-prime ranks and 6,633 increment lists.
+The finite implementation scanned the small blocks in its fixtures.
+
 \paragraph{Computing a prime-power grid of quadratic sums.}
 Write \(P=p^a\) for a supplied odd prime power. For two integer
 intervals \(I,K\), define
