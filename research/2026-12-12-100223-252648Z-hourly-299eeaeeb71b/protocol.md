@@ -1,0 +1,7 @@
+# Checks for unit-ticket estimates of equal-target failure
+
+Before the executable is written, select n=9,15,25,35,45,77,143,221,303,343,385. At h=L(n) and twice that count, enumerate every uniform unit U. Compare the mean and variance of the proposed one-parent failure estimator against the true product formula and the independent second-moment formula. Verify nonnegativity (a value above one is allowed). Report the range of the estimates for n=303. Use exact fractions.
+
+At squarefree 15,35,77,143,221 and even exponents 2,4,6,12,48,45·2^127, enumerate every unit for the proper initial gcd or subsequent same-parent squaring-ladder split. Compare the empirical hit probability to the predicted local two-adic-order expression exactly, including the lower bound half the nonempty prime incidence. An exponent is binary and the computation uses modular powers.
+
+Check the size-based smooth control at prime pairs (1009,1013), (1009,1103), (1009,1481), (65537,65539), (65537,70001), (65537,99991), at h=L(n) and 2L(n), computing the two-real-base control with at least 80 decimal digits. Record the nonlinear scaled correction divided by (q−p)²/X. Compare the corrected one-ticket relative variance formula to averaging over the two support branches. These last comparisons are high-precision numerical checks rather than exact algebraic identities. If a proposed coordinate is composite, record a discarded fixture rather than replace it after the fact.

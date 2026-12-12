@@ -1,0 +1,107 @@
+{
+  "boost": {
+    "cases": 30,
+    "unit_proposals": 2424
+  },
+  "smooth": [
+    {
+      "h": 21,
+      "p": 1009,
+      "q": 1013,
+      "relative_variance": 1.901444281102659e-09,
+      "scaled_correction_ratio": 0.2495208033495655
+    },
+    {
+      "h": 42,
+      "p": 1009,
+      "q": 1013,
+      "relative_variance": 1.8673290926108056e-09,
+      "scaled_correction_ratio": 0.25003648485101504
+    },
+    {
+      "h": 22,
+      "p": 1009,
+      "q": 1103,
+      "relative_variance": 0.0005088149176784574,
+      "scaled_correction_ratio": 0.24962882318141935
+    },
+    {
+      "h": 44,
+      "p": 1009,
+      "q": 1103,
+      "relative_variance": 0.0004990800003425818,
+      "scaled_correction_ratio": 0.24991387680400495
+    },
+    {
+      "h": 22,
+      "p": 1009,
+      "q": 1481,
+      "relative_variance": 0.19437476362094905,
+      "scaled_correction_ratio": 0.24742440596773535
+    },
+    {
+      "h": 44,
+      "p": 1009,
+      "q": 1481,
+      "relative_variance": 0.19128336005784918,
+      "scaled_correction_ratio": 0.24774078203983577
+    },
+    {
+      "h": 34,
+      "p": 65537,
+      "q": 65539,
+      "relative_variance": 4.4384704686808923e-16,
+      "scaled_correction_ratio": 0.24999618960381206
+    },
+    {
+      "h": 68,
+      "p": 65537,
+      "q": 65539,
+      "relative_variance": 4.436253844898035e-16,
+      "scaled_correction_ratio": 0.25000002651399467
+    },
+    {
+      "h": 34,
+      "p": 65537,
+      "q": 70001,
+      "relative_variance": 0.009957873840206313,
+      "scaled_correction_ratio": 0.24992822844543203
+    },
+    {
+      "h": 68,
+      "p": 65537,
+      "q": 70001,
+      "relative_variance": 0.00995307697098948,
+      "scaled_correction_ratio": 0.24993219169550568
+    },
+    {
+      "h": 34,
+      "p": 65537,
+      "q": 99991,
+      "relative_variance": 18.984210860032952,
+      "scaled_correction_ratio": 0.24722719647824182
+    },
+    {
+      "h": 68,
+      "p": 65537,
+      "q": 99991,
+      "relative_variance": 18.976860820826825,
+      "scaled_correction_ratio": 0.24723192295453408
+    }
+  ],
+  "unit": {
+    "cases": 22,
+    "example_303": [
+      {
+        "h": 10,
+        "high": 9.04111881892333,
+        "low": 0.0
+      },
+      {
+        "h": 20,
+        "high": 0.010252227022967589,
+        "low": 0.0
+      }
+    ]
+  }
+}
