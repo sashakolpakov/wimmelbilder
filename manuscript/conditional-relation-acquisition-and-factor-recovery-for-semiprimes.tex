@@ -2742,6 +2742,35 @@ a translated target. This difference in symmetry limits the comparison,
 and these records give no all-input success bound.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/471ebda807aadc3d9cf07fbc9e49a860406c4e9d/research/2026-12-12-035935-058714Z-hourly-f722367e7439/first-order-comparisons-on-the-three-prime-rectangle-conics.md}{First-order identity, sign protocol and translated-target control}.
 
+\paragraph{Searching all native square roots.}
+Let \(C\) be an odd positive squarefree helper coefficient coprime to
+\(N\). Given one auxiliary root \(v^2\equiv\kappa N\pmod C\), one can
+list all primitive solutions of
+\[
+ a^2-\kappa N b^2=Cd^2,\qquad a\equiv vb\pmod C,\qquad 1\le d\le D,
+\]
+in \((1+D^2/\sqrt N)\operatorname{poly}(S)\) bit operations without
+prescribing \(a/d\pmod N\). Here \(S\) charges the written input;
+for \(\kappa=1\) it also charges the bit-height allowance \(B+1\)
+in \(|a|,|b|\le2^B\). Gauss reduction lists primitive pairs in the
+definite ellipse, or in dyadic boxes for the two real embeddings.
+With factored \(C\), all auxiliary roots add a factor at most
+\(2^{\omega(C)}\). When \(d\) is invertible, compare \(a/d\) with
+a reference root by gcd. At \(D=N^{1/4}\exp(O(Q_N))\) the listing
+fits the quarter budget if the total auxiliary-root count and input
+sizes also fit.
+
+On the same \(N=4087\) rectangle where all 148 vectors in the
+inherited certificate balls had unit denominator, this search found
+no factor at \(D=7\). At \(D=14\) it listed 36 primitive triples with
+\(d>0\), of which 12 exposed a proper divisor. In particular the
+crossed channel produced \(a/d=1904\pmod{4087}\) at \(d=8\).
+Comparing with the reference 1111 recovered 61 and 67. Two
+implementations reproduced the entire list from different public inputs.
+The existence of such a small-denominator comparison on general inputs
+remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/d72496b048ebeb34b07a890f5507268c2e155075/research/2026-12-12-041036-148810Z-hourly-2c764c43f150/listing-small-denominators-on-all-native-sheets-of-a-norm-conic.md}{All-sheet listing theorem and exact coordinate lists}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
