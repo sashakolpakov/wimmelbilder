@@ -1,0 +1,15 @@
+# Registered exact controls for balanced-prime deficiency
+
+This protocol is frozen before the new held-out census below. Earlier discussion calculations already checked fields 7,11,19,31,43, one-character residue models at M=7,49,77,231, and the 53,799 prime pairs with p in [4096,6144), q in [6144,8192), conditioned on n mod231. They also found the adverse orientation example n=1009*1013, ell=11. Those values are disclosed rather than described as unseen preregistered outcomes.
+
+1. Replay every nonsquare d and attainable c at ell=7,11,19,31,43. Compare the conditional mean over all attainable native traces with a separate literal point count on y^2=(x^2-4d)(x+c). Verify the Hasse bound by squaring, and the exact optimal conditional orientation-TV gain (|m(c)|-2/(ell-1))_+/2 by direct enumeration of the three candidate product means -1,0,1. Record negative native correlations rather than discard them.
+
+2. At M=7,49,77,231, enumerate every nonprincipal real character induced by a nonempty subset of the native primes of M, every unit product D, and each odd prime arm dividing M. Use exact integer weights (3-chi(a))*(5-4chi(D/a)), corresponding to theta1=1/3, theta2=4/5. Verify that the weighted trace a+epsilon D/a is uniform on all attainable values. Include prime powers and characters supported outside or across the arm. The ell=3 cancellation is checked but its special all-zero ternary law is excluded from the median theorem.
+
+3. Verify the exact least-favorable one-arm TV formula for nonuniform native-trace priors on 3,5,9 points. Test uniform, point-mass, exactly half-mass, and strictly majority-mass priors with rational weights. Compare the proposed optimum to the sum of independent coordinatewise L1 minima over all probability breakpoints. Check the candidate law has total mass one.
+
+4. Replay the disclosed actual-prime census at P=4096, public modulus231. Then run a held-out census at P=8192 with p in [P,3P/2), q in [3P/2,2P), separately for public moduli231 and385. Use a standard-library sieve. At arms7 and11 compute the exact posterior trace law given the entire n modM and its largest atom. Report the exact optimal average TV gain over fair-fill, including any positive finite-size gain if one occurs. No maximum-atom outcome is assumed in advance. These are genuine distinct balanced prime pairs, not uniformly planted residue classes.
+
+5. Reproduce the adverse orientation example n=1009*1013 at ell11 and output all attainable coordinates, cubic means, the public Bayes rule, and its exact native TV alongside the fair baseline.
+
+All calculations use integers or Fraction. The controls do not numerically establish the prime number theorem, do not provide a per-input lower bound against algorithms using full n, and do not implement Schoof's algorithm. The literal small-field point count grades the statistic whose polynomial-bit complexity is supplied by the cited theorem. The folder is public-clear for the authorized manuscript checkpoint. No Git actions will be performed by this checker.

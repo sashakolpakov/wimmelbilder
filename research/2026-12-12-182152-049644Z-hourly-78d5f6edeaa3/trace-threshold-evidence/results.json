@@ -1,0 +1,135 @@
+{
+  "cases": {
+    "public_unconditioned": {
+      "existential": false,
+      "canonical": false,
+      "prime_hits": [],
+      "canonical_trial": 0,
+      "root_count": 0,
+      "polynomial_roots": [],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 915,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    },
+    "planted_threshold": {
+      "existential": true,
+      "canonical": true,
+      "prime_hits": [
+        [
+          664613997892457936451903530140184963,
+          82
+        ]
+      ],
+      "canonical_trial": 0,
+      "root_count": 1,
+      "polynomial_roots": [
+        1435563240132437267786429219353773561829045813571887089735884867776286570
+      ],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 676,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    },
+    "planted_short": {
+      "existential": false,
+      "canonical": false,
+      "prime_hits": [],
+      "canonical_trial": 0,
+      "root_count": 1,
+      "polynomial_roots": [
+        1435563240132437267786429219353773561829045813571887089735884867776286570
+      ],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 690,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    },
+    "reflected": {
+      "existential": false,
+      "canonical": false,
+      "prime_hits": [],
+      "canonical_trial": 0,
+      "root_count": 1,
+      "polynomial_roots": [
+        1435563240132437267786429219353773561829045813571887089735884867776286570
+      ],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 478,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    },
+    "other_prime": {
+      "existential": true,
+      "canonical": false,
+      "prime_hits": [
+        [
+          7,
+          82
+        ]
+      ],
+      "canonical_trial": 4,
+      "root_count": 1,
+      "polynomial_roots": [
+        3074
+      ],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 216,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    },
+    "square": {
+      "existential": true,
+      "canonical": true,
+      "prime_hits": [
+        [
+          11,
+          82
+        ]
+      ],
+      "canonical_trial": 10,
+      "root_count": 1,
+      "polynomial_roots": [
+        242
+      ],
+      "certificate": {
+        "dimension": 2,
+        "multiplicity": 1,
+        "norm_bits": 212,
+        "threshold_power_bits": 1149
+      },
+      "modulus_bits": 1352
+    }
+  },
+  "pivotal": {
+    "arms": [
+      19,
+      23,
+      31,
+      43,
+      47,
+      59,
+      67,
+      71
+    ],
+    "arm_pivots": 64,
+    "atom_patterns": 256,
+    "or_probability": "668779/1782891",
+    "all_probability": "1/24024456225"
+  }
+}

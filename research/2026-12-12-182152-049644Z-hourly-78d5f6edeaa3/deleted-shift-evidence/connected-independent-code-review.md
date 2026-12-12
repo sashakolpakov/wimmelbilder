@@ -1,0 +1,7 @@
+# Independent computational review
+
+The registered one-deletion checker check.py (SHA-256 c5445dbb7f31432e494884b60e7bdaaf834d1ae920a6aaffa19c1abede7baa7b) was read in full and independently run with the global Python environment. Its JSON reproduced the archived bytes, SHA-256 b257aece2bb371ae2083cdaf7bb75d7827366552999a0d3a93338a9f921f3591.
+
+The six small decompositions test both trace signs, repeated factors and deleted native zeros. The 366,264 original signed/fair-fill atoms aggregate to the stated conditional numerators and fair-label distance. The two preimages per active pullback cell and the translation Gram table give the claimed squared-score inequality. The large blind routine accepts only n, the arm primes, record count and signed histograms. It uses bounded integer products for clipping, dot products and ranking. CRT convergents then give a symmetric trace whose two square tests and integer division verify the recovered factors. The 53-arm runs recovered the 239-bit factor pair with no mistaken maxima on the clean run and two on the second run. The noisy distance divided by the baseline was 0.5275082469983859. The fixture's 1,307,777,481,248 records per stream are represented by numerical multinomial/binomial draws at binary64 probabilities. This is a reproducible known-factor generator and blind top-one decoder test; the results do not supply the native experiment or exercise the general CRT list decoder.
+
+Public release of this review with the identified code and output is authorized. Reviewed December 12, 2026.

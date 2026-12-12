@@ -1,0 +1,131 @@
+{
+  "pooled_or": {
+    "arms": 53,
+    "extra_coordinates": 0,
+    "factors": [
+      664613997892457936451903530140184963,
+      996920996838686904677855295210326351
+    ],
+    "negatives": 12972,
+    "range": [
+      263,
+      919
+    ],
+    "records": 16000
+  },
+  "quadratic": {
+    "exact_82": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [
+        664613997892457936451903530140184963
+      ],
+      "multiplicity": 1,
+      "norm_bits": 946,
+      "signed_prime_hits": [
+        [
+          664613997892457936451903530140184963,
+          82
+        ]
+      ]
+    },
+    "other_prime": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [
+        7
+      ],
+      "multiplicity": 1,
+      "norm_bits": 758,
+      "signed_prime_hits": [
+        [
+          7,
+          82
+        ]
+      ]
+    },
+    "public_224": {
+      "bound_bits": 1634,
+      "calls": 4,
+      "dimension": 6,
+      "integer_roots": [],
+      "multiplicity": 1,
+      "norm_bits": 1611,
+      "signed_prime_hits": []
+    },
+    "public_96": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [],
+      "multiplicity": 1,
+      "norm_bits": 1100,
+      "signed_prime_hits": []
+    },
+    "reflected_96": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [],
+      "multiplicity": 1,
+      "norm_bits": 818,
+      "signed_prime_hits": []
+    },
+    "short_81": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [
+        664613997892457936451903530140184963
+      ],
+      "multiplicity": 1,
+      "norm_bits": 946,
+      "signed_prime_hits": []
+    },
+    "square": {
+      "bound_bits": 1150,
+      "calls": 1,
+      "dimension": 3,
+      "integer_roots": [
+        11
+      ],
+      "multiplicity": 1,
+      "norm_bits": 206,
+      "signed_prime_hits": [
+        [
+          11,
+          82
+        ]
+      ]
+    },
+    "submajority_95": {
+      "bound_bits": 1634,
+      "calls": 4,
+      "dimension": 6,
+      "integer_roots": [
+        664613997892457936451903530140184963
+      ],
+      "multiplicity": 1,
+      "norm_bits": 1586,
+      "signed_prime_hits": []
+    },
+    "submajority_96": {
+      "bound_bits": 1634,
+      "calls": 4,
+      "dimension": 6,
+      "integer_roots": [
+        664613997892457936451903530140184963
+      ],
+      "multiplicity": 1,
+      "norm_bits": 1582,
+      "signed_prime_hits": [
+        [
+          664613997892457936451903530140184963,
+          96
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "TV_medians": [
+    {
+      "optimal_TV": "1/3",
+      "prior": "uniform",
+      "trace_count": 3
+    },
+    {
+      "optimal_TV": "0",
+      "prior": "point",
+      "trace_count": 3
+    },
+    {
+      "optimal_TV": "1/3",
+      "prior": "half",
+      "trace_count": 3
+    },
+    {
+      "optimal_TV": "1/6",
+      "prior": "majority",
+      "trace_count": 3
+    },
+    {
+      "optimal_TV": "1/5",
+      "prior": "uniform",
+      "trace_count": 5
+    },
+    {
+      "optimal_TV": "0",
+      "prior": "point",
+      "trace_count": 5
+    },
+    {
+      "optimal_TV": "1/5",
+      "prior": "half",
+      "trace_count": 5
+    },
+    {
+      "optimal_TV": "4/35",
+      "prior": "majority",
+      "trace_count": 5
+    },
+    {
+      "optimal_TV": "1/9",
+      "prior": "uniform",
+      "trace_count": 9
+    },
+    {
+      "optimal_TV": "0",
+      "prior": "point",
+      "trace_count": 9
+    },
+    {
+      "optimal_TV": "1/9",
+      "prior": "half",
+      "trace_count": 9
+    },
+    {
+      "optimal_TV": "8/117",
+      "prior": "majority",
+      "trace_count": 9
+    }
+  ],
+  "adverse_actual_input": {
+    "coordinates": [
+      0,
+      2,
+      5,
+      6,
+      9
+    ],
+    "d": 8,
+    "ell": 11,
+    "epsilon": 1,
+    "n": 1022117,
+    "native_fair_error": "2/5",
+    "native_public_rule_error": "3/5",
+    "p": 1009,
+    "public_means": {
+      "0": "0",
+      "2": "-2/5",
+      "5": "0",
+      "6": "0",
+      "9": "2/5"
+    },
+    "public_rule": {
+      "0": 0,
+      "2": -1,
+      "5": 0,
+      "6": 0,
+      "9": 1
+    },
+    "q": 1013,
+    "trace": 9
+  },
+  "disclosed_census_replay": {
+    "P": 4096,
+    "actual_balanced_pairs": 53799,
+    "arm_results": [
+      {
+        "class_at_maximum": 100,
+        "ell": 7,
+        "exact_optimal_average_TV_gain": "0",
+        "largest_trace_atom": "169/451",
+        "product_classes": 120
+      },
+      {
+        "class_at_maximum": 188,
+        "ell": 11,
+        "exact_optimal_average_TV_gain": "0",
+        "largest_trace_atom": "59/224",
+        "product_classes": 120
+      }
+    ],
+    "native_prime_counts": [
+      237,
+      227
+    ],
+    "public_modulus": 231
+  },
+  "exceptional_models": [
+    {
+      "conditional_trace_checks": 6,
+      "modulus": 7,
+      "prime_arms": [
+        7
+      ]
+    },
+    {
+      "conditional_trace_checks": 42,
+      "modulus": 49,
+      "prime_arms": [
+        7
+      ]
+    },
+    {
+      "conditional_trace_checks": 360,
+      "modulus": 77,
+      "prime_arms": [
+        7,
+        11
+      ]
+    },
+    {
+      "conditional_trace_checks": 2520,
+      "modulus": 231,
+      "prime_arms": [
+        3,
+        7,
+        11
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "ell": 7,
+      "largest_conditional_orientation_gain": "1/6",
+      "literal_curve_cells": 9,
+      "posterior_mean_native_correlation_range": [
+        "2/9",
+        "4/9"
+      ]
+    },
+    {
+      "ell": 11,
+      "largest_conditional_orientation_gain": "1/10",
+      "literal_curve_cells": 25,
+      "posterior_mean_native_correlation_range": [
+        "-2/25",
+        "4/25"
+      ]
+    },
+    {
+      "ell": 19,
+      "largest_conditional_orientation_gain": "1/6",
+      "literal_curve_cells": 81,
+      "posterior_mean_native_correlation_range": [
+        "-8/81",
+        "10/81"
+      ]
+    },
+    {
+      "ell": 31,
+      "largest_conditional_orientation_gain": "1/10",
+      "literal_curve_cells": 225,
+      "posterior_mean_native_correlation_range": [
+        "-2/225",
+        "16/225"
+      ]
+    },
+    {
+      "ell": 43,
+      "largest_conditional_orientation_gain": "5/42",
+      "literal_curve_cells": 441,
+      "posterior_mean_native_correlation_range": [
+        "-10/441",
+        "22/441"
+      ]
+    }
+  ],
+  "held_out_censuses": [
+    {
+      "P": 8192,
+      "actual_balanced_pairs": 190071,
+      "arm_results": [
+        {
+          "class_at_maximum": 65,
+          "ell": 7,
+          "exact_optimal_average_TV_gain": "0",
+          "largest_trace_atom": "587/1576",
+          "product_classes": 120
+        },
+        {
+          "class_at_maximum": 109,
+          "ell": 11,
+          "exact_optimal_average_TV_gain": "0",
+          "largest_trace_atom": "183/781",
+          "product_classes": 120
+        }
+      ],
+      "native_prime_counts": [
+        441,
+        431
+      ],
+      "public_modulus": 231
+    },
+    {
+      "P": 8192,
+      "actual_balanced_pairs": 190071,
+      "arm_results": [
+        {
+          "class_at_maximum": 142,
+          "ell": 7,
+          "exact_optimal_average_TV_gain": "0",
+          "largest_trace_atom": "283/752",
+          "product_classes": 240
+        },
+        {
+          "class_at_maximum": 296,
+          "ell": 11,
+          "exact_optimal_average_TV_gain": "0",
+          "largest_trace_atom": "96/395",
+          "product_classes": 240
+        }
+      ],
+      "native_prime_counts": [
+        441,
+        431
+      ],
+      "public_modulus": 385
+    }
+  ],
+  "scope": "Exact finite arithmetic only; no numerical AP theorem or all-input computational lower bound."
+}

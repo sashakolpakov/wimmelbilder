@@ -9238,6 +9238,74 @@ in polynomial time by listing candidate zero coordinates and decoding
 their common integer by CRT. The large-arm search and this small-arm
 receiver use different prime ranges.
 
+\paragraph{Deleting one public shift.}
+Let \(p\) be the least prime divisor of an odd composite \(N\), and
+put \(v=N/p\). Set \(\ell\) to the least prime congruent to
+\(3\bmod4\) at least \(\max(7,\operatorname{bitlen}N)\). If
+\(\ell\mid N\), return a fair sign. Otherwise take
+\(\epsilon=-\chi_\ell(N)\), draw a uniform nonzero \(a\ne1\), and
+return \(\chi_\ell((a+p)(a+\epsilon v))\), filling zero fairly.
+Deleting \(1\) leaves mean
+\(-\chi_\ell((1+p)(1+\epsilon v))/(\ell-2)\).
+Suppose independent signs on every queried composite have total
+variation error at most \((1-\eta)/(2(\ell-2))\) from this law.
+They suffice to factor any integer with polynomial overhead in its
+bit length and \(1/\eta\). The supplier receives only the integer.
+To see how the reduction selects a prime, write the original input
+as \(n=pq\), choose a target \(\ell\), and draw a prime
+\(r\in[2^{\ell-1}/n,2^\ell/n)\) with \(r>n\). Then \(N=nr\)
+has bit length \(\ell\) and still has least prime \(p\). For
+\(t=-\chi_\ell(N)r\), the bias direction is a fixed orientation
+times \(\chi_\ell(t+q^{-1})\) whenever \(\ell\nmid n(p+1)\)
+and the character is nonzero. The \href{https://doi.org/10.1112/S0025579300004708}{Brun--Titchmarsh bound} puts each atom of
+\(t\) below \(32/\ell\). Orthogonality of character translates gives a
+list of at most 230 candidates for \(q\bmod\ell\), including
+\(-n\bmod\ell\) to cover \(p=-1\bmod\ell\). Combining list
+polynomials by CRT and finding their small integer roots recovers
+\(q\). The product test permits \(\ell=O(\log n)\).
+Acquiring the bias on the padded input within the target cost remains open.
+
+For a uniform publicly reported deletion \(u\), the same calculation
+allows corruption of the prime, \(u\) and the sign. A fixed fractional
+improvement over the independent fair-sign error suffices by clipping
+signed histogram masses and listing candidate traces. On a known-factor
+239-bit fixture, a simulated histogram on 53 primes gave two wrong
+local winners after corruption. CRT reconstruction still recovered a
+verified factor pair. The fixed-deletion test separately enumerated
+39,253 small prime pads and recovered the correct local residues on
+two larger arms. Those two arms tested the local score.
+
+\paragraph{Pooling zero coordinates.}
+Post one independent reciprocal coordinate on each of \(K\) prime
+arms and mark whether at least \(r\) coordinates are native zeros.
+For \(L=\operatorname{bitlen}n\), all eligible arms near \(L^2\),
+and \(r=\lceil3\sqrt{KL/\log_2 X}\rceil\) with lower endpoint
+\(X\asymp L^2\), the exact joint record has an expected polynomial-time
+sampler. A quadratic congruence at each arm describes the candidate
+prime factors. A lattice search lists every prime meeting the threshold.
+The binomial tail for the public coordinates pays for determining the
+least prime on the rare nonempty lists. For the OR of the zero
+flags, each negative record rules out its displayed coordinate on
+every arm. In a 239-bit simulation, 12,972 negatives among 16,000
+known-factor records isolated the correct coordinate on all 53 arms
+and gave both factors by CRT and integer square roots.
+
+\paragraph{What a public product residue predicts.}
+Take independent primes from \([P,3P/2)\) and \([3P/2,2P)\).
+If the supplier sees only their product modulo a fixed
+\(M\le\exp(c\sqrt{\log P})\), the fair-filled ternary law has optimal
+average total variation error up to \(O(\exp(-c'\sqrt{\log P}))\)
+on an eligible prime arm dividing \(M\). In the prime-distribution
+model, conditioning on the product leaves the trace uniform: the
+exceptional real character cancels under projection or between
+reciprocal preimages. On 190,071 actual balanced prime pairs all four
+tested posterior distributions had largest atom below one half.
+For a report retaining the orientation, the average conditional mean
+is obtained by counting points on
+\(y^2=(x^2-4\epsilon n)(x+c)\) over the prime field. This public
+correction improved the average on the stated prior and increased
+the error on an explicit native input.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

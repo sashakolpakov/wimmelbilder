@@ -1,0 +1,130 @@
+{
+  "bad_arm": {
+    "ell": 43,
+    "n": 67591,
+    "r": 65068529,
+    "t": 26,
+    "zero_mean": true
+  },
+  "large": {
+    "arms": [
+      {
+        "absolute_score_gap": 92,
+        "blind_candidate": 276,
+        "certified_draws": 128,
+        "distinct_t": 102,
+        "ell": 487,
+        "odd_proposals": 11020,
+        "padded_input_bits": 487,
+        "prime_pad_bits": [
+          248,
+          249
+        ],
+        "represented_records": 1926963200,
+        "true_q_inverse": 276,
+        "winner_score": 128,
+        "wrong_nonzero_majorities": 0,
+        "zero_bias_pads": 0
+      },
+      {
+        "absolute_score_gap": 91,
+        "blind_candidate": 392,
+        "certified_draws": 128,
+        "distinct_t": 98,
+        "ell": 491,
+        "odd_proposals": 10993,
+        "padded_input_bits": 491,
+        "prime_pad_bits": [
+          252,
+          253
+        ],
+        "represented_records": 1958879232,
+        "true_q_inverse": 392,
+        "winner_score": -127,
+        "wrong_nonzero_majorities": 0,
+        "zero_bias_pads": 1
+      }
+    ],
+    "n_bits": 239
+  },
+  "small": [
+    {
+      "ell": 19,
+      "max_preimages": 2,
+      "max_t_count": 200,
+      "n": 15,
+      "pads": 1720,
+      "r_range": [
+        17477,
+        34952
+      ],
+      "signed_true_trace": "-1",
+      "support": 9
+    },
+    {
+      "ell": 23,
+      "max_preimages": 2,
+      "max_t_count": 1982,
+      "n": 15,
+      "pads": 21607,
+      "r_range": [
+        279621,
+        559240
+      ],
+      "signed_true_trace": "19629/21607",
+      "support": 11
+    },
+    {
+      "ell": 19,
+      "max_preimages": 2,
+      "max_t_count": 96,
+      "n": 35,
+      "pads": 804,
+      "r_range": [
+        7490,
+        14979
+      ],
+      "signed_true_trace": "-119/134",
+      "support": 9
+    },
+    {
+      "ell": 23,
+      "max_preimages": 2,
+      "max_t_count": 924,
+      "n": 35,
+      "pads": 9909,
+      "r_range": [
+        119838,
+        239674
+      ],
+      "signed_true_trace": "1",
+      "support": 11
+    },
+    {
+      "ell": 19,
+      "max_preimages": 2,
+      "max_t_count": 47,
+      "n": 77,
+      "pads": 398,
+      "r_range": [
+        3405,
+        6808
+      ],
+      "signed_true_trace": "176/199",
+      "support": 9
+    },
+    {
+      "ell": 23,
+      "max_preimages": 2,
+      "max_t_count": 457,
+      "n": 77,
+      "pads": 4815,
+      "r_range": [
+        54472,
+        108942
+      ],
+      "signed_true_trace": "1",
+      "support": 11
+    }
+  ]
+}
