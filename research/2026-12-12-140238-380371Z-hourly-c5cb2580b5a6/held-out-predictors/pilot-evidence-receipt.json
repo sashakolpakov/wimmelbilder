@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "name": "protocol.md",
+      "bytes": 3723,
+      "sha256": "5c0d1f0171e17c2bafd9477b57d368ea279c9ee902d56a569e0e1617854f601e"
+    },
+    {
+      "name": "check.py",
+      "bytes": 7780,
+      "sha256": "6faec393accd3658e01c4b2e0a800087f1c56408e2a7a6deedd9e9df5e33fb39"
+    },
+    {
+      "name": "results.json",
+      "bytes": 853537,
+      "sha256": "71e488636c6dab521922cb80dda17471b3cd9a049e97772b095b9684c501b486"
+    },
+    {
+      "name": "replay.json",
+      "bytes": 853537,
+      "sha256": "71e488636c6dab521922cb80dda17471b3cd9a049e97772b095b9684c501b486"
+    },
+    {
+      "name": "discussion.md",
+      "bytes": 3224,
+      "sha256": "8809dcf069c70314f506f0392e4a56d165e93e86de5207eacd9473ef7725e660"
+    }
+  ],
+  "trials": {
+    "training": 144,
+    "heldout": 768,
+    "exact_small_set_checks": 5700
+  },
+  "replay_matches": true,
+  "scope": "Publicly generated synthetic balanced semiprimes with blinded prediction. Descriptive held-out results at the tested sizes."
+}

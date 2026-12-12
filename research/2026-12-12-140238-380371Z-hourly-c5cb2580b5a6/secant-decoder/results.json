@@ -1,0 +1,573 @@
+{
+  "fixtures": [
+    {
+      "D": 15015,
+      "listed_options": [
+        9,
+        9,
+        9
+      ],
+      "n": 180256091,
+      "native_fixture": [
+        10007,
+        18013
+      ],
+      "qualifying_triples": 0,
+      "runs": [
+        {
+          "E": 1555669,
+          "kind": "ungraded_public_triple",
+          "middle_is_certified": false,
+          "primes": [
+            [
+              919,
+              1009
+            ],
+            [
+              1877,
+              1973
+            ],
+            [
+              3797,
+              3889
+            ]
+          ],
+          "runs": [
+            {
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "inconclusive"
+            },
+            {
+              "mode": "exact_four_additive_only",
+              "status": "inconclusive"
+            },
+            {
+              "mode": "six_alternating",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                128,
+                489320478
+              ],
+              "factor": 10007,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 10006
+            },
+            {
+              "mode": "six_random",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                182,
+                401196634
+              ],
+              "factor": 10007,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 10006
+            }
+          ],
+          "stable_slopes": [
+            null,
+            30021,
+            30021
+          ]
+        }
+      ]
+    },
+    {
+      "D": 4849845,
+      "listed_options": [
+        9,
+        9,
+        9
+      ],
+      "n": 1700026100063,
+      "native_fixture": [
+        1000003,
+        1700021
+      ],
+      "qualifying_triples": 216,
+      "runs": [
+        {
+          "E": 1488818277,
+          "kind": "ungraded_public_triple",
+          "middle_is_certified": true,
+          "primes": [
+            [
+              26681,
+              29423
+            ],
+            [
+              54721,
+              57457
+            ],
+            [
+              110807,
+              113557
+            ]
+          ],
+          "runs": [
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "external_rounded_crossings",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "exact_four_additive_only",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                2616030,
+                41061779
+              ],
+              "factor": 1000003,
+              "mode": "six_alternating",
+              "status": "verified",
+              "work_units": 1000002
+            },
+            {
+              "box": [
+                7214329,
+                16894111
+              ],
+              "factor": 1000003,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 1000001
+            },
+            {
+              "box": [
+                3453700,
+                41311928
+              ],
+              "factor": 1000003,
+              "mode": "six_random",
+              "status": "verified",
+              "work_units": 1000002
+            },
+            {
+              "box": [
+                8059688,
+                18533590
+              ],
+              "factor": 1000003,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 1000001
+            }
+          ],
+          "stable_slopes": [
+            17000051,
+            11900147,
+            8500105
+          ]
+        },
+        {
+          "E": 1488818277,
+          "kind": "graded_stable_triple",
+          "middle_is_certified": true,
+          "primes": [
+            [
+              26681,
+              29423
+            ],
+            [
+              53353,
+              58831
+            ],
+            [
+              106699,
+              112181
+            ]
+          ],
+          "runs": [
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "external_rounded_crossings",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                11900147,
+                11900147
+              ],
+              "factor": 1000003,
+              "mode": "exact_four_additive_only",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                4816713,
+                26223500
+              ],
+              "factor": 1000003,
+              "mode": "six_alternating",
+              "status": "verified",
+              "work_units": 1000002
+            },
+            {
+              "box": [
+                8124826,
+                15794865
+              ],
+              "factor": 1000003,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 1000000
+            },
+            {
+              "box": [
+                5066714,
+                29486159
+              ],
+              "factor": 1000003,
+              "mode": "six_random",
+              "status": "verified",
+              "work_units": 1000002
+            },
+            {
+              "box": [
+                8755680,
+                17174152
+              ],
+              "factor": 1000003,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 1000000
+            }
+          ],
+          "stable_slopes": [
+            17000051,
+            11900147,
+            8500105
+          ]
+        }
+      ]
+    },
+    {
+      "D": 15015,
+      "listed_options": [
+        9,
+        9,
+        9
+      ],
+      "n": 1683238072441,
+      "native_fixture": [
+        10007,
+        12007,
+        14009
+      ],
+      "qualifying_triples": 378,
+      "runs": [
+        {
+          "E": 1477777872,
+          "kind": "ungraded_public_triple",
+          "middle_is_certified": true,
+          "primes": [
+            [
+              8530409,
+              9406211
+            ],
+            [
+              17498707,
+              18374527
+            ],
+            [
+              35435317,
+              36311113
+            ]
+          ],
+          "runs": [
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "external_rounded_crossings",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "exact_four_additive_only",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "mode": "six_alternating",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                20686,
+                52599
+              ],
+              "factor": 10007,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 10005
+            },
+            {
+              "mode": "six_random",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                22540,
+                53259
+              ],
+              "factor": 10007,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 10005
+            }
+          ],
+          "stable_slopes": [
+            50035,
+            36021,
+            30021
+          ]
+        },
+        {
+          "E": 1477777872,
+          "kind": "graded_stable_triple",
+          "middle_is_certified": true,
+          "primes": [
+            [
+              8968303,
+              10719967
+            ],
+            [
+              17060801,
+              18812441
+            ],
+            [
+              34121599,
+              35873249
+            ]
+          ],
+          "runs": [
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "external_rounded_crossings",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                36021,
+                36021
+              ],
+              "factor": 12007,
+              "mode": "exact_four_additive_only",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "box": [
+                11747,
+                93022
+              ],
+              "factor": 10007,
+              "mode": "six_alternating",
+              "status": "verified",
+              "work_units": 10006
+            },
+            {
+              "box": [
+                27460,
+                43905
+              ],
+              "factor": 10007,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 9630
+            },
+            {
+              "box": [
+                12651,
+                96020
+              ],
+              "factor": 10007,
+              "mode": "six_random",
+              "status": "verified",
+              "work_units": 10006
+            },
+            {
+              "box": [
+                28464,
+                44594
+              ],
+              "factor": 10007,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 9417
+            }
+          ],
+          "stable_slopes": [
+            50035,
+            36021,
+            30021
+          ]
+        }
+      ]
+    },
+    {
+      "D": 15015,
+      "listed_options": [
+        9,
+        9,
+        9
+      ],
+      "n": 1703482373539,
+      "native_fixture": [
+        10007,
+        10007,
+        17011
+      ],
+      "qualifying_triples": 0,
+      "runs": [
+        {
+          "E": 1491087855,
+          "kind": "ungraded_public_triple",
+          "middle_is_certified": false,
+          "primes": [
+            [
+              8633021,
+              9519347
+            ],
+            [
+              17709157,
+              18595513
+            ],
+            [
+              35861489,
+              36747839
+            ]
+          ],
+          "runs": [
+            {
+              "mode": "exact_six_unknown_negative_gain",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                30021,
+                30021
+              ],
+              "factor": 10007,
+              "mode": "exact_four_additive_only",
+              "status": "verified",
+              "work_units": 1
+            },
+            {
+              "mode": "six_alternating",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                21555,
+                37525
+              ],
+              "factor": 10007,
+              "mode": "four_alternating",
+              "status": "verified",
+              "work_units": 10004
+            },
+            {
+              "mode": "six_random",
+              "status": "inconclusive"
+            },
+            {
+              "box": [
+                22726,
+                39191
+              ],
+              "factor": 10007,
+              "mode": "four_random",
+              "status": "verified",
+              "work_units": 10004
+            }
+          ],
+          "stable_slopes": [
+            51033,
+            30021,
+            30021
+          ]
+        }
+      ]
+    }
+  ],
+  "invalid_positive_crossing_rejected": true
+}

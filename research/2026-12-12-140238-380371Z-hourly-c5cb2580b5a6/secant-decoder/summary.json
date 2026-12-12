@@ -1,0 +1,175 @@
+{
+  "graded_stable_triple": {
+    "counts": {
+      "all_three_same_line_secants": 5,
+      "exact_six_unknown_negative_gain_verified": 5,
+      "no_packet": 2,
+      "packets": 5,
+      "six_alternating_verified": 5,
+      "six_random_inconclusive": 1,
+      "six_random_verified": 4,
+      "three_distinct_and_middle_proper": 5
+    },
+    "rows": [
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 1700026100063,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          17000051,
+          11900147,
+          8500105
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 1683238072441,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          50035,
+          36021,
+          30021
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 2603941694147,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "inconclusive",
+        "slopes": [
+          50035,
+          30021,
+          26003
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 3806423402539,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          910637,
+          646187,
+          418121
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 4507003185343,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          910637,
+          650455,
+          495077
+        ]
+      }
+    ]
+  },
+  "ungraded_public_triple": {
+    "counts": {
+      "all_three_same_line_secants": 6,
+      "exact_six_unknown_negative_gain_inconclusive": 2,
+      "exact_six_unknown_negative_gain_verified": 5,
+      "packets": 7,
+      "six_alternating_inconclusive": 4,
+      "six_alternating_verified": 3,
+      "six_random_inconclusive": 3,
+      "six_random_verified": 4,
+      "three_distinct_and_middle_proper": 5
+    },
+    "rows": [
+      {
+        "exact_six_unknown_negative_gain": "inconclusive",
+        "n": 180256091,
+        "qualifying": false,
+        "six_alternating": "inconclusive",
+        "six_random": "inconclusive",
+        "slopes": [
+          null,
+          30021,
+          30021
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 1700026100063,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          17000051,
+          11900147,
+          8500105
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 1683238072441,
+        "qualifying": true,
+        "six_alternating": "inconclusive",
+        "six_random": "inconclusive",
+        "slopes": [
+          50035,
+          36021,
+          30021
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "inconclusive",
+        "n": 1703482373539,
+        "qualifying": false,
+        "six_alternating": "inconclusive",
+        "six_random": "inconclusive",
+        "slopes": [
+          51033,
+          30021,
+          30021
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 2603941694147,
+        "qualifying": true,
+        "six_alternating": "inconclusive",
+        "six_random": "verified",
+        "slopes": [
+          50035,
+          30021,
+          26003
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 3806423402539,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          910637,
+          646187,
+          418121
+        ]
+      },
+      {
+        "exact_six_unknown_negative_gain": "verified",
+        "n": 4507003185343,
+        "qualifying": true,
+        "six_alternating": "verified",
+        "six_random": "verified",
+        "slopes": [
+          910637,
+          650455,
+          495077
+        ]
+      }
+    ]
+  }
+}

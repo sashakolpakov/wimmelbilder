@@ -1,0 +1,276 @@
+{
+  "lattice": {
+    "certified_slices": 233,
+    "clipped_intervals": 12,
+    "intervals": 21,
+    "lll_slices": 25,
+    "verified_divisor_occurrences": 20
+  },
+  "signs": [
+    {
+      "n": 180256091,
+      "qualifying_triples": 0,
+      "status": "no eligible triple"
+    },
+    {
+      "lattice_decoder": {
+        "factor": 1000003,
+        "status": "verified",
+        "work_units": 1
+      },
+      "n": 1700026100063,
+      "qualifying_triples": 216,
+      "runs": [
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            11900147,
+            11900147
+          ],
+          "reverse": false,
+          "verified": 1000003
+        },
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            11900147,
+            11900147
+          ],
+          "reverse": true,
+          "verified": 1000003
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            11898112,
+            11901569
+          ],
+          "reverse": false,
+          "verified": 1000003
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            11898112,
+            11901569
+          ],
+          "reverse": true,
+          "verified": 1000003
+        }
+      ]
+    },
+    {
+      "lattice_decoder": {
+        "factor": 12007,
+        "status": "verified",
+        "work_units": 1
+      },
+      "n": 1683238072441,
+      "qualifying_triples": 378,
+      "runs": [
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            36021,
+            36021
+          ],
+          "reverse": false,
+          "verified": 12007
+        },
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            36021,
+            36021
+          ],
+          "reverse": true,
+          "verified": 12007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            36018,
+            36027
+          ],
+          "reverse": false,
+          "verified": 12007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            36018,
+            36027
+          ],
+          "reverse": true,
+          "verified": 12007
+        }
+      ]
+    },
+    {
+      "n": 1703482373539,
+      "qualifying_triples": 0,
+      "status": "no eligible triple"
+    },
+    {
+      "lattice_decoder": {
+        "factor": 10007,
+        "status": "verified",
+        "work_units": 1
+      },
+      "n": 2603941694147,
+      "qualifying_triples": 567,
+      "runs": [
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            30021,
+            30021
+          ],
+          "reverse": false,
+          "verified": 10007
+        },
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            30021,
+            30021
+          ],
+          "reverse": true,
+          "verified": 10007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            30017,
+            30024
+          ],
+          "reverse": false,
+          "verified": 10007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            30017,
+            30024
+          ],
+          "reverse": true,
+          "verified": 10007
+        }
+      ]
+    },
+    {
+      "lattice_decoder": {
+        "factor": 38011,
+        "status": "verified",
+        "work_units": 1
+      },
+      "n": 3806423402539,
+      "qualifying_triples": 180,
+      "runs": [
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            646187,
+            646187
+          ],
+          "reverse": false,
+          "verified": 38011
+        },
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            646187,
+            646187
+          ],
+          "reverse": true,
+          "verified": 38011
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            646076,
+            646262
+          ],
+          "reverse": false,
+          "verified": 38011
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            646076,
+            646262
+          ],
+          "reverse": true,
+          "verified": 38011
+        }
+      ]
+    },
+    {
+      "lattice_decoder": {
+        "factor": 10007,
+        "status": "verified",
+        "work_units": 1
+      },
+      "n": 4507003185343,
+      "qualifying_triples": 180,
+      "runs": [
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            650455,
+            650455
+          ],
+          "reverse": false,
+          "verified": 10007
+        },
+        {
+          "adverse": false,
+          "bits": 123,
+          "middle_box": [
+            650455,
+            650455
+          ],
+          "reverse": true,
+          "verified": 10007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            650404,
+            650610
+          ],
+          "reverse": false,
+          "verified": 10007
+        },
+        {
+          "adverse": true,
+          "bits": 123,
+          "middle_box": [
+            650404,
+            650610
+          ],
+          "reverse": true,
+          "verified": 10007
+        }
+      ]
+    }
+  ]
+}
