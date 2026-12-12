@@ -8330,6 +8330,130 @@ on a fraction \(1-O(L^{-2})\) of the wide packets.
 In the exact 511-bit control, each of the three pairs of bands had
 a public probe with a certified disagreement above the target margin.
 
+\paragraph{Which joint cutoff comparisons can be computed.}
+For \(n=pq\) with distinct primes and a public factored multiplier \(k\)
+coprime to \(n\), replace the smaller prime provisionally by an integer
+\(u\in[2,\sqrt n]\), and put \(v=u^2/n\). At \(u=p\) the pure allocations
+of \(nk\) give the known minimum of \(nb+k/b\), \(b\mid k\).
+The mixed minimum, multiplied by \(u/n\), is the lower envelope of
+\(b+(k/b)v\) over \(b\mid k,\ b\le\sqrt{k}\). Consecutive sorted divisors
+\(b,b'\) switch at \(v=bb'/k\). For a fixed cutoff \(j\) with
+\(j^2\ge nk\), the mixed contribution to the number of unordered pairs
+of sum at most \(2j\) is
+\[
+  \sum_{b\mid k}\mathbf1_{\{j-\lfloor\sqrt{j^2-nk}\rfloor
+                      \le bu\le j+\lfloor\sqrt{j^2-nk}\rfloor\}} .
+\]
+Add the public pure count. Thus a written batch of signs of rational affine
+combinations of any of these counts and doubled minima has an exact
+joint transcript among polynomially many computed candidates. Merge the
+integer count endpoints and envelope seams. After multiplication by \(u\),
+every comparison on each piece is the sign of a rational quadratic;
+keep integer ties as well as its two strict signs. A bounded factor-finding
+client can run on each joint transcript and check its output by division.
+
+On \(v\in[1/R,1]\) with \(R\) fixed, a Boolean answer whose inverse image
+has \(s\) intervals of total length \(\mu\) is directly decidable at
+additional cost \(O_R((s+n^{1/4}\mu)\operatorname{polylog} n)\).
+Indeed \(du/dv=O_R(\sqrt n)\) and the preceding aligned small-root
+windows have length comparable to \(n^{1/4}\) on this range. A hit splits
+\(n\), and exhaustion decides the opposite answer. On the 239-bit
+balanced packet, exact division excluded a crossing in all 45 tested
+short probe intervals (2,954 candidates counting repeats). The
+three individual sign readings at central probes still produced all
+eight possible sign vectors on 279 integer runs. Selecting a vector
+for new adaptive probes remains a different acquisition problem.
+
+For arbitrary \(n\), on \emph{one fixed six-height packet} every
+prewritten comparison annihilating the constant and the abscissa is a
+homogeneous linear sign on at most four unknown coordinates. Normalizing
+a largest coordinate of a nonzero vector to \(+1\) or \(-1\) gives at
+most eight affine charts of dimension at most three. The arrangement of
+\(T\) planes has \(O((T+1)^3)\) faces including ties, and a verified
+client can try the resulting list. Another directly searchable support
+arises at fixed thresholds \(T_i\): for \(C=nD\) a divisor \(e\mid C\)
+is counted when \(e\in I_i=\{e:C/e+\ell_i e\le T_i\}\).
+Impose both operands \(<n\). For each \(b\mid D\), one can search native
+divisor windows in \(\{e:\sum_i c_i\mathbf1_{I_i}(e)\ne0\}/b\).
+Any hit gives a proper native gcd, and exhaustion proves the signed
+count zero. The cost depends on the actual windows searched.
+
+On a good three-band packet the adaptive comparison requirement also
+simplifies when \(n\) has two distinct prime bases. Write each active
+\(e_i=s_i d_i\), with \(s_i\mid D,\ 1<d_i\mid n\). One of the three
+pairs for \(n=pq\) shares the same native prime \(r\). Guess the pair
+and the two public divisors. Its crossing \(z\) gives
+\(r=D/\sqrt{s_i s_j z}\); the unknown crossing must still be located.
+For \(n=p^a q^b\), extract perfect powers first so that \((a,b)=1\).
+If \(d_i=p^{r_i}q^{t_i}\), not all pair sums of \(br_i-at_i\) vanish,
+since then each \(d_i\) would be \(1\) or \(n\). Guess the bounded
+exponents and take an informative pair with \(U=r_i+r_j,V=t_i+t_j\).
+Then \(p^{bU-aV}=(D^2/(s_i s_j z))^b/n^V\). The relative crossing
+error is enlarged by at most \(O(\log n)\). For \(a+b\ge3\) the
+smaller base is at most \(n^{1/3}\); the short-front error
+\(n^{-1/4+1/200}\operatorname{polylog}n\) is absorbed by the aligned
+window coefficient \(O(n^{2/9})\). Intersect every guessed interval
+with its allowed size range and enforce the public work bound.
+
+\paragraph{Exact signed fibers near the largest attained product.}
+In a bounded positive rational lattice polygon, let \(K\) count distinct
+products \(uv\ge n\). Its cap \(uv\ge n\) is convex. Two sites in the same
+chart residue modulo \(2K\) would give \(2K+1\) integral sites on their
+joining segment. There the product is a nonconstant polynomial of degree
+at most two, so the cap has at most \((2K)^2\) sites in rank two.
+Box bisection with convex integer feasibility therefore enumerates
+the whole exact fiber in \(O((1+K^2)\operatorname{poly}(L))\)
+bit work without a supplied factorization. The empty cap needs one test.
+\href{https://doi.org/10.1007/s004549910014}{Khachiyan and Porkolab}
+give the required fixed-dimensional feasibility algorithm.
+
+For the full weighted triangle \(bu+av\le F\) on a lattice of
+determinant \(\Delta\), put \(E=F^2-4abn>0\). Scale the coordinates
+\(F-bu-av,\ bu-av\) by \(E/F,\ \lceil\sqrt E\rceil\) respectively.
+The cap lies in \([0,1]\times[-1,1]\) and contains
+\([1/16,1/8]\times[-1/4,1/4]\).
+Planar Gauss reduction of the dual lattice gives a primitive direction
+with \(O(1+\sqrt{E\lceil\sqrt E\rceil/(Fab\Delta)})\) integer levels.
+If the shortest dual length is \(s\), the reduced dual basis gives a
+primal covering radius \(O(1/s)\); the fixed inner rectangle and the cap
+bound give \(s=O(1+K)\). A discriminant square test recovers every
+integer root of \(uv=n\) on each line. The executable matched exact
+division on 8,000 weighted triangle and lattice cases and ten additional
+large cases. At the actual 511-bit native cutoff, even one odd row on
+a winning triangle certified more than \(2^{225}\) distinct higher
+products in each of three bands. A residual interval can instead be
+clipped to at most two integer intervals per line; an addressed quadratic
+phase on each is covered by Hiary's incomplete quadratic sum theorem.
+
+\paragraph{Shared prefix samples at a fixed cutoff.}
+Use the exact fixed-\(t\) sampler above on the nested populations
+\(S_b\) of odd nonsquare positive moduli in one unit class in \([W,b]\).
+Take \(W+\lceil B/2\rceil\le b\le W+B\), with the sampler's conditions
+already met at width \(\lceil B/2\rceil\). Draw at the largest endpoint
+and recurse to just below the returned label until reaching the base
+population. This realizes the first member of every prefix under one
+common random ordering. For sizes \(m_0\le m\) it uses exactly
+\(1+H_m-H_{m_0}\) source calls on average. The public proposal
+denominators differ by at most a factor two here, and acceptance is
+\(\gg(\log W)^{-4}\), giving \(O(1+\log\log W)\) expected calls.
+The disagreement probability at \(a\le b\) equals
+\(1-|S_a|/|S_b|\). An adaptively selected endpoint retains the joint
+common-order law.
+
+With \(h=t^2-W,\ M'=\operatorname{lcm}(2,M)\), the largest raw proposal,
+including its reciprocal witness correction, gives each positive modulus
+mass \(1/R_0\), where
+\[
+ R_0=(1+\lfloor\sqrt h\rfloor)
+       \bigl(2+\lceil4B/(M'\lfloor\sqrt W\rfloor)\rceil\bigr).
+\]
+For disjoint slices with populations \(\Delta_i\), return \(R_0a_i\) if
+one trial accepts in slice \(i\), zero otherwise. Its expectation is
+\(\sum_i a_i\Delta_i\) and its variance is
+\(R_0\sum_i a_i^2\Delta_i-(\sum_i a_i\Delta_i)^2\).
+The signed expectation is thus available by actual sampling, with
+the numerical charge explicit for a one-modulus boundary.
+
 \paragraph{A hidden-index distribution at shorter averaging length.}
 Let \(N=pq\) have two distinct odd primes with \(p<q\), and put
 \(\alpha=\log p/\log N\). A fresh hidden index \(J=J_0+\ell j\)
