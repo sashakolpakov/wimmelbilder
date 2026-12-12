@@ -1,0 +1,129 @@
+{
+  "P": [
+    8,
+    14
+  ],
+  "P_plus_T": [
+    12,
+    27
+  ],
+  "T": [
+    6,
+    7
+  ],
+  "coefficients": [
+    8,
+    5
+  ],
+  "counters": {
+    "common torsion candidates": 17,
+    "proper differential gcds": 1,
+    "regular comparisons": 1,
+    "smooth curves": 58
+  },
+  "gcd": 11,
+  "grade": [
+    {
+      "P": {
+        "cofactor_multiple": [
+          3,
+          4
+        ],
+        "n_multiple": [
+          0,
+          0
+        ],
+        "order": 10,
+        "point": [
+          3,
+          4
+        ]
+      },
+      "S": {
+        "cofactor_multiple": [
+          2,
+          2
+        ],
+        "n_multiple": [
+          0,
+          0
+        ],
+        "order": 10,
+        "point": [
+          2,
+          2
+        ]
+      },
+      "T": {
+        "cofactor_multiple": [
+          1,
+          2
+        ],
+        "n_multiple": null,
+        "order": 5,
+        "point": [
+          1,
+          2
+        ]
+      },
+      "curve_size": 10,
+      "field": 5
+    },
+    {
+      "P": {
+        "cofactor_multiple": [
+          5,
+          4
+        ],
+        "n_multiple": [
+          5,
+          7
+        ],
+        "order": 15,
+        "point": [
+          8,
+          3
+        ]
+      },
+      "S": {
+        "cofactor_multiple": [
+          5,
+          4
+        ],
+        "n_multiple": [
+          5,
+          7
+        ],
+        "order": 15,
+        "point": [
+          1,
+          5
+        ]
+      },
+      "T": {
+        "cofactor_multiple": null,
+        "n_multiple": null,
+        "order": 5,
+        "point": [
+          6,
+          7
+        ]
+      },
+      "curve_size": 15,
+      "field": 11
+    }
+  ],
+  "n": 55,
+  "results": [
+    {
+      "B": 36,
+      "psi": 28,
+      "scaled_derivative": 36
+    },
+    {
+      "B": 47,
+      "psi": 28,
+      "scaled_derivative": 4
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "composite_cohorts": [
+    {
+      "A": 0,
+      "B": 1,
+      "n": 35,
+      "raw_x_gcd_counts": {
+        "1": 9,
+        "35": 8,
+        "5": 6,
+        "7": 12
+      },
+      "supersingular_native": {
+        "5": true,
+        "7": false
+      }
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "n": 35,
+      "raw_x_gcd_counts": {
+        "1": 24,
+        "35": 1,
+        "5": 6,
+        "7": 4
+      },
+      "supersingular_native": {
+        "5": false,
+        "7": false
+      }
+    },
+    {
+      "A": -1,
+      "B": 0,
+      "n": 35,
+      "raw_x_gcd_counts": {
+        "1": 8,
+        "35": 9,
+        "5": 12,
+        "7": 6
+      },
+      "supersingular_native": {
+        "5": false,
+        "7": true
+      }
+    },
+    {
+      "A": 2,
+      "B": 3,
+      "excluded_singular_discriminant_gcd": 5,
+      "n": 35
+    },
+    {
+      "A": 0,
+      "B": 1,
+      "n": 55,
+      "raw_x_gcd_counts": {
+        "1": 24,
+        "11": 9,
+        "5": 16,
+        "55": 6
+      },
+      "supersingular_native": {
+        "11": true,
+        "5": true
+      }
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "n": 55,
+      "raw_x_gcd_counts": {
+        "1": 28,
+        "11": 16,
+        "5": 7,
+        "55": 4
+      },
+      "supersingular_native": {
+        "11": false,
+        "5": false
+      }
+    },
+    {
+      "A": -1,
+      "B": 0,
+      "n": 55,
+      "raw_x_gcd_counts": {
+        "1": 16,
+        "11": 6,
+        "5": 24,
+        "55": 9
+      },
+      "supersingular_native": {
+        "11": true,
+        "5": false
+      }
+    },
+    {
+      "A": 2,
+      "B": 3,
+      "excluded_singular_discriminant_gcd": 55,
+      "n": 55
+    },
+    {
+      "A": 0,
+      "B": 1,
+      "n": 77,
+      "raw_x_gcd_counts": {
+        "1": 24,
+        "11": 9,
+        "7": 32,
+        "77": 12
+      },
+      "supersingular_native": {
+        "11": true,
+        "7": false
+      }
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "n": 77,
+      "raw_x_gcd_counts": {
+        "1": 36,
+        "11": 30,
+        "7": 6,
+        "77": 5
+      },
+      "supersingular_native": {
+        "11": false,
+        "7": false
+      }
+    },
+    {
+      "A": -1,
+      "B": 0,
+      "n": 77,
+      "raw_x_gcd_counts": {
+        "1": 32,
+        "11": 12,
+        "7": 24,
+        "77": 9
+      },
+      "supersingular_native": {
+        "11": true,
+        "7": true
+      }
+    },
+    {
+      "A": 2,
+      "B": 3,
+      "excluded_singular_discriminant_gcd": 11,
+      "n": 77
+    },
+    {
+      "A": 0,
+      "B": 1,
+      "n": 143,
+      "raw_x_gcd_counts": {
+        "1": 72,
+        "11": 27,
+        "13": 32,
+        "143": 12
+      },
+      "supersingular_native": {
+        "11": true,
+        "13": false
+      }
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "n": 143,
+      "raw_x_gcd_counts": {
+        "1": 88,
+        "11": 33,
+        "13": 16,
+        "143": 6
+      },
+      "supersingular_native": {
+        "11": false,
+        "13": false
+      }
+    },
+    {
+      "A": -1,
+      "B": 0,
+      "n": 143,
+      "raw_x_gcd_counts": {
+        "1": 80,
+        "11": 30,
+        "13": 24,
+        "143": 9
+      },
+      "supersingular_native": {
+        "11": true,
+        "13": false
+      }
+    },
+    {
+      "A": 2,
+      "B": 3,
+      "excluded_singular_discriminant_gcd": 11,
+      "n": 143
+    }
+  ],
+  "prime_cohorts": [
+    {
+      "counts": {
+        "ordinary": {
+          "affine_points": 80,
+          "all_x": 80,
+          "curves": 16,
+          "zero_Q_affine_points": 24,
+          "zero_Q_all_x": 24
+        },
+        "supersingular": {
+          "affine_points": 20,
+          "all_x": 20,
+          "curves": 4,
+          "zero_Q_affine_points": 8,
+          "zero_Q_all_x": 8
+        }
+      },
+      "p": 5,
+      "supersingular_nonzero_at_actual_point": [
+        {
+          "A": 0,
+          "B": 1,
+          "Q": 4,
+          "trace": 0,
+          "x": 2
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ordinary": {
+          "affine_points": 252,
+          "all_x": 252,
+          "curves": 36,
+          "zero_Q_affine_points": 48,
+          "zero_Q_all_x": 48
+        },
+        "supersingular": {
+          "affine_points": 42,
+          "all_x": 42,
+          "curves": 6,
+          "zero_Q_affine_points": 18,
+          "zero_Q_all_x": 18
+        }
+      },
+      "p": 7,
+      "supersingular_nonzero_at_actual_point": [
+        {
+          "A": 1,
+          "B": 0,
+          "Q": 5,
+          "trace": 0,
+          "x": 1
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ordinary": {
+          "affine_points": 990,
+          "all_x": 990,
+          "curves": 90,
+          "zero_Q_affine_points": 130,
+          "zero_Q_all_x": 130
+        },
+        "supersingular": {
+          "affine_points": 220,
+          "all_x": 220,
+          "curves": 20,
+          "zero_Q_affine_points": 50,
+          "zero_Q_all_x": 50
+        }
+      },
+      "p": 11,
+      "supersingular_nonzero_at_actual_point": [
+        {
+          "A": 0,
+          "B": 1,
+          "Q": 9,
+          "trace": 0,
+          "x": 2
+        }
+      ]
+    },
+    {
+      "counts": {
+        "ordinary": {
+          "affine_points": 1872,
+          "all_x": 1872,
+          "curves": 144,
+          "zero_Q_affine_points": 228,
+          "zero_Q_all_x": 228
+        },
+        "supersingular": {
+          "affine_points": 156,
+          "all_x": 156,
+          "curves": 12,
+          "zero_Q_affine_points": 12,
+          "zero_Q_all_x": 12
+        }
+      },
+      "p": 13,
+      "supersingular_nonzero_at_actual_point": [
+        {
+          "A": 1,
+          "B": 4,
+          "Q": 5,
+          "trace": 0,
+          "x": 0
+        }
+      ]
+    }
+  ],
+  "rational_additive_identity": [
+    {
+      "additive_coordinate": "1000/171",
+      "n": 3
+    },
+    {
+      "additive_coordinate": "70605000/12660211",
+      "n": 5
+    },
+    {
+      "additive_coordinate": "733281216714000/58809175344521",
+      "n": 7
+    },
+    {
+      "additive_coordinate": "3941583113729578968730000/357172782187144055262201",
+      "n": 9
+    },
+    {
+      "additive_coordinate": "707570194459125881210187177636255000/30298854203539385536028167296302051",
+      "n": 11
+    }
+  ],
+  "scope": "Exact binary EDS quotient evaluations; factors and traces only grade outputs.",
+  "status": "PASS",
+  "totals": {
+    "composite_native_comparisons": 1860,
+    "prime_lift_invariance_checks": 10896,
+    "separate_prime_power_evaluations": 222,
+    "symbolic_dual_comparisons": 60
+  }
+}

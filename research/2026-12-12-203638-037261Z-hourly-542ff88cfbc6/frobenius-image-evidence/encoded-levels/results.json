@@ -1,0 +1,62 @@
+{
+  "fixed_seed": {
+    "gcds": {
+      "5": 5,
+      "35": 1
+    },
+    "inert_trace": -6,
+    "input": [
+      35,
+      22,
+      5,
+      31
+    ],
+    "public_values": {
+      "5": 20,
+      "35": 1
+    },
+    "split_discriminants": [
+      -19,
+      -12
+    ],
+    "split_j": [
+      1,
+      2
+    ],
+    "split_traces": [
+      -3,
+      -4
+    ],
+    "torsion_centralizer_ranks": {
+      "0": 1,
+      "2": 48
+    },
+    "trace_discriminant": -64
+  },
+  "native_comparisons": [
+    {
+      "field_size": 25,
+      "hits": 4,
+      "level": 35,
+      "misses": 21
+    },
+    {
+      "field_size": 49,
+      "hits": 4,
+      "level": 35,
+      "misses": 45
+    },
+    {
+      "field_size": 25,
+      "hits": 3,
+      "level": 55,
+      "misses": 22
+    },
+    {
+      "field_size": 121,
+      "hits": 3,
+      "level": 55,
+      "misses": 118
+    }
+  ]
+}

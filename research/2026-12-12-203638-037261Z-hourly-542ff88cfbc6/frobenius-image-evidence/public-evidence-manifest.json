@@ -1,0 +1,198 @@
+{
+  "source": {
+    "path": "native-frobenius-curves-from-binary-elliptic-addition.md",
+    "sha256": "6366566f38d3e815c38e748bdbc5e15538b41e76b9818ef6130064f0cdab8745"
+  },
+  "files": [
+    {
+      "path": "division-derivatives/README.md",
+      "bytes": 3063,
+      "sha256": "6a64307fb7652f006a673f8377472619eaf5828268f7d994c078a4c8f365d074"
+    },
+    {
+      "path": "division-derivatives/protocol.md",
+      "bytes": 1238,
+      "sha256": "d14b1bf116f9a1769ded19f9e19dafd9e5e3073a3fb567d78a091de80db6680e"
+    },
+    {
+      "path": "division-derivatives/quick.py",
+      "bytes": 1473,
+      "sha256": "7feb169212ff772848ee3f0055901eee8181d95e4dedae1cbef88139b145985e"
+    },
+    {
+      "path": "division-derivatives/check.py",
+      "bytes": 4194,
+      "sha256": "07df9f1b31f3068a6b39dede85d42766f175cedafd7545c32f9f9c027ac80a34"
+    },
+    {
+      "path": "division-derivatives/results.json",
+      "bytes": 6511,
+      "sha256": "f1f99614f98d086fc1a4938a46e733a2819f50d3fac8a408106cb877e5c6e494"
+    },
+    {
+      "path": "division-derivatives/chart-protocol.md",
+      "bytes": 1410,
+      "sha256": "ad4975aacc698e37a5dce79bcebc19034d73753e8f08a25004d18787d2240d6b"
+    },
+    {
+      "path": "division-derivatives/chart_check.py",
+      "bytes": 3274,
+      "sha256": "06c18c24dd92916e564fc1e6f5a61ab227b221c2de7d5785cbdf9002109f7553"
+    },
+    {
+      "path": "division-derivatives/chart-results.json",
+      "bytes": 2082,
+      "sha256": "989938c61085ff9ca2b48b63d2da4e15b73726139d1dd4fddf354a32f235d7fa"
+    },
+    {
+      "path": "division-derivatives/manifest.json",
+      "bytes": 1342,
+      "sha256": "f75daf57f913c79b2f5aff43172f33b0a5a497f736ce0959e16c0fe518d33b15"
+    },
+    {
+      "path": "hasse-derivatives/README.md",
+      "bytes": 1340,
+      "sha256": "4acc3d2658c77f9ea1367ba002d64268d666bb769c05e9cab1a6441d4e9f2b92"
+    },
+    {
+      "path": "hasse-derivatives/protocol.md",
+      "bytes": 1309,
+      "sha256": "e958868c0dabc56477edc5156f0fc672765407a3073ad34c86d532c80b3f7ad5"
+    },
+    {
+      "path": "hasse-derivatives/check.py",
+      "bytes": 3095,
+      "sha256": "f35a8fed31e3630b36fb0fdbd66e5fd33929bfdb0e6534906fd7e6bb90b9bfe5"
+    },
+    {
+      "path": "hasse-derivatives/results.json",
+      "bytes": 8813,
+      "sha256": "4cc35476a3c595809457bb60dc8b30abc4853d07a64fb2032cc8c558b4c9ec1c"
+    },
+    {
+      "path": "hasse-derivatives/manifest.json",
+      "bytes": 745,
+      "sha256": "acb8abdd93ae6e9d5d79e5079b05f099489bb3434225df9b3c9a132381d631c2"
+    },
+    {
+      "path": "differential-offset/README.md",
+      "bytes": 1124,
+      "sha256": "81e449bc34e94bb3047781383c7517557f7f5e3247c87c64d8b98f7e09dac54e"
+    },
+    {
+      "path": "differential-offset/protocol.md",
+      "bytes": 1151,
+      "sha256": "b7b2746b4fd1f6163ac147fe64df11646ddd9cb7aefe5722a94a91fc397e41c8"
+    },
+    {
+      "path": "differential-offset/check.py",
+      "bytes": 4257,
+      "sha256": "9844ff41c6ee3d20ce001ddafafd75deba9969e10f7cabb0ce4a871f6ec06971"
+    },
+    {
+      "path": "differential-offset/results.json",
+      "bytes": 1843,
+      "sha256": "65ff1beb5505b19328aab775a828713cb1a81fbfb72217a8f8f5f796b175ff7e"
+    },
+    {
+      "path": "differential-offset/quadratic-protocol.md",
+      "bytes": 964,
+      "sha256": "15fdeff710351b47aea70c75db2b48e6a1ccd1fb7da778ed3604af20b45e9a31"
+    },
+    {
+      "path": "differential-offset/quadratic_check.py",
+      "bytes": 5342,
+      "sha256": "ea88153fca30b48de43e436116dd6e42c9e684acd77134e210258836d230c828"
+    },
+    {
+      "path": "differential-offset/quadratic-results.json",
+      "bytes": 1329,
+      "sha256": "12b9bbaf61f315ec7ded7c3843a5d8fbe662415b5a5317e8f159b92cc64fbd70"
+    },
+    {
+      "path": "differential-offset/SHA256SUMS",
+      "bytes": 570,
+      "sha256": "7e92125d6f8a5c42ddee022fe599ec46c0d915ab275928b7a35d1278f3214944"
+    },
+    {
+      "path": "encoded-levels/discussion.md",
+      "bytes": 6238,
+      "sha256": "d3f7c52c2a46a977037f223b98a1c7d2a04cd59929cd592a635f37bfbeb3a0ca"
+    },
+    {
+      "path": "encoded-levels/protocol.md",
+      "bytes": 1721,
+      "sha256": "f9cc3e0426c73d8af0e041450c84cd3730e58a1bb5ceb39130f70443ad6594ab"
+    },
+    {
+      "path": "encoded-levels/check.py",
+      "bytes": 5200,
+      "sha256": "09187f7ee2660b770b8f7f084db286c7c7e4b55e14afa6a7a1ddbc5a7c20f343"
+    },
+    {
+      "path": "encoded-levels/results.json",
+      "bytes": 863,
+      "sha256": "41ba19faec325b6a04861bfa98d892dae6b15651c837a0c01a16e1ce2a3a3022"
+    },
+    {
+      "path": "encoded-levels/tables.json",
+      "bytes": 1584,
+      "sha256": "d44a9974ab31730b0b77bdc8ca7148c00ed8651d59e87811395779794f499955"
+    },
+    {
+      "path": "encoded-levels/coefficients/phi_35-mod-35.json",
+      "bytes": 8307,
+      "sha256": "fad1eac08c9e83cd68d2dc5f695f57eefbeb2a746c20fe35fbc74a8fa9ad37b1"
+    },
+    {
+      "path": "encoded-levels/coefficients/phi_55-mod-55.json",
+      "bytes": 8708,
+      "sha256": "e333901f8d790d5c0c2eebe554bedaf8a8005b25b0cf748658a1e3e9f3d170a5"
+    },
+    {
+      "path": "encoded-levels/coefficients/phi_j_5.txt",
+      "bytes": 677,
+      "sha256": "e39aeeb68bb5e1ec452dc26b62169b5ed51bc813239568eadc218ba5aaf358a4"
+    },
+    {
+      "path": "encoded-levels/coefficients/phi_j_7.txt",
+      "bytes": 1512,
+      "sha256": "f1ae3c89e94d281d9042defd6ef37f1841bde206650dff8222969d85edda7686"
+    },
+    {
+      "path": "encoded-levels/coefficients/phi_j_11.txt",
+      "bytes": 6188,
+      "sha256": "985c6a76ca7cc2802ba3f9fd48112fe0d82ffe11dbaa5f49c57526658338b352"
+    },
+    {
+      "path": "ordinary-fibres/README.md",
+      "bytes": 1385,
+      "sha256": "b6a57495615f0036174eaa539f7fb88ea335653d3078dc242d95deefe1b47056"
+    },
+    {
+      "path": "ordinary-fibres/protocol.md",
+      "bytes": 1284,
+      "sha256": "fe2b3fdc539498b4f961e4e52541e417b720ab8b2c67963a82a487dc30eacb8c"
+    },
+    {
+      "path": "ordinary-fibres/check.py",
+      "bytes": 5185,
+      "sha256": "2b4064ab0fe58448ec9b282efb45b3c464217ccd0c44f57856026c054607d891"
+    },
+    {
+      "path": "ordinary-fibres/results.json",
+      "bytes": 10409,
+      "sha256": "cee9e4aba15ba842dccda71d264de7754270d472fac7d27ac09986d1c29bc5ec"
+    },
+    {
+      "path": "reviews/conductor-independent-whole-review.md",
+      "bytes": 2945,
+      "sha256": "0c4317efe79ae23cc0a463c3e7241690952abdf0491a5b8840e8e4eb93603060"
+    },
+    {
+      "path": "reviews/arithmetic-independent-whole-review.md",
+      "bytes": 5462,
+      "sha256": "c63f214ae245b109ff75b8c619baa5b0a875daf509c745d5ef04a4bfb9a056cf"
+    }
+  ]
+}

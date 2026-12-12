@@ -1,0 +1,5 @@
+# A common torsion point and two finite offsets
+
+Before running the search, fix the odd moduli 55, 65, 85, 95 in that order. Each includes the exceptional native characteristic 5 where an order-five rational point can coexist with a rational point whose n-multiple is finite. For larger characteristics Hasse gives precisely p rational points once rational p-torsion exists, preventing two ordinary base-rational finite offsets of this type.
+
+At each modulus try short Weierstrass coefficients in lexicographic order, each from 0 through 8. Require unit discriminant. Enumerate rational residue points in lexicographic affine-coordinate order. First require an affine T with unit 2y and full scalar equality ψ_n(T)=0, and an affine P whose addition to T uses a unit secant denominator. Require P and P+T have unit 2y and unit ψ_n. Compute both B_n by a dual-number division-polynomial recurrence modulo n² with coefficient division by n. Test a proper gcd of the difference. List qualifying hits until one has the requested common order at both native primes according to a separate grader. No generic factor speed follows from this finite search.

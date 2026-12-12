@@ -1,0 +1,320 @@
+{
+  "fixtures": [
+    {
+      "first_nonunit_recurrence_denominator": 5,
+      "its_gcd": 5,
+      "m": 17,
+      "n": 35,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 5,
+          "Dprime_order_at_minus_one": 5,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 4,
+          "p": 5,
+          "reduced_denominator_degree": 2
+        },
+        {
+          "D_order_at_minus_one": 1,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 7,
+          "reduced_denominator_degree": 3
+        }
+      ],
+      "universal_log_jet_coefficients": 4
+    },
+    {
+      "first_nonunit_recurrence_denominator": 3,
+      "its_gcd": 3,
+      "m": 22,
+      "n": 45,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 4,
+          "Dprime_order_at_minus_one": 3,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 3,
+          "reduced_denominator_degree": 1
+        },
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 4,
+          "p": 5,
+          "reduced_denominator_degree": 2
+        }
+      ],
+      "universal_log_jet_coefficients": 2
+    },
+    {
+      "first_nonunit_recurrence_denominator": 3,
+      "its_gcd": 3,
+      "m": 37,
+      "n": 75,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 37,
+          "Dprime_order_at_minus_one": 36,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 3,
+          "reduced_denominator_degree": 1
+        },
+        {
+          "D_order_at_minus_one": 25,
+          "Dprime_order_at_minus_one": 25,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 4,
+          "p": 5,
+          "reduced_denominator_degree": 2
+        }
+      ],
+      "universal_log_jet_coefficients": 2
+    },
+    {
+      "first_nonunit_recurrence_denominator": 7,
+      "its_gcd": 7,
+      "m": 38,
+      "n": 77,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 8,
+          "Dprime_order_at_minus_one": 7,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 7,
+          "reduced_denominator_degree": 3
+        },
+        {
+          "D_order_at_minus_one": 12,
+          "Dprime_order_at_minus_one": 11,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 11,
+          "reduced_denominator_degree": 5
+        }
+      ],
+      "universal_log_jet_coefficients": 6
+    },
+    {
+      "first_nonunit_recurrence_denominator": 5,
+      "its_gcd": 5,
+      "m": 62,
+      "n": 125,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 4,
+          "p": 5,
+          "reduced_denominator_degree": 2
+        }
+      ],
+      "universal_log_jet_coefficients": 4
+    },
+    {
+      "first_nonunit_recurrence_denominator": 11,
+      "its_gcd": 11,
+      "m": 71,
+      "n": 143,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 1,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 11,
+          "reduced_denominator_degree": 5
+        },
+        {
+          "D_order_at_minus_one": 13,
+          "Dprime_order_at_minus_one": 13,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 10,
+          "p": 13,
+          "reduced_denominator_degree": 6
+        }
+      ],
+      "universal_log_jet_coefficients": 10
+    },
+    {
+      "first_nonunit_recurrence_denominator": 13,
+      "its_gcd": 13,
+      "m": 110,
+      "n": 221,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 10,
+          "p": 13,
+          "reduced_denominator_degree": 6
+        },
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 13,
+          "p": 17,
+          "reduced_denominator_degree": 8
+        }
+      ],
+      "universal_log_jet_coefficients": 12
+    },
+    {
+      "first_nonunit_recurrence_denominator": 17,
+      "its_gcd": 17,
+      "m": 161,
+      "n": 323,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 17,
+          "Dprime_order_at_minus_one": 17,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 13,
+          "p": 17,
+          "reduced_denominator_degree": 8
+        },
+        {
+          "D_order_at_minus_one": 1,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 19,
+          "reduced_denominator_degree": 9
+        }
+      ],
+      "universal_log_jet_coefficients": 16
+    },
+    {
+      "first_nonunit_recurrence_denominator": 7,
+      "its_gcd": 7,
+      "m": 171,
+      "n": 343,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 57,
+          "Dprime_order_at_minus_one": 56,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 7,
+          "reduced_denominator_degree": 3
+        }
+      ],
+      "universal_log_jet_coefficients": 6
+    },
+    {
+      "first_nonunit_recurrence_denominator": 19,
+      "its_gcd": 19,
+      "m": 218,
+      "n": 437,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 20,
+          "Dprime_order_at_minus_one": 19,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 19,
+          "reduced_denominator_degree": 9
+        },
+        {
+          "D_order_at_minus_one": 24,
+          "Dprime_order_at_minus_one": 23,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 23,
+          "reduced_denominator_degree": 11
+        }
+      ],
+      "universal_log_jet_coefficients": 16
+    },
+    {
+      "first_nonunit_recurrence_denominator": 23,
+      "its_gcd": 23,
+      "m": 333,
+      "n": 667,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 1,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 23,
+          "reduced_denominator_degree": 11
+        },
+        {
+          "D_order_at_minus_one": 29,
+          "Dprime_order_at_minus_one": 29,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 22,
+          "p": 29,
+          "reduced_denominator_degree": 14
+        }
+      ],
+      "universal_log_jet_coefficients": 16
+    },
+    {
+      "first_nonunit_recurrence_denominator": 29,
+      "its_gcd": 29,
+      "m": 449,
+      "n": 899,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 29,
+          "Dprime_order_at_minus_one": 29,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 22,
+          "p": 29,
+          "reduced_denominator_degree": 14
+        },
+        {
+          "D_order_at_minus_one": 1,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": true,
+          "native_log_value_at_minus_one": null,
+          "p": 31,
+          "reduced_denominator_degree": 15
+        }
+      ],
+      "universal_log_jet_coefficients": 16
+    },
+    {
+      "first_nonunit_recurrence_denominator": 37,
+      "its_gcd": 37,
+      "m": 758,
+      "n": 1517,
+      "native_reference": [
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 28,
+          "p": 37,
+          "reduced_denominator_degree": 18
+        },
+        {
+          "D_order_at_minus_one": 0,
+          "Dprime_order_at_minus_one": 0,
+          "native_has_simple_pole": false,
+          "native_log_value_at_minus_one": 31,
+          "p": 41,
+          "reduced_denominator_degree": 20
+        }
+      ],
+      "universal_log_jet_coefficients": 16
+    }
+  ],
+  "scope": "Reduced rational function and bounded-jet grades, not an acquired native Hasse evaluator.",
+  "status": "PASS",
+  "totals": {
+    "inputs": 13,
+    "native_reductions": 24,
+    "universal_log_jet_coefficients": 126
+  }
+}
