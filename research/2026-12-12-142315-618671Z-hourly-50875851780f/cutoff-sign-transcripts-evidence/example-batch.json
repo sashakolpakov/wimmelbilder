@@ -1,0 +1,259 @@
+{
+  "multipliers": {
+    "11": [
+      [
+        11,
+        1
+      ]
+    ],
+    "25": [
+      [
+        5,
+        2
+      ]
+    ],
+    "3": [
+      [
+        3,
+        1
+      ]
+    ],
+    "45": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "5": [
+      [
+        5,
+        1
+      ]
+    ],
+    "61": [
+      [
+        61,
+        1
+      ]
+    ],
+    "7": [
+      [
+        7,
+        1
+      ]
+    ]
+  },
+  "n": 3149,
+  "queries": [
+    {
+      "terms": [
+        {
+          "key": "3",
+          "kind": "min",
+          "weight": "2/7"
+        },
+        {
+          "key": "5",
+          "kind": "min",
+          "weight": "5/7"
+        },
+        {
+          "key": "7",
+          "kind": "min",
+          "weight": "-23/14"
+        },
+        {
+          "key": "11",
+          "kind": "min",
+          "weight": "9/14"
+        }
+      ]
+    },
+    {
+      "terms": [
+        {
+          "key": "61",
+          "kind": "min",
+          "weight": "1"
+        }
+      ],
+      "threshold": 3210
+    },
+    {
+      "terms": [
+        {
+          "key": "3",
+          "kind": "min",
+          "weight": "1"
+        },
+        {
+          "key": "3",
+          "kind": "min",
+          "weight": "-1"
+        }
+      ]
+    },
+    {
+      "terms": [
+        {
+          "key": "3",
+          "kind": "min",
+          "weight": "1"
+        }
+      ],
+      "threshold": "10061/48"
+    },
+    {
+      "terms": [
+        {
+          "j": 97,
+          "key": "3",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 98,
+          "key": "3",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 102,
+          "key": "3",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 125,
+          "key": "5",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 126,
+          "key": "5",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 130,
+          "key": "5",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 280,
+          "key": "25",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 281,
+          "key": "25",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 285,
+          "key": "25",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 376,
+          "key": "45",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 377,
+          "key": "45",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "j": 381,
+          "key": "45",
+          "kind": "count",
+          "weight": "1"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "terms": [
+        {
+          "key": "3",
+          "kind": "min",
+          "weight": "1/2"
+        },
+        {
+          "j": 381,
+          "key": "45",
+          "kind": "count",
+          "weight": "-11/7"
+        }
+      ],
+      "threshold": "10061/96"
+    }
+  ]
+}

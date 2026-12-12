@@ -1,0 +1,289 @@
+{
+  "half_open_bins": {
+    "bins": 40,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "covered_positions": 5,
+    "domain": 17,
+    "largest_bin": 5,
+    "mean_positions": "1/8"
+  },
+  "integer_seams": {
+    "mixed_mixed": {
+      "examples": [],
+      "hits": 0
+    },
+    "pure_mixed": {
+      "examples": [
+        [
+          3149,
+          67,
+          47
+        ],
+        [
+          3149,
+          201,
+          47
+        ],
+        [
+          3149,
+          335,
+          47
+        ]
+      ],
+      "hits": 17
+    }
+  },
+  "literal": {
+    "individual_signs": [
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "integer_cells_with_equality": 0,
+    "maximal_runs_cover_domain": true,
+    "n_bits": 239,
+    "native_signs": [
+      1,
+      1,
+      -1
+    ],
+    "runs": 279,
+    "transcripts": 8
+  },
+  "literal_bins": {
+    "average_positions": "119204989744121145250885730626409119/8",
+    "bins": 16,
+    "counts": [
+      727043506268260128464269351468951,
+      1700917937195409745053491984686596,
+      2910994864984038636534895181306799,
+      3725687668425041638490474605891905,
+      14414204746340154112329770858208711,
+      15198016824216093017640207976404779,
+      33387890782320566491724431789084634,
+      46021445453591614824840803256872716,
+      31953840021643215251465123666564110,
+      43219495666412689201709678555455572,
+      19548922024391470207257534451335409,
+      11657083520413775333546819184187090,
+      7796750654433699896450435219344699,
+      4313039825029856792341709555968716,
+      1485791233386842204652778014140248,
+      348854759189563019269037601897303
+    ],
+    "domain": 238409979488242290501771461252818238,
+    "native_bin": 5,
+    "nonempty": 16,
+    "runs": 583
+  },
+  "quadratic_partitions": 1029,
+  "small": [
+    {
+      "ambient_sign_checks": 289,
+      "ambiguous_signs": [
+        -1,
+        0,
+        1
+      ],
+      "integer_positions": 17,
+      "minority_tie_positions": 1,
+      "n": 3149,
+      "native_signs": [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        0,
+        -1
+      ],
+      "physical_sign_checks": 17,
+      "pure_61_minimum_positions": 5,
+      "query_count": 17,
+      "runs": 7,
+      "transcripts": 7,
+      "verified_factor": 47
+    },
+    {
+      "ambient_sign_checks": 119,
+      "ambiguous_signs": [
+        -1,
+        0,
+        1
+      ],
+      "integer_positions": 7,
+      "minority_tie_positions": 1,
+      "n": 493,
+      "native_signs": [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "physical_sign_checks": 17,
+      "pure_61_minimum_positions": 7,
+      "query_count": 17,
+      "runs": 6,
+      "transcripts": 6,
+      "verified_factor": 17
+    },
+    {
+      "ambient_sign_checks": 663,
+      "ambiguous_signs": [
+        -1,
+        0,
+        1
+      ],
+      "integer_positions": 39,
+      "minority_tie_positions": 1,
+      "n": 17473,
+      "native_signs": [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "physical_sign_checks": 17,
+      "pure_61_minimum_positions": 0,
+      "query_count": 17,
+      "runs": 8,
+      "transcripts": 7,
+      "verified_factor": 101
+    }
+  ],
+  "wide_bins": {
+    "bins": 40,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      5
+    ],
+    "covered_positions": 17,
+    "domain": 17,
+    "largest_bin": 5,
+    "mean_positions": "17/40"
+  }
+}

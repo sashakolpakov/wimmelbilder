@@ -1,0 +1,5 @@
+# Independent finite check of the prefix coupling and signed proposal
+
+For total population sizes two through seven, consider every positive base rank. Using every permutation, compute the entire vector of prefix outputs. Compare its exact law with the recursive independent uniform draw at the current boundary, its mean number of records with the harmonic difference, and all nested disagreement rates. Also check two tied-entry populations with batch widths (2,2,1) and (1,3,2) by direct order averaging. For a separate physical test take W=10000,t=101,B=128 and M=1 or 3 (unit class 1). Enumerate the published operand proposal and its exact reciprocal thinning, then directly check the signed weighted count and variance over a three-slice partition with integer weights (2,−1,3). This is an exact finite law check, without an asymptotic runtime experiment.
+
+Before running any code, replace W=10000,B=128 by W=10081,B=96, retaining t=101 and both moduli. This puts h=120 inside the written finite geometric range h≤W/64. The signed test checks the exact proposal; its small sizes do not test the asymptotic size condition.
