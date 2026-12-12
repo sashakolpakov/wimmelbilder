@@ -37,6 +37,9 @@ we show how logarithmically many accepted equalities give a multiple of
 both local group orders with constant probability, even if the source
 chooses its successes adaptively. We give the running time in terms of
 the cost, length and success probability of the proposed relations.
+For any cyclotomic index $j$, a supplied multiple $E$ of $\Phi_j(p)$ at
+one hidden prime $p$ yields a verified split in unconditional expected
+time polynomial in $j$, $\log(E+1)$ and $\log N$.
 A second family of reductions uses norm equations and square roots.
 We construct an exact polynomially weighted sampler on a fixed product
 of finite norm tori. For a rational trace filter we show how normalized
@@ -90,7 +93,9 @@ polynomial increase in input length requires its exponent to be
 recalculated.
 
 Section~\ref{sec:relations} proves the reduction for accepted
-relations and gives a checkable matrix certificate. Sections
+relations and gives a checkable matrix certificate. It also shows how
+to use a cyclotomic multiple at one prime by taking two copies of
+each factor in a finite tensor algebra. Sections
 \ref{sec:tori}--\ref{sec:filter} treat a polynomial weight that
 can actually be sampled and a rational weight for which normalization
 carries arithmetic information. Sections~\ref{sec:compression}
@@ -337,6 +342,252 @@ the odd coefficient with the independently saved private roots
 require the stated terminal procedures and a fresh private root for each genuine row. Manufacturing additional products of old rows
 adds no fresh private signs. The outstanding quantitative question
 is the growth of $m-r_V$ per unit of work on genuine new rows.
+
+\subsection{A supplied cyclotomic multiple at one hidden prime}
+\label{sec:cyclotomic-split}
+
+The two prime factors of a semiprime can give different algebras from
+the same polynomial modulo $N$. We use a field at one prime and
+independent evaluations at the other. Bach and Shallit proved a
+polynomial bound for general cyclotomic indices under the extended
+Riemann hypothesis, and described a local method for indices with at
+most two distinct prime divisors \cite[Theorem~4 and p.~215]{cyclobs}.
+An unconditional deterministic result of \'Zra{\l}ek assumes smoothness
+and irreducibility at the hidden prime in a specified cyclic number
+field \cite[Theorem~5.5]{cyclozralek}. The finite subfield groups
+also enter the description of the cyclotomic torus by Rubin and
+Silverberg \cite[Definition~2.4 and Remark~2.5]{cyclotori}.
+
+\begin{theorem}\label{thm:cyclotomic-split}
+Let $N$ be an odd composite integer. Suppose the supplied integers
+$j,E\ge1$ satisfy $\Phi_j(p)\mid E$ for some prime $p\mid N$.
+There is an unconditional randomized algorithm that returns a
+verified proper divisor of $N$ in expected bit cost
+$\operatorname{poly}(j,\bits(E),\bits(N))$. It needs only the
+integer $E$ and the index $j$ in addition to $N$.
+\end{theorem}
+
+\begin{proof}
+First test for a perfect power and for prime divisors up to $2j^2$.
+Either supplies a divisor immediately when the test succeeds.
+Otherwise fix in the analysis a promised prime $p$ and any
+distinct prime $q\mid N$. In each trial also test an ordinary
+random unit $u$ by writing $E=2^k m$ with $m$ odd and taking
+$\gcd(u^{2^i m}-1,N)$ for $0\le i\le k$. A proper gcd encountered
+while drawing the unit already succeeds. Whenever one of $p-1,q-1$
+divides $E$, this test separates the two primes with probability at
+least $1/2$. If just one divides $E$, the kernel of the $E$th-power
+map at the other has index at least two. If both divide $E$, the
+first indices giving $1$ are the independent $2$-adic valuations
+of the two local orders of $u$. Each valuation has largest atom
+at most $1/2$ in the unit group of an odd prime. This proves the
+case $j=1$ and also covers $q-1\mid E$ for every $j$.
+
+Suppose $j>1$ and $q-1\nmid E$. Write
+$r=\rad(j)$, $e=j/r$, $S=\{\ell:\ell\text{ prime},\ \ell\mid r\}$
+and $d=|S|$. Factor the numerical index $j$ by trial division.
+Over $R=\Z/N\Z$, draw a uniformly random monic polynomial $f$ of
+degree $e$ and form $D=R[t]/(f)$. Independently over $D$, draw a
+uniform monic polynomial $g_\ell$ of degree $\ell$ for each
+$\ell\in S$, and set $B_\ell=D[v_\ell]/(g_\ell)$. Form the free
+$R$-algebras
+\[
+ A=\bigotimes_{\ell\in S} B_\ell,\qquad
+ C=\bigotimes_{\ell\in S}(B_\ell\otimes_D B_\ell).
+\]
+Here all outer tensor products are over $D$. Their ranks over $R$
+are $er=j$ and $er^2=jr$, respectively. Each map
+$\iota_\epsilon:A\to C$, indexed by $\epsilon\in\{0,1\}^S$,
+puts the $\ell$th factor in the copy chosen by $\epsilon_\ell$.
+Draw one uniform $z\in A$, put $v=z^E$, and compute
+\[
+ \Delta=
+ \prod_{|\epsilon|\ {\rm even}}\iota_\epsilon(v)
+ -
+ \prod_{|\epsilon|\ {\rm odd}}\iota_\epsilon(v).
+\]
+Take the gcd of $N$ and all coordinates of $\Delta$ in the monomial
+basis of $C$.
+
+At $p$, require first that $f$ be irreducible, then that every
+$g_\ell$ be irreducible over $\mathbb F_{p^e}$. The relative
+degrees $\ell$ are pairwise coprime, so $A$ reduces to
+$\mathbb F_{p^j}$. The image of the tensor product omitting axis
+$\ell$ is its subfield of size $p^{j/\ell}$. The product of the
+multiplicative groups of these subfields in the cyclic group
+$\mathbb F_{p^j}^{\times}$ has order
+\[
+ \operatorname{lcm}_{\ell\mid r,\ \ell\ {\rm prime}}
+       (p^{j/\ell}-1)=\frac{p^j-1}{\Phi_j(p)} .
+\]
+Indeed the gcd over a nonempty subset $I\subseteq S$ is
+$p^{j/\prod_{\ell\in I}\ell}-1$. Inclusion--exclusion for the
+lcm, applied valuation by valuation, gives the displayed identity
+by the cyclotomic product formula. As $\Phi_j(p)\mid E$, every
+nonzero $z^E$ is a product of factors each omitting an axis.
+For a factor that omits $\ell$, flipping $\epsilon_\ell$ pairs
+identical factors on opposite sides of the defining difference.
+Thus $\Delta=0$ in $C$ modulo $p$. This also holds when $z=0$ in
+the field, since each parity product has at least one term.
+
+At $q$, require that $f$ have a root in $\mathbb F_q$. In that
+component of $D$, require each $g_\ell$ to have two distinct roots.
+Choose two at each axis for the analysis. Evaluating $C$ at those
+ordered pairs turns the $2^d$ terms $\iota_\epsilon(z)$ into the
+values on their Cartesian product. These values are independent and
+uniform in $\mathbb F_q$ because the evaluation map from $A$ onto
+$\mathbb F_q^{\,2^d}$ is surjective by linear interpolation on
+each axis. All values are nonzero with probability at least
+$1-2^d/q\ge1/2$. Given that event, their $E$th powers are
+independent and uniform in a subgroup of size
+$(q-1)/\gcd(E,q-1)\ge2$. Holding all but one fixed, equality of the
+two parity products specifies a single value for the last. Thus
+$\Delta$ has a nonzero coordinate modulo $q$ with conditional
+probability at least $1/2$. Together with its vanishing at $p$ this
+makes the computed gcd proper, also for repeated prime powers in $N$.
+
+It remains to price these local events. A random monic degree-$n$
+polynomial over a field of size $Q>2j^2$ is irreducible with
+probability at least $1/(2n)$ for $1\le n\le j$. For $n\ge2$,
+at most $nQ^{n/2}$ elements of $\mathbb F_{Q^n}$ lie in proper
+subfields, and each degree-$n$ polynomial counted as irreducible
+has $n$ roots there. The required event at $p$ consequently has
+probability at least $1/(2^{d+1}j)$. At $q$, a uniform monic
+polynomial of degree $n\ge1$ has root count $X$ with
+$\E X=1$ and $\E X^2\le2$, giving $\Prob(X\ge1)\ge1/2$.
+For $n\ge2$, put $Y=X(X-1)$. Then $\E Y=1-1/q$ and
+$\E Y^2\le7$, since
+$Y^2=(X)_4+4(X)_3+2(X)_2$ and every factorial moment
+$\E(X)_k$ is at most one. Here $(X)_k$ denotes the falling
+factorial. These moment bounds follow by counting ordered
+distinct roots: a prescribed $k$-tuple with $k\le n$ imposes
+$k$ independent conditions, and $k>n$ contributes zero.
+Hence $\Prob(X\ge2)\ge(1-1/q)^2/7$. Conditional on a chosen
+root of $f$, the relative polynomials are independent at that
+component. The events at $p$ and $q$ are independent by CRT.
+Since $2^d\le r\le j$, the success probability per fresh trial is
+at least $j^{-O(1)}$. All polynomial reductions use monic
+relations in rings of rank at most $j^2$. The number of
+embeddings is $2^d\le j$, and powering needs $O(\bits(E))$
+multiplications. These bounds give the claimed expected bit cost.
+\end{proof}
+
+\subsection{Obtaining a candidate multiple from scalar shifts}
+
+Here is one condition on public data that supplies the multiple in
+Theorem~\ref{thm:cyclotomic-split}. Fix a monic polynomial of degree
+$d\ge1$ over $R=\Z/N\Z$, elements $u_1,\ldots,u_s,c$ of its quotient
+algebra, and signed integers $a_1,\ldots,a_s$. At a prime $p\mid N$,
+reduce into any field component, that is, the field defined by one
+irreducible factor. Group the $u_i$ in that field by their Frobenius
+orbits. For one orbit $O$ choose a representative $\zeta_O$, put
+$f_O=[\mathbb F_p(\zeta_O):\mathbb F_p]$, and write
+\[
+ u_i=\zeta_O^{\,p^{h_i}},\quad 0\le h_i<f_O,\qquad
+ B_O(X)=\sum_{i\in O}a_i X^{h_i}.
+\]
+Changing the representative cyclically permutes the coefficients
+within the $f_O$ positions and preserves nonvanishing.
+
+\begin{proposition}\label{prop:cyclotomic-shifts}
+Suppose that for uniform $t\in R$ there is, with probability at
+least a supplied $\delta>0$, a prime and field component in which
+$c$ and all $t+u_i$ are nonzero,
+$\prod_i(t+u_i)^{a_i}=c$, and some $B_O$ is a nonzero integer
+polynomial. A verified split takes expected time at most
+$(d+1)^s$ times a polynomial in $d,s,1/\delta$ and the input bit
+length. The exponents may sum to zero.
+\end{proposition}
+
+\begin{proof}
+There are at most $d\lceil\log_2 N\rceil$ prime-component choices,
+so one has local density at least
+$\lambda=\delta/(d\lceil\log_2 N\rceil)$. Test for prime divisors
+through $\lceil(2sd/\lambda)^2\rceil+2$. In the remaining case put
+\[
+ H=\prod_O\bigl(\mathbb F_{p^{f_O}}^\times\bigr)^{B_O(p)}
+\]
+inside the multiplicative group of the witnessing field.
+For scalar $t$, the powers indexed by $O$ combine to
+$(t+\zeta_O)^{B_O(p)}$. Expand the local equation by character
+orthogonality in the ambient field group. The characters trivial on
+$H$ contribute in total at most $1/|H|$ to the density.
+Each other character gives a nonprincipal polynomial Dirichlet
+character modulo the squarefree product of the minimal polynomials
+of the representatives, by evaluation at the representatives and
+raising to the orbit exponents. Its degree-one coefficient is the
+sum over $t\in\mathbb F_p$, with a zero value whenever any shift
+vanishes. Its absolute value is at most $(sd-1)\sqrt p$ by the
+finite-field Dirichlet character bound
+\cite[Lemmas~1.1 and~2.2]{cyclokatz}; in degree one the
+nonprincipal sum vanishes. Consequently
+\[
+ \lambda\le |H|^{-1}+(sd-1)/\sqrt p,\qquad m=|H|\le 2/\lambda .
+\]
+For every orbit, $p^{f_O}-1\mid mB_O(p)$ by cyclicity. Take an
+orbit with $B_O\ne0$. Its degree is less than $f_O$, so some
+$j\mid f_O$ has $\Phi_j\nmid B_O$. The nonzero integer
+$L_O=\operatorname{Res}(\Phi_j,B_O)$ is an integral polynomial
+combination of $\Phi_j$ and $B_O$. Evaluation at $p$ and
+multiplication by $m$ show that $\Phi_j(p)\mid mL_O$.
+
+Assign each of the $s$ terms either to an unused slot or to one of
+the exponents $0,\ldots,d-1$ in a polynomial $B$. For every
+resulting $B$ and every $1\le j\le d$ with nonzero resultant, take
+$E=\lceil 2/\lambda\rceil!\,|\operatorname{Res}(\Phi_j,B)|$.
+At least one candidate has the promised divisibility. Use one
+trial of Theorem~\ref{thm:cyclotomic-split} on each candidate per
+round. The roots of $\Phi_j$ have modulus one, so its coefficients
+are bounded by $2^d$. The Sylvester determinant and Hadamard's
+bound give polynomial bit cost per resultant, including when $B$
+is a nonzero constant. The factorial, the number of assignments
+and the inverse-polynomial success bound give the stated cost.
+\end{proof}
+
+For the algebra $R[X]/(X^r-1)$ the list of orbit polynomials can
+be constructed in time polynomial in $r,s$ and the input length.
+After testing the primes through $r$, try every $h\in(\Z/r\Z)^\times$
+(for $r=1$ the algebra is $R$). For each representative $u_k$, test
+the congruences between $u_i(X)$ and
+$u_k(X^{h^t\bmod r})$ for $1\le i\le s$ and $0\le t<r$,
+reducing all polynomials modulo $X^r-1$. Start with this monic
+modulus and split each current factor by the gcd with each
+difference, retaining the positive-degree parts. Use monic Euclidean
+division: a nonzero nonunit leading coefficient gives a proper
+factor of $N$. Otherwise the gcd and its quotient reduce correctly
+at every native prime, and each congruence has constant truth
+value on each final part's irreducible components. Indeed $X^r-1$
+is squarefree in every remaining residue field. The sum of the
+degrees of the parts is $r$ throughout. On each part, for each $i$
+use its first matching $t$, if any, and add $a_iX^t$ to $B$.
+At $h=p\bmod r$, substitution by $X^h$ acts as Frobenius modulo
+$p$. For a representative in the witnessing orbit these first
+matches are exactly the required exponents below $f_O\le r$.
+Testing the resulting lists of nonzero resultants therefore
+removes the $(r+1)^s$ enumeration from the proposition.
+
+In this algebra a density promise for a \emph{proper} gcd of the
+cleared resultant also suffices when $c$ is a unit. First refine
+$X^r-1$ by the differences $u_i-u_k$ and by $c-1$, using the same
+monic gcd procedure. On any part where $c=1$ and the exponents
+sum to zero in every class of equal shifts, the cleared defect is
+identically zero modulo that monic part. Its resultant is then zero
+modulo $N$ at every $t$, precluding a proper gcd for these data.
+On all other parts a solution away from vanishing shifts must
+have some nonzero $B_O$. For any prime $p$, vanishing shifts
+account for at most $sr/p$ of the uniform choices, summing over
+its components. Testing primes through $2sr\lceil\log_2N\rceil/\delta$
+therefore leaves total probability at most $\delta/2$ for these
+exceptions across the native primes. Use the argument above at
+density $\delta/2$. A whole-modulus zero alone need not give this
+nontriviality.
+
+For comparison, if $N=pq$ one can directly construct
+$E_B=\prod_{t=1}^B(N^{jt}-1)$ in $O(jB^2\log N)$ bits. Suppose
+that $q$ is a unit modulo $\Phi_j(p)$ and has order at most $B$
+modulo each prime power $\ell^a\Vert\Phi_j(p)$. As $p^j=1\bmod
+\ell^a$, the factor with $t$ equal to that order contains
+$\ell^a$. This proves $\Phi_j(p)\mid E_B$ on that arithmetic class.
 
 \section{Arithmetic input for norm equations}\label{sec:arithmetic}
 
@@ -2166,7 +2417,16 @@ success assumption are additional arithmetic inputs.
 
 At exponent $1/4$, the results here leave several concrete
 alternatives. A verified relation source with a favorable cost and
-rate feeds Theorem~\ref{thm:relations}. A normalized critical-trace
+rate feeds Theorem~\ref{thm:relations}. A supplied cyclotomic
+multiple with $j,\bits(E)\le\exp(O(Q_N))$ suffices for an equally
+priced split by Theorem~\ref{thm:cyclotomic-split}. On a semiprime
+that split gives both primes. An all-input algorithm on this route
+must also construct suitable $j,E$ within the same budget. The
+scalar-shift construction in Proposition~\ref{prop:cyclotomic-shifts}
+requires the stated density and charges $(d+1)^s$ for the possible
+orbit exponents. A general composite may need fresh data for its
+remaining cofactors.
+A normalized critical-trace
 sampler or the required numerical mean feeds Theorem~\ref{thm:filter}.
 A solver for the promised one-row compression feeds
 Theorem~\ref{thm:compression}; an interval finder with the stated
@@ -2369,6 +2629,18 @@ integers. This proves the stated bounds.
 \end{proof}
 
 \begin{thebibliography}{99}
+\bibitem{cyclokatz} N. M. Katz,
+\href{https://web.math.princeton.edu/~nmk/dirichlet28.pdf}{On a question of Keating and Rudnick},
+Lemmas 1.1 and 2.2.
+\bibitem{cyclotori} K. Rubin and A. Silverberg,
+\href{https://www.math.uci.edu/~asilverb/bibliography/tori.pdf}{Algebraic tori in cryptography},
+Definition 2.4 and Remark 2.5.
+\bibitem{cyclobs} E. Bach and J. Shallit,
+\href{https://doi.org/10.1090/S0025-5718-1989-0947467-1}{Factoring with cyclotomic polynomials},
+\emph{Math. Comp.} \textbf{52} (1989), 201--219.
+\bibitem{cyclozralek} B. \'Zra{\l}ek,
+\href{https://arxiv.org/abs/0707.4102}{A deterministic version of Pollard's $p-1$ algorithm},
+\emph{Math. Comp.} \textbf{79} (2010), Theorem~5.5.
 \bibitem{aem} L. M. Adleman, D. R. Estes, and K. S. McCurley,
 \emph{Solving bivariate quadratic congruences in random polynomial time},
 Mathematics of Computation \textbf{48} (1987), 17--28.
