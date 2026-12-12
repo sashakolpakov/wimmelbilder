@@ -1,0 +1,15 @@
+Acquiring the matched data
+
+Use the pinned spread-helper package directory from the public archive:
+https://github.com/sashakolpakov/wimmelbilder/tree/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c
+
+From this prime-square panel directory, run:
+
+    python3 run_panel.py SPREAD_DIRECTORY > primary-replay.json
+    cmp primary-replay.json primary.json
+    python3 summarize.py primary.json > summary-replay.json
+    cmp summary-replay.json summary.json
+    python3 independent_pari_replay.py primary.json SPREAD_DIRECTORY > pari-replay.json
+    cmp pari-replay.json independent_pari_replay.json
+
+The primary and finite support-count checks use Python with SymPy. The independent checker uses Python and PARI/GP for its class arithmetic. The native prime factors are verified outputs. No private fixture data are inputs to any of the three programs.
