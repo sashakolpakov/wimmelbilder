@@ -1,0 +1,974 @@
+{
+  "fixture_count": 11,
+  "fixtures": [
+    {
+      "W_polynomials": {
+        "denominator_sha256": "043f347c2cdc0d8ce70c38775d24e556c0290acf6d0c87a3a52aa85471cb8d02",
+        "numerator_sha256": "8db433ac366b0a202d37435a900cafdafa8ec73c69549b5292f9700a04ac4d83"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 2,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 25,
+        "G": 50,
+        "W": 5,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 5,
+        "common_output_fiber_degree": 15,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 10
+      },
+      "n": 5,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "043f347c2cdc0d8ce70c38775d24e556c0290acf6d0c87a3a52aa85471cb8d02",
+        "numerator_sha256": "e369ef39fc1cb4e22af2671634cf9195b044c904eced405ad6f48fd973eae04d"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 4,
+          "4": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 49,
+        "G": 98,
+        "W": 7,
+        "outer_U": 7,
+        "outer_V": 14
+      },
+      "field_definition": "F_7",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 7,
+        "common_output_fiber_degree": 28,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 4,
+        "outer_distinct_geometric_roots": 1,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 4,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 0,
+        "strictly_excess_degree": 21
+      },
+      "n": 7,
+      "p": 7
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "920f20ceff5a1dbc04119ad634133df9faa9cda363b15cea79bef873a550b5d0",
+        "numerator_sha256": "4c23f234bf290e6ddfca6c74e0e85c665f3f3f17b2944019e6948c931a451cb2"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 2,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 225,
+        "G": 450,
+        "W": 45,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 45,
+        "common_output_fiber_degree": 135,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 90
+      },
+      "n": 15,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "3ac52eb45c9aea02d56c693802c17c506593d01751544642e67a063acece0619",
+        "numerator_sha256": "6de4ac4b18c42d9fe392ca72310978d0316a79017621cf963d8403efc8312224"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 2,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 625,
+        "G": 1250,
+        "W": 125,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 125,
+        "common_output_fiber_degree": 375,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 250
+      },
+      "n": 25,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "8136870ea6072363c03f3d691d83a14b1462bafc6c5586fcbb90a959e3c8ccee",
+        "numerator_sha256": "5802eaefa6b2d65ead1a001cceb55719b00337ee3ef709e95c518f9e22b13375"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 4,
+          "4": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 441,
+        "G": 882,
+        "W": 63,
+        "outer_U": 7,
+        "outer_V": 14
+      },
+      "field_definition": "F_7",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 63,
+        "common_output_fiber_degree": 252,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 4,
+        "outer_distinct_geometric_roots": 1,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 4,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 0,
+        "strictly_excess_degree": 189
+      },
+      "n": 21,
+      "p": 7
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "2f0938e94e81127c9975dc754c979f26aacfb4ac1d929f74e8295a87c4e341f1",
+        "numerator_sha256": "441a7bd295e9ed61fb7d281bcc21ffc1e9a8da2daf16bc8783e0b2aaad279a88"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 2,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 1225,
+        "G": 2450,
+        "W": 245,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 245,
+        "common_output_fiber_degree": 735,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 490
+      },
+      "n": 35,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "58b08a689cf1f380818358781af48f2f34c29cb05b5bf731566621c170d7eff8",
+        "numerator_sha256": "50de1e8fa128d9ede6e51668027473c2db8da10f9a0d6c1dbca8ee1016439236"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 4,
+          "4": 3
+        },
+        "first_degree_one_point": [
+          3
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 1225,
+        "G": 2450,
+        "W": 175,
+        "outer_U": 7,
+        "outer_V": 14
+      },
+      "field_definition": "F_7",
+      "field_degree": 1,
+      "lambda": [
+        2
+      ],
+      "lambda_frobenius": [
+        2
+      ],
+      "marked_values": {
+        "F_lambda": [
+          2
+        ],
+        "G_lambda": [
+          0
+        ],
+        "W_0": [
+          0
+        ],
+        "W_1": [
+          1
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          2
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 175,
+        "common_output_fiber_degree": 700,
+        "outer_common_fiber_coefficients": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "outer_common_fiber_degree": 4,
+        "outer_distinct_geometric_roots": 1,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 4,
+            "point": [
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 0,
+        "strictly_excess_degree": 525
+      },
+      "n": 35,
+      "p": 7
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "465d674ce6bae7911e62c34c8ec4790981ae2eb73f9db75b8f8fe54a2d2c25a1",
+        "numerator_sha256": "940ed4931c4f099c7406d692a24960b129c1134348259c5f65a0c331756f0ffd"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 22,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          0,
+          1
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 25,
+        "G": 50,
+        "W": 5,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5[a]/(a^2-2)",
+      "field_degree": 2,
+      "lambda": [
+        0,
+        1
+      ],
+      "lambda_frobenius": [
+        0,
+        4
+      ],
+      "marked_values": {
+        "F_lambda": [
+          0,
+          1
+        ],
+        "G_lambda": [
+          0,
+          0
+        ],
+        "W_0": [
+          0,
+          0
+        ],
+        "W_1": [
+          1,
+          0
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          0,
+          4
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 5,
+        "common_output_fiber_degree": 15,
+        "outer_common_fiber_coefficients": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0,
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 10
+      },
+      "n": 5,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "784ac308c431849a2c92cd35b13985771876d0a6019a47454760d3f3cd06c0dc",
+        "numerator_sha256": "96a2499adea2c69a44f1082816109f36580cc6a3490d2a843c0ca72269db362c"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 22,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          0,
+          1
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 225,
+        "G": 450,
+        "W": 45,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5[a]/(a^2-2)",
+      "field_degree": 2,
+      "lambda": [
+        0,
+        1
+      ],
+      "lambda_frobenius": [
+        0,
+        4
+      ],
+      "marked_values": {
+        "F_lambda": [
+          0,
+          1
+        ],
+        "G_lambda": [
+          0,
+          0
+        ],
+        "W_0": [
+          0,
+          0
+        ],
+        "W_1": [
+          1,
+          0
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          0,
+          4
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 45,
+        "common_output_fiber_degree": 135,
+        "outer_common_fiber_coefficients": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0,
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 90
+      },
+      "n": 15,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "6316defbdcce867df975c5b73d2fd551b8870a4221ad109b6fb2adab92362c74",
+        "numerator_sha256": "2afa56273af2a81f1363f648ec42d3cd1f14513e90be04b56e1a5ad5b962c16a"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 22,
+          "3": 3
+        },
+        "first_degree_one_point": [
+          0,
+          1
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 625,
+        "G": 1250,
+        "W": 125,
+        "outer_U": 5,
+        "outer_V": 10
+      },
+      "field_definition": "F_5[a]/(a^2-2)",
+      "field_degree": 2,
+      "lambda": [
+        0,
+        1
+      ],
+      "lambda_frobenius": [
+        0,
+        4
+      ],
+      "marked_values": {
+        "F_lambda": [
+          0,
+          1
+        ],
+        "G_lambda": [
+          0,
+          0
+        ],
+        "W_0": [
+          0,
+          0
+        ],
+        "W_1": [
+          1,
+          0
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          0,
+          4
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 125,
+        "common_output_fiber_degree": 375,
+        "outer_common_fiber_coefficients": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "outer_common_fiber_degree": 3,
+        "outer_distinct_geometric_roots": 3,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0,
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 2,
+        "strictly_excess_degree": 250
+      },
+      "n": 25,
+      "p": 5
+    },
+    {
+      "W_polynomials": {
+        "denominator_sha256": "465d674ce6bae7911e62c34c8ec4790981ae2eb73f9db75b8f8fe54a2d2c25a1",
+        "numerator_sha256": "873182d4afad048f0d7d14d5cb2272dcd7ae115ec0ef0e01fba2f43d495e6d3b"
+      },
+      "all_outer_field_fibers": {
+        "degree_histogram": {
+          "1": 46,
+          "4": 3
+        },
+        "first_degree_one_point": [
+          0,
+          1
+        ],
+        "poles_omitted": 0
+      },
+      "composition_identities": "exact PASS",
+      "degrees": {
+        "F": 49,
+        "G": 98,
+        "W": 7,
+        "outer_U": 7,
+        "outer_V": 14
+      },
+      "field_definition": "F_7[a]/(a^2-3)",
+      "field_degree": 2,
+      "lambda": [
+        0,
+        1
+      ],
+      "lambda_frobenius": [
+        0,
+        6
+      ],
+      "marked_values": {
+        "F_lambda": [
+          0,
+          1
+        ],
+        "G_lambda": [
+          0,
+          0
+        ],
+        "W_0": [
+          0,
+          0
+        ],
+        "W_1": [
+          1,
+          0
+        ],
+        "W_infinity": "infinity",
+        "W_lambda": [
+          0,
+          6
+        ]
+      },
+      "marked_zero_fiber_pitfall": {
+        "W_zero_fiber_degree": 7,
+        "common_output_fiber_degree": 28,
+        "outer_common_fiber_coefficients": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "outer_common_fiber_degree": 4,
+        "outer_distinct_geometric_roots": 4,
+        "outer_rational_roots_with_multiplicity": [
+          {
+            "multiplicity": 1,
+            "point": [
+              0,
+              0
+            ]
+          }
+        ],
+        "remaining_outer_factor_degree": 3,
+        "strictly_excess_degree": 21
+      },
+      "n": 7,
+      "p": 7
+    }
+  ],
+  "scope": "Exact known-field forward controls; no component extraction or factoring supplier.",
+  "status": "PASS"
+}
