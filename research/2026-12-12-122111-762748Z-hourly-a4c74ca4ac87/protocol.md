@@ -1,0 +1,8 @@
+# Exact squarefull reciprocal-lag checks
+
+Record the following cases before running the program. Use ordinary integer phase-coefficient histograms and reduction modulo the monic cyclotomic polynomial, so there is no floating-point comparison. The program may factor the small fixtures to check every local stationary disk. The main formula does not require such factors.
+
+* For each n in 9,25,27,49,81,225,675,1225 and each unit A in the integer list −5,−2,1,2,5, compare the original restricted sum with the shifted full Gaussian. Check the plus-only Gaussian independently; check zero if both signs are removed. Count the original admissible residues and verify the native product for their density.
+* At every prime power among the fixtures and their coprime components compare every residue disk with its predicted exact Gaussian or zero. Check the factor-or-classification logic on the written exclusion lists (), (0), (1), (−1), (−1,1), (2), (4), (6), (1,4), (4,6). When a proper native support is named verify it divides the input. When both signs remain and no factor is named compare to the product of local two-branch values, using known factors solely for this check.
+* For all admissible t modulo the fixtures and unit h in 1,2,5, verify the unit substitution and scalar phase at a=1. For m in 3,5,7,9,15,21 verify the bijection and its inverse on units modulo m², verify the original m³ phases descend (over all t modulo m³) and vanish in total for a=1 and 2.
+* Print a sorted JSON summary and run the whole suite twice. Bind final SHA-256 hashes for the implementation, protocol and output. No claim on size from these finite cases.
