@@ -1,0 +1,25 @@
+{
+  "binary": {
+    "2": {
+      "max pairs": 8,
+      "pairs": 72
+    },
+    "3": {
+      "max pairs": 6,
+      "pairs": 99
+    },
+    "7": {
+      "max pairs": 25,
+      "pairs": 320
+    },
+    "16": {
+      "max pairs": 61,
+      "pairs": 968
+    }
+  },
+  "degree_bits": 1025,
+  "exact_cases": 15,
+  "exact_mask_comparisons": 70,
+  "native_character_calls": 0,
+  "samples_per_size": 32
+}

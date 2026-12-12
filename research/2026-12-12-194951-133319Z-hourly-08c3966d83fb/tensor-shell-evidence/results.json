@@ -1,0 +1,27 @@
+{
+  "binary": {
+    "counters": {
+      "gate bits": 33,
+      "reference": 18
+    },
+    "degree_bits": 1025
+  },
+  "direct": {
+    "cases": 35,
+    "mask_comparisons": 434,
+    "ordered_words": 26219
+  },
+  "native": {
+    "joint_atoms": 16,
+    "scalar_comparisons": 24
+  },
+  "repair": {
+    "cases": 6,
+    "forced": {
+      "gate bits": 16,
+      "reference": 1,
+      "residual": 1
+    },
+    "masks": 112
+  }
+}

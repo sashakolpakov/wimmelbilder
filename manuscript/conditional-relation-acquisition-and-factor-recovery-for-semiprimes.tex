@@ -9579,6 +9579,73 @@ residue-field ranks and all six prescribed intermediate valuations
 yielded verified factors. The tests exercised small algebras, including
 a rank-eight descent to one.
 
+\paragraph{Divisor relations and collisions of elliptic sums.}
+For rational functions \(f_i\) on a smooth projective curve over
+\(\mathbb F_p\), a common-point product \(\prod_i f_i^{m_i}\) is a
+constant times a square precisely when all its valuations are even
+and its half-divisor is principal. The second condition matters on
+\(y^2=\prod_{i=1}^3(x-e_i)\): each \(x-e_i\) has even divisor but a
+nonzero two-torsion half-divisor class. Their product is \(y^2\).
+The extended local signs \(\epsilon_i\) are two-descent characters, so
+\(\epsilon_i(P+H)=\epsilon_i(P)\epsilon_i(H)\) at every point,
+including the roots and infinity. Translates of one sign therefore
+span one column. The three signs together give at most four
+characters. These consequences use the ordinary elliptic two-descent
+law. \href{https://arxiv.org/abs/1702.02255}{Bekker and Zarhin}.
+
+There is a separate relation that can be tested over \(n=pq\). For
+public curve points \(A_i\) form \(\sum_i[m_i]A_i\) by binary scalar
+multiplication with gcd-checked charts. If the sum vanishes at
+exactly one prime, the computation yields a factor. For two
+independent draws of the vector, the probability that their
+difference has this property is \(c_p+c_q-2c_{pq}\), where each
+\(c\) is the collision probability of the corresponding local or
+joint sum. Reweighting a uniform group product by any nonnegative
+function of the translated two-descent signs leaves each marginal
+uniform within each doubles coset. Thus \(c_r\le4/|E(\mathbb F_r)|\)
+even after such a selection. A target-time search needs a public
+vector distribution with a sufficiently large asymmetric collision
+probability. In the quadratic algebra
+\(\mathbb F_p[z]/(z^2-a)\), odd tensor shells instead record the
+local Frobenius eigenvalue \(\chi_p(a)\). For \(n=77,a=2\) its
+mixed CRT coefficient is 43, whereas \(z^{77}=25z\) over the
+composite. The former uses the grading factors. Finite controls
+checked 30,000 translated character entries and all 170 elements in
+the two quadratic algebras at 7 and 11.
+
+\paragraph{Sampling a signed tensor power with a binary exponent.}
+Let \(Z_i=\chi_p(X-a_i)\) be the shifted signs at one hidden uniform
+site, with pairwise unit differences between the shifts and one
+independent fill per zero. For a public twist \(\epsilon_i\in\{-1,1\}\)
+put \(H=K^{-1}\sum_{i=1}^K\epsilon_iZ_i\). A sign of mean
+\(\mathbb E H^d\) can be sampled in expected time polynomial in
+\(K,\log n,\log(2+d)\). Expand by drawing uniform coordinate
+indices; only those chosen an odd number of times contribute. For
+each step generate two independent uniform endpoints and choose
+between them fairly. Given the pairs, the current parity word is
+uniform on a translate of the binary span of their edge vectors.
+Once the endpoint graph connects, this span is the entire even
+subspace, so one can immediately draw a fresh uniform mask of the
+required final parity. Before connectivity the algorithm makes at
+most \(K\sum_{j=1}^{K-1}1/j\) pair draws in expectation.
+
+For \(b\) reports with separate masks, use the earlier shared-address
+parity sampler once on their row matrix and apply the public twists.
+The joint cost grows as \(2^{O(b)}\) times a polynomial in
+\(K,\log n\) and the largest written exponent length.
+The total absolute Walsh coefficient weight of each normalized power
+is at most one. The Weil bound on nonempty parities therefore limits
+the difference from the fair-coordinate power mean to
+\((K-1)/\sqrt p\), uniformly in \(d\). The observations return signs;
+conditioning the bank on an all-aligned word would require a
+different sampling operation. An exact census checked 26,219 index
+words. In 128 mask draws with a 1,025-bit exponent the graph
+connected within 61 pairs. A reference implementation took only the
+composite as its arithmetic input. All 72 gate tickets on two small
+semiprimes matched field enumeration using their known factors.
+Eight further two-report draws on a 92-bit composite used the
+public reference branch.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

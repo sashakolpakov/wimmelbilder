@@ -1,0 +1,475 @@
+{
+  "curves": [
+    {
+      "associativity_triples_checked": 216000,
+      "coordinates": [
+        {
+          "negative_arithmetic_translation_constants": 30,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 30,
+            "1": 30
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 24,
+              "point": [
+                0,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 25,
+              "point": [
+                25,
+                0
+              ],
+              "sign": 1
+            },
+            {
+              "extended_value": 34,
+              "point": [
+                34,
+                0
+              ],
+              "sign": -1
+            }
+          ],
+          "torsion_abscissa": 0,
+          "translated_matrix_entries_checked": 3600
+        },
+        {
+          "negative_arithmetic_translation_constants": 30,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 30,
+            "1": 30
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 34,
+              "point": [
+                0,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 11,
+              "point": [
+                25,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 9,
+              "point": [
+                34,
+                0
+              ],
+              "sign": 1
+            }
+          ],
+          "torsion_abscissa": 25,
+          "translated_matrix_entries_checked": 3600
+        },
+        {
+          "negative_arithmetic_translation_constants": 30,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 30,
+            "1": 30
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 25,
+              "point": [
+                0,
+                0
+              ],
+              "sign": 1
+            },
+            {
+              "extended_value": 50,
+              "point": [
+                25,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 11,
+              "point": [
+                34,
+                0
+              ],
+              "sign": -1
+            }
+          ],
+          "torsion_abscissa": 34,
+          "translated_matrix_entries_checked": 3600
+        }
+      ],
+      "curve_coefficient": 24,
+      "doubles_order": 15,
+      "extended_joint_kernel_equals_doubles": true,
+      "group_order": 60,
+      "joint_squareclass_rank_F2": 2,
+      "ordinary_zero_convention_counterexample": {
+        "P": [
+          0,
+          0
+        ],
+        "Q": [
+          1,
+          5
+        ],
+        "lhs": -1,
+        "rhs": 0,
+        "sum": [
+          24,
+          57
+        ],
+        "torsion_abscissa": 0
+      },
+      "prime": 59,
+      "three_coordinate_patterns": [
+        {
+          "count": 15,
+          "pattern": [
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "count": 15,
+          "pattern": [
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "count": 15,
+          "pattern": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "count": 15,
+          "pattern": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "associativity_triples_checked": 512000,
+      "coordinates": [
+        {
+          "negative_arithmetic_translation_constants": 40,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 40,
+            "1": 40
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 29,
+              "point": [
+                0,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 34,
+              "point": [
+                34,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 45,
+              "point": [
+                45,
+                0
+              ],
+              "sign": 1
+            }
+          ],
+          "torsion_abscissa": 0,
+          "translated_matrix_entries_checked": 6400
+        },
+        {
+          "negative_arithmetic_translation_constants": 40,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 40,
+            "1": 40
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 45,
+              "point": [
+                0,
+                0
+              ],
+              "sign": 1
+            },
+            {
+              "extended_value": 21,
+              "point": [
+                34,
+                0
+              ],
+              "sign": 1
+            },
+            {
+              "extended_value": 11,
+              "point": [
+                45,
+                0
+              ],
+              "sign": 1
+            }
+          ],
+          "torsion_abscissa": 34,
+          "translated_matrix_entries_checked": 6400
+        },
+        {
+          "negative_arithmetic_translation_constants": 40,
+          "rank_over_Q": 1,
+          "sign_counts": {
+            "-1": 40,
+            "1": 40
+          },
+          "special_values": [
+            {
+              "extended_value": 1,
+              "point": "O",
+              "sign": 1
+            },
+            {
+              "extended_value": 34,
+              "point": [
+                0,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 68,
+              "point": [
+                34,
+                0
+              ],
+              "sign": -1
+            },
+            {
+              "extended_value": 21,
+              "point": [
+                45,
+                0
+              ],
+              "sign": 1
+            }
+          ],
+          "torsion_abscissa": 45,
+          "translated_matrix_entries_checked": 6400
+        }
+      ],
+      "curve_coefficient": 29,
+      "doubles_order": 20,
+      "extended_joint_kernel_equals_doubles": true,
+      "group_order": 80,
+      "joint_squareclass_rank_F2": 2,
+      "ordinary_zero_convention_counterexample": {
+        "P": [
+          0,
+          0
+        ],
+        "Q": [
+          4,
+          38
+        ],
+        "lhs": -1,
+        "rhs": 0,
+        "sum": [
+          27,
+          20
+        ],
+        "torsion_abscissa": 0
+      },
+      "prime": 79,
+      "three_coordinate_patterns": [
+        {
+          "count": 20,
+          "pattern": [
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "count": 20,
+          "pattern": [
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "count": 20,
+          "pattern": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "count": 20,
+          "pattern": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "native_frobenius": {
+    "T_to_n": [
+      0,
+      25
+    ],
+    "local_all_element_frobenius_checks": 170,
+    "n": 77,
+    "native_CRT_coefficient": 43,
+    "native_CRT_requires_reference_factors": true,
+    "native_coefficient_square_mod_n": 1,
+    "native_factor_gcds": [
+      7,
+      11
+    ],
+    "one_plus_T_to_n": [
+      41,
+      29
+    ],
+    "one_plus_T_to_n_if_additive": [
+      1,
+      25
+    ],
+    "ordinary_coefficient_square_mod_n": 9,
+    "ordinary_gcds": [
+      1,
+      1
+    ],
+    "ordinary_power_coefficient": 25,
+    "ordinary_power_exponent": 38,
+    "radicand": 2,
+    "reference_native_characters": [
+      {
+        "prime": 7,
+        "sign": 1
+      },
+      {
+        "prime": 11,
+        "sign": -1
+      }
+    ]
+  },
+  "scope": "exact finite algebraic controls; no hidden-prime acquisition",
+  "status": "PASS",
+  "symmetric_dimension_controls": [
+    {
+      "k": 0,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 1,
+      "specified_involution_fixed_dimension": 1
+    },
+    {
+      "k": 1,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 2,
+      "specified_involution_fixed_dimension": 1
+    },
+    {
+      "k": 2,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 3,
+      "specified_involution_fixed_dimension": 2
+    },
+    {
+      "k": 3,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 4,
+      "specified_involution_fixed_dimension": 2
+    },
+    {
+      "k": 4,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 5,
+      "specified_involution_fixed_dimension": 3
+    },
+    {
+      "k": 5,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 6,
+      "specified_involution_fixed_dimension": 3
+    },
+    {
+      "k": 6,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 7,
+      "specified_involution_fixed_dimension": 4
+    },
+    {
+      "k": 7,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 8,
+      "specified_involution_fixed_dimension": 4
+    },
+    {
+      "k": 8,
+      "rank_one_symmetric_dimension": 1,
+      "rank_two_symmetric_dimension": 9,
+      "specified_involution_fixed_dimension": 5
+    }
+  ],
+  "total_associativity_triples": 728000,
+  "total_translated_sign_entries": 30000
+}
