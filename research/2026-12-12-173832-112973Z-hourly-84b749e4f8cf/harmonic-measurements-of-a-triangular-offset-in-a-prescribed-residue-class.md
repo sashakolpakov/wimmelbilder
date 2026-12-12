@@ -1,0 +1,79 @@
+# Harmonic measurements of a triangular offset in a prescribed residue class
+
+Alexander Kolpakov — Thanksgiving 2026
+
+Let \(n=pq\) with distinct odd primes \(5\le p<q\le2p\). The input supplies \(n\), a positive binary integer \(T\) coprime to \(n\), and **one prescribed residue** \(R\bmod T\). Put \(s=(p-1)/2\). In the experiment \(W=I-J\), where \(I,J\) are independent uniforms on \(0\le I<s-1\) and \(0\le J<s\), conditional on
+\[
+                               qW\equiv R\pmod T .
+\]
+This is the common residue that enters zero-address divisor-gap measurements with shared harmonic aliases. Write \(w=W/p\) and \(e(x)=\exp(2\pi ix)\). The following operations take no factors as input.
+
+* For \(d\) successive queries at signed binary integers \(k\), return bits with probabilities \((1+\Re e(kw))/2\) or \((1+\Im e(kw))/2\), using fresh coin randomness and the same \(w\). Frequencies and choices of component may depend on previous bits. The expected bit work is \(2^{O(d)}(1+T/n^{1/4})\) times a polynomial in the written data and the cost of supplying the decision tree.
+* For one signed binary frequency \(k\), return the bin of \(\{kw\}\) in any written rational half-open interval partition. The expected bit work is \((1+T/n^{1/4})\) times a polynomial in the written data, including its number of cuts.
+
+Both algorithms sample exactly or report that the prescribed condition is empty. In particular \(T\le n^{1/4}\exp(O(Q))\), \(Q=(\log n)^{1/4}(\log\log n)^{3/4}\), permits either operation in quarter-time for polynomial-bit parameters, polynomially many cuts and \(d=O(Q)\). The residue can also be returned from its own native distribution together with either report. The unrestricted binary frequencies distinguish these operations from evaluating a short list of low-slope cuts of \(w\) by approximation with a continuous triangle. The original zero-address law is recorded in [the random-pad address paper](https://github.com/sashakolpakov/wimmelbilder/blob/cb02e7807fdff80fd52364efd52998173b77bb43/research/2026-12-12-165035-739618Z-hourly-b8230773552c/address-bins-and-common-rank-row-reports-on-a-random-prime-pad.md).
+
+## An interval search for native multiples
+
+Set \(P_0=\lfloor\sqrt{n/2}\rfloor\) and \(L=\lceil\log_2 n\rceil\). We use an exact search which, for any signed center \(c\) and integer radius \(X\), finds the residuals \(|r|\le X\) with \(\gcd(n,c-r)\ge n^\beta\), where \(\beta=1/2-1/L>0\). On this balance promise \(n^\beta\le\sqrt{n/2}\le p\), and \(n^{\beta^2}\ge n^{1/4}/2\). Cover the residual interval by blocks with integer centers \(m\) and radius \(\lfloor n^{1/4}/8\rfloor\); handle small inputs directly. Apply the monic linear small-root theorem to \(f(x)=x+m-c\bmod n\) and \(|x|\) within this block radius. List every returned root, clip to the desired range, and test \(\gcd(n,m+x-c)\). The invoice is \(O(1+X/n^{1/4})\) times a polynomial in the bit lengths. This searches multiples of either hidden prime, however large the multiple. A proper gcd yields both primes. A gcd equal to \(n\) records a shared residual. [Cohn–Heninger, Theorem 1.1, p. 2](https://arxiv.org/pdf/1008.1284#page=2).
+
+Full factorization also costs \(F(n)=\exp(O(\sqrt{\log n\log\log n}))\) in expected bit work. We use fresh factoring randomness only on specified branches. If \(16T>P_0\), factor directly; \(F(n)\le(1+T/n^{1/4})\operatorname{polylog}n\) in this range. Given the primes, the finite progression sums below also test for an empty condition. A square input is recognized by integer square root if permitted by the balance convention. [Lenstra–Pomerance, rigorous expected factoring bound](https://doi.org/10.1090/S0894-0347-1992-1137100-0).
+
+## Conditional weights and oscillation
+
+Assume \(16T\le P_0\), so all prescribed classes occur. Compute \(a=[Rn^{-1}]_T\), with \(a=0\) for \(T=1\). For \(P=p\) take the true triangle and for \(P=n\) take a public comparison triangle. In either case restrict \(W_P\equiv Pa\bmod T\). This gives the true conditioning at \(P=p\) since \(q^{-1}R\equiv pa\bmod T\). With \(s_P=(P-1)/2\), the weights are
+\[
+ m_P(W)=s_P+W\quad(1-s_P\le W<0),\qquad
+ m_P(W)=s_P-1-W\quad(0\le W\le s_P-2),
+\]
+and zero elsewhere. For modulus \(D\le P/8\), any one residue class has total weight \(\gg P^2/D\): count its sites in \([-P/4,P/4]\), where the weights are \(\gg P\).
+
+Two bounds will also be used for arbitrary offsets modulo \(D\). On any such progression, jitter the normalized variable \(W_P/P\) by a fresh uniform on \([0,D/P]\). Its distribution has total variation distance \(O(D/P)\) from the density \(f(w)=(2-4|w|)_+\). Indeed the unnormalized step heights \(4m_P(W)/P\) on successive mesh cells differ from \(f\) by at most \(6/P+4D/P\) on support of length at most two. The unnormalized integral is \(4D\sum m_P/P^2=1+O(D/P)\), and normalization at most doubles the \(L^1\) error. In particular the original conditional mass of any interval differs from its continuous triangular mass by \(O(D/P)\), allowing either endpoint convention, by expanding and contracting its endpoints by one mesh. The same normalization estimate shows that, conditioned on the original class modulo \(T\), the further class of \(j=(W_P-Pa)/T\) modulo \(h\) has total variation \(O(hT/P)\) from uniform whenever \(hT\le P/8\).
+
+Let \(\rho\) be the centered remainder of \(kT\) modulo \(P\), and let \(\mu_P(k)=\mathbb E e(kW_P/P)\) on the specified class. Along the progression, consecutive phases differ by \(e(\rho/P)\). The sum of the absolute second differences of its unnormalized weight sequence, extended by zero, is at most \(12T\): inside the support the slopes decrease from at most \(T\) to at least \(-T\), and the first and last positive weights are at most \(T\). Double summation by parts and \(|1-e(\rho/P)|\ge4|\rho|/P\) give
+\[
+              |\mu_P(k)|\le\min(1,cT^2/|\rho|^2) .                \tag{1}
+\]
+An absolute constant \(c=32\) suffices. Moreover \(kW_P/P\equiv(\rho/T)(W_P/P-a)\pmod1\). The jitter multiplies the latter characteristic value by \(\int_0^1e(u\rho/P)\,du\), within \(\pi|\rho|/P\) of one. Multiplying this error by (1) bounds it by \(O(T/P)\), uniformly in centered \(\rho\). Consequently a shared centered residual for \(P=p,n\) gives the common approximation
+\[
+         \mu_P(k)=e(-\rho a/T)\int f(w)e((\rho/T)w)\,dw+O(T/P).    \tag{2}
+\]
+
+## Soft transcripts
+
+At dyadic heights \(H=1,2,4,\ldots\) with \(8HT<P_0\), perform the native-multiple search for each required frequency at center \(kT\) and radius \(HT\). If a proper gcd appears finish from the true CDF on the original ticket. Otherwise a residual this small is either absent for both models or is the same centered full-modulus residual for both. In the first case (1) bounds both means by \(c/H^2\); in the second case (2) bounds their difference by \(O(T/p)=O(1/H)\).
+
+A depth-\(d\) path probability expands into at most \(3^d\) such characteristic values, with coefficient absolute sum at most one. Multiplying the conditional bit probabilities proves this on each indicated path without any assumption of independence of the underlying phases. Thus each cumulative boundary in lexicographic order differs from the public one by \(O(2^d/H)\). If one retained uniform ticket is farther than this guard from every public boundary, return the public path. Otherwise double \(H\). At the first height with \(8HT\ge P_0\), factor and finish the true path on the same ticket. The chance of reaching a height after the first is \(O(\min(1,4^d/H))\) by the preceding public comparisons. Each stage costs at most \(O(6^d)(1+HT/n^{1/4})\) times polynomial bit work. There are \(O(L)\) stages. The terminal probability is \(O(4^dT/P_0)\); this pays a full factorization because \(F(n)\ll n^{1/4}\) for large inputs.
+
+The CDF computations need no list of progression sites. Split the support at zero. On a segment its contribution is a multiple of \(\sum_{j=0}^{b-1}(c+jv)z^j\), \(z=e(kT/P)\). The geometric formula and its derivative give both terms; at \(z=1\) use arithmetic sums. Otherwise \(|1-z|\ge4/P\), so certified evaluation to \(b'\) bits needs only polynomial work in the written data and \(b'\). Initial ticket and boundary enclosures of width \(O(1/H)\) preserve the reach bound. After a factor is learned, exact comparisons have a geometric tail in additional ticket precision. This proves the first operation.
+
+## One sharp harmonic
+
+Let \(K\) be the number of cuts. At the same dyadic heights search for every pair
+\[
+                    1\le h\le H,\qquad |hkT-bp|\le HT/h ,
+\]
+by complete residual-interval tests centered at \(hkT\). These tests include all small residues detecting the larger prime too. They cost \(O(H+(HT/n^{1/4})\log(2H))\) times polynomial bit work. A proper gcd again finishes the exact draw.
+
+Before any full-modulus or proper hit, the native law differs from uniform on each circular interval by \(O(L/H)\). For a direct proof use the Erdős–Turán interval inequality up to \(H\). The nonzero coefficient at index \(h\) is at most \(c/|y_h|^2\) by (1), with \(y_h\) the centered residual of \(hkT\bmod p\) divided by \(T\). Clearance excludes \(|y_h|\le1\). In a signed dyadic box \([D,2D)\times[E,2E)\) in \((h,|y_h|)\), subdivide into at most \(\max(1,DE/H)\) boxes of area at most \(H\) with side lengths at least one. A difference between two points in one box would give a tested nonzero horizontal index and a native signed residual with the forbidden product bound. Thus each occupied box, where \(4DE>H\), contributes \(O(1/(HE))\) to the weighted Fourier sum. Sum first over dyadic \(E\), then over \(O(L)\) possible \(D\). Compare the original ticket with the uniform cuts to this tolerance. The entrance probability at height \(H\) is \(O(\min(1,KL/H))\). A terminal height with \(8HT\ge P_0\) is paid as above. [Explicit Erdős–Turán interval inequality](https://www.sciencedirect.com/science/article/pii/S0022247X24004256).
+
+At the first full-modulus hit, at height \(J\), write \(\rho=hkT-bn\), \(|\rho|\le JT/h\). Then on the original progression \(W=pa+Tj\),
+\[
+                   kW/p\equiv \frac{qb\,j}{h}
+                          +\frac{\rho}{hT}(W/p-a)\pmod1 .
+\]
+Here \(hT<P_0/8\). Since \(h<q\), the subgroup generated by \(qb/h\) has the public order \(h/\gcd(b,h)\). As a new public reference take a uniform element of this subgroup plus \(\rho(w_*-a)/(hT)\) modulo one, where \(w_*\) has independent continuous density \(f\). The preceding progression estimates replace \(j\bmod h\) by uniform at cost \(O(hT/p)\). Within each occupied class the CDF discrepancy of \(W/p\) from \(f\) is \(O(hT/p)\) on every interval. The preimage of any circular bin tests at most \(2+|\rho|/(hT)\) intervals. Hence the new reference CDF differs at every boundary by \(O(JT/P_0)\). When \(\rho=0\) the reference is discrete; use the stipulated half-open bins. For all signed nonzero residuals, integrating the triangle over the preimage intervals costs \(O(h+|\rho|/T)\) rational operations per cutoff. This is \(O(J)\) and the first-hit probability bounds pay the construction.
+
+Return its label when the **same** ticket clears the new guard. Otherwise factor and finish the true CDF. For each input the first common hit is determined independently of the ticket. The probability of this repair is at most \(O(K\min(L/J,JT/P_0))\), hence at most \(O(K\sqrt{LT/P_0})\). With \(P_0\asymp\sqrt n\) and \(F(n)\le n^{1/8}\) for all sufficiently large \(n\), the expected repair cost is \(O(K\sqrt L(1+T/n^{1/4}))\) up to bit-polynomial factors. The bound uses the two same-ticket events, without multiplying their probabilities. Given \(p\), exact native cut masses reduce on each signed part of the AP to two linearly weighted floor sums, computable by Euclidean reciprocity. This proves the second operation, including isolated native atoms at cuts.
+
+## Exposing the residue and interpreting the result
+
+A native \(R\) can precede either query. If \(T\) is small enough for the conditional algorithm, put \(A=s-1,\ B=s,\ u=[A]_T,\ v=[B]_T\). For \(d=[q^{-1}R]_T\), let \(N_d\) count pairs \(0\le i<u,\ 0\le j<v\) with \(i-j\equiv d\bmod T\). Counting the two terminal partial blocks gives \(T\Pr(R)=1+(TN_d-uv)/(AB)\). Absolute relative error from uniform is at most \(T^2/(AB)\). Use uniform proposals and a public envelope \(1+\eta\), for example \(\eta=16T^2/P_0^2\). Accept immediately for a uniform ticket below \((1-\eta)/(1+\eta)\). On the remaining gate, factor, compute \(N_d\) by intersecting two cyclic intervals, and finish the exact rejection test. The \(O((T/P_0)^2)F(n)\) expected repair is covered by the same bound. The conditional algorithm may use the reported \(R\) to select its frequencies. In the direct-factor range simply generate \(I,J\).
+
+A large difference between a prescribed soft characteristic and its public comparison at precision \(\epsilon\gg T/P_0\) forces a proper root in the tested interval of radius \(O(T/\epsilon)\). It can therefore be identified arithmetically within the stated window cost. The exact sampling procedures can replace calls at adaptively selected residues on fresh records; their work is charged for every call. Several compatible residues on one record reduce to one CRT class with their least common multiple in place of \(T\). Separate single-harmonic sharp claims do not give independent access to arbitrarily many sharp rows of the same offset. In particular, an extra numerical \(W\bmod T\), if invertible, would expose \(q\bmod T\) by division into \(R\). No such mark or all-input quarter-time factoring algorithm follows here.
+
+## Finite controls
+
+The registered Python–FLINT implementation adapted the archive’s integer LLL block search to retain every candidate multiple whose gcd is large enough. It verifies an integer shortness certificate before discarding a block; an exhausted dimension or call cap raises an error. At four small balanced semiprimes the checker compared 128 adaptive path CDF entries, 640 sharp cut masses and 48 complete gcd windows with direct enumeration. The joint samplers exercised two proper-factor exits and two shared-alias repairs, and a separate fixture forced both samplers to the terminal factorization at height four. At modulus 143 an oversized address modulus gave eight nonempty and 143 empty classes. [Earlier certifying lattice implementation](https://github.com/sashakolpakov/wimmelbilder/blob/fabd8cf8503e0b2cd55a9b2b98bd93cb637d12a0/research/2026-12-12-140238-380371Z-hourly-c5cb2580b5a6/secant-decoder/lattice.py).
+
+At a 239-bit semiprime, with address modulus 16,777,216 and prescribed residue 17, the two-bit adaptive public tree returned (1,1) after 280 certified four-dimensional LLL blocks. A public sharp harmonic at the ceiling of the input divided by the address modulus returned the fourth quarter-circle bin after one such block. Its shared residual was 11,541,907. Both answers agreed with native-factor grading on the very same tickets; a factor-backend call on either run would have failed the check. A separately planted frequency recovered a proper gcd at residual −38,025 across a 33,554,433-site window in one four-dimensional block. The detected multiple does not divide the input. Seven further nonresonant windows and one shared-residual window were also checked. These are finite checks of the certificate and sampler, with FLINT used for the small factorization branches. The asymptotic factoring invoice uses the separate expected bound cited above. The earlier sharp sampler addresses the unconditioned physical site on a disclosed pad. [Single periodic address measurement](https://github.com/sashakolpakov/wimmelbilder/blob/15bd59c47f75aa230d0337119b38df77d7ff72df/research/2026-12-12-171001-743851Z-hourly-effe2b20325c/one-periodic-address-measurement-at-a-disclosed-divisor-gap-pad.md).
