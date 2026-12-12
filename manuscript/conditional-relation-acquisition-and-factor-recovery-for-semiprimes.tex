@@ -8476,6 +8476,137 @@ in the stated range and 63 signs in a wider overlapping range.
 The full-multiplicity ternary controls used the actual least powers
 \(3^{86}\) and \(3^{80}\) on the two seven-factor fixtures; four
 longer-stop brackets each isolated a single candidate.
+\paragraph{Angular reports of one site in a divisor gap.}
+Let \(d\le t<e\) be consecutive divisors of an odd \(N\), and draw
+\(X\) uniformly in the integer interval \([d,e)\). Given independent
+uniform multipliers \(A_1,\ldots,A_k\bmod P\) for any angular modulus
+\(P\ge2\), with fixed \(k\), the
+joint reports of which written intervals contain \([A_iX]_P\) have
+an exact sampler. The multipliers can be returned. Start with a
+public reference that uses one full-period integer at all coordinates.
+For a product of arcs at frequency vector \(v\), the coefficient has
+modulus at most \(\prod_i1/\max(1,|v_i|)\) using centered frequencies.
+The interval sum at \(r=\sum_i v_iA_i\bmod P\) has magnitude at most
+\(P/|r|_P\) when \(r\ne0\); the \(r=0\) terms are already in the
+reference. Round the denominators down to powers of two, then sum
+the resulting bound \(B\) by counting fixed-dimensional lattice
+points in signed dyadic boxes. For every fixed nonzero \(v\),
+\(r\) is uniform on a subgroup; zero removed, the mean of \(P/|r|_P\)
+is \(O(\log P)\). Summing the product weights gives
+\(\mathbb E B=O((1+\log P)^{k+1})\) for a single box.
+To compare a cumulative probability with its retained uniform
+threshold at distance \(\eta\) from the full-period threshold, search
+outward from \(t\) through a radius exceeding \(2B/\eta\), summed
+over its boxes. A missing endpoint certifies that the true gap is
+long enough for the reference comparison to be correct. If both
+endpoints are found, evaluate the exact restricted box count.
+Clipping the radius to \(N\) bounds the extra mean cost of the
+inverse distance by a logarithm per threshold. This prices the
+joint law in expected polynomial bit work for fixed dimension and
+written output partitions.
+
+At a balanced address \(t\asymp\sqrt N\) one may also return the
+\emph{complete integer} \(X\bmod m\) for a binary, multiplier-independent
+\(m\le N^{1/4}\). First inspect radius \(m\) about the address. If the
+gap remains unresolved, its length \(g=e-d\) is at least \(m\).
+Propose a uniform residue \(c\) and one of the \(K\) angular labels
+\(b\) uniformly; accept with probability \(m C_{c,b}/(2g)\), where
+\(C_{c,b}\) counts sites \(X=c+mz\) with label \(b\).
+Acceptance is exactly \(1/(2K)\) per attempt. The full-period reference
+in \(z\) has slopes \(mA_i\). Its half-probability differs from the
+acceptance coin by at most \(m(1+B(mA))/(2g)\). A retained threshold
+prices a local divisor search with this numerator. At this address
+one unknown-divisor block covers \(\asymp N^{1/4}\) candidates;
+the resulting expected invoice up to polynomial factors is
+\(1+\mathbb E[m(1+B(mA))]/N^{1/4}\). This returns the side label
+without enumerating the \(m\) residues. For a modulus selected using
+the observed multipliers, the expectation must retain their dependence.
+The native lattice-point implementation matched the full two-direction
+certificate \(4635/16\) and completed 309 counting calls. At a 239-bit
+native modulus, ten complete \(40\)-bit-modulus residues matched the
+reference tickets using 26 verified window blocks.
+
+\emph{Nearby multipliers.} Let \(L=\operatorname{bitlength}(N)\).
+For every \(t\le\sqrt N\), a single uniform \(A\), and written
+integer shifts \(|h_j|\le H\), the reports of
+\([(A+h_j)X]_N\) in \(m\) written arcs have an exact joint sampler of
+expected cost \((1+H)\operatorname{poly}(L,m,\text{input length})\).
+In one dimension each dyadic-box count is a difference of Euclidean
+floor sums. Use this sampler to locate \(Y=[AX]_N\) in a partition
+recording the dyadic distance \(w\) to the arc boundaries in grid sites.
+For \(s=N/e\), the second largest prime factor (counted with
+multiplicity) is at most \(s\), after separately handling primes
+and prime squares. Trial-divide through doubling bounds up to
+\(2HN/w\), retaining a full search at \(w=0\). Once all prime factors
+are available, scanning divisors through \(b\) also finds the next
+divisor: its quotient by a prime factor is at most \(b\). By \(b=s\)
+this identifies the two reciprocal endpoints around \(N/t\).
+If the budget is reached sooner and the endpoints are unresolved,
+\(|h_jX|<w\) for every report. Otherwise redraw \(X\) conditional
+on the retained multiplier and cell by floor sums and integer
+unranking. Given any \(X=x\), a boundary collar of relative width
+\(u\) has probability \(O(m(u+1/s))\), since \(\gcd(x,N)<e\).
+This pays the capped trial bound even for boundary atoms.
+Exact tests checked 242,603 occupied cells and 331,034 conditional
+site ranks, including overlapping and wrapped arcs.
+
+For arbitrary \(t\), an exact full-site sampler costs
+\(O((1+N/t)\operatorname{poly}(L))\): scan cofactors through
+\(2\lceil N/t\rceil\). This gives \(e\), and either \(d\) as well
+or \(d<t/2\). In the latter case propose a uniform \(x<e\);
+for \(0<x<t\), checking for a divisor in \([N/t,N/x)\) tests
+acceptance. The harmonic sum pays the scan. The same pair of
+half-interval reports at \(A,A+1\) becomes a factor receiver when
+one may choose all upper addresses. Its exact disagreement mean
+at a fixed site \(x\) is \(2\|x/N\|\), including for nonunits.
+For \(p\) the least prime divisor, the mean is at most \(2/p\)
+below \(t=N/p\) and above \(2/5\) at and beyond that address after
+stripping primes through 17. Sampling and binary search thus return
+and verify \(N/p\).
+
+\emph{A prescribed large lag.} Write \(h\) for the nearest integer
+to \(N(\sqrt5-1)/2\). At every address, if \(A\) is hidden, both
+half-interval bits at \(A,A+h\) can be sampled exactly with polynomial
+expected work. Here the physical disagreement is the triangular wave
+\(2|hx|_N/N\). The coefficients of \(2|x|_N/N\) are \(O(1/j^2)\),
+and \(\|j(\sqrt5-1)/2\|\ge1/(3j)\). Below \(\sqrt{N/3}\) these
+bound the count discrepancy by a harmonic sum; above it use
+\(1/j^2\le 3/N\) and sum the geometric denominator on the image
+subgroup. Together the discrepancy is \(O(L)\) on every interval.
+The small gcd bias in either individual bit can be resolved on a rare
+full-factor branch of probability \(O(N^{-1/2})\). The reference
+implementation uses Euclidean floor moments for the triangular
+sum; 1,552 inverse-CDF comparisons agreed with the physical law.
+At a balanced address a deterministic radius \(16L/\epsilon\) search
+also gives the XOR mean and the full hidden-multiplier distribution
+to \(\epsilon=N^{-1/4}/\operatorname{poly}(L)\) by divisor windows;
+on fixed-relative-gap balanced semiprimes the public reference is
+already within \(O(L/\sqrt N)\).
+If \(A\) is returned, a two-coordinate certificate also gives exact
+polynomial expected cost at every address on semiprimes and at
+\(t\ge N^\epsilon\) on all odd \(N\) for fixed \(\epsilon>0\).
+At smaller addresses the weighted frequencies can yield a verified
+factor in place of a data sample.
+
+\emph{Verified searches and public addresses.} A client using
+\(T\) fresh uniform gap sites and a fixed number \(c\) of prewritten
+addresses can be simulated without sampling the unknown true gap.
+For success probability \(\eta>0\) use a relative length mesh of
+step \(1/R\), \(R=\lceil64T/\eta\rceil\), separately for the two
+lengths about each address. One of \(O((RL)^{2c})\) interval tuples
+approximates all physical gap laws so that coupling costs at most
+\(T/R\). Run the bounded client on every candidate and verify outputs.
+For \(N=pq,\ p<q\), replace \(p\) by an integer \(u\le\sqrt N\),
+set \(v=\lceil N/u\rceil\), and mesh both \(u\) and \(v-u\).
+Inserting seams \(a+1,\lceil N/a\rceil\) for each integer
+dictionary address \(a\) gives only \(O(m+RL)\) candidates for \(m\)
+written addresses. In the run containing \(p\), the three virtual
+intervals are nested with their respective true intervals and each
+loses at most \(2/R\) in total variation. This remains valid when
+the client adaptively chooses dictionary entries or reads further
+marks on a retained site. Trying a list with verification does not
+select the truthful gap law.
+
 \paragraph{Exact signed fibers near the largest attained product.}
 In a bounded positive rational lattice polygon, let \(K\) count distinct
 products \(uv\ge n\). Its cap \(uv\ge n\) is convex. Two sites in the same
