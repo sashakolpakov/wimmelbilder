@@ -1,0 +1,11 @@
+# Independent whole review of the prime-twist reader
+
+I reviewed \`one-public-odd-order-relation-after-an-effective-prime-twist.md\`, 14533 bytes/134 lines, SHA-256 \`c27b9347789bfde8b8c3135ae8e6bb1b7a2b1987f7385b8ad536571de318f7e2\`. Reversing the two final language/conditioning edits gives exactly the previously whole-reviewed 14526 bytes/2b3dd593.
+
+I rederived the congruence table. In both maximal bases the witness for the native ramified prime has norm \(p+\ell q\) and opposite native signs. The sole relation among the odd ramified prime classes comes from \((\sqrt{-\ell N})\). The auxiliary synchronized subgroup has the stated size. In the even-discriminant case, if \((2/N)=1\) then \((2/\ell)=-1\) removes the remaining class \(T_2\). If \((2/N)=-1\), the remaining candidate \(T_2T_\ell\) has \((2N/\ell)=-1\) in both relevant cases by reciprocity. Thus no nonidentity square belongs to the synchronized kernel.
+
+I directly checked the favorable-interval hypothesis and relative error in Thorner–Zaman Theorem 1.1 and the primary printed page 164 for Tatuzawa Theorem 1. For fixed high \(C\) the former supplies a constant-fraction log-prime mass in each favorable unit class near \(x=(8N)^C\). A nonprincipal exceptional character always leaves at least an eighth of the unit classes eligible and favorable. The common Tatuzawa parameter leaves at most one exceptional discriminant among the two chosen helpers, independent of their ratio. The indicator-only race, the independence retained by the odd public keys, and the \(1-|K|/|G_2|\) held-group probability check. A rank-one relation divided by its common two-part acts surjectively on the original two-primary coordinates. The relation itself is an input to the reader.
+
+As a separate numerical check I enumerated the reduced form classes for 112 admissible small \((N,\ell)\) choices, comparing actual squares to the auxiliary kernel and counting the terminal involutions of all elements of the Sylow group. Every square intersection was trivial and every terminal count was \(|G_2|-|K|\). Source: \`check-one-relation-twist-kernel-connected-20261212.gp\`.
+
+Whole-file mathematical review passes. Reviewer: connected-relations, 2026-12-12 UTC.

@@ -1,0 +1,11 @@
+# Final author validation and public release
+
+The final source `one-public-odd-order-relation-after-an-effective-prime-twist.md` is 14,533 bytes, SHA-256 `c27b9347789bfde8b8c3135ae8e6bb1b7a2b1987f7385b8ad536571de318f7e2`. The copies in `/tmp` and at workspace root are identical. I read the entire proof and the final two precision edits: multiplicative genus characters equal one on squares, and the exact probability in (13) is conditional on the held group as well as successful relation acquisition.
+
+The proof includes a public three-of-four residue table for the helper, a favorable exceptional-character intersection of at least one eighth of the reduced residues modulo 8N, effective dyadic prime acquisition with O(log N)-bit helpers, exact maximal-order class sampling, and the synchronized two-torsion intersection criterion. The one-relation receiver costs polynomial work in its written data and has conditional success at least one half. It does not acquire the relation. The effective constants and finite small-input factoring fallback are explicit in scope, and no oracle for factoring arbitrary larger integers is used.
+
+I directly read Thorner–Zaman Theorem 1.1 from the primary arXiv PDF. I also extracted and rendered printed page 164 of Tatuzawa's original article and checked its threshold-free Theorem 1, whose bound is epsilon divided by ten times the conductor to the epsilon. A common epsilon for the two held characters gives the asserted favorable class-number bound.
+
+The parent independently read the whole proof. The connected-relations reviewer independently read all final bytes and checked the same two primary statements. Their receipt is `/tmp/one-public-odd-key-connected-relations-whole-review-20261212.md`, 2,220 bytes, SHA-256 `c6d06ba217287c2da1b22007e4151946a6be5c58abbec14895aae11fd41fe07b`. It also records an independent finite class-group check; that check is supplementary and is not a premise of the proof.
+
+These team-authored manuscript and review files are cleared for the parent's authorized research archive checkpoint. The author has copied the manuscript but has not enqueued, committed or pushed; the release agent owns those operations. No private traces or private collaborator fixtures are part of this release.
