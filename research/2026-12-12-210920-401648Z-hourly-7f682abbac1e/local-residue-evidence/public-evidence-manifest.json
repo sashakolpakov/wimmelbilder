@@ -1,0 +1,133 @@
+{
+  "source": {
+    "path": "a-single-local-residue-and-a-cyclic-linear-system-for-integer-factorization.md",
+    "sha256": "04fd6e627700f5c11de12623476d529224459c809074a351d49ec60e6a272394"
+  },
+  "files": [
+    {
+      "path": "base-mode/protocol.md",
+      "bytes": 2114,
+      "sha256": "061dff3c4f775ea45cfc49f2c47803e6e2631253887f2e9f3904b4148caaca8c"
+    },
+    {
+      "path": "base-mode/check.py",
+      "bytes": 3553,
+      "sha256": "bdb2e703c909c2a7364cec011ef7e439052a2188b0eb96d619bc1aa998a699a4"
+    },
+    {
+      "path": "base-mode/results.json",
+      "bytes": 3333,
+      "sha256": "d6e8e7f3578a60b6bb8825c067cdcade8e3002406d648bff0f8388cf8711b032"
+    },
+    {
+      "path": "base-mode/README.md",
+      "bytes": 1905,
+      "sha256": "c690bdfdea88a51f5ec97401595731f1a87b296133110451cd9c35504c337646"
+    },
+    {
+      "path": "base-mode/manifest.json",
+      "bytes": 692,
+      "sha256": "229cbd017d2072eac075bbaa78fc09637bbc0631273e64fc4139154b3aafb2d9"
+    },
+    {
+      "path": "circulant/protocol.md",
+      "bytes": 1187,
+      "sha256": "c0bdde21397969afc3d38cd01a8dcbd90d367bafd83b979ac4edb6c39c8bb3c6"
+    },
+    {
+      "path": "circulant/check.py",
+      "bytes": 2951,
+      "sha256": "6af59c80e6ea2281acea3874e809c598eb4885d47fc6123b2580b75ee2e7b8f3"
+    },
+    {
+      "path": "circulant/results.json",
+      "bytes": 1839,
+      "sha256": "ff181134ac1acfb8caf980b3e5146a4ab0fb4c1291af2aba453cf06e46b82caf"
+    },
+    {
+      "path": "circulant/README.md",
+      "bytes": 1112,
+      "sha256": "6fc5a53bacef9f5ba188217b35860f85f5f82377f5d0bfb8c36585d16c8b33be"
+    },
+    {
+      "path": "circulant/manifest.json",
+      "bytes": 692,
+      "sha256": "27ef6ca8b84d43037f4743348103ba624a422cb2696a0af16b4d0f40483f76da"
+    },
+    {
+      "path": "expanded-residues/protocol.md",
+      "bytes": 2477,
+      "sha256": "0b71450c52d24084473e9a81c9168c926d01ce5739506b5338b26fc1b6847678"
+    },
+    {
+      "path": "expanded-residues/check.py",
+      "bytes": 6239,
+      "sha256": "10a0c0ce84f4832b324c322aebe63e6c7426f1f996e6f65ebbbba1172d96461b"
+    },
+    {
+      "path": "expanded-residues/results.json",
+      "bytes": 152820,
+      "sha256": "ab0e82ac22ef5bdf69595624db9f1c045b3ad4f23469d46881ba7e3a4255e13e"
+    },
+    {
+      "path": "expanded-residues/README.md",
+      "bytes": 2656,
+      "sha256": "fabf1d1d5f861e323310b44eb61dd63a7bfd067aa10da0d6d1c99d217f46af4b"
+    },
+    {
+      "path": "expanded-residues/manifest.json",
+      "bytes": 778,
+      "sha256": "73eaaa18395c2270aebac0da5e506048cfb94771e58ca405369ccc51aaf19e1f"
+    },
+    {
+      "path": "real-spectrum/protocol.md",
+      "bytes": 1688,
+      "sha256": "f30389adac3a2862099e881c32c03c88bd1b7167a8c5ac1d3784e1481c81c6c4"
+    },
+    {
+      "path": "real-spectrum/check.py",
+      "bytes": 3950,
+      "sha256": "b73fb598b9d09b19345a9d8e84674cfc086cd9bd5e126ebebc03cdb002fe76b7"
+    },
+    {
+      "path": "real-spectrum/results.json",
+      "bytes": 17232,
+      "sha256": "f8565d5c266d71615454fb83660af02935abc7cdf4bd455f50e02f6dd5f0e0c7"
+    },
+    {
+      "path": "real-spectrum/README.md",
+      "bytes": 2728,
+      "sha256": "b3923cea68f900bc39a3b17f267734d5f964021e36c3312d321de324a3d0ab0a"
+    },
+    {
+      "path": "real-spectrum/manifest.json",
+      "bytes": 768,
+      "sha256": "1fc3d08f25c6d223cc8ada2093889d96c1004490b39b80a602b1becc2daee6f1"
+    },
+    {
+      "path": "global-progressions/protocol.md",
+      "bytes": 623,
+      "sha256": "dbbb25a3178916fe72f00911a6ec076a710fb27a53200743a1321056b2069627"
+    },
+    {
+      "path": "global-progressions/check.py",
+      "bytes": 5192,
+      "sha256": "121a3944f3fba19323c6d46ed28f3459d20c4bcf151607c540ca398d6d80e4c2"
+    },
+    {
+      "path": "global-progressions/results.json",
+      "bytes": 236,
+      "sha256": "12f8372474c1eee64fd45b8abac35767ab5d885f4c3d1d6b49146f34979fd513"
+    },
+    {
+      "path": "reviews/conductor-independent-whole-review.md",
+      "bytes": 4244,
+      "sha256": "8e9b1589db1ae05aa8ca0a3b8f85b6402ec61daae4ed893a26b9597731886f45"
+    },
+    {
+      "path": "reviews/connected-independent-whole-review.md",
+      "bytes": 3041,
+      "sha256": "3764aacadfbd98368c2723e9303e05fabc858d4ccddf9e2f565e9d68a2f3d771"
+    }
+  ]
+}

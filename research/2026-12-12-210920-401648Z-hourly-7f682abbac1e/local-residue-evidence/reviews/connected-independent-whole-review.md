@@ -1,0 +1,15 @@
+# Independent mathematical review
+
+I read the complete 14,585-byte, 96-line manuscript `a-single-local-residue-and-a-cyclic-linear-system-for-integer-factorization.md`, SHA-256 `4a1aebec05da8804b98617185be628d39f4b04209771b4db3186724a054f46a1`. The mathematical proof passes.
+
+The Laurent residue uses the single negative monomial from the characteristic-power expansion. The formula for the quadratic mark requires the stated unit guard, and its literal specialization at a=1 is distinguished. The integral cyclic projector, including local multiplicities, fixes the indicated scalar in every solution modulo n². The semiprime inverse-constant formula and the raw geometric-sum signs agree with the native root calculation.
+
+For the fixed-dimensional lattice contraction the numerator weights remain public units under intrinsic lattice coordinates. Every primitive denominator vector gives a nonzero polynomial at each remaining native prime. Trial division and the stated finite scan ensure a simultaneous unit deformation direction or return a proper divisor. The Laurent order is bounded by the fixed dimension, so constant-term extraction and binary exponentiation have polynomial bit cost. This applies to the finite lattice sum including address multiplicities.
+
+The real concentration window accounts for both the precision and the numerator n. For the prescribed large odd multiple each grid point is separated from the cutoff; the comparison rational has reduced denominator dividing n and is strictly between zero and one. Coprimality of the true constant coefficient's denominator yields the stated quadratic lower bound on its bit length. The small-algebra limitation uses the minimal field degree of a nontrivial native root of unity even for nonreduced quotients. This receipt covers the proof; the separately registered numerical replays have their own provenance.
+
+## Final whole-file binding
+
+The 16,994-byte, 108-line final manuscript has SHA-256 `04fd6e627700f5c11de12623476d529224459c809074a351d49ec60e6a272394`. I read these complete bytes. The scope of the earlier proof review is preserved, and the new progression algorithm passes.
+
+For the parity class t=e+2i, the geometric k-progression indeed has floor((2si+J₀+(2−k₀)n)/(2n)) terms. Removing the affine quotient qi+c gives the displayed rectangle and strict-triangle terms. Splitting a strict triangle of width u+v gives T_u+(xz)^u T_v+x^u G_v(x)G_u(z), with z=y^q, which justifies binary concatenation over any commutative ring. For the normalized complement, the number of columns in row j is floor((d j+d−B′+A′−1)/A′). This includes integer-boundary ties and stays within the rectangle. The nonempty H>0 case forces A′>0. Empty width contributes zero directly by the defining sum. Swapping axes reduces the denominator by the Euclidean algorithm, with polynomial binary exponent lengths throughout. The finite paragraph distinguishes these actual progression controls from the open local extraction. No substantive correction is required.

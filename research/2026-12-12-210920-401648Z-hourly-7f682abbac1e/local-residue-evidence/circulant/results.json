@@ -1,0 +1,105 @@
+{
+  "counts": {
+    "exceptional ties": 1,
+    "native coefficient checks": 1063,
+    "raw norm valuations": 78,
+    "semiprime constant-coefficient splits": 6,
+    "weighted proper split": 117,
+    "weighted total gcd": 54,
+    "weighted unit gcd": 63
+  },
+  "rows": [
+    {
+      "branches": {
+        "proper split": 1,
+        "unit gcd": 2
+      },
+      "constant": 2,
+      "exponent": 256,
+      "n": 15
+    },
+    {
+      "branches": {
+        "proper split": 2,
+        "unit gcd": 3
+      },
+      "constant": 19,
+      "exponent": 512,
+      "n": 21
+    },
+    {
+      "branches": {
+        "total gcd": 15
+      },
+      "constant": 1,
+      "exponent": 1024,
+      "n": 25
+    },
+    {
+      "branches": {
+        "proper split": 7,
+        "total gcd": 2,
+        "unit gcd": 6
+      },
+      "constant": 3,
+      "exponent": 2048,
+      "n": 35
+    },
+    {
+      "branches": {
+        "proper split": 6,
+        "total gcd": 3
+      },
+      "constant": 29,
+      "exponent": 2048,
+      "n": 45
+    },
+    {
+      "branches": {
+        "proper split": 13,
+        "total gcd": 4,
+        "unit gcd": 10
+      },
+      "constant": 31,
+      "exponent": 4096,
+      "n": 55
+    },
+    {
+      "branches": {
+        "proper split": 9,
+        "total gcd": 6
+      },
+      "constant": 4,
+      "exponent": 4096,
+      "n": 63
+    },
+    {
+      "branches": {
+        "proper split": 15
+      },
+      "constant": 67,
+      "exponent": 8192,
+      "n": 75
+    },
+    {
+      "branches": {
+        "proper split": 22,
+        "total gcd": 8,
+        "unit gcd": 15
+      },
+      "constant": 30,
+      "exponent": 8192,
+      "n": 77
+    },
+    {
+      "branches": {
+        "proper split": 42,
+        "total gcd": 16,
+        "unit gcd": 27
+      },
+      "constant": 87,
+      "exponent": 32768,
+      "n": 133
+    }
+  ]
+}

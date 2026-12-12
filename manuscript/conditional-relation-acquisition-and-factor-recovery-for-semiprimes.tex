@@ -9843,6 +9843,62 @@ the first positive occupied weight at any native prime is at most
 multipoint evaluation price this particular interval test at
 \(\widetilde O(\sqrt K)\) ring operations.
 
+\subsubsection*{One local residue of a cyclic resolvent}
+
+Fix a native prime power \(h=r^v\parallel n\), and put \(m=n/h\). At
+\(T=1+Z\), the entire negative part of \(Q_n=T^n/(T^n-1)\) in
+characteristic \(r\) is \(Z^{-h}/m\), by Frobenius applied to
+\(T^m/(T^m-1)\). For units \(a,1-a\) modulo \(n\), this gives
+\[
+ \operatorname{res}_{T=1}Q_n\left(\frac{dT}{T}
+                  -\frac{(1-a)dT}{T^2-a}\right)
+            =\frac{1-\chi_r(a)^v}{m}.
+\]
+Indeed partial fractions in the two roots of \(t^2=a\) reduce the
+coefficient at degree \(h-1\) to \(t^h/t=\chi_r(a)^v\) in the
+second term. A common scalar with these residues gives a proper gcd
+with constant probability for random units after power checks.
+Specializing \(a=1\) at a native prime instead gives residue \(1/m\).
+
+There is a factor-blind computation with numerical dimension \(n\).
+Let \(S\) be the cyclic shift of length \(n\), take \(M=2n^3\),
+and set \(A=n-(S-1)^M\). Locally, \(nA^{-1}\) is integral and
+reduces modulo \(r^v\) to the subgroup average
+\(e=m^{-1}\sum_{j=0}^{m-1}S^{hj}\). On this summand \((S-1)^h\)
+is divisible by \(r\), while on the complement \(S-1\) is invertible.
+Set \(V_0=1-a^{(n-1)/2}\),
+\(V_{-j}=(a-1)a^{(j-1)/2}\) for odd \(0<j<n\), and all other
+entries to zero. All solutions to \(AY=nV\bmod n^2\) have the same
+reduction modulo \(n\). The zeroth coordinate has the local residue
+above. For \(n=35,a=2\), a dense solve returned \(21\), exposing
+\(7\). Using powers of two \(M\ge n^2\), two finite suites checked
+724 native comparisons for this scalar and 1,063 cyclic coefficients
+of the projector. The dense solver takes no factors as input.
+Independent expansions at the identity checked 179 native residues,
+and 284 finite-pole expansions included 12 coalescing roots.
+
+Several global quantities can be computed with fewer operations. At
+\(T=0\) a coefficient of any binary index reduces to an indicator
+and a finite geometric sum. On an arithmetic progression, a
+weighted lattice triangle can be evaluated by Euclidean division
+without inverting geometric ratios. The reference implementation
+summed \(2^{158}+23\) addresses modulo \(1000036000099\), obtaining
+\(88637271692\). Weighted sums over lattice points of a bounded
+rational polytope also have polynomial cost in fixed dimension. \href{https://arxiv.org/abs/math/0211146}{Barvinok and
+Woods, \emph{Short rational generating functions for lattice point
+problems}.} For \(M=2n^3\), averaging the complex eigenvalues of
+\(nA^{-1}\) gives a real constant coefficient within
+\(\exp(-c n^2)\) of \((1+2\lfloor n/6\rfloor)/n\) for an absolute
+\(c>0\) and large odd \(n\). The transition occurs near the
+frequency fraction \(1/6\); the grid stays at least \(1/(6n)\)
+from it on the half-circle. The exact average has denominator
+coprime to \(n\) and therefore differs from that fraction. Rational
+separation gives \(\Omega(n^2)\) bits for its reduced denominator.
+The native residue itself takes \(O(\log n)\) bits. Computing one
+coordinate of the succinct cyclic system at the target cost remains open.
+The real calculation was checked against 48 full spectral means and
+five exact rational inversions at numerical sizes.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

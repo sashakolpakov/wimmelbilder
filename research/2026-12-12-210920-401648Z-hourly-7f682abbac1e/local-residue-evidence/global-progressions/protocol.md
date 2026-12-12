@@ -1,0 +1,3 @@
+# Public arithmetic-progression control
+
+Compare a division-free, weighted Euclidean lattice-triangle recursion to explicit integer-point enumeration on small cases, including nonunits and composite moduli. For the global expansion of the differential at zero, check finite weighted progressions against coefficients obtained by formal polynomial division modulo n. Use a binary-length progression with a large step, verify concatenation across a split and print the scalar. Record the counts, fixed configuration and program. These tests concern global coefficient aggregates, without evaluating a native Laurent residue.

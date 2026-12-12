@@ -1,0 +1,143 @@
+{
+  "rows": [
+    {
+      "M": 256,
+      "counts": {
+        "characteristic-three comparisons": 8,
+        "confluent addresses": 6,
+        "native full-polynomial comparisons": 16,
+        "proper gcd": 4,
+        "total gcd": 2,
+        "unit addresses": 8,
+        "unit gcd": 2
+      },
+      "n": 15
+    },
+    {
+      "M": 512,
+      "counts": {
+        "a^n=1 distinct from 1": 4,
+        "characteristic-three comparisons": 12,
+        "confluent addresses": 8,
+        "native full-polynomial comparisons": 24,
+        "proper gcd": 6,
+        "total gcd": 3,
+        "unit addresses": 12,
+        "unit gcd": 3
+      },
+      "n": 21
+    },
+    {
+      "M": 1024,
+      "counts": {
+        "confluent addresses": 5,
+        "native full-polynomial comparisons": 20,
+        "proper gcd": 16,
+        "repeated prime comparisons": 20,
+        "total gcd": 4,
+        "unit addresses": 20
+      },
+      "n": 25
+    },
+    {
+      "M": 2048,
+      "counts": {
+        "confluent addresses": 10,
+        "native full-polynomial comparisons": 48,
+        "proper gcd": 12,
+        "total gcd": 6,
+        "unit addresses": 24,
+        "unit gcd": 6
+      },
+      "n": 35
+    },
+    {
+      "M": 2048,
+      "counts": {
+        "characteristic-three comparisons": 24,
+        "confluent addresses": 18,
+        "native full-polynomial comparisons": 48,
+        "proper gcd": 20,
+        "repeated prime comparisons": 24,
+        "total gcd": 4,
+        "unit addresses": 24
+      },
+      "n": 45
+    },
+    {
+      "M": 4096,
+      "counts": {
+        "a^n=1 distinct from 1": 16,
+        "confluent addresses": 14,
+        "native full-polynomial comparisons": 80,
+        "proper gcd": 20,
+        "total gcd": 10,
+        "unit addresses": 40,
+        "unit gcd": 10
+      },
+      "n": 55
+    },
+    {
+      "M": 4096,
+      "counts": {
+        "a^n=1 distinct from 1": 12,
+        "characteristic-three comparisons": 36,
+        "confluent addresses": 24,
+        "native full-polynomial comparisons": 72,
+        "proper gcd": 30,
+        "repeated prime comparisons": 36,
+        "total gcd": 6,
+        "unit addresses": 36
+      },
+      "n": 63
+    },
+    {
+      "M": 8192,
+      "counts": {
+        "characteristic-three comparisons": 40,
+        "confluent addresses": 30,
+        "native full-polynomial comparisons": 80,
+        "proper gcd": 32,
+        "repeated prime comparisons": 40,
+        "total gcd": 8,
+        "unit addresses": 40
+      },
+      "n": 75
+    },
+    {
+      "M": 8192,
+      "counts": {
+        "confluent addresses": 16,
+        "native full-polynomial comparisons": 120,
+        "proper gcd": 30,
+        "total gcd": 15,
+        "unit addresses": 60,
+        "unit gcd": 15
+      },
+      "n": 77
+    },
+    {
+      "M": 32768,
+      "counts": {
+        "confluent addresses": 24,
+        "native full-polynomial comparisons": 216,
+        "proper gcd": 54,
+        "total gcd": 27,
+        "unit addresses": 108,
+        "unit gcd": 27
+      },
+      "n": 133
+    }
+  ],
+  "summary": {
+    "a^n=1 distinct from 1": 32,
+    "characteristic-three comparisons": 120,
+    "confluent addresses": 155,
+    "native full-polynomial comparisons": 724,
+    "proper gcd": 224,
+    "repeated prime comparisons": 120,
+    "total gcd": 85,
+    "unit addresses": 372,
+    "unit gcd": 63
+  }
+}
