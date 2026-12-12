@@ -1,0 +1,5 @@
+# Author review and public clearance
+
+I reviewed the 8,038-byte report with SHA-256 `2b95f3f03cd625aab89f4cb881b8d6febf78c49edb98eb3092c82400e45b4333`. Every numerical entry in the twelve rows, including every splitting-prime label, was checked against the independently generated replay. The twelve primary output files and the entire replay summary reproduced byte for byte in a second fresh directory. All 276 retained image-element orders were also checked in GP by annihilation and prime-divisor nonidentity tests. The full invariant factor classifications rely on GRH because the separate full-certification checks all reached their one-second caps. The first 12 draw positions, one per input, are shared across arms; the two strategies deliberately use the same twelve previously investigated inputs.
+
+The 7 pre-run pins are in freeze.json, the 12 post-primary pins in primary/lock.json. The per-field group computations came afterwards. The release comprises team-owned study files and the previously published integer fixtures and arithmetic programs. It contains no private factor key and is cleared for the authorized archive checkpoint.

@@ -1,0 +1,399 @@
+[
+  {
+    "index": 0,
+    "N": 175674564248723,
+    "bits": 48,
+    "first": 5,
+    "last": 149,
+    "fixed_probes": 1,
+    "spread_probes": 33,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 773,
+      "relations": 12,
+      "nonidentity": 12,
+      "splits": 11,
+      "union": [
+        12986783,
+        13527181
+      ]
+    },
+    "spread": {
+      "raw": 705,
+      "relations": 5,
+      "nonidentity": 5,
+      "splits": 5,
+      "union": [
+        12986783,
+        13527181
+      ]
+    },
+    "successes": [
+      5,
+      13,
+      19,
+      67,
+      97
+    ],
+    "splitting_helpers": [
+      5,
+      13,
+      19,
+      67,
+      97
+    ]
+  },
+  {
+    "index": 1,
+    "N": 209477389952009,
+    "bits": 48,
+    "first": 59,
+    "last": 149,
+    "fixed_probes": 15,
+    "spread_probes": 33,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 1289,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 869,
+      "relations": 1,
+      "nonidentity": 1,
+      "splits": 1,
+      "union": [
+        13738297,
+        15247697
+      ]
+    },
+    "successes": [
+      71
+    ],
+    "splitting_helpers": [
+      71
+    ]
+  },
+  {
+    "index": 2,
+    "N": 184578607050307,
+    "bits": 48,
+    "first": 5,
+    "last": 149,
+    "fixed_probes": 1,
+    "spread_probes": 33,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 173,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 911,
+      "relations": 1,
+      "nonidentity": 1,
+      "splits": 1,
+      "union": [
+        13107767,
+        14081621
+      ]
+    },
+    "successes": [
+      149
+    ],
+    "splitting_helpers": [
+      149
+    ]
+  },
+  {
+    "index": 3,
+    "N": 197135467717351,
+    "bits": 48,
+    "first": 11,
+    "last": 179,
+    "fixed_probes": 3,
+    "spread_probes": 39,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 524,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 484,
+      "relations": 2,
+      "nonidentity": 2,
+      "splits": 1,
+      "union": [
+        13071887,
+        15080873
+      ]
+    },
+    "successes": [
+      41,
+      67
+    ],
+    "splitting_helpers": [
+      67
+    ]
+  },
+  {
+    "index": 4,
+    "N": 259857296668243,
+    "bits": 48,
+    "first": 5,
+    "last": 109,
+    "fixed_probes": 1,
+    "spread_probes": 27,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 376,
+      "relations": 12,
+      "nonidentity": 10,
+      "splits": 10,
+      "union": [
+        15788023,
+        16459141
+      ]
+    },
+    "spread": {
+      "raw": 563,
+      "relations": 2,
+      "nonidentity": 1,
+      "splits": 1,
+      "union": [
+        15788023,
+        16459141
+      ]
+    },
+    "successes": [
+      5,
+      59
+    ],
+    "splitting_helpers": [
+      5
+    ]
+  },
+  {
+    "index": 5,
+    "N": 194371673179553,
+    "bits": 48,
+    "first": 5,
+    "last": 163,
+    "fixed_probes": 1,
+    "spread_probes": 36,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 1619,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 955,
+      "relations": 2,
+      "nonidentity": 2,
+      "splits": 2,
+      "union": [
+        13809937,
+        14074769
+      ]
+    },
+    "successes": [
+      53,
+      101
+    ],
+    "splitting_helpers": [
+      53,
+      101
+    ]
+  },
+  {
+    "index": 6,
+    "N": 12221923525298337127,
+    "bits": 64,
+    "first": 5,
+    "last": 181,
+    "fixed_probes": 1,
+    "spread_probes": 40,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 1330,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 749,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "successes": [],
+    "splitting_helpers": []
+  },
+  {
+    "index": 7,
+    "N": 16811179393341315443,
+    "bits": 64,
+    "first": 5,
+    "last": 97,
+    "fixed_probes": 1,
+    "spread_probes": 23,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 1173,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 749,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "successes": [],
+    "splitting_helpers": []
+  },
+  {
+    "index": 8,
+    "N": 13237336019365085533,
+    "bits": 64,
+    "first": 7,
+    "last": 199,
+    "fixed_probes": 2,
+    "spread_probes": 44,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 1336,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 1850,
+      "relations": 1,
+      "nonidentity": 1,
+      "splits": 1,
+      "union": [
+        3419847593,
+        3870738581
+      ]
+    },
+    "successes": [
+      41
+    ],
+    "splitting_helpers": [
+      41
+    ]
+  },
+  {
+    "index": 9,
+    "N": 12976013480875952737,
+    "bits": 64,
+    "first": 5,
+    "last": 101,
+    "fixed_probes": 1,
+    "spread_probes": 24,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 603,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 787,
+      "relations": 1,
+      "nonidentity": 1,
+      "splits": 1,
+      "union": [
+        3519801029,
+        3686575853
+      ]
+    },
+    "successes": [
+      7
+    ],
+    "splitting_helpers": [
+      7
+    ]
+  },
+  {
+    "index": 10,
+    "N": 14545589449231660627,
+    "bits": 64,
+    "first": 5,
+    "last": 137,
+    "fixed_probes": 1,
+    "spread_probes": 31,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 324,
+      "relations": 12,
+      "nonidentity": 11,
+      "splits": 5,
+      "union": [
+        3730890299,
+        3898691273
+      ]
+    },
+    "spread": {
+      "raw": 695,
+      "relations": 2,
+      "nonidentity": 2,
+      "splits": 1,
+      "union": [
+        3730890299,
+        3898691273
+      ]
+    },
+    "successes": [
+      5,
+      11
+    ],
+    "splitting_helpers": [
+      11
+    ]
+  },
+  {
+    "index": 11,
+    "N": 14309684676357286589,
+    "bits": 64,
+    "first": 11,
+    "last": 167,
+    "fixed_probes": 3,
+    "spread_probes": 37,
+    "spread_preprocessing": [],
+    "fixed": {
+      "raw": 649,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "spread": {
+      "raw": 610,
+      "relations": 0,
+      "nonidentity": 0,
+      "splits": 0,
+      "union": []
+    },
+    "successes": [],
+    "splitting_helpers": []
+  }
+]
