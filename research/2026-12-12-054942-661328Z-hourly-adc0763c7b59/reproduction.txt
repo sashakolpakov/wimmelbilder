@@ -1,0 +1,29 @@
+Prerequisites: Python with SymPy. The two earlier public evidence packages used by the primary computation are:
+
+SPREAD, providing the 144 archived Haar forms and integer class arithmetic
+https://github.com/sashakolpakov/wimmelbilder/tree/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c
+
+NORMS, providing the integral native-tag and gcd-free square-dependency functions
+https://github.com/sashakolpakov/wimmelbilder/tree/558e33798fb03e6ce0d85d1d380c1443731454b8/research/2026-12-12-053657-404450Z-hourly-2259cd8e5814
+
+Run:
+    python3 run_protected.py SPREAD NORMS --workers 3 > records-replayed.json
+    cmp records-replayed.json records.json
+    python3 summarize_protected.py records.json > summary-replayed.json
+    cmp summary-replayed.json summary.json
+
+The worker count only changes parallelism. The output records all public and half forms. Word positions 0 through 767 order first by helper (as in the spread lock), then by exponent index. Basis indices refer to the ordinary square-dependency basis listed for the same arm and input. The paired_counts table enumerates a common 12-bit seed change applied to both arms.
+
+To perform the invariant calculation with no private input files, put only original_verifier.py (from SPREAD) and replay_parity.py (from NORMS) in a clean module directory MODULES. The script reads the public key file and these arithmetic modules.
+
+    python3 public_zero_masks.py public_keys.json MODULES MODULES --workers 3 > public-replayed.json
+    cmp public-replayed.json public_zero_masks.json
+
+To run the independent GP/number-field verification on the original draws (Python, SymPy and PARI/GP), run:
+
+    python3 independent_protected_replay.py SPREAD > independent-replayed.json
+    cmp independent-replayed.json independent_protected_replay.json
+    python3 compare_independent_banks.py records.json independent-replayed.json > comparison-replayed.json
+    cmp comparison-replayed.json independent_comparison.json
+    python3 compare_public_zero_masks.py public_keys.json public_zero_masks.json independent-replayed.json > zero-check.json
+    cmp zero-check.json public_zero_comparison.json

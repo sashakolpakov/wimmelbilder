@@ -1,0 +1,442 @@
+{
+  "input_count": 12,
+  "by_arm": {
+    "powers": {
+      "words": 9216,
+      "units": 9216,
+      "basis_dimension": 18,
+      "seed_rank": 0,
+      "zero_mask_dimension": 18,
+      "invariant_inputs": 4,
+      "actual_inputs": 4,
+      "actual_mixed_vectors": 9,
+      "public_gcd_inputs": 0
+    },
+    "odd": {
+      "words": 9216,
+      "units": 9216,
+      "basis_dimension": 46,
+      "seed_rank": 34,
+      "zero_mask_dimension": 12,
+      "invariant_inputs": 3,
+      "actual_inputs": 4,
+      "actual_mixed_vectors": 24,
+      "public_gcd_inputs": 0
+    }
+  },
+  "actual_contingency": {
+    "neither": 7,
+    "powers_only": 1,
+    "odd_only": 1,
+    "both": 3
+  },
+  "conditional_count_moments": {
+    "mean_powers": "4/1",
+    "mean_odd": "7/2",
+    "variance_powers": "0/1",
+    "variance_odd": "1/4",
+    "covariance": "0/1",
+    "mean_difference": "-1/2",
+    "variance_difference": "1/4",
+    "variance_union": "0/1",
+    "mean_union": "5/1"
+  },
+  "inputs": [
+    {
+      "N": 175674564248723,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 2,
+        "seed_rank": 0,
+        "kernel_dimension": 2,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 13,
+        "seed_rank": 10,
+        "kernel_dimension": 3,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          12986783,
+          13527181
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "N": 209477389952009,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 2,
+        "seed_rank": 0,
+        "kernel_dimension": 2,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          13738297,
+          15247697
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 184578607050307,
+      "joint_both": "1/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 8,
+        "seed_rank": 0,
+        "kernel_dimension": 8,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          13107767,
+          14081621
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 17,
+        "seed_rank": 12,
+        "kernel_dimension": 5,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          13107767,
+          14081621
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "N": 197135467717351,
+      "joint_both": "1/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 5,
+        "seed_rank": 0,
+        "kernel_dimension": 5,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          13071887,
+          15080873
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 14,
+        "seed_rank": 11,
+        "kernel_dimension": 3,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          13071887,
+          15080873
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "N": 259857296668243,
+      "joint_both": "1/2",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 1,
+        "seed_rank": 0,
+        "kernel_dimension": 1,
+        "invariant_mixed": true,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          15788023,
+          16459141
+        ],
+        "conditional_probability": [
+          1,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 1,
+        "seed_rank": 1,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": true,
+        "public_gcds": [],
+        "actual_mixed_gcds": [
+          15788023,
+          16459141
+        ],
+        "conditional_probability": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "N": 194371673179553,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 1,
+        "seed_rank": 0,
+        "kernel_dimension": 1,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 12221923525298337127,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 16811179393341315443,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 13237336019365085533,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 12976013480875952737,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 14545589449231660627,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "N": 14309684676357286589,
+      "joint_both": "0/1",
+      "conditional_covariance": "0/1",
+      "powers": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      },
+      "odd": {
+        "dimension": 0,
+        "seed_rank": 0,
+        "kernel_dimension": 0,
+        "invariant_mixed": false,
+        "actual_hit": false,
+        "public_gcds": [],
+        "actual_mixed_gcds": [],
+        "conditional_probability": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}
