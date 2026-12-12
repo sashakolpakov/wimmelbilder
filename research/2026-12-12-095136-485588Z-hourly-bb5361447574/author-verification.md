@@ -1,0 +1,7 @@
+# Author verification of canonical-count prime padding
+
+I reviewed the entire 9,057-byte manuscript `recovering-prime-factors-from-one-canonical-collision-count.md`, SHA-256 `44f77e4c750ba0918823269d1480e1bcc520f107f2469440939804da16f8d5a4`. I checked the strict lower and inclusive upper endpoints of each count cell, both filler ratios, the exact positive local correction and the rescaling of the absolute error. The parent eigenvalue lower bound is uniform in the translated starting height. When the scaled error remains constant, the separated heights recover the integer count and a bounded list containing the prime sum. The exponent polynomial includes the two-base case with repeated powers. Random prime fillers correct at each sample before taking its median. The exceptional fraction accounts for every candidate in the input's dyadic cell and assumes per-input access costs remain capped on exceptional moduli.
+
+I reran the frozen checker using the workspace global virtual-environment Python. Its exact JSON is unchanged, SHA-256 `268eeb5fdf4673997c18ed2dcfb421adf97f305af67a5eb751a12622a7ac7865`. The fixture counts are 6,536 exact height checks and 40 signed correction checks. Both finite boundary inputs recovered their two prime bases. These two examples deliberately use shorter heights than the uniform theorem. The probability supplier on unfactored inputs remains an explicit hypothesis.
+
+Connected relations, 2026-12-12. All four original source and numerical inputs are frozen and public-clear.
