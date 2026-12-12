@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "semiprimes": [
+    {
+      "name": "near_100",
+      "p": 101,
+      "q": 131,
+      "samples": 8192,
+      "seed": 120126100
+    },
+    {
+      "name": "near_1000",
+      "p": 1009,
+      "q": 1301,
+      "samples": 8192,
+      "seed": 1201261000
+    },
+    {
+      "name": "near_4000",
+      "p": 4001,
+      "q": 5003,
+      "samples": 4096,
+      "seed": 1201264000
+    }
+  ],
+  "window_rules": [
+    {
+      "name": "wide",
+      "lo": "ceil(X/2)",
+      "hi": "X"
+    },
+    {
+      "name": "lower",
+      "lo": "ceil(X/2)",
+      "hi": "floor(3X/4)"
+    },
+    {
+      "name": "upper_narrow",
+      "lo": "floor(7X/8)",
+      "hi": "min(X,lo+max(8,floor(X/32))-1)"
+    }
+  ],
+  "tiny_exhaustive": {
+    "name": "tiny_323",
+    "p": 17,
+    "q": 19,
+    "windows": [
+      {
+        "name": "wide",
+        "lo": 9,
+        "hi": 17
+      }
+    ]
+  },
+  "candidate_rule": "Positive odd nonsquare integers r in the inclusive interval. I/4 consists of positive odd nonsquare integers r with lo <= 4*r <= hi.",
+  "random_law": "For each semiprime, build the external squarefree period P for the union of all requested candidates; draw k uniformly from [0,P) using Python random.Random(seed), and set H=1+N*k. All requested readings use the same H in each draw.",
+  "planned_outputs": [
+    "results.json",
+    "receipt.md",
+    "hashes.json"
+  ]
+}
