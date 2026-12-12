@@ -1,0 +1,303 @@
+{
+  "auxiliary_prime_pool": [
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199,
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241,
+    251
+  ],
+  "counts": {
+    "base_rank_cutoffs": 1575,
+    "coverage_masks_tested": 8397,
+    "near_window_coverage_cases": 1771,
+    "near_window_pair_jumps": 645,
+    "ordered_draw_cases": 3542,
+    "receiver_moduli": 21,
+    "trivial_coprime_above_sqrt": 131,
+    "trivial_coprime_below_sqrt": 121,
+    "two_sided_rank_corrections": 1332,
+    "unordered_product_injectivity_cases": 1771
+  },
+  "exception_support_control": {
+    "actual_bad_probability": "37/253",
+    "bands": [
+      {
+        "all_exceptions": 34,
+        "binary_exponent": 48,
+        "sampled_exceptions": 17,
+        "sampled_moduli": 114
+      },
+      {
+        "all_exceptions": 40,
+        "binary_exponent": 49,
+        "sampled_exceptions": 20,
+        "sampled_moduli": 139
+      }
+    ],
+    "dyadic_exception_numerator_bound": "74/253",
+    "maximum_atom": "1/253",
+    "native_n": 35
+  },
+  "pad": {
+    "M": 1980693,
+    "base": 9,
+    "primes": [
+      19,
+      13,
+      11
+    ]
+  },
+  "pairs_per_native_fixture": 253,
+  "receiver_controls": [
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 5,
+      "cutoff_rank_calls": 160,
+      "factor": 5,
+      "first_index": 14709015,
+      "modulus": 215951045921325,
+      "n": 25,
+      "readings": 20
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 5,
+      "cutoff_rank_calls": 168,
+      "factor": 5,
+      "first_index": 20916450,
+      "modulus": 437376974881275,
+      "n": 25,
+      "readings": 21
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 5,
+      "cutoff_rank_calls": 168,
+      "factor": 5,
+      "first_index": 27048735,
+      "modulus": 727870659097725,
+      "n": 25,
+      "readings": 21
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 5,
+      "cutoff_rank_calls": 168,
+      "factor": 5,
+      "first_index": 17396956,
+      "modulus": 302331464289855,
+      "n": 35,
+      "readings": 21
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 5,
+      "cutoff_rank_calls": 160,
+      "factor": 5,
+      "first_index": 24749181,
+      "modulus": 612327764833785,
+      "n": 35,
+      "readings": 20
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 5,
+      "cutoff_rank_calls": 168,
+      "factor": 5,
+      "first_index": 31946868,
+      "modulus": 1019018922736815,
+      "n": 35,
+      "readings": 21
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 176,
+      "factor": 7,
+      "first_index": 61777863,
+      "modulus": 3809376450052173,
+      "n": 49,
+      "readings": 22
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 7,
+      "first_index": 87849090,
+      "modulus": 7715329836905691,
+      "n": 49,
+      "readings": 23
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 7,
+      "first_index": 113604687,
+      "modulus": 12839638426483869,
+      "n": 49,
+      "readings": 23
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 25,
+      "first_index": 98586315,
+      "modulus": 9717797066459625,
+      "n": 125,
+      "readings": 23
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 5,
+      "first_index": 140298480,
+      "modulus": 19681963869657375,
+      "n": 125,
+      "readings": 23
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 25,
+      "first_index": 180999765,
+      "modulus": 32754179659397625,
+      "n": 125,
+      "readings": 23
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 5,
+      "first_index": 116641710,
+      "modulus": 13604915893043475,
+      "n": 175,
+      "readings": 23
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 7,
+      "first_index": 166029021,
+      "modulus": 27554749417520325,
+      "n": 175,
+      "readings": 23
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 192,
+      "factor": 5,
+      "first_index": 214140870,
+      "modulus": 45855851523156675,
+      "n": 175,
+      "readings": 24
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 17,
+      "first_index": 523107738,
+      "modulus": 273575423014971363,
+      "n": 391,
+      "readings": 25
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 17,
+      "first_index": 744370155,
+      "modulus": 554086646858594421,
+      "n": 391,
+      "readings": 26
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 17,
+      "first_index": 960497190,
+      "modulus": 922095665771361939,
+      "n": 391,
+      "readings": 26
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 25,
+      "first_index": 925802217,
+      "modulus": 857109701261738925,
+      "n": 1225,
+      "readings": 26
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 25,
+      "first_index": 1317556158,
+      "modulus": 1735949213303780475,
+      "n": 1225,
+      "readings": 26
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 245,
+      "first_index": 1699696575,
+      "modulus": 2888918645958870525,
+      "n": 1225,
+      "readings": 26
+    }
+  ],
+  "status": "PASS"
+}

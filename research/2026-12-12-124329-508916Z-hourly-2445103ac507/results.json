@@ -1,0 +1,309 @@
+{
+  "auxiliary_prime_pool": [
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199,
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241,
+    251
+  ],
+  "counts": {
+    "base_rank_cutoffs": 1735,
+    "coverage_masks_tested": 73299,
+    "near_window_coverage_cases": 1771,
+    "near_window_pair_jumps": 665,
+    "ordered_draw_cases": 3542,
+    "receiver_moduli": 21,
+    "trivial_coprime_above_sqrt": 132,
+    "trivial_coprime_below_sqrt": 124,
+    "two_sided_rank_corrections": 1372,
+    "unordered_product_injectivity_cases": 1771
+  },
+  "exception_support_control": {
+    "actual_bad_probability": "37/253",
+    "bands": [
+      {
+        "all_exceptions": 22,
+        "binary_exponent": 51,
+        "sampled_exceptions": 11,
+        "sampled_moduli": 72
+      },
+      {
+        "all_exceptions": 50,
+        "binary_exponent": 52,
+        "sampled_exceptions": 25,
+        "sampled_moduli": 179
+      },
+      {
+        "all_exceptions": 2,
+        "binary_exponent": 53,
+        "sampled_exceptions": 1,
+        "sampled_moduli": 2
+      }
+    ],
+    "dyadic_exception_numerator_bound": "74/253",
+    "maximum_atom": "1/253",
+    "native_n": 35
+  },
+  "pad": {
+    "M": 1980693,
+    "base": 9,
+    "primes": [
+      19,
+      13,
+      11
+    ]
+  },
+  "pairs_per_native_fixture": 253,
+  "receiver_controls": [
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 168,
+      "factor": 5,
+      "first_index": 44127045,
+      "modulus": 1943559413291925,
+      "n": 25,
+      "readings": 21
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 176,
+      "factor": 5,
+      "first_index": 62749350,
+      "modulus": 3936392773931475,
+      "n": 25,
+      "readings": 22
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 5,
+      "first_index": 81146205,
+      "modulus": 6550835931879525,
+      "n": 25,
+      "readings": 23
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 176,
+      "factor": 5,
+      "first_index": 52190868,
+      "modulus": 2720983178608695,
+      "n": 35,
+      "readings": 22
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 5,
+      "first_index": 74247543,
+      "modulus": 5510949883504065,
+      "n": 35,
+      "readings": 23
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 5,
+      "first_index": 95840604,
+      "modulus": 9171170304631335,
+      "n": 35,
+      "readings": 23
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 7,
+      "cutoff_rank_calls": 176,
+      "factor": 7,
+      "first_index": 61777863,
+      "modulus": 3809376450052173,
+      "n": 49,
+      "readings": 22
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 7,
+      "first_index": 87849090,
+      "modulus": 7715329836905691,
+      "n": 49,
+      "readings": 23
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 7,
+      "cutoff_rank_calls": 184,
+      "factor": 7,
+      "first_index": 113604687,
+      "modulus": 12839638426483869,
+      "n": 49,
+      "readings": 23
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 9,
+      "cutoff_rank_calls": 192,
+      "factor": 25,
+      "first_index": 295758945,
+      "modulus": 87460173598136625,
+      "n": 125,
+      "readings": 24
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 5,
+      "first_index": 420895440,
+      "modulus": 177137674826916375,
+      "n": 125,
+      "readings": 25
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 25,
+      "first_index": 542999295,
+      "modulus": 294787616934578625,
+      "n": 125,
+      "readings": 25
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 9,
+      "cutoff_rank_calls": 192,
+      "factor": 5,
+      "first_index": 349925130,
+      "modulus": 122444243037391275,
+      "n": 175,
+      "readings": 24
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 5,
+      "first_index": 498006455,
+      "modulus": 247992744757682925,
+      "n": 175,
+      "readings": 25
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 5,
+      "first_index": 642422610,
+      "modulus": 412702663708410075,
+      "n": 175,
+      "readings": 25
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 9,
+      "cutoff_rank_calls": 200,
+      "factor": 17,
+      "first_index": 523107738,
+      "modulus": 273575423014971363,
+      "n": 391,
+      "readings": 25
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 17,
+      "first_index": 744370155,
+      "modulus": 554086646858594421,
+      "n": 391,
+      "readings": 26
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 9,
+      "cutoff_rank_calls": 208,
+      "factor": 17,
+      "first_index": 960497190,
+      "modulus": 922095665771361939,
+      "n": 391,
+      "readings": 26
+    },
+    {
+      "R1": 131,
+      "R2": 137,
+      "S": 11,
+      "cutoff_rank_calls": 216,
+      "factor": 25,
+      "first_index": 2777406651,
+      "modulus": 7713987311355650325,
+      "n": 1225,
+      "readings": 27
+    },
+    {
+      "R1": 163,
+      "R2": 223,
+      "S": 11,
+      "cutoff_rank_calls": 224,
+      "factor": 25,
+      "first_index": 3952668474,
+      "modulus": 15623542919734024275,
+      "n": 1225,
+      "readings": 28
+    },
+    {
+      "R1": 241,
+      "R2": 251,
+      "S": 11,
+      "cutoff_rank_calls": 232,
+      "factor": 245,
+      "first_index": 5099089725,
+      "modulus": 26000267813629834725,
+      "n": 1225,
+      "readings": 29
+    }
+  ],
+  "status": "PASS"
+}
