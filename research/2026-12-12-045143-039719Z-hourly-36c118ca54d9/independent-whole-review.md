@@ -1,0 +1,7 @@
+# Independent review of the paired shear-complement comparison
+
+I read the full manuscript, 9904 bytes, SHA-256 `260067cdc983027d9bb36dec598c4d5f5923f17a88b338edef4a247430834e31`, and the frozen protocol, fixture constructor, runner, primary search, PARI verifier, replay driver and retrospective cofactor diagnostic. The primary search only opens the supplied public fixture. The verifier opens the modulus factor key after checking the lock.
+
+I reran the reproduction driver in a fresh directory. All eight primary output files reproduced byte for byte, both independent key and native-sign comparisons passed, and both diagnostics reproduced. I independently totaled the paired counts from the JSON. They give 548 equal and zero mixed in the shear arm, eight equal and six mixed in the baseline arm, with baseline-only splits on indices 1 and 3. The profile-matched counts are 228 equal, zero mixed versus four equal, six mixed. Per fixture the numbers of common profile-matched labels with a minus sign are 9, 21, 14, 25, 18, 16, 22, 18. These sum to 143 per arm. Their class orders are even by the principal-norm square test.
+
+The graph ideals, handling of conjugate integral representatives, equal cofactor cancellation and reduced-basis native comparison check. The 544 retrospective explanations account for 512 collisions from prime complements and 32 from the matching oriented cofactor of norm 13. The remaining four carry equal ordinary classes. The data support the report's finite paired comparison and its stated limits on population inference.

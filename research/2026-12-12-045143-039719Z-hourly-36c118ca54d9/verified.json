@@ -1,0 +1,804 @@
+{
+  "scope": "Independent exact GP keys, compact reduced-basis marks and complete collision inventory; hidden factor key first read after the primary lock.",
+  "primary_lock_sha256": "83e640c6b73aa8e53abd5d878df436de6ae9929abe73f824c5cb5aada5213001",
+  "panels": [
+    {
+      "index": 0,
+      "bits": 40,
+      "N": 768175693499,
+      "s": 1,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 17,
+        "last_j": 16,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 32,
+        "baseline_odd_candidates": 155,
+        "baseline_primes_tested": 63,
+        "overlap_labels": [
+          5,
+          17,
+          23,
+          37,
+          43,
+          47,
+          79,
+          113,
+          131,
+          229
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            5,
+            4329276463
+          ],
+          "baseline": [
+            3,
+            311
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 192,
+        "counts": {
+          "equal_class": 192
+        },
+        "pair_kinds": {
+          "distinct_labels": 192
+        },
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "++": 23,
+          "--": 9
+        },
+        "baseline": {
+          "++": 19,
+          "--": 13
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 28,
+          "pairs": 96,
+          "counts": {
+            "equal_class": 96
+          },
+          "pair_kinds": {
+            "distinct_labels": 96
+          },
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 28,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 1,
+      "bits": 40,
+      "N": 741554480509,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 17,
+        "last_j": 16,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 32,
+        "baseline_odd_candidates": 189,
+        "baseline_primes_tested": 74,
+        "overlap_labels": [
+          7,
+          13,
+          31,
+          41,
+          43,
+          83,
+          97,
+          101,
+          103,
+          311,
+          379
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            7,
+            3264637867
+          ],
+          "baseline": [
+            3,
+            379
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 96,
+        "counts": {
+          "equal_class": 96
+        },
+        "pair_kinds": {
+          "distinct_labels": 96
+        },
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 96
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 4,
+        "counts": {
+          "equal_class": 2,
+          "mixed": 2
+        },
+        "pair_kinds": {
+          "distinct_labels": 4
+        },
+        "mixed_pair_kinds": {
+          "distinct_labels": 2
+        },
+        "mixed_buckets": 2,
+        "hit": true,
+        "twist_only_pairs": 2
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "--": 9,
+          "+-": 11,
+          "-+": 7,
+          "++": 5
+        },
+        "baseline": {
+          "++": 9,
+          "+-": 5,
+          "-+": 9,
+          "--": 9
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 26,
+          "pairs": 96,
+          "counts": {
+            "equal_class": 96
+          },
+          "pair_kinds": {
+            "distinct_labels": 96
+          },
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 96
+        },
+        "baseline": {
+          "labels": 26,
+          "pairs": 2,
+          "counts": {
+            "mixed": 2
+          },
+          "pair_kinds": {
+            "distinct_labels": 2
+          },
+          "mixed_pair_kinds": {
+            "distinct_labels": 2
+          },
+          "mixed_buckets": 2,
+          "hit": true,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "bits": 40,
+      "N": 745703540531,
+      "s": 1,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 17,
+        "last_j": 16,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 33,
+        "baseline_odd_candidates": 173,
+        "baseline_primes_tested": 68,
+        "overlap_labels": [
+          5,
+          7,
+          13,
+          17,
+          19,
+          31,
+          37,
+          59,
+          109,
+          229
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            5,
+            745140167
+          ],
+          "baseline": [
+            3,
+            347
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 32,
+        "counts": {
+          "equal_class": 32
+        },
+        "pair_kinds": {
+          "distinct_labels": 32
+        },
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "++": 14,
+          "--": 18
+        },
+        "baseline": {
+          "++": 18,
+          "--": 14
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 28,
+          "pairs": 32,
+          "counts": {
+            "equal_class": 32
+          },
+          "pair_kinds": {
+            "distinct_labels": 32
+          },
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 28,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 3,
+      "bits": 40,
+      "N": 677932116061,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 15,
+        "last_j": 14,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 32,
+        "baseline_odd_candidates": 176,
+        "baseline_primes_tested": 70,
+        "overlap_labels": [
+          13,
+          23,
+          29,
+          41,
+          59,
+          61,
+          71,
+          83,
+          139
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            13,
+            985774723
+          ],
+          "baseline": [
+            3,
+            353
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 36,
+        "counts": {
+          "equal_class": 36
+        },
+        "pair_kinds": {
+          "distinct_labels": 36
+        },
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 36
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 10,
+        "counts": {
+          "equal_class": 6,
+          "mixed": 4
+        },
+        "pair_kinds": {
+          "distinct_labels": 10
+        },
+        "mixed_pair_kinds": {
+          "distinct_labels": 4
+        },
+        "mixed_buckets": 4,
+        "hit": true,
+        "twist_only_pairs": 6
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "+-": 11,
+          "--": 12,
+          "++": 3,
+          "-+": 6
+        },
+        "baseline": {
+          "++": 7,
+          "+-": 9,
+          "--": 11,
+          "-+": 5
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 28,
+          "pairs": 4,
+          "counts": {
+            "equal_class": 4
+          },
+          "pair_kinds": {
+            "distinct_labels": 4
+          },
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 4
+        },
+        "baseline": {
+          "labels": 28,
+          "pairs": 8,
+          "counts": {
+            "equal_class": 4,
+            "mixed": 4
+          },
+          "pair_kinds": {
+            "distinct_labels": 8
+          },
+          "mixed_pair_kinds": {
+            "distinct_labels": 4
+          },
+          "mixed_buckets": 4,
+          "hit": true,
+          "twist_only_pairs": 4
+        }
+      }
+    },
+    {
+      "index": 4,
+      "bits": 48,
+      "N": 179457157182253,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 15,
+        "last_j": 14,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 33,
+        "baseline_odd_candidates": 135,
+        "baseline_primes_tested": 57,
+        "overlap_labels": [
+          5,
+          7,
+          11,
+          13,
+          17,
+          19,
+          43,
+          53,
+          233
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            5,
+            908032669
+          ],
+          "baseline": [
+            3,
+            271
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "++": 11,
+          "+-": 9,
+          "-+": 8,
+          "--": 4
+        },
+        "baseline": {
+          "--": 7,
+          "+-": 11,
+          "-+": 5,
+          "++": 9
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 27,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 27,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 5,
+      "bits": 48,
+      "N": 186056208203917,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 17,
+        "last_j": 16,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 34,
+        "baseline_odd_candidates": 174,
+        "baseline_primes_tested": 69,
+        "overlap_labels": [
+          5,
+          17,
+          19,
+          41,
+          47,
+          79,
+          89,
+          107,
+          311
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            5,
+            39999559387
+          ],
+          "baseline": [
+            3,
+            349
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 192,
+        "counts": {
+          "equal_class": 192
+        },
+        "pair_kinds": {
+          "distinct_labels": 192
+        },
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 192
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "++": 16,
+          "-+": 10,
+          "+-": 3,
+          "--": 3
+        },
+        "baseline": {
+          "--": 6,
+          "-+": 11,
+          "++": 7,
+          "+-": 8
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 23,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 23,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 6,
+      "bits": 48,
+      "N": 182189961234493,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 14,
+        "last_j": 13,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 32,
+        "baseline_odd_candidates": 135,
+        "baseline_primes_tested": 57,
+        "overlap_labels": [
+          5,
+          11,
+          17,
+          59,
+          89,
+          101,
+          107,
+          167,
+          211,
+          251
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            5,
+            18071310883
+          ],
+          "baseline": [
+            3,
+            271
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "+-": 10,
+          "-+": 8,
+          "--": 6,
+          "++": 8
+        },
+        "baseline": {
+          "--": 8,
+          "-+": 9,
+          "++": 7,
+          "+-": 8
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 29,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 29,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    },
+    {
+      "index": 7,
+      "bits": 48,
+      "N": 180801489210169,
+      "s": 2,
+      "status": "replayed",
+      "acquisition": {
+        "factored_complements": 14,
+        "last_j": 13,
+        "complement_factorizations_native_gcds": 0,
+        "distinct_complement_prime_factors": 32,
+        "baseline_odd_candidates": 158,
+        "baseline_primes_tested": 65,
+        "overlap_labels": [
+          11,
+          17,
+          23,
+          29,
+          31,
+          41,
+          71,
+          79,
+          127,
+          139,
+          227
+        ],
+        "prime_label_ranges": {
+          "shear": [
+            11,
+            22450606051
+          ],
+          "baseline": [
+            3,
+            317
+          ]
+        }
+      },
+      "shear": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "baseline": {
+        "labels": 32,
+        "pairs": 0,
+        "counts": {},
+        "pair_kinds": {},
+        "mixed_pair_kinds": {},
+        "mixed_buckets": 0,
+        "hit": false,
+        "twist_only_pairs": 0
+      },
+      "post_key_native_legendre_counts": {
+        "shear": {
+          "+-": 9,
+          "++": 12,
+          "--": 5,
+          "-+": 6
+        },
+        "baseline": {
+          "--": 9,
+          "++": 7,
+          "-+": 9,
+          "+-": 7
+        }
+      },
+      "matched_profile": {
+        "shear": {
+          "labels": 25,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        },
+        "baseline": {
+          "labels": 25,
+          "pairs": 0,
+          "counts": {},
+          "pair_kinds": {},
+          "mixed_pair_kinds": {},
+          "mixed_buckets": 0,
+          "hit": false,
+          "twist_only_pairs": 0
+        }
+      }
+    }
+  ]
+}
