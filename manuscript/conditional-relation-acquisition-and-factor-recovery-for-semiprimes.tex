@@ -2381,6 +2381,136 @@ equation for its nonzero increment, so the intersection reduces to
 $(a',d')$ to the stated precision. Inverting the earlier shears
 gives rational columns realizing the specified finite plane.
 
+\subsection{Height cutoffs and parameter windows on a supplied conic}
+
+Let $M$ be a nonsingular integral $3\times3$ matrix defining a rational
+conic by $F(m,n)=M(m^2,mn,n^2)^t$. Coprime $(m,n)$ modulo simultaneous
+sign parametrize the rational points. Write $P$ for the primitive reduction
+of $F$ and $D$ for the largest Smith invariant of $M$. Its content divides
+$D$, since the three monomials form a primitive vector. In this subsection
+assume $(D,N)=1$ and supply the factorization of $D$. A linear form takes
+a value divisible by a native prime on $P$ exactly when it does so on $F$.
+For $AX^2-BY^2=\pm Z^2$, with $A,B$ odd, coprime and squarefree,
+a primitive rational seed gives an integral secant parametrization with
+Smith invariants $(1,2,2AB)$. Indeed, completing the seed to a unimodular
+basis makes the equation $au^2+buv+cv^2+(du+ev)w=0$. The coefficient matrix of
+$(u(du+ev),v(du+ev),-au^2-buv-cv^2)$ has determinant of absolute
+value $4AB$ and rank one modulo $2$. At each odd
+prime dividing $AB$, the direction $du+ev=0$ is the unique parameter of
+positive content, and at $2$ the test is $au+cv=0$. Thus CRT gives one
+linear form $J$ such that the exact content is $\gcd(2AB,J(m,n))$.
+The point construction uses the supplied coefficient factorizations
+\cite{cremonarusin}.
+
+Fix positive integer shape coefficients $h_i$ and a written list of
+integral linear forms, each of coefficient content coprime to $N$. Let
+$S(H)$ count the projective points with $|P_i|\le Hh_i$, and $U(H)$
+those at which some form gives a proper gcd with $N$. If $p_*$ is the
+least prime divisor of $N$, then
+\[
+             U(H)\le K\bigl(1+S(H)/p_*\bigr),\qquad
+             K=\tau(D)^{O(1)}\operatorname{poly}(L),
+\]
+with an effective $K$ independent of $H$. Here $L$ is the written input
+length including the fixed shape. For each content divisor $d\mid D$,
+impose $d\mid F$ and the raw bounds $|F_i|\le dHh_i$. The union is
+exact. The congruences give binary lattices and unit exclusions at
+known primes. After scaling by $\sqrt{dH}$, the real inequalities have
+fixed shape. An indefinite quadratic bound $|ll'|\le1$ can be covered
+by dyadic rectangles in $l,l'$ on the bounded parameter square.
+Intersect the covers and compare each intersection to an ellipse with
+a concentric contraction inside the allowed region. Reduction of the
+binary lattice gives a rectangle with radii $W\ge V$. In a thick
+rectangle a constant contraction contains $\gg WV/(1+\omega(D))^3$
+valid primitive pairs. This follows by sieving the second coordinate
+against $d$, retaining $y/\varphi(y)=O(1+\omega(D))$ by its bounded
+mean, and then using inclusion--exclusion on the first coordinate.
+A native line contains $O(1+WV/p)$ primitive directions because two
+such directions have determinant divisible by $p$. Scaling the two
+axes gives this estimate by angular spacing. Each form gives at most
+two native directions. For a thin rectangle, sieve the bounded number
+of slices separately. The number of rectangles and the thin-slice
+errors are absorbed by $K$.
+
+For a supplied rational $0<\eta\le1$, test divisors through
+$\lceil2K/\eta\rceil+2$. After this test every nonempty level with
+$U(H)\ge\eta S(H)$ has $S(H)\le T=\lceil2K/\eta\rceil$. Capped
+counting certifies a large rectangle by its contracted lower bound,
+scans smaller rectangles and uses exact prefix counts on thin slices.
+Binary search for the last level with at most $T$ points, then test all
+of those points by gcd. The $T+1$ parameters $(j,1)$, $1\le j\le T+1$,
+give a height upper bracket. This procedure returns a factor or certifies
+success probability below $\eta$ at \emph{every} nonempty level. It costs
+$\tau(D)^{O(1)}(1+1/\eta)\operatorname{poly}(L+\operatorname{bits}(\eta))$,
+with expected polynomial preprocessing for any required local square
+roots. The fixed choice of shape is material. For a dyadic $C>2N$ the
+parametrization $(m^2,(Cn-m)^2,n^2)$ and independent bounds
+$(p^2,(C-p)^2,1)$ select exactly $[1:0]$ and $[p:1]$ when $p\mid N$
+is a hidden prime of a squarefree semiprime. Specifying those bounds
+already uses $p$.
+
+There are also two ways to search a specified parameter region. On the
+slice $(j,1)$ the content strata and physical height inequalities give
+arithmetic progressions intersected with intervals. On an interval of
+length $L_0$ a quadratic coordinate product can be computed in
+$\widetilde O(\sqrt{L_0})$ ring work by multiplying consecutive shifts
+in blocks and evaluating the block polynomial by a monic remainder tree.
+Descending locates a nonunit. A whole-modulus zero permits division by
+its monic linear factor and separate testing of the smaller factors.
+For a full quadratic congruence $N\mid Q(m,n)$ with unit discriminant,
+a two-dimensional parameter box $|m|\le U, |n|\le V$ instead admits
+complete deterministic listing in $(1+UV/\sqrt N)\operatorname{poly}(L)$
+bit work. This also holds with $U$ the transverse width of a supplied
+rational slope window $|m-\rho n|\le U$, $0<n\le V$. In a unit-leading
+chart use homogeneous degree-$2k$ rows $N^{k-i}Q^i$ times monomials,
+with $i=\lfloor j/2\rfloor$ for the leading degree $0\le j\le2k$ in
+one variable. After a rational shear and weighting the two coordinates,
+the coefficient lattice has determinant $N^{k(k+1)}(UV)^{k(2k+1)}$.
+For $UV\le\sqrt N/4$ and $k=\lceil\log_2N\rceil+2$, LLL gives one
+polynomial vanishing over the integers on every solution. Factor it over
+$\mathbb Q$ to obtain the directions. Subdivision into slope windows
+handles larger boxes. A listed direction gives a square root of the
+discriminant. Comparison to a separately held root uniform conditional
+on the search data splits $pq$ with probability $1/2$. For a Haar square
+$Z$ on balanced $pq$, the chance that a primitive solution of
+$m^2=Zn^2\bmod N$ satisfies $0<|mn|\le T$ is at most
+$8T(1+\log T)/\varphi(N)$. The cost of the search and the frequency of
+a qualifying short direction are separate quantities.
+
+An integer lift gives a further test. Consider a Haar square
+$1\le Z<N$ on distinct odd semiprimes and primitive parameters
+$m,n$ with $m^2-Zn^2=kN$, $|k|\le K_0$, and $1\le n\le V$.
+For nonzero $k$, primitivity implies $(n,kN)=1$, so the congruence
+$m^2=kN\bmod n^2$ has at most $2^{\omega(n)+1}$ roots. Counting
+these roots for $|m|\le\sqrt Nn+\sqrt{K_0N}$ and adding the integer
+squares at $k=0$ bounds the Haar probability by
+\[
+ \frac{C}{\varphi(N)}
+ \left[\sqrt N+K_0\!\left(V\log(2V)+\sqrt N\log^2(2V)
+                           +\sqrt{K_0N}\right)\right].
+\]
+Thus for balanced inputs, $K_0=N^{o(1)}$ and $V\le N^{1-\delta}$
+with $0<\delta<1$, this particular test has probability at most
+$N^{-\min(\delta,1/2)+o(1)}$, even with the real slope $\sqrt Z$
+chosen from the input.
+
+The finite counts use physical height $\max_i |P_i|$ on positive
+absolute primitive triples. At $N=4087$ one selected conic has
+18 such triples through height 29797885831992. The five points
+yielding a proper coordinate gcd have ranks $4,5,9,11,18$.
+In the specified secant coordinates the entire slice $(j,1)$ through
+that height consists of $j=-4$, with coordinate gcds $(1,67,61)$.
+A separate held-out enumeration fixed all six channels before the
+search and included all ties at rank 32. All six came from the two
+eligible truth-assisted input rectangles at $N=21353=131\cdot163$.
+Their hit counts were $(4,1,0)$ and $(0,1,3)$, with first-hit ranks
+$(1,24,\text{none})$ and $(\text{none},12,4)$. An exact replay of all
+six fixed cutoffs reproduced every triple and gcd. The 9 hits among
+192 points describe these six conics at this one modulus. The larger
+input moduli in the holdout collection supplied no eligible rectangles.
+The \href{https://github.com/sashakolpakov/wimmelbilder/tree/1712f7aad29c9455f411821b2ab7007631b58fbd/code/conic_height_checks}{reproducibility files} include the independently regenerated catalogues
+and the projective-window checks.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
