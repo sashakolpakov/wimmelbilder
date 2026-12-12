@@ -10162,6 +10162,70 @@ over specified fields,
 kernel calculations, and 56 full tensor checks agreed with the
 fixed-space formulas through degree seven.
 
+\subsubsection*{Cancelled Deuring values at Landen points}
+
+Let \(r>3\) be a native prime, \(D_m(X)=\sum_j\binom mj^2X^j\), and
+\(H=D_{(r-1)/2}\bmod r\). At three closed Landen branches with CM
+discriminants \(-4,-7,-8\), the cancelled ratio \(H/H'\) vanishes at
+inert primes. Its value at a split prime is respectively \(4\) at
+\(X=-1\), \(8s+12\) at \(X=s^2\) with \(s^2+3s+4=0\), and
+\(4u-8\) at \(X=3-2u\) with \(u^2=2\). Ramified primes are excluded.
+The formulas follow by differentiating the Landen identity on the two
+quadratic branches and by reciprocity at \(-1\). Each displayed split
+value is a unit. An evaluator returning the cancelled pair at a mixed
+semiprime would therefore yield a factor by taking a multiplication
+determinant and a gcd. The formulas give its value directly when a
+common splitting sign is certified. A stronger evaluator on general
+finite free algebras would suffice on arbitrary composites under ERH
+through a polynomial-size menu of CM class polynomials.
+
+In 342 known-prime composite address tests the extra Lucas factor
+was a unit in 259 cases, zero in 73 and a nonzero zero divisor in 10.
+One additional digit can preserve the wrong answer. At \(n=55\),
+\(r=11\), and every lift of \(X=3\bmod11\), the raw pair
+\((D_{27},D'_{27})\) is \((33,77)\bmod121\). Dividing both entries
+by their full common power of 11 gives ratio 2 modulo 11 at every
+higher precision, while the cancelled native value is 8.
+
+\subsubsection*{Conjugate isogenies and their minimal degrees}
+
+For an ordinary curve \(E/\mathbb F_{p^2}\), let \(T\) be its trace.
+In the rank-two lattice of geometric maps \(E\to E^{(p)}\), conjugation
+followed by duality interchanges relative Frobenius \(F\) and the dual
+\(V'\) of the return Frobenius. Their sum and difference are perpendicular.
+If the primitive generators on those axes have degrees \(d_+,d_-\),
+then \(2p\pm T=c_\pm^2d_\pm\). The full lattice contains the
+rectangular span of these generators with index one or two. In the
+index-two case the only further candidate for the minimum is
+\((d_++d_-)/4\). In particular, when both contents equal one and
+\(|T|<p\), the unique maps of least degree, up to sign, are \(F,V'\)
+and their degree is \(p\). Counting scalar torsion obstructions and using
+vertical Sato--Tate gives this event probability at least
+\(1/30+\sqrt3/(2\pi)-o(1)\) for a uniform invariant.
+
+This yields a monotone one-bit reader. In a common quadratic algebra
+over an odd composite \(n\), take independent pairs of conjugate
+invariants and form one product of classical modular-polynomial values
+per pair over all prime levels through the cutoff. The bit records
+whether a prime divisor of \(n\) divides every row product. With
+\(O(\log\log n)\) rows, the first true cutoff equals the least prime
+divisor with probability at least \(3/8\) for sufficiently large
+preprocessed inputs. Bisection and trial verification take
+\(O(\log n)\) bit queries per attempt. Weighting the row products by powers of one common random scalar gives
+a single sum. After small-prime removal, testing this sum for a nonunit
+agrees with every binary search query except with vanishing probability.
+Evaluating the threshold bit within
+\(L_n[1/4,O(1)]\) for binary cutoffs remains open.
+
+In seven known quadratic fields, 4,569 prime-to-characteristic level
+tests on ordinary invariants gave 290 hits. A sufficient squarefree
+certificate identified 282 invariants with least degree equal to the
+characteristic. All 840 tested lower levels there missed. In a separate
+public experiment the reader received Boolean answers only, with every
+modular polynomial through level 13 evaluated explicitly. Among 4,004
+uniform-unit trials with an inert prime, eight rows recovered the least
+inert prime in 4,003 trials. The remaining trial returned no divisor.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

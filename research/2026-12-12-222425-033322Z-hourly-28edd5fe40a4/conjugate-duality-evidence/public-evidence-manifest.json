@@ -1,0 +1,138 @@
+{
+  "source": {
+    "path": "shortest-conjugate-isogenies-and-a-common-level-threshold.md",
+    "sha256": "3805aee53ef8718f66cf3518090bc482546998925ba9ae2c1cc60b23e327cc63"
+  },
+  "files": [
+    {
+      "path": "native/README.md",
+      "bytes": 2482,
+      "sha256": "e8452b135bbdaeb84f54506ab97b2cea42f59861a10f93dff53a914e26976fb1"
+    },
+    {
+      "path": "native/protocol.md",
+      "bytes": 1789,
+      "sha256": "101031b8061836aeaef072568de88bc149c8ba53271fa284721ac43577f911b1"
+    },
+    {
+      "path": "native/primitivity-protocol.md",
+      "bytes": 726,
+      "sha256": "1c6a50cd3aacf0b216ea10744d63e74e820b95953a6cda2c9f8f1946cc829944"
+    },
+    {
+      "path": "native/check.py",
+      "bytes": 6395,
+      "sha256": "f172f09c524bac418e3b0d0b500d18e798fea6174cb6af64819d0fd3867895df"
+    },
+    {
+      "path": "native/results.json",
+      "bytes": 16640,
+      "sha256": "c94c07e6218221575f8c9dfda6ef1a32410e4a6d74e16f867d063e039ae60d1f"
+    },
+    {
+      "path": "native/coefficients/phi_j_2.txt",
+      "bytes": 97,
+      "sha256": "5cc1f074cbd56c2d232bd317f72c724b5161bce9c9ffda3bc167c9c0e0ec3dc0"
+    },
+    {
+      "path": "native/coefficients/phi_j_3.txt",
+      "bytes": 172,
+      "sha256": "62bf6ccf9993ce2cfebc0bcc84470bef8221e2fa3e5356dec0a16f671eec21a8"
+    },
+    {
+      "path": "native/coefficients/phi_j_5.txt",
+      "bytes": 677,
+      "sha256": "e39aeeb68bb5e1ec452dc26b62169b5ed51bc813239568eadc218ba5aaf358a4"
+    },
+    {
+      "path": "native/SHA256SUMS",
+      "bytes": 671,
+      "sha256": "2d765ac6a84fb5fa527fc85f2bddf51234686333f0323ac05b0a7b1d31294ff9"
+    },
+    {
+      "path": "native/arithmetic-independent-code-review.md",
+      "bytes": 2058,
+      "sha256": "238126646c38f0e08e3b5586c2205ca0403fefc5449e737d31b77eea9c4b1a92"
+    },
+    {
+      "path": "native/conductor-independent-whole-review.md",
+      "bytes": 4737,
+      "sha256": "bd3c819a32e7bab868f18fb126145ff3d62d237d5d6c5c545f5d8a99a3944b25"
+    },
+    {
+      "path": "threshold/protocol.md",
+      "bytes": 4925,
+      "sha256": "cd6dec528701810e27f37d061e72f6a69e63a2d25e1b2cecccfb286084743ba0"
+    },
+    {
+      "path": "threshold/receiver.py",
+      "bytes": 3966,
+      "sha256": "e2e361cf8d703de62a5f10f3017276c6d03539cc6dea4ee2f7891a87f71fa2f9"
+    },
+    {
+      "path": "threshold/check.py",
+      "bytes": 8358,
+      "sha256": "610be7c4afdb30dffec21d15f29ea9060d3e7484a9db9102e541ea4773961185"
+    },
+    {
+      "path": "threshold/tables.json",
+      "bytes": 2333,
+      "sha256": "af94549642000b59b17fcbbbcae09a9aeb7b486fe05924d2ac101a0ac8463607"
+    },
+    {
+      "path": "threshold/results.json",
+      "bytes": 82571,
+      "sha256": "478b7d9e61619ee5aed180b716f59925ca18b705199fc4db7384fb46f683caa2"
+    },
+    {
+      "path": "threshold/trials.jsonl",
+      "bytes": 5302169,
+      "sha256": "333f0f1b40c3f10471fd5a3dadbc1b8ec8bf562f886eac7e93fca855a49eed5f"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_2.txt",
+      "bytes": 97,
+      "sha256": "5cc1f074cbd56c2d232bd317f72c724b5161bce9c9ffda3bc167c9c0e0ec3dc0"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_3.txt",
+      "bytes": 172,
+      "sha256": "62bf6ccf9993ce2cfebc0bcc84470bef8221e2fa3e5356dec0a16f671eec21a8"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_5.txt",
+      "bytes": 677,
+      "sha256": "e39aeeb68bb5e1ec452dc26b62169b5ed51bc813239568eadc218ba5aaf358a4"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_7.txt",
+      "bytes": 1512,
+      "sha256": "f1ae3c89e94d281d9042defd6ef37f1841bde206650dff8222969d85edda7686"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_11.txt",
+      "bytes": 6188,
+      "sha256": "985c6a76ca7cc2802ba3f9fd48112fe0d82ffe11dbaa5f49c57526658338b352"
+    },
+    {
+      "path": "threshold/coefficients/phi_j_13.txt",
+      "bytes": 9910,
+      "sha256": "012ffd49d5515b28d1b600022dbb7b944bb291778587a59beba6e9c5aca5ebed"
+    },
+    {
+      "path": "threshold/README.md",
+      "bytes": 3512,
+      "sha256": "e49edd6f9fbb25d564f37d504b74aa10f554a13bb72bb2bf42dd796fe7b5f7dd"
+    },
+    {
+      "path": "threshold/author-replay-receipt.md",
+      "bytes": 1942,
+      "sha256": "403ee49374b5fc3513e688fd6adf78092f5a6f0372127f49d747d23ed1ff768f"
+    },
+    {
+      "path": "threshold/manifest.json",
+      "bytes": 2296,
+      "sha256": "24c14163f8effee3c13b7d52f18990b0c7feaf1ba3a1529ebb743d50cb736445"
+    }
+  ]
+}

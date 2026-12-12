@@ -1,0 +1,519 @@
+{
+  "degree_tests": {
+    "admitted hit": 290,
+    "admitted miss": 2255,
+    "below certified degree p": 840,
+    "excluded by sharper trace bound": 2024,
+    "excluded by weaker trace bound": 1016,
+    "hit": 290,
+    "miss": 4279,
+    "native characteristic skipped": 24,
+    "nonbase: admitted hit": 262,
+    "nonbase: admitted miss": 2038,
+    "nonbase: below certified degree p": 840,
+    "nonbase: excluded by sharper trace bound": 2024,
+    "nonbase: excluded by weaker trace bound": 1016,
+    "nonbase: hit": 262,
+    "nonbase: miss": 4062,
+    "nonbase: native characteristic skipped": 20
+  },
+  "fields": {
+    "5": {
+      "classification": {
+        "abs trace below p": 15,
+        "all j": 25,
+        "both eigen norms squarefree": 9,
+        "nonbase: abs trace below p": 14,
+        "nonbase: all j": 20,
+        "nonbase: both eigen norms squarefree": 8,
+        "nonbase: ordinary": 20,
+        "nonbase: squarefree primitive degree-p certificate": 6,
+        "ordinary": 24,
+        "squarefree primitive degree-p certificate": 6,
+        "supersingular": 1
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 5,
+          "admitted miss": 11,
+          "below certified degree p": 6,
+          "excluded by sharper trace bound": 8,
+          "hit": 5,
+          "miss": 19,
+          "nonbase: admitted hit": 4,
+          "nonbase: admitted miss": 8,
+          "nonbase: below certified degree p": 6,
+          "nonbase: excluded by sharper trace bound": 8,
+          "nonbase: hit": 4,
+          "nonbase: miss": 16
+        },
+        "3": {
+          "admitted hit": 5,
+          "admitted miss": 13,
+          "below certified degree p": 6,
+          "excluded by sharper trace bound": 6,
+          "hit": 5,
+          "miss": 19,
+          "nonbase: admitted hit": 4,
+          "nonbase: admitted miss": 10,
+          "nonbase: below certified degree p": 6,
+          "nonbase: excluded by sharper trace bound": 6,
+          "nonbase: hit": 4,
+          "nonbase: miss": 16
+        },
+        "5": {
+          "native characteristic skipped": 24,
+          "nonbase: native characteristic skipped": 20
+        }
+      }
+    },
+    "7": {
+      "classification": {
+        "abs trace below p": 31,
+        "all j": 49,
+        "both eigen norms squarefree": 14,
+        "nonbase: abs trace below p": 28,
+        "nonbase: all j": 42,
+        "nonbase: both eigen norms squarefree": 14,
+        "nonbase: ordinary": 42,
+        "nonbase: squarefree primitive degree-p certificate": 6,
+        "ordinary": 48,
+        "squarefree primitive degree-p certificate": 6,
+        "supersingular": 1
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 6,
+          "admitted miss": 30,
+          "below certified degree p": 6,
+          "excluded by sharper trace bound": 12,
+          "excluded by weaker trace bound": 6,
+          "hit": 6,
+          "miss": 42,
+          "nonbase: admitted hit": 6,
+          "nonbase: admitted miss": 24,
+          "nonbase: below certified degree p": 6,
+          "nonbase: excluded by sharper trace bound": 12,
+          "nonbase: excluded by weaker trace bound": 6,
+          "nonbase: hit": 6,
+          "nonbase: miss": 36
+        },
+        "3": {
+          "admitted hit": 8,
+          "admitted miss": 28,
+          "below certified degree p": 6,
+          "excluded by sharper trace bound": 12,
+          "excluded by weaker trace bound": 4,
+          "hit": 8,
+          "miss": 40,
+          "nonbase: admitted hit": 6,
+          "nonbase: admitted miss": 24,
+          "nonbase: below certified degree p": 6,
+          "nonbase: excluded by sharper trace bound": 12,
+          "nonbase: excluded by weaker trace bound": 4,
+          "nonbase: hit": 6,
+          "nonbase: miss": 36
+        },
+        "5": {
+          "admitted hit": 5,
+          "admitted miss": 33,
+          "below certified degree p": 6,
+          "excluded by sharper trace bound": 10,
+          "hit": 5,
+          "miss": 43,
+          "nonbase: admitted hit": 4,
+          "nonbase: admitted miss": 28,
+          "nonbase: below certified degree p": 6,
+          "nonbase: excluded by sharper trace bound": 10,
+          "nonbase: hit": 4,
+          "nonbase: miss": 38
+        }
+      }
+    },
+    "11": {
+      "classification": {
+        "abs trace below p": 75,
+        "all j": 121,
+        "both eigen norms squarefree": 41,
+        "nonbase: abs trace below p": 72,
+        "nonbase: all j": 110,
+        "nonbase: both eigen norms squarefree": 40,
+        "nonbase: ordinary": 110,
+        "nonbase: squarefree primitive degree-p certificate": 18,
+        "ordinary": 119,
+        "squarefree primitive degree-p certificate": 18,
+        "supersingular": 2
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 12,
+          "admitted miss": 51,
+          "below certified degree p": 18,
+          "excluded by sharper trace bound": 56,
+          "excluded by weaker trace bound": 22,
+          "hit": 12,
+          "miss": 107,
+          "nonbase: admitted hit": 10,
+          "nonbase: admitted miss": 44,
+          "nonbase: below certified degree p": 18,
+          "nonbase: excluded by sharper trace bound": 56,
+          "nonbase: excluded by weaker trace bound": 22,
+          "nonbase: hit": 10,
+          "nonbase: miss": 100
+        },
+        "3": {
+          "admitted hit": 13,
+          "admitted miss": 72,
+          "below certified degree p": 18,
+          "excluded by sharper trace bound": 34,
+          "excluded by weaker trace bound": 18,
+          "hit": 13,
+          "miss": 106,
+          "nonbase: admitted hit": 12,
+          "nonbase: admitted miss": 64,
+          "nonbase: below certified degree p": 18,
+          "nonbase: excluded by sharper trace bound": 34,
+          "nonbase: excluded by weaker trace bound": 18,
+          "nonbase: hit": 12,
+          "nonbase: miss": 98
+        },
+        "5": {
+          "admitted hit": 13,
+          "admitted miss": 76,
+          "below certified degree p": 18,
+          "excluded by sharper trace bound": 30,
+          "excluded by weaker trace bound": 4,
+          "hit": 13,
+          "miss": 106,
+          "nonbase: admitted hit": 12,
+          "nonbase: admitted miss": 68,
+          "nonbase: below certified degree p": 18,
+          "nonbase: excluded by sharper trace bound": 30,
+          "nonbase: excluded by weaker trace bound": 4,
+          "nonbase: hit": 12,
+          "nonbase: miss": 98
+        }
+      }
+    },
+    "13": {
+      "classification": {
+        "abs trace below p": 101,
+        "all j": 169,
+        "both eigen norms squarefree": 62,
+        "nonbase: abs trace below p": 96,
+        "nonbase: all j": 156,
+        "nonbase: both eigen norms squarefree": 60,
+        "nonbase: ordinary": 156,
+        "nonbase: squarefree primitive degree-p certificate": 36,
+        "ordinary": 168,
+        "squarefree primitive degree-p certificate": 36,
+        "supersingular": 1
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 11,
+          "admitted miss": 67,
+          "below certified degree p": 36,
+          "excluded by sharper trace bound": 90,
+          "excluded by weaker trace bound": 50,
+          "hit": 11,
+          "miss": 157,
+          "nonbase: admitted hit": 10,
+          "nonbase: admitted miss": 56,
+          "nonbase: below certified degree p": 36,
+          "nonbase: excluded by sharper trace bound": 90,
+          "nonbase: excluded by weaker trace bound": 50,
+          "nonbase: hit": 10,
+          "nonbase: miss": 146
+        },
+        "3": {
+          "admitted hit": 12,
+          "admitted miss": 84,
+          "below certified degree p": 36,
+          "excluded by sharper trace bound": 72,
+          "excluded by weaker trace bound": 36,
+          "hit": 12,
+          "miss": 156,
+          "nonbase: admitted hit": 10,
+          "nonbase: admitted miss": 74,
+          "nonbase: below certified degree p": 36,
+          "nonbase: excluded by sharper trace bound": 72,
+          "nonbase: excluded by weaker trace bound": 36,
+          "nonbase: hit": 10,
+          "nonbase: miss": 146
+        },
+        "5": {
+          "admitted hit": 14,
+          "admitted miss": 96,
+          "below certified degree p": 36,
+          "excluded by sharper trace bound": 58,
+          "excluded by weaker trace bound": 20,
+          "hit": 14,
+          "miss": 154,
+          "nonbase: admitted hit": 12,
+          "nonbase: admitted miss": 86,
+          "nonbase: below certified degree p": 36,
+          "nonbase: excluded by sharper trace bound": 58,
+          "nonbase: excluded by weaker trace bound": 20,
+          "nonbase: hit": 12,
+          "nonbase: miss": 144
+        }
+      }
+    },
+    "17": {
+      "classification": {
+        "abs trace below p": 175,
+        "all j": 289,
+        "both eigen norms squarefree": 93,
+        "nonbase: abs trace below p": 170,
+        "nonbase: all j": 272,
+        "nonbase: both eigen norms squarefree": 92,
+        "nonbase: ordinary": 272,
+        "nonbase: squarefree primitive degree-p certificate": 58,
+        "ordinary": 287,
+        "squarefree primitive degree-p certificate": 58,
+        "supersingular": 2
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 18,
+          "admitted miss": 93,
+          "below certified degree p": 58,
+          "excluded by sharper trace bound": 176,
+          "excluded by weaker trace bound": 78,
+          "hit": 18,
+          "miss": 269,
+          "nonbase: admitted hit": 16,
+          "nonbase: admitted miss": 80,
+          "nonbase: below certified degree p": 58,
+          "nonbase: excluded by sharper trace bound": 176,
+          "nonbase: excluded by weaker trace bound": 78,
+          "nonbase: hit": 16,
+          "nonbase: miss": 256
+        },
+        "3": {
+          "admitted hit": 17,
+          "admitted miss": 124,
+          "below certified degree p": 58,
+          "excluded by sharper trace bound": 146,
+          "excluded by weaker trace bound": 66,
+          "hit": 17,
+          "miss": 270,
+          "nonbase: admitted hit": 16,
+          "nonbase: admitted miss": 110,
+          "nonbase: below certified degree p": 58,
+          "nonbase: excluded by sharper trace bound": 146,
+          "nonbase: excluded by weaker trace bound": 66,
+          "nonbase: hit": 16,
+          "nonbase: miss": 256
+        },
+        "5": {
+          "admitted hit": 25,
+          "admitted miss": 178,
+          "below certified degree p": 58,
+          "excluded by sharper trace bound": 84,
+          "excluded by weaker trace bound": 58,
+          "hit": 25,
+          "miss": 262,
+          "nonbase: admitted hit": 22,
+          "nonbase: admitted miss": 166,
+          "nonbase: below certified degree p": 58,
+          "nonbase: excluded by sharper trace bound": 84,
+          "nonbase: excluded by weaker trace bound": 58,
+          "nonbase: hit": 22,
+          "nonbase: miss": 250
+        }
+      }
+    },
+    "19": {
+      "classification": {
+        "abs trace below p": 217,
+        "all j": 361,
+        "both eigen norms squarefree": 114,
+        "nonbase: abs trace below p": 212,
+        "nonbase: all j": 342,
+        "nonbase: both eigen norms squarefree": 114,
+        "nonbase: ordinary": 342,
+        "nonbase: squarefree primitive degree-p certificate": 60,
+        "ordinary": 359,
+        "squarefree primitive degree-p certificate": 60,
+        "supersingular": 2
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 17,
+          "admitted miss": 140,
+          "below certified degree p": 60,
+          "excluded by sharper trace bound": 202,
+          "excluded by weaker trace bound": 92,
+          "hit": 17,
+          "miss": 342,
+          "nonbase: admitted hit": 16,
+          "nonbase: admitted miss": 124,
+          "nonbase: below certified degree p": 60,
+          "nonbase: excluded by sharper trace bound": 202,
+          "nonbase: excluded by weaker trace bound": 92,
+          "nonbase: hit": 16,
+          "nonbase: miss": 326
+        },
+        "3": {
+          "admitted hit": 21,
+          "admitted miss": 168,
+          "below certified degree p": 60,
+          "excluded by sharper trace bound": 170,
+          "excluded by weaker trace bound": 80,
+          "hit": 21,
+          "miss": 338,
+          "nonbase: admitted hit": 18,
+          "nonbase: admitted miss": 154,
+          "nonbase: below certified degree p": 60,
+          "nonbase: excluded by sharper trace bound": 170,
+          "nonbase: excluded by weaker trace bound": 80,
+          "nonbase: hit": 18,
+          "nonbase: miss": 324
+        },
+        "5": {
+          "admitted hit": 14,
+          "admitted miss": 225,
+          "below certified degree p": 60,
+          "excluded by sharper trace bound": 120,
+          "excluded by weaker trace bound": 60,
+          "hit": 14,
+          "miss": 345,
+          "nonbase: admitted hit": 14,
+          "nonbase: admitted miss": 208,
+          "nonbase: below certified degree p": 60,
+          "nonbase: excluded by sharper trace bound": 120,
+          "nonbase: excluded by weaker trace bound": 60,
+          "nonbase: hit": 14,
+          "nonbase: miss": 328
+        }
+      }
+    },
+    "23": {
+      "classification": {
+        "abs trace below p": 320,
+        "all j": 529,
+        "both eigen norms squarefree": 174,
+        "nonbase: abs trace below p": 312,
+        "nonbase: all j": 506,
+        "nonbase: both eigen norms squarefree": 172,
+        "nonbase: ordinary": 506,
+        "nonbase: squarefree primitive degree-p certificate": 98,
+        "ordinary": 526,
+        "squarefree primitive degree-p certificate": 98,
+        "supersingular": 3
+      },
+      "modular_tests": {
+        "2": {
+          "admitted hit": 25,
+          "admitted miss": 213,
+          "below certified degree p": 98,
+          "excluded by sharper trace bound": 288,
+          "excluded by weaker trace bound": 162,
+          "hit": 25,
+          "miss": 501,
+          "nonbase: admitted hit": 24,
+          "nonbase: admitted miss": 194,
+          "nonbase: below certified degree p": 98,
+          "nonbase: excluded by sharper trace bound": 288,
+          "nonbase: excluded by weaker trace bound": 162,
+          "nonbase: hit": 24,
+          "nonbase: miss": 482
+        },
+        "3": {
+          "admitted hit": 23,
+          "admitted miss": 271,
+          "below certified degree p": 98,
+          "excluded by sharper trace bound": 232,
+          "excluded by weaker trace bound": 142,
+          "hit": 23,
+          "miss": 503,
+          "nonbase: admitted hit": 22,
+          "nonbase: admitted miss": 252,
+          "nonbase: below certified degree p": 98,
+          "nonbase: excluded by sharper trace bound": 232,
+          "nonbase: excluded by weaker trace bound": 142,
+          "nonbase: hit": 22,
+          "nonbase: miss": 484
+        },
+        "5": {
+          "admitted hit": 26,
+          "admitted miss": 282,
+          "below certified degree p": 98,
+          "excluded by sharper trace bound": 218,
+          "excluded by weaker trace bound": 118,
+          "hit": 26,
+          "miss": 500,
+          "nonbase: admitted hit": 24,
+          "nonbase: admitted miss": 264,
+          "nonbase: below certified degree p": 98,
+          "nonbase: excluded by sharper trace bound": 218,
+          "nonbase: excluded by weaker trace bound": 118,
+          "nonbase: hit": 24,
+          "nonbase: miss": 482
+        }
+      }
+    }
+  },
+  "known_field": true,
+  "targeted": {
+    "degree2": {
+      "T": -14,
+      "eigen_norms": [
+        20,
+        48
+      ],
+      "j_pair": [
+        36,
+        257
+      ],
+      "p": 17,
+      "phi2": 0,
+      "squarefree_parts": [
+        5,
+        3
+      ]
+    },
+    "degree25": {
+      "T": -15,
+      "degree_F_plus_2V": 25,
+      "eigen_norms": [
+        7,
+        37
+      ],
+      "j_pair": [
+        99,
+        22
+      ],
+      "models": [
+        [
+          1,
+          47
+        ],
+        [
+          1,
+          80
+        ]
+      ],
+      "p": 11,
+      "two_step_level5_intermediates": [
+        45,
+        78
+      ]
+    }
+  },
+  "totals": {
+    "abs trace below p": 934,
+    "all j": 1543,
+    "both eigen norms squarefree": 507,
+    "nonbase: abs trace below p": 904,
+    "nonbase: all j": 1448,
+    "nonbase: both eigen norms squarefree": 500,
+    "nonbase: ordinary": 1448,
+    "nonbase: squarefree primitive degree-p certificate": 282,
+    "ordinary": 1531,
+    "squarefree primitive degree-p certificate": 282,
+    "supersingular": 12
+  }
+}

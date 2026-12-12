@@ -1,0 +1,2569 @@
+{
+  "assertions": {
+    "all_inert_targets_hit_within_cap": true,
+    "all_native_laws_match_public_source": true,
+    "all_prefix_thresholds_nondecreasing": true,
+    "all_returned_divisors_verified": true
+  },
+  "boolean_queries_by_run_length": {
+    "1": 2913,
+    "3": 4391,
+    "4": 8068
+  },
+  "exhaustive_forward_comparisons": 2364,
+  "fixed_a_one_panels_per_modulus": 1,
+  "moduli": 84,
+  "native_bases": [
+    5,
+    7,
+    11,
+    13
+  ],
+  "native_row_cache_entries": 3632,
+  "outcomes": {
+    "fixed_a_one/h=1/early_nondivisor_threshold": 35,
+    "fixed_a_one/h=1/no_inert_target": 84,
+    "fixed_a_one/h=1/no_true_threshold_within_cap": 40,
+    "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 9,
+    "fixed_a_one/h=1/total": 84,
+    "fixed_a_one/h=4/no_inert_target": 84,
+    "fixed_a_one/h=4/no_true_threshold_within_cap": 84,
+    "fixed_a_one/h=4/total": 84,
+    "fixed_a_one/h=8/no_inert_target": 84,
+    "fixed_a_one/h=8/no_true_threshold_within_cap": 84,
+    "fixed_a_one/h=8/total": 84,
+    "uniform_unit/h=1/early_nondivisor_threshold": 2305,
+    "uniform_unit/h=1/no_inert_target": 1036,
+    "uniform_unit/h=1/no_true_threshold_within_cap": 639,
+    "uniform_unit/h=1/success_least_inert": 1842,
+    "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 99,
+    "uniform_unit/h=1/total": 5040,
+    "uniform_unit/h=1/verified_divisor_different_from_least_inert": 155,
+    "uniform_unit/h=4/early_nondivisor_threshold": 62,
+    "uniform_unit/h=4/no_inert_target": 1036,
+    "uniform_unit/h=4/no_true_threshold_within_cap": 1030,
+    "uniform_unit/h=4/success_least_inert": 3924,
+    "uniform_unit/h=4/successful_incidental_divisor_no_inert_target": 4,
+    "uniform_unit/h=4/total": 5040,
+    "uniform_unit/h=4/verified_divisor_different_from_least_inert": 20,
+    "uniform_unit/h=8/early_nondivisor_threshold": 1,
+    "uniform_unit/h=8/no_inert_target": 1036,
+    "uniform_unit/h=8/no_true_threshold_within_cap": 1036,
+    "uniform_unit/h=8/success_least_inert": 4003,
+    "uniform_unit/h=8/total": 5040
+  },
+  "panels": 5124,
+  "per_fixture": [
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ]
+      ],
+      "n": 25,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 15,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 23,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=4/success_least_inert": 32,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=8/success_least_inert": 32
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "n": 35,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 19,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 6,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=4/success_least_inert": 39,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=8/success_least_inert": 39
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ]
+      ],
+      "n": 49,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 15,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 24,
+        "uniform_unit/h=1/success_least_inert": 18,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 34,
+        "uniform_unit/h=4/success_least_inert": 26,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 34,
+        "uniform_unit/h=8/success_least_inert": 26
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 55,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 3,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=4/success_least_inert": 45,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=8/success_least_inert": 48
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 65,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 28,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=8/success_least_inert": 47
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 77,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 24,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 14,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=4/success_least_inert": 37,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=8/success_least_inert": 39
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 91,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 24,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 25,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=8/success_least_inert": 47
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 121,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 12,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=1/success_least_inert": 29,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=4/success_least_inert": 38,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=8/success_least_inert": 39
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          3
+        ]
+      ],
+      "n": 125,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 21,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 20,
+        "uniform_unit/h=1/success_least_inert": 16,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 29,
+        "uniform_unit/h=4/success_least_inert": 29,
+        "uniform_unit/h=4/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 30,
+        "uniform_unit/h=8/success_least_inert": 30
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 143,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 24,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=1/success_least_inert": 25,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=4/success_least_inert": 44,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=8/success_least_inert": 44
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 169,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 16,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 27,
+        "uniform_unit/h=4/success_least_inert": 32,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=8/success_least_inert": 32
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "n": 175,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 11,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=4/success_least_inert": 42,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=8/success_least_inert": 43
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "n": 245,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 19,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 26,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 4,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=4/success_least_inert": 43,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=8/success_least_inert": 44
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 275,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 23,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 11,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=4/success_least_inert": 43,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=8/success_least_inert": 43
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 325,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 29,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 17,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=4/success_least_inert": 43,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=8/success_least_inert": 44
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          3
+        ]
+      ],
+      "n": 343,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 13,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=1/success_least_inert": 27,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 26,
+        "uniform_unit/h=4/success_least_inert": 33,
+        "uniform_unit/h=4/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 27,
+        "uniform_unit/h=8/success_least_inert": 33
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 385,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 7,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 455,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 32,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 539,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 23,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=4/success_least_inert": 40,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=8/success_least_inert": 41
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 605,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 27,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=8/success_least_inert": 47
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          4
+        ]
+      ],
+      "n": 625,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 13,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 25,
+        "uniform_unit/h=1/success_least_inert": 19,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 34,
+        "uniform_unit/h=4/success_least_inert": 26,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 34,
+        "uniform_unit/h=8/success_least_inert": 26
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 637,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 14,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 11,
+        "uniform_unit/h=1/success_least_inert": 29,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 4,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 18,
+        "uniform_unit/h=4/success_least_inert": 42,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 18,
+        "uniform_unit/h=8/success_least_inert": 42
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 715,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 26,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 845,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 29,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 17,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=4/success_least_inert": 41,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 16,
+        "uniform_unit/h=8/success_least_inert": 44
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 847,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 24,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=4/success_least_inert": 41,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=8/success_least_inert": 41
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 1001,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 21,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 29,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 1183,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 19,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=1/success_least_inert": 26,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=4/success_least_inert": 43,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 17,
+        "uniform_unit/h=8/success_least_inert": 43
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "n": 1225,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 27,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 14,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 14,
+        "uniform_unit/h=8/success_least_inert": 46
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          3
+        ]
+      ],
+      "n": 1331,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 16,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 25,
+        "uniform_unit/h=1/success_least_inert": 18,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 27,
+        "uniform_unit/h=4/success_least_inert": 33,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 27,
+        "uniform_unit/h=8/success_least_inert": 33
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 1573,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 22,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 29,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=4/success_least_inert": 49,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=8/success_least_inert": 50
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 1859,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 29,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 11,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 11,
+        "uniform_unit/h=8/success_least_inert": 49
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 1925,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 33,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=8/success_least_inert": 52
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          13,
+          3
+        ]
+      ],
+      "n": 2197,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 9,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 25,
+        "uniform_unit/h=1/success_least_inert": 25,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=4/success_least_inert": 32,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=8/success_least_inert": 32
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 2275,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 34,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 18,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          4
+        ]
+      ],
+      "n": 2401,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 18,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 19,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=4/success_least_inert": 31,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 28,
+        "uniform_unit/h=8/success_least_inert": 32
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 2695,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 22,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 28,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 6,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 3025,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 26,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 18,
+        "uniform_unit/h=4/success_least_inert": 42,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 18,
+        "uniform_unit/h=8/success_least_inert": 42
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 3185,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 38,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 15,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 3575,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 31,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/early_nondivisor_threshold": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 4225,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 27,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=1/success_least_inert": 17,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 20,
+        "uniform_unit/h=4/success_least_inert": 38,
+        "uniform_unit/h=4/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 21,
+        "uniform_unit/h=8/success_least_inert": 39
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 4235,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 29,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=8/success_least_inert": 52
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 5005,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 37,
+        "uniform_unit/h=1/success_least_inert": 17,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=4/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 5915,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 35,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 54
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 5929,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 21,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 30,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=8/success_least_inert": 47
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 7007,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 32,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 7865,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 31,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 54
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 8281,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 26,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=4/success_least_inert": 46,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 13,
+        "uniform_unit/h=8/success_least_inert": 47
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 9295,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 35,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 19,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 54
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 11011,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 32,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=8/success_least_inert": 52
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 13013,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 30,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "n": 13475,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 36,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          4
+        ]
+      ],
+      "n": 14641,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 16,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 23,
+        "uniform_unit/h=1/success_least_inert": 19,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 30,
+        "uniform_unit/h=4/success_least_inert": 29,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 30,
+        "uniform_unit/h=8/success_least_inert": 30
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 15925,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 33,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 20449,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 21,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 14,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 22,
+        "uniform_unit/h=4/success_least_inert": 37,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 22,
+        "uniform_unit/h=8/success_least_inert": 38
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 21175,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 29,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=8/success_least_inert": 52
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 25025,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 38,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=4/success_least_inert": 59,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=8/success_least_inert": 59
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          13,
+          4
+        ]
+      ],
+      "n": 28561,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 13,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 26,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 30,
+        "uniform_unit/h=4/success_least_inert": 30,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 30,
+        "uniform_unit/h=8/success_least_inert": 30
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 29575,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 36,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=8/success_least_inert": 55
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 29645,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 30,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=8/success_least_inert": 52
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 35035,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 32,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 39325,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 34,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 54
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 41405,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 36,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=1/success_least_inert": 16,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=8/success_least_inert": 50
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 46475,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 34,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 55055,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 39,
+        "uniform_unit/h=1/success_least_inert": 19,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 55,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 65065,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 38,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=4/success_least_inert": 55,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=8/success_least_inert": 57
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 77077,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 25,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 8,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=4/success_least_inert": 47,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=8/success_least_inert": 48
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 91091,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 23,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=4/success_least_inert": 47,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 12,
+        "uniform_unit/h=8/success_least_inert": 48
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 102245,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 31,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=1/success_least_inert": 18,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 143143,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 26,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 28,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ]
+      ],
+      "n": 148225,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 34,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=4/success_least_inert": 55,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=8/success_least_inert": 55
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 175175,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 36,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=4/success_least_inert": 57,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=8/success_least_inert": 58
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 207025,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 35,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 22,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 6,
+        "uniform_unit/h=8/success_least_inert": 54
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 275275,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 37,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 17,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=4/success_least_inert": 52,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=8/success_least_inert": 55
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 325325,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 30,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 4,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 385385,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 42,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/success_least_inert": 16,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=4/success_least_inert": 54,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=8/success_least_inert": 55
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 455455,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 29,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/success_least_inert": 23,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 5,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=4/success_least_inert": 56,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 4,
+        "uniform_unit/h=8/success_least_inert": 56
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 511225,
+      "outcomes": {
+        "fixed_a_one/h=1/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 26,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=1/success_least_inert": 26,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 2,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 10,
+        "uniform_unit/h=8/success_least_inert": 50
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 715715,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 35,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 51,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 1002001,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 35,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 20,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 7,
+        "uniform_unit/h=8/success_least_inert": 53
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "n": 1926925,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 33,
+        "uniform_unit/h=1/success_least_inert": 21,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 6,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=4/success_least_inert": 56,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=8/success_least_inert": 57
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 2277275,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 36,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/success_least_inert": 18,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 5,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=4/success_least_inert": 55,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 2,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=8/success_least_inert": 57
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 3578575,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 39,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=1/success_least_inert": 16,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=4/success_least_inert": 50,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 9,
+        "uniform_unit/h=8/success_least_inert": 51
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 5010005,
+      "outcomes": {
+        "fixed_a_one/h=1/early_nondivisor_threshold": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 40,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 15,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 3,
+        "uniform_unit/h=4/early_nondivisor_threshold": 1,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=4/success_least_inert": 53,
+        "uniform_unit/h=4/verified_divisor_different_from_least_inert": 1,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 5,
+        "uniform_unit/h=8/success_least_inert": 55
+      }
+    },
+    {
+      "grader_factorization": [
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "n": 25050025,
+      "outcomes": {
+        "fixed_a_one/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "fixed_a_one/h=4/no_true_threshold_within_cap": 1,
+        "fixed_a_one/h=8/no_true_threshold_within_cap": 1,
+        "uniform_unit/h=1/early_nondivisor_threshold": 28,
+        "uniform_unit/h=1/no_true_threshold_within_cap": 2,
+        "uniform_unit/h=1/success_least_inert": 24,
+        "uniform_unit/h=1/successful_incidental_divisor_no_inert_target": 1,
+        "uniform_unit/h=1/verified_divisor_different_from_least_inert": 5,
+        "uniform_unit/h=4/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=4/success_least_inert": 57,
+        "uniform_unit/h=8/no_true_threshold_within_cap": 3,
+        "uniform_unit/h=8/success_least_inert": 57
+      }
+    }
+  ],
+  "prime_levels": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "protocol_sha256": "cd6dec528701810e27f37d061e72f6a69e63a2d25e1b2cecccfb286084743ba0",
+  "random_panels_per_modulus": 60,
+  "reader_runs": 15372,
+  "scope": "Finite B<=13 only. Native factors are grader metadata, never reader/source inputs.",
+  "transcript": {
+    "bytes": 5302169,
+    "records": 5124,
+    "sha256": "333f0f1b40c3f10471fd5a3dadbc1b8ec8bf562f886eac7e93fca855a49eed5f"
+  }
+}

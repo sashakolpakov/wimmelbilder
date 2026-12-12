@@ -1,0 +1,5 @@
+# First composite CM Landen tests
+
+After deriving the two characteristic-root identity and before running a fixture, fix all products of distinct primes drawn from 5,11,13,17,19,23,29,31,37,41,43. Retain every native component. Grade the genuine ratio against zero at inert primes and (4/3)(1−2λ) at split primes at λ²−λ+16=0. For the literal composite row m=(n−1)/2 evaluate H_m and its λ derivative modulo r² on the CM lift. On simultaneous native zeros, divide the two evaluations by r once and retest, recording indeterminate, wrong and correct outcomes. Give this proposed repair the grading prime, which makes any counterexample stronger than defeat of a public-common-content-only method.
+
+Separately replace both inverse square roots in the exact generating function by rational poles. Its coefficient and derivative are computed by binary powers in dual numbers in the prescribed quadratic algebra. Test this rational substitute after specialization on every fixture, retaining all misclassifications. The exact binomial grader may spend numerical degree for these small tests. No large-n cost claim or archive action.

@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "literal inert correct": 58,
+    "literal inert indeterminate": 2,
+    "literal split correct": 91,
+    "literal split indeterminate": 9,
+    "native inert": 60,
+    "native split": 100,
+    "one-digit inert correct": 2,
+    "one-digit split wrong": 9,
+    "rational substitution inert correct": 3,
+    "rational substitution inert wrong": 57,
+    "rational substitution split correct": 4,
+    "rational substitution split wrong": 96
+  },
+  "examples": {
+    "one-digit split wrong": {
+      "divided": [
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "lift": [
+        47,
+        0
+      ],
+      "n": 55,
+      "r": 11,
+      "raw": [
+        [
+          33,
+          0
+        ],
+        [
+          77,
+          0
+        ]
+      ],
+      "target": [
+        8,
+        0
+      ]
+    },
+    "rational inert": {
+      "jet": [
+        [
+          2,
+          21
+        ],
+        [
+          21,
+          10
+        ]
+      ],
+      "lift": [
+        0,
+        1
+      ],
+      "n": 55,
+      "r": 5,
+      "target": [
+        0,
+        0
+      ]
+    },
+    "rational split": {
+      "jet": [
+        [
+          60,
+          0
+        ],
+        [
+          66,
+          0
+        ]
+      ],
+      "lift": [
+        47,
+        0
+      ],
+      "n": 55,
+      "r": 11,
+      "target": [
+        8,
+        0
+      ]
+    }
+  }
+}

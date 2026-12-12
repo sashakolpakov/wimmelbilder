@@ -1,0 +1,3 @@
+# Squarefree primitive certificate
+
+Before the first all-j enumeration, add one count at the author's request. For every ordinary input model separately count |T|<p, both 2p+T and 2p−T squarefree, and their intersection, with lower-degree search outcomes in the intersection. In that intersection the two eigenvectors F±V′ are primitive, their half-sum and half-difference give F,V′, and all four sign choices have degree p. Count all (u,v) in [−4,4]² with u≡v mod2 and (2p+T)u²+(2p−T)v²≤4p, verifying that they are zero and the four (±1,±1). This finite lattice check concerns the prescribed coordinates, and the geometric lower bound comes from their previous proof. Keep both base and nonbase j counts.

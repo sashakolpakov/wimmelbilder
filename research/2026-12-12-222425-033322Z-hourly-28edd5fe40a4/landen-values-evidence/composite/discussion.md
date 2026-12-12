@@ -1,0 +1,16 @@
+# Public substitutes at the degree-two CM fixed point
+
+This exploratory discussion is independent of the cancelled native Deuring-value note. For \(s^2+3s+4=0\), put \(\lambda=s^2\) and \(u=1+s\). Then \(u^2+u+2=0,\ 1-s=u^3,\ \lambda^2-\lambda+16=0\). The exact binomial generating series specializes to
+\[
+  \sum_{m\ge0} D_m(\lambda) z^m=
+    ((1-u^2z)(1-u^6z))^{-1/2}.
+\]
+Here \(D_m(X)=\sum_j\binom mj^2X^j\). The equality follows by taking the constant term of the geometric power series with coefficient \(((1+x)(1+\lambda/x))^m\). Thus the two branch parameters belong to a single computable geometric progression. The exponent \(-1/2\) remains essential: changing it to \(-1\) gives a genuine binary recurrence with parameters \(2(1+\lambda),(1-\lambda)^2\), but even its logarithmic derivative has the wrong projective value on 153 of 160 checked native components. The dual-number power in the checker differentiates the rational substitute as a function of the unspecialized parameter \(X\), rather than differentiating a defining equation of the CM point.
+
+For distinct odd primes \(n=rq\), \(d=(r-1)/2,e=(q-1)/2\), Lucas gives \(D_{(n-1)/2}=D_d D_e^r\) as polynomials modulo \(r\), and the derivative has the same high common factor. At \(n=55,\ r=11,\lambda=3\bmod11\) the target \(D_5/D_5'\) is 8. At its unique CM lift \(\lambda=47\bmod121\), the literal pair is
+\[
+           (D_{27}(47),D_{27}'(47))=(33,77)\pmod{121}.
+\]
+Dividing by the common 11 yields \(3/7=2\bmod 11\), an erroneous finite value. Also \(D_2(3)=0\bmod11\), so the Lucas factor vanishes to order at least 11, and \(D_{27},D_{27}',D_{27}''\) vanish at 3 modulo 11. Taylor expansion proves that every lift \(3+11t\) gives the very same pair modulo 121, including lifts off the CM equation. Resolving a common numeric \(r\)-adic digit differs from cancelling a common polynomial before specialization. Of 11 indeterminate cases in the fixed census, one digit recovered the correct ratio in both inert cases and failed at all nine split components. The calculation controls the first digit for every lift in the displayed example. Higher precisions and other procedures remain open.
+
+The native multiplier in the Landen identity is \(\mu_r=u^{r-1}\). It is 1 at a split place and \(\bar u/u\) at an inert place. The directly computable \(\mu_n=u^{n-1}\) matches \(\mu_r\) at a place above \(r\) precisely when the local order of \(u\) divides \(q-1\). If \(r,q\) are uniformly chosen as distinct primes in \([X,2X)\), this occurs with probability \(O(\log X/\sqrt X)\), even allowing either place. Indeed \(\prod_{j\le h}N(u^j-1)\) is nonzero and has log absolute value \(O(h^2)\), since \(|u|=\sqrt2\). Its prime factors bound the chance of a place of order at most \(h\) by \(O(h^2/X)\). For the least such order \(L_r\), integrating this tail gives \(\mathbb E[1/L_r]=O(1/\sqrt X)\). At a given place with order \(L\), at most \(O(1+X/L)\) positive integers, hence at most this many sample primes \(q\), can satisfy the required congruence. Division by the number of sample primes proves the bound. This is an obstruction to the literal exponent and fixed-target order tests. A compact supplier of the cancelled local value would give the missing mixed splitting idempotent.
