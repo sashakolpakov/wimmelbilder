@@ -1,0 +1,7 @@
+# Independent review of the fixed shared-row square-relation census
+
+I read the entire manuscript at 3,827 bytes/6d37cd08 and checked the final 4,027-byte version, SHA-256 e57889cc5129f51c0ba7d9e97a4db0d5612a270cce7f733b476af03f155c49af. The revised height statement is correct. PASS.
+
+I compared all three modulus rows and every total with the prespecified main output 4a4faab5 and the separate gcd-free replay 0acc4842. The 229,292 extensions come from all 28 distinct eligible lower rows, with k running from 4 through 8192 inclusive. Of the 351 prime extensions, 182,45,123 respectively go beyond the original upper bound, giving 350 overall. The largest permitted shift is 144N times 8192 squared, or 73728 times the old T. The high-first solver returned both primitive outer points per prime extension. The 76 proper-gcd points, 625 all-unit points and one full-N-only point are disjoint and exhaustive; the count of extensions with a proper gcd is 73.
+
+The defining integer is signed, includes the lower prime, and uses both numerator factors. Its residue is z squared. All 56 fixed-lower-prime kernels and the three pooled kernels have dimension zero; the independent verifier uses pairwise coprime bases and a separate exact sign check at 77. The manuscript correctly reports the enlarged finite-height window, the unit restriction and the exact coordinate ordering. The recorded finite incidence does not assert an asymptotic rate.

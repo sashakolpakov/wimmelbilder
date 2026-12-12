@@ -1,0 +1,46 @@
+{
+  "source_sha256": "4a4faab5619c3ff7a9777280b1da7aebdaf30432cdf91780824f0d6e921b77a6",
+  "used_input_factorizations": false,
+  "real_panels": [
+    {
+      "N": 4087,
+      "unit_columns": 326,
+      "pairwise_coprime_bases": 422,
+      "rank": 326,
+      "nullity": 0,
+      "lower_prime_groups": 28
+    },
+    {
+      "N": 21353,
+      "unit_columns": 83,
+      "pairwise_coprime_bases": 121,
+      "rank": 83,
+      "nullity": 0,
+      "lower_prime_groups": 10
+    },
+    {
+      "N": 3127,
+      "unit_columns": 216,
+      "pairwise_coprime_bases": 278,
+      "rank": 216,
+      "nullity": 0,
+      "lower_prime_groups": 18
+    }
+  ],
+  "constructed_sign_test": {
+    "N": 77,
+    "signed_values": [
+      -10,
+      -90
+    ],
+    "roots": [
+      12,
+      8
+    ],
+    "kernel_rank": 1,
+    "gcds": [
+      11,
+      7
+    ]
+  }
+}
