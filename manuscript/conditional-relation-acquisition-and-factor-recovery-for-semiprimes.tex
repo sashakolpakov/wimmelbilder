@@ -3042,6 +3042,73 @@ concentrated on whole inputs, with every key on those inputs passing
 the same exponent test.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/e317e7104510d53343f1031c21eaed7ee93ab25d/research/2026-12-12-051945-746338Z-hourly-ac41f6eca7c5/one-fixed-odd-order-test-on-twelve-fresh-semiprimes.md}{Twelve-input protocol, per-fixture results and independent ideal-arithmetic replay}.
 
+\paragraph{Repeated prime factors and public odd halves.}
+After removing powers of two and three and detecting perfect powers,
+the one-relation reduction extends to odd composite inputs with
+two or more distinct prime factors. The construction needs neither
+the squarefree kernel nor the conductor of the selected quadratic
+order. Two distinct prime helpers can still be found below
+\(2N^{1/4+\varepsilon}\), with reduced public norms
+\(O(N^{5/8+\varepsilon/2})\). Given one verified nonzero relation
+chosen from the public odd-order keys, the probability of a proper
+split is at least \(1-2^{1-\omega(N)}\), where \(\omega(N)\) counts
+distinct prime factors. The native signs distinguish full
+prime-power blocks even in a nonmaximal order.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4e5ae50e7ef8fe2121e57fe816f3f8592134dfa3/research/2026-12-12-053137-882182Z-hourly-18070c81e885/one-public-odd-order-relation-for-arbitrary-odd-composites.md}{One public relation for arbitrary odd composites}.
+
+In the semiprime prime-twist sampler one can retain an extra squaring
+step and publish the unique odd square root of each key.
+For any word with native-unit reduced representative \(H\) of norm
+\(a\) and public half \(K\) of norm \(A\), a generator of the principal
+ideal \(K^2\overline H\) gives a square root of \(a\) modulo \(N\).
+For nonsquare \(a\), completing the root modulo \(\ell N\) and reducing
+a two-dimensional lattice produces a nonzero signed integer
+\[
+ t=(x^2-a y^2)/(\ell N),\qquad
+ |t|\le (2/\sqrt3)\sqrt a=O(N^{5/16+\varepsilon/4}).
+\]
+On the unit branch this point has the same native root as the public
+half. A second half whose quotient lies outside the synchronized
+kernel gives a factor. Acquiring it remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/d66f2421345c1a73267136f7bb793b53ad563760/research/2026-12-12-053048-138728Z-hourly-162747d1310a/public-odd-halves-and-oriented-conic-returns.md}{Public odd halves, native root comparison and the complementary real norm}.
+
+\paragraph{Field choice in the fixed-exponent experiment.}
+A follow-up used the same twelve known inputs and the same budget
+of twelve exponent tests per input, assigning one form to each of
+the first twelve admissible helpers. The arms shared their first draw.
+Spreading the tests split nine inputs, including all three split by
+the fixed-helper arm, while producing 14 splitting draws versus 26.
+The spread arm used 400 prime probes versus 31.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c/spreading-a-fixed-odd-order-test-across-twelve-prime-helpers.md}{Paired results by input, all helper probes and exact power checks}.
+A subsequent finite certificate proves that \(E\) annihilates the
+entire odd-order class group in each of the 17 successful spread fields.
+It combines certified element orders with a direct upper bound on the
+number of reduced forms. On each of the 127 failed fields, the observed
+element \(h^E\) had certified order at least 61, so a uniform odd-order
+key passes with probability at most \(1/61\). These statements apply
+to the recorded fields.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/754b4a0e43ebc8944844bf37f18b77f384c1c58e/research/2026-12-12-053154-463560Z-hourly-ded304e829cb/certifying-the-successful-fields-of-the-twelve-helper-pilot.md}{Unconditional certificates for all seventeen successful fields}.
+
+A retrospective test took the leading norms of 64 successive square
+iterates per field. Multiplying the exponent by a sufficiently high
+power of the odd part of their product tests its entire prime support
+without factoring the norms. This raised the count from 17 to 18
+relations and from 14 to 15 splitting draws. A second test used gcd
+refinement and binary elimination to compare the native roots for
+every ordinary square product of these norms. It found mixed roots in
+two fields where the fixed exponent had failed. The residual element
+orders were 460709 and 1399. Other helpers had already split both inputs.
+The number of distinct inputs split remained nine out of twelve.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/558e33798fb03e6ce0d85d1d380c1443731454b8/research/2026-12-12-053657-404450Z-hourly-2259cd8e5814/what-public-class-norms-can-recover-without-factoring-them.md}{Public norm tests, field records and replay programs}.
+
+Pooling 768 native roots across the twelve fields per input split
+all six 48-bit inputs, up from two with separate field tests. All six
+64-bit banks had zero-dimensional dependency spaces, leaving the
+combined total at nine inputs. A separate search through 299,520
+within-field norm pairs found no quadratic-integer norm expression
+with nonzero second coordinate.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/f934a354d2dde859b27ebf455806105695f1967b/research/2026-12-12-053746-840506Z-hourly-2ff4940b3254/combining-native-square-roots-across-twelve-prime-twists.md}{Pooled square dependencies and pairwise norm comparisons}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
