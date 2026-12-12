@@ -1,0 +1,7 @@
+# Author verification of joint power-orbit marks
+
+The final manuscript `joint-evaluation-gcds-and-a-signed-product-on-one-power-orbit.md` contains 23,165 bytes with SHA-256 `3ef310cad270638ccec7a2d02fc9794d9c0e5f608cb378d09991be3bd774b41b`.
+
+I verified the conditional independence of distinct field evaluations, including the exact zero likelihood in every block, and the sampling of the original lifted polynomial and parent at a retained prime. This preserves gcd valuations when distinct physical addresses coincide only modulo the field prime. The monic transformation preserves the observed units exactly and keeps all selected-prime transcripts fixed. On the complementary component, one unit parameter acts transitively on a scrambler monomial of total exponent one. For arbitrary inhomogeneous marks the independent original fill elements supply a separate valid observation.
+
+I independently checked both certificates for the binary-exponent theorem, the field root count and block-restriction polynomial, and the budget for the probability coin conditional on an exponent-ticket proposal. The comparison between order one and order two yields the stated factor receiver, including inputs with repeated prime powers after preprocessing. The two finite result hashes are `7407be61513156814f2bb909017747ebb0c74a4701e6430a324cde25c9a54011` and `b481f6f69edbe60aafa9eb52117f1381fc7a267ef9458a6707191852f77998a6`. These are finite algebra and distribution checks.

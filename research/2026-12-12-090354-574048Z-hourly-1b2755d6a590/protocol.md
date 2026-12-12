@@ -1,0 +1,7 @@
+# Finite protocol for shared-orbit evaluation gcds and scramblers
+
+At primes 3, 5 and 7 use the repeated target one and observation counts two and three. Enumerate every unit parent and monic coefficient vector at that prime. Integrate the independent unit scramblers and fills by their exact one-site likelihoods. Compare the entire joint field-zero pattern, equality of the first two evaluations and the mass assigned to order one with an independently counted parent-order table. The order-table equality calculation must retain the chance that distinct locations have the same value.
+
+At 9 and 15 use arity two, unit target one, every unit parent and every monic lower coefficient vector. Compute the full two-entry ordinary gcd histogram. Verify that its zero/nonzero reduction agrees with the field tables and that at modulus 9 nonzero valuations below saturation actually occur. Test the gauge map using every unit multiplier, including the monic correction polynomial with the two actual roots.
+
+On the two unit-output slots modulo 9 and 15, also enumerate their independent square scramblers, integrating the independent fill probabilities at the nonunit components. Condition on no local zero anywhere and test signed weights (2,-1). The unit scrambler monomial must give every residue unit with the same exact mass, and its evaluation monomial must be the inverse square at these targets. The test authenticates the projected joint law and the actual monic gauge. It makes no empirical complexity claim.

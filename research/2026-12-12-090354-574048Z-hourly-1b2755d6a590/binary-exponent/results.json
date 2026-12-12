@@ -1,0 +1,202 @@
+{
+  "exponents": [
+    1,
+    2,
+    6,
+    170141183460469231731687303715884105727
+  ],
+  "fields": {
+    "4127;1": {
+      "certain_ticket": false,
+      "root_counts": [
+        1
+      ],
+      "theta": "1375/5678752",
+      "theta_over_ticket_ceiling_ppm": 7806,
+      "ticket_probability_floor_ppm": 31020,
+      "union_size": 1
+    },
+    "4127;1,2,6,170141183460469231731687303715884105727": {
+      "certain_ticket": false,
+      "root_counts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "theta": "1375/2839376",
+      "theta_over_ticket_ceiling_ppm": 2825,
+      "ticket_probability_floor_ppm": 171479,
+      "union_size": 2
+    },
+    "4127;170141183460469231731687303715884105727": {
+      "certain_ticket": false,
+      "root_counts": [
+        1
+      ],
+      "theta": "1375/5678752",
+      "theta_over_ticket_ceiling_ppm": 7806,
+      "ticket_probability_floor_ppm": 31020,
+      "union_size": 1
+    },
+    "4127;2": {
+      "certain_ticket": false,
+      "root_counts": [
+        2
+      ],
+      "theta": "1375/2839376",
+      "theta_over_ticket_ceiling_ppm": 7988,
+      "ticket_probability_floor_ppm": 60629,
+      "union_size": 2
+    },
+    "4127;6": {
+      "certain_ticket": false,
+      "root_counts": [
+        2
+      ],
+      "theta": "1375/2839376",
+      "theta_over_ticket_ceiling_ppm": 7988,
+      "ticket_probability_floor_ppm": 60629,
+      "union_size": 2
+    },
+    "5;1": {
+      "certain_ticket": true,
+      "root_counts": [
+        1
+      ],
+      "theta": "1/10",
+      "theta_over_ticket_ceiling_ppm": 100000,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 1
+    },
+    "5;1,2,6,170141183460469231731687303715884105727": {
+      "certain_ticket": true,
+      "root_counts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "theta": "1/5",
+      "theta_over_ticket_ceiling_ppm": 200000,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 2
+    },
+    "5;170141183460469231731687303715884105727": {
+      "certain_ticket": true,
+      "root_counts": [
+        1
+      ],
+      "theta": "1/10",
+      "theta_over_ticket_ceiling_ppm": 100000,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 1
+    },
+    "5;2": {
+      "certain_ticket": true,
+      "root_counts": [
+        2
+      ],
+      "theta": "1/5",
+      "theta_over_ticket_ceiling_ppm": 200000,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 2
+    },
+    "5;6": {
+      "certain_ticket": true,
+      "root_counts": [
+        2
+      ],
+      "theta": "1/5",
+      "theta_over_ticket_ceiling_ppm": 200000,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 2
+    },
+    "7;1": {
+      "certain_ticket": true,
+      "root_counts": [
+        1
+      ],
+      "theta": "5/56",
+      "theta_over_ticket_ceiling_ppm": 89286,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 1
+    },
+    "7;1,2,6,170141183460469231731687303715884105727": {
+      "certain_ticket": true,
+      "root_counts": [
+        1,
+        2,
+        6,
+        1
+      ],
+      "theta": "15/28",
+      "theta_over_ticket_ceiling_ppm": 535715,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 6
+    },
+    "7;170141183460469231731687303715884105727": {
+      "certain_ticket": true,
+      "root_counts": [
+        1
+      ],
+      "theta": "5/56",
+      "theta_over_ticket_ceiling_ppm": 89286,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 1
+    },
+    "7;2": {
+      "certain_ticket": true,
+      "root_counts": [
+        2
+      ],
+      "theta": "5/28",
+      "theta_over_ticket_ceiling_ppm": 178572,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 2
+    },
+    "7;6": {
+      "certain_ticket": true,
+      "root_counts": [
+        6
+      ],
+      "theta": "15/28",
+      "theta_over_ticket_ceiling_ppm": 535715,
+      "ticket_probability_floor_ppm": 1000000,
+      "union_size": 6
+    }
+  },
+  "half_safe_prime": 2063,
+  "rings": {
+    "25": {
+      "any_intermediate_valuation": "4/25",
+      "base_states": 12500,
+      "histogram": {
+        "1,1,1,1": "4/5",
+        "1,25,25,1": "1/50",
+        "1,5,5,1": "2/25",
+        "25,25,25,25": "1/50",
+        "5,5,5,5": "2/25"
+      }
+    },
+    "35": {
+      "any_intermediate_valuation": null,
+      "base_states": 29400,
+      "histogram": {
+        "1,1,1,1": "13/35",
+        "1,1,7,1": "2/7",
+        "1,35,35,1": "1/112",
+        "1,5,35,1": "1/28",
+        "1,5,5,1": "13/280",
+        "1,7,7,1": "1/14",
+        "35,35,35,35": "1/112",
+        "5,35,35,5": "1/112",
+        "5,5,35,5": "1/28",
+        "5,5,5,5": "13/280",
+        "7,35,35,7": "1/112",
+        "7,7,7,7": "1/14"
+      }
+    }
+  },
+  "safe_prime": 4127
+}
