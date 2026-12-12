@@ -9646,6 +9646,94 @@ semiprimes matched field enumeration using their known factors.
 Eight further two-report draws on a 92-bit composite used the
 public reference branch.
 
+\paragraph{A norm shell on conjugate elliptic curves.}
+Let \(p\) be the least prime divisor of an odd composite \(n\), and
+let \(s\) be a different prime divisor after small primes and perfect
+powers have been handled. Choose a uniform unit \(a\bmod n\) and
+independent uniform \(u,v\bmod n\). In the quadratic algebra
+\(t^2=a\), put \(j=u+vt\) and \(j'=u-vt\).
+With probability \(1/4\), the algebra is a field at \(p\) and splits
+at \(s\). At \(p\) the two invariants are Frobenius conjugates. If
+\(F:E_j\to E_{j'}\) is a degree-\(p\) Frobenius isogeny and
+\(n/p=\sum_{i=1}^4b_i^2\), then the four maps \([b_i]F\) have
+degrees summing to \(n\). The corresponding polarized isogeny of
+fourfold products has multiplier \(n\) and degree \(n^4\).
+At \(s\) the two invariants are independent and uniform. Deuring's
+trace count bounds the size of a geometric isogeny class among
+rational invariants by \(O(\sqrt{s}\log^2s)\). With conditional
+probability \(1-O(\log^2s/\sqrt{s})\) the entire Hom group there
+is zero. These are residue-field statements, including when
+\(p^2\mid n\). \href{https://doi.org/10.2307/1971363}{Lenstra, Section 1.5}.
+
+The corresponding tensor test singles out the eigenvalue one. Over
+the native field of size \(Q=r^2\), write \(T_1,T_2\) for the two
+Frobenius traces and \(F\) for Frobenius on
+\(V=\operatorname{Hom}(V_\ell E_j,V_\ell E_{j'})\), with \(\ell\ne r\).
+The two quadratic characteristic polynomials have resultant
+\(Q(T_1-T_2)^2\), giving
+\[
+       Q\det(1-F\mid V)=(T_1-T_2)^2 .
+\]
+This integer vanishes at the inert site. On the nonisogenous split
+pair it equals \((t_1^2-t_2^2)^2\), where \(t_i\) are the traces
+over \(\mathbb F_s\). For \(s>16\), each nonzero \(t_1\pm t_2\)
+has magnitude less than \(s\), so this integer is a unit at \(s\).
+
+For classical modular polynomials take the product of
+\(\Phi_\ell(j,j')\) over prime levels \(\ell\le\sqrt n\).
+Symmetry puts its value in \(\mathbb Z/n\mathbb Z\).
+Kronecker's congruence makes the level-\(p\) factor zero at \(p\);
+at a geometrically nonisogenous split pair every factor is nonzero
+at \(s\). Hence the product gives a proper gcd with probability at
+least \(\tfrac14(1-O(\log^2s/\sqrt s))\).
+Computing that product within the quarter-exponent budget is open.
+For a shorter cutoff \(b+1<\min(p,s)\), degree bounds give a total
+hit probability \(O(b^2/p+b^2/s)\) at the designated sites.
+\href{https://math.mit.edu/~drew/ClassicalModPolys.html}{Sutherland, classical modular polynomials}.
+
+A public evaluator used only the six levels through 13 on 700 small
+quadratic-algebra inputs. It found the required zeros at all
+247 inert sites whose characteristic appeared and found six nonzero
+values at each of 568 split sites certified geometrically nonisogenous.
+On \(17\cdot29\) and \(41\cdot53\), where both factors exceed 13,
+the short menu gave 28 and 21 proper gcds out of 100, respectively.
+A separate known-field check verified 17,475 affine Frobenius images
+and 27 quaternion identities. The tensor test gave 189 inert zeros
+and nonzero residues on all 2,180 tested split pairs with distinct
+endomorphism fields or types at primes greater than 16.
+Six smaller-prime pairs show why the residue needs a size bound.
+
+\paragraph{Weighted count differences in a public elliptic group.}
+For public points \(A_1,\ldots,A_K\), draw two independent
+multinomial count vectors at the same binary degree \(d\) using
+public rational weights. Their difference \(D\) has zero sum.
+Gcd-checked elliptic arithmetic tests whether
+\(\sum_i[D_i]A_i\) vanishes at just one prime. The counts and
+the point sum cost expected polynomial time in the written input.
+If the asymmetric identity has probability at least \(\eta\),
+there exists such a zero-sum vector of sup norm
+\(O(K^3/\eta)\), uniformly in the degree and weights.
+To see the source of the bound, join pairs of points whose difference
+has the same small order at both primes. Transfers along spanning-tree
+edges reduce the coefficients within each component. A large
+unmatched component requires two opposite large counts in different
+components. Conditional on the other counts, their contribution to
+a fixed residue is bounded by a tail of a unimodal difference of
+binomials. Enumerating the resulting short vectors fits the target
+when \(K\log(2K/\eta)=O(Q)\), with
+\(Q=(\log n)^{1/4}(\log\log n)^{3/4}\).
+
+When each native point is independently uniform inside a prescribed
+coset of \(2E(\mathbb F_r)\), and the weights are independent of the
+positions inside those cosets, the mean asymmetric probability is
+at most \(\sum_{r=p,q}2\tau(m_r)/m_r\) for a product of two
+distinct primes, with \(m_r=\exp(2E(\mathbb F_r))\).
+This is \(n^{-1/4+o(1)}\) on balanced semiprimes, uniformly in
+\(K,d\). On a planted public curve modulo 4661, a search found
+the vector \((-4,1,3)\) and the factor 79. At degree \(2^{127}+1\),
+24 complete count vectors gave 276 pair comparisons in a second
+curve fixture. Nine pairs had an asymmetric terminal identity, and
+125 pairs exposed a factor when intermediate gcds were counted.
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

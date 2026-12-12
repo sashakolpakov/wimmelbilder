@@ -1,0 +1,28 @@
+{
+  "cyclic": {
+    "101": 1,
+    "103": 2
+  },
+  "degree_bits": 128,
+  "draws": 24,
+  "dyadic_cells": 459,
+  "elliptic": {
+    "59": 83,
+    "79": 42,
+    "common affine": 151
+  },
+  "first_count": [
+    28356863910078205294977922472370433410,
+    56713727820156410566973031624687102688,
+    85070591730234615869736349618826569631
+  ],
+  "native_elliptic_identity_grade": {
+    "(False, False)": 266,
+    "(False, True)": 6,
+    "(True, False)": 3,
+    "(True, True)": 1
+  },
+  "random": {
+    "proposals": 13701
+  }
+}

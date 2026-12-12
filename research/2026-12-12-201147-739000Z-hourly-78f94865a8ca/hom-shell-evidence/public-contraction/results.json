@@ -1,0 +1,259 @@
+{
+  "counts": {
+    "composite comparisons": 2100,
+    "inert local sites": 709,
+    "native-level Kronecker zeros in inert fields": 247,
+    "split certified geometrically nonisogenous": 568,
+    "split endomorphism fields inconclusive": 123,
+    "split local sites": 691
+  },
+  "first prespecified-condition example": {
+    "below both native primes": {
+      "D": 11,
+      "a": 16,
+      "b": 46,
+      "bound": 2,
+      "gcd": 19,
+      "n": 95
+    }
+  },
+  "fixtures": [
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 22,
+            "unit": 77,
+            "whole": 1
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 57,
+            "unit": 34,
+            "whole": 9
+          },
+          "trial through bound finds divisor": true
+        },
+        "13": {
+          "outcomes": {
+            "proper": 56,
+            "unit": 30,
+            "whole": 14
+          },
+          "trial through bound finds divisor": true
+        }
+      },
+      "n": 95,
+      "native grading": [
+        5,
+        19
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 18,
+            "unit": 82
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 33,
+            "unit": 65,
+            "whole": 2
+          },
+          "trial through bound finds divisor": false
+        },
+        "13": {
+          "outcomes": {
+            "proper": 56,
+            "unit": 34,
+            "whole": 10
+          },
+          "trial through bound finds divisor": true
+        }
+      },
+      "n": 217,
+      "native grading": [
+        7,
+        31
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 12,
+            "unit": 87,
+            "whole": 1
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 22,
+            "unit": 77,
+            "whole": 1
+          },
+          "trial through bound finds divisor": false
+        },
+        "13": {
+          "outcomes": {
+            "proper": 56,
+            "unit": 40,
+            "whole": 4
+          },
+          "trial through bound finds divisor": true
+        }
+      },
+      "n": 407,
+      "native grading": [
+        11,
+        37
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 10,
+            "unit": 90
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 23,
+            "unit": 77
+          },
+          "trial through bound finds divisor": false
+        },
+        "13": {
+          "outcomes": {
+            "proper": 61,
+            "unit": 36,
+            "whole": 3
+          },
+          "trial through bound finds divisor": true
+        }
+      },
+      "n": 559,
+      "native grading": [
+        13,
+        43
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 9,
+            "unit": 91
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 17,
+            "unit": 83
+          },
+          "trial through bound finds divisor": false
+        },
+        "13": {
+          "outcomes": {
+            "proper": 28,
+            "unit": 72
+          },
+          "trial through bound finds divisor": false
+        }
+      },
+      "n": 493,
+      "native grading": [
+        17,
+        29
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 5,
+            "unit": 95
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 13,
+            "unit": 87
+          },
+          "trial through bound finds divisor": false
+        },
+        "13": {
+          "outcomes": {
+            "proper": 21,
+            "unit": 79
+          },
+          "trial through bound finds divisor": false
+        }
+      },
+      "n": 2173,
+      "native grading": [
+        41,
+        53
+      ],
+      "p exponent": 1
+    },
+    {
+      "bounds": {
+        "2": {
+          "outcomes": {
+            "proper": 25,
+            "unit": 75
+          },
+          "trial through bound finds divisor": false
+        },
+        "5": {
+          "outcomes": {
+            "proper": 69,
+            "unit": 25,
+            "whole": 6
+          },
+          "trial through bound finds divisor": true
+        },
+        "13": {
+          "outcomes": {
+            "proper": 65,
+            "unit": 23,
+            "whole": 12
+          },
+          "trial through bound finds divisor": true
+        }
+      },
+      "n": 475,
+      "native grading": [
+        5,
+        19
+      ],
+      "p exponent": 2
+    }
+  ],
+  "prime tables": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13
+  ],
+  "site draws": 700
+}

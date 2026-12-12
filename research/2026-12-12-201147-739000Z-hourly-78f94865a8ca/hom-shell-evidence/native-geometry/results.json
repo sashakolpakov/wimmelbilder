@@ -1,0 +1,288 @@
+{
+  "four_square_gram_checks": [
+    {
+      "cofactor": 5,
+      "lexicographic_four_squares": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "quaternion_gram_diagonal": 5
+    },
+    {
+      "cofactor": 7,
+      "lexicographic_four_squares": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "quaternion_gram_diagonal": 7
+    },
+    {
+      "cofactor": 11,
+      "lexicographic_four_squares": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "quaternion_gram_diagonal": 11
+    },
+    {
+      "cofactor": 13,
+      "lexicographic_four_squares": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "quaternion_gram_diagonal": 13
+    },
+    {
+      "cofactor": 17,
+      "lexicographic_four_squares": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "quaternion_gram_diagonal": 17
+    },
+    {
+      "cofactor": 19,
+      "lexicographic_four_squares": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "quaternion_gram_diagonal": 19
+    },
+    {
+      "cofactor": 23,
+      "lexicographic_four_squares": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "quaternion_gram_diagonal": 23
+    },
+    {
+      "cofactor": 29,
+      "lexicographic_four_squares": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "quaternion_gram_diagonal": 29
+    },
+    {
+      "cofactor": 31,
+      "lexicographic_four_squares": [
+        1,
+        1,
+        2,
+        5
+      ],
+      "quaternion_gram_diagonal": 31
+    }
+  ],
+  "inert_censuses": [
+    {
+      "affine_frobenius_images_checked": 601,
+      "allowed_curves_checked": 23,
+      "field_elements_checked": 25,
+      "infinity_fixed_for_each_curve": true,
+      "least_nonsquare": 2,
+      "p": 5,
+      "prime_power_lift_asserted": false
+    },
+    {
+      "affine_frobenius_images_checked": 2353,
+      "allowed_curves_checked": 47,
+      "field_elements_checked": 49,
+      "infinity_fixed_for_each_curve": true,
+      "least_nonsquare": 3,
+      "p": 7,
+      "prime_power_lift_asserted": false
+    },
+    {
+      "affine_frobenius_images_checked": 14521,
+      "allowed_curves_checked": 119,
+      "field_elements_checked": 121,
+      "infinity_fixed_for_each_curve": true,
+      "least_nonsquare": 2,
+      "p": 11,
+      "prime_power_lift_asserted": false
+    }
+  ],
+  "scope": "reference-field controls, not an isogeny-shell solver",
+  "split_censuses": [
+    {
+      "allowed_j_count": 3,
+      "class_populations": {
+        "-1": 1,
+        "-11": 1,
+        "-19": 1
+      },
+      "conditioned_split_pairs_checked": 9,
+      "largest_class": 1,
+      "largest_trace_class": 1,
+      "q": 5,
+      "same_class_ordered_pairs": 3,
+      "same_geometric_class_pair_probability": "1/3"
+    },
+    {
+      "allowed_j_count": 5,
+      "class_populations": {
+        "-19": 1,
+        "-3": 2,
+        "-6": 2
+      },
+      "conditioned_split_pairs_checked": 25,
+      "largest_class": 2,
+      "largest_trace_class": 1,
+      "q": 7,
+      "same_class_ordered_pairs": 9,
+      "same_geometric_class_pair_probability": "9/25"
+    },
+    {
+      "allowed_j_count": 9,
+      "class_populations": {
+        "-10": 2,
+        "-19": 1,
+        "-2": 1,
+        "-35": 2,
+        "-43": 1,
+        "-7": 2
+      },
+      "conditioned_split_pairs_checked": 81,
+      "largest_class": 2,
+      "largest_trace_class": 2,
+      "q": 11,
+      "same_class_ordered_pairs": 15,
+      "same_geometric_class_pair_probability": "5/27"
+    },
+    {
+      "allowed_j_count": 11,
+      "class_populations": {
+        "-1": 3,
+        "-3": 4,
+        "-43": 1,
+        "-51": 2,
+        "supersingular": 1
+      },
+      "conditioned_split_pairs_checked": 121,
+      "largest_class": 4,
+      "largest_trace_class": 2,
+      "q": 13,
+      "same_class_ordered_pairs": 31,
+      "same_geometric_class_pair_probability": "31/121"
+    },
+    {
+      "allowed_j_count": 15,
+      "class_populations": {
+        "-1": 3,
+        "-13": 2,
+        "-19": 1,
+        "-2": 3,
+        "-43": 1,
+        "-59": 3,
+        "-67": 1,
+        "supersingular": 1
+      },
+      "conditioned_split_pairs_checked": 225,
+      "largest_class": 3,
+      "largest_trace_class": 3,
+      "q": 17,
+      "same_class_ordered_pairs": 35,
+      "same_geometric_class_pair_probability": "7/45"
+    },
+    {
+      "allowed_j_count": 17,
+      "class_populations": {
+        "-10": 2,
+        "-15": 4,
+        "-2": 3,
+        "-3": 4,
+        "-51": 2,
+        "-67": 1,
+        "supersingular": 1
+      },
+      "conditioned_split_pairs_checked": 289,
+      "largest_class": 4,
+      "largest_trace_class": 3,
+      "q": 19,
+      "same_class_ordered_pairs": 51,
+      "same_geometric_class_pair_probability": "3/17"
+    },
+    {
+      "allowed_j_count": 21,
+      "class_populations": {
+        "-11": 1,
+        "-14": 4,
+        "-19": 4,
+        "-22": 2,
+        "-43": 1,
+        "-67": 1,
+        "-7": 2,
+        "-83": 3,
+        "-91": 2,
+        "supersingular": 1
+      },
+      "conditioned_split_pairs_checked": 441,
+      "largest_class": 4,
+      "largest_trace_class": 3,
+      "q": 23,
+      "same_class_ordered_pairs": 57,
+      "same_geometric_class_pair_probability": "19/147"
+    },
+    {
+      "allowed_j_count": 27,
+      "class_populations": {
+        "-1": 3,
+        "-107": 3,
+        "-115": 2,
+        "-13": 2,
+        "-35": 2,
+        "-5": 6,
+        "-67": 1,
+        "-7": 4,
+        "-91": 2,
+        "supersingular": 2
+      },
+      "conditioned_split_pairs_checked": 729,
+      "largest_class": 6,
+      "largest_trace_class": 5,
+      "q": 29,
+      "same_class_ordered_pairs": 91,
+      "same_geometric_class_pair_probability": "91/729"
+    },
+    {
+      "allowed_j_count": 29,
+      "class_populations": {
+        "-11": 3,
+        "-115": 2,
+        "-123": 2,
+        "-15": 4,
+        "-22": 2,
+        "-3": 7,
+        "-30": 4,
+        "-43": 1,
+        "-6": 2,
+        "supersingular": 2
+      },
+      "conditioned_split_pairs_checked": 841,
+      "largest_class": 7,
+      "largest_trace_class": 4,
+      "q": 31,
+      "same_class_ordered_pairs": 111,
+      "same_geometric_class_pair_probability": "111/841"
+    }
+  ],
+  "status": "PASS"
+}

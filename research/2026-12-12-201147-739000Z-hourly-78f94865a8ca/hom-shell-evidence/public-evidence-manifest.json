@@ -1,0 +1,173 @@
+{
+  "source": {
+    "path": "a-conjugate-elliptic-isogeny-shell-for-every-composite.md",
+    "sha256": "2f3915bf075ccbba3d39baf116501374a169363c9c80f2de32c65c230181cca3"
+  },
+  "files": [
+    {
+      "path": "public-contraction/protocol.md",
+      "bytes": 2934,
+      "sha256": "a6c554c135cdb974bf58d1c77ee4d19d052d9249da7750648534a0fef4fb7a93"
+    },
+    {
+      "path": "public-contraction/hecke.py",
+      "bytes": 2838,
+      "sha256": "17be1c547203463ed93a4cd5fef90e156cf0c3930cf7cc673a49b9e59b3c1008"
+    },
+    {
+      "path": "public-contraction/check.py",
+      "bytes": 4763,
+      "sha256": "26cbbd22a6aa6546df07a968368412e111b5bf72b9044376c47fceb30899dead"
+    },
+    {
+      "path": "public-contraction/results.json",
+      "bytes": 5243,
+      "sha256": "ad08e4a0f97a004c10c3d76ef0c493fbbb45a4c93f29fe4b8a6dced3540ad33f"
+    },
+    {
+      "path": "public-contraction/diagonal.py",
+      "bytes": 3347,
+      "sha256": "1f9a2af0825d10a7f068edd81fc41269c9d782f308fadcf644c6a57fb46e7bf6"
+    },
+    {
+      "path": "public-contraction/diagonal-results.json",
+      "bytes": 515,
+      "sha256": "3ea7ee0a06bdd6ac43084a2a5f4a2f8b02d1edbb0e944f617327088bf04fb851"
+    },
+    {
+      "path": "public-contraction/tables.json",
+      "bytes": 1584,
+      "sha256": "d44a9974ab31730b0b77bdc8ca7148c00ed8651d59e87811395779794f499955"
+    },
+    {
+      "path": "public-contraction/README.md",
+      "bytes": 2965,
+      "sha256": "bb5e227e54140bf533b4cfe9643ca22e50204936427116ef312cbad24b95aff1"
+    },
+    {
+      "path": "public-contraction/author-evidence-receipt.md",
+      "bytes": 2057,
+      "sha256": "a7c14be0c9dc5ef1336c8c404c3f078dc5d85c320de64de6446d0fa5f4d0eb1b"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_35-mod-35.json",
+      "bytes": 8307,
+      "sha256": "fad1eac08c9e83cd68d2dc5f695f57eefbeb2a746c20fe35fbc74a8fa9ad37b1"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_55-mod-55.json",
+      "bytes": 8708,
+      "sha256": "e333901f8d790d5c0c2eebe554bedaf8a8005b25b0cf748658a1e3e9f3d170a5"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_11.txt",
+      "bytes": 6188,
+      "sha256": "985c6a76ca7cc2802ba3f9fd48112fe0d82ffe11dbaa5f49c57526658338b352"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_13.txt",
+      "bytes": 9910,
+      "sha256": "012ffd49d5515b28d1b600022dbb7b944bb291778587a59beba6e9c5aca5ebed"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_2.txt",
+      "bytes": 97,
+      "sha256": "5cc1f074cbd56c2d232bd317f72c724b5161bce9c9ffda3bc167c9c0e0ec3dc0"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_3.txt",
+      "bytes": 172,
+      "sha256": "62bf6ccf9993ce2cfebc0bcc84470bef8221e2fa3e5356dec0a16f671eec21a8"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_5.txt",
+      "bytes": 677,
+      "sha256": "e39aeeb68bb5e1ec452dc26b62169b5ed51bc813239568eadc218ba5aaf358a4"
+    },
+    {
+      "path": "public-contraction/coefficients/phi_j_7.txt",
+      "bytes": 1512,
+      "sha256": "f1ae3c89e94d281d9042defd6ef37f1841bde206650dff8222969d85edda7686"
+    },
+    {
+      "path": "public-contraction/manifest.json",
+      "bytes": 2659,
+      "sha256": "557dc3e449a1fe27c05293a0f0e91b5fe6c52e76adc6a783f64a78f68130064f"
+    },
+    {
+      "path": "public-contraction/connected-independent-code-review.md",
+      "bytes": 1955,
+      "sha256": "ce7a459ee73e85b7b9d9f702c7f2b63afea0981c37392855f7232526119c1e59"
+    },
+    {
+      "path": "public-contraction/conductor-independent-whole-review.md",
+      "bytes": 3809,
+      "sha256": "0320a60c500c7ae88febdda4d1fde0b330277c72989c5e5dae0cf7b11b59d870"
+    },
+    {
+      "path": "rational-kernels/protocol.md",
+      "bytes": 1187,
+      "sha256": "fae166f318a4e67c1b6bf715c1eeb70bb0a8bdaf88b93bc5967b4c2f80b62343"
+    },
+    {
+      "path": "rational-kernels/check.py",
+      "bytes": 3696,
+      "sha256": "ff08fcf51be69bbd03b30b17d47bf6e165e5c298ed44b7ee19c0883f605576a2"
+    },
+    {
+      "path": "rational-kernels/results.json",
+      "bytes": 6959,
+      "sha256": "80cdcd826222c01f83575d4edf1b40482b2b72673e6701db087db80eb287bb8a"
+    },
+    {
+      "path": "rational-kernels/README.md",
+      "bytes": 2495,
+      "sha256": "de013c2ebae2f5dd7a73e41bb77651c450395dc03f77c9ecaa97690e4b08eff2"
+    },
+    {
+      "path": "native-geometry/README.md",
+      "bytes": 2057,
+      "sha256": "e8853a015f85d1f86c28f408610af4dc88c1208f5c105f9b2921c74d70ac4aea"
+    },
+    {
+      "path": "native-geometry/protocol.md",
+      "bytes": 1945,
+      "sha256": "a6478a0a9069315cc7b1fba10595ddbca343b951012ad671a85542724451b920"
+    },
+    {
+      "path": "native-geometry/check.py",
+      "bytes": 5137,
+      "sha256": "8b1257feea8a94a21d7a3ae65b6afbcfaf0bf75f1e128af8a7f9f40ace6eb390"
+    },
+    {
+      "path": "native-geometry/results.json",
+      "bytes": 6186,
+      "sha256": "b811e0de1cb0fdafdf413688dd4095b4cbaaa298ba645482ead9410388d7f380"
+    },
+    {
+      "path": "native-geometry/tensor-protocol.md",
+      "bytes": 1523,
+      "sha256": "99fafd98d58c26fd53080ef30e8b2ec998dd0d79aeae4b76ff568c3bdfe0e21c"
+    },
+    {
+      "path": "native-geometry/tensor_check.py",
+      "bytes": 4713,
+      "sha256": "c6da2228f3b57e7bfe54dd8b0a786301f3c5ed137278176b511f0c5947d0db6e"
+    },
+    {
+      "path": "native-geometry/tensor-results.json",
+      "bytes": 2497,
+      "sha256": "9c3c2ff83f94b955bf1083278c7105fdc33bb4f0a5a78f9f67306ab03ad4df1e"
+    },
+    {
+      "path": "native-geometry/arithmetic-independent-whole-review.md",
+      "bytes": 3890,
+      "sha256": "3f7ef88d99304df06fd61b023b25a9a09491fe063a7e6c103b01ec4a46332e13"
+    },
+    {
+      "path": "native-geometry/manifest.json",
+      "bytes": 1491,
+      "sha256": "b15b76698d4a0b13ba96f7a99c75f117ccf9f6e43607e77453db2dcac8354374"
+    }
+  ]
+}

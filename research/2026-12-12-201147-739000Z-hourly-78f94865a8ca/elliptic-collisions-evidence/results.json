@@ -1,0 +1,30 @@
+{
+  "aggregate": {
+    "comparisons": 648,
+    "max_r_times_probability": "9949/16384"
+  },
+  "cyclic": {
+    "unilateral_probability": {
+      "2": "1/18",
+      "3": "37/432",
+      "4": "25/243",
+      "6": "393385/3359232",
+      "8": "585893497/4897760256"
+    },
+    "verified": {
+      "factor": 103,
+      "vector": [
+        -1,
+        -1,
+        2
+      ]
+    }
+  },
+  "haar": {
+    "nonzero_count_vectors_graded": 240
+  },
+  "tail": {
+    "comparisons": 8112,
+    "max_B_times_probability": "1444125/4194304"
+  }
+}
