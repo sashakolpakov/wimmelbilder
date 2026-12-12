@@ -1,0 +1,5 @@
+# Seeded quadric finite check
+
+Use the prime pair 13,17 with V=2, then interchange the collapsed and noncollapsed primes. All arithmetic is exact in the prime fields and in their direct product. For every one of the eight free sign cells take the lexicographically first local coefficient seeds. Directly enumerate the eight local charts on all field directions. For every local unit root triple compare the number of preimages with the good-chart condition. For every CRT pair compare eight simultaneous charts and the reciprocal valid-count correction. Tally actual coefficient tuples separately and check 64 preimages of equal mass, including all three coordinates. Finally independently enumerate the unit-conditioned posterior support by testing the three required square signs. Keep counts, coverage histograms and status as sorted JSON. This tests a deliberately known-good seed bank and the conditional law, without making a measurement of the probability of obtaining such a bank.
+
+The fixture and checks above were fixed before running the checker.

@@ -1,0 +1,95 @@
+{
+  "rotations": [
+    {
+      "parameters": 12100,
+      "prime": 11,
+      "starting_pairs_and_coefficients": 1100,
+      "starting_pairs_with_zero": 200,
+      "worst_rotation_exclusions": 4,
+      "worst_z_exclusions": 3
+    },
+    {
+      "parameters": 24336,
+      "prime": 13,
+      "starting_pairs_and_coefficients": 1872,
+      "starting_pairs_with_zero": 288,
+      "worst_rotation_exclusions": 6,
+      "worst_z_exclusions": 3
+    },
+    {
+      "parameters": 73984,
+      "prime": 17,
+      "starting_pairs_and_coefficients": 4352,
+      "starting_pairs_with_zero": 512,
+      "worst_rotation_exclusions": 6,
+      "worst_z_exclusions": 3
+    },
+    {
+      "parameters": 116964,
+      "prime": 19,
+      "starting_pairs_and_coefficients": 6156,
+      "starting_pairs_with_zero": 648,
+      "worst_rotation_exclusions": 4,
+      "worst_z_exclusions": 3
+    }
+  ],
+  "transcripts": [
+    {
+      "adaptive": [
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9768871284,
+          "scale": "129/128"
+        },
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9768803028,
+          "scale": "128/129"
+        }
+      ],
+      "primes": [
+        503,
+        509
+      ],
+      "successful_gcd_gate_bounds": 4
+    },
+    {
+      "adaptive": [
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9770120268,
+          "scale": "129/128"
+        },
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9767889722,
+          "scale": "128/129"
+        }
+      ],
+      "primes": [
+        1009,
+        5003
+      ],
+      "successful_gcd_gate_bounds": 4
+    },
+    {
+      "adaptive": [
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9769220016,
+          "scale": "129/128"
+        },
+        {
+          "histories": 64,
+          "minimum_weight_ratio": 0.9769219724,
+          "scale": "128/129"
+        }
+      ],
+      "primes": [
+        10007,
+        10009
+      ],
+      "successful_gcd_gate_bounds": 4
+    }
+  ]
+}
