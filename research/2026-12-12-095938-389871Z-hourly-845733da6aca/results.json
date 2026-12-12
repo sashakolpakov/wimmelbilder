@@ -1,0 +1,189 @@
+{
+  "complement_bands": {
+    "allowed_missing_primes": 13,
+    "complete_bands": 2303,
+    "incomplete_bands": 2303
+  },
+  "laws": [
+    {
+      "coefficient_marginal_checks": 405,
+      "heights": [
+        {
+          "all_field_parents_one": "5/8",
+          "collision": "5/6",
+          "h": 1
+        },
+        {
+          "all_field_parents_one": "25/34",
+          "collision": "15/17",
+          "h": 2
+        },
+        {
+          "all_field_parents_one": "125/152",
+          "collision": "35/38",
+          "h": 3
+        },
+        {
+          "all_field_parents_one": "3125/3368",
+          "collision": "815/842",
+          "h": 5
+        },
+        {
+          "all_field_parents_one": "9765625/9824674",
+          "collision": "4899215/4912337",
+          "h": 10
+        }
+      ],
+      "n": 9,
+      "parent_coefficient_pairs": 486,
+      "radical": {
+        "conditional_gcd": {
+          "1": "0",
+          "3": "2/3",
+          "9": "1/3"
+        },
+        "gcd_total_variation": 1.7868991024601704e-18,
+        "high_count": 80,
+        "noncollapse": 1.7868991024601704e-18,
+        "radical": 3,
+        "radical_probability_by_draw_count": [
+          "2/3",
+          "8/9",
+          "26/27"
+        ]
+      }
+    },
+    {
+      "coefficient_marginal_checks": 1125,
+      "heights": [
+        {
+          "all_field_parents_one": "15/64",
+          "collision": "1/2",
+          "h": 1
+        },
+        {
+          "all_field_parents_one": "675/1768",
+          "collision": "135/221",
+          "h": 2
+        },
+        {
+          "all_field_parents_one": "30375/55936",
+          "collision": "315/437",
+          "h": 3
+        },
+        {
+          "all_field_parents_one": "61509375/76817344",
+          "collision": "2119815/2400542",
+          "h": 5
+        },
+        {
+          "all_field_parents_one": "11350209638671875/11514784098068008",
+          "collision": "1427848153945695/1439348012258501",
+          "h": 10
+        }
+      ],
+      "n": 15,
+      "parent_coefficient_pairs": 1800,
+      "radical": null
+    },
+    {
+      "coefficient_marginal_checks": 3125,
+      "heights": [
+        {
+          "all_field_parents_one": "3/8",
+          "collision": "3/5",
+          "h": 1
+        },
+        {
+          "all_field_parents_one": "27/52",
+          "collision": "9/13",
+          "h": 2
+        },
+        {
+          "all_field_parents_one": "243/368",
+          "collision": "18/23",
+          "h": 3
+        },
+        {
+          "all_field_parents_one": "177147/192772",
+          "collision": "45693/48193",
+          "h": 6
+        },
+        {
+          "all_field_parents_one": "94143178827/94387319452",
+          "collision": "23557767363/23596829863",
+          "h": 12
+        }
+      ],
+      "n": 25,
+      "parent_coefficient_pairs": 12500,
+      "radical": {
+        "conditional_gcd": {
+          "1": "0",
+          "25": "1/5",
+          "5": "4/5"
+        },
+        "gcd_total_variation": 9.353211711885391e-25,
+        "high_count": 96,
+        "noncollapse": 9.353211711885391e-25,
+        "radical": 5,
+        "radical_probability_by_draw_count": [
+          "4/5",
+          "24/25",
+          "124/125"
+        ]
+      }
+    },
+    {
+      "coefficient_marginal_checks": 10125,
+      "heights": [
+        {
+          "all_field_parents_one": "15/64",
+          "collision": "1/2",
+          "h": 1
+        },
+        {
+          "all_field_parents_one": "675/1768",
+          "collision": "135/221",
+          "h": 2
+        },
+        {
+          "all_field_parents_one": "30375/55936",
+          "collision": "315/437",
+          "h": 3
+        },
+        {
+          "all_field_parents_one": "124556484375/134317643776",
+          "collision": "2011328505/2098713184",
+          "h": 7
+        },
+        {
+          "all_field_parents_one": "46542953399578857421875/46616708491866672739528",
+          "collision": "5822079132375452533995/5827088561483334092441",
+          "h": 14
+        }
+      ],
+      "n": 45,
+      "parent_coefficient_pairs": 48600,
+      "radical": {
+        "conditional_gcd": {
+          "1": "0",
+          "15": "2/3",
+          "3": "0",
+          "45": "1/3",
+          "5": "0",
+          "9": "0"
+        },
+        "gcd_total_variation": 1.4229026343939217e-25,
+        "high_count": 112,
+        "noncollapse": 1.4229026343939217e-25,
+        "radical": 15,
+        "radical_probability_by_draw_count": [
+          "2/3",
+          "8/9",
+          "26/27"
+        ]
+      }
+    }
+  ]
+}
