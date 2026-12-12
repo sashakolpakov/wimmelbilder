@@ -1,0 +1,2636 @@
+{
+  "protocol_sha256": "2df226383ff0e547bf922b74d36ff78a3ff444bd0cd3fb02658df514d5db8538",
+  "status_byte_codes": [
+    "ok",
+    "composite_0",
+    "composite_1",
+    "composite_2",
+    "color_0",
+    "color_1",
+    "color_2"
+  ],
+  "panels": [
+    {
+      "N": 722348584187,
+      "bits": 40,
+      "D0": 921,
+      "lower_start": 12118998224199483395,
+      "lower_search": {
+        "attempts": 140837,
+        "counts": {
+          "ok": 8,
+          "composite_0": 131294,
+          "composite_1": 8926,
+          "composite_2": 579,
+          "color_0": 19,
+          "color_1": 9,
+          "color_2": 2
+        },
+        "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+        "raw_sha256": "d5799b8f032d01655c44569fe2a26b7b58969ac499eb55f51cd9ec916c89110d",
+        "zlib_base64": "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"
+      },
+      "stop": "eight_retained",
+      "lowers": [
+        {
+          "b": 12118998224200244651,
+          "lower_primes": [
+            12118998224200244579,
+            12118998224200244651,
+            12118998224200244723
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3730,
+              "composite_1": 347,
+              "composite_2": 18,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "21ec855b036c854b917a50c102c2f8cc5df1ada80a57fda857a4cf7259fb06c0",
+            "zlib_base64": "eNqdlwtuAzEIROvn+9+5rbLK+jPA2JESJZjFwMBAWqM1nvff6/M5f3sFDPLtfFb96vdQObOQ6vbH2UnK5CeLJ++v/h/qR7wGyywcTqmdfRW6Emq76+3vfaMa+2Mk8c9hLHhxg8FzWxcnbFmUyUJ84bQQXhwQt2Cgg6OO4xGJMYZ8MWOmC4kWHklfu6q1NVNbp5LHHMZOneUDKNA+IxoNvzS66P0VlW9vRO10ELBRZOz9T6SnyEr7lrhVxuXVOiGdO0xylzt2aLJW5YK9xvpSRLVzKSemQ1GNJ5U5Pe24Jy9N73Yzs3mHDwU58YdlxAUW5+qUzIqx+rgOscfHdn24O9lLlcsgcQtwvcGJSc09PCcmul6mjppXEzR3i0MBA44X+UJpdoqrNj/Rq6VpLk1svjHy9SNSjLf2JWTTnZmpw+F22JGJe8vW5Nq2Qf5Uuy+xB1SjoA57+ONFsbiQDkCrh2kEjbIz/dn4EBsEBuApO4N/N3pWyDIm2aJ+ARBHEX8="
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 3240,
+              "gap": 1091941415620048972800,
+              "upper_primes": [
+                1104060413844249217379,
+                1104060413844249217451,
+                1104060413844249217523
+              ],
+              "channels": {
+                "left": {
+                  "C": 13380106194788243390790298391001137338441,
+                  "helper_primes": [
+                    12118998224200244579,
+                    1104060413844249217379
+                  ],
+                  "base_helper_roots": [
+                    4316195598724014069,
+                    4454845911164528226
+                  ],
+                  "h": 761187,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 5843454185213443265734573604479310064688,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 4393134311900373462184773125245602666781,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 8986971882887869928605525265755534671660,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 7536652009574800125055724786521827273753,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 13380106194788243471155216059929498604601,
+                  "helper_primes": [
+                    12118998224200244651,
+                    1104060413844249217451
+                  ],
+                  "base_helper_roots": [
+                    2527864430505811924,
+                    517390022847342782517
+                  ],
+                  "h": 761259,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 9494768888713241860954835854539646172837,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 4273261126048442118850173249034864638661,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 9106845068739801352305042810894633965940,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 3885337306075001610200380205389852431764,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 13380106194788243551520133728857859881129,
+                  "helper_primes": [
+                    12118998224200244723,
+                    1104060413844249217523
+                  ],
+                  "base_helper_roots": [
+                    10099459830901369136,
+                    721364456359073959114
+                  ],
+                  "h": 761331,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 12855907511225571756910817019376804758966,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 10697945342581062686242606256988573727613,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 2682160852207180865277527471869286153516,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 524198683562671794609316709481055122163,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 179027241783810728338189261247560736578368979107139331131144990678506799702179889,
+                  "helper_primes": [
+                    12118998224200244579,
+                    12118998224200244723,
+                    1104060413844249217379,
+                    1104060413844249217523
+                  ],
+                  "base_helper_roots": [
+                    4316195598724014069,
+                    10099459830901369136,
+                    4454845911164528226,
+                    721364456359073959114
+                  ],
+                  "h": 579515259897,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 50663553669837666203463278077168829779551935793313366757943963380077929070633327,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 41149926651459026500446036054153373915348984473736343984086313062335351828312669,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 80476178457299679069951761330880902941906747503014151601264020064602368990886464,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 70962551438921039366934519307865447077703796183437128827406369746859791748565806,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 30506404358036821917556255778674753486798945236616573615252144116280929018284124,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 20992777339658182214539013755659297622595993917039550841394493798538351775963466,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 60319029145498834784044739032386826649153756946317358458572200800805368938537261,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 50805402127120195081027497009371370784950805626740335684714550483062791696216603,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 128221839656690533257161764238189365793418173480398995446430440195444008005963286,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 118708212638311893554144522215173909929215222160821972672572789877701430763642628,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 158034464444152546123650247491901438955772985190099780289750496879968447926216423,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 148520837425773906420633005468885983091570033870522757515892846562225870683895765,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 108064690344889688971254741939695289500665182923702202303738620931647007953614083,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 98551063326511049268237499916679833636462231604125179529880970613904430711293425,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 137877315132351701837743225193407362663019994633402987147058677616171447873867220,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 128363688113973062134725983170391906798817043313825964373201027298428870631546562,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "b": 12118998224200422491,
+          "lower_primes": [
+            12118998224200422419,
+            12118998224200422491,
+            12118998224200422563
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3767,
+              "composite_1": 285,
+              "composite_2": 43,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "b7558f2be87a9d702d23e481309354776dd9edef60a109c703f5bc1a21d5e94a",
+            "zlib_base64": "eNqtl9u2wyAIROvm///5rDZpY5CrOfahaRUdcBjIGO/BaI1jOYzjszdQ3wrG+SweOMiQo9ASLbLOrvtgWsnnPznniExnj6LzjWiQoZYK+g8+DCgFv4tR0/dMSAXtMOtKH8Q5K/6Jxy92Ods0wt2MfzwnhU26u9xCRbqn2NlD0RubB6Y111nye4zypJMIWcBt7cC6SnxVucOQIoSIPa4B8Q0tBrTUjQfcK8lL6uh3UwlWytNMRqUozq6EyT2JqqRI8sBEVxVio+B3IIkRQ6SKE4tw2ETPUi6+ZPIiP2kKLW/9ikvOuzEKncCXOUS9Vy+dSJPzR097O/F1oplh4OtDvyIHFXSeE0VvChLrcEzcUjqlQy+PrrKBLWV4693b3Gxs2G5GMCsl9o7NY7iMcHp8ShH2GlEK+bjZdkHMCD0hS1/ul2Q8PaEilTzxkah5pysKN6cl69VkbaBZ8qjWNnUacCrqPo+XDkpBQKm++O1VGRT//wCfOhFz"
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 3934,
+              "gap": 1609822633676253490368,
+              "upper_primes": [
+                1621941631900453912787,
+                1621941631900453912859,
+                1621941631900453912931
+              ],
+              "channels": {
+                "left": {
+                  "C": 19656307756758336179201800430686785571753,
+                  "helper_primes": [
+                    12118998224200422419,
+                    1621941631900453912787
+                  ],
+                  "base_helper_roots": [
+                    5446941400530265446,
+                    1428813680165464080972
+                  ],
+                  "h": 939027,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 6517970047721548287977055461898256372148,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 8984408680285454487520147811161848463251,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 10671899076472881691681652619524937108502,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 13138337709036787891224744968788529199605,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 19656307756758336296854165799661897711769,
+                  "helper_primes": [
+                    12118998224200422491,
+                    1621941631900453912859
+                  ],
+                  "base_helper_roots": [
+                    4701933259032332563,
+                    804397359199647543477
+                  ],
+                  "h": 939099,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 13376962073266763831878670899047178302711,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 19387581911221997137436487980686102562849,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 268725845536339159417677818975795148920,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 6279345683491572464975494900614719409058,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 19656307756758336414506531168637009862153,
+                  "helper_primes": [
+                    12118998224200422563,
+                    1621941631900453912931
+                  ],
+                  "base_helper_roots": [
+                    8446397199836772493,
+                    1105266242376020084004
+                  ],
+                  "h": 939171,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 15420180629968973512775238401386013854342,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 17448569458373465185073016202211934468206,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 2207738298384871229433514966425075393947,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 4236127126789362901731292767250996007811,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 386370434628397938803596789156734680174865378607443761849488800205685047820564209,
+                  "helper_primes": [
+                    12118998224200422419,
+                    12118998224200422563,
+                    1621941631900453912787,
+                    1621941631900453912931
+                  ],
+                  "base_helper_roots": [
+                    5446941400530265446,
+                    8446397199836772493,
+                    1428813680165464080972,
+                    1105266242376020084004
+                  ],
+                  "h": 159558342430,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 354326528664012881187019645226115604681827247896330063165093530620755301576668076,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 49332193430271185398650327957646197349711944180175097646737168679639950050178097,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 265349511886100851338777436451730255178322516162043434809184966405150811586549270,
+                      "point_count": 2
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 346725611280757094354004908339995528021072591053332231140317404669720507880623500,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 168811374084738500340133210673797369976354942204362875495956274418359023545204157,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 250187473479394743355360682562062642819105017095651671827088712682928719839278387,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 79834357306826470491891001899412020472850210470076247140047710202754533555085351,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 161210456701482713507118473787677293315600285361365043471180148467324229849159581,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 225159977926915225296478315369057386859265093246078718378308651738360817971404628,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 306536077321571468311705787257322659702015168137367514709441090002930514265478858,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 136182961149003195448236106594672037355760361511792090022400087522756327981285822,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 217559060543659438463463578482937310198510436403080886353532525787326024275360052,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 39644823347640844449591880816739152153792787554111530709171395535964539939940709,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 121020922742297087464819352705004424996542862445400327040303833800534236234014939,
+                      "point_count": 2
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 337038241198126753404946461199088482825153434427268664202751631526045097770386112,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 32043905964385057616577143930619075493038130711113698684395269584929746243896133,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [
+                    {
+                      "a": -5365836264192458916632937293290436432240863,
+                      "b": -39790338850178647884035607125385110619,
+                      "d": 1742,
+                      "helper_root": 121020922742297087464819352705004424996542862445400327040303833800534236234014939,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 159558342430,
+                      "minus_gcd": 722348584187,
+                      "plus_gcd": 1,
+                      "hit": false
+                    },
+                    {
+                      "a": -5365836264192458916632937293290436432240863,
+                      "b": 39790338850178647884035607125385110619,
+                      "d": 1742,
+                      "helper_root": 265349511886100851338777436451730255178322516162043434809184966405150811586549270,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 159558342430,
+                      "minus_gcd": 722348584187,
+                      "plus_gcd": 1,
+                      "hit": false
+                    },
+                    {
+                      "a": 5365836264192458916632937293290436432240863,
+                      "b": -39790338850178647884035607125385110619,
+                      "d": 1742,
+                      "helper_root": 265349511886100851338777436451730255178322516162043434809184966405150811586549270,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 562790241757,
+                      "minus_gcd": 1,
+                      "plus_gcd": 722348584187,
+                      "hit": false
+                    },
+                    {
+                      "a": 5365836264192458916632937293290436432240863,
+                      "b": 39790338850178647884035607125385110619,
+                      "d": 1742,
+                      "helper_root": 121020922742297087464819352705004424996542862445400327040303833800534236234014939,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 562790241757,
+                      "minus_gcd": 1,
+                      "plus_gcd": 722348584187,
+                      "hit": false
+                    }
+                  ],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 4,
+                      "hit_points": 0,
+                      "distinct_native_roots": [
+                        159558342430,
+                        562790241757
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "b": 12118998224200693379,
+          "lower_primes": [
+            12118998224200693307,
+            12118998224200693379,
+            12118998224200693451
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 0,
+              "composite_0": 3914,
+              "composite_1": 171,
+              "composite_2": 11,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "15afd06c4d8dc262df719dc4263e29edf4843592c5cabc46e8ee063becab49a0",
+            "zlib_base64": "eNrFl0sOwyAMRMXz/e9cqYtKTcGZMaZhEwUwHnv8gTHGiOEP7mYQRCZzJJstRIxHBukK6hn4508VoQtyyxz9UZIYje1jbFPPMS14Hv3394hwIeJT8lmMLmfR5eLGZKWukgfLiQyBvDJwApVU3t5f/GTYxeSWIKaAWInF1LuY4PhDQKH7r9gB8tK3JJmOMIzLhmgK5DsZ2A/DDo4ptAx2G75kCmJlwz+cVIx9Y9ANKWrTaaJPbTi3dcr5QQEzcpRgpUZXhWXNG3ZWuDdpvrtPVN9WmM+QxI0KC45Qa++3yeWUtqYYRGs7y8UXBaMQwg=="
+          },
+          "stop": "v_cap",
+          "upper": []
+        },
+        {
+          "b": 12118998224201204939,
+          "lower_primes": [
+            12118998224201204867,
+            12118998224201204939,
+            12118998224201205011
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 0,
+              "composite_0": 3857,
+              "composite_1": 225,
+              "composite_2": 14,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "542eccc29f66ea080a5897c2455fdaef432155a43c8fc33a5fd7e649d44394bb",
+            "zlib_base64": "eNq1l8kOBCEIROPz//95kr70OIIU4HjpBLVYisUeI1pzqIv3iym2pAcJm3QeAZwNFhm6H5rY8NjS6+CwyZ5ra6zm0QYM57B2M+wuANmAGEwSM73bEikgQyI6nVqUyKJkzmYczONa9FCzF9kwVAep+kYhNWVECslPIUv8srFVTRP+JXS2evq/V0gZV2qLFg8HldRmgGV5aqAVAoFt9AHAMw3hrkgeHAsnWXGsEXex7zRrhlKfIp76UrhRxcTTlI1k3IuNukUsrmjkYwwxlx66vDabOI2EK0/l0iRWj9592cjtpqAR7ZHXyV5S1yixQNyzhe4fKicaDlOyST9CZrh28450luzxQ2xmfIeK5mOn2Dkevn7+xj8hUhD+"
+          },
+          "stop": "v_cap",
+          "upper": []
+        },
+        {
+          "b": 12118998224201390651,
+          "lower_primes": [
+            12118998224201390579,
+            12118998224201390651,
+            12118998224201390723
+          ],
+          "upper_search": {
+            "attempts": 2589,
+            "counts": {
+              "ok": 2,
+              "composite_0": 2425,
+              "composite_1": 148,
+              "composite_2": 14,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "c2a2cc339d0f223009f860ecde932a7cceae7d6eb66426b3deca04ca9eb62f81",
+            "zlib_base64": "eNq1leESwyAIg+vH+7/zdr3rra5Rgm60P4oFxJhoa2+L1jjfy/RnZxgjeVaIf8hiKI80Yq1F6MMneTD2HBD4wMD5LBhj/3gMTYBBYYsJH9ttP7Y/CvNQ6IKsWKiaOb8YruS7fp7dUwFZaLDv4QNAJsY5cceQkDB+Hm/TB2dG9uhKPY2SRn22sroK51wiE6XGWyMdJXHiuTdZJhyP4vqmHMECLnyqOrtHmb20NXjdRHk//1VGNpAVVVCjRhQ7YPdY++EFm5wYCGbcB44X564KzA=="
+          },
+          "stop": "two_retained",
+          "upper": [
+            {
+              "v": 481,
+              "gap": 24065753873196745008,
+              "upper_primes": [
+                36184752097398135587,
+                36184752097398135659,
+                36184752097398135731
+              ],
+              "channels": {
+                "left": {
+                  "C": 438522946411535548375630672407386434873,
+                  "helper_primes": [
+                    12118998224201390579,
+                    36184752097398135587
+                  ],
+                  "base_helper_roots": [
+                    800595643456024725,
+                    16625894267561473518
+                  ],
+                  "h": 1907187,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 157670178348342695773075084918238550809,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 38500015311896886449596510256561869558,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 400022931099638661926034162150824565315,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 280852768063192852602555587489147884064,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 438522946411535551853500695562552324009,
+                  "helper_primes": [
+                    12118998224201390651,
+                    36184752097398135659
+                  ],
+                  "base_helper_roots": [
+                    6764377536861498051,
+                    7317782211627317877
+                  ],
+                  "h": 1907259,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 218701336846787400007477432090766530331,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 193491071460907096324047751234994958146,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 245031874950628455529452944327557365863,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 219821609564748151846023263471785793678,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 438522946411535555331370718717718223513,
+                  "helper_primes": [
+                    12118998224201390723,
+                    36184752097398135731
+                  ],
+                  "base_helper_roots": [
+                    7978596835905639278,
+                    21589852872332330504
+                  ],
+                  "h": 1907331,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 117313036998677886903759598232279859007,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 192276043268150772060780141391123646428,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 246246903143384783270590577326594577085,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 321209909412857668427611120485438364506,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 192302374529454481334427281301644497041072320041995759963549307870344031768849,
+                  "helper_primes": [
+                    12118998224201390579,
+                    12118998224201390723,
+                    36184752097398135587,
+                    36184752097398135731
+                  ],
+                  "base_helper_roots": [
+                    800595643456024725,
+                    7978596835905639278,
+                    16625894267561473518,
+                    21589852872332330504
+                  ],
+                  "h": 25893966962,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 71180805240806219942032641854350061336830227578056004207450794854723144318399,
+                      "point_count": 2
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 104857243446982712892687997198987448251923298887321917255514347041152837807539,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 128555426744424880528363891398793028047215690673218621720116893764921538326464,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 162231864950601373479019246743430414962308761982484534768180445951351231815604,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 26224978015852750025825178232682734232478713285872442922040135355867710348178,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 59901416222029242976480533577320121147571784595138355970103687542297403837318,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 83599599519471410612156427777125700942864176381035060434706234266066104356243,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 117276037725647903562811783121763087857957247690300973482769786452495797845383,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 75026336803806577771615498179881409183115072351694786480779521417848233923466,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 108702775009983070722270853524518796098208143660960699528843073604277927412606,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 132400958307425238357946747724324375893500535446857403993445620328046627931531,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 166077396513601731308602103068961762808593606756123317041509172514476321420671,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 30070509578853107855408034558214082078763558059511225195368861918992799953245,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 63746947785029600806063389902851468993856629368777138243432414105422493442385,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 87445131082471768441739284102657048789149021154673842708034960829191193961310,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 121121569288648261392394639447294435704242092463939755756098513015620887450450,
+                      "point_count": 2
+                    }
+                  ],
+                  "points": [
+                    {
+                      "a": -36575756132360147239295388527463124519667,
+                      "b": -21225613485554311127309281928530076,
+                      "d": 93,
+                      "helper_root": 121121569288648261392394639447294435704242092463939755756098513015620887450450,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 25893966962,
+                      "minus_gcd": 722348584187,
+                      "plus_gcd": 1,
+                      "hit": false
+                    },
+                    {
+                      "a": -36575756132360147239295388527463124519667,
+                      "b": 21225613485554311127309281928530076,
+                      "d": 93,
+                      "helper_root": 71180805240806219942032641854350061336830227578056004207450794854723144318399,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 25893966962,
+                      "minus_gcd": 722348584187,
+                      "plus_gcd": 1,
+                      "hit": false
+                    },
+                    {
+                      "a": 36575756132360147239295388527463124519667,
+                      "b": -21225613485554311127309281928530076,
+                      "d": 93,
+                      "helper_root": 71180805240806219942032641854350061336830227578056004207450794854723144318399,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 696454617225,
+                      "minus_gcd": 1,
+                      "plus_gcd": 722348584187,
+                      "hit": false
+                    },
+                    {
+                      "a": 36575756132360147239295388527463124519667,
+                      "b": 21225613485554311127309281928530076,
+                      "d": 93,
+                      "helper_root": 121121569288648261392394639447294435704242092463939755756098513015620887450450,
+                      "denominator_gcd": 1,
+                      "root_mod_N": 696454617225,
+                      "minus_gcd": 1,
+                      "plus_gcd": 722348584187,
+                      "hit": false
+                    }
+                  ],
+                  "stats": {
+                    "D0": {
+                      "points": 4,
+                      "hit_points": 0,
+                      "distinct_native_roots": [
+                        25893966962,
+                        696454617225
+                      ]
+                    },
+                    "2D0": {
+                      "points": 4,
+                      "hit_points": 0,
+                      "distinct_native_roots": [
+                        25893966962,
+                        696454617225
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "v": 2589,
+              "gap": 697225751174492672688,
+              "upper_primes": [
+                709344749398694063267,
+                709344749398694063339,
+                709344749398694063411
+              ],
+              "channels": {
+                "left": {
+                  "C": 8596547758309353770444129537053203761593,
+                  "helper_primes": [
+                    12118998224201390579,
+                    709344749398694063267
+                  ],
+                  "base_helper_roots": [
+                    800595643456024725,
+                    593546559721497936561
+                  ],
+                  "h": 1907187,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 1080008807249720567253003904913528179492,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 3130629058904827064301961173821496103858,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 5465918699404526706142168363231707657735,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 7516538951059633203191125632139675582101,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 8596547758309353822389519365901676443689,
+                  "helper_primes": [
+                    12118998224201390651,
+                    709344749398694063339
+                  ],
+                  "base_helper_roots": [
+                    6764377536861498051,
+                    226850436821679026722
+                  ],
+                  "h": 1907259,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 266648549071052770847310177220872922638,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 5187824908872020531662623485698004178713,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 3408722849437333290726895880203672264976,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 8329899209238301051542209188680803521051,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 8596547758309353874334909194750149136153,
+                  "helper_primes": [
+                    12118998224201390723,
+                    709344749398694063411
+                  ],
+                  "base_helper_roots": [
+                    7978596835905639278,
+                    159799940521007311807
+                  ],
+                  "h": 1907331,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 6504561074438715552676522552767581219848,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 4854873236499638608932040502291555978104,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 3741674521809715265402868692458593158049,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 2091986683870638321658386641982567916305,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 73900633360893576380678405602706280244998780590178585803565372393002079109171729,
+                  "helper_primes": [
+                    12118998224201390579,
+                    12118998224201390723,
+                    709344749398694063267,
+                    709344749398694063411
+                  ],
+                  "base_helper_roots": [
+                    800595643456024725,
+                    7978596835905639278,
+                    593546559721497936561,
+                    159799940521007311807
+                  ],
+                  "h": 25893966962,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 39350596556741284520567839907998246053758104574757028784770452131047692432246359,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 1402883699790834072556064726958324087910678949080975950309183142074990312472401,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 21546766012364368697994668899817837774106600305830213385772448507935747529278518,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 57499686516307494630661299321484196053257955270332746354876551911965124518676289,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 3750349010720683711384281440181560669823763830629930249635649963954680300135292,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 39703269514663809644050911861847918948975118795132463218739753367984057289533063,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 59847151827237344269489516034707432635171040151881700654203018733844814506339180,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 21899438970286893821477740853667510669323614526205647819741749744872112386565222,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 52001194390606682559200664749038769575675166063972937983823622648129966722606507,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 14053481533656232111188889567998847609827740438296885149362353659157264602832549,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 34197363846229766736627493740858361296023661795046122584825619025018021819638666,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 70150284350172892669294124162524719575175016759548655553929722429047398809036437,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 16400946844586081750017106281222084191740825319845839448688820481036954590495440,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 52353867348529207682683736702888442470892180284348372417792923885066331579893211,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 72497749661102742308122340875747956157088101641097609853256189250927088796699328,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 34550036804152291860110565694708034191240676015421557018794920261954386676925370,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "b": 12118998224202371891,
+          "lower_primes": [
+            12118998224202371819,
+            12118998224202371891,
+            12118998224202371963
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3880,
+              "composite_1": 207,
+              "composite_2": 8,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "7ee4bb584be32c9bdcac4efa3f8a26cc3a32bf212af0784372a8ab355fc7804d",
+            "zlib_base64": "eNq9lkEWxCAIQ8fv/e88m5n32golgK07FSiVJDDGZWEcLGfrEeczw+Nyhb21vLHDuRHmbzsT6WxYLBFPj0I+GGUrZuhu3k7ZA+F1LUAgpVNIvVhSkCLgoRgjVhZuODzI/CYN0CLZ0SAFFos5UIa9XHxxgYzxDCoQKCjABgdobOAPOdpj9pYiqHBJmSUSkQtFyrQbjKdCGZzJvCUtnHqr8G+TlCFX13y/2KBAGAJBpl597VBIrgSc/vD1gI4+ZDvSELNpjiahtFP4dP6Ke5uYQJAU3U2ou5/1ozEVUU+oPSthboyXxxeKVCCUvXZrQzaiNcojtZhKWfijPc5y7vzyXVGRWU/wIMf1BXh+EN8="
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 2964,
+              "gap": 913830642325974866688,
+              "upper_primes": [
+                925949640550177238507,
+                925949640550177238579,
+                925949640550177238651
+              ],
+              "channels": {
+                "left": {
+                  "C": 11221582049528422449412092940097058434233,
+                  "helper_primes": [
+                    12118998224202371819,
+                    925949640550177238507
+                  ],
+                  "base_helper_roots": [
+                    9420504340240587694,
+                    632096363212958380989
+                  ],
+                  "h": 2888427,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 9885369973514894550972383247526045826246,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 1626378827218152091728059272096042586825,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 9595203222310270357684033668001015847408,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 1336212076013527898439709692571012607987,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 11221582049528422516953034931852390382889,
+                  "helper_primes": [
+                    12118998224202371891,
+                    925949640550177238579
+                  ],
+                  "base_helper_roots": [
+                    999256165369822763,
+                    205111027534990477131
+                  ],
+                  "h": 2888499,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 7725635432405651555314551068799066244406,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 6252751967815609472371493795251622246519,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 4968830081712813044581541136600768136370,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 3495946617122770961638483863053324138483,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 11221582049528422584493976923607722341913,
+                  "helper_primes": [
+                    12118998224202371963,
+                    925949640550177238651
+                  ],
+                  "base_helper_roots": [
+                    5357208141357250392,
+                    364798027827092342376
+                  ],
+                  "h": 2888571,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 5090856055178932208904883096543210844622,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 1245003579580552892092966711430822105472,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 9976578469947869692401010212176900236441,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 6130725994349490375589093827064511497291,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 125923903694298511662334380291112420521260328789785685056344213178233487649907729,
+                  "helper_primes": [
+                    12118998224202371819,
+                    12118998224202371963,
+                    925949640550177238507,
+                    925949640550177238651
+                  ],
+                  "base_helper_roots": [
+                    9420504340240587694,
+                    5357208141357250392,
+                    632096363212958380989,
+                    364798027827092342376
+                  ],
+                  "h": 397592041760,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 116304524735535282839594116225172336723403823520712748012138350163588907411072661,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 111700870031151152353288228077335863147248760186013947463561962786844885619317770,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 89066461355490607020550552726579885067694249230105755836245016382073416149787274,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 84462806651106476534244664578743411491539185895406955287668629005329394358032383,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 114327891518740808319553428556703606132810880669197719582834583073510843328098590,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 109724236814356677833247540408867132556655817334498919034258195696766821536343699,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 87089828138696132500509865058111154477101306378590727406941249291995352066813203,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 82486173434312002014203976910274680900946243043891926858364861915251330275058312,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 43437730259986509648130403380837739620314085745893758197979351262982157374849417,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 38834075555602379161824515233001266044159022411194957649402963886238135583094526,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 16199666879941833829086839882245287964604511455286766022086017481466666113564030,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 11596012175557703342780951734408814388449448120587965473509630104722644321809139,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 41461097043192035128089715712369009029721142894378729768675584172904093291875346,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 36857442338807904641783827564532535453566079559679929220099196796160071500120455,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 14223033663147359309046152213776557374011568603771737592782250391388602030589959,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 9619378958763228822740264065940083797856505269072937044205863014644580238835068,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "b": 12118998224202386579,
+          "lower_primes": [
+            12118998224202386507,
+            12118998224202386579,
+            12118998224202386651
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 0,
+              "composite_0": 3961,
+              "composite_1": 111,
+              "composite_2": 24,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "c7295f0f205031479ea9a81652e14e3628f99f3d045692dbb21a3a268a754284",
+            "zlib_base64": "eNrVl+EKAyEMg/HL+7/zYDB2E8Vq093WPwdnDW1sam2tMz4+nenqN3aZGHPQtlgy7eDUVT5EAgD7TFQYlf5a7GZK+3uFU/C7yGImHasqXhQ4ktY8DDVI6d1B8t8pZaMLnADtn69ydcAGO7LQWiycfIQ4MlPo+hmrTCXpya4OjnEIQ/DV2sDaK/Ybiw70RsrheQdgyEh2ppMnRGUVXH2J/05MqoFm2V9KapW2SBGbTKP9Zzqv/NSMLrcibtdb7tVYmTgj7tmd9Qtix4n9AGQsEKA="
+          },
+          "stop": "v_cap",
+          "upper": []
+        },
+        {
+          "b": 12118998224202863459,
+          "lower_primes": [
+            12118998224202863387,
+            12118998224202863459,
+            12118998224202863531
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3984,
+              "composite_1": 109,
+              "composite_2": 2,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "7da3ff628f980d556a4100d398a7cf17796d5890bcd31443f3f1f462482ee6d4",
+            "zlib_base64": "eNrVl0sOwzAIRMvL/e9cqYsqrVLM16EsvDEMGBiERT6F93Epv2+iwhaU+rhVSFJ4KCANDzlj0uUjnSuMWjiNVvosS3KuHJ437M2z7tIQyyGzhDiLmtoUm3Zl3Y84U1ooyV2dbQsshUZpJZHGHnmZP2RCMb55QSJRLDqMkIPWeUyGbMU9gtyRGrqpvRdXn3AE8eYLm63R9yXDJsPknDmozYU6UyjnXLP4GzL4v0Ih5dKZjNv2CbkOEHE="
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 2013,
+              "gap": 421499309765249030832,
+              "upper_primes": [
+                433618307989451894219,
+                433618307989451894291,
+                433618307989451894363
+              ],
+              "channels": {
+                "left": {
+                  "C": 5255019504506017795397446238590832059753,
+                  "helper_primes": [
+                    12118998224202863387,
+                    433618307989451894219
+                  ],
+                  "base_helper_roots": [
+                    4790403167371883851,
+                    431980369063926170919
+                  ],
+                  "h": 3379995,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 4525196188695857802661327942215703542976,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 2113190670130712975499591298619848648377,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 3141828834375304819897854939970983411376,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 729823315810159992736118296375128516777,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 5255019504506017827490532285973974612569,
+                  "helper_primes": [
+                    12118998224202863459,
+                    433618307989451894291
+                  ],
+                  "base_helper_roots": [
+                    7940743089588709274,
+                    19337519532212991940
+                  ],
+                  "h": 3380067,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 164846118543800554723892723860448227871,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 366416875635601622528471675346247701290,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 4888602628870416204962060610627726911279,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 5090173385962217272766639562113526384698,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 5255019504506017859583618333357117175753,
+                  "helper_primes": [
+                    12118998224202863531,
+                    433618307989451894363
+                  ],
+                  "base_helper_roots": [
+                    10854707732877510226,
+                    95206625296957773505
+                  ],
+                  "h": 3380139,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 2272953448687988182461265205641862016585,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 1655592038886784265509254372114117420105,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 3599427465619233594074363961242999755648,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 2982066055818029677122353127715255159168,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 27615229992738673121924963118008121567504155617125370207497213195486319098769009,
+                  "helper_primes": [
+                    12118998224202863387,
+                    12118998224202863531,
+                    433618307989451894219,
+                    433618307989451894363
+                  ],
+                  "base_helper_roots": [
+                    4790403167371883851,
+                    10854707732877510226,
+                    431980369063926170919,
+                    95206625296957773505
+                  ],
+                  "h": 589624156500,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 2820309803604558070701760225474022452620379410107209613215377140198107876555887,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 11376206121037690717282650403029860030720014676631044962928622377715540925039169,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 8185424175683653957830336911962248771779061712256255430521543070102631113753518,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 16741320493116786604411227089518086349878696978780090780234788307620064162236800,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 20418810935514855687018327260882219356808307194196291755643422460757056379115890,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 1359477260209315211674254320429935367403786843594756897859454502788170328830163,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 25783925307593951574146903947370445675966989496345337572949588390661579616313521,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 6724591632288411098802831006918161686562469145743802715165620432692693566027794,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 20890638360450262023122132111089959880941686471381567492331592762793625532741215,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 1831304685144721547778059170637675891537166120780032634547624804824739482455488,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 26255752732529357910250708797578186200100368773530613309637758692698148769938846,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 7196419057223817434906635857125902210695848422929078451853790734729262719653119,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 10873909499621886517513736028490035217625458638345279427262424887866254936532209,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 19429805817055019164094626206045872795725093904869114776975670125383687985015491,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 16239023871700982404642312714978261536784140940494325244568590817770778173729840,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 24794920189134115051223202892534099114883776207018160594281836055288211222213122,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "D0": {
+          "rectangles": 6,
+          "no_points": 5,
+          "points_without_hit": 1,
+          "hit_rectangles": 0,
+          "empty_channels": 23,
+          "listed_points": 4,
+          "hit_points": 0
+        },
+        "2D0": {
+          "rectangles": 6,
+          "no_points": 4,
+          "points_without_hit": 2,
+          "hit_rectangles": 0,
+          "empty_channels": 22,
+          "listed_points": 8,
+          "hit_points": 0
+        }
+      }
+    }
+  ]
+}

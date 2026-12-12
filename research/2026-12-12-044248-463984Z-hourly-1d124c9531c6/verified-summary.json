@@ -1,0 +1,397 @@
+{
+  "status": "PASS",
+  "source_checksums_match": true,
+  "factor_key_unchanged": true,
+  "checked_records": 51,
+  "checked_mixed_records": 34,
+  "certified_distinct_primes": 128,
+  "panels": [
+    {
+      "index": 0,
+      "bits": 40,
+      "N": 722348584187,
+      "acquisition_status": {
+        "index": 0,
+        "N": 722348584187,
+        "phase": "acquisition",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 5.820289134979248,
+        "cap_seconds": 600,
+        "output_bytes": 106430,
+        "output_sha256": "a3d2d05eaefb194fceae7616d69332d65af6f23482c8fb01797736c63d583195"
+      },
+      "windows_status": {
+        "index": 0,
+        "N": 722348584187,
+        "phase": "windows",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 2.1414711475372314,
+        "cap_seconds": 180,
+        "output_bytes": 18027,
+        "output_sha256": "ee82ccd90f2ecb3bc830a0ce9c99d19b5dac6ec8ace6c0d8c801ce7b508e8f21"
+      },
+      "lower_centers": 140837,
+      "lower_rows": 8,
+      "upper_shifts": 31261,
+      "lower_without_upper": 3,
+      "lower_cap": false,
+      "upper_caps": 7,
+      "rectangles": 6,
+      "scores": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 1,
+              "points": 1
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 5,
+            "points_without_hit": 1
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 5,
+              "points": 12
+            },
+            "mixed": {
+              "rectangles": 5,
+              "points": 6
+            },
+            "no_points": 1,
+            "points_without_hit": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 2,
+              "points": 2
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 4,
+            "points_without_hit": 2
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 6,
+              "points": 18
+            },
+            "mixed": {
+              "rectangles": 6,
+              "points": 11
+            },
+            "no_points": 0,
+            "points_without_hit": 0
+          }
+        }
+      },
+      "disks": 13944,
+      "primitive_tests": 53054,
+      "denominators": [
+        5166,
+        7462,
+        11511,
+        14518,
+        18462,
+        27166,
+        47437,
+        68943,
+        89243,
+        91791,
+        107787
+      ]
+    },
+    {
+      "index": 1,
+      "bits": 40,
+      "N": 680681967617,
+      "acquisition_status": {
+        "index": 1,
+        "N": 680681967617,
+        "phase": "acquisition",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 6.829825162887573,
+        "cap_seconds": 600,
+        "output_bytes": 109945,
+        "output_sha256": "840096750c0bdc6ff8e5fd951dd7f89bd8d2780e0f68eef5dd3e6943ded61657"
+      },
+      "windows_status": {
+        "index": 1,
+        "N": 680681967617,
+        "phase": "windows",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 1.4464268684387207,
+        "cap_seconds": 180,
+        "output_bytes": 10949,
+        "output_sha256": "b81b29d550ae010b7c7b3fe535bb64f4c2829d49efd36666a3a627e071e3e6ae"
+      },
+      "lower_centers": 250000,
+      "lower_rows": 7,
+      "upper_shifts": 26461,
+      "lower_without_upper": 2,
+      "lower_cap": true,
+      "upper_caps": 6,
+      "rectangles": 6,
+      "scores": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 6,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 3,
+              "points": 6
+            },
+            "mixed": {
+              "rectangles": 3,
+              "points": 4
+            },
+            "no_points": 3,
+            "points_without_hit": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 6,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 5,
+              "points": 12
+            },
+            "mixed": {
+              "rectangles": 5,
+              "points": 9
+            },
+            "no_points": 1,
+            "points_without_hit": 0
+          }
+        }
+      },
+      "disks": 7224,
+      "primitive_tests": 27428,
+      "denominators": [
+        3429,
+        12449,
+        17267,
+        32157,
+        327807,
+        3527631,
+        8169069,
+        24190407,
+        190398981
+      ]
+    },
+    {
+      "index": 2,
+      "bits": 48,
+      "N": 182475993977663,
+      "acquisition_status": {
+        "index": 2,
+        "N": 182475993977663,
+        "phase": "acquisition",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 13.567042112350464,
+        "cap_seconds": 600,
+        "output_bytes": 53109,
+        "output_sha256": "7596778e8cc2421db270960505489136d73d7929ee0a98e3e76087e890334ae4"
+      },
+      "windows_status": {
+        "index": 2,
+        "N": 182475993977663,
+        "phase": "windows",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 1.0150840282440186,
+        "cap_seconds": 180,
+        "output_bytes": 2927,
+        "output_sha256": "90040e590796c08575aa4752368a458500ba8c99bf0e0ce3cd1ab14be8a06361"
+      },
+      "lower_centers": 250000,
+      "lower_rows": 4,
+      "upper_shifts": 16384,
+      "lower_without_upper": 2,
+      "lower_cap": true,
+      "upper_caps": 4,
+      "rectangles": 2,
+      "scores": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 2,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 2,
+            "points_without_hit": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 2,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 2,
+            "points_without_hit": 0
+          }
+        }
+      },
+      "disks": 3528,
+      "primitive_tests": 13442,
+      "denominators": []
+    },
+    {
+      "index": 3,
+      "bits": 48,
+      "N": 189120758462483,
+      "acquisition_status": {
+        "index": 3,
+        "N": 189120758462483,
+        "phase": "acquisition",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 13.797821998596191,
+        "cap_seconds": 600,
+        "output_bytes": 66592,
+        "output_sha256": "78645946b5f4515f616c260401e2750ac9fb47ea7d8dc419a5b3e2c7e351ec37"
+      },
+      "windows_status": {
+        "index": 3,
+        "N": 189120758462483,
+        "phase": "windows",
+        "status": "complete",
+        "exit_code": 0,
+        "wall_seconds": 1.2910938262939453,
+        "cap_seconds": 180,
+        "output_bytes": 3437,
+        "output_sha256": "87311e3ed376ac8c11deffb4bafe356e7f13fac7239db7dc486fb4eb7ae1126f"
+      },
+      "lower_centers": 250000,
+      "lower_rows": 4,
+      "upper_shifts": 16384,
+      "lower_without_upper": 1,
+      "lower_cap": true,
+      "upper_caps": 4,
+      "rectangles": 3,
+      "scores": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 3,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 3,
+            "points_without_hit": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 3,
+            "points_without_hit": 0
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "no_points": 3,
+            "points_without_hit": 0
+          }
+        }
+      },
+      "disks": 5124,
+      "primitive_tests": 19404,
+      "denominators": []
+    }
+  ],
+  "note": "Independent exact identities and native gcd checks; primary enumeration is the unchanged published search."
+}

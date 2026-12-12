@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "fixture_rule_replayed": true,
+  "fixture_checks": [
+    {
+      "index": 0,
+      "side": "p",
+      "candidates_certified": 18
+    },
+    {
+      "index": 0,
+      "side": "q",
+      "candidates_certified": 7
+    },
+    {
+      "index": 1,
+      "side": "p",
+      "candidates_certified": 2
+    },
+    {
+      "index": 1,
+      "side": "q",
+      "candidates_certified": 1
+    },
+    {
+      "index": 2,
+      "side": "p",
+      "candidates_certified": 4
+    },
+    {
+      "index": 2,
+      "side": "q",
+      "candidates_certified": 10
+    },
+    {
+      "index": 3,
+      "side": "p",
+      "candidates_certified": 44
+    },
+    {
+      "index": 3,
+      "side": "q",
+      "candidates_certified": 15
+    }
+  ],
+  "complete_baseline_point_set_checks": [
+    {
+      "index": 0,
+      "status": "PASS",
+      "channels": 24,
+      "baseline_points": 2
+    },
+    {
+      "index": 1,
+      "status": "PASS",
+      "channels": 24,
+      "baseline_points": 0
+    },
+    {
+      "index": 2,
+      "status": "PASS",
+      "channels": 8,
+      "baseline_points": 0
+    },
+    {
+      "index": 3,
+      "status": "PASS",
+      "channels": 12,
+      "baseline_points": 0
+    }
+  ]
+}

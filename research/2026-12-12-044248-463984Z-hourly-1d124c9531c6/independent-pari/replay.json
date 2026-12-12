@@ -1,0 +1,364 @@
+{
+  "scope": "Post-outcome completeness replay of all four prespecified primary panels. Each sign-pair set has a separate exact integer cardinality check.",
+  "engine_sha256": "1e193e5336d4cb2f29974b756e2a1d76c9ab0bb5c1d90ad6cb6b2e1aebcbdc9b",
+  "input_sha256": {
+    "protocol.txt": "149d44dd5cec7d7b1b1a7ae7e9c886911f0c297984544e9d32ca3be18c1d3cc3",
+    "environment-amendment.txt": "d9391d53bde5cc6df4c5f041f38af03294c6b4f7155b2eb627494597c31c7cd5",
+    "moduli.json": "bc920e7deee4773a7860945d8d4c1a27c9e8b02415c5018b1b636c2a79100b73",
+    "search-closure-before-key.json": "1d405f56cb909338b31d9be42628da74235016a47559e59b81191ecc016d3de1",
+    "panel-0/public-rectangles.json": "0110670a4f50141b1e84082c8ab5c4c9be743efddd5a86f7eb47192e3cbd472a",
+    "panel-0/acquisition.json": "a3d2d05eaefb194fceae7616d69332d65af6f23482c8fb01797736c63d583195",
+    "panel-0/windows.json": "ee82ccd90f2ecb3bc830a0ce9c99d19b5dac6ec8ace6c0d8c801ce7b508e8f21",
+    "panel-0/acquisition-status.json": "fb524e80cd542f2c7ae0bfb7b499c8f70fcbe969c1111e1dcda593b62512ebb9",
+    "panel-0/windows-status.json": "645e714a660dca9a779c8a37ccb1307dd0f296f015a5f52281830ebba24f2880",
+    "panel-1/public-rectangles.json": "5f0d5850d87065e96351cfd26ccbb3661935e7202b9f4410fc287078cd78c69e",
+    "panel-1/acquisition.json": "840096750c0bdc6ff8e5fd951dd7f89bd8d2780e0f68eef5dd3e6943ded61657",
+    "panel-1/windows.json": "b81b29d550ae010b7c7b3fe535bb64f4c2829d49efd36666a3a627e071e3e6ae",
+    "panel-1/acquisition-status.json": "abda74785d04a3ca05cc700497a846f07063c30016d4645fb12621d859ee0789",
+    "panel-1/windows-status.json": "efb57f030bdd22e46513ba6895961ce39a89eda65dc33469881385818ab81f79",
+    "panel-2/public-rectangles.json": "6a1b0438d761420398b09119f17ebd635c569b67811d471b8970e94863144058",
+    "panel-2/acquisition.json": "7596778e8cc2421db270960505489136d73d7929ee0a98e3e76087e890334ae4",
+    "panel-2/windows.json": "90040e590796c08575aa4752368a458500ba8c99bf0e0ce3cd1ab14be8a06361",
+    "panel-2/acquisition-status.json": "8da9ffc9613d694abc09b0e12a32bb2f4c5beb755a9722d73e7db16a9f69eaa0",
+    "panel-2/windows-status.json": "2a82bfadcb3f4a27e960249ecd7a52d493e98f0d9427d7ef11212aa2ecfccfc2",
+    "panel-3/public-rectangles.json": "f6dba8b484e1a52ff17ad410baff5ac6f9abb83a6d44f0011504a354c8fa7d41",
+    "panel-3/acquisition.json": "78645946b5f4515f616c260401e2750ac9fb47ea7d8dc419a5b3e2c7e351ec37",
+    "panel-3/windows.json": "87311e3ed376ac8c11deffb4bafe356e7f13fac7239db7dc486fb4eb7ae1126f",
+    "panel-3/acquisition-status.json": "e89fcc444153960398d8648efaa440e45977879d76e44663b21f8fa4fadc3ad6",
+    "panel-3/windows-status.json": "acaa6cf5df1509d031ac8bee7e0d944b15cc37325758039a484316d08179ca45"
+  },
+  "panels": [
+    {
+      "N": 722348584187,
+      "rectangles": 6,
+      "residual_quartic_bound": 921,
+      "small_split_primes": [
+        3,
+        7
+      ],
+      "replayed_disks": 13944,
+      "replayed_primitive_directions_up_to_sign": 53054,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 1,
+              "points": 1
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 5,
+              "points": 12
+            },
+            "mixed": {
+              "rectangles": 5,
+              "points": 6
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 2,
+              "points": 2
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 6,
+              "points": 18
+            },
+            "mixed": {
+              "rectangles": 6,
+              "points": 11
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 4,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 48,
+            "mixed": 24
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 8,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 72,
+            "mixed": 44
+          }
+        }
+      },
+      "all_primary_multiplier_records": 35,
+      "mixed_primary_multiplier_records": 22
+    },
+    {
+      "N": 680681967617,
+      "rectangles": 6,
+      "residual_quartic_bound": 908,
+      "small_split_primes": [
+        3,
+        19
+      ],
+      "replayed_disks": 7224,
+      "replayed_primitive_directions_up_to_sign": 27428,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 3,
+              "points": 6
+            },
+            "mixed": {
+              "rectangles": 3,
+              "points": 4
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 5,
+              "points": 12
+            },
+            "mixed": {
+              "rectangles": 5,
+              "points": 9
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 24,
+            "mixed": 16
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 48,
+            "mixed": 36
+          }
+        }
+      },
+      "all_primary_multiplier_records": 16,
+      "mixed_primary_multiplier_records": 12
+    },
+    {
+      "N": 182475993977663,
+      "rectangles": 2,
+      "residual_quartic_bound": 3675,
+      "small_split_primes": [
+        3,
+        13
+      ],
+      "replayed_disks": 3528,
+      "replayed_primitive_directions_up_to_sign": 13442,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 0,
+            "mixed": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 0,
+            "mixed": 0
+          }
+        }
+      },
+      "all_primary_multiplier_records": 0,
+      "mixed_primary_multiplier_records": 0
+    },
+    {
+      "N": 189120758462483,
+      "rectangles": 3,
+      "residual_quartic_bound": 3708,
+      "small_split_primes": [
+        3,
+        13
+      ],
+      "replayed_disks": 5124,
+      "replayed_primitive_directions_up_to_sign": 19404,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 0,
+            "mixed": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 0,
+            "mixed": 0
+          }
+        }
+      },
+      "all_primary_multiplier_records": 0,
+      "mixed_primary_multiplier_records": 0
+    }
+  ]
+}

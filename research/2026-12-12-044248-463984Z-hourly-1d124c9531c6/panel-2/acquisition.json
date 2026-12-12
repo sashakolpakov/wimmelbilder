@@ -1,0 +1,918 @@
+{
+  "protocol_sha256": "2df226383ff0e547bf922b74d36ff78a3ff444bd0cd3fb02658df514d5db8538",
+  "status_byte_codes": [
+    "ok",
+    "composite_0",
+    "composite_1",
+    "composite_2",
+    "color_0",
+    "color_1",
+    "color_2"
+  ],
+  "panels": [
+    {
+      "N": 182475993977663,
+      "bits": 48,
+      "D0": 3675,
+      "lower_start": 3061439165777951326211,
+      "lower_search": {
+        "attempts": 250000,
+        "counts": {
+          "ok": 4,
+          "composite_0": 234837,
+          "composite_1": 14362,
+          "composite_2": 765,
+          "color_0": 23,
+          "color_1": 7,
+          "color_2": 2
+        },
+        "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+        "raw_sha256": "03f508a2d78b4830768954957cdbb8a2d4b5f412ca29eab253a35c1f922d34f0",
+        "zlib_base64": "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"
+      },
+      "stop": "center_cap",
+      "lowers": [
+        {
+          "b": 3061439165777951643059,
+          "lower_primes": [
+            3061439165777951642987,
+            3061439165777951643059,
+            3061439165777951643131
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 0,
+              "composite_0": 3936,
+              "composite_1": 147,
+              "composite_2": 13,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "3abd3d65f3787bb3d45e46d96d6af627e4a850ba696a47a520581dc277503771",
+            "zlib_base64": "eNrNl0sSxCAIRMvH/e88iyymypGfAR1WSUUagW40YzzGUIzpSV34NRkeqG4bLiaAmGvR8/zxJ70PojvFhH9dkhWeHbI8Zpuxl7rujwW/4AsGeS5xviQC2ruoZeFdCizFyiVKoXzRhUN47pQ3iciAplNh/If0xScwC7VOlaNnp4SyYa/OtyZ2KK6ciukXT1wH/MOBJyncDRDrG5WUorbOnCDI5EEWlbxKpnmgdJ3TUtnDSkAL/rXHbL7YYekfRv6t7PpNMzVWdg6C1GlAY3HQuEJrI2hRCtZ/gHQlRZ4lfkli/h+gGxCu"
+          },
+          "stop": "v_cap",
+          "upper": []
+        },
+        {
+          "b": 3061439165777953341779,
+          "lower_primes": [
+            3061439165777953341707,
+            3061439165777953341779,
+            3061439165777953341851
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3897,
+              "composite_1": 193,
+              "composite_2": 5,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "6f507acff2f5682b179984143091bc8c29c78fe1eff2d575771b67c3a10ec3f6",
+            "zlib_base64": "eNq1l8EOwyAMQ8fj//95t0lrIdhgemmlQOImNiGtnT28Pg63Ua1eutu0+7gnBsYWHR/bsPHXIWzk9zaqwBoWBLP/iI7uhSOCsLOEjRj8IS099HbvIWVktIGpF2acrEQ3JIOY/F6zGipBoOkLQQzEZF+DxPHFqFhcAFlDQw3FUo3IUKnYSjgBlKLI6ZdF8g+Z6FUQ4ieThA3lINpGwyfCCmalIcaMp+jopXeC9HRuWg4MBFJyDerx7dVIM7ug3S4J5a9ywE5GnZiAeMxpQkgJubseEeBkh6TpmIbVNI1UkEtXdvJz4nWp890cWlFb6heAnxDL"
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 2410,
+              "gap": 152616790169519683723200,
+              "upper_primes": [
+                155678229335297637064907,
+                155678229335297637064979,
+                155678229335297637065051
+              ],
+              "channels": {
+                "left": {
+                  "C": 476599428546042501784885451006760263909176249,
+                  "helper_primes": [
+                    3061439165777953341707,
+                    155678229335297637064907
+                  ],
+                  "base_helper_roots": [
+                    2840342171320631161067,
+                    28480078102092932463596
+                  ],
+                  "h": 2015499,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 40393598838336981051089774754786505347184817,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 446441325650240516842316546806662724237434624,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 30158102895801984942568904200097539671741625,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 436205829707705520733795676251973758561991432,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 476599428546042501796314707138837706418457641,
+                  "helper_primes": [
+                    3061439165777953341779,
+                    155678229335297637064979
+                  ],
+                  "base_helper_roots": [
+                    2204875648416253827650,
+                    94222593871481019797170
+                  ],
+                  "h": 2015571,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 200882933408829380732445298965327041849009116,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 273607849436275886254684162014347228811072443,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 202991579109766615541630545124490477607385198,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 275716495137213121063869408173510664569448525,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 476599428546042501807743963270915148927749401,
+                  "helper_primes": [
+                    3061439165777953341851,
+                    155678229335297637065051
+                  ],
+                  "base_helper_roots": [
+                    1802519525034414764335,
+                    23868599567252014314916
+                  ],
+                  "h": 2015643,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 51525762471366444234921334931302510130147661,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 322606294713916128605482227978526723860532338,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 153993133832126373202261735292388425067217063,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 425073666074676057572822628339612638797601740,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 227147015290414272337787537628693485100076097870090821288694758355345010848260035413176849,
+                  "helper_primes": [
+                    3061439165777953341707,
+                    3061439165777953341851,
+                    155678229335297637064907,
+                    155678229335297637065051
+                  ],
+                  "base_helper_roots": [
+                    2840342171320631161067,
+                    1802519525034414764335,
+                    28480078102092932463596,
+                    23868599567252014314916
+                  ],
+                  "h": 4062526450857,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 106291513950062200841420843727911497449491084030359929116364979382722732883541753223010425,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 199324779803665375326266109891379116048347102452353409697721982452226348295260391446061031,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 183569749798066265839433971573893017052168237790332856071480420085119844504646676286876881,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 49456000361255167986491700108667150550948158342235515364142664799278449068105279096750638,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 159459258702159261981270170618630584563757825837121155200626062712704183394922706511221356,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 25345509265348164128327899153404718062537746389023814493288307426862787958381309321095113,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 9590479259749054641495760835918619066358881727003260867046745059756284167767594161910963,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 102623745113352229126341026999386237665214900148996741448403748129259899579486232384961569,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 124523270177062043211446510629307247434861197721094079840291010226085111268773803028215280,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 217556536030665217696291776792774866033717216143087560421648013295588726680492441251265886,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 201801506025066108209459638475288767037538351481067006795406450928482222889878726092081736,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 67687756588255010356517367010062900536318272032969666088068695642640827453337328901955493,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 177691014929159104351295837520026334549127939527855305924552093556066561780154756316426211,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 43577265492348006498353566054800468047907860079757965217214338270225166343613359126299968,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 27822235486748897011521427737314369051728995417737411590972775903118662552999643967115818,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 120855501340352071496366693900781987650585013839730892172329778972622277964718282190166424,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "b": 3061439165777956274819,
+          "lower_primes": [
+            3061439165777956274747,
+            3061439165777956274819,
+            3061439165777956274891
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 0,
+              "composite_0": 3845,
+              "composite_1": 242,
+              "composite_2": 9,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "963d9a25af0179976d8b28480a8b1a9b73e0a7e4c73024d943859b116df3e231",
+            "zlib_base64": "eNq9ltsSwyAIRMfD//9zH5o25gIshtaHjI4GYYF1x/AHN7NpDduH3ATjeu79/9CGJR5+DU57truah1jdvIajWTj6w8LtYUTTJlWP+STqM91mIGRJg1hOhHgjp8R7Zk4RIJqWqhMdDNy24rB72y4yMEPyfnaDYhGLqFeTnjq0Y0DJ1VNTqKSzMDzcwbv9uqxlWoRutAROXAiliyB4KzJTzSmEsGD+MSif1WBHeXzcIoxYjCcxkkbOarorL3G3UfVsyLhW8pTmgrvRZSjNgw4J+Tm9+6xJm6yrlpJUo5cNCIlBlwC/ZNeSbqLFFC5jognpYaYq9TZ+56DCCZmQhNJwkF0LyGKZR06v9EqSM0lNvthyBhakhvU0DVK8Tww7pfECzbQRBQ=="
+          },
+          "stop": "v_cap",
+          "upper": []
+        },
+        {
+          "b": 3061439165777957246099,
+          "lower_primes": [
+            3061439165777957246027,
+            3061439165777957246099,
+            3061439165777957246171
+          ],
+          "upper_search": {
+            "attempts": 4096,
+            "counts": {
+              "ok": 1,
+              "composite_0": 3869,
+              "composite_1": 222,
+              "composite_2": 4,
+              "color_0": 0,
+              "color_1": 0,
+              "color_2": 0
+            },
+            "status_bytes_encoding": "one unsigned byte per candidate in scan order, zlib then base64",
+            "raw_sha256": "2ce76ef232475061ce456ecbb5979e7971fd54ae8581f570266c67070a81bfb1",
+            "zlib_base64": "eNq1l1ECgyAMQ8fj/nfe72RAkoL8qcXGkKa1td9FCxeza2QcOiXyxu89PKh4qUQe6nxlG3nGweEry3C9NyN08QYWNBa9Dx03cE/+JTP9wUtHoUjgTCfTWuxFlKY1kGqAjGK8BwSxLtdsA6mpBBMGVZmxsUKyKovrAa/QBxgYQGgHPPEXC7u2oWwzxYIrVHSXyzvskUhPe5uAi+MYuzhq8Eg0T72jc2MCYGo3VI6C1RCzs+rn3n5PONRO5vZswoVyWTsf+yYSY+YOL54FsVIww9N35kakJ656WV/uxfwBIXQbOYHvknzGlHjkPKWngAaWQaF0/THftwtOJETAxnr14AcronOz+QsABRDm"
+          },
+          "stop": "v_cap",
+          "upper": [
+            {
+              "v": 3569,
+              "gap": 334704326331587131086192,
+              "upper_primes": [
+                337765765497365088332219,
+                337765765497365088332291,
+                337765765497365088332363
+              ],
+              "channels": {
+                "left": {
+                  "C": 1034049343352606510452471418001043683693843913,
+                  "helper_primes": [
+                    3061439165777957246027,
+                    337765765497365088332219
+                  ],
+                  "base_helper_roots": [
+                    1701285260701995975377,
+                    227323542650549111884820
+                  ],
+                  "h": 5919819,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 247333087508813461294484155848634853821543204,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 560761831371007482615632536587313424702408670,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 473287511981599027836838881413730258991435243,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 786716255843793049157987262152408829872300709,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "center": {
+                  "C": 1034049343352606510477010976736789982975482809,
+                  "helper_primes": [
+                    3061439165777957246099,
+                    337765765497365088332291
+                  ],
+                  "base_helper_roots": [
+                    1437850366027099743382,
+                    250936738598553508249057
+                  ],
+                  "h": 5919891,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 103654647932880979515422450603350396824951276,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 892606351731239022175115862627057348688683129,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 141442991621367488301895114109732634286799680,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 930394695419725530961588526133439586150531533,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "right": {
+                  "C": 1034049343352606510501550535472536282257132073,
+                  "helper_primes": [
+                    3061439165777957246171,
+                    337765765497365088332363
+                  ],
+                  "base_helper_roots": [
+                    2399153675657737591298,
+                    110974528985088763322521
+                  ],
+                  "h": 5919963,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1
+                      ],
+                      "v": 15912829464494718078347442122439702753978349,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1
+                      ],
+                      "v": 803142237538740094082328656777884528106007356,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1
+                      ],
+                      "v": 230907105813866416419221878694651754151124717,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1
+                      ],
+                      "v": 1018136513888111792423203093350096579503153724,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                },
+                "crossed": {
+                  "C": 1069258044487956710116882985427706383354207779516410923322113018867774362489105848688121649,
+                  "helper_primes": [
+                    3061439165777957246027,
+                    3061439165777957246171,
+                    337765765497365088332219,
+                    337765765497365088332363
+                  ],
+                  "base_helper_roots": [
+                    1701285260701995975377,
+                    2399153675657737591298,
+                    227323542650549111884820,
+                    110974528985088763322521
+                  ],
+                  "h": 35045109446697,
+                  "roots": [
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 65001633404681082051887297798100448885645838149875846518193761987130950644232628122470986,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 526731118203003314235250714540769780542811909230206644560490355465413291828224095227429915,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 69000533281122130185793504627614155414316475924079952487147515041379772020852894059121346,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 530730018079444362369156921370283487071482547004410750529444108519662113204844361164080275,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 909896921891362392954115806833195681801527745882281123507037173563623116806875519612512459,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 302368362201727915020596238148158630104486037446200998227220748174131095501761138029349739,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 913895821767803441088022013662709388330198383656485229475990926617871938183495785549162819,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 306367262078168963154502444977672336633156675220405104196174501228379916878381403966000099,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        1
+                      ],
+                      "v": 762890782409787746962380540450034046721051104296005819125938517639394445610724444722121550,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        1,
+                        -1
+                      ],
+                      "v": 155362222720153269028860971764996995024009395859925693846122092249902424305610063138958830,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        1
+                      ],
+                      "v": 766889682286228795096286747279547753249721742070209925094892270693643266987344710658771910,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        1,
+                        -1,
+                        -1
+                      ],
+                      "v": 159361122596594317162767178594510701552680033634129799815075845304151245682230329075609190,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        1
+                      ],
+                      "v": 538528026408512347747726064057422896282725232512000172792668910348112249284261487524041374,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        1,
+                        -1
+                      ],
+                      "v": 1000257511206834579931089480800092227939891303592330970834965503826394590468252954629000303,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        1
+                      ],
+                      "v": 542526926284953395881632270886936602811395870286204278761622663402361070660881753460691734,
+                      "point_count": 0
+                    },
+                    {
+                      "signs": [
+                        -1,
+                        -1,
+                        -1,
+                        -1
+                      ],
+                      "v": 1004256411083275628064995687629605934468561941366535076803919256880643411844873220565650663,
+                      "point_count": 0
+                    }
+                  ],
+                  "points": [],
+                  "stats": {
+                    "D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    },
+                    "2D0": {
+                      "points": 0,
+                      "hit_points": 0,
+                      "distinct_native_roots": []
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "D0": {
+          "rectangles": 2,
+          "no_points": 2,
+          "points_without_hit": 0,
+          "hit_rectangles": 0,
+          "empty_channels": 8,
+          "listed_points": 0,
+          "hit_points": 0
+        },
+        "2D0": {
+          "rectangles": 2,
+          "no_points": 2,
+          "points_without_hit": 0,
+          "hit_rectangles": 0,
+          "empty_channels": 8,
+          "listed_points": 0,
+          "hit_points": 0
+        }
+      }
+    }
+  ]
+}
