@@ -5604,6 +5604,192 @@ evaluate the absolute means, at \(t=2^{64}\) bisection located the
 largest prime in a two-integer window for each of \(1009\cdot1013\),
 \(17^2\cdot31\cdot53\), and \(13\cdot65537\cdot1000003\).
 
+\paragraph{Target information and the cost of estimating a collision.}
+Take a uniformly random unit \(U\bmod n\) for odd \(n>1\), and a monic
+quadratic with independent uniform lower coefficients. At each of \(U,U^2\),
+multiply a unit evaluation at each prime power by a fresh uniform unit
+square, and replace a nonunit by a fresh uniform unit. Condition these
+two outputs on \(1,b\). Let \(G_n(b)\) be the probability that the original
+evaluations agree modulo \(n\). Write \(w=\omega(n)\) for the number of
+distinct prime divisors and \(\tau(n)\) for the divisor count. Tilt
+the uniform law of the target unit \(b\) by \(G_n(b)/\mathbb E G_n\);
+call the resulting probability measure \(\nu_n\). In the local product
+formula above, changing a positive Legendre sign to a negative one
+changes the mass by the ratio \(r_p\) below. Thus under the tilt the
+signs are independent and the set \(E_b=\{p\mid n:(b/p)=-1\}\) satisfies
+\[
+ r_p=\frac{p+1}{(2p-1)(p-1)},\qquad
+ \Pr_{\nu_n}(p\in E_b)=\theta_p=\frac{p+1}{2(p^2-p+1)},\qquad
+ G_n(b)=G_n(1)\prod_{p\in E_b}r_p .
+\]
+One uniform residue supplies candidate primes through its gcd with \(n\).
+Trial-divide that gcd and retain each discovered \(p\) with probability
+\(p\theta_p\). The expected number of trial divisors is bounded by
+\(1+\sum_{p\mid n}p/p=1+w\), up to polynomial bit overhead.
+Draw a uniform nonsquare on each retained prime power and a uniform
+square on the remaining cofactor, then combine by CRT. This samples
+the pair \((b,E_b)\) exactly.
+
+With this recorded list the following estimate has the same relative
+variance at every target. Two fresh uniform gcd draws propose each
+\(p\) independently across primes with probability \(d_p=1-(1-1/p)^2\).
+At each proposed prime reject with probability \(3/[2(p+1)d_p]\le1\).
+The indicator \(B\) of no rejection has mean
+\[
+ C_n=\prod_{p\mid n}\left(1-\frac{3}{2(p+1)}\right)
+     =\frac{nG_n(1)}{\tau(n)2^w}.
+\]
+Consequently \(B\prod_{p\in E_b}r_p\) is unbiased for
+\(nG_n(b)/[\tau(n)2^w]\) and has relative variance \(C_n^{-1}-1\).
+For distinct primes \(p,q\asymp P\), multiplication by \(16/n\)
+estimates \(G_n(b)\) itself with relative variance \(O(1/P)\).
+
+The same list changes the price of using tilted draws to estimate a
+uniform-target expectation on a balanced semiprime. Directly weighting
+by the reciprocal tilt has second moment
+\(\prod_{p\mid n}(1+r_p)(1+r_p^{-1})/4\asymp P^2\). A nonempty
+list already identifies the factors; its probability
+\(\alpha=1-\prod(1+r_p)^{-1}\) is of order \(1/P\).
+For a bounded observable \(F(b,E_b)\), always evaluate \(F/4\) on an
+independent uniform square. When the list is nonempty, use the
+factors to sample uniformly from the other three sign classes and
+add \(3F/(4\alpha)\). The estimate is unbiased with second moment
+\(O(P)\) for \(|F|\le1\). For the indicator of those three classes,
+Cauchy--Schwarz gives the matching lower bound \((3/4)^2/\alpha\)
+among estimates supported on the event that a single list is nonempty.
+
+For a supplied numerical \(b\), the cost convention matters.
+Assume a scalar routine with mean relative error \(O(n^{-\delta})\)
+under \(\nu_n\), for a fixed \(\delta>0\) on every odd modulus.
+The ratio of uniform to tilted density is at most \(\rad(n)\), by taking
+every sign negative in the product law. On \(m=n^a\) the sign-class
+probabilities are unchanged. A sufficiently large fixed \(a\) transfers
+the accuracy to uniform units. With a uniform bound on expected work
+over targets, the Walsh recovery above then applies at the same
+quarter scale up to polynomial overhead.
+
+When work too is averaged under \(\nu_n\), the operation instead gives
+two uniformly priced quantities, a fine square-target estimate and
+a bounded-error test of quadratic residuosity. The square class has
+probability at least \((1+w)^{-2}\), and every sign class has probability
+at least \(1/[2^w\rad(n)]\), since \(1/(2p)\le\theta_p\le1/p\).
+On \(m=n^a\), randomize the queried unit within its square class by
+multiplication by a uniform square and compare its estimate to an
+independent uniform-square reference. A square has the reference
+mass, and every nonsquare has mass at most \(2/5\) of it. Fixed-power
+padding makes erroneous completed estimates rare in every class.
+Cap both calls at a sufficiently large polynomial in \(w+1\) times
+the mean work, declaring nonsquare on timeout of the queried target.
+Retry a failed reference. The square-class lower bound controls timeouts
+on squares. Conversely, with both quantities in hand, a square test on
+the remaining cofactor lets trial division stop as soon as all negative
+primes have been found. Its largest trial costs at most \(\max E_b\)
+on a correct path, with \(\mathbb E_{\nu_n}\max E_b\le\sum p\theta_p\le w\)
+(take zero for the empty list). Amplifying decisions to error
+\(n^{-C}/(1+w)\) controls the cost and clipped error of an incorrect
+scan. This proves equivalence up to polynomial overhead and a fixed
+accuracy-exponent loss.
+
+In particular, on \(p^e q^f\) enumerate the two exponents through
+\(\lceil\log_2(2n)\rceil\), and use the square estimate on \(n^a\)
+to reconstruct \(u/v=(2p-1)(2q-1)/[(p+1)(q+1)]\) by continued
+fractions, with \(v\le2n\). Solving this relation for \(q\) and
+clearing denominators in \(p^eq^f=n\) gives a polynomial in \(p\)
+of polynomial degree and bit height. Verify the recovered divisors.
+For balanced squarefree triples the corresponding product \(u/v\)
+satisfies \(0<8-u/v\le36/(\min p+1)\). With
+\(g=\prod(p+1)/v\), expansion gives
+\((u+4v)g=12n+6\sum p+3\). The lower bound on \(v\) leaves only
+a bounded list for \(g\); each yields the first and second symmetric
+sums, hence a cubic with the candidate primes as roots.
+General factor recovery from the tilted average work bound remains open.
+Enumeration of all unit targets at 13 odd moduli tested the class law,
+the two-base calculation and importance weights. Two additional triples
+tested the cubic. A separate enumeration of 21,135 ordered gcd-ticket
+pairs and 190 targets checked the pointwise variance.
+
+\paragraph{Recovering all prime divisors from equal-target probabilities.}
+Use \(h\) independent quadratics with one common \(U\), each conditioned
+as above on \((1,1)\). Let \(L=\lceil\log_2(2n)\rceil\) and \(M(h)=M(h,0)\)
+be the probability that the first difference \(D\) satisfies
+\(D^L=0\bmod n\), equivalently \(p\mid D\) for every \(p\mid n\).
+Define \(u_p=2-1/p\), \(\delta_p=(2p-1)/p^2\),
+\(a_p=(p-2)(1-\delta_p)\), and \(\beta_p=2/u_p=1+1/(2p-1)\). Then
+\[
+ M(h)=\prod_{p\mid n}\left(1-\frac{a_p}{u_p^h+p-2}\right),\qquad
+ 0\le \sum_{p\mid n}a_p\beta_p^h-2^h(1-M(h))
+       \le 2n^4(18/25)^h .
+\]
+At each prime the coincident parent \(U=1\bmod p\) has weight \(u_p^h\)
+relative to each other unit. At distinct addresses the conditioned
+field values independently equal zero with probability \(1/p\) and
+otherwise are uniform on the nonzero
+squares. Their equality probability is \(\delta_p\). This gives the
+product, including when \(n\) has repeated prime factors. To bound the
+error, replace each denominator by \(u_p^h\) at cost at most
+\(a_p(p-2)u_p^{-2h}\) and apply the second inclusion-exclusion bound to
+the sum of local failures. Use \(u_p\ge5/3\) and \(\sum p\le n^2\).
+
+Read the \(2L+1\) probabilities at \(h=H+j\), \(H=512L\),
+\(0\le j\le2L\), each to absolute accuracy \(2^{-800L}\). Scaling the
+complements gives entrywise error at most \(2^{-220L}\) in the moments
+\(s_j=\sum a_p\beta_p^H\beta_p^j\), whose weights are at least \(4/9\).
+For any \(r\) distinct nodes the \(i\)-th Lagrange row of the inverse
+Vandermonde matrix has coefficient sum in absolute value at most
+\[
+ \prod_{j\ne i}\frac{1+\beta_{p_j}}{|\beta_{p_i}-\beta_{p_j}|}
+ \ \le\ 6^r\prod_{j\ne i}p_j^2\ \le\ 6^L n^2 .
+\]
+Indeed monotonicity gives
+\(|\beta_{p_i}-\beta_{p_j}|\ge1/(2p_j^2)\).
+The positive Hankel matrix \(K_r=(s_{i+j})_{0\le i,j<r}\) therefore
+has least eigenvalue at least \((4/9)2^{-16L}\) through \(r=w\), and
+has rank at most \(w\) thereafter. On the measured matrices the largest
+\(r\le L\) for which \(\widetilde K_r-2^{-20L}I\) is positive definite
+gives \(w\) by exact rational tests. Solve the measured recurrence
+\(K_w c=-(s_{w+i})_{i<w}\) for the lower coefficients of the monic
+polynomial \(\prod_p(X-\beta_p)\). The exact coefficients have
+\(\ell^1\) norm at most \(3^L\); the perturbed inverse has norm at
+most \(2^{20L}\), giving coefficient error less than \(2^{-180L}\).
+Their common denominator divides \(\prod(2p-1)\le2^{2L}\).
+Continued fractions reconstruct the coefficients. Factor the
+polynomial over the rationals \cite{lllpolynomials}, recover
+\(p=\beta/[2(\beta-1)]\) from each root, and verify the primes and
+their multiplicities in \(n\). This is deterministic polynomial bit
+work outside the scalar readings.
+
+After trial division through \(CL^3\) for sufficiently large absolute
+\(C\), two readings suffice for the number and sum of the remaining
+primes. Recompute \(L,H\) for the residual cofactor. At \(h=H,H+1\)
+the expansion \(a_p\beta_p^h=p+h/2-4+O((h+1)^2/p)\) has total
+remainder below \(1/32\). Rounding \(2^h(1-M(h))\), read within
+\(1/16\), to the nearest half integer returns exactly
+\(B_h=\sum p+(h/2-4)w\). Thus \(w=2(B_{H+1}-B_H)\); on a squarefree
+semiprime the sum and the product already determine the factors.
+Access on every odd modulus \(m\) to all counts
+\(1\le h\le514\lceil\log_2(2m)\rceil\) with fixed-power mean absolute
+error \(O(m^{-\epsilon})\) suffices as well: \(M_{n^a}(h)=M_n(h)\)
+at the original counts. Take a sufficiently large fixed \(a\) and
+use independent medians to reach the necessary precision. The raw bit
+has an exact polynomial-expected-work sampler already. Toss a coin
+of probability \(\gamma=\min(1,n^2(3/5)^h)\); when it succeeds use
+trial division and return failure with probability \((1-M(h))/\gamma\).
+Otherwise return collision. The probability of this branch pays for
+the trial division at \(h\ge512L\). Evaluating its mass to the required
+precision on an unfactored input remains the open operation.
+
+For a finite check, an emulator with known factors produced dyadic
+probabilities at all stated counts for \(n=9,45,4199,1113121,3027,1275125\).
+The four modes were nearest rounding and values just inside the upper,
+lower and alternating error endpoints. A decoder received only \(n\)
+and these probabilities, used rational rank tests and polynomial
+factorization, and verified the prime powers against \(n\). All 688
+accuracy checks and all 24 blind recoveries passed. A separate test
+used products of the Mersenne primes with exponent lists \((61,89)\),
+\((61,61,107)\) and \((61,89,107)\). All twelve pairs of signed
+\(1/16\) perturbations gave the correct count and prime sum. These
+tests exercise reconstruction with supplied probabilities.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
@@ -5869,6 +6055,9 @@ integers. This proves the stated bounds.
 \end{proof}
 
 \begin{thebibliography}{99}
+\bibitem{lllpolynomials} A. K. Lenstra, H. W. Lenstra, Jr., and L. Lov\'asz,
+\href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf}{Factoring polynomials with rational coefficients},
+\emph{Mathematische Annalen} \textbf{261} (1982), 515--534.
 \bibitem{cyclokatz} N. M. Katz,
 \href{https://web.math.princeton.edu/~nmk/dirichlet28.pdf}{On a question of Keating and Rudnick},
 Lemmas 1.1 and 2.2.
