@@ -262,7 +262,6 @@ work over the composite ring. This certificate converts matrix data
 into a testable scalar relation; Theorem~\ref{thm:relations} still
 requires a bound on the rate and cost of supplying those data.
 
-
 \subsection{Recovering cancellations among partially factored rows}
 
 The matrix example starts with a single unit. A second example
@@ -1086,7 +1085,6 @@ Theorem~\ref{thm:compression} obtains a comparison from a promised
 one-row output. Theorem~\ref{thm:interval} obtains one when a finder
 produces a verified root at the planted index. Constructing either
 output at quarter-scale cost remains open.
-
 
 \subsection{When the finder also accepts a random stride}
 
@@ -2508,8 +2506,23 @@ $(1,24,\text{none})$ and $(\text{none},12,4)$. An exact replay of all
 six fixed cutoffs reproduced every triple and gcd. The 9 hits among
 192 points describe these six conics at this one modulus. The larger
 input moduli in the holdout collection supplied no eligible rectangles.
-The \href{https://github.com/sashakolpakov/wimmelbilder/tree/1712f7aad29c9455f411821b2ab7007631b58fbd/code/conic_height_checks}{reproducibility files} include the independently regenerated catalogues
-and the projective-window checks.
+For the \(4087\) example the equation is \(Ax^2-By^2=z^2\), with
+\(A=82568562535001\), \(B=82568901527129\) and seed
+\((11158555,10665797,29797885831992)\).
+For the six tests at \(21353\), the table gives the full search boxes for
+\(Ax^2-By^2=\epsilon z^2\). List positive primitive triples of height at
+most \(H\) and sort by height, then lexicographically.
+\begin{center}\small
+\begin{tabular}{rrrr}
+\(A\)&\(B\)&\(\epsilon\)&\(H\)\\ \hline
+228774443&229116091&$-1$&742538128\\
+228775739&229117387&$-1$&655942507\\
+52416202592540441&52416203035316249&$-1$&25611186404624577\\
+230216579&230558227&$1$&896147639\\
+230218883&230560531&$1$&925772576\\
+53078856699243449&53078857486400441&$1$&27987547549465645
+\end{tabular}
+\end{center}
 
 \subsection{Constructing compatible conic coefficients from public residues}
 
@@ -2550,12 +2563,35 @@ candidate uniformly in a progression in \([Y,2Y]\), with \(Y\) a
 sufficiently large fixed power of the largest modulus, gives probability
 \(\gg1/\log Y\) on the favorable progressions by the effective
 prime-counting theorem of Thorner and Zaman. The algorithm keeps lists
-with disjoint helper primes. A possible exceptionally close real
-character involving one of those primes affects at most one list per
-stage. In the first construction the choice between one prime and a
-pair of primes handles the common progressions. In the second,
-interleaving the two signs \(\tau\) handles the shared possible
-obstruction from a character supported on \(8N\). Discarding one list
+with disjoint helper primes. To see uniqueness across lists, bound
+all stage moduli by \(Q\ge 8N\). Two distinct exceptional characters
+with a real zero above \(1-1/(52\log(3Q))\) could be induced to
+the least common multiple of their conductors, at most \(Q^2\),
+contradicting the zero-free region used by Thorner and Zaman.
+A character involving a helper prime affects at most one list per
+stage. For characters supported on \(8N\), every stage threshold
+lies in the uniqueness region for the fixed modulus \(8N\). The same
+choice of favorable native sign therefore works across all stages. Here are the actual progressions. In the first construction let
+\(a=c_i\bmod N\) and \(a=1\bmod 8\prod_{j<i}A_j\). Try either one
+prime in class \(a\) or two in classes \(b,a/b\), where \(b\) is a
+uniform unit congruent to one modulo eight with \((A_j/b)=1\) for
+each earlier \(j\). All \(k+1\) lists begin empty and exclude primes
+used by other lists. If an exceptional character is negative at \(a\),
+the single-prime trial is favorable. If it is positive at \(a\) and
+nontrivial on the subgroup for \(b\), half the choices of \(b\) are
+favorable for both primes. A character trivial on two such subgroups
+would be supported at 2, since distinct lists have disjoint odd
+supports. The fixed characters modulo eight have no exceptional zero. In the second,
+take \(a=1\bmod8\), \(a=c_i\bmod N\), and make \(a\) a nonsquare at
+each older helper prime. In the two-prime trial select \(b=3\bmod8\)
+with \((\tau N/b)=1\) and \((A_j/b)=1\) for each \(j<i\). Both \(b\)
+and \(a/b\) satisfy these tests by reciprocity and the paired
+nonsquares in \(a\). For nonsquare \(N\), the odd part of \((N/\cdot)\)
+is nontrivial. Among characters supported on \(8N\) that are constant
+on this coset, only its product with a dyadic character can give a
+shared obstruction. Switching \(\tau\) reverses its sign, so run
+both choices in parallel. For square \(N\) simply use \(\tau=1\).
+These sign tests have index at most \(4\cdot 2^i\) in the unit group. Discarding one list
 per stage leaves a complete list after \(k\) stages. The modulus bit
 length increases by at most a constant factor at each stage. In the
 first version the displayed congruences already force exponential
@@ -2570,8 +2606,17 @@ modulo \(A,B,NT\). They cut out a cyclic-index lattice of index
 \(J=ABNT\), on which the associated symmetric pairing divided by
 \(J\) is integral and unimodular. In its even-value sublattice a
 scaled cylinder of volume \(4\pi\sqrt2>16\) contains a null vector.
-A fixed collection of rational boxes and integer programming in
-dimension three find one in polynomial bit time. After primitive
+Indeed, scale the physical coordinates by the reciprocal square roots
+of \(B|C|,A|C|,AB\). The even sublattice has covolume at most two.
+In the two coordinates of the same sign take the disk of radius
+\(\sqrt2\), and in the third take the interval \((-\sqrt2,\sqrt2)\).
+Minkowski's theorem gives a nonzero point, whose even form value lies
+strictly between \(-2\) and \(2\).
+Contracting both radii by \(99/100\) leaves the volume above 16.
+A fixed mesh of side \(1/256\) covers the contracted disk with boxes
+inside the original disk. Rounding their unscaled endpoints by squared
+integer comparisons and using integer programming in dimension three
+finds a nonzero lattice point in polynomial bit time. After primitive
 normalization in lattice coordinates the form becomes
 \(2ij+e j^2+\eta z^2\), with \(e\in\{0,1\}\) and \(\eta=\pm1\).
 For a unit physical target \((U,V,W)\bmod N\) with \(U=XV\), a single
@@ -2590,8 +2635,15 @@ lift any compatible native point, for example \((X,1,0)\).
 
 In the second coefficient construction all atomic primes may also be
 placed in a common, randomly selected coset \(\rho U_N^2\), where
-\(U_N=(\mathbb Z/N)^\times\). The law of the completed coset may depend
-on the time-capped rejection procedure. For the first primes \(r_i\)
+\(U_N=(\mathbb Z/N)^\times\). Choose \(\rho\) uniformly at the start of each attempt and set the
+first prime's native coordinate to \(\rho h_i^2\) for a fresh uniform
+unit \(h_i\). The second prime's coordinate then belongs to the same
+coset. Reciprocity fixes \(\tau=(-1/N)(\rho/N)\). A possible exceptional
+character supported at \(8N\) has a nontrivial native component, so at
+least half of the choices of \(\rho\) give its favorable sign. Capping
+each attempt at four times the expected bound on those choices and
+restarting gives bounded expected attempts by Markov's inequality.
+Completion can bias the output coset. For the first primes \(r_i\)
 the construction keeps units \(h_i\) with \(r_i=\rho h_i^2\bmod N\).
 It therefore supplies roots of \(r_i/r_j\), and roots of the
 second-prime ratios for equal targets. Within one pair
@@ -2600,7 +2652,6 @@ square root of \(c_i\) by multiplication by \(s_i\). The coefficient
 search does not supply that root. It also leaves open the incidence of
 a proper native coordinate gcd among low-height points of the ordinary
 conics. These are additional arithmetic acquisition questions.
-\href{https://github.com/sashakolpakov/wimmelbilder/tree/f650569cafcf99bcac4a2d0fc129fdf3bb02a179/research/2026-12-12-032109-864042Z-hourly-b46dcff5074e}{Construction and companion proofs}.
 
 \subsection{Six-prime rectangles with prescribed square gaps}
 
@@ -2620,11 +2671,25 @@ symbols are negative at primes \(3\bmod8\).
 Even a progression with all three terms in the same squareclass cannot
 have positive step in \([d]G\) or \([2d]G\). For each subproduct \(C\),
 the odd and even Monsky matrices give pure 2-Selmer rank zero for
-\(y^2=x^3-C^2x\) and \(y^2=x^3-(2C)^2x\), respectively. In each
-case the matrix calculation uses the subspace of vectors constant on
-the two prime coordinates of each pair. It is its own orthogonal
-complement; the matrix obtained by eliminating the first identity
-block is invertible on this subspace and on the quotient. A forbidden
+\(y^2=x^3-C^2x\) and \(y^2=x^3-(2C)^2x\), respectively. To see the rank computation, write \(L_{ij}\) for the additive
+Legendre symbol of prime \(j\) at prime \(i\), with the diagonal
+chosen so every row sums to zero, and put \(B=L+I\).
+The Schur complements in Monsky's even and odd matrices are
+\(I+B^{\mathsf T}B\) and \(I+L(L+I)\), respectively.
+\href{https://www.jstage.jst.go.jp/article/kyushujm/78/1/78_119/_pdf/-char/en}{Das and Saikia, equations (2.1)--(2.3)}.
+On the subspace \(W\) of vectors constant on each prime pair, \(B\)
+and \(B^{\mathsf T}\) are both upper triangular in the ordered
+pair basis. Indeed, the two row sums of each block below the
+diagonal vanish by the prescribed symbols, and the column sums
+above the diagonal vanish by reciprocity. Within a diagonal
+block reciprocity makes the two off-diagonal entries complementary.
+The restricted diagonal entries are consequently \(d_i\) for \(B\)
+and \(1+d_i\) for \(B^{\mathsf T}\). The even Schur complement has
+diagonal one on \(W\). The polynomial \(1+z(z+1)\) takes the value
+one at both binary scalars, so the odd Schur complement and its
+transpose also restrict invertibly to \(W\). In both cases a kernel
+vector is perpendicular to the transpose image of \(W\), hence lies
+in \(W^\perp=W\), where the kernel is zero. A forbidden
 step would give three rational squares with difference \(C\) or \(2C\)
 after a common scaling, hence a right triangle of that area.
 
@@ -2755,7 +2820,7 @@ protected roots for the two ratios within the first row. The second row
 has the same addresses modulo \(N\); reusing the first record repeats
 its signs. The expected frequency of a proper coordinate gcd or another
 factor-revealing comparison is still required for an all-input factoring
-bound. \href{https://github.com/sashakolpakov/wimmelbilder/tree/076a2359e761d44c3dde568859da425a413ebf42/research/2026-12-12-034144-513875Z-hourly-1820f8783c43}{Prime-rectangle proof, progression obstructions and checks}.
+bound.
 
 At the quarter budget one can select many rectangles simultaneously.
 Put \[Q_N=(\log N)^{1/4}(\log\log(3N))^{3/4}.\] For every sufficiently
@@ -2768,7 +2833,14 @@ positive square. An independent set has at most \(r(M)\) vertices.
 Successive minimum-degree deletion therefore finds a component of
 minimum degree \(\exp(\Omega(Q_N))\) under the fixed-power estimate for
 \(r(M)/M\), or \(\exp(\Omega(\sqrt{Q_N}))\) under the Green--Sawhney
-estimate. \href{https://github.com/sashakolpakov/wimmelbilder/blob/41507a7e5e91ae428fa0bf294f824030df2bcdde/research/2026-12-12-034847-925580Z-hourly-4180c58fb4ae/dense-graphs-of-prime-rectangles-at-the-quarter-budget.md}{Dense-graph construction}.
+estimate. To obtain the degree bound, delete vertices while their remaining
+degree is below \(K\). In reverse deletion order the removed vertices
+are \(K\)-colorable, so at most \(K r(M)\) are removed per block.
+Choose \(K\) such that \(S_0(T+8NM)K r(M)/M=o(T/\log T)\).
+Then an inverse-polynomial fraction in \(\log T\) of the proposed
+\((b,s)\) find a surviving center. Enumerating all square displacements
+within its block and performing the deletions costs \(O(M^{3/2})\)
+primality and adjacency tests.
 
 For an outer conic \(P'x^2-Py^2=\kappa z^2\), set
 \(D=\kappa P(x-y)(x+y)\equiv z^2\pmod N\). On unit records, gcd
@@ -2785,15 +2857,24 @@ had a coordinate divisible by the full modulus. The 625 points with
 all three coordinates invertible produced no square dependency, either
 in the 56 fixed-lower-prime groups or in the three groups pooled by
 modulus. The incidence under the graph sampler remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/fbb8c995baa517fa1201d9d478de71c9c907c54c/research/2026-12-12-035514-756091Z-hourly-d350cfd52827/signed-square-dependencies-on-a-fixed-sample-of-shared-prime-rows.md}{Protocol, exact ranks and independent replay}.
+For \(N=4087,21353,3127\) the respective numbers of lower rows were
+14, 5 and 9. For each row the test added \(144Nk^2\) to all three
+entries for every \(4\le k\le8192\) and kept prime upper rows of
+the same character. The respective ranks of the pooled binary
+squareclass matrices were 326, 83 and 216, equal in each case to
+the number of unit records.
 
 A comparison using all three conics tests the coefficient of
 \(\theta\) in a norm-one product, where \(\theta^2=\kappa N\).
 Write each conic with its larger coefficient first as
 \(P_ix_i^2-Q_i y_i^2=\kappa z_i^2\), \(P_i-Q_i=Nk_i^2\).
 For invertible \(z_i\), set \(g_i=k_i(y_i-x_i)/z_i\pmod N\).
-The tested gcd is \(\gcd(g_1-g_2-g_3,N)\), in left, right and crossed
-order. Among the 28 rectangles from the earlier finite census, six
+Put \(\gamma_i=(z_i+k_iy_i\theta)/(z_i+k_ix_i\theta)\).
+Direct expansion gives \(\Nm(\gamma_i)=P_i/Q_i\), so
+\(\gamma_1/(\gamma_2\gamma_3)\) has norm one in left, right and
+crossed order. Since \(\theta^2=0\bmod N\), the product reduces
+to \(1+(g_1-g_2-g_3)\theta\). This gives the test
+\(\gcd(g_1-g_2-g_3,N)\). Among the 28 rectangles from the earlier finite census, six
 already exposed a divisor through a coordinate. For the remaining 22,
 the stored signs gave no proper gcd. Testing all 64 sign triples per
 rectangle gave a proper gcd on 14 rectangles (46 of 1,408 sign triples).
@@ -2803,7 +2884,6 @@ of \(5063461737132/272892386297\approx18.55\) hit rectangles.
 Simultaneous negation pairs tests at target zero and generally changes
 a translated target. This difference in symmetry limits the comparison,
 and these records give no all-input success bound.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/471ebda807aadc3d9cf07fbc9e49a860406c4e9d/research/2026-12-12-035935-058714Z-hourly-f722367e7439/first-order-comparisons-on-the-three-prime-rectangle-conics.md}{First-order identity, sign protocol and translated-target control}.
 
 \paragraph{Searching all native square roots.}
 Let \(C\) be an odd positive squarefree helper coefficient coprime to
@@ -2817,6 +2897,21 @@ prescribing \(a/d\pmod N\). Here \(S\) charges the written input;
 for \(\kappa=1\) it also charges the bit-height allowance \(B+1\)
 in \(|a|,|b|\le2^B\). Gauss reduction lists primitive pairs in the
 definite ellipse, or in dyadic boxes for the two real embeddings.
+For the definite sign the squared radius in the metric \(a^2+Nb^2\)
+is \(CD^2\) and the lattice covolume is \(C\sqrt N\).
+If the shortest reduced vector has length \(\lambda\), consecutive
+parallel lattice lines are spaced by \(h\ge\sqrt3\,\lambda/2\).
+Primitivity of the triple implies \(\gcd(a,b)=1\), since \(C\)
+is squarefree and a common prime would also divide \(d\). Thus only
+the two shortest-vector signs need testing on the central line.
+For radius \(R\), the other lines contribute
+\(O((R/h)(1+R/\lambda))=O(R^2/(\lambda h))\) whenever \(R\ge h\).
+For the real sign the product of \(|a+b\sqrt N|\) and
+\(|a-b\sqrt N|\) is at most \(CD^2\). Splitting the larger embedding
+into dyadic ranges gives \(O(B+\log(2N))\) rectangles, each of area
+\(O(CD^2)\) in embedding coordinates. There the covolume is
+\(2C\sqrt N\), giving the same bound after scaling each rectangle
+to a square. Exact substitution tests the enumerated candidates.
 With factored \(C\), all auxiliary roots add a factor at most
 \(2^{\omega(C)}\). When \(d\) is invertible, compare \(a/d\) with
 a reference root by gcd. At \(D=N^{1/4}\exp(O(Q_N))\) the listing
@@ -2832,14 +2927,17 @@ Comparing with the reference 1111 recovered 61 and 67. Two
 implementations reproduced the entire list from different public inputs.
 The existence of such a small-denominator comparison on general inputs
 remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/d72496b048ebeb34b07a890f5507268c2e155075/research/2026-12-12-041036-148810Z-hourly-2c764c43f150/listing-small-denominators-on-all-native-sheets-of-a-norm-conic.md}{All-sheet listing theorem and exact coordinate lists}.
 
 \paragraph{Prospective four-modulus study.}
 A separate protocol fixed four semiprime inputs, a negative quadratic
 character, and search limits before generating the data. Acquisition
 received only the products. At each input it tested at most 250,000
 lower centers for up to eight eligible prime triples, then at most
-4,096 shifts per retained triple for up to two upper rows. Of 25
+4,096 shifts per retained triple for up to two upper rows.
+The first center was the least \(b\ge2^{24}N\) congruent to 11
+modulo 24, and successive centers differed by 24. Test
+\((b-72,b,b+72)\), then its translates by \(144Nv^2\) in increasing
+order of \(v\), for primality and the three negative symbols. Of 25
 eligible lower triples, 18 supplied the 27 rectangles. The 32- and
 48-bit inputs reached the lower-center cap; at 48 bits all six upper
 searches reached the shift cap.
@@ -2849,12 +2947,12 @@ crossed channel exposed a proper divisor. With \(D_0=\lfloor N^{1/4}\rfloor\),
 the counts were
 \begin{center}
 \begin{tabular}{rrrrr}
-Input bits & Rectangles & \(D_0\) & Hits at \(D_0\) & Hits at \(2D_0\)\\
+\(N\) & Rectangles & \(D_0\) & Hits at \(D_0\) & Hits at \(2D_0\)\\
 \hline
-24 & 13 & 57 & 4 & 6\\
-32 & 3 & 229 & 0 & 1\\
-40 & 10 & 924 & 0 & 0\\
-48 & 1 & 3700 & 0 & 0\\
+10805027 & 13 & 57 & 4 & 6\\
+2775475883 & 3 & 229 & 0 & 1\\
+730838514073 & 10 & 924 & 0 & 0\\
+187594291747441 & 1 & 3700 & 0 & 0\\
 \hline
 Total & 27 & & 4 & 7
 \end{tabular}
@@ -2866,16 +2964,24 @@ reproduced all 885,976 candidate decisions and every listed point
 and gcd. Both cutoffs use the same rectangles, and some rectangles
 share a lower row. These counts describe four fixed inputs and
 do not establish a general success probability.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/58c72d368eac1c9b82581cdddfe1c2b66a983bc2/research/2026-12-12-041736-969885Z-hourly-e9a839331e39/all-sheet-norm-conics-on-a-prospective-four-modulus-panel.md}{Prospective protocol, complete counts and independent replay}.
 
 \paragraph{Transferring one point to other rectangles.}
 A primitive point \(a^2+Nb^2=Cd^2\) can also be used on a different
 helper coefficient. Assume \(N>3\) is odd and nonsquare, \(C\) is
-positive, odd and squarefree, and \(\gcd(Cd,N)=1\). In the quadratic
-order of discriminant \(-N\) or \(-4N\) used in the
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/7efb3b03c64f3769786e20663fba37215319d457/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reusing-small-ideal-square-roots-on-unmarked-norm-conics.md}{donor construction}, the point yields an invertible ideal
-\(K\) of norm \(e\), where \(e=d\) for odd \(d\) and \(e=d/2\) for even
-\(d\). This extraction uses modular inversion and lattice arithmetic.
+positive, odd and squarefree, and \(\gcd(Cd,N)=1\). Write \(\theta=\sqrt{-N}\) and use the order \(\mathbb Z[\omega]\)
+with \(\omega=\theta\) for \(N=1\bmod4\) and
+\(\omega=(1+\theta)/2\) for \(N=3\bmod4\).
+Take \(\epsilon=1\) if \(d\) is odd and \(\epsilon=2\) otherwise.
+In the latter case reduction modulo four gives \(a,b\) odd and
+\(N=3\bmod4\). Set \(e=d/\epsilon\) and
+\(\beta=(a+b\theta)/\epsilon=x+y\omega\). Then \(\Nm(\beta)=Ce^2\)
+and \(y\) is invertible modulo \(Ce^2\) by primitivity. With
+\(t=-x/y\bmod Ce^2\), the polynomial of \(\omega\) vanishes at \(t\)
+and its derivative is invertible modulo \(Ce^2\). Thus the evaluation
+ideals \(B_m=(m,\omega-t)\) at this root satisfy
+\(B_mB_n=B_{mn}\) whenever \(mn\mid Ce^2\), by Hensel lifting
+at each prime. Equality of norms gives \((\beta)=B_CB_e^2\), so
+the ideal \(K=B_e\) of norm \(e\) is available by modular inversion.
 Let \(I\) be an invertible target ideal of norm coprime to \(N\), with
 reference root \(h^2\equiv\mathrm{Nm}(I)\pmod N\). The class test \([I]=[K]^{-2}\) determines whether
 \(IK^2\) has a generator \(\gamma\). Sending \(\sqrt{-N}\) to zero
@@ -2896,7 +3002,9 @@ including those for the rectangle that previously split at denominator
 agreed on every product. These comparisons establish that a donor can
 recover a target's factor-revealing root from its public coefficients.
 The frequency of such matches on fresh inputs remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/7efb3b03c64f3769786e20663fba37215319d457/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reproduction.md}{Comparison plan, inputs and reproduction commands}.
+For example the norm-nine comparison on the crossed channel at
+\(N=10805027\) produced root \(2650241\) against reference \(5659348\).
+Taking the gcds of their sum and difference with \(N\) gives the two factors.
 
 \paragraph{Searching prescribed divisors of the denominator.}
 Write \(d=m\delta\) in \(a^2+Nb^2=Cd^2\). For a prescribed \(m\)
@@ -2920,12 +3028,12 @@ The tests covered 8,120 and 1,764 oriented lattice disks, respectively.
 These counts measure the effect of the prescribed divisors on the two
 previously empty inputs. The probability of finding such a divisor
 and a useful root on fresh inputs remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/64e5a4fb1248c105c1e9c1cc0a9f0244c34cc41a/research/2026-12-12-043516-759601Z-hourly-cd886a1a7d4e/divisor-windows-for-norm-conics-and-a-two-modulus-replay.md}{Divisor choices, counts and independent replay}.
 
 \paragraph{A registered test on four new inputs.}
 A new protocol fixed four deterministic prime-pair fixtures and the
-same multiplier menu before generating the moduli. The search received
-only each modulus. The four acquisitions yielded, in order,
+same multiplier menu before generating the moduli. The four public inputs, in search order, were
+\(722348584187\), \(680681967617\), \(182475993977663\) and
+\(189120758462483\). The same lower-row and upper-shift limits applied. The four acquisitions yielded, in order,
 six and six rectangles at 40 bits, then two and three at 48 bits.
 With \(m=1\), no rectangle exposed a factor at either cutoff. At the
 two 40-bit inputs the full menu split five and three rectangles at
@@ -2935,18 +3043,33 @@ post-outcome PARI/GP replay checked all 29,820 oriented disks and
 113,328 primitive directions up to sign. The eleven successful
 rectangles at the larger cutoff represent two factorizations among
 four inputs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/1be4cf53b31e7f06eddcfefbb01be9ba0d76e735/research/2026-12-12-044248-463984Z-hourly-1d124c9531c6/prospective-divisor-windows-on-four-fresh-moduli.md}{Registered protocol, four-input counts and checks}.
 
 For \(N=pq\) with distinct odd primes, the ambiguous reduced forms
 of discriminant \(-4N\) are classical. Schnorr and H.~W.~Lenstra, Jr.,
 give their classification in \emph{A Monte Carlo Factoring Algorithm
 with Linear Storage}, Math. Comp.\ \textbf{43} (1984),
 \href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1984c/artc.pdf}{Appendix~I, Theorem~III}.
-The \href{https://github.com/sashakolpakov/wimmelbilder/blob/69ab6690b3cb488ac16708b33e906eae9fc64dd4/research/2026-12-12-043254-870960Z-hourly-69db41ae1486/native-sign-kernels-and-small-denominator-class-translates.md}{native-sign criterion}
-relates those classes to the least ideal norms coprime to \(N\) that
-can supply a mixed root for a given ideal square. The divisor-window
-searches above measure how often specified multipliers capture a
-witness on these finite panels.
+Here is the connection with the denominator of a conic point.
+Put $\theta^2=-N$, $O=\mathbb Z[\theta]$, and let $B$ be an invertible
+integral ideal of norm $A$ coprime to $N$. For a native-unit denominator
+$d$ and $x\in B^2$ of norm $A^2d^2$, the sign is the square root of one
+$x(0)/(Ad)\bmod N$, taken up to overall negation.
+In the maximal order $O_K$, put $\widehat B=BO_K$. Among integral ideals
+$H$ of norm coprime to $N$ for which $(\widehat BH)^2$ is principal
+with the required normalized sign, let $\mu$ be the least norm.
+Then the least admissible $d$ equals $\mu$ for $N\equiv1\bmod4$
+and lies between $\mu$ and $2\mu$ for $N\equiv3\bmod4$.
+Indeed $(x)\widehat B^{-2}$ is integral of square norm $d^2$.
+Removing equal conjugate valuations at split primes and rational
+factors at inert primes leaves a square ideal, since the ramified
+exponents are even. Thus $(x)\widehat B^{-2}=(r)H^2$ and
+$r\Nm H=d$. Division by $r$ preserves the sign. Conversely a generator
+of $(\widehat BH)^2$ gives a witness in $\widehat B^2$.
+Extension preserves the norm of an invertible ideal by local
+principality. If $O_K=O$ this is already a witness in $B^2$.
+In the conductor-two case $2\widehat B^2\subset B^2$ gives denominator
+$2\Nm H$ with the same sign. The split-prime experiments below use
+the explicit sign test on ideals whose squared classes agree.
 
 \paragraph{A paired test of two ways to choose split primes.}
 A separate protocol fixed four 40-bit and four 48-bit semiprimes.
@@ -2969,7 +3092,23 @@ any of the four 48-bit inputs. Among the synchronized pairs, 324 in the first ar
 second gave a proper gcd only at the twist modulus. Both arms used
 the same label and word counts. Their prime sizes and acquisition
 work differed, and the measurements cover eight fixed inputs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/1454730bba45a097b76b591940684e50777760ed/research/2026-12-12-045143-039719Z-hourly-36c118ca54d9/paired-native-sign-collisions-from-shear-complements-and-small-split-primes.md}{Paired protocol, complete collision counts and independent replay}.
+For reproduction, the inputs in order were
+\[
+\begin{gathered}
+768175693499,\quad741554480509,\quad745703540531,\quad677932116061,\\
+179457157182253,\quad186056208203917,\quad182189961234493,\quad180801489210169.
+\end{gathered}
+\]
+Set $s=1$ if $N\equiv2\bmod3$ and $s=2$ otherwise, and let $u$ be
+the largest power of three at most $\sqrt N$. Starting with the smaller
+positive root of $-sN\bmod u$, add the least nonnegative multiple of $u$
+giving $\gcd((t_0^2+sN)/u,6)=1$. Use $t_0+6uj$, $0\le j\le255$,
+and retain complement norms below $N$. Inspect their prime factors in
+increasing order. For each distinct odd split prime $\ell\nmid2sN$,
+orient $(\ell,\theta-r)$ using the smaller positive root of $-sN\bmod\ell$.
+For words $J_1,J_2$ with equal squared classes take
+$J=J_1\overline J_2$ and $J^2=(x+y\theta)$. Check
+$x^2+sNy^2=\Nm(J)^2$ and take both gcds of $x\pm\Nm(J)$ with $N$.
 
 Work in \(O=\mathbb Z[\theta]\) with \(\theta^2=-sN\), where \(N=pq\) for distinct odd primes and
 \(s\in\{1,2\}\). Map the exponent vectors of the supplied invertible
@@ -3036,7 +3175,6 @@ principal relations contained a minor of determinant \(\pm1\)
 using every row, so \(S_2(L)=L\). Membership in \(L\) predicted
 544 equalities of ordinary classes. The separate class computation
 confirmed ordinary equality in the four remaining shear collisions.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/97bbbbca5e4287a85ec52d5f49b186789af6ee75/research/2026-12-12-045323-041062Z-hourly-78baa01f2fde/which-class-collisions-follow-from-the-supplied-norm-relations.md}{Eight relation matrices and independent checks}.
 
 Keeping each entire complement as an ideal norm imposes a different
 restriction. For distinct primes \(p,q\equiv23\pmod{24}\), every
@@ -3046,7 +3184,24 @@ test when the denominator is a power of three. Such pairs have limiting
 fraction \(1/64\) among distinct prime pairs in \([X,2X]\). The paired
 experiment selects individual prime factors of the complements, which
 can have different ideal classes.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/c35adfe2db51512931f32834bcc4cadc7d04950a/research/2026-12-12-050045-803988Z-hourly-670e3cf0a458/hensel-complement-classes-and-the-scope-of-square-collisions.md}{Full-complement sign theorem and fixed-support progression bound}.
+To see this, $s=2$ and the maximal order has ramified primes $2,p,q$.
+The two-torsion is $\{1,T_2,T_p,T_2T_p\}$, where $T_j$ is the ramified
+ideal class at $j$. Indeed the genus rank is two, $T_2$ has square
+generated by 2 and is nonprincipal (there is no element of norm 2),
+and the native-unit representative
+$(p+\theta)(p,\theta)/p$ of $T_p$ has norm $p+2q$ and squared generator
+$p-2q+2\theta$. Its signs differ at $p,q$. Choose $r\in\{p,q\}$ at
+which the other prime is a quadratic nonresidue. Reciprocity gives
+one such $r$. The norm symbol $(\Nm I/r)$ on representatives prime
+to $r$ is a class character, since a local unit has square norm modulo
+$r$. Both 2 and 3 are squares at $r$. This character is negative on
+both mixed classes, by the displayed norm $p+2q$, and positive on
+every full complement norm $(x^2+2N)/3^j$ coprime to $N$, irrespective
+of orientation. An auxiliary ideal whose norm divides a power of
+three also has positive character. Extracting $(r')H^2$ from the
+residual ideal of norm $d^2$ as above therefore cannot change the
+conclusion for $d$ a power of three. The prime number theorem modulo
+24 gives the fraction $\varphi(24)^{-2}=1/64$.
 
 \paragraph{Recovering a factor from three odd-order relations.}
 For \(N=pq\) with distinct primes above three, run the uniform
@@ -3076,7 +3231,61 @@ probability at least \((1-2^{-3})(1-2^{-2})(1-2^{-1})=21/64\);
 its involutions then give a proper factor. The outstanding
 all-input step is to produce those odd-order relations with a
 sufficient probability and bit-cost bound.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/64325c3fdfd00353dd86740303dcfdf0944e5cd5/research/2026-12-12-050333-807275Z-hourly-e0161f379805/haar-ideal-samples-private-norm-primes-and-odd-order-relations.md}{Uniform norm sampling, signed subset products and the conditional factor test}.
+Here are the probability and cost calculations. Write $L=\log N$ and
+$Q=Q_N$. For either fundamental discriminant let $Y$ be the least power
+of two at least $\sqrt{4sN}$, $j=\log_2 Y$. Choose $i$ uniformly in
+$\{0,\ldots,j\}$, then independent factored integers
+$u\in[2^i,2^{i+1})$, $v\in[1,Y/2^i]$, uniformly.
+For $n=uv\le Y$ each ordered divisor pair has mass $1/((j+1)Y)$.
+Uniform factored integers can be generated in expected polynomial
+bit time by Kalai's random factored-integer algorithm, using rejection
+for the dyadic interval. The number of primitive ideals of norm $n$
+is at most $\tau(n)$ by the local splitting types. Assign one of
+$\tau(n)$ tickets to each canonical reduced ideal of that norm.
+Local square roots and CRT enumerate the indices, and reduction
+checks the chosen ticket. Hence each class has raw mass $1/((j+1)Y)$.
+For at least one order the class-number formula and Tatuzawa's
+one-exception lower bound at these two distinct fundamental
+discriminants give acceptance $\gg L^{-O(1)}$. Conditioning on the
+full string of acceptance indicators leaves the accepted classes Haar.
+
+For the private primes take $Z=\exp(cL^{3/4}(\log L)^{1/4})$
+with $c>0$ small and $\sigma=1-\log L/(8\log Z)$.
+If no prime above $Z$ outside the prescribed list occurs simply,
+Rankin's inequality applied to the raw weight $\tau(n)/Y$ gives
+$Y^{\sigma-1}\exp(o(Q))=\exp(-Q/(16c)+o(Q))$.
+Indeed the Euler factors for allowed primes are
+$(1-\ell^{-\sigma})^{-2}$, whose logarithms sum to
+$O(L^{1/8}\log\log Z+e^{O(Q)}Z^{-\sigma})$. All remaining factors
+are $1+O(\ell^{-2\sigma})$. Also a raw norm is divisible by $\ell$
+with probability $O(1/\ell)$, since
+$\tau(\ell m)\le2\tau(m)$ and $\sum_{m\le x}\tau(m)\le x(1+\log x)$.
+For $k$ and the menu at most $e^{aQ}$ the race finishes within
+$\lceil ke^{2Q}\rceil$ rounds except with probability $O(e^{-Q})$
+by Markov's inequality. The probability an arm of acceptance
+$\alpha<e^{-(a+5)Q}$ succeeds even once by then is $O(e^{-3Q})$.
+On any remaining winning arm divide the raw bounds by $\alpha$
+to bound a Haar norm. A nonzero word with coefficients $0,\pm1$ is
+Haar. Two such words, distinct up to sign, have a nonzero two-by-two
+minor of determinant $\pm1$ or $\pm2$, and first Smith invariant one.
+Their joint law is uniform on a subgroup of index at most $|G[2]|\le8$
+in the Cartesian product $G\times G$. Their common-prime probability above
+$Z$ is consequently $O(\alpha^{-2}/Z)$. The union bounds over words
+and pairs give the claim by decreasing $c$. In a nonsingleton
+composition relation, the simple prime unique to the reduced word
+has coefficient $\pm1$ and is absent from all singleton operands.
+
+Finally, saturation at two removes the two-parts of the nonzero Smith
+invariants of the relation lattice. Its basis maps with full row rank
+modulo two. On the odd-order keys each saturated row is still a relation.
+On the private two-primary coordinates the induced map to three copies
+of the Sylow subgroup is surjective (the Smith invariants are odd),
+so three basis outputs are independent and uniform. The genus ranks
+for $-8N,-24N$ are respectively two and three. Reduction modulo squares
+gives the stated binary full-rank probability. Generating modulo squares
+generates the two-group. It contains the mixed class $[(p,\theta)]$,
+with native-unit representative as above using $p+sq$ in place of
+$p+2q$. The preceding kernel computation then reads a factor.
 
 \paragraph{Prescribing or reusing a split prime.}
 Let \(N=pq\) with distinct primes above three. In the orders of
@@ -3093,7 +3302,70 @@ On a favorable order the inner-cap samples are within
 prime is deliberately prescribed again, a fresh simple prime gives a
 triangular unit minor in the sampled norm vectors with high probability
 at the stated sampling budget.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a58181536f0bf9a8fcde871b89768e25b52e6e05/research/2026-12-12-051301-487522Z-hourly-81a81e7b5d22/prescribed-split-ideals-in-reduced-forms-and-their-genus-classes.md}{Prescribed split ideals, genus distribution and the fresh-prime estimate}.
+For the inner cap put $D=4sN$, $b=\Nm B$ and
+$X=\lfloor\sqrt{sN}/b\rfloor$. Draw the cofactor $m\le X$ with the
+raw divisor weights just described, using the next power of two for
+the bound. Distribute its tickets among the primitive ideals $J$ of
+norm $m$ by their prime-power orientations. Keep $I=BJ$ only when
+primitive, an integer content test on its ideal basis. Every
+admissible $I$ has the unique preimage $J=B^{-1}I$ and equal mass.
+Center its middle form coefficient $b'$ at $|b'|\le\Nm I$:
+the last coefficient $(b'^2+D)/(4\Nm I)>\Nm I$ shows it is reduced.
+For the outer cap $\lfloor\sqrt{D/3}/b\rfloor$, test reduction also.
+
+For clarity, let $S_\psi(X)=\sum_J\psi([J])$ over the retained inner
+cofactors for a genus character $\psi$. The genus factorization
+of quadratic ideal characters (T.~Ibukiyama, \emph{Genus character
+$L$-functions of quadratic orders}, Theorem~4.3) gives Dirichlet series
+$L(z,\chi_{d_1})L(z,\chi_{d_2})C_\psi(z)$, with complementary
+fundamental discriminants $d_1d_2=-D$. Here $C_\psi$ contains
+$1/\zeta(2z)$ to impose primitivity. At a split prime $\ell\mid b$
+the unrestricted local series $(1+w)/(1-w)$ becomes $1/(1-w)$
+for its prescribed branch, $w=\psi([\mathfrak l])\ell^{-z}$.
+Consequently $C_1(1)\gg(1+\log D)^{-2}$, and the absolute sum of
+the coefficients of $C_\psi$ weighted by $n^{-3/4}$ is $D^{o(1)}$:
+its logarithm is $O(1+\sum_{\ell\mid b}\ell^{-3/4})=o(\log D)$.
+
+Fix $\delta=\varepsilon/32$. Burgess's bound for the odd squarefree
+part, on progressions modulo eight for the dyadic factor, gives
+$\sum_{n\le H}\chi_{d_i}(n)\ll_\varepsilon HD^{-\delta/(2r)}$
+for a nonprincipal character, $H\ge |d_i|^{1/4}D^\delta$ and a fixed
+integer $r\ge2/\delta$. At $T\ge D^{1/4+4\delta}$ split the
+Dirichlet hyperbola at $|d_1|^{1/4}D^\delta$ and its complementary
+length. For nontrivial $\psi$ both inner sums and the overlap have a
+power saving, since $|d_1d_2|=D$. For $\psi=1$ use $d_1=1$:
+sum the nonprincipal variable through $D^{1/4+2\delta}$ against
+$\lfloor T/n\rfloor$; Burgess on the remaining hyperbola and partial
+summation of $\chi_{-D}(n)/n$ give main term $TL(1,\chi_{-D})$.
+The floor error is $O(D^{1/4+2\delta})$.
+Convolve back $C_\psi$ through $n\le D^\delta$. The tail costs at
+most $X(1+\log D)D^{-\delta/4+o(1)}$ by the absolute coefficient
+bound. Since $X\gg D^{1/4+\varepsilon}$, this proves, for some
+$\kappa>0$ depending only on $\varepsilon$,
+\[
+ S_\psi(X)={\bf1}_{\psi=1}\,X L(1,\chi_{-D})C_1(1)
+                 +O_\varepsilon(XD^{-\kappa}).
+\]
+For $\lambda_s=L(1,\chi_{-D})\ge D^{-\kappa/2}$, this gives
+$O_\varepsilon((1+\log D)^3/\lambda_s)$ expected trials and
+$O_\varepsilon(D^{-\kappa/3})$ total variation on genera by Fourier
+inversion on a group of order at most eight. Otherwise $J=O$
+still bounds the expected trials by $O(\sqrt D(1+\log D))$.
+To choose the order here, choose $s=2,6$ fairly and require
+$n_0>4/\kappa$ consecutive ordinary raw acceptances in that order,
+restarting the choice on failure. The returning order has mass
+proportional to $\alpha_s^{n_0}$ with
+$\alpha_s\asymp\lambda_s/(1+\log N)$. A favorable order exists by
+Tatuzawa. The weights absorb both the inverse $\lambda_s$ on good
+orders and the fallback cost on the others. The bounds are uniform
+in the requested anchor. For $k\le e^{aQ}$ calls, include every
+previous norm prime and the current anchor primes in the forbidden
+list for the next cofactor. Its size stays $e^{O(Q)}$. The preceding
+Rankin estimate now uses $\log X\ge L/4+O(1)$, giving
+$\exp(-Q/(32c)+o(Q))$ per raw trial. Markov bounds the chance of
+more than $\lceil ke^{2Q}\rceil$ trials by $O(e^{-Q})$.
+Conditioning on the history at each trial proves the triangular
+minor assertion even when later anchors reuse earlier primes.
 
 For a different construction, translate a single uniform class by all
 integral ideals of norm at most \(\exp(aQ_N)\) and reduce each translate.
@@ -3102,7 +3374,58 @@ reduced norms sharing a prime above \(\exp(K(a)Q_N)\) have identical
 oriented ideal factors above \(\exp(aQ_N)\). After direct native gcd
 tests, successive halving of the recorded multiplication relations adds
 only synchronized ramified classes.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a19ef8470e2343dac13b53fa44369cb116e73b1b/research/2026-12-12-051058-309736Z-hourly-51384287c74b/shared-large-primes-in-translates-of-a-reduced-ideal.md}{Shared-prime estimate for small translates and its signed row lattice}.
+Here the order can be selected by racing to $\lceil cQ\rceil$
+ordinary accepts. Binomial tails, with $c$ sufficiently large,
+ensure that its acceptance is at least $1/16$ of the better rate
+except with probability $O(e^{-Q})$. Thus use $h=|G|\gg X/L^{O(1)}$
+with $X=\sqrt{sN}$ and $L=\log N$. Put $U=e^{aQ}$.
+For ideals $C,E$ of norms at most $U$, let $I_C,I_E$ be the reduced
+translates of a single uniform class, of norms $m,n$. Then
+$I_CE\overline C\,\overline{I_E}$ is principal, with generator
+$x+y\sqrt{-sN}$ satisfying
+\[
+ x^2+sNy^2=Bmn,\quad B=\Nm C\Nm E\le U^2,\quad
+ |x|\ll X\sqrt B,\quad |y|\ll\sqrt B .
+\]
+A rational generator forces identical local ideals above $U$:
+at split primes the differences of conjugate valuations agree, and
+primitivity removes their common minimum. Ramified valuations
+are zero or one and agree modulo two.
+
+For the converse estimate take $V=e^{(2a+6)Q}$. Each translate is Haar.
+Since there are at most $\tau(m)$ ideals of norm $m$ and
+$\sum_{m\le x}\tau(m)^2\le\sum_{m\le x}\tau_4(m)\ll x(1+\log x)^3$,
+discarding $\tau(m)>V$ for any translate costs
+$O(UL^{O(1)}/V)$. On the rest a fixed triple $(x,y,r)$ with
+$y\ne0$ and a shared prime $r>Z\gg U$ represents at most $BV^3$
+original classes: choose a divisor $m$ of $Bmn$, then an ideal of
+norm $m$. For $r\le X^{2/3}$ use $r^2\mid x^2+sNy^2$.
+For fixed $y$, at most two residues of $x\bmod r^2$ qualify since
+$r>|y|$. If $r\mid sN$, squarefreeness gives none.
+This costs $O(BX/Z+\sqrt B X^{2/3})$ triples. For larger $r$ write
+$x^2-wr^2=-sNy^2$, $w\ll BX^{2/3}$. For fixed $w,y$, factor the
+left side if $w$ is square. Otherwise the principal ideal of
+$x+r\sqrt w$ in the maximal order has norm $sNy^2$, with at most
+$\tau(sNy^2)$ choices. Its generators within these embedding bounds
+have $O(1+\log(XB))$ possible unit multiples, since every real
+quadratic unit of absolute value exceeding one has absolute value
+at least $(1+\sqrt5)/2$. Thus the large range costs
+$O(B^{5/2}X^{2/3}(1+\log(XB)))$ triples. Sum over $O(U(1+\log U))$
+choices each of $C,E$, then divide by $h$. The remaining exception
+is at most
+\[
+ L^{O(1)}U^2V^3\bigl(U^4/Z+U^7X^{-1/3}\bigr).
+\]
+This is $O(e^{-Q})$ for $Z=e^{K(a)Q}$ with $K(a)$ sufficiently large.
+Group the $I_C C^{-1}$ up to rational scaling. The one-word Rankin
+bound above gives, in each group, a simple prime above $Z$.
+It is absent in every other group. The composition rows inside each
+group differ only by rational valuations. One row for each nonbase
+group now has its own unit pivot. After adjoining the rational rows
+$2e_\ell$ at ramified primes, halving adds only ramified classes.
+A native ramified prime in a norm gives a direct gcd. The remaining
+ramified primes divide $s$ and their ideal squares have rational
+generators.
 
 A paired computation instead reused a prime of the immediately preceding
 Hensel complement, with reversed orientation, as a factor of the next
@@ -3114,7 +3437,23 @@ Smith factor was one. The ordinary and recycling arms found 15,234
 and 8,204 equal-square word pairs, respectively. Integer row-span
 membership explained every one as an ordinary class equality, and
 neither arm produced a proper native gcd.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/b399143cc07f68478ba83795b53e375bb07fd831/research/2026-12-12-051123-034995Z-hourly-2b1785b2f514/recycling-split-primes-in-hensel-complement-anchors.md}{Frozen protocol, per-fixture counts, primary outputs and independent replay}.
+More precisely, after the first slot take the largest eligible
+$3<\ell\le\sqrt N$ in the preceding selected complement coprime
+to $6sN$, preferring primes already observed before that row. If
+one exists use $\ell$ times the largest power of three keeping the
+anchor $u\le\sqrt N$. At $\ell$ prescribe the negative of the
+preceding root and at three the smaller root. Use the ordinary anchor
+if no such $\ell$ exists. For each root and anchor the offset counter
+advances by eight on every visit. Start at the least nonnegative root
+modulo $u$ advanced by the least multiple of $u$ making the complement
+coprime to six. Among the next eight offsets take the fresh $t$ with
+$1<v=(t^2+sN)/u<N$ and $(v,6usN)=1$ minimizing, in order, the
+number of new complement primes of odd exponent, the total number
+of new primes, $v$ and the offset. Initially only 3 is known.
+Use the signed split valuations of $(t+\theta)$ on both the anchor and
+complement. Compare the same powers as before on the first 32 distinct
+prime labels (or all available), in row order and increasing order
+within a row. Reduction and the sign gcds use only the public moduli.
 
 \paragraph{One odd-order relation after a prime twist.}
 For the same semiprimes, two admissible random prime twists of
@@ -3131,7 +3470,9 @@ the Sylow two-subgroup. Its terminal involution splits \(N\) with
 conditional probability at least \(1/2\), counting the identity as a
 failure. The unresolved step is acquiring a relation with the required
 probability and bit cost.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4ce8aa1ea66c199d18b0d8bf624ba57a4a7ff41e/research/2026-12-12-051607-613134Z-hourly-f22c64c9d8fa/one-public-odd-order-relation-after-an-effective-prime-twist.md}{Effective prime twists and the one-relation theorem}.
+For the prime choices, the two-order acceptance bound, the exact
+kernel and the probability calculation we give a single proof below
+that includes this semiprime case.
 
 A second construction obtains two distinct admissible primes
 \(\ell\le2N^{1/4+\varepsilon}\), or a proper gcd, in expected
@@ -3140,7 +3481,6 @@ A second construction obtains two distinct admissible primes
 \(O(N^{5/8+\varepsilon/2})\), including the norm of a representative
 of a public odd-order key. The estimate bounds the size of an integer
 a subsequent relation method may have to factor.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/068e5f351ba2750f3de86461f78f238c0c657831/research/2026-12-12-052003-441576Z-hourly-06bf90244ea7/shrinking-prime-twists-from-factored-quadratic-ideal-norms.md}{Smaller admissible twists from factored ideal norms}.
 
 A separate fixed-exponent pilot used six new 48-bit and six new 64-bit
 moduli. It took the smallest admissible prime in one arm and used
@@ -3151,7 +3491,36 @@ The corresponding numbers of splitting draws were 26 and 22,
 on three and two inputs respectively. In each arm the relations were
 concentrated on whole inputs, with every key on those inputs passing
 the same exponent test.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/e317e7104510d53343f1031c21eaed7ee93ab25d/research/2026-12-12-051945-746338Z-hourly-ac41f6eca7c5/one-fixed-odd-order-test-on-twelve-fresh-semiprimes.md}{Twelve-input protocol, per-fixture results and independent ideal-arithmetic replay}.
+For each draw $g$, set $B=2\,\bits(|\Delta|)+8$ and $h=g^{2^B}$.
+After a positive test $h^E=1$, square $g^E$ to its last nonidentity
+form and test its ambiguous sides, as in the three displayed
+factorizations of $4sN$ and $sN$ above, by gcd with $N$. The identity
+contributes no split. The experiment retained all twelve draws even
+after a factor. The two arms split disjoint sets of inputs.
+
+For an exact finite replay the twelve $N$ values, in draw order, are
+\[
+\begin{gathered}
+175674564248723,\quad209477389952009,\quad184578607050307,\\
+197135467717351,\quad259857296668243,\quad194371673179553,\\
+12221923525298337127,\quad16811179393341315443,\quad13237336019365085533,\\
+12976013480875952737,\quad14545589449231660627,\quad14309684676357286589.
+\end{gathered}
+\]
+For each arm initialize Python's integer-seeded
+\texttt{random.Random} with the unsigned big-endian SHA-256 digest
+of the ASCII fields \texttt{odd-key-prime-twist-dec12-v1},
+\texttt{haar}, the arm name (\texttt{prime} or \texttt{control}),
+and the decimal $N$, joined with a single vertical bar.
+For $A=\lfloor\sqrt{|\Delta|/3}\rfloor$ let $Y=2^m$ be the first
+power of two at least $A$. Use consecutive uniform integer draws
+from $[0,m],[2^i,2^{i+1}-1],[1,Y/2^i]$ for $i,u,v$, implemented
+by Python's \texttt{randrange} with the inclusive upper endpoint
+increased by one. Reject $a=uv>A$ immediately. Otherwise choose
+ticket $0\le j<\tau(a)$. In increasing order of the centered middle
+coefficient, the canonical primitive forms of leading coefficient
+$a$ occupy consecutive tickets starting at zero. This finite sampler
+factors its candidate integers directly.
 
 \paragraph{Repeated prime factors and public odd halves.}
 Remove factors two and three, test for primality, and take an exact
@@ -3162,12 +3531,43 @@ primes \(\ell\le2N^{1/4+\varepsilon}\) in expected
 \(\operatorname{poly}_{\varepsilon}(\log N)\) bit operations. It uses
 \((\ell/N)=-1\) and excludes the single residue of \(\ell\bmod8\)
 given, in order, by \(1,7,5,7\) for \(N\equiv1,3,5,7\bmod8\).
-For the character estimate, the nonprincipal primitive character
-inducing the Jacobi symbol has squarefree conductor at most \(N\).
-Burgess's bound is uniform up to this conductor, and deleting the
-Euler factors at \(6N\) and the first helper costs at most
-\(4^{w+3}=N^{o(1)}\) in the divisor expansion. The search itself uses
-Jacobi symbols and gcds.
+The helper search uses the following two trials. Write $b$ for the
+excluded residue above and $\chi(n)=(n/N)$. Choose the character
+$\eta=\chi_{-4}$ for $b=1,5$ or $\eta=\chi_8$ for $b=7$. Its kernel
+on odd residues modulo eight consists of $b$ and a second residue $r$.
+Fix $1/4<\alpha<1/4+\varepsilon$, and let $T=2^j$ be the first power
+of two at least $N^\alpha$. Ignore nonunits at $6N$ and at the
+first helper if one has already been found. Choose fairly between
+a uniform integer up to $T$, kept if it is prime in the class $r$
+with $\chi=-1$, and a factored integer $n\le T$ with raw weight
+$\tau(n)/((j+1)T)$. In this second trial compute
+$a(n)=\prod_{p^e\parallel n}a(p^e)$, with $a(p^e)=e+1$ if
+$\chi(p)\eta(p)=1$, and $a(p^e)={\bf1}_{2\mid e}$ otherwise.
+Thin by $a(n)/\tau(n)$ and require $\chi(n)=-1$. A retained integer
+contains a prime of odd valuation with $\chi(p)=\eta(p)=-1$. This
+prime is admissible.
+
+To price the trials, the primitive character $\chi_0$ inducing
+$\chi$ has odd squarefree conductor $1<q\le N$. On the retained
+units $\chi(n)a(n)=(\chi_0*\eta)(n)$. For
+$N^{1/4+c}\le X\le 2N$, split the Dirichlet hyperbola at
+$U=N^{1/4+c/2}$ and $X/U$. Summing $\eta$ on one leg and the overlap
+costs $O(U)$. On the other leg the inner $\chi_0$ sums have length
+$H\ge U$ and are $O_c(HN^{-\delta_c})$ by Burgess with large fixed
+parameter, uniformly in $q$. Deleting Euler factors at the prime
+support of $6N$ and the first helper multiplies the convolution
+series by a polynomial with absolute coefficient sum
+$\le4^{\omega(N)+3}=N^{o(1)}$. In its convolution at $T$, apply the
+preceding estimate through $d\le N^{(\alpha-1/4)/2}$ and the bound
+$\sum_{m\le T/d}\tau(m)\ll(T/d)(1+\log T)$ thereafter. Thus the
+retained sum of $\chi(n)a(n)$ is $O_\varepsilon(TN^{-\delta})$ for
+some $\delta>0$. There are $\gg T/\log T$ primes in class $r$ in
+this range. If half have negative $\chi$, the first arm suffices.
+Otherwise the positive ones contribute $\gg T/\log T$ to the
+unsigned sum of $a(n)$. The signed estimate then gives success
+$\gg_\varepsilon1/((j+1)\log T)$ in the second arm. Repeating with
+the first helper excluded supplies both primes. Only gcds, Jacobi
+symbols and factored random integers are used.
 
 For each helper put \(\theta^2=-\ell N\) and take the order \(O\) with
 basis \(1,(1+\theta)/2\) if \(\ell N\equiv3\bmod4\), and
@@ -3212,8 +3612,11 @@ descriptor, in expected polynomial bit work per trial.
 For the cost proof alone write \(N=n f^2\) with \(n\) squarefree.
 The two orders have conductor \(f\) and distinct fundamental
 discriminants \(D=\Delta/f^2\), since their helpers are distinct
-primes outside \(N\). Tatuzawa's bound gives
-\(L(1,\chi_D)\gg1/\log N\) for at least one. In the order
+primes outside \(N\). Apply T.~Tatuzawa, \emph{On a theorem of
+Siegel}, Theorem~1, with the common parameter
+$1/\log\max_j|\Delta_j|$. At most one fundamental discriminant is
+exceptional. It follows that $L(1,\chi_D)\gg1/\log N$ for at least
+one. In the order
 class-number formula the extra factor is at least
 \(\prod_{p\mid f}(1-1/p)\ge1/(1+\omega(f))\). Thus on one arm
 \(|G|/\sqrt{|\Delta|}\gg1/\log^2N\), and its raw acceptance
@@ -3240,7 +3643,7 @@ square generated by \(P-\ell N/P+2\theta\). Its sign is \(-1\bmod P\)
 and \(+1\) at every other full prime power. Consequently \(\rho\)
 has image of size \(2^{w-1}\).
 
-The genus formula for the written order gives \(|G[2]|=2^w\) for
+The genus formula for the written order (Ibukiyama, Proposition~3.4) gives \(|G[2]|=2^w\) for
 odd \(\Delta\) and \(2^{w+1}\) for even \(\Delta\). The class
 \(T_\ell=[(\ell,\theta)]\), and for even \(\Delta\) also
 \(T_2=[(2,1+\theta)]\), have trivial sign. The norm characters with
@@ -3251,6 +3654,10 @@ coprime to the respective denominator, take the values
 helper residue rule make these characters injective on the indicated
 generators' subgroup. Its size, two or four respectively, therefore
 accounts for the whole kernel \(K\), and \(K\cap G^2=\{1\}\).
+In the even case the retained pairs $(N,\ell)\bmod8$ with
+$(2/N)=1$ are $(1,5),(7,3)$ and have $(2/\ell)=-1$.
+The pairs with $(2/N)=-1$ are $(3,3),(5,1)$ and have
+$(2/\ell)(N/\ell)=-1$. This verifies independence in both cases.
 
 Publish the odd-order keys \(g_i^{2^B}\) with \(2^B>|G|\), keeping
 the \(g_i\) private. Given a verified nonzero relation selected from
@@ -3273,7 +3680,6 @@ give a proper product of full prime-power blocks, with conditional
 probability at least \(1-2^{1-w}\). Readout costs polynomial time in
 the written input and relation lengths. The cost of acquiring a
 successful public relation remains a separate requirement.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4e5ae50e7ef8fe2121e57fe816f3f8592134dfa3/research/2026-12-12-053137-882182Z-hourly-18070c81e885/one-public-odd-order-relation-for-arbitrary-odd-composites.md}{One public relation for arbitrary odd composites}.
 
 In the semiprime prime-twist sampler one can retain an extra squaring
 step and publish the unique odd square root of each key.
@@ -3289,7 +3695,22 @@ a two-dimensional lattice produces a nonzero signed integer
 On the unit branch this point has the same native root as the public
 half. A second half whose quotient lies outside the synchronized
 kernel gives a factor. Acquiring it remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/d66f2421345c1a73267136f7bb793b53ad563760/research/2026-12-12-053048-138728Z-hourly-162747d1310a/public-odd-halves-and-oriented-conic-returns.md}{Public odd halves, native root comparison and the complementary real norm}.
+Indeed $\Nm(\gamma)=A^2a$ for a generator
+$\gamma$ of $K^2\overline H$. Hence $r=\sigma(\gamma)/A$ satisfies
+$r^2=a\bmod N$. At $\ell$ take a square root by finite-field
+arithmetic (zero if $\ell\mid a$). Existence follows by replacing the
+half by an equivalent representative prime to $\ell$ and evaluating
+the same norm identity at $\theta=0\bmod\ell$. Use CRT to obtain
+$r_m\bmod m$ with $m=\ell N$. On $x\equiv r_m y\bmod m$ choose a
+nonzero shortest vector for $x^2+a y^2$. The scaled lattice has
+covolume $m\sqrt a$. The planar Hermite bound gives
+$x^2+a y^2\le(2/\sqrt3)m\sqrt a$, yielding the claimed nonzero
+integer $t$ for nonsquare $a$. A partial gcd of $y$ with $N$ splits
+$N$. If $N\mid y$, the congruence forces $N\mid x$, contradicting
+this bound for large $N$. Otherwise $x/y=r\bmod N$.
+For a second half $K'$, dividing the two principal-generator formulas
+gives $[r_{K'}/r_K]=\rho([K'/K])$ modulo overall sign. This identifies
+exactly which separately obtained halves give a factor.
 
 \paragraph{Field choice in the fixed-exponent experiment.}
 A follow-up used the same twelve known inputs and the same budget
@@ -3298,7 +3719,6 @@ the first twelve admissible helpers. The arms shared their first draw.
 Spreading the tests split nine inputs, including all three split by
 the fixed-helper arm, while producing 14 splitting draws versus 26.
 The spread arm used 400 prime probes versus 31.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c/spreading-a-fixed-odd-order-test-across-twelve-prime-helpers.md}{Paired results by input, all helper probes and exact power checks}.
 A subsequent finite certificate proves that \(E\) annihilates the
 entire odd-order class group in each of the 17 successful spread fields.
 It combines certified element orders with a direct upper bound on the
@@ -3306,7 +3726,20 @@ number of reduced forms. On each of the 127 failed fields, the observed
 element \(h^E\) had certified order at least 61, so a uniform odd-order
 key passes with probability at most \(1/61\). These statements apply
 to the recorded fields.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/754b4a0e43ebc8944844bf37f18b77f384c1c58e/research/2026-12-12-053154-463560Z-hourly-ded304e829cb/certifying-the-successful-fields-of-the-twelve-helper-pilot.md}{Unconditional certificates for all seventeen successful fields}.
+Here is the field certificate. From powers of sampled classes obtain an
+odd divisor \(m\) of the odd group order by taking the least common multiple
+of their certified orders. An order \(n_0\) is certified by testing the
+\(n_0\)-th power and the \(n_0/r\)-th power for every prime \(r\mid n_0\).
+Let \(T_2\) be a lower bound for the two-primary order from genus theory
+and the orders of sampled two-elements. Bound the full class number by
+\(H\) by counting possible reduced leading coefficients
+\(a\le\sqrt{|D|/3}\), with at most \(\tau(a)\) ideals of each norm
+and none primitive when an inert prime divides \(a\). The odd group
+order is \(md\) for an odd \(d\le H/(mT_2)\). Test \(md\mid E\) for
+every such \(d\). For instance, one field with helper 101 gave
+\(m=178139\), \(T_2=256\), and \(\lfloor H/(mT_2)\rfloor=18\).
+On a failed field the order of \(h^E\) divides the order of the image
+of the power map. Its reciprocal therefore bounds the pass probability.
 
 A retrospective test took the leading norms of 64 successive square
 iterates per field. Multiplying the exponent by a sufficiently high
@@ -3318,7 +3751,11 @@ every ordinary square product of these norms. It found mixed roots in
 two fields where the fixed exponent had failed. The residual element
 orders were 460709 and 1399. Other helpers had already split both inputs.
 The number of distinct inputs split remained nine out of twelve.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/558e33798fb03e6ce0d85d1d380c1443731454b8/research/2026-12-12-053657-404450Z-hourly-2259cd8e5814/what-public-class-norms-can-recover-without-factoring-them.md}{Public norm tests, field records and replay programs}.
+For the second test, refine the norms by gcd until the resulting bases
+are pairwise coprime. Discard bases that are integer squares and reduce
+the exponent columns of the other bases modulo two. A kernel vector
+gives an integer square product. Comparing its positive square root with
+the product of the retained modular roots tests for a proper gcd.
 
 Pooling 768 native roots across the twelve fields per input split
 all six 48-bit inputs, up from two with separate field tests. All six
@@ -3326,7 +3763,6 @@ all six 48-bit inputs, up from two with separate field tests. All six
 combined total at nine inputs. A separate search through 299,520
 within-field norm pairs found no quadratic-integer norm expression
 with nonzero second coordinate.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/f934a354d2dde859b27ebf455806105695f1967b/research/2026-12-12-053746-840506Z-hourly-2ff4940b3254/combining-native-square-roots-across-twelve-prime-twists.md}{Pooled square dependencies and pairwise norm comparisons}.
 
 \paragraph{Direct relations on acquired prime ideal squares.}
 A further test drew one small split prime ideal \(P\) in each of the
@@ -3342,7 +3778,10 @@ classes gave seven relations and four splitting draws on three inputs.
 After projecting away the two-primary part, both distributions passed
 in the same 17 fields. All four direct prime-ideal splits occurred on
 inputs the earlier uniform projected test had already recovered.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/2a9d354fc48bbc3031f5baa60b1971e84ed654dc/research/2026-12-12-054348-706813Z-hourly-8b226dcaf2fc/testing-prime-ideal-squares-on-twelve-matched-helper-fields-per-input.md}{Frozen selection rule, per-field records and independent replay}.
+The condition \(4p^4<|D|\) verifies the leading norm before comparison:
+a primitive square ideal over the chosen split branch has a centered
+form with first coefficient \(p^2\) and last coefficient at least
+\(|D|/(4p^2)>p^2\), so the form is already reduced.
 
 \paragraph{Comparing word banks from public class squares.}
 For odd composite \(N\) coprime to six, after removing perfect powers,
@@ -3367,7 +3806,56 @@ such a norm lies between constant multiples of
 Restoring the full private-root law for this event is polynomial-time
 equivalent to factoring. A finite check in 20 orders verified all 832
 private halves of 44 eligible public ideals.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/56a2cd6de731a372820dedc2503bb8e1b7527a94/research/2026-12-12-055512-741295Z-hourly-cc1d163ad954/protected-native-roots-from-squared-ideal-classes.md}{Protected native roots, exact conditional sampling and comparison ranks}.
+Write \(w=\omega(N)\), \(S=\{z:z^2=1\bmod N\}/\{\pm1\}\), and
+\(G_s=\operatorname{Pic}(\mathbb Z[\theta])\) for \(\theta^2=-sN\),
+\(s=2,6\). Conditional on a public square, its halves form a coset of
+\(G_s[2]\). For a full prime power \(P\parallel N\), the invertible
+ideal \((P,\theta)\) squares to \((P)\). After multiplication by
+\((P+\theta)/P\) its norm is \(P+sN/P\), and its square generator is
+\(P-sN/P+2\theta\). The quotient of the scalar part by the norm is
+\(-1\) on \(P\) and \(+1\) on \(N/P\). Thus independent halves
+supply independent uniform elements of \(S\). The comparison signs are
+uniform on a translate of \((VA)S^{\#\mathrm{seeds}}\), of size
+\(2^{d(w-1)}\). A left-kernel check detects whether the translate contains
+zero: the seed exponents of that product are even, so taking their halves
+as integer exponents already gives its half class from the public seeds'
+squares. Principalize its square times the conjugate target to compute the
+comparison. Failure is precisely the zero vector of this translate.
+
+For the square-norm experiment choose the field fairly before the raw
+trial. Put \(Y_s=\lfloor\sqrt{4sN/3}\rfloor\),
+\(J_s=1+\lfloor\log_2\lfloor\sqrt{Y_s}\rfloor\rfloor\).
+The equal-mass class trial used here gives each class raw mass
+\(\alpha_s=(16J_sY_s\lceil\log_2(2Y_s)\rceil)^{-1}\).
+The genus formula for quadratic orders of discriminant \(-4sN\)
+gives \(|G_2[2]|=2^w\), \(|G_6[2]|=2^{w+1}\)
+(\href{https://arxiv.org/abs/2303.14983}{Ibukiyama, Proposition 3.4}).
+Choose the two fields with weights \(\alpha_2,2\alpha_6\).
+Up to \(X=\lfloor N^{1/4}\rfloor\), propose a factored \(t\) with
+raw weight proportional to \(\tau(t)\): on a dyadic interval select
+an ordered factorization as follows. Take
+\(Y=2^{\lceil\log_2 X\rceil}\), choose \(j=0,\ldots,\log_2 Y\)
+uniformly, and draw independent uniform factored integers in
+\([1,2^j]\) and \([1,2Y/2^j]\) by Kalai's algorithm. Require the
+first in \((2^{j-1},2^j]\), including 1 for \(j=0\), and the product
+at most \(X\). Each ordered factorization has the
+same ticket mass. Require \((t,6N)=1\) and every prime of \(t\) to
+split. Retain with probability \(2^{\omega(t)}/\tau(t)\) and choose the
+branches independently and fairly. Their primitive ideal \(I\) has norm
+\(t\) and \(I^2\) is already reduced after centering. Every permissible
+square ideal occurs once. In the original trial its mass was
+\(\alpha_s |G_s[2]|/2\). At least one field accepts each prime
+\(t\equiv5\pmod {12}\) prime to \(N\), whereas the total number of
+orientations is at most \(2\sum_{t\le X}\tau(t)\). These two counts
+give the stated raw bounds. The sign kernel in the two fields is generated
+by the ramified classes over 2, and over 2 and 3, respectively:
+their rational square generators give trivial signs, and a nonempty
+product of these classes has nonsquare norm less than \(sN\), so cannot
+be principal. Its cardinality now follows from the surjectivity and
+genus count above. Multiplying \(I\) by a uniform element of this kernel
+gives the specified conditional half. A uniform unrestricted half yields
+a uniform native sign compared with \(t\). Given the factors the ideals
+\((P,\theta)\) generate every such sign.
 
 For a semiprime and an odd conductor whose unramified prime factors
 are supplied, one can sample uniformly among the halves of a given
@@ -3378,7 +3866,27 @@ conductor \(N^j\) from its written integer value alone. Lifts above
 the same base half induce the same native sign after extension.
 A retained downstairs odd-half ladder of sufficient depth also yields
 the two-primary and odd components of any specified lift of the key.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/e6508ddc01299a46bc2addfadd50b0e36ed11553/research/2026-12-12-055843-195471Z-hourly-ff6de09e876e/lifting-specified-ideal-halves-through-quadratic-conductors.md}{Exact conductor fibers and sampling over a specified half}.
+In detail, take the maximal base order \(O=\mathbb Z[\sqrt{-sN}]\)
+for squarefree \(N=pq\) prime to six. Write the odd conductor as
+\(f=f_0\prod_{i=1}^r\ell_i^{e_i}\), with \(f_0\) supported on \(sN\)
+and \(\ell_i\) distinct odd primes not dividing \(sN\), supplied with their exponents. For \(M=\prod_i\ell_i\), the
+ring-class exact sequence identifies the extension kernel at \(M\)
+with the product of the unit lines
+\((O/\ell_i O)^\times/\mathbb F_{\ell_i}^\times\). Each is cyclic of
+even order \(\ell_i-(\Delta/\ell_i)\). The order genus formula increases
+the two-torsion size by exactly \(2^r\), so extension is onto on
+two-torsion. Contract a conductor-coprime representative of the given
+half. Dividing the target by its square leaves a square in the kernel.
+In a split residue algebra take square roots of the ratio of the two
+coordinates. In an inert algebra take them in the norm-one group, using
+\(u\mapsto u/\bar u\) to represent a unit line. Fair local signs give
+all middle lifts equally. From conductor \(M\) to \(f\) the remaining
+kernel has known odd order \(f/M\), so its square root map is the
+power \((f/M+1)/2\), including for \(f=N^j\). For the ladder let
+\(2^d\) be the two-part of the full kernel order. Lift a retained odd
+\(2^d\)-th root to \(Y\). For a specified lift \(Z\), the kernel
+element \(Z/Y^{2^d}\) has the same two-part as \(Z\). Ordinary CRT
+exponents for the known kernel order separate this part.
 
 There is a quantitative restriction on banks made from fresh raw
 class draws. Write \(L=\log N\) and
@@ -3391,7 +3899,23 @@ norm introduces a prime of odd valuation absent from earlier retained
 norms. No nonempty subset then has square product. The estimate
 permits adaptive rejection and leaves comparisons formed from reused
 class words open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/6b66b4ff41ba8603fdaaab22966372363eb67603/research/2026-12-12-055901-292515Z-hourly-6e96b51760cb/square-norm-targets-and-fresh-prime-pivots-in-class-square-samples.md}{Fresh norm pivots and an order-five synchronized family}.
+Indeed the previous primes form a set \(\mathcal P\) of size
+\(e^{O(Q)}\log N<B=e^{bQ}\). With \(Y=Y_s\) and
+\(\sigma=1-3/\log B\), Rankin's bound for the number of possible next
+ideals is
+\[
+ Y^\sigma\prod_{p\in\mathcal P}(1-p^{-\sigma})^{-2}
+ \prod_{p\notin\mathcal P}
+       \frac{1+p^{-2\sigma}}{(1-p^{-2\sigma})^2}
+ \le Y\exp\{-3\log Y/\log B+O(\log B)\}.
+\]
+The second product is bounded for \(\sigma\ge3/4\), and the logarithm
+of the first is \(O(\sum_{j\le B}j^{-\sigma})=O(\log B)\).
+Multiply by the per-ideal raw mass \(\alpha_s|G_s[2]|\).
+Trial division gives \(w\le L/\log B\), while
+\(\log Y=L/2+O(1)\). The remaining exponent is negative of
+order \(L/Q\), uniformly in the retained history. Summing over the
+expected number of trials preserves this bound.
 
 On the twelve held inputs, two matched banks used 64 words per field,
 with successive doublings \(h^{2^j}\) or successive odd exponents
@@ -3401,7 +3925,6 @@ keys rebuilt all 30 zero-incidence basis certificates and split all
 five inputs. The conditional variances of the input counts were zero
 and \(1/4\). Their union was fixed for every choice of lifts. All six
 64-bit inputs had zero dependency dimension in both banks.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/1fb96e09ed73505473576ccf45665092fd43959d/research/2026-12-12-054942-661328Z-hourly-adc0763c7b59/paired-word-banks-from-public-squares-of-uniform-ideal-classes.md}{Paired replay, public-only certificates and independent ideal arithmetic}.
 
 \paragraph{Returning to a prime endpoint.}
 A held-class construction in the two orders returns a prime partner \(t\)
@@ -3424,7 +3947,14 @@ return gave 10,816 mixed comparisons in 21,120 ordered cases.
 Matching that orientation on a fresh raw ticket costs the reciprocal
 of its individual success probability. The experiment exhausts the
 small class groups.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4f9ee607acd7ada74e045a7a5a29504d103310cf/research/2026-12-12-061331-827450Z-hourly-1733252216da/prime-endpoint-restarts-and-their-native-sign-classes.md}{Prime endpoint restarts, exact probabilities and complete finite evidence}.
+To see the two orientation cases, the translated half differs by
+\(C'C^{-1}\) when the terminal ideal remains \(T\). If the new
+terminal is \(\overline T\), transport back by multiplying its half
+by \([T]\), since \(T\overline T=(t)\). This multiplies the square
+by \([T]^2\) and aligns the two targets. Principalization on the
+aligned target then changes the root by the two-torsion sign calculated
+above. Each fixed terminal orientation in an allowed genus has exactly
+\(|G_s[2]|\) translating preimages, giving the uniform transition.
 
 \paragraph{An exact distribution of prime products.}
 For sufficiently large odd nonsquare \(N\) coprime to six, put
@@ -3456,7 +3986,41 @@ equalization. On these five inputs a separate continued-fraction
 replay tested every unit at \(x=1\) and at one prescribed even square
 per input. Across 18,585,936 unit trials, all 224 accepted seeds
 agreed with the ordered pairs and uniform root counts.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/9775acaea2907cfd31796031e5c2af7c9b153f2f/research/2026-12-12-062137-474173Z-hourly-f9a2dfd3aff9/uniformly-conditioned-prime-products-and-a-hidden-modular-root.md}{Uniform prime products, chosen radicands and small conic denominators}.
+For the direct sampler, two candidate fractions would have a cross
+determinant divisible by \(N\) of absolute value below \(4T^2<N\).
+Their coprime numerators and denominators would therefore coincide.
+Writing \(by-t=jN\) gives \(|y/N-j/b|=t/(Nb)<1/(2b^2)\), so the
+fraction is found among the convergents and verified by multiplying
+back. Divide the \(m\gg T/\log T\) eligible primes into at most
+\(2^w\) native Legendre profiles. At least \(m^2/2^w-m\) ordered
+off-diagonal pairs match. Every such fraction has precisely \(2^w\)
+preimages under \(v\mapsto xv^2\) in the unit group. This proves both
+the acceptance rate and the uniform private-root comparison.
+
+For the ideal construction choose a uniform starting prime, orient it
+in the unique splitting field (\((3/b)=-1\)), and propose one raw
+class \(C\). Reduce \(B^{-1}C^2\), retaining an eligible prime norm
+different from \(b\). There are two terminal orientations and
+\(|G_s[2]|\) halves per orientation. Thinning by the reciprocal of
+their relative raw masses \(\alpha_s |G_s[2]|\) equalizes the two
+fields. The reduced norm of any half is at most \(\sqrt{4sN/3}\).
+A generator of its square times the conjugate target supplies the
+asserted point. For the lower bound on denominators let
+\(d=\gcd(X,Z)\) in a primitive point: \(d^2\mid N\).
+In the order for \(N/d^2\), divide \(X,Z\) by \(d\). The resulting
+coprime pair gives an ideal of norm \(|Z|/d\) whose square times one
+prime over each of \(b,t\) is principal: in the element
+\(X/d+Y\sqrt{-sN/d^2}\) the primitive split factors over the
+denominator have even valuation after the endpoint factors are removed.
+For fixed \(b,d\) and this ideal the terminal prime lies in a prescribed
+class. Each class has \(O(1+d)\) such primes: in an inverse ideal of
+norm \(A\) they give primitive lattice vectors of squared length
+at most \(2TA\), in covolume \(A\sqrt{sN}/d\). Gauss reduction gives
+\(O(1+2Td/\sqrt{sN})\) primitive vectors in this disk. There are
+\(O((Z_0/d)\log(2Z_0))\) allowed denominator ideals for \(|Z|\le Z_0\).
+Their norms are prime to the conductor. Sum over \(d^2\mid N\) and
+divide by the lower bound on matching pairs. Since
+\(2^w\tau(N)=N^{o(1)}\), this gives \(O(Z_0 N^{-1/2+o(1)})\).
 
 For squarefree \(N\) there is also a precise relation between the
 two quadratic fields. Let \(L=\mathbb Q(\sqrt3,\sqrt{-2N})\).
@@ -3470,14 +4034,51 @@ preimage therefore splits \(N\) with probability
 preimage, there are expected-polynomial-time conversions between an
 exact uniform draw from that fiber and an exact uniform quadratic
 half. Producing the extra randomness from the input remains open.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/3da140f104b4f8c3df2a93526988f691b5e918fd/research/2026-12-12-061157-534797Z-hourly-66d56f2c583b/native-signs-and-the-joint-norm-kernel-in-the-fixed-biquadratic-field.md}{Joint norm kernel, native signs and exact conversions}.
+For the kernel calculation write \(K_1=\mathbb Q(\sqrt{-2N})\),
+\(K_2=\mathbb Q(\sqrt{-6N})\), and \(F=\mathbb Q(\sqrt3)\).
+If \(I\tau_i I=(\beta_i)\) for the automorphism fixing \(K_i\),
+then \(\overline I=(\overline\beta_2/\beta_1)I\).
+The multiplier has relative norm one to \(F\), as the absolute element
+norms of the two generators agree. Hilbert's Theorem 90 gives an
+invariant ideal representative. The Minkowski bound \(\sqrt{12}/2<2\)
+makes every ideal extended from \(F\) principal. Only primes ramified
+in \(L/F\) contribute. Those are the prime above 2 and the primes
+above \(\ell\mid N\): one may use the relative integral basis
+\(1,z\) with \(z=(1+\sqrt3)\sqrt{-2N}/2\), whose discriminant is
+\(-4N(2+\sqrt3)\). At odd primes over \(N\) the valuation of this
+discriminant is one. At \(\pi=1+\sqrt3\) an index enlargement
+would require \((a+z)/\pi\) integral, hence
+\(a^2\equiv-N(2+\sqrt3)\pmod{\pi^2}\). The right side is
+\(1+v\) in \(\mathbb F_2[v]/(v^2)\), where \(v\) is the image of
+\(\pi\). Every square is 0 or 1. This verifies maximality there as
+well. The scalar ratio defining the sign is unchanged under principal
+rescaling: modulo \(z\) at the native primes both relative involutions
+send \(\sqrt3\) to \(-\sqrt3\) and multiply the two norm generators
+by the same residue norm. Unit generators contribute only a global sign.
+At 2 the square of the quartic prime is extended
+from the principal prime of \(F\). For native \(\ell\) split in \(F\)
+the two quartic primes each have as norm to \(K_2\) its ramified prime.
+For inert \(\ell\) the norm is the square of that prime. The ramified
+classes over 2 and the native primes are independent in \(K_2\):
+a nonempty subset would have squarefree norm \(1<m\le2N<6N\),
+which \(x^2+6Ny^2\) cannot represent. Hence the quartic prime above 2
+is excluded, and both primes over a split native prime must be taken
+together. The remaining generators are the extensions of
+\((\ell,\sqrt{-2N})\). Their reductions flip the individual native
+signs by the unit representative calculated above, and their full
+product is principal. This proves the kernel order and the identification.
+To convert a sampled kernel class with sign \(z_0\), put
+\(d=\gcd(N,z_0+1)\) and use the ramified ideal for \(d\) times a
+uniform auxiliary sign-kernel class to select the quadratic half.
+In the other direction, extend the quotient of a sampled and a
+specified quadratic half and multiply by the reference quartic preimage.
 
 \paragraph{A divisor from noisy Jacobi window readings.}
 Let \(p\) be the least prime factor of an odd composite \(N\), let
 \(X=\lfloor\sqrt N\rfloor\) and write \(L=\operatorname{bitlen}(N)\).
 For \(N=pq\) with \(p<q\le2p\), take \(Y=\lceil X/2\rceil\).
-A reader is given a public list of factored numerators and a width-\(Y\)
-window. Its bit says whether some odd \(r>1\) in the window gives Jacobi
+The comparison procedure takes a public list of factored numerators and a width-\(Y\)
+window. The correct response is one if and only if some odd \(r>1\) in the window gives Jacobi
 symbol \(-1\) for every numerator. With a known conditional mean budget
 of \(B\) wrong starts, the algorithm below finds a verified divisor in
 \(O(L)\) expected calls and \((1+B/N^{1/4})\operatorname{poly}(L)\)
@@ -3496,7 +4097,7 @@ For \(0\le z<N\), write \(zb-kN=t\). Since \((k,b)=1\) and \(2bt<N\),
 \(k/b\) occurs among the convergents of \(z/N\). Output
 \(H=Rbt\equiv u(bv)^2\pmod N\) on acceptance and otherwise retry.
 
-Here is the counting argument, including nonsquarefree \(N\).
+The following count applies to every odd \(N\), including repeated prime factors.
 For fixed \(b,t\), the eligible units \(R\) have prescribed Legendre signs
 at the \(w=\omega(N)\) prime factors of \(N\), and each has exactly
 \(2^w\) antecedents \(v\) by lifting unit square roots at odd prime powers.
@@ -3591,264 +4192,636 @@ the expected bounds. For an arbitrary odd composite try every
 band costs at most \((1+\varepsilon N^{1/4})\operatorname{poly}(L)\)
 outside work. There are \(O(L)\) bands and the correct band retains
 the same success probability in every fresh sweep, giving the stated
-outside bound and \(O(L^2)\) expected calls.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a7298a9817e24d4a9279976ce1b9a90b0d342034/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/finding-a-divisor-from-noisy-jacobi-window-thresholds.md}{Noisy window thresholds and divisor verification}.
+outside bound and \(O(L^2)\) expected calls.
 
 \paragraph{A signed reading at two interval widths.}
-Let \(p\) be the least prime factor of an odd composite \(N\).
-For \(I=(A,U]\) with \(0\le A<U<2p\) and \(W=U-A\), write
-\(S_H(I)=\sum_r(H/r)\) over odd nonsquares \(r\in I\).
-Use the same \(H=1+Nk\) for the paired reading
-\(S_H(I)-2S_H(I/4)\), dividing both endpoints by four.
-With \(k\) uniform over a complete period, its mean counts the
-distinct prime divisors of \(N\) in \(I\), and its variance is
-\(O(W)\). The variance is \(\Theta(W)\) when
-\(W\ge C U^{1/3}\) for a sufficiently large absolute \(C\).
-On windows of width \(W\ge\alpha U\) the single reading has
-variance \(\Theta_\alpha(W\log U)\).
-
-Sampling \(0\le k<K\) with \(K\ge C_0 W U^2\) preserves the linear
-variance bound and gives mean error at most \(1/8\).
-On the correct dyadic band, thresholding that mean at \(1/2\)
-detects whether the window reaches \(p\).
-Estimating one bit with error probability \(\delta\) uses
-\(O(W\log(2/\delta))\) independent paired readings. At constant
-confidence, evaluating the sums explicitly costs
-\(O(W^2\operatorname{poly}(\log N+\log K))\) bit operations.
-A predeclared check of three windows on each of three semiprimes found
-the correct native prime count in every exact mean. The paired variance
-was larger in eight of nine windows and equal in one. On the widest
-window for each input, the raw and paired variances rounded to
-22.17 and 38.50, 236.26 and 425.29, and 948.85 and 1,668.72.
-The asymptotic variance orders allow these finite increases.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a87574b3b91e6b79a93f4cbab5bce193465d4d79/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/two-scale-variance-for-signed-jacobi-interval-readings.md}{Two-scale Jacobi variance, finite-row bounds and exact checks}.
-
-\paragraph{Complete-period sign panels and their short windows.}
-For positive numerators \(H_1,\ldots,H_m\) and prescribed signs
-\(\eta_i\), define the soft weight on odd residues by
+For integers \(0\le A<U<2p\) set \(I=(A,U]\), \(W=U-A\).
+Let \(S_H(I)\) be the sum of \((H/r)\) over odd nonsquares in \(I\).
+Use the \emph{same} \(H=1+Nk\) in the two terms of
 \[
-       w(r)=2^{-m}\prod_{i=1}^m\bigl(1+\eta_i(H_i/r)\bigr).
+ T_H(I)=S_H(I)-2S_H((A/4,U/4]).
 \]
-A zero symbol contributes a factor of \(1/2\). On any complete arithmetic
-progression modulo eight times the least common multiple of the odd row
-parts, both hard sign feasibility and uniform sampling of a feasible
-hard fiber cost expected polynomial bit work. The numerators may be
-unfactored. Split their odd parts and the progression constraint into
-a coprime basis. After the nonunit coordinates have been chosen, the
-remaining signs form an affine binary system. If its initial system with
-all free coordinates taken to be units is consistent, rejection by the
-change in row nullity samples the exact soft law. The acceptance probability
-is at least \(1/(1+\log_2 M)\), where \(M\) is the common period. This
-also gives a relative approximation of the normalizing constant. At full
-initial row rank the mean soft weight is exactly \(2^{-m}\). Exhaustive
-checks covered 71,424 progression and sign combinations, including 2,336
-with positive soft mass and inconsistent initial signs.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/2a359302a4d5acf28143e8d26f2460bae8fde184/research/2026-12-12-070715-970681Z-hourly-f4f9798841b7/complete-period-sampling-for-products-of-jacobi-signs.md}{Complete-period samplers and exact probability checks}.
+A complete period for \(k\) is the product of the odd primes up to \(U\)
+which do not divide \(N\). At each such prime the local residue of \(H\)
+is uniform, independently by CRT. Its sign conditional on being nonzero
+is fair. At a prime dividing \(N\) the residue is one. The only
+nonsquare denominators below \(2p\) sharing a prime with \(N\) are the
+prime divisors themselves. Hence both \(T_H(I)\) and \(S_H(I)\) have
+mean equal to the number of distinct prime divisors of \(N\) in \(I\).
 
-For \(m=O(\log N)\) accepted factored probes from the preceding construction,
-with probability \(1-N^{-1/2+o(1)}\) each row has two odd prime endpoints
-above \(T=\lfloor\sqrt N/8\rfloor\) that occur in no other row. Use the
-period \(P=8\prod_{\ell}\ell\) over odd primes dividing the numerators.
-A product character survives projection to a divisor \(J\mid P\) exactly
-when its conductor divides \(J\). The private endpoints therefore make
-the projected hard sign law uniform on units for every \(J\le T^2\)
-dividing \(P\). For unrelated moduli the canonical representative can
-introduce bias. One finite example of period 520 gave total variation
-\(17/240\) from uniform on units modulo 25. The periodic lift was exactly uniform there.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/3efffba69414aa7779600aaa1561fd281b88dbc5/research/2026-12-12-071413-004026Z-hourly-41b6d5cfbf8e/private-prime-coordinates-of-a-jacobi-factor-panel.md}{Private prime coordinates, projections and finite checks}.
+Group the other denominators as \(dh^2\), with \(d>1\) squarefree.
+Distinct cores \(d\) are orthogonal after fixing the set \(Z\) of
+external primes dividing \(H\). In the single reading, the cross moment
+from \(dh^2,dt^2\) equals \(\varphi(dht)/(dht)\). There are
+\(O(\sqrt{U/d})\) possible multipliers per core. If \(W\ge\alpha U\),
+the sum of \(\varphi(h)/h\) on the odd multiplier interval is
+\(\gg_\alpha\sqrt{U/d}\) for \(d\le c_\alpha U<p\) with \(c_\alpha\)
+sufficiently small. This follows by summing
+\(\varphi(h)/h=\sum_{e\mid h}\mu(e)/e\), with mean bounded below and
+summatory error \(O(\log(2h))\). The weight \(\varphi(dht)/(dht)\)
+dominates the product of the three separate weights, and
+\(\sum_{d\le x,\ d\text{ odd squarefree}}\varphi(d)/d^2\asymp\log x\)
+by the positive Euler product for the mean of
+\(\mathbf1_{d\text{ odd}}\mu^2(d)\varphi(d)/d\). These bounds give
+single-reading variance \(\Theta_\alpha(W\log U)\).
 
-Extend \(w\) by zero on even residues. In the Fourier transform, zero
-or nonzero frequency at a private prime indicates whether its row was
-selected in the expansion of the product. Each frequency thus belongs
-to at most one subset. This gives a polynomial-size exact expression
-for a specified coefficient and an exact expected-polynomial-time sampler
-for the normalized squared Fourier magnitudes. For a Gaussian of width
-\(W\asymp\ell\), Poisson summation evaluates a whole private-prime
-frequency coordinate \(\ell\) to prescribed absolute precision with all
-other coordinates fixed. Two finite examples checked 960,960 coefficients
-and 144 Gaussian families. In a sharp window of width \(W=O(T)\) containing
-a native prime of weight one, a direct partial inversion retaining the background requires
-\(\Omega(2^m)\) further individual frequencies for error \(1/4\), provided
-\(2^{-m}\lfloor\sqrt N\rfloor\le1/4\). Acquiring the joint sum over the
-remaining frequencies at the factoring target cost is open.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/ee7d1dfe25dff64fe766986ab41af5a628ffebd1/research/2026-12-12-071530-757910Z-hourly-588e0cf3114e/fourier-sampling-for-the-soft-jacobi-factor-panel.md}{Fourier sampling, sharp intervals and a Gaussian coordinate sum}.
+For the paired reading write \(C_Z(v)\) for the number of odd
+\(h\le v\) divisible by no member of \(Z\) and
+\(F_Z(v)=C_Z(v)-2C_Z(v/2)\). A surviving core has coefficient
+\(F_Z(\sqrt{U/d})-F_Z(\sqrt{A/d})\). A core meeting \(Z\) has
+coefficient zero. Inclusion--exclusion cancels the linear terms in
+\(F_Z(v)\), leaving \(O(2^{|Z\cap[1,v]|})\).
+The expected square of this bound is
+\(O(\prod_{2<\ell\le v,\ \ell\ {
+m prime}}(1+3/\ell))
+=O((1+\log(2v))^3)\).
+For \(W\ge U/2\) summing over \(d\le U\) gives \(O(W)\).
+Otherwise cores \(d>W^2/U\) have \(O(1)\) multipliers in the two
+intervals, so their squared coefficients cost \(O(W)\) in total.
+The smaller cores contribute
+\(O((W^2/U)(1+\log(U^2/W^2))^3)=O(W)\) when \(W^2\ge U\).
+This proves the linear variance bound at every width.
 
-\paragraph{Coprime row components and global frequency bands.}
-Put \(X=\lfloor\sqrt N\rfloor\) and \(T=\lfloor\sqrt N/8\rfloor\).
-Rejecting shared prime factors when a row \(R_i b_i c_i\) is drawn
-makes all \(3m\) written components pairwise coprime in expected
-polynomial bit work. A sieved Burgess estimate preserves the
-least-prime sign test conditional on every earlier row. For these
-panels a Cartesian packet of \(2F+1\) consecutive marked frequencies
-per component can be summed jointly over the odd sites of a physical
-interval by extracting a common additive phase and summing polynomial
-moments of the offsets. The bit cost is polynomial in \(F,\log N\) and the
-precision. For an interval of \(W\) integers the packet contributes
-at most \(W2^{-m}(1+(2F+1)^3/T)^m\) in absolute value. For
-\(m=C\log N\) with \(C\) sufficiently large, even
-\(L_N[1/4,O(1)]\) such packets of target-cost width contribute \(o(1)\)
-to a window containing a prime of weight one. Two finite rows gave
-agreement on 534,164 full-row coefficients.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/35d88d69ba6a2a7cd0059e91a6d73362dbcba67c/research/2026-12-12-072121-420278Z-hourly-f9ad4ba21541/pairwise-coprime-jacobi-probes-and-common-center-windows.md}{Coprime acquisition, packet bounds and finite checks}.
+For the matching lower bound use cores \(d=3v\) in the top part
+\(I\cap(U/2,U]\), with \((v,6)=1\), \(v>1\) squarefree. Only the
+multiplier one occurs. On the resulting interval of length \(V\gg W\)
+for \(v\), a square factor \(\ell^2\) with \(5\le\ell\le U^{1/3}\)
+costs at most \((V/3)\sum_{n\ge5}n^{-2}+O(U^{1/3})\) sites.
+For larger \(\ell\) write \(v=\ell^2 j\), \(j\le U^{1/3}\).
+The loss is \(O(U^{1/3}+VU^{-1/3})\) by counting the possible \(\ell\)
+for each \(j\). Replacing the remaining unit weight by \(\varphi(v)/v\)
+costs at most \((V/3)\sum_{n\ge5}n^{-2}+O(\log U)\), by summing
+\(\sum_{\ell\mid v}1/\ell\). Since \(2\sum_{n\ge5}n^{-2}<1\), the
+variance is \(\Theta(W)\) for \(W\ge C U^{1/3}\) with large absolute \(C\).
 
-For a global angular arc of width \(\delta\asymp1/X\), use the odd
-period \(\prod_i H_i\) and retain the odd sites of the physical
-interval. Reserve two endpoint primes \(p,q\) from one active row.
-After all other coordinates are fixed, the arc selects
-\(n=\delta pq+O(1)\asymp T\) consecutive residues modulo \(pq\).
-Every prescribed Legendre sign pair occupies
-\(n\varphi(pq)/(4pq)+O(T^{7/8+o(1)})\) sites. This yields an exact
-expected-polynomial-time sampler of either Fourier coefficient sign
-under absolute or squared magnitudes. The thinning corrects for the
-one-site variation in \(n\). A finite example gives exactly \(1/60\)
-at each negative frequency after correction. On a central arc the positive and negative
-real contributions each have absolute mass
-\(\gg\delta W_o2^{-m}(T-1)^m\), where \(W_o\) counts odd sites in
-the physical interval. Their difference still requires fine signed
-summation.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/dbdb222031d6af67f3a9774fe35754b8df756be0/research/2026-12-12-073547-274407Z-hourly-61b9b89c8444/sampling-both-fourier-signs-in-a-short-angular-band.md}{Sign-conditioned sampling and exact point probabilities}.
+For uniform \(0\le k<K\), each term has period at most \(U\).
+A product of two has period at most \(U^2\). The errors in mean and
+variance are \(O(WU/K)\) and \(O(W^2U^2/K)\). Taking
+\(K\ge C_0 WU^2\) gives mean error at most \(1/8\) and variance
+\(O(W)\). On the correct dyadic search band the threshold is \(1/2\).
+Chebyshev's inequality followed by a median of independent batches costs
+\(O(W\log(2/\delta))\) paired readings for one bit with failure
+probability \(\delta\). Explicit summation costs
+\(O(W^2\operatorname{poly}(\log N+\log K))\) bits of work at constant
+confidence. On three windows for each of three semiprimes all nine
+complete means gave the prime count. The paired variance increased in
+eight comparisons and was equal in one. The widest windows gave raw and
+paired variances of 22.17 and 38.50, 236.26 and 425.29, and 948.85 and
+1,668.72, respectively.
 
-Write \(L=\lceil\log_2(2N)\rceil\). Screening each factored \(R_i\)
-to have \(O(\log L)\) distinct primes preserves expected polynomial
-acquisition and the sign test. For any rational arc, its Fourier power and its
-cross term between two sign choices with relative shift \(h\) can then
-be evaluated deterministically to error \(2^{-b}\) times the full-period
-energy. The work is polynomial in \(L\) and the
-written endpoints for \(b=O(L)\) and \(|h|\le N^{O(1)}\).
-For small row subsets the method counts multiples of divisors in
-the arc. For larger subsets the private prime coordinates give a
-uniform arc-discrepancy bound. A full-period FFT on two finite rows
-checked 448 cross terms to within \(4.10\times10^{-16}\).
-At every frequency the individual power
-is identical for all sign choices, although their physical values at
-\(1\) can differ by one.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/0b4bb155a0ad3f87ba4a8698317207bf9885b67d/research/2026-12-12-073650-955417Z-hourly-c81cdacce3ed/fine-fourier-band-grams-for-translated-jacobi-panels.md}{Band energies and cross terms for translated panels}.
+\paragraph{Hard and soft signs over a complete period.}
+For positive integers \(H_i=2^{v_i}u_i\), \(u_i\) odd, and prescribed
+signs \(\eta_i\), put \(M=8\operatorname{lcm}_i u_i\). On the odd
+members of a progression \(a+dj\bmod M\), a hard constraint requires
+\((H_i/r)=\eta_i\) for every \(i\). The soft weight is
+\[
+ w(r)=2^{-m}\prod_{i=1}^m(1+\eta_i(H_i/r)).
+\]
+A zero symbol contributes \(1/2\). Reduce the progression to
+\(r\equiv a\pmod{(d,M)}\) and check it has odd members. Successive gcd
+splits express all \(u_i\) and the odd part of \((d,M)\) as products of
+powers of pairwise coprime bases. Each split reduces the product of
+distinct bases by at least two. In a constrained component, knowing
+\(r\) modulo one power of its base already fixes its unit status and,
+on units, its Jacobi sign. A free base contributes a fair bit on its
+units if it is nonsquare, and a constant sign otherwise. Reciprocity
+supplies the two remaining bits \((-1/r),(2/r)\) at 8, whose permitted
+values form an affine space.
 
-Smoothing the arc with a Fej\'er kernel and enumerating offsets where the
-shifted harmonic is divisible by sufficiently many private primes extends
-this polynomial bound to every binary shift modulo the period, including
-the relative shift from two affine input maps with unit slopes on the same
-band.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/5d32948727f893b0f3e30dec8a0808317100eb5e/research/2026-12-12-074437-978727Z-hourly-44de91e31bd0/arbitrary-translations-in-fourier-band-grams-of-jacobi-panels.md}{Arbitrary translations and common-band affine cross terms}.
+Any forced nonunit kills each incident hard row, even when its exponent
+is even. Otherwise take every free base to be a unit. The hard
+constraints now form an affine binary system. Test consistency, choose
+a uniform solution, draw units in each specified Jacobi class by
+rejection and lift by CRT. Equal sign-fiber sizes give the uniform
+hard law. The expected cost is polynomial even for unfactored bases:
+the probability all free coordinates are units is
+\(\rho\ge1/(1+\log_2 M)\), by ordering the prime divisors of \(M\).
 
-For a signed reading take the even-site weight to be zero on the full
-period \(P=8\prod_i H_i\). In a contiguous band at angular distance
-\(\Delta\) from zero, summation by parts expresses the window term
-as the expectation of a weighted difference of two physical values.
-A dyadic sampling envelope gives absolute error \(\varepsilon\) at
-constant confidence with
-\(O(\Delta^{-2}\varepsilon^{-2}\log^2(2P))\) evaluations, regardless
-of the lengths of either interval. For \(D=L_N[1/4,O(1)]\) the
-complement of the frequencies within \(1/D\) of zero is thus
-affordable at constant error. The DC term is explicit. By conjugate
-symmetry only one real signed arc on the positive side of zero remains
-to determine each prefix to the accuracy needed for the least-prime
-test. Its evaluation at the target cost remains open.\enspace
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a2759da2e8820cd758c20e9bf5a837368d2263de/research/2026-12-12-073600-372027Z-hourly-e585c160e10e/sharp-global-frequency-bands-of-a-jacobi-interval-reading.md}{Endpoint estimator, low-frequency reduction and finite checks}.
+For the soft law remove rows already killed by forced zeros and assume
+the remaining all-unit system is consistent. Write \(d_0\) for its
+number of rows minus rank. Draw uniform free coordinates to obtain
+their nonunit flags and retain their actual residues at nonunits.
+Delete incident rows, leaving \(a'\) active equations of rank \(s'\).
+Row relations extend by zero to the original system, so
+\(a'-s'\le d_0\). The conditional mean weight is \(2^{-m+a'-s'}\):
+the unused signs remain fair and the \(m-a'\) inactive rows each supply a
+half. Accept the flags with probability \(2^{a'-s'-d_0}\) and sample
+the active affine system. The all-unit event accepts, so the same
+\(1/\rho\) bound prices rejection. The mean soft weight is
+\(2^{-m+d_0}\) times the flag acceptance rate, giving a relative
+approximation by independent Bernoulli sampling. At full initial row
+rank it equals \(2^{-m}\) exactly. The consistency condition matters:
+among 71,424 finite progression and sign combinations tested, 2,336 had
+positive soft mass with inconsistent initial signs.
 
-Averaging over a fresh uniform native unit and a fresh panel for each draw
-also gives a threshold. With sufficiently many rows the expected prefix
-mass is below \(1/16\) before the least prime, by
-\(X(3/4+o(1))^m+X2^{-m}\), and is at least \(1/2\) from the prime onward.
-The off-zero-band estimator is bounded by \(O(\Delta^{-1}\log P)\) on
-each draw, with \(\log P=O(\log^2 N)\), so only the ensemble mean of the
-one-sided low-frequency reading would be needed for this test.
+\paragraph{What a period projection retains.}
+Take \(m=O(\log N)\) independent factored rows \(R_i b_i t_i\) from
+the noisy-window construction. An individual ordered endpoint pair has
+probability \(O(1/|\mathcal P|^2)\), where \(\mathcal P\) is the prime
+pool. Given the pairs, any \(R_i\) sharing an endpoint must equal it,
+and its native sign cell has size \(N^{1/2-o(1)}\).
+A union bound shows that, with probability \(1-N^{-1/2+o(1)}\), the
+two endpoints of each row divide its numerator to exponent one and
+divide no other numerator. Call these its private primes. Put
+\(P=8\prod_{\ell}\ell\), over distinct odd primes in the numerators.
+On units modulo \(P\), expanding a hard sign indicator gives the
+characters attached to row subsets. For \(J\mid P\), averaging a
+character on each fiber of reduction modulo \(J\) kills it unless
+its conductor divides \(J\). Each nonempty subset has a private pair in
+its conductor. Hence the hard law projects to uniform units modulo
+every \(J\mid P\) with \(J\le T^2\). For an unrelated modulus, reducing
+the canonical representative in \([1,P]\) can change the law: at period
+520 the total variation from uniform units modulo 25 was \(17/240\).
+A uniform lift over a common period gave exact uniformity there.
+
+\paragraph{Fourier coefficients and exact power sampling.}
+Set \(w=0\) on even residues and write \(e(z)=\exp(2\pi iz)\),
+\(\widehat w(k)=P^{-1}\sum_{x\bmod P}w(x)e(-kx/P)\).
+For a row subset \(S\), put \(H_S=\prod_{i\in S}H_i\). The local
+Fourier factors of its Jacobi character at an odd prime \(\ell\) are
+\[
+\begin{array}{c|cc}
+ v_\ell(H_S)&\nu=0&\nu\ne0\\ \hline
+ 0&1&0\\
+ \text{positive even}&1-1/\ell&-1/\ell\\
+ \text{odd}&0&(-\nu/\ell)\tau_\ell/\ell .
+\end{array}
+\]
+Here \(\nu=k(P/\ell)^{-1}\bmod\ell\), and the quadratic Gauss sum
+\(\tau_\ell\) is \(\sqrt\ell\) or \(i\sqrt\ell\) according as
+\(\ell\equiv1\) or 3 modulo 4. At 8 one takes the eight-term transform
+of the parity mask times the reciprocity signs. The two private prime
+frequencies determine whether each row occurs in \(S\). Inconsistent
+choices give zero. Thus a specified coefficient is one product times
+\(2^{-m}\prod_{i\in S}\eta_i\), with polynomial-size exact description.
+
+By Parseval the subset's total power is
+\(4^{-m}\prod_{\ell\mid H_S,\ \ell\text{ odd}}(1-1/\ell)/2\).
+Draw \(S\) uniformly and retain it if a fresh odd residue is coprime
+to \(H_S\). Expected trials are \(O(1+\log P)\). Draw the local
+frequencies independently according to the squared entries of the
+table after normalization, including the eight-point table, and use
+CRT. This samples \(|\widehat w(k)|^2/\sum_j|\widehat w(j)|^2\)
+exactly. With all other frequency coordinates fixed, the twin of a
+private prime \(\ell\) already fixes its row's presence. For the
+Gaussian physical weight \(\exp(-\pi((x-a)/W)^2)\), its Fourier
+combination over the entire \(\ell\)-coordinate has, by Poisson
+summation, dual terms of magnitude at most
+\(W\exp(-\pi W^2(n/\ell-\beta)^2)\), \(n\in\mathbb Z\), where
+\(\beta\) is the angle of the fixed coordinates. One obtains each term's
+coefficient from the local table at \(-n\bmod\ell\) and the translation
+phase. At \(W\asymp\ell\), retaining
+\(O(1+\sqrt{b+\log(2+W+\ell)})\) terms gives absolute error \(2^{-b}\).
+The row pairs \((105,1001)\) and \((630,429)\) gave 960,960
+coefficient checks and 144 Gaussian families.
+
+For a sharp interval of \(W=O(T)\) integers, the empty-subset
+contribution is \(2^{-m}\) times its number of odd integers. Every
+other single frequency contributes at most \(2^{-m-1}W/T\) in
+absolute value, from its private prime pair and its dyadic factor.
+If a native prime in the interval has weight one and
+\(2^{-m}\lfloor\sqrt N\rfloor\le1/4\), a direct partial inversion
+retaining this background requires \(\Omega(2^m)\) additional
+frequencies at their original weights for absolute error \(1/4\).
+
+\paragraph{Coprime components and Fourier bands.}
+A sequential variant requires \(R_i\equiv1\bmod8\) and rejects
+collisions between any of the \(3m\) components \(R_i,b_i,t_i\),
+including within a row. Then \(H_i=R_i b_i t_i\equiv1\bmod8\).
+Given a successful history, there are \(O(L^2)\) forbidden odd primes,
+including the proposed endpoints. In the native sign cell each
+additional divisibility constraint \(d\mid R_i\), for a squarefree
+product of excluded primes, has main term the unsieved cell size
+divided by \(d\), with error \(N^{63/128+o(1)}\) from the same
+Burgess estimate. The signed sum for any external squarefree core has
+zero main term. Bonferroni through \(j=C_1\log L\) forbidden primes
+uses \(\exp(O((\log L)^2))=N^{o(1)}\) terms. Its terminal main-term
+error relative to the unsieved cell is at most
+\((e\sum_{\ell}1/\ell\,/j)^j\). Since \(\sum_{\ell}1/\ell=O(\log L)\),
+it can be made smaller than any fixed inverse power of \(L\).
+The retained density factor \(\prod_\ell(1-1/\ell)\) is
+\(\gg1/(1+L^2)\). Thus acquisition remains expected polynomial and
+the external sign bound holds conditionally at every successful history.
+
+On the odd period \(M=\prod_i H_i\) use
+\(2^{-m}\prod_i(1+\eta_i(x/H_i))\) and sum only at odd physical sites
+\(x\in I\subseteq[1,X]\), \(X=\lfloor\sqrt N\rfloor\).
+Consider a Cartesian packet consisting in each component of the
+frequencies \(c_j+d\) with \(|d|\le F\) about a specified center.
+Extract their common phase \(e(x\sum_j c_j/m_j)\), where \(m_j\)
+denotes a component modulus. The remaining Fourier factors depend
+on \(x\) through \(e(dx/m_j)\) with \(|d|X/m_j=O(F)\).
+Taylor expansion in \(x/X\) to degree \(O(F+b+\log X+m\log(2+F))\)
+approximates each with enough guard bits for \(2^{-b}\) final error.
+For each row add its absent and present products of three local
+polynomials. Multiply these \(m\) row polynomials. Sum the resulting
+polynomial times the common phase by binary doubling of geometric
+moments over the odd sites. Translation by the length of the first
+half uses the binomial theorem, including when the phase is one.
+This costs polynomially many bit operations in \(F,b,\log N\).
+The absent term per row is at most one and the two active prime
+factors each cost at most \((2F+1)/\sqrt T\), so the whole packet
+contributes at most
+\[
+             W2^{-m}\bigl(1+(2F+1)^3/T\bigr)^m .
+\]
+For \(m=C\log N\) with sufficiently large \(C\), even
+\(L_N[1/4,O(1)]\) packets of such subpower width and outer
+weights of modulus at most one contribute \(o(1)\) to an interval
+containing a prime of weight one. The component triples
+\((33,5,29)\), \((49,53,101)\) gave agreement on 534,164 full-row
+coefficients, including a prime-square component.
+
+For a rational angular arc of length \(\delta\asymp1/X\), two freely
+varying private prime coordinates \(p',q'\) in one active row give the
+angle \(\beta+j/D\bmod1\), \(D=p'q'\), with \(\beta\) fixed by the
+other coordinates. The arc picks \(n=\delta D+O(1)\asymp T\)
+consecutive \(j\)'s. Each local sign pair occupies
+\[
+                n\varphi(D)/(4D)+O(T^{7/8+o(1)})
+\]
+of these sites: expand its two sign indicators, remove the nonunits,
+and use the cubefree Burgess bound with parameter two and conductor
+at most \(D\ll T^2\). Under either the absolute-coefficient or the
+squared-coefficient law, the active private frequencies are uniform
+nonzero. On the other components sample using their local transforms.
+A subset has weight proportional to the product over active rows of
+their local absolute or squared masses. A prescribed coefficient sign
+is one affine constraint on the fair private signs after fixing the
+other signs. Propose the final \(j\) uniformly among the \(n\) arc
+sites, require the prescribed pair, and keep the trial with additional
+probability \(n/(16\delta\varphi(D)/4)\) for large \(N\). Otherwise
+restart all choices. The factor \(n\) cancels the proposal denominator.
+The displayed count gives a constant acceptance rate. If the empty
+subset is allowed, its entire mass is a known positive atom at zero
+and can be mixed separately. This yields exact expected-polynomial
+sampling for either prescribed sign. With components \((33,29,53)\)
+and arc \([0,1/224)\), the corrected distribution gave mass \(1/60\)
+to each of the 60 negative frequencies.
+
+In the centered arc \([-1/(8X),1/(8X))\), each odd physical site has
+real phase at least \(1/\sqrt2\). The all-rows subset has absolute
+Fourier mass at least \(2^{-m}(T-1)^m\): each private pair supplies
+\((p'-1)(q'-1)/\sqrt{p'q'}\ge T-1\), and every remaining local
+transform has absolute sum at least one by inversion at a unit.
+Each coefficient sign has mass \((1+o(1))\delta/2\) inside the arc
+relative to the full subset mass. If \(W_o>0\) sites are odd,
+the positive and the absolute negative real contributions are each
+\(\gg\delta W_o2^{-m}(T-1)^m\). Their signed difference is the
+quantity required by the physical reading.
+
+\paragraph{Band energy and relative translations.}
+For the coprime variant also require \(\omega(R_i)\le C_2\log(2L)\).
+A raw factored integer in \([T,2T]\) has \(\mathbb E2^{\omega(R_i)}
+\le\mathbb E\tau(R_i)=O(L)\) by counting divisors. The previous
+uniform polynomial lower bound on row acceptance and Markov's
+inequality allow \(C_2\) large enough to change its conditional law
+by \(O(L^{-2})\) per row and retain the least-prime test.
+Use the even-site mask on the period
+\(P=2\prod_i\operatorname{rad}(H_i)\), where
+\(\operatorname{rad}\) denotes the product of distinct primes.
+For a half-open rational arc \(B\), two sign choices \(\eta,\nu\),
+and an integer translation \(h\), the normalized complex cross term is
+\[
+ \frac{\sum_{k/P\in B}\widehat w_\eta(k)\overline{\widehat w_\nu(k)}e(hk/P)}
+      {\sum_{k\bmod P}|\widehat w_\eta(k)|^2}.
+\]
+Band power corresponds to equal signs and \(h=0\). Disjoint Fourier
+supports force the same subset \(S\) in both factors. Its normalized
+mass is \(\prod_{i\in S}\rho_i/\prod_i(1+\rho_i)\), with
+\(\rho_i=\varphi(H_i)/H_i\), and its sign is
+\(\prod_{i\in S}\eta_i\nu_i\). At a single frequency changing signs
+therefore leaves power invariant, even when the physical values at
+1 differ by one.
+
+For \(s=|S|\) fixed, the conditional angle at its \(2s\) private
+primes is uniform on the reduced classes modulo their product \(D_S\).
+Whatever the other coordinates, inclusion--exclusion for unit
+integers in the arc gives discrepancy at most
+\(2^{2s}/\varphi(D_S)\le\kappa^s\), \(\kappa=4/(T-1)^2\).
+Summation by parts allows the same approximation after multiplying
+by \(e(h\theta)\), with error \(O((1+|h|)\kappa^s)\).
+For \(|h|\le N^{O(1)}\) and desired error \(2^{-b}\), \(b=O(L)\),
+one can therefore approximate all sufficiently large subsets by the
+same arc integral, summing their weights by a product. For the finitely
+bounded sizes left over, expand each local frequency weight in the
+indicators \(1\) and \(\mathbf1_{\ell\mid j}\), and sum the phases
+on the resulting arithmetic progressions. The \(O(\log L)\)-prime
+screen bounds the number of subset--divisor pairs by a polynomial in
+\(L\), with degree depending on \(b/L\) and the fixed power bound on
+\(|h|\). A full-period FFT on two finite rows checked 448 cross terms
+to within \(4.10\times10^{-16}\).
+
+The same precision is attainable for \emph{every} binary translation
+modulo \(P\). To see why its numerical length is immaterial, smooth the
+arc by the Fej\'er kernel of degree \(G-1\), \(G=2^{2b+12}\). Integrating
+the arc discrepancy against this positive kernel bounds the average
+smoothing error by \((1/2+\log G)/G+2\kappa^s\), independently of
+\(h\). Its Fourier weights have absolute sum \(O(1+\log G)\).
+Choose \(r=1+\lceil\log_T(2G)\rceil\) and list those \(|j|<G\) for
+which at least \(r\) private primes divide \(h+j\). Each choice of
+\(r\) primes gives at most one such \(j\), by CRT. At every other
+offset at least \(2s-r+1\) active private primes contribute their
+nontrivial additive mean \(-1/(\ell-1)\), so the total contribution
+there is bounded by \(O((1+\log G)(T-1)^{-(2s-r+1)})\).
+Treat sizes through \(O(1+b/L)\) by the preceding exact divisor sums.
+Above a sufficiently large such cutoff both errors are below
+\(2^{-b-2}\). At listed harmonics the signed sum over all subsets
+factors as the product of the one-row characteristic functions mixed
+with their absent terms, from which one subtracts the small subsets.
+There are polynomially many offsets when \(b=O(L)\). Unit changes of
+slope permute the frequency coordinates and give fixed quadratic
+signs on the active subsets. Two affine input maps on the same band
+therefore use the same computation with their relative translation.
+
+\paragraph{The signed sum away from zero frequency.}
+On the full period \(P=8\prod_i H_i\), put the even-site weight equal
+to zero. For a physical interval \([a,a+W)\) and a frequency band
+\([A,B]\subset[1,P-1]\), put \(\Delta=\min(A,P-B)/P\),
+\(b_j=(1-e(j/P))^{-1}\), \(c_B=b_B\),
+\(c_j=b_j-b_{j+1}\) for \(j<B\), and
+\(K_j(h)=P^{-1}\sum_{k=A}^j e(kh/P)\). The geometric series for the
+physical interval and the identity \(b_k=\sum_{j=k}^B c_j\) give its
+exact band contribution as
+\[
+ \sum_{j=A}^B c_j\sum_{h\bmod P}K_j(h)
+             \bigl(w(a-h)-w(a+W-h)\bigr).
+\]
+For \(j<B\) dominate \(|c_j|\) by \(P/J^2\), where \(J\) is the
+largest power of two at most \(\min(j,P-1-j)\), and dominate the
+terminal value by \(1/\Delta\). These bounds have total
+\(O(1/\Delta)\). A dyadic upper bound for \(|K_j(h)|\) is one at
+zero and the reciprocal of the largest power of two at most
+\(\min(h,P-h)\) elsewhere. Its total is \(O(\log(2P))\).
+Draw \(j,h\) independently in proportion to these envelopes and
+divide the displayed summand by its proposal probability. Two physical
+evaluations give one unbiased observation bounded by
+\(O(\Delta^{-1}\log(2P))\). Thus
+\(O(\Delta^{-2}\varepsilon^{-2}\log^2(2P))\) evaluations give
+absolute error \(\varepsilon\) at constant confidence, regardless
+of the numerical lengths of the intervals. For \(D=L_N[1/4,O(1)]\)
+the complement of the frequencies within \(1/D\) of zero is affordable
+at constant accuracy. The DC term is explicit. Conjugate symmetry
+leaves one real signed low-frequency sum on the positive side of
+zero for each prefix. Its evaluation at the target cost is open.
+
+For the all-negative signs, a fixed external core passes each hard
+test with conditional probability at most \(1/2+o(1)\), so the
+conditional expected soft factor is at most \(3/4+o(1)\).
+Below the least prime, a core supported on \(N\) must be one,
+and its soft factor is at most \(1/2\). Iterating these bounds gives
+expected mass at most \(X(3/4+o(1))^m+X2^{-m}<1/16\) there with
+sufficiently many rows. From the least prime onward the expectation
+is at least \(1/2\) since \((u/p)=-1\) with probability \(1/2\).
+Freshly sampled units and panels thus give an ensemble-mean threshold.
+Here \(\log P=O(\log^2 N)\), so the same complementary-band estimator
+also applies to the ensemble. The remaining observable is its one-sided
+signed low-frequency mean.
 
 \paragraph{One factored numerator and the odd-square correction.}
 Write \(X=\lfloor\sqrt N\rfloor\), \(Q=8N\), \(J=32N\).
 Draw a uniform factored \(R\le JQ\), require \((R,Q)=1\), and put
-\(s=Q+[R^{-1}]_Q\). Requiring \(s\) prime and \(s\nmid R\) gives, in
-expected polynomial bit time, a fully factored \(H=Rs<4096N^3\) with
-\(H\equiv1\bmod Q\) and zero complete character mean. At an odd
-denominator \(x\), a complete progression contributes zero when a prime
-outside \(N\) occurs to odd order. Otherwise it contributes the product
-of \(1-1/\ell\) over the external primes dividing \(x\). Consequently,
-subtracting \(B(A)=\sum_{a\le A,\,a\ {\rm odd}}\varphi(a)/a\), with
-\(A=\lfloor\sqrt y\rfloor\), separates prefixes \(y\) before the least
-prime of \(N\) from those containing it. A centered M\"obius sum on
-dyadic factored draws computes \(B(A)\) to fixed absolute error in
-expected polynomial bit time. The endpoint corrections
-\(B(A)-4A/\pi^2\) are \(+0.404,-0.200,+0.401\) for
-\(A=257,4096,10007\), respectively. The unfiltered law gave the predicted
-threshold in all 110 prefixes checked on four inputs, including prime
-powers and \(5\cdot131\).
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a9d7db9e759ad520db8923ff9dac4bc9f46ae595/research/2026-12-12-075839-762950Z-hourly-d1961cb49170/calibrating-odd-square-contributions-in-jacobi-prefix-means.md}{Odd-square calibration, periodic marks and exact checks}.
+\(s=Q+[R^{-1}]_Q\) using the least positive representative.
+Require \(s\) prime and \(s\nmid R\). Then \(H=Rs<4096N^3\) and
+\(H\equiv1\bmod Q\). Before the last test inversion makes \(s\)
+uniform over the primes in \((Q,2Q)\), with total raw acceptance
+\((\pi(2Q)-\pi(Q))/Q\). Given \(s\), the allowed \(R\)'s are the
+\(J\) successive lifts of \([s^{-1}]_Q\). At most a fraction
+\(1/s+1/J\) fail the last test. Thus the factored row costs expected
+polynomial bit work. Modulo \(2\operatorname{rad}(H)\) the physical
+function \(\mathbf1_{x\text{ odd}}(x/H)\) has mean zero because
+\(s\) occurs exactly once.
 
-For this single character the period has \(O(\log N)\) bits.
-The complementary frequency band already has a bounded estimator. A
-constant-absolute-error estimate for the remaining signed low-frequency
-mean in the identity class would suffice for divisor recovery. Two
-related low-frequency readings can be priced with the same
-complementary-band estimator, namely a reference conditioned only modulo eight,
-and the difference between two prescribed unit classes whose ratio is a
-supplied square modulo \(N\). The reference has the universal square
-background; the two prescribed classes agree on every complete local
-mean. In the identity class the native nonsquare terms survive. An exact
-filtered-law check on seven inputs covered all 56 prefixes. The largest
-error against the complete mean was \(10/48033\).
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/8483ba2841959c6f14bee3181d81fb7ec4fecde5/research/2026-12-12-080406-318231Z-hourly-9551260808a4/a-single-factored-jacobi-numerator-in-the-identity-class.md}{Single factored numerator, signed estimates and finite tests}.
-
-A single prime also gives the threshold with an exact square background.
-Using the effective prime-counting bound in
-\href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf}{Corollary~1.2 of the fixed zero-free half-plane paper},
-take \(s\) uniformly among primes \(s\equiv1\bmod 4N\) in \((Y,2Y]\),
-with \(Y=A(N+2)^{48}\) for a sufficiently large effective constant \(A\).
-Uniform progression proposals and primality testing cost expected
-polynomial bit work. On \emph{all} integers \(1\le x\le\sqrt N\),
-including even ones, the complete residue mean of \((x/s)\) is the
-indicator that the squarefree part of \(x\) divides \(N\). The prime
-progression estimate controls the total prefix error. Each ordinary
-square contributes one in every draw, so the exact subtraction is
-\(\lfloor\sqrt y\rfloor\), and the least prime supplies the first
-remaining unit jump. The normalized Fourier coefficients at nonzero
-\(k\) are \((k/s)/\sqrt s\). A constant-error estimate of the real
-one-sided low-frequency mean in the identity class remains the missing
-input. \href{https://github.com/sashakolpakov/wimmelbilder/blob/053f73c72afbb521c2352d431aa9db62c5602596/research/2026-12-12-081144-851935Z-hourly-0659ab93413d/one-prime-legendre-prefix-means-in-the-identity-class.md}{One-prime source, Fourier conventions and checks}.
-
-For a longer prefix \(T=(N+2)^K\), choose a uniform unit \(r\bmod N\)
-and prescribe \(s\equiv r\bmod N\), \(s\equiv1\bmod4\), at prime
-height \(A(N+2)^{48(K+1)}\). The conditional prefix mean \(M(r)\)
-satisfies \(M(r)=\sqrt T\,F(r)+O(1+2^{\omega(N)})\), where
-\(F(r)=\prod_{p\mid N}(1+(r/p)/\sqrt p)\). For any fixed
-\(\delta>0\), take \(K=\lceil10/\min(\delta,1/2)\rceil\).
-A procedure with mean absolute error \(O(T^{1/2-\delta})\) and mean
-work \(L_N[1/4,O(1)]\) over classes and its own randomness for each
-input would recover all prime factors at that work scale. Walsh
-coefficients of \(\log F\) on a random Boolean cube isolate the values
-\(\operatorname{atanh}(p^{-1/2})\), from which integer rounding recovers
-\(p\). For the computable subproduct \(F_B\) on known primes \(p\le B\),
-quadratic orthogonality gives the exact root mean square error
+At an odd denominator \(x\le X\), a complete progression of lifts
+runs independently over the primes of \(x\) outside \(N\), with
+residue one at the others. Its mean is zero if an external prime
+occurs to odd order. Otherwise the mean is
+\(\prod_{\ell\mid x,\ \ell\nmid N}(1-1/\ell)\).
+The terminal incomplete period costs at most \(2x/J\). For the filtered
+row the additional error is at most \(2(1/s+1/J)\). Over all odd
+\(x\le y\le X\) the total error is bounded by
+\(X(X+1)/J+2X(1/Q+1/J)<1/16\) for sufficiently large \(N\).
+For \(y<p\) the complete total is
 \[
- \bigl(\mathbb E_r|F-F_B|^2\bigr)^{1/2}=
- \left[\prod_{\substack{p\mid N\\p\le B}}(1+p^{-1})
- \left(\prod_{\substack{p\mid N\\p>B}}(1+p^{-1})-1\right)\right]^{1/2}.
+ B(A)=\sum_{a\le A,\ a\ {\rm odd}}\varphi(a)/a,
+ \qquad A=\lfloor\sqrt y\rfloor.
 \]
-Trial division to \(B\ge2\lceil\log_2(N+2)\rceil\) consequently
-achieves mean absolute error \(O(\sqrt T\log N/\sqrt B+N+1)\) on the
-original prefix, at \(O(B\,\operatorname{poly}(\log N))\) work for
-fixed \(K\). This gives a subpower saving at the target work scale. Also,
-\(2\mathbb E_r\log F(r)=\log(\varphi(N)/N)\); at \(K=12\), estimating
-\(\mathbb E_r\log(M(r)/\sqrt T)\) to absolute error \(1/(100N)\)
-would recover the integer totient.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/ad1d5cd412420f6937ab3a7d926add041e6b8c41/research/2026-12-12-081424-110045Z-hourly-5b959337ddb8/square-root-accuracy-for-long-legendre-prefix-means.md}{Long-prefix accuracy and recovery from random classes}.
+At \(y\ge p\) each square contributes at least its term in \(B(A)\),
+the prime \(p\) contributes one, and the other complete means are
+nonnegative. Thus a half-unit threshold after subtracting \(B(A)\)
+recovers the first prime.
+
+To evaluate that baseline, let \(C(v)\) count the positive odd integers
+up to \(v\). M\"obius inversion gives
+\[
+ B(A)-4A/\pi^2=\sum_{d\ge1,\ d\ {\rm odd}}
+      \frac{\mu(d)}d\left(C(A/d)-\frac{A}{2d}\right).
+\]
+The parenthesis is at most \(1/2\) in absolute value. Truncating at
+\(D\ge A\) costs at most \(A/(2D)\). On each dyadic interval
+\([b,2b)\) draw one uniform factored integer and multiply its summand
+by \(b\), taking zero for even integers. Each observation is bounded,
+and \(O(\log D)\) bands suffice. Independent averaging therefore costs
+expected polynomial bit work at fixed absolute error. For
+\(A=257,4096,10007\) the corrections were \(+0.404,-0.200,+0.401\).
+Before the filter \(s\nmid R\), all 110 prefixes tested on
+\(N=25,625,655,3127\) gave the predicted threshold. The filtered law
+on seven inputs gave maximum absolute error \(10/48033\) against the
+complete mean over 56 prefixes.
+
+The physical square baseline and the DC coefficient enter different
+terms of inversion. In the filtered law the DC coefficient is zero.
+The endpoint estimator above handles the complementary band of this
+\(O(\log N)\)-bit period, leaving the mean of the one-sided real
+low-frequency sum. Absolute errors \(1/16\) in that sum, the
+complementary band, and \(B(A)\) suffice, since the one-sided real
+term is doubled. Two comparisons can already be evaluated at this
+scale by retaining the draws with \(s\mid R\) as well. Their possible
+DC term is supported on square \(H\), hence has bounded second moment
+since \(X^2(1/Q+1/J)=O(1)\). For the first comparison choose \(s\)
+uniformly from the same prime interval and restrict \(R\) only by
+\(Rs\equiv1\bmod8\). Its \(JN\) lifts give the universal physical
+mean \(B(A)\) to error \(O(X(X+1)/(JN))\). For the second comparison
+use two prescribed classes \(\alpha,\alpha'\equiv1\bmod8\) whose ratio
+is a supplied square modulo \(N\), replacing the inverse in the source
+by \([\alpha R^{-1}]_Q\) or \([\alpha' R^{-1}]_Q\). Their native
+Legendre characters agree for every denominator, so the difference of
+their complete physical means is zero. Subtract the sampled DC and
+complementary-band contributions in each comparison. Increasing
+\(J\) to \(O(N/\varepsilon)\) bounds their residual incomplete-period
+error at requested fixed accuracy \(\varepsilon\). The unresolved
+identity-class sum retains the native prime contribution.
+
+\paragraph{Prime numerators and long prefixes.}
+For a single-prime source we use the following effective estimate on
+prime counts for \((a,q)=1\), uniformly in \(q\le z\):
+\[
+ \left|\pi(z;q,a)-\operatorname{li}(z)/\varphi(q)\right|
+       \le C z^{11/12}\log z .
+\]
+This is \href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf}{OpenAI, \emph{The Quasi-Riemann Hypothesis}, Corollary~1.2}.
+Take \(Q=4N\), \(Y=A_0(N+2)^{48}\) for sufficiently large effective
+\(A_0\), and sample a uniform prime \(s\equiv1\bmod Q\) in \((Y,2Y]\).
+Subtracting the endpoint estimates gives \(\gg Y/(\varphi(Q)\log Y)\)
+primes, so rejection from the progression costs expected polynomial
+bit work. At every integer \(x\le\sqrt N\), write \(x=dh^2\) with
+\(d\) squarefree. At unit lifts of the prescribed class, the character
+of discriminant \(D=d\) if \(d\equiv1\bmod4\), or \(D=4d\) otherwise,
+averages to \(\mathbf1_{d\mid\operatorname{rad}(N)}\). In particular
+when \(2\mid d\) and the odd primes are native, the two lifts modulo 8
+give opposite signs. At external kernels, summing the progression
+errors over the reduced lifts modulo \(\operatorname{lcm}(Q,D)\) and
+dividing by the available prime count bounds the finite mean in
+absolute value by \(O(N^{3/2}Y^{-1/12}\log^2 Y)\).
+Their errors over the full prefix sum to less than \(1/8\) for
+large enough \(A_0\). Every actual square contributes exactly one.
+Subtract \(\lfloor\sqrt y\rfloor\) at \(y\le\sqrt N\). The first
+remaining jump in the complete mean is at the least prime. The
+nonzero normalized Fourier coefficients are \((k/s)/\sqrt s\), by the
+quadratic Gauss sum since \(s\equiv1\bmod4\). Estimating the real
+one-sided low-frequency mean remains the required signed evaluation.
+
+For a longer prefix take \(T=(N+2)^K\) for fixed \(K\), choose a
+uniform unit \(r\bmod N\), and prescribe \(s\equiv r\bmod N\),
+\(s\equiv1\bmod4\) at height \(A_0(N+2)^{48(K+1)}\). Let \(M(r)\)
+be the conditional mean of \(\sum_{1\le x\le T}(x/s)\).
+The same estimate gives per-word external error
+\(O(NT Y^{-1/12}\log^2 Y)\) at this new height \(Y\). Summing and
+grouping native squarefree cores gives
+\[
+ \left|M(r)-\sum_{d\mid\operatorname{rad}(N)}
+             (r/d)\lfloor\sqrt{T/d}\rfloor\right|\le1,\qquad
+ F(r)=\prod_{p\mid N}(1+(r/p)/\sqrt p).
+\]
+Thus \(M(r)=\sqrt T F(r)+O(1+2^{\omega(N)})\), uniformly in \(r\).
+
+Fix \(\delta>0\) and \(K=\lceil10/\min(\delta,1/2)\rceil\).
+Suppose on each input an estimator of \(M(r)\) has mean absolute error
+\(O(T^{1/2-\delta})\) and mean work \(L_N[1/4,O(1)]\), averaging over
+\(r\) and its own randomness. Draw independent uniform units
+\(v,u_1,\ldots,u_h\), with \(2^h\) the smallest power of two at
+least \(16(1+L)^2\). Query all \(r_x=v\prod_i u_i^{x_i}\),
+\(x\in\mathbb F_2^h\). Every class is marginally uniform. If
+\((-1)^{w_{p,i}}=(u_i/p)\), the \(w_p\)'s are uniform and
+independent, so with constant probability they are distinct and
+nonzero. On the same cube,
+\[
+ \log F(r_x)=\tfrac12\log(\varphi(N)/N)+
+    \sum_{p\mid N}(v/p)\operatorname{atanh}(p^{-1/2})(-1)^{w_p\cdot x}.
+\]
+Markov's inequality and a union bound give simultaneous error
+\(O(N^{-5})\) on the normalized estimates with probability tending to
+one. Since \(F(r)\ge1/N\), the logs and their normalized Walsh
+coefficients have error \(O(N^{-4})\). For every coefficient above
+\(1/(2\sqrt N)\) in absolute value round the inverse squared hyperbolic
+tangent of its magnitude to an integer. Its derivative near a genuine
+magnitude is \(O(N^{3/2})\), ensuring correct rounding. Verify the
+primes and their full powers and repeat if their product is incomplete.
+This recovers every factor at the stated mean work scale.
+
+For the computable subproduct \(F_B\) over primes \(p\le B\), orthogonality
+of the independent native signs gives the exact mean squared error
+\[
+ \mathbb E_r|F-F_B|^2=
+ \prod_{p\mid N,\ p\le B}(1+p^{-1})
+ \left(\prod_{p\mid N,\ p>B}(1+p^{-1})-1\right).
+\]
+The first product is at most \(1+\log N\) by expanding over divisors,
+and the second parenthesis is \(O(L/B)\) when \(B\ge2L\). Trial
+division to \(B\ge2\lceil\log_2(N+2)\rceil\) thus gives mean absolute
+error \(O(\sqrt T\log N/\sqrt B+N+1)\) for the original prefix at
+\(O(B\operatorname{poly}(\log N))\) work, a subpower saving at the
+target work scale. The constant Walsh coefficient also gives
+\(2\mathbb E_r\log F(r)=\log(\varphi(N)/N)\). At \(K=12\) replacing
+\(F(r)\) by \(M(r)/\sqrt T\) in the logarithm costs \(O(N^{-4})\).
+Absolute error \(1/(100N)\) on that mean logarithm therefore recovers
+the integer totient by exponentiating twice the estimate, multiplying
+by \(N\), and rounding.
 
 \paragraph{What affine Jacobi shifts reveal.}
-On balanced \(N=pq\), \(p<q\), let \(J=(\,\cdot\,/N)\) and
-\(F(r)=(1+(r/p)/\sqrt p)(1+(r/q)/\sqrt q)\) on uniform units.
-The public predictor \(1+J(r)/\sqrt N\) has mean absolute error exactly
-\(1/\sqrt p\).
-Every linear combination of a subpower number of subpower-degree products of
-shifted Jacobi signs has error at least \((1-o(1))/\sqrt p\), provided the
-distinct shifts and their differences meet the unit conditions after treating
-the origin separately. The coefficients may be arbitrary.
-For units \(a,h\) and squarefree odd \(N\), convolution of any function \(G\)
-of the native signs satisfies
-\(\sum_{r\in U_N}G(r)J(ar+h)=\mu(N)J(h)G(h/a)\).
-On balanced inputs the public approximation \(J(h)/N\) has uniform absolute error \(O(N^{-5/4})\) for the normalized correlation with \(F\). For general odd moduli trial division through \(B\) gives an
-\(O(\log(2N)/B)\) approximation to the corresponding normalized correlation.
-A fixed power saving on all odd inputs would supply fine accuracy through
-odd powers of the modulus and recover its factors.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/70f48342fa1b4ebcdb5d0afba93a135ef56361ff/research/2026-12-12-083726-894792Z-hourly-e7d16ca01136/affine-jacobi-shifts-and-prediction-of-long-prefix-means.md}{Affine shifts and prediction of long-prefix means}.
+Let \(N=pq\) with \(p<q\) and bounded \(q/p\), let
+\(J=(\,\cdot\,/N)\), and write \(X_p=(r/p)\), \(X_q=(r/q)\) for
+a uniform unit \(r\). The signs are independent and fair. Conditional
+on \(J(r)=X_pX_q\), the mean of
+\(F(r)=(1+X_p/\sqrt p)(1+X_q/\sqrt q)\) is \(1+J(r)/\sqrt N\).
+Its mean absolute error is
+\((|p^{-1/2}+q^{-1/2}|+|p^{-1/2}-q^{-1/2}|)/2=1/\sqrt p\).
+
+Consider \(m=N^{o(1)}\) products of at most \(d=N^{o(1)}\) affine
+Jacobi shifts chosen before seeing \(r\), including \(1,J(r)\).
+Remove constant unit slopes and merge equal shifts. All distinct shift
+residues, including zero, must differ by units. A failed gcd test
+can supply a factor. For different squarefree products the symmetric
+difference leaves a simple root at each native prime. The quadratic
+character sum for this product of distinct linear factors has modulus
+at most \((2d-1)\sqrt\ell\) at \(\ell=p,q\) by the
+\href{https://people.math.ethz.ch/~kowalski/ik-ant-exp-sums.pdf}{Weil bound, Iwaniec--Kowalski, Theorem~11.23}.
+Removing zero and restoring the omitted common roots costs \(O(d+1)\).
+Hence the normalized Gram matrix differs entrywise from the identity
+by \(\eta=O((d+1)^2/\sqrt N+d/p+d/q)\). The correlations with
+\(X_p,X_q\) have the same bound: a nonzero shift still gives a simple
+root, and the correlations for \(1,J\) vanish exactly.
+For repeated powers first condition off the named roots of all the
+shifts, losing probability \(O(md/p)\), and merge the reduced products.
+This changes each bounded Gram entry or correlation by \(O(md/p)\).
+
+Let \(\Pi\) denote projection onto the span of these features. The
+Gram bound gives \(\|\Pi X_p\|_\infty=o(1)\) by inversion (its least
+eigenvalue is at least \(1-o(1)\)). The analogous \(L^2\) projection
+norms for both signs are \(o(1)\).
+The test \(X_p-\Pi X_p\) annihilates every linear predictor in the
+span and pairs with \(F\) to give \((1-o(1))/\sqrt p\). Dividing by
+its supremum norm and, if necessary, multiplying by the probability
+of avoiding the named roots proves the same lower bound on mean
+absolute error, even with unrestricted coefficients.
+
+For odd squarefree \(N\), write \(U_N=(\mathbb Z/N\mathbb Z)^\times\).
+For units \(a,h\) and any function \(G\) of the individual prime
+signs, summation against one affine shift has an exact value:
+\[
+ \sum_{r\in U_N}G(r)J(ar+h)=\mu(N)J(h)G(h/a).
+\]
+Indeed at \(\ell\mid N\), writing \(\chi=(\,\cdot\,/\ell)\), the sums
+over \(x\ne0\) of \(\chi(x+u)\) and \(\chi(x)\chi(x+u)\) are
+\(-\chi(u)\) and \(-1\) for \(u\ne0\). For the second identity count
+\(z^2=x(x+u)\) by factoring \((2x+u)^2-4z^2=u^2\).
+Apply these identities to the constant and sign at each prime and
+expand \(G\) in their products. In particular, for
+\(C_N(h)=\mathbb E_{r\in U_N}F(r)J(r+h)\) on balanced semiprimes,
+\(C_N(h)=J(h)F(h)/\varphi(N)\). The public approximation \(J(h)/N\)
+has uniform absolute error \(O(N^{-5/4})\).
+
+For arbitrary odd \(N\) each prime's contribution to \(C_N(h)\) is
+\[
+ \begin{cases}
+ -\chi(h)(1+\chi(h)/\sqrt\ell)/(\ell-1),& v_\ell(N)\text{ odd},\\
+ (\ell-2-\chi(-h)/\sqrt\ell)/(\ell-1),& v_\ell(N)\text{ even}.
+ \end{cases}
+\]
+In the even case only the residue \(-h\) is lost from the unit mean.
+Trial-divide through \(B\) and multiply the known local factors.
+Return zero if the remaining cofactor is nonsquare, since an unknown
+odd-exponent factor has size \(O(1/B)\). Otherwise the missing positive
+factors change the product by \(O(\log(2N)/B)\). This gives the latter
+uniform error at \(O(B\operatorname{poly}(\log(2N)+\log(2B)))\) bit work.
+
+Conversely, suppose for some fixed \(\delta>0\) that a procedure on
+every odd composite \(n\) estimates \(C_n\) at mean absolute error
+\(O(n^{-\delta})\) for uniform units, at mean work \(L_n[1/4,O(1)]\).
+The local factors are unchanged at \(n=N^k\) for fixed odd
+\(k>24/\delta\). Uniformly lifting the cube queries to \(N^k\) therefore
+gives mean error \(O(N^{-24})\). The product satisfies
+\(|C_N(h)|\ge N^{-2}\) by its displayed factors. The nonconstant
+Walsh coefficients of \(\log|C_N(h)|\) on a separated cube now have
+magnitudes \(|\operatorname{atanh}(t_\ell)|\), with
+\(t_\ell=1/\sqrt\ell\) for an odd exponent and
+\(t_\ell=-\chi(-1)/((\ell-2)\sqrt\ell)\) for an even one.
+With constant probability every logarithm is accurate to
+\(O(N^{-10})\). Rounding inverse squared hyperbolic tangents recovers
+\(\ell\) or \(\ell(\ell-2)^2\). Test both alternatives using integer
+binary search, primality and divisibility. Verification and repetition
+recover the full factorization at the same work scale. This last
+reduction uses the estimator on the powered inputs.
 
 \paragraph{Cubic observations at hidden addresses.}
 At a uniform address \(t\), evaluate \(t^3+At+B\), multiply the unit
@@ -3862,15 +4835,110 @@ give a polynomial expected-bit sampler for the same depressed cubic.
 The finite checks covered 286,820 one-output trials, 413,622 comparisons
 of two-output arithmetic, and 50,500 coordinate changes in the four-output
 construction.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4f626cdcfaff18698e870eb71c22333e1aba6d29/research/2026-12-12-083604-573373Z-hourly-798785497c24/elliptic-trace-densities-from-a-cubic-at-an-unfactored-modulus.md}{Elliptic traces},
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4975a7047f456c08a82c8b27f2b951d8147b8f55/research/2026-12-12-083615-934715Z-hourly-5f275792b770/recovering-a-shared-cubic-after-two-prescribed-unit-observations.md}{two observations}, and
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a3146e0c76be1dadb8f5051bd076487a171290cc/research/2026-12-12-083626-667789Z-hourly-df12558d061b/four-prescribed-observations-of-a-cubic-with-two-free-coefficients.md}{four observations}.
+In the cubic experiment the prior on free coefficients and addresses is uniform,
+the modulus is odd, and all scramblers and fills are independent uniform
+units. Conditional on a field value \(z\), the density relative to a
+uniform unit reading \(b\) is \(1+\chi_p(b)\chi_p(z)\), with
+\(\chi_p(0)=0\). Summing over the address gives the stated local density.
+For example, at \(N=35\) the cubic \(x^3+x+1\) has sums \(3,-3\)
+at 5 and 7. To separate denominators, choose independent uniform units
+\(b,u_1,\ldots,u_h\) with \(2^h\ge16(1+\log_2 N)^2\) and transform
+the log densities at \(b\prod u_i^{v_i}\), \(v\in\{0,1\}^h\).
+With probability at least \(7/8\) the native sign vectors are
+nonzero and pairwise distinct. The normalized coefficient for an isolated
+prime is \(\chi_p(b)\operatorname{atanh}(S_p/p)\). If \(p\ge5\),
+\(|S_p|\le2\sqrt p<p\). A nonzero coefficient reveals the denominator
+\(p\) by taking its hyperbolic tangent and rational reconstruction.
+Absolute log error \(1/(16N^2)\) suffices. For fresh uniform \(A,B\)
+the second moment \(\mathbb E S_p^2=p-1\) follows by pairing distinct
+addresses, whose two cubic values are independent uniforms. Thus a
+nonzero sum occurs with probability at least \((p-1)/(4p)\).
+
+For two distinct field addresses the two remaining coefficient variables
+solve an invertible linear system. A repeated address uses the single-site
+likelihood below. For up to four outputs the four unrestricted cubic
+coefficients are handled in the same way using Vandermonde interpolation.
+Condition the leading coefficient \(d\) to be a unit and write the cubic
+as \(g(y)=d y^3+c y^2+b_0 y+a_0\). Away from 3,
+\[
+ x=dy+c/3,\qquad A=db_0-c^2/3,\qquad
+ B=d^2a_0-cdb_0/3+2c^3/27
+\]
+give \(x^3+Ax+B=d^2g(y)\). Divide each square scrambler by \(d\) and
+keep its fill. For fixed \(d,c\) these are bijections of the original
+uniform spaces. At primes exceeding a polynomial cutoff, the chance
+of \(p\mid d\) in the posterior is \(O(1/p)\): each likelihood is at
+most two and the normalization is bounded below by the probability of
+distinct addresses. Below the cutoff one can enumerate field states.
+Higher coefficient and address digits are then uniform and independent,
+and a chosen nonzero scrambler root lifts uniquely.
 
 For a single prescribed unit repeated two to eight times on one
 short Weierstrass cubic, a plane-cubic interpolation and exact sampling
 of its exceptional configurations give the complete coefficient, address
 and scrambler posterior in polynomial expected bit work, including on
-prime-power components. \href{https://github.com/sashakolpakov/wimmelbilder/blob/4f6f9a0df4f969809da4ccbadcb8cbbd8daf2a75/research/2026-12-12-084103-813461Z-hourly-8094b0f6368e/eight-equal-unit-observations-on-one-short-weierstrass-cubic.md}{Eight equal cubic observations}.
+prime-power components.
+Here is the interpolation for the repeated target \(b\). In field
+coordinates \(x_i=bt_i,\ \alpha=b^2A,\ \beta=b^3B\), the signed
+observations are uniform tuples of affine points on
+\(y^2=x^3+\alpha x+\beta\). Nonzero ordinates encode the square
+scramblers \(b^2/y_i\). A zero ordinate leaves its scrambler free.
+For an explicit chart use the plane equation
+\[
+ XY(X-Y)+aX^2+b_1XY+cY^2+dX+eY+g=0.
+\]
+Its three points at infinity supply the origin and the first two marked
+points. Put \(\delta=c^2+b_1c+e\),
+\(y_0=-(ac^2+dc+g)/\delta\), and substitute
+\(X=c+h,\ Y=y_0+vh\). After removing \(h\), and writing
+\(w=v(v-1)h\), obtain
+\[
+ w^2-(B_0+B_1v)w=v(v-1)(C_0+\delta v),\qquad
+ B_0=y_0+a,\quad B_1=2c-2y_0+b_1 .
+\]
+Here \(C_0=2cy_0-y_0^2+2ac+b_1y_0+d\).
+Complete the square and normalize its cubic in \(v\) to short form
+by scaling by \(\delta\) and translating the abscissa. The first two
+marked points have \(v=0,1\) and \(w=B_0+B_1v\). Conversely their
+short coordinates give \(\delta=x_2-x_1\), \(B_0=2y_1/\delta\),
+\(B_1=2(y_2-y_1)/\delta\), \(C_0=3x_1+\delta-B_1^2/4\).
+The two free parameters \(c,y_0\) now recover the six plane coefficients
+by the displayed relations and the defining equation for \(y_0\).
+All these maps work over prime powers when the denominators are units.
+
+For the other \(k-2\le6\) points choose plane positions and solve
+linearly for the first \(k-2\) coefficients in the order of monomials
+\(1,X,Y,X^2,XY,Y^2\), taking all other coefficients uniformly. Retain
+invertible minors, valid inverse coordinates and nonzero ordinates.
+This samples every such augmented tuple equally. Under the desired
+posterior for a fixed curve, at most three affine points have ordinate
+zero, at most two have a specified abscissa, and at most five further
+points are lost per inverse chart. A nonzero quadratic through the
+already exposed rows excludes at most six more points by B\'ezout:
+the plane cubic is birational to the integral short cubic on this chart.
+There are at least \(p-2\sqrt p\) affine points, also for a singular
+short cubic by direct summation at its repeated root. Thus the posterior
+probability \(q_p\) of any exception is at most \(184/p\) for \(p\ge17\).
+At a named prime its exact coin is obtained by proposing a short cubic
+and uniform abscissae and accepting ordinates with probability
+\((1+\chi_p(x_i^3+\alpha x_i+\beta))/2\) per point, retaining the fair
+signs. Its mean cost is bounded for fixed \(k\) by Jensen's inequality
+since the mean affine point count is \(p\).
+After trial division through \(2^{14}(1+\lceil\log_2 N\rceil)\),
+4096 independent uniform residues propose each remaining prime with
+probability \(h_p=1-(1-1/p)^{4096}\ge2048/p\).
+Trial-factor the gcd of their product with \(N\): the number of trial
+divisors is at most \(1+\sum_{p\text{ proposed}}p\), of polynomial mean.
+At a proposed prime use the fixed-gap linear Bernoulli factory
+(\href{https://arxiv.org/abs/1308.1562}{Huber}) for \(q_p/h_p\).
+Its \(O(1/h_p)\) expected \(q_p\)-coin calls are paid with probability
+\(h_p\). An actual exception is drawn by rejection at the retained
+prime, whose probability \(q_p\) likewise pays for the retries.
+On the remaining modulus apply the plane chart and reject failed unit
+tests. Its local acceptance is at least \(1-q_p\), by the equal
+multiplicity of the chart and Jensen's inequality for the point count.
+After the cutoff their product is bounded below. CRT combines the
+branches, including the free digits and the Hensel lifts described above.
 
 \paragraph{Sampling conditioned polynomial coefficients.}
 With \(k\) free coefficients of a monic degree-\(k\) polynomial, interpolation
@@ -3884,13 +4952,65 @@ Suppose each address has an additional probability \(\lambda\) of visiting zero,
 a near-half sign count suffices for the receiver when
 \(k\lambda^2\) is a sufficiently large constant multiple of \(\log N\), while exact forward rejection costs
 \(\exp(O(k\lambda^2))\operatorname{poly}(k,\log N)\) with a small-factor exit. The full-ring tests covered 531,189 coefficient/address pairs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/038b55aa1d713ea62b898cce83bfae0361b48055/research/2026-12-12-083659-376984Z-hourly-67ed2cb9ecf7/conditioning-polynomial-observations-at-hidden-addresses.md}{Polynomial observations at hidden addresses}.
+For clarity, the sparse-zero experiment in the last statement uses
+otherwise independent uniform full-ring addresses. At a prime \(p\),
+interpolation makes the values at distinct field sites independent and
+uniform. For a block \(C\) of equal addresses, of size \(h\), its
+relative likelihood is
+\[
+ W_p(C)=p^{-1}+(1-p^{-1})2^{h-1}
+       {\bf1}_{\{\chi_p(r_i)\text{ constant on }C\}}.
+\]
+The first term comes from a zero value and the second from the matching
+nonzero sign. A partition with \(j\) blocks receives ordinary address
+weight \((p)_j/p^k\) times their likelihood product. At a known prime,
+sum these weights by removing the block containing the first remaining
+label. Its positive and negative counts determine its weight. Binomial
+coefficients count its memberships. The resulting recursion on the two
+sign counts and \(j\) both normalizes and samples the partition in
+polynomial work. For \(p\gg k^2\), the posterior coincidence probability
+is \(O(k^2/p)\): the distinct-address mass is at least
+\(1-\binom{k}{2}/p\), while the expected product of the block bounds
+\(2^{h-1}\) is at most \(\prod_{i<k}(1+i/p)\), by exposing addresses.
+The gcd-ticket construction just given, with \(O(k^2)\) tickets per
+round, identifies the actual exceptional primes. On the complement
+draw distinct addresses and interpolate across the ring. At known
+primes choose the partition and the field values with their displayed
+weights, solve for the coefficients modulo \(p\), then lift coefficients
+and addresses freely. Nonzero scrambler roots lift uniquely.
+
+For the binary-address test \(f(0),f(1)\) are independent uniform values.
+If both have deterministic Jacobi output, the binomial mean for the
+positive fraction is 0, \(1/2\), or 1. A field zero at a prime of odd
+valuation instead supplies a fresh fair sign there. The interval near
+\(3/4\) selects the case of one deterministic positive branch and one
+random branch, up to exponentially small binomial tails. Test \(\gcd(f(0),N)\) and \(\gcd(f(1),N)\) separately to read the exceptional branch. In the sparse-zero model
+the analogous shift of the mean is of order \(\lambda\), giving a
+Chernoff error \(\exp(-\Omega(k\lambda^2))\). A central binomial term
+gives the stated rejection cost after preprocessing small factors.
 
 For hidden addresses \(t_i=U_i^d\) and any positive binary exponent
 \(d\), the prescribed-output sampler also returns the parent units in
 expected \(\operatorname{poly}(k,\log N,\log(2d))\) bit work, using
 random exponent gcds to sample the prime components where two
-or more addresses coincide modulo the base prime. \href{https://github.com/sashakolpakov/wimmelbilder/blob/5e503d7c8a4a04808ac0f310a0d87d58ea9cc95c/research/2026-12-12-084007-064546Z-hourly-4ee529537721/conditioning-polynomial-observations-at-modular-powers.md}{Polynomial observations at modular powers}.
+or more addresses coincide modulo the base prime.
+At \(p\) the address pool has size \(m_p=(p-1)/\gcd(d,p-1)\).
+Replace \((p)_j/p^k\) in the partition formula by
+\((m_p)_j/m_p^k\). To discover small pool sizes use random gcds with
+\(V^{d\operatorname{lcm}(1,\ldots,B)}-1\) for uniform units \(V\)
+and a polynomial \(B\gg k^2\log N\). This selects every prime with
+\(m_p\le B\). For larger pools additional random tests \(V^d=1\)
+of probability \(1/m_p\), repeated \(O(k^2)\) times, dominate the
+true coincidence rate. Thin at discovered primes. Factoring such a
+random selection costs polynomial expected time: for exponent \(e\)
+the inclusion rate is \(a_p=\gcd(e,p-1)/(p-1)\). Fresh gcds for
+the odd part of \(e\) and its successive doublings separate a selected
+pair at rate at least \(\max(a_p,a_q)/2\), using the two-adic order
+when both inclusions are certain. Its initial mass \(a_pa_q\) pays
+for this search. Sum over pairs and stop at recognized prime powers.
+Draw actual unit preimages of previously selected power values by random
+kernel elements (the known prime gives their cyclic kernel order).
+New distinct values come from fresh unit parents.
 
 For a monic quadratic at full-ring addresses, condition on \(k\) copies
 of one unit output \(b\). At a prime \(p\), the posterior odds that
@@ -3905,7 +5025,24 @@ pair split an input with at least two distinct prime divisors with constant
 probability. All 568 finite target-and-count comparisons agreed with the
 discriminant formula. Acquiring the coefficient pair at that last
 observation count remains the factoring step.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/2f2ecc5af8236f552e7ba42c68dbe8ff9bde03bd/research/2026-12-12-083637-159965Z-hourly-2abb012b4712/conditioning-a-monic-quadratic-on-repeated-unit-observations.md}{Repeated observations of a monic quadratic}.
+Completing the square gives \(\sum_x\chi_p(x^2+Ax+B)=p-1\) on the
+discriminant-zero branch and \(-1\) otherwise (count the two factors
+of a nonzero difference of squares). Its prior odds are \(1/(p-1)\).
+Raising the two one-reading likelihoods to the \(k\)-th power gives
+the stated odds. On a dyadic band \(R<p\le2R\) open a search with
+probability \(\min(1,4\lceil\log_2 N\rceil2^k/R)\). Local flags are
+independent and their total probability is below this envelope.
+Using factorial blocks and fast multipoint evaluation, the
+Pollard--Strassen search lists those divisors in \(R^{1/2}\operatorname{poly}(\log N)\) bit operations to find
+all prime factors up to \(2R\). Multiplying by the envelope and summing
+the bands gives the stated \(2^{k/2}\) cost. Within an opened band use
+the exact probability of a nonempty flag set divided by the envelope,
+then its conditional law. A balanced pair instead needs a full
+factorization only with probability \(O(2^k/P)\). The unconditional
+subexponential bound for verified factorization
+(\href{https://doi.org/10.1090/S0894-0347-1992-1137100-0}{Lenstra and
+Pomerance, Theorem 10.5}) is absorbed by \(P^{-\eta}\) in the stated
+subcritical range.
 
 \paragraph{Correlated observations.}
 Let a single uniform unit \(U\bmod n\) supply all \(k\) addresses
@@ -3922,8 +5059,57 @@ At \(k=\lfloor\log_2P-AQ_n\rfloor\), \(A>0\) fixed and \(Q_n=(\log n)^{1/4}(\log
 distinct sites at all primes gives a polynomial-cost approximation. On the
 mixed targets \((b,1,\ldots,1)\) with Jacobi symbol \(-1\), improving its
 total variation by any fixed fraction in quarter-scale work would factor
-the balanced input at that cost. \href{https://github.com/sashakolpakov/wimmelbilder/blob/4e1d61b37b05b7fac57f93a9b06a7d4a3b023f9b/research/2026-12-12-085441-024442Z-hourly-4e6fa1872965/sampling-polynomial-posteriors-on-one-multiplicative-orbit.md}{Sampling polynomial
-posteriors on one multiplicative orbit}.
+the balanced input at that cost.
+For native order \(j<k\) let \(W_j\) be the product of the block
+weights \(W_p(C)\) over positions modulo \(j\). Its unnormalized mass
+is \(\varphi(j)W_j\) for \(j\mid p-1\). Each parent of higher order
+has mass one. Since \(W_j\le2^{k-j}\) and
+\(\sum_{j\ge1}j2^{-j}=2\), the total exceptional mass is at most
+\(2^{k+1}\), giving posterior probability \(O(2^k/p)\) above the
+small-prime cutoff. The dyadic sparse-event algorithm uses the bounded
+factor search of
+\href{https://math.dartmouth.edu/~carlp/hyperI.pdf}{Lenstra, Pila and
+Pomerance}: with a fixed positive probability it finds all prime
+factors through \(R\) in
+\(\exp(O((\log R)^{2/3}(\log\log R)^{1/3}))\) work. To use an
+incomplete list for an exact coin on a band, repeat independent
+verified searches. The running lower estimate of the desired hit
+probability from accumulated primes becomes exact when all primes have
+been found. The expected remaining error decreases geometrically.
+One can correct the list without testing completeness. Write \(t=q/H\)
+for the desired scaled coin, \(H\) for the opening envelope, and
+\(t_0\le t\) for its partial-list value. Since the generic order
+mass is positive, the finite order formula gives a lower bound
+\(F_0\le1-t\) of polynomial bit length: with an untruncated envelope
+\(H\) allow a factor two of slack. If \(H=1\), every rough prime
+has generic posterior probability at least \(2^{-k-4}\).
+For \(\delta=1/(2R)\) amplify the list until its miss probability
+is at most \(\delta F_0/16\). With probability \(1-\delta\) use a
+\(t_0\)-coin. On the \(\delta\) branch trial-divide through \(2R\)
+and use a \(t\)-coin. Following its failure add a success with probability
+\(x=(1-\delta)\mathbb E(t-t_0)/(\delta(1-t))\le1/16\).
+A race between coins of means \((1-\delta)\mathbb E(t-t_0)\)
+and \(\delta(1-t)\) gives \(z=x/(1+x)\). The bounded-gap odds factory
+for \(z/(1-z)\) uses a bounded expected number of race coins
+(equivalently, a fixed-gap linear factory followed by the geometric
+power series). The call probability \(\delta(1-t)\) pays the expected
+race length. The mixture has exactly mean \(t\), and the full
+trial-division branch costs \(O(R)\) trials only with probability
+\(1/(2R)\). Split positive intervals recursively. For two
+children, nominate one fairly using its scaled hit coin, sample the
+other's ordinary status and divide by the number of positive children.
+Given a hit, this gives the correct independent statuses. A node of
+hit probability \(q\) is reached with probability \(q\), cancelling
+its conditional cost proportional to \(1/q\). At each depth only
+\(O(\log n)\) nodes can be positive. The envelope
+\(\min(1,O(2^k\log n/R))\) pays for the factor search on each band.
+The transition at \(R\asymp2^k\log n\) gives the stated bound.
+For a balanced pair use the envelope before a verified full
+factorization. With mixed first target the prime carrying its negative
+sign has the small weight \(p^{-1}\) on the conflicting block, whereas
+the all-positive prime has an order-one term
+\((1-1/p)2^{k-1}\). A mixed gcd of \(U-1\) detects this discrepancy.
+It is absent from the distinct-site approximation.
 
 For the parent \(U\) alone, average the error over independent uniform
 \emph{prescribed} unit readings. A supplier of quarter-scale expected
@@ -3935,8 +5121,26 @@ at an integer \(A\) gives an exact polynomial-in-\(A,k,\log n\) sampler
 for the capped law. Its output law agrees exactly with the true law on
 all but at most \(k\lceil\log_2(2n)\rceil/A\) of the uniform target
 tuples. Finite checks exhausted 552,146 polynomial-parent pairs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/56aa4ab9efa32e28376b855a8db71bd6bb665ffa/research/2026-12-12-085452-245057Z-hourly-1ba78bf3a0a3/factor-recovery-from-posterior-accuracy-on-uniform-unit-readings.md}{Factor recovery from posterior accuracy on uniform unit
-readings}.
+For uniform prescribed readings \(\mathbb E W_j=1\) for each order,
+since a block of size \(h\) is monochromatic with probability
+\(2^{1-h}\). Markov's inequality and a union bound over \(j<k\)
+and \(p\mid n\) give the stated exceptional fraction. Take capped
+weights in the same sparse-event sampler with the polynomial ticket
+envelope \(O(Ak^2/p)\). For the converse, at
+\(k=\lfloor\log_2 p\rfloor\) an order-one block with monochromatic
+target signs has posterior mass bounded below at \(p\). A random target
+makes that block monochromatic with probability \(2^{1-k}\).
+At the least native prime \(p\) take \(k=\lfloor\log_2p\rfloor\)
+and prescribe independent uniform squares. Compared with uniform
+targets, their joint density is at most \(2^{k\omega(n)}\le n\).
+The order-one posterior at \(p\) is at least \(1/18\), while even for
+a pure word it is at most \(3/4\) at any other prime: the order-two
+parent alone has at least half its weight times \(1-1/p'\) at prime \(p'\).
+Thus \(\gcd(U-1,n)\) splits with probability at least \(1/72\).
+Applying the assumed mean error bound to \(n^b\) with \(b\delta>1\)
+makes its cost in total variation on these inputs at most
+\(n\,O(n^{-b\delta})=o(1)\). The likelihood depends only on base-prime signs. Trial the logarithmically many counts
+and verify every proposed split by gcd.
 
 A different prior gives each observation a shared planting decision:
 with rational probability \(\lambda\) its address is zero at every prime,
@@ -3947,8 +5151,48 @@ all physical addresses, with expected work polynomial also in the bit
 length of \(\lambda\). Conversely, a supplier of the physical addresses
 for arbitrary rational \(\lambda\) recovers that prime count with high
 confidence. At degree \(k+1\), one bit testing the Jacobi sign of the constant
-coefficient divided by the target unit also suffices for this count. \href{https://github.com/sashakolpakov/wimmelbilder/blob/7a13e965f3edee4a94e10712d48e190ff0057651/research/2026-12-12-085528-267706Z-hourly-2f914f687ee2/sampling-a-repeated-unit-reading-at-a-sparse-shared-address.md}{Sampling a repeated unit reading at a sparse
-shared address}.
+coefficient divided by the target unit also suffices for this count.
+For a planted subset of size \(h\), put \(m=k-h\) and
+\(W(0)=1,\ W(j)=p^{-1}+(1-p^{-1})2^{j-1}\) for \(j>0\).
+The local partition weight is
+\[
+ Z_p(h)=m!p^{-m}[z^m]
+ \left(\sum_{j=0}^m W(h+j)z^j/j!\right)
+ \left(\sum_{j=0}^m W(j)z^j/j!\right)^{p-1}.
+\]
+The distinguished bin is the field zero. With \(a(h)=\max(h-1,0)\),
+its leading factor across the primes is \(2^{a(h)\omega(n)}\).
+For \(p\gg k^2\), bounding collisions of the remaining \(m\) addresses
+as above gives \(1-1/p\le Z_p(h)/2^{a(h)}\le1+O(k^2/p)\).
+Use the binomial prior weighted by this leading factor and the exact
+small-prime weights. Rare gcd tickets thin the residual factors on
+the rough part. Given \(h\), choose its positions uniformly and sample
+the distinguished-bin partition above. For the count receiver put \(L=\lceil\log_2(2n)\rceil\), take
+\(k=512(L+1)\), and trial-remove primes through
+\(2^{14}(k+1)^2(L+1)\). On the rough residual the product correction
+is within 1 percent of one. At \(\lambda=1/(1+2^j)\), the plant count
+is therefore within this relative tilt of a binomial of parameter
+\(2^w/(2^j+2^w)\), with the zero atom additionally multiplied by
+\(2^w\), where \(w\) is the residual prime count. The returned physical
+zero count agrees except for a fresh collision of probability
+\(O(k^2L/p_{\min})\). A central count from \(0.43k\) to \(0.57k\)
+has probability above \(0.9\) at \(j=w\) and below \(0.1\)
+elsewhere by the binomial tail bound. Test each \(j\le L\).
+For the coefficient-only receiver take \(k=1024(L+1)^2\) and degree
+\(k+1\). Remove perfect squares of the residual by taking square
+roots until it is nonsquare, preserving its prime bases. With any
+plant, the negative Jacobi bit for \(f(0)/b\) vanishes. With no
+plant it is fair up to \(O(k^2L/p_{\min})\) by interpolation at the
+extra site. For a trial count \(j\), choose the rational odds
+\(u=\lambda/(1-\lambda)\) to approximate
+\(\log(1+2^j)/(k2^j)\) with error at most \(10^{-4}/(k2^j)\).
+The positive-to-zero plant odds are within 1 percent of
+\(R_w=((1+2^wu)^k-1)/2^w\). They increase with \(w\).
+Expanding \(k\log(1+2^w u)\) at \(w=j,j\pm1\) gives
+\(0.99<R_j<1.01\), \(R_{j+1}>1.95\) and, for \(j\ge2\),
+\(R_{j-1}<0.75\). Thus a fixed additive tolerance in the observed
+bit frequency identifies the correct \(j\). Repeat each trial at
+logarithmic confidence cost and restore the known small-prime count.
 
 For the single-parent power orbit, if the prescribed readings are in one
 unit square class, the entire vector of ordinary evaluation gcds
@@ -3970,7 +5214,22 @@ components \(c\) is a unit. At \(k\ge\lceil\log_2 n\rceil\), a
 supplier of the two adjacent evaluations \(f(U),f(U^2)\) would instead
 yield a verified split with constant probability on any odd input with
 two distinct prime divisors after small-factor preprocessing.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/bca1a66af2f46882a0e75ca09d41e85c686fb607/research/2026-12-12-090354-574048Z-hourly-1b2755d6a590/joint-evaluation-gcds-and-a-signed-product-on-one-power-orbit.md}{Joint evaluation gcds and a signed product on one power orbit}.
+On a pure block a zero has conditional probability at most \(1/p\).
+A union over positions bounds the chance that a prime needs inspection
+by \(k/p\). The gcd-ticket procedure samples those primes and replays
+their exact local data. Away from the flags let
+\(H_U(X)=\prod_i(X-U^i)\). For a unit \(g\) there the change
+\[
+ f\longmapsto g^2 f+(1-g^2)H_U,\qquad V_i\longmapsto V_i/g
+\]
+preserves monicity and all prescribed readings. Thus the product of
+scramblers of total weight one has uniform unit law, with its evaluation
+product determined as stated. For a binary exponent \(d\), the unit
+roots of \(z^d=c\) at a named base prime number either zero or
+\(\gcd(d,p-1)\). Gcds with \(V^d-1\) propose the requisite components
+as in the independent power-address construction. Replay the full
+valuation there. The cost statement with random \(c\) is an average
+over the supplied shift.
 
 \paragraph{Masses and differences on a single power orbit.}
 At two observations prescribed to be \(1,b\), put
@@ -3991,13 +5250,26 @@ units on all odd inputs, for any fixed \(\delta>0\), would factor at its
 expected quarter-scale cost up to polynomial overhead, by querying at a
 fixed power of the input. Direct enumeration verified 6,027,976 parent
 and quadratic configurations.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4c010d9af813849035798ba31dd36ed65c41ae70/research/2026-12-12-091304-684017Z-hourly-2623dc796ab4/zero-displacement-masses-for-two-polynomial-observations.md}{Zero-displacement masses for two polynomial observations}.
+Indeed the prior displacement of \(f=X^2+aX+b_0\) is
+\((U-U^2)(U+U^2+a)\). The free constant makes its common translate
+uniform. At \(p^e\) this displacement is zero with prior probability
+\((e+1)/p^e\): a uniform unit contributes
+\(\mathbb E\gcd(U-1,p^e)=e+1\). Averaging the two local
+reading likelihoods at equal values gives \(1+(1-1/p)\chi_p(b)\).
+The unconditional joint normalization is \(1+\chi_p(b)/p\).
+Multiplication gives the formula. A Walsh coefficient at an isolated
+prime is, up to sign, half the logarithm of
+\((2p-1)(p-1)/(p+1)=2p-5+6/(p+1)\), strictly increasing with \(p\).
+Random square masks preserve the value while averaging the numerical
+queries. On a fixed power of the input the assumed relative error
+is small enough (by Markov and a union bound) to distinguish consecutive
+primes from this expression. Divisibility tests verify the reconstruction.
 
 For \(k\) observations in one square class, let
 \(\Delta_*=n\operatorname{lcm}(1,\ldots,k)\). One exact draw represents
 both \(U^{a+s\Delta_*}-U^a\) and
 \(f(U^{a+s\Delta_*})-f(U^a)\) for every signed binary \(a,s\).
-The field orders at most \(k\) give zero on their full prime powers.
+Field orders at most \(k\) give zero on their full prime powers.
 Preprocessing costs polynomial expected work on every odd input when
 \(k\ge(1+\delta)\log_2 n\) for fixed \(\delta>0\).
 For distinct balanced primes in \([P,cP]\) with known \(P\), set
@@ -4006,7 +5278,22 @@ factorization of expected cost \(F(n)\) with probability \(O_c(\eta)\).
 Conversely an exact sampler for the gcd of one evaluation difference
 at any supplied nonzero lag yields a verified split in
 \(O_c(1/\eta)\) expected trials, with polynomial extra work per trial.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/32a7a4b38604149319641d6203778ad08ddc3047/research/2026-12-12-091315-408376Z-hourly-055d78c8adc5/signed-differences-at-binary-lags-of-one-power-orbit.md}{Signed differences at binary lags of one power orbit}.
+If the field order divides \(\operatorname{lcm}(1,\ldots,k)\), raising
+further by \(n\) kills the kernel of reduction at every full native
+power. The order-one term alone in the pure-block posterior bounds
+the probability of an order above \(k\) by \(2p/2^k\). Factor only
+on an opening coin with the union bound. After opening, sample the
+exact exceptional set with a conditional nonempty-set correction.
+Conversely, for any nonzero lag \(\Delta\), order one gives an equality
+probability \(\gg2^k/(p+2^k)\). If \(p-1\nmid\Delta\), at least half
+the field parents separate the two tested sites. Their evaluations
+differ with probability bounded below: for long orders their difference
+is a nonconstant affine form in the independent interpolated values.
+For short orders the two occupied blocks are distinct. This yields
+nonequality probability \(\gg p/(p+2^k)\). If \(p-1\mid\Delta\) at
+both primes, the known multiple is itself enough for the usual
+odd-part and successive-squaring gcd test. If at just one, the other
+prime's nonequality suffices.
 
 For the same hidden \(D\), the ratio of the complete Jacobi
 autocorrelations at \(D+a,D+b\) can be sampled exactly for any two
@@ -4022,7 +5309,30 @@ each draw uses \(O(Q_n)\) independent polynomial square classes and
 the total degree, number of draws, and inverse success probability are
 \(\exp(O(Q_n))\) at fixed \(k\) on that input. The urn incurs a factor
 \(\binom{T+2}{2}\) for \(T\) draws after small-prime removal.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/4edc9d1be582ca25065e50eb3b80682a3d26a16b/research/2026-12-12-091557-277441Z-hourly-2c73ebd3869a/jacobi-shift-panels-on-a-shared-polynomial-difference.md}{Jacobi readings of one hidden difference}.
+For instance the complete consecutive-unit count at \(D+1\), divided by
+the count at \(D\), for length \(j\) is
+\[
+ \prod_{p\mid(n,D)}\frac{p-j}{p-1}
+ \prod_{p\mid(n,D+1)}\frac{p-1}{p-j}.
+\]
+Here small prime divisors are handled first so \(j<p\) for the
+remaining primes. At a native unit step exactly \(j\) residue classes
+are forbidden, and at a zero step just one is. The normalized ratio
+is therefore a rational function whose numerator and denominator roots
+are the two disjoint prime sets. Interpolation and rational recovery
+from the integer counts have the stated precision. For nonzero unit
+translates, relative complete sums cancel primes common to the
+denominators. Only roots of one of the queried shifts require a local
+draw. For the search comparison, a P\'olya urn starting with one ball
+of each of \(c\) colours assigns an ordered string of multiplicities
+\(h_i\) probability
+\(1/[\binom{T+c-1}{c-1}\binom{T}{h_1,\ldots,h_c}]\).
+This dominates any unknown iid colour law up to the first binomial
+factor. On unforced parity directions the multiplicative character
+bound for a nonsquare polynomial of degree \(D_0\) contributes
+\(O(D_0/\sqrt p)\) per Fourier coefficient. After small-prime
+removal this pays for the \(2^{O(Q_n)}\) comparisons in a verified
+search. The urn does not simulate an arbitrary exact reading oracle.
 
 Adaptive gcd flags can also be sampled exactly on one draw, with
 the local witnesses at the prime powers reached by a query.
@@ -4035,7 +5345,21 @@ an additional same-draw ratio \(R=V_1/V_2\) would already yield a
 proper divisor from \(\gcd(R^2-1,n)\) with constant probability
 when \(k\ge\lceil\log_2 n\rceil\), after removing small primes and
 testing for prime powers.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/73d5ab285c4486ac37143081b4e2bc9e5eccceca/research/2026-12-12-091815-497332Z-hourly-bca6f3bd0ee4/adaptive-gcd-flags-and-one-retained-product-on-a-power-orbit.md}{Adaptive exact gcd flags and one retained product}.
+To check the adaptive step, give the queries a total budget
+\(B=\sum_P(1+\deg P)\). On a fixed field order, identify coincident
+address variables. Restriction to the full diagonal is still nonzero
+by hypothesis. The remaining independent local block values have
+atoms at most \(2/(p-1)\), so a query vanishes with probability at
+most \(2\deg P/(p-1)\). Conditional on a history of nonvanishing
+queries of this budget, division by \(1-2B/(p-1)\) preserves that
+bound up to a constant at rough primes. The history at each unknown
+prime consists only of these nonvanishings. Use fresh gcd tickets
+dominating this conditional probability, retain the actual flag with
+the bounded-gap coin, and replay to get its exact valuation at the
+full prime power. Homogeneous tests preserve the scrambler symmetry
+above. The ratio of total exponent zero has no such uniformity:
+at order one and nonzero evaluation its square is one for identical
+targets, unlike products of total exponent one.
 
 For an odd nonsquare modulus with a fixed upper bound on the number
 of distinct prime factors, the common-class simulation also allows
@@ -4053,7 +5377,20 @@ The target has positive global Jacobi symbol in both cases. More
 generally, near \(k=\log_2 P\) for distinct balanced primes of size
 \(P\), repeated readings for such a prescribed first target distinguish
 a unit square from a nonsquare at both primes with bounded error.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/437a5b26e30d04abdaa6b142ca077b0c3b6c28a6/research/2026-12-12-092240-639922Z-hourly-2865b8eb8967/variable-observation-counts-in-shared-difference-jacobi-panels.md}{Variable observation counts in shared-difference Jacobi panels}.
+For pure blocks the order-one mass is
+\[
+ \frac{W_1}{p-1+\sum_{j<k,\ j\mid p-1}\varphi(j)(W_j-1)} .
+\]
+In the denominator substitute \(2^{k-j}\) for \(W_j\) when \(j\le K\):
+the relative error in an individual pure block product is at most
+\(j/p\). After scaling by \(2^{k-1}\), the discarded terms are
+\(O((K+2)2^{-K})\), since \(\varphi(j)\le j\).
+The residue table determines the tests \(j\mid p-1\). A multiplicative
+grid determines \(p\) to relative tolerance \(\varepsilon\).
+The uniform error is \(O(\varepsilon+p^{-1}+(K+2)2^{-K})\),
+including at subsequently chosen counts. Enumerating the possible
+descriptions and verifying the final gcd uses no estimated parameter
+as a certificate of a factor.
 
 For any one held word of unit targets, mixing five cases simulates the
 same adaptive polynomial readings for a verified search on an arbitrary
@@ -4067,49 +5404,205 @@ urn serves after multiplying all targets by one public unit and each
 by its own unit square. The resulting bound covers a fixed number of
 supplied words, with a separate urn for each. A growing menu of
 unrelated target words incurs the product of the corresponding costs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/cba61fb1671040dd90da3ea40345d7290acd3662/research/2026-12-12-092500-331561Z-hourly-6809169bcf37/mixed-target-words-in-shared-difference-jacobi-panels.md}{Mixed target words in Jacobi panels of one hidden difference}.
+Explicitly, call a prime collapsed if its two relevant sites coincide
+or their values are forced to the same zero. With probability
+\(1-O(1/p)\) at a rough prime, distinct compatible blocks give a
+difference with the usual character-sum bounds. A single conflicting
+block forces its value to zero, leaving the other block on one signed
+shell. The global cases distinguish collapse at all odd-exponent
+primes, collapse at some prime with at least one odd-exponent prime
+uncollapsed, and no collapse with a free odd-exponent prime. If no
+prime collapses and every odd-exponent prime is on a shell, separate the
+two signs of their product. Common polynomial factors at even-exponent
+primes still cause zero readings. These are included in the small
+exception probability or handled directly when forced. Apply the
+displayed urn bound with five colours. Common scaling of the targets
+by \(g\) multiplies \(D\) by \(g\) through
+\(f\mapsto gf+(1-g)H_U\). Individual square changes are absorbed
+by their scramblers. Neither change requires new mixture weights.
 
 \paragraph{Reading prime sizes from collision rates.}
-Let \(p\) be the least prime divisor and \(Y_k\) the chance of a zero
-Jacobi answer for the evaluation difference at observation count \(k\).
-Use the same \(\lceil\log_2 L\rceil\) uniformly prescribed unit targets
-at the beginning of each word, followed by ones, where \(L\) is the bit
-length of the modulus. After polynomial trial division, with probability
-\(\gg1/L\) only the least prime sees all positive signs. At
-\(h=\lfloor\log_2p\rfloor\), subtracting the two reciprocal rates
-cancels a sum over divisors of \(p-1\) and gives
-\[
-             2^h(Y_h^{-1}-Y_{h+1}^{-1})=p+O(L+h^2).
-\]
-Trying the dyadic bands and verifying divisors costs
-\((1+n^{1/4}\epsilon)\operatorname{poly}(L)\) outside work for
-absolute rate error \(\epsilon\le1/48\). With fresh unit-cost
-indicators, balancing sampling and the divisor search gives the
-conditional bound \(n^{1/6}\operatorname{poly}(L)\).
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/07bc32daed0bddcbc286967306fa4cd93d36ec21/research/2026-12-12-093324-547180Z-hourly-64c58b3189f2/locating-a-prime-factor-from-two-consecutive-orbit-collision-rates.md}{Locating a prime factor from two consecutive orbit collision rates}.
+Let \(n\) be odd and composite, \(L=\operatorname{bitlen}(n)\), and
+\(p\) its least prime factor. Start with a uniform unit \(U\) and an
+independent uniform monic polynomial \(f\) of degree \(k\) modulo \(n\).
+Prescribe unit readings at \(U,\ldots,U^k\). At each prime power a
+unit evaluation is multiplied by a fresh uniform unit square. An
+evaluation divisible by its prime is replaced by a fresh uniform unit.
+Write \(Y_k\) for the conditional probability that
+\((\frac{f(U)-f(U^2)}n)=0\). This event requires equality modulo
+at least one prime, including primes of even multiplicity.
 
-A separate experiment uses \(h+t\) independent monic quadratics on
-one parent. Prescribe \((1,1)\) for \(h\) of them and \((1,b)\) for
-\(t\), taking a fresh uniform \(b\) per draw and normalizing the
-posterior at that target. Let \(M(h,t)\) be the chance that every
-native prime divides the first evaluation difference. Its rise past a
-fixed threshold locates the largest prime to a relative interval of
-width \(O(\log L/(t+1))\). At binary \(t\ge n^{1/4}\), an
-absolute accuracy of \(1/20\) in the mean would suffice for
-factorization with polynomial outside work. Each adjacent ratio
-\(M(h,t)/M(h+1,t)\) already has an exact coin of polynomial expected
-cost. For \(t\ge\max(\lceil n^{1/4}\rceil,1000L)\) one can thus
-return a uniform height in \([1,\lceil10(t+1)(L+1)\rceil]\) and
-the bit that its ratio coin failed. Conditional on failure, at least
-three quarters of the height distribution lies in windows from which
-a native prime can be recovered. The unconditional failure probability
-is \(O(\omega(n)/(tL))\). Efficient sampling of the conditional
-height, or evaluating the absolute mean across a long interval of
-heights, remains open. Enumeration checked 44,186 quadratic-parent
-pairs. With supplied factors, the binary-height example at \(t=2^{64}\)
-located the largest prime in a two-integer window on each of three
-inputs.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/c10e048029a4eb6bba1647cdcb062fdb6c856238/research/2026-12-12-094049-918741Z-hourly-27c520a7ecda/a-largest-prime-threshold-for-repeated-quadratic-readings.md}{A largest-prime threshold for repeated quadratic readings}.
+Trial-divide through \(100(L+1)^3\), checking primality separately.
+For the remaining case, fix the same \(m=\lceil\log_2L\rceil\)
+independent uniform units as the first \(m\) targets of every word
+and prescribe ones thereafter. At \(h=\lfloor\log_2p\rfloor>m\),
+the probability that only \(p\) sees all targets as squares is
+\(2^{-m}(1-2^{-m})^{\omega(n)-1}\gg1/L\), by CRT. Consider such a
+word at \(k=h,h+1\). At a prime \(\ell\), a parent of field order \(d\)
+groups the addresses by index modulo \(d\). Distinct groups have
+independent uniform field evaluations before observation, by
+interpolation. A group of \(c\) visits whose target signs agree has
+relative likelihood \(\ell^{-1}+(1-\ell^{-1})2^{c-1}\).
+A group with both signs has likelihood \(1/\ell\). The zero evaluation
+contributes \(1/\ell\) in both cases. These field weights apply at
+every prime power because an odd-prime unit squareclass is determined
+by its residue sign.
+
+Let \(\alpha_p(k)\) be the posterior probability of parent one
+modulo \(p\). For \(d<k\) let \(W_d\) be the product of the \(d\)
+group likelihoods at \(p\). For \(d\ge k\) all groups are singletons.
+There are \(\varphi(d)\) parents of order \(d\mid p-1\). Thus
+\[
+ \alpha_p(k)^{-1}
+ =\frac{p-1+\sum_{d\mid p-1,\ d<k}\varphi(d)(W_d-1)}{W_1}
+ =(p-1)2^{1-k}+\sum_{d\mid p-1}\varphi(d)2^{1-d}
+       +O(p^{-1}+k^2 2^{-k}).
+\]
+Indeed \(1-d/p\le W_d/2^{k-d}\le1\).
+After division by \(2^{k-1}\) these relative errors sum to \(O(1/p)\).
+The subtracted ones and the tail \(d\ge k\) cost \(O(k^2 2^{-k})\).
+The same bounds give \(\alpha_p(k)\ge1/12\) in the two bands.
+
+At any \(\ell\ne p\), orders with a mixed group have combined
+unnormalized weight \(O(2^k/\ell)\). Parents of order at least \(k\)
+give normalizer at least \(\ell-1-k^2\). All other orders have
+distinct first two sites whose field values have largest atom at most
+\(2/(\ell-1)\). At \(p\) parent one forces equality and every other
+parent obeys that same atom bound. A union bound gives
+\(0\le Y_k-\alpha_p(k)\ll L/p\). The divisor sum cancels between
+consecutive reciprocals, leaving
+\[
+            2^h(Y_h^{-1}-Y_{h+1}^{-1})=p+O(L+h^2).
+\]
+Try every \(m<h\le\lfloor L/2\rfloor\). Clamp estimates of the two
+rates to \([1/16,1]\). Absolute rate error \(\epsilon\le1/48\) adds
+\(O(2^h\epsilon)\) to the search radius. The linear divisor lattice
+in the noisy-window argument above checks a block of
+\(2^{\lfloor h^2/L\rfloor}\) consecutive integers in this dyadic
+band in polynomial bit work. Since \(h-h^2/L\le L/4\), division
+verification and fresh target words give expected outside work
+\((1+n^{1/4}\epsilon)\operatorname{poly}(L)\).
+The supplier's cost is separate. With \(s\) fresh independent unit-cost
+indicators at each count, the two sample means on the correct band
+have simultaneous error \(O(s^{-1/2})\) with constant probability.
+Balancing \(s+n^{1/4}/\sqrt s\) gives the conditional
+\(n^{1/6}\operatorname{poly}(L)\) bound. Full factorization uses the
+same supplier on the recursive inputs.
+
+\paragraph{All prime divisors in a shared-parent reading.}
+In a second experiment write \(L=\lceil\log_2(2n)\rceil\) and take
+positive integers \(h,t\). Each draw begins with one fresh uniform
+unit \(b\). On a \emph{single} uniform parent \(U\), start \(h+t\)
+independent monic quadratics and condition on the two unit readings
+at \(U,U^2\): prescribe \((1,1)\) for the first \(h\) quadratics and
+\((1,b)\) for the other \(t\). Normalize at the given \(b\) before
+averaging over it. For the first quadratic set \(D=f(U)-f(U^2)\).
+Let \(M(h,t)\) be the probability of \(D^L=0\bmod n\), i.e., that
+\emph{every} prime divisor divides \(D\).
+
+At \(\ell\mid n\) write \(u_\ell=2-1/\ell\),
+\(\delta_\ell=(2\ell-1)/\ell^2\),
+\(w_+=u_\ell^{h+t}\), and \(w_-=u_\ell^h\ell^{-t}\). The exact
+product is
+\[
+ c_{\ell,\pm}=\delta_\ell+(1-\delta_\ell)
+       \frac{w_\pm}{\ell-2+w_\pm},\qquad
+ m_\ell=(c_{\ell,+}+c_{\ell,-})/2,\qquad
+ M(h,t)=\prod_{\ell\mid n}m_\ell .
+\]
+Parent one has relative weight \(w_\pm\) for the two signs of \(b\)
+and forces equality. The remaining \(\ell-2\) parents have weight one.
+At their distinct sites the first quadratic has probability \(1/\ell\)
+at zero and \(2/\ell\) at each nonzero square in the field. Summing
+squared atom masses gives \(\delta_\ell\). The signs of the fresh
+\(b\) are independent and fair across prime divisors, giving the
+product also at repeated powers.
+
+After removing primes through 11 and handling primes and perfect
+powers, let \(P\) be the largest remaining prime factor. The
+negative-sign odds for parent one against the other parents equal
+\(u_\ell^{h-H_t(\ell)}\), where
+\[
+ H_t(x)=\frac{t\log x+\log(x-2)}{\log(2-1/x)},\qquad
+ H_t'(x)\asymp (t+1)/x\quad(x\ge5).
+\]
+For the derivative use \((\log(2-1/x))'=1/[x(2x-1)]\) and
+\(\log x/((2x-1)\log(2-1/x))<1/2\).
+The product increases with \(h\).
+For \(h\le H_t(P)-10\), the negative sign at \(P\) forces
+\(M<0.60\). For \(h\ge H_t(P)+8\log(20L)\), each local factor
+exceeds \(1-1/(20L)\), giving \(M>0.95\).
+Search the integer heights through \(K=\lceil10(t+1)(L+1)\rceil\)
+at threshold \(0.76\), using zero as the virtual lower endpoint.
+Even with absolute mean error \(1/20\), bisection confines \(H_t(P)\)
+to an interval of length \(O(\log(2L))\). Independent noisy bits
+suffice after averaging to a further error \(1/20\) with high joint
+confidence. The derivative bound converts this to relative width
+\(O(\log(2L)/(t+1))\) in each dyadic prime band. The divisor lattice
+gives outside work
+\[
+ \left(1+\frac{n^{1/4}\log(2L)}{t+1}\right)
+                  \operatorname{poly}(L,\log(t+1)).
+\]
+Guarded logarithms with \(O(L+\log(t+1))\) bits allow outward
+rounding of the inverse interval by a constant number of sites.
+Thus an absolute-mean supplier at binary \(t\ge n^{1/4}\) leaves
+polynomial outside work. If each supplied bit instead costs
+\((h+t)\operatorname{poly}(L)\) to generate, taking
+\(t=\lceil n^{1/8}\rceil\) gives \(n^{1/8}\operatorname{poly}(L)\)
+total work under that hypothesis.
+
+An adjacent ratio has a different cost. To approximate
+\(M(h,t)/M(h+1,t)\) to relative error \(2^{-j}\), first remove the
+small primes, then list prime divisors with \(H_t(\ell)\) within
+\(O(j+\log(2L))\) of \([h,h+1]\), using the same divisor lattice.
+If \(t\le100(j+L+1)\), scan every band instead. Otherwise the
+positive-sign collision rate is within \(n(9/5)^{-t}\) of one at
+both heights. At an omitted prime both negative-sign rates are
+exponentially close in their distance from the transition to the
+same value, either \(\delta_\ell\) or one. Each \(m_\ell\) is then
+bounded below by an absolute constant. Taking a large enough
+constant in the window makes the sum of omitted log-ratio changes
+\(O(2^{-j})\). Evaluate the factors at the listed and removed primes
+by logarithms of the odds, allowing guard bits for their binary
+multiplicities. This gives the deterministic work bound
+\[
+ \left(1+n^{1/4}\min\{1,(1+j+L)/(t+1)\}\right)
+               \operatorname{poly}(L,j,\log(h+t+1)).
+\]
+Compare certified intervals for the ratio to a uniform binary fraction.
+The probability of needing the next precision after \(j\) bits is
+\(O(2^{-j})\). In particular, each adjacent ratio has an exact coin
+in polynomial expected bit work at \(t\ge n^{1/4}\).
+
+Now take \(t\ge\max(\lceil n^{1/4}\rceil,1000L)\). Draw a uniform
+\(h\in[1,K]\) and record whether the adjacent coin failed. Write
+\(d_h=1-M(h,t)/M(h+1,t)\). Telescoping and the two threshold bounds
+give
+\[
+ 1/3<1-M(1,t)/M(K+1,t)\le\sum_{h=1}^K d_h
+  \le\log(M(K+1,t)/M(1,t))=O(\omega(n)),
+\]
+where \(m_\ell(1,t)\ge0.49\) gives the upper estimate. For the
+negative-sign odds \(x=u_\ell^{h-H_t(\ell)}\), one increment changes
+the parent-one probability by
+\((u_\ell-1)x/((1+x)(1+u_\ell x))\le2u_\ell^{-|h-H_t(\ell)|}\).
+The corresponding positive-sign change is \(O(nu_\ell^{-t-h})\).
+Summing these tails shows that heights farther than
+\(C(L+\log(t+2))\) from every native center contribute less than
+\(1/12\) to \(\sum d_h\) for sufficiently large absolute \(C\).
+Thus, conditional on failure, at least three quarters of the heights
+give an inverse window containing a prime divisor, verifiable in
+polynomial work. Unconditionally, failure has probability between
+\(1/(3K)\) and \(O(\omega(n)/K)\). Efficient access to the absolute
+mean or to this conditional height distribution on an unfactored
+input remains open.
+
+Enumeration of 44,186 monic-quadratic and unit-parent pairs checked
+the product calculation on \(n=9,15,25,35\). With factors supplied to
+evaluate the absolute means, at \(t=2^{64}\) bisection located the
+largest prime in a two-integer window for each of \(1009\cdot1013\),
+\(17^2\cdot31\cdot53\), and \(13\cdot65537\cdot1000003\).
 
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
