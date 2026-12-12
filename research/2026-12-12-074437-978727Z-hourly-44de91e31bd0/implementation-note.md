@@ -1,0 +1,3 @@
+# Coverage check before numerical comparisons
+
+The first program stopped at its preliminary assertion that one of the six declared shifts has a *negative resonant* harmonic. They do test negative integers in the complete harmonic reference, as requested in the original protocol, but their retained resonance lists contain only zero or positive values of h+j. No Gram comparison or numerical score had yet been computed. I added the seventh shift h=−2·11·13·17·19+9, for which j=−9 gives a negative even harmonic divisible by every private prime. All six original shifts and all other settings are retained.
