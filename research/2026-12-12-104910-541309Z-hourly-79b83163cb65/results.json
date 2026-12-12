@@ -1,0 +1,24 @@
+{
+  "phase": {
+    "checks": 105,
+    "maximum_discrepancy": 4e-16
+  },
+  "policies": [
+    {
+      "crossing": false,
+      "energy_checks": 191,
+      "energy_pass": true,
+      "maximum_energy_discrepancy": 6.94e-18,
+      "transcripts": 1225,
+      "unequal": 0
+    },
+    {
+      "crossing": true,
+      "energy_checks": 208,
+      "energy_pass": true,
+      "maximum_energy_discrepancy": 6.94e-18,
+      "transcripts": 1225,
+      "unequal": 595
+    }
+  ]
+}
