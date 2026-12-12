@@ -1,0 +1,25 @@
+{
+  "by_prime": {
+    "257": {
+      "largest_alternating_mixed": 1.52587890625e-05,
+      "largest_common_error": 0.0017263702029842055
+    },
+    "1009": {
+      "largest_alternating_mixed": 6.319373248770663e-06,
+      "largest_common_error": 0.003891218821313544
+    },
+    "12289": {
+      "largest_alternating_mixed": 1.986659830878154e-08,
+      "largest_common_error": 0.0010089828463873403
+    }
+  },
+  "paired_fixture": {
+    "b": 17,
+    "nonsquare_exact": "530519067525094913/132680417416134328217763",
+    "nonsquare_zero_probability": 3.998473006466305e-06,
+    "p": 1009,
+    "q": 1013,
+    "square_exact": "5677558386973384486028/12966267890890970740461",
+    "square_zero_probability": 0.43787143954984675
+  }
+}
