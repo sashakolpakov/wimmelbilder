@@ -3950,6 +3950,28 @@ confidence. At degree \(k+1\), one bit testing the Jacobi sign of the constant
 coefficient divided by the target unit also suffices for this count. \href{https://github.com/sashakolpakov/wimmelbilder/blob/7a13e965f3edee4a94e10712d48e190ff0057651/research/2026-12-12-085528-267706Z-hourly-2f914f687ee2/sampling-a-repeated-unit-reading-at-a-sparse-shared-address.md}{Sampling a repeated unit reading at a sparse
 shared address}.
 
+For the single-parent power orbit, if the prescribed readings are in one
+unit square class, the entire vector of ordinary evaluation gcds
+\(\gcd(f(U^i),n)\) has an exact sampler in expected polynomial bit work
+for every written \(k\). It also gives the transcripts on each prime-power component
+where an evaluation vanishes modulo the base prime. Let \(C\) be the
+product of the remaining prime powers. For binary signed weights with \(\sum_i c_i=1\),
+the scrambler product \(T=\prod_i V_i^{c_i}\) is uniform modulo \(C\)
+among its units and the matching evaluation product is
+\((\prod_i r_i^{c_i})T^{-2}\). The same
+expected polynomial bound covers joint gcds of \((f(U)-f(U^2))^d-1\)
+with \(n\) for positive binary exponents \(d\), charging only their bit
+lengths. More generally the shift \(1\) may be any supplied \(c\bmod n\)
+in an exact algorithm whose expected cost is polynomial when averaged over
+uniform \(c\). Trial-factoring \(\gcd(c,n)\) identifies the components
+requiring a direct local draw; the expected number of trial divisors is at most
+\(1+\sum_{p\mid n}p\Pr[p\mid c]=1+\omega(n)\). On the remaining
+components \(c\) is a unit. At \(k\ge\lceil\log_2 n\rceil\), a
+supplier of the two adjacent evaluations \(f(U),f(U^2)\) would instead
+yield a verified split with constant probability on any odd input with
+two distinct prime divisors after small-factor preprocessing.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/bca1a66af2f46882a0e75ca09d41e85c686fb607/research/2026-12-12-090354-574048Z-hourly-1b2755d6a590/joint-evaluation-gcds-and-a-signed-product-on-one-power-orbit.md}{Joint evaluation gcds and a signed product on one power orbit}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
