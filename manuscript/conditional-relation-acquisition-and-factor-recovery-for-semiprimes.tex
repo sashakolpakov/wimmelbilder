@@ -8733,6 +8733,74 @@ and 749 padded residue cells to the physical quantile law. Four
 rectangles on a 239-bit semiprime also matched direct native lattice
 counts, with grading factors supplying the endpoints and aligned frames.
 
+\paragraph{Conditioning on full first residues.}
+Use the same physical rank at the address \(nm-1\) on \(nm,3nm\)
+across any written pads \(m\) preserving the native least prime
+\(p\). For \((n,6)=1\) put \(q=n/p\), \(s=(p-1)/2\), and
+\(V=\{2qU\}\). The two site residues are
+\(\lfloor m x\rfloor,\lfloor m y\rfloor\), where
+\(x=\{sV\}\) and \(y=\{(s-1)V\}\). One uniform \(x\) supplies the
+whole vector of first residues by integer arithmetic on the common
+denominator. Prescribing any compatible vector leaves \(x\) uniform
+on its specified half-open interval \(I=[a,b)\). At fixed \(x\),
+\(y\) is uniform on \((j+\{(s-1)x\})/s\), \(0\le j<s\).
+For a rational cut \(t\), put \(u=\{st\}\) and
+\(G(z)=u\lfloor z\rfloor+\min(\{z\},u)\). Its exact conditional
+CDF equals
+\[
+ \frac{1}{s}\left(\lfloor st\rfloor+
+ \frac{G((s-1)b)-G((s-1)a)}{(s-1)(b-a)}\right).
+\]
+Its displacement from \(t\) is at most
+\(\min\{1/s,1/[4s(s-1)(b-a)]\}\). Use one retained independent
+uniform ticket for all written second cuts, which may depend on the
+first outputs. Ordered trial division through \(R\) is needed only
+when this ticket comes within \(O(1/R)\) of a cut. Summing over
+dyadic \(R\) gives polynomial expected bit work, independent of the
+probability of the specified first vector. When \(2\) or \(3\)
+divides \(n\), the short reciprocal scan gives the actual gap
+endpoints and a common integer denominator samples the original
+rank directly. On a 239-bit input, 33 conditional reports including
+a first vector of probability \(n^{-2}\) used 1,660 trial divisions.
+Separate direct native checks verified 10,616 conditional CDF values.
+
+A single signed binary harmonic \(k\) of the second circle
+coordinate has conditional grid size \(s/\gcd(s,k)\). Small grid
+sizes are testable without the factors. For each candidate size
+\(t\le H\) test the exponent \(2t|k|\) at random unit bases by gcd
+and a halving ladder. The result is either a verified divisor or a
+certificate that no native prime predecessor divides this exponent.
+If all tests certify exclusions, each ordinary interval mass for
+\(\{k y\}\) differs from its length by at most \(1/H\).
+The case \(k=0\) is deterministic. Doubling \(H\) near a retained
+ticket boundary gives the exact label or a native factor in
+polynomial expected time. A semiprime split completes the original
+label. This statement concerns one supplied harmonic and a written
+interval partition. Direct checks covered 1,950 sampler calls. On a
+239-bit input, all sixteen public tests with 257- or 1,025-bit
+harmonics certified the original-ticket outcome with 1,248 exponent
+exclusions in total.
+
+The following count limits one route to finding such a factor.
+Draw native primes independently in \([X,2X]\) and write
+\(L=\log X\), \(Q=L^{1/4}(\log L)^{3/4}\).
+For any band-fixed polynomial menu of size, aggregate degree and
+total coefficient length \(\exp(O(Q))\), except on a fraction
+\(\exp(-(1-o(1))\sqrt L)\) of inputs, each native predecessor
+has a prime divisor \(r>\exp(\sqrt L)\) missing all listed nonzero
+polynomial values. Rankin's bound removes smooth predecessors, and
+the written contents remove only \(O(\exp(O(Q)))\) possible large
+primes. For the remaining predecessor prime \(r\mid p-1\),
+a listed value \(F(pq)\) equals \(F(q)\bmod r\), so its roots
+occupy at most \(\deg F\) classes. A union bound covers all
+input-dependent selections from the written menu. It also bounds the
+specified sign or gcd hits from fresh uniform bases, since testing
+a divisor of an exponent can succeed at a prime only in its small
+root subgroup. In the largest finite band 1,278 of 32,640 pairs
+had a listed exponent covering the smaller predecessor. This
+estimate leaves other ways of constructing exponents on a supplied
+input open.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

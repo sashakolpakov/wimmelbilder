@@ -1,0 +1,27 @@
+{
+  "exhaustive_exclusion_table_sha256": "8097f499b9b4a0e2a7f82f6f54156ec8036e595b77024460c0bce6dff3072703",
+  "max_stage": 8,
+  "minimum_unit_pass_terminal_fraction": "1/2",
+  "sampler_work": {
+    "certified_labels": 2,
+    "exclude_pass_exits": 412,
+    "exclusion_passes": 1970,
+    "exclusion_retries": 75,
+    "factor_assisted_labels": 943,
+    "factor_pass_exits": 1483,
+    "perfect_power_exits": 270,
+    "public_constant": 195
+  },
+  "totals": {
+    "exact_endpoint_hits": 1527,
+    "exact_grid_partitions": 1800,
+    "exponent_cases": 110,
+    "general_factor_returns": 810,
+    "literal_grid_histograms": 600,
+    "perfect_power_controls": 7,
+    "public_constant_labels": 195,
+    "same_ticket_labels": 945,
+    "sampler_calls": 1950,
+    "unit_passes": 20080
+  }
+}

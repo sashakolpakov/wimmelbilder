@@ -1,0 +1,9 @@
+# Registered controls for conditional physical divisor-gap coordinates
+
+This protocol is fixed before implementing the checker. Use exact rational arithmetic and Python's standard library. In all controls the first residue refers to the physical first site of each pad and all observations use one rank. Known factors may enter only the independent reference and the large-input stopping bound.
+
+1. Use native composites 25, 35, 49, 77, 125 and 245. Include unit pad 1, pad equal to a native least prime or its power, repeated pads, and at least one larger prime. Enumerate small joint first-residue cells in each chosen panel. Test the integrated conditional CDF at 0, 1, rational cuts with denominators 3, 7 and the pad sizes. Obtain truth independently by partitioning the original common rank at the native site rounding points, or equivalently by counting complete cycles of their known affine floors. Include empty and endpoint-only first fibers.
+2. Exercise the implemented sampler on at least 100 seeded calls over these six natives, with cuts selected using the realized first outputs. Verify every ticket label independently against the native formula or the exact native enumeration. Record numbers of ordered-trial repairs and public clearance decisions, and which conditionings have positive probability.
+3. Use one specified 239-bit balanced fixture from the earlier published quantile checks. Supply only the integer and prime-preserving pads from its powers; use the two listed grading primes solely to audit the same returned tickets afterwards. Include 32 fresh calls, all exposed first residues, a few cuts depending on these residues, and an additional prescribed rare first vector. Record actual division counts and repair exits. No benchmarking or complexity inference from this fixture.
+
+Base PRNG seeds 202612121 and 202612122. Print canonical deterministic JSON. No external dependencies.

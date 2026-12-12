@@ -1,0 +1,89 @@
+[
+  {
+    "X": 128,
+    "direct_vs_crt_checks": 8280,
+    "least_hit_witnesses_at_B_11": {
+      "root": 167,
+      "smooth": 190
+    },
+    "least_hits_by_exponent": [
+      0,
+      24,
+      1,
+      40,
+      40,
+      0,
+      27,
+      6,
+      46,
+      48,
+      0,
+      27,
+      4,
+      46,
+      48
+    ],
+    "pairs": 276,
+    "pairs_with_either_hit": 108,
+    "pairs_with_least_hit": 67,
+    "primes": 23
+  },
+  {
+    "X": 512,
+    "direct_vs_crt_checks": 85500,
+    "least_hit_witnesses_at_B_11": {
+      "root": 770,
+      "smooth": 654
+    },
+    "least_hits_by_exponent": [
+      0,
+      80,
+      5,
+      159,
+      147,
+      0,
+      96,
+      18,
+      196,
+      194,
+      0,
+      94,
+      21,
+      204,
+      210
+    ],
+    "pairs": 2850,
+    "pairs_with_either_hit": 481,
+    "pairs_with_least_hit": 337,
+    "primes": 75
+  },
+  {
+    "X": 2048,
+    "direct_vs_crt_checks": 979200,
+    "least_hit_witnesses_at_B_11": {
+      "root": 3588,
+      "smooth": 1273
+    },
+    "least_hits_by_exponent": [
+      0,
+      271,
+      21,
+      567,
+      437,
+      0,
+      305,
+      58,
+      744,
+      566,
+      0,
+      317,
+      76,
+      803,
+      696
+    ],
+    "pairs": 32640,
+    "pairs_with_either_hit": 1879,
+    "pairs_with_least_hit": 1278,
+    "primes": 255
+  }
+]
