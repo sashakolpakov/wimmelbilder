@@ -1,0 +1,52 @@
+{
+  "rerun_directory": "/private/tmp/conic-height-quinary-reproduction-20261212-CyOpEZ",
+  "copied_before_run": [
+    "conic_height_panel.py",
+    "protocol.txt",
+    "seeds.json"
+  ],
+  "invocation": "python3 conic_height_panel.py",
+  "bytewise_original_comparisons": {
+    "conic_height_panel.py": "94c7d5b347d185df16c261ba26471f2b4ff420609a4870695beb51534805d008",
+    "protocol.txt": "eb30002e9f5ad7eb5d535fc81e88c07259582e0ea1a3b79ee522ffdb562e4869",
+    "seeds.json": "5ae8c6628e555e9b2927b2303412b84acdab2a7633daeb36ca7f0db5a622d9ae",
+    "results.json": "e7cd5a538a7f982bff6c6f3d6de5266715deb83675d2928ecbcb255a93bc8a84"
+  },
+  "verified_witnesses": 1536,
+  "independently_recounted": [
+    {
+      "N": 1147,
+      "n_per_arm": 256,
+      "errors": [
+        0,
+        0
+      ],
+      "interval_mean": 0.08076139602476715,
+      "uniform_mean": 0.06786129404794272,
+      "difference": 0.012900101976824424
+    },
+    {
+      "N": 3127,
+      "n_per_arm": 256,
+      "errors": [
+        0,
+        0
+      ],
+      "interval_mean": 0.08213083928014435,
+      "uniform_mean": 0.07427438420820758,
+      "difference": 0.007856455071936774
+    },
+    {
+      "N": 8633,
+      "n_per_arm": 256,
+      "errors": [
+        0,
+        0
+      ],
+      "interval_mean": 0.08665013653959984,
+      "uniform_mean": 0.08143611381316783,
+      "difference": 0.0052140227264320105
+    }
+  ],
+  "simultaneous_radius": 0.13675211011257693
+}
