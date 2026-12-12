@@ -1,0 +1,32 @@
+{
+  "title": "Frozen native-blind tagged two-prime helper experiment",
+  "frozen_utc": "2026-12-12T03:14:17.822553+00:00",
+  "native_inputs": [
+    77,
+    143,
+    225,
+    899,
+    1155,
+    1763,
+    4087,
+    21353
+  ],
+  "selection": "A fixed increasing eight-integer demonstration panel, chosen before this run. It includes21353 from the held-out conic discussion, four additional scales, a repeated-prime-power composite225, and a multisuport composite1155. Only these plain integers enter the generator; their factorizations are neither provided nor requested.",
+  "rows_per_native_input": 1,
+  "tag_prime": 17,
+  "private_rng_seed": 202612120311,
+  "helper_rng_seed": 202612120317,
+  "private_input": "Draw t by rejection from1..N-1 using only the private RNG until gcd(t,N)=1; pass c=t*t modN to the generator, never t or the private RNG. Proper gcds encountered by unit rejection are not counted as conic hits.",
+  "generator": "A and B each consist of exactly2distinct primes1mod8. Construct A using targeta=cmodN,1mod8T, random unit residueb=1mod8 with Jacobi(TN,b)=1, and primes in b and a/b modulo8TN. Construct B using modulus8TNA and target cmodN,1mod8TA, additionally requiring b square at each known prime of A. This makes each B prime split at A and TN. Use deterministic upward AP prime search from multiplier1, skip previous helpers. Validate every congruence, primality and Legendre condition.",
+  "regular_conic": "Use PARI qfsolve on diag(A,B,-1), after addprimes of the four known helper primes. Normalize the returned point by its integer content, then test every coordinate gcd with N. Record failures/timeouts, no resampling after a conic outcome.",
+  "signed_conic": "If time permits, independently use known helper square roots and public lineu=vmodTN to construct the index2ABTN certificate lattice for A*u^2-B*v^2=TN*w^2. Use only positive-definite qflllgram/qfminim, NOT qfsolve on a form containing TN, so no internal native factorization is requested. Verify the exact rational identity; report any native nonunit coordinate and whether the normalized ratio is well-defined and equals1. No blanket preservation claim if native content cancels.",
+  "caps": {
+    "residue_attempts_per_helper_pair": 512,
+    "AP_prime_candidates_per_prime": 4096,
+    "primality_batch_size": 64,
+    "PARI_call_seconds": 8,
+    "total_seconds": 180
+  },
+  "reporting": "All8rows retained. Report generated sizes, search effort, failed conditions/caps, normalized regular seed coordinates, coordinate gcds and any-coordinate hit counts; signed outcome separate. Small prime AP search is an illustrative numerical algorithm, with no target-cost or all-input density claim. Record log moduli and helper coefficient bit lengths.",
+  "scope": "This is the initially requested T=17,prime1mod8 protocol. The later tag-free3mod8 variant is a different experiment and will not change these rows or settings."
+}

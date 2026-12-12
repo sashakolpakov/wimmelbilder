@@ -1,0 +1,326 @@
+{
+  "source_sha256": "e88a044b8c086b54349dfcd2340c0fde03ce705f41fc6434e775d4b231c2ae44",
+  "corrected_engine_sha256": "c52db82d53c0bbd1dd64196721e9be83ba242e7727c14e9ed010981be8b85c9a",
+  "script_sha256": "573585a8051dba6790a05c896020cf58ccdee7a7e82e5bf571c15fcfd529aba6",
+  "elapsed_seconds": 1.1673722499981523,
+  "correction": "The initial check serialized PARI qfminim's real approximation to the minimum norm. The corrected engine returns v^T diag(A,B,TN)v as an exact integer, computed from the same lattice vector. All helper pairs, public squares and native inputs are frozen; no source or regular-seed selection was rerun.",
+  "rows": [
+    {
+      "index": 0,
+      "N": 77,
+      "public_square": 67,
+      "A": 379738657,
+      "B": 4167284679537547128706366673,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          -58482647770649,
+          822,
+          -31465042580848745
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -58482647770649,
+          822,
+          -31465042580848745
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          11
+        ],
+        "any_coordinate_hit": true,
+        "positive_norm": 2597579567443904633693358744538574114,
+        "hermite_bound": 4142930251190881915594945665061485625498,
+        "helper_certificate_roots": {
+          "mod_A": 169493452,
+          "mod_B": 1735491921842180406989869406
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 77,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 1,
+      "N": 143,
+      "public_square": 53,
+      "A": 7094534929,
+      "B": 379526802407527070941183829057,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          -2081617342426093,
+          -129315,
+          3167798710031622596
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -2081617342426093,
+          -129315,
+          3167798710031622596
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 61483095061590268212090742320486037689842,
+        "hermite_bound": 13091256651307690757098317937254288634555486,
+        "helper_certificate_roots": {
+          "mod_A": 4654640561,
+          "mod_B": 75403014347466456329250149664
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 143,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 2,
+      "N": 225,
+      "public_square": 76,
+      "A": 2440635601,
+      "B": 954625093383569963331633277801,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          39489647295968491,
+          -777884,
+          29051942884965250813
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          39489647295968491,
+          -777884,
+          29051942884965250813
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 7612011701959636727132969688709074083001362,
+        "hermite_bound": 17823673712177161567508082916672443489517650,
+        "helper_certificate_roots": {
+          "mod_A": 211958124,
+          "mod_B": 908857383671401312834452363349
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 225,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 3,
+      "N": 899,
+      "public_square": 226,
+      "A": 556514598553,
+      "B": 3224400536626479489788746151438402633,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          -29078266571315928686,
+          -11774481,
+          -39240251192323251464795
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -29078266571315928686,
+          -11774481,
+          -39240251192323251464795
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 941116925584188392147070440205448836130627138191176,
+        "hermite_bound": 54848424205584446046576091154569642518150546127037734,
+        "helper_certificate_roots": {
+          "mod_A": 123809178847,
+          "mod_B": 2596283268980578641965067845757027844
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 899,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 4,
+      "N": 1155,
+      "public_square": 676,
+      "A": 606249705121,
+      "B": 1719269312716188979307070170760639601,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          22506765333183581086,
+          10657591,
+          -75463629103194161644871
+        ],
+        "integer_content": 7,
+        "primitive_point": [
+          3215252190454797298,
+          1522513,
+          -10780518443313451663553
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 614197015243070093789784847777536150287310895693832,
+        "hermite_bound": 40931376799194781220597340956151827176887092148233670,
+        "helper_certificate_roots": {
+          "mod_A": 285471625496,
+          "mod_B": 651031596252569190288190269440068411
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 496,
+        "ratio_equals_prescribed_one": false,
+        "ratio_minus_one_gcd": 165,
+        "mixed_ratio_hit": true
+      }
+    },
+    {
+      "index": 5,
+      "N": 1763,
+      "public_square": 264,
+      "A": 982769179649,
+      "B": 1980518232392177771384731808675629201,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          89730137330369381330,
+          -56927917,
+          -223291316034387930380371
+        ],
+        "integer_content": 17,
+        "primitive_point": [
+          5278243372374669490,
+          -3348701,
+          -13134783296140466492963
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          41
+        ],
+        "any_coordinate_hit": true,
+        "positive_norm": 15825527275133805338876672844911272547135892300632200,
+        "hermite_bound": 116670645959522264244641512717671638460742430425773958,
+        "helper_certificate_roots": {
+          "mod_A": 572805288826,
+          "mod_B": 595254305877396362907202172123418582
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 1763,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 6,
+      "N": 4087,
+      "public_square": 766,
+      "A": 36044441586193,
+      "B": 210913818819295980094088637346160640757073,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          -75196240723991530996681,
+          -971494217,
+          261515789282829645851393912
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -75196240723991530996681,
+          -971494217,
+          261515789282829645851393912
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 407624760211789389831040923788042819825200622909815617975746,
+        "hermite_bound": 1056396348904737659425689309693988325652501366804163975861262,
+        "helper_certificate_roots": {
+          "mod_A": 4794372887295,
+          "mod_B": 63612987824261341017830176599433133503368
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 4087,
+        "mixed_ratio_hit": false
+      }
+    },
+    {
+      "index": 7,
+      "N": 21353,
+      "public_square": 10227,
+      "A": 170151763967401,
+      "B": 273682950823776688284493741563787474576124689,
+      "status": "PASS",
+      "signed_seed": {
+        "raw_point": [
+          4162715108008781776708591,
+          -1638164040,
+          -78096618772006927721740836841
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          4162715108008781776708591,
+          -1638164040,
+          -78096618772006927721740836841
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 5896846595821785774216335429358912170550521750669973161050089362,
+        "hermite_bound": 33808197488714242955612884600281028383801946519309934261762340578,
+        "helper_certificate_roots": {
+          "mod_A": 24919234972527,
+          "mod_B": 60082463318112655563040878542421522093664321
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 21353,
+        "mixed_ratio_hit": false
+      }
+    }
+  ],
+  "summary": {
+    "verified": 8,
+    "coordinate_hits": 2,
+    "mixed_ratio_hits": 1
+  }
+}

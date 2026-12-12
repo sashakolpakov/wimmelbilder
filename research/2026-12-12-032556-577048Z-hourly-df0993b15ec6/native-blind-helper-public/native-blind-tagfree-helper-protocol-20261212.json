@@ -1,0 +1,25 @@
+{
+  "title": "Separately frozen tag-free 3mod8 helper smoke experiment",
+  "frozen_utc": "2026-12-12T03:18:18.121829+00:00",
+  "native_inputs": [
+    143,
+    225,
+    1155,
+    21353
+  ],
+  "selection": "Fixed four-member subset declared before this distinct run, containing a semiprime, repeated-power input, multi-support input and the heldout21353. No native factorizations are supplied.",
+  "tau": 1,
+  "rows_per_native_input": 1,
+  "private_rng_seed": 202612120331,
+  "helper_rng_seed": 202612120333,
+  "generator": "A and B each are products of exactly2distinct primes3mod8. Every helper prime has Legendre(N,p)=+1. A=cmodN and1mod8. For B use targetcmodN,1mod8,-1modA; first prime residue is square at both A primes, so the second is nonsquare at both. Consequently(B/r)=-1 at each r|A and(A/s)=+1 at each s|B. Search upward in each chosen AP with fixed finite caps.",
+  "evaluation": "PARI qfsolve only on regular diag(A,-B,-1), given the four known helper primes. Signed A*u^2-B*v^2=N*w^2 uses the public lineu=vmodN, known helper roots, and positive-lattice SVP, with exact norm serialization. Test raw content, primitive coordinate gcds and primitive native ratio when defined; no qfsolve containingN, no factor(N).",
+  "caps": {
+    "residue_attempts_per_pair": 512,
+    "AP_prime_candidates_per_prime": 4096,
+    "batch_size": 64,
+    "PARI_call_seconds": 8,
+    "total_seconds": 120
+  },
+  "scope": "New illustrative native-blind generation, independent seeded private inputs and generator coins. It does not change the initial tagged protocol or results and makes no asymptotic prime-search/success claim."
+}

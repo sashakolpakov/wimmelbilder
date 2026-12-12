@@ -1,0 +1,721 @@
+{
+  "protocol_sha256": "814b31db4b635c16e334e10f66ff4602e43adcdbea5adce6fbfdf60fa8ad5ee6",
+  "script_sha256": "1600b1b37f1c1ef2e04eda61fee3fa91815e173a147a4f54fc717c7f736cc170",
+  "elapsed_seconds": 3.553921583108604,
+  "rows": [
+    {
+      "index": 0,
+      "N": 77,
+      "T": 17,
+      "public_square": 67,
+      "private_unit_draws": 1,
+      "private_root_commitment": "c36236e83007bffb35b54a6fc1adca07a09459ac19bbfca2f578beedfbb1416d",
+      "status": "generated",
+      "generator": {
+        "A": 379738657,
+        "B": 4167284679537547128706366673,
+        "helper_primes": [
+          17489,
+          21713,
+          111178308496201,
+          37482893344073
+        ],
+        "A_bits": 29,
+        "B_bits": 92,
+        "search_modulus_bits": [
+          14,
+          42
+        ],
+        "unit_class_attempts": [
+          4,
+          13
+        ],
+        "AP_searches": [
+          {
+            "class": 7017,
+            "modulus": 10472,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 769,
+            "modulus": 10472,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 3809481661393,
+            "modulus": 3976623216104,
+            "first_multiplier": 1,
+            "winning_multiplier": 27,
+            "candidates_through_winner": 27,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 1693284399137,
+            "modulus": 3976623216104,
+            "first_multiplier": 1,
+            "winning_multiplier": 9,
+            "candidates_through_winner": 9,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -10081339723444,
+          5499,
+          405719928579796555
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -10081339723444,
+          5499,
+          405719928579796555
+        ],
+        "coordinate_gcds": [
+          11,
+          1,
+          1
+        ],
+        "any_coordinate_hit": true
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.49016879219561815
+    },
+    {
+      "index": 1,
+      "N": 143,
+      "T": 17,
+      "public_square": 53,
+      "private_unit_draws": 1,
+      "private_root_commitment": "515c384bfc213650ac89fd624de1b63cef249e3bf6c3e73a8b3ed8be513baeae",
+      "status": "generated",
+      "generator": {
+        "A": 7094534929,
+        "B": 379526802407527070941183829057,
+        "helper_primes": [
+          126433,
+          56113,
+          176214493519577,
+          2153777449443241
+        ],
+        "A_bits": 33,
+        "B_bits": 99,
+        "search_modulus_bits": [
+          15,
+          47
+        ],
+        "unit_class_attempts": [
+          3,
+          5
+        ],
+        "AP_searches": [
+          {
+            "class": 9745,
+            "modulus": 19448,
+            "first_multiplier": 1,
+            "winning_multiplier": 6,
+            "candidates_through_winner": 6,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 17217,
+            "modulus": 19448,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 38239978220385,
+            "modulus": 137974515299192,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 84159719955361,
+            "modulus": 137974515299192,
+            "first_multiplier": 1,
+            "winning_multiplier": 15,
+            "candidates_through_winner": 15,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -288757975562216,
+          30341,
+          30674647256245683771
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -288757975562216,
+          30341,
+          30674647256245683771
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.41150720813311636
+    },
+    {
+      "index": 2,
+      "N": 225,
+      "T": 17,
+      "public_square": 76,
+      "private_unit_draws": 2,
+      "private_root_commitment": "3e9cba174aec5d808ad52400d8ff4147a91189e61a73418ccf965e2aa1d7d11f",
+      "status": "generated",
+      "generator": {
+        "A": 2440635601,
+        "B": 954625093383569963331633277801,
+        "helper_primes": [
+          73849,
+          33049,
+          892175781196913,
+          1069996645843577
+        ],
+        "A_bits": 32,
+        "B_bits": 100,
+        "search_modulus_bits": [
+          15,
+          47
+        ],
+        "unit_class_attempts": [
+          11,
+          21
+        ],
+        "AP_searches": [
+          {
+            "class": 12649,
+            "modulus": 30600,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 2449,
+            "modulus": 30600,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 70657837900313,
+            "modulus": 74683449390600,
+            "first_multiplier": 1,
+            "winning_multiplier": 11,
+            "candidates_through_winner": 11,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 24428354375177,
+            "modulus": 74683449390600,
+            "first_multiplier": 1,
+            "winning_multiplier": 14,
+            "candidates_through_winner": 14,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          181425730984024,
+          -18675,
+          -20328923089641751849
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          181425730984024,
+          -18675,
+          -20328923089641751849
+        ],
+        "coordinate_gcds": [
+          1,
+          225,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.4259574171155691
+    },
+    {
+      "index": 3,
+      "N": 899,
+      "T": 17,
+      "public_square": 226,
+      "private_unit_draws": 1,
+      "private_root_commitment": "f864e2e641fd171cb24e1d9d7d66944724cb7c1a56df514da3455f42f9e9138e",
+      "status": "generated",
+      "generator": {
+        "A": 556514598553,
+        "B": 3224400536626479489788746151438402633,
+        "helper_primes": [
+          1397881,
+          398113,
+          2949401627457811769,
+          1093238881611962257
+        ],
+        "A_bits": 40,
+        "B_bits": 122,
+        "search_modulus_bits": [
+          17,
+          56
+        ],
+        "unit_class_attempts": [
+          2,
+          11
+        ],
+        "AP_searches": [
+          {
+            "class": 52977,
+            "modulus": 122264,
+            "first_multiplier": 1,
+            "winning_multiplier": 11,
+            "candidates_through_winner": 11,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 31321,
+            "modulus": 122264,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 23608489726000113,
+            "modulus": 68041700877483992,
+            "first_multiplier": 1,
+            "winning_multiplier": 43,
+            "candidates_through_winner": 43,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 4571667572218385,
+            "modulus": 68041700877483992,
+            "first_multiplier": 1,
+            "winning_multiplier": 16,
+            "candidates_through_winner": 16,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -179651991547387792,
+          -91899,
+          -212586112727834191173265
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -179651991547387792,
+          -91899,
+          -212586112727834191173265
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.4177423338405788
+    },
+    {
+      "index": 4,
+      "N": 1155,
+      "T": 17,
+      "public_square": 676,
+      "private_unit_draws": 3,
+      "private_root_commitment": "c9b4ad937e6f19a263572b188f4b2e3b60ef78dd62d4dd874c2796d8069bbb2f",
+      "status": "generated",
+      "generator": {
+        "A": 606249705121,
+        "B": 1719269312716188979307070170760639601,
+        "helper_primes": [
+          1304321,
+          464801,
+          796189061456012449,
+          2159373189041450449
+        ],
+        "A_bits": 40,
+        "B_bits": 121,
+        "search_modulus_bits": [
+          18,
+          57
+        ],
+        "unit_class_attempts": [
+          8,
+          3
+        ],
+        "AP_searches": [
+          {
+            "class": 47681,
+            "modulus": 157080,
+            "first_multiplier": 1,
+            "winning_multiplier": 8,
+            "candidates_through_winner": 8,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 150641,
+            "modulus": 157080,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 34351432012759009,
+            "modulus": 95229703680406680,
+            "first_multiplier": 1,
+            "winning_multiplier": 8,
+            "candidates_through_winner": 8,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 64319708072503489,
+            "modulus": 95229703680406680,
+            "first_multiplier": 1,
+            "winning_multiplier": 22,
+            "candidates_through_winner": 22,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -709022316951678845,
+          54744,
+          556706279001921214305619
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -709022316951678845,
+          54744,
+          556706279001921214305619
+        ],
+        "coordinate_gcds": [
+          5,
+          3,
+          1
+        ],
+        "any_coordinate_hit": true
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.4839254580438137
+    },
+    {
+      "index": 5,
+      "N": 1763,
+      "T": 17,
+      "public_square": 264,
+      "private_unit_draws": 1,
+      "private_root_commitment": "45ab82e7d2885123b0d65ca041b56eed6b1d10031188811400680cb2b8b0a8ac",
+      "status": "generated",
+      "generator": {
+        "A": 982769179649,
+        "B": 1980518232392177771384731808675629201,
+        "helper_primes": [
+          839617,
+          1170497,
+          3302876830210378249,
+          599634298886655049
+        ],
+        "A_bits": 40,
+        "B_bits": 121,
+        "search_modulus_bits": [
+          18,
+          58
+        ],
+        "unit_class_attempts": [
+          2,
+          3
+        ],
+        "AP_searches": [
+          {
+            "class": 120313,
+            "modulus": 239768,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 211425,
+            "modulus": 239768,
+            "first_multiplier": 1,
+            "winning_multiplier": 4,
+            "candidates_through_winner": 4,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 3964420885238201,
+            "modulus": 235636600666081432,
+            "first_multiplier": 1,
+            "winning_multiplier": 14,
+            "candidates_through_winner": 14,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 128361097554492185,
+            "modulus": 235636600666081432,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          395314001981900592,
+          110605,
+          -421674101555167948159381
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          395314001981900592,
+          110605,
+          -421674101555167948159381
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.4228090001270175
+    },
+    {
+      "index": 6,
+      "N": 4087,
+      "T": 17,
+      "public_square": 766,
+      "private_unit_draws": 1,
+      "private_root_commitment": "1ec362c416a5251a2775c6c5da02bd1579e2159519e6c177d8224bc527165c4d",
+      "status": "generated",
+      "generator": {
+        "A": 36044441586193,
+        "B": 210913818819295980094088637346160640757073,
+        "helper_primes": [
+          3375577,
+          10678009,
+          1370802121999706695633,
+          153861608057345207681
+        ],
+        "A_bits": 46,
+        "B_bits": 138,
+        "search_modulus_bits": [
+          20,
+          65
+        ],
+        "unit_class_attempts": [
+          1,
+          15
+        ],
+        "AP_searches": [
+          {
+            "class": 40585,
+            "modulus": 555832,
+            "first_multiplier": 1,
+            "winning_multiplier": 6,
+            "candidates_through_winner": 6,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 117201,
+            "modulus": 555832,
+            "first_multiplier": 1,
+            "winning_multiplier": 19,
+            "candidates_through_winner": 19,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 8445646209602420465,
+            "modulus": 20034654055736827576,
+            "first_multiplier": 1,
+            "winning_multiplier": 68,
+            "candidates_through_winner": 68,
+            "batch_candidates_evaluated": 128
+          },
+          {
+            "class": 13619029667187414649,
+            "modulus": 20034654055736827576,
+            "first_multiplier": 1,
+            "winning_multiplier": 7,
+            "candidates_through_winner": 7,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -71824880459177772644,
+          -2019821,
+          1022940261594369938754150429
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -71824880459177772644,
+          -2019821,
+          1022940261594369938754150429
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.4299027919769287
+    },
+    {
+      "index": 7,
+      "N": 21353,
+      "T": 17,
+      "public_square": 10227,
+      "private_unit_draws": 2,
+      "private_root_commitment": "0d29b64655921bf33ea9e4ddf7b717a1d9e7ad630b9b1f167c347389f206cf55",
+      "status": "generated",
+      "generator": {
+        "A": 170151763967401,
+        "B": 273682950823776688284493741563787474576124689,
+        "helper_primes": [
+          21105401,
+          8062001,
+          37844501939356567584089,
+          7231775734883138145401
+        ],
+        "A_bits": 48,
+        "B_bits": 148,
+        "search_modulus_bits": [
+          22,
+          69
+        ],
+        "unit_class_attempts": [
+          1,
+          1
+        ],
+        "AP_searches": [
+          {
+            "class": 777345,
+            "modulus": 2904008,
+            "first_multiplier": 1,
+            "winning_multiplier": 7,
+            "candidates_through_winner": 7,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 2253985,
+            "modulus": 2904008,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 291223572422805100281,
+            "modulus": 494122083775444243208,
+            "first_multiplier": 1,
+            "winning_multiplier": 76,
+            "candidates_through_winner": 76,
+            "batch_candidates_evaluated": 128
+          },
+          {
+            "class": 314066562026918740489,
+            "modulus": 494122083775444243208,
+            "first_multiplier": 1,
+            "winning_multiplier": 14,
+            "candidates_through_winner": 14,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -1040835130255504863392,
+          -982095,
+          21173141863372183227124225433
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -1040835130255504863392,
+          -982095,
+          21173141863372183227124225433
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "error": "AssertionError()",
+        "traceback": "Traceback (most recent call last):\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 162, in main\n    try:row['signed_seed']=signed_seed(N,T,gen)\n                           ~~~~~~~~~~~^^^^^^^^^\n  File \"/tmp/native-blind-tagged-helper-experiment-20261212.py\", line 130, in signed_seed\n    assert norm==sum(w*x*x for w,x in zip((A,B,C),raw)) and 0<norm<=2*A*B*C\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "elapsed_seconds": 0.46743666706606746
+    }
+  ],
+  "scope": "Fixed finite native-blind helper search. AP prime searches and supplied-helper preprocessing are numerically priced, not assumed quarter-scale; no factor(N) call or qfsolve of a form containing N.",
+  "summary": {
+    "attempted": 8,
+    "generated": 8,
+    "regular_verified": 8,
+    "regular_hits": 2,
+    "signed_verified": 0,
+    "signed_coordinate_hits": 0,
+    "signed_mixed_ratio_hits": 0
+  }
+}

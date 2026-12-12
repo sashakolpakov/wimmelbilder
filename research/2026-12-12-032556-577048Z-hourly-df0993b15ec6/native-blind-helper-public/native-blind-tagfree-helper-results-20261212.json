@@ -1,0 +1,478 @@
+{
+  "protocol_sha256": "d99cdcca14ecb4189866f71c9ce3f27630f71395ddce84b646d9c5fa4955f389",
+  "script_sha256": "7e35387299d808bede8cf1596cad2b844d6654e33dd90e042c73b3136cc8fcea",
+  "utility_engine_sha256": "c52db82d53c0bbd1dd64196721e9be83ba242e7727c14e9ed010981be8b85c9a",
+  "elapsed_seconds": 1.5827213330194354,
+  "rows": [
+    {
+      "index": 0,
+      "N": 143,
+      "tau": 1,
+      "public_square": 100,
+      "private_root_commitment": "bfe485f2d0a4f70a05fffdbe6fad41df6e73df39eb41cf923fc41d9f44e01fa0",
+      "private_unit_draws": 1,
+      "generator": {
+        "A": 9714233,
+        "B": 15390713388091365183817,
+        "helper_primes": [
+          4139,
+          2347,
+          41379650227,
+          371939185171
+        ],
+        "A_bits": 24,
+        "B_bits": 74,
+        "search_modulus_bits": [
+          11,
+          34
+        ],
+        "unit_class_attempts": [
+          5,
+          1
+        ],
+        "AP_searches": [
+          {
+            "class": 707,
+            "modulus": 1144,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 59,
+            "modulus": 1144,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 8040402571,
+            "modulus": 11113082552,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 5207460955,
+            "modulus": 11113082552,
+            "first_multiplier": 1,
+            "winning_multiplier": 33,
+            "candidates_through_winner": 33,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          14317765369,
+          256,
+          31348947028051
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          14317765369,
+          256,
+          31348947028051
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "raw_point": [
+          531712982916,
+          -6463,
+          121284486436195
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          531712982916,
+          -6463,
+          121284486436195
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 5492790576713821773380116152096,
+        "hermite_bound": 42759567104007738751534243865246,
+        "helper_certificate_roots": {
+          "mod_A": 5527455,
+          "mod_B": 9256991016899601036806
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 143,
+        "mixed_ratio_hit": false,
+        "raw_content_native_gcd": 1
+      },
+      "status": "generated"
+    },
+    {
+      "index": 1,
+      "N": 225,
+      "tau": 1,
+      "public_square": 64,
+      "private_root_commitment": "6af55df44afd03ea6d15302227f1b5cc45658b6a4633ace1d1b2f681c864b6f7",
+      "private_unit_draws": 1,
+      "generator": {
+        "A": 27732889,
+        "B": 38660400284161848854689,
+        "helper_primes": [
+          6779,
+          4091,
+          408753995387,
+          94581094547
+        ],
+        "A_bits": 25,
+        "B_bits": 76,
+        "search_modulus_bits": [
+          11,
+          36
+        ],
+        "unit_class_attempts": [
+          3,
+          22
+        ],
+        "AP_searches": [
+          {
+            "class": 1379,
+            "modulus": 1800,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 491,
+            "modulus": 1800,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 9400393787,
+            "modulus": 49919200200,
+            "first_multiplier": 1,
+            "winning_multiplier": 8,
+            "candidates_through_winner": 8,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 44661894347,
+            "modulus": 49919200200,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          63563858227,
+          -252,
+          -331052682043495
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          63563858227,
+          -252,
+          -331052682043495
+        ],
+        "coordinate_gcds": [
+          1,
+          9,
+          5
+        ],
+        "any_coordinate_hit": true
+      },
+      "signed_seed": {
+        "raw_point": [
+          -632825956007,
+          4168,
+          -215350222357421
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -632825956007,
+          4168,
+          -215350222357421
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 22212307488558046966318798575122,
+        "hermite_bound": 482474065399303055544840224934450,
+        "helper_certificate_roots": {
+          "mod_A": 15,
+          "mod_B": 13801316208098527203649
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 225,
+        "mixed_ratio_hit": false,
+        "raw_content_native_gcd": 1
+      },
+      "status": "generated"
+    },
+    {
+      "index": 2,
+      "N": 1155,
+      "tau": 1,
+      "public_square": 1024,
+      "private_root_commitment": "c988769209b15ec36cc66111c0bc9a8dc2196625f99737de66618d2f5c02f24b",
+      "private_unit_draws": 1,
+      "generator": {
+        "A": 754921729,
+        "B": 219459071447746914445195249,
+        "helper_primes": [
+          53003,
+          14243,
+          12953015838163,
+          16942700772523
+        ],
+        "A_bits": 30,
+        "B_bits": 88,
+        "search_modulus_bits": [
+          14,
+          43
+        ],
+        "unit_class_attempts": [
+          1,
+          7
+        ],
+        "AP_searches": [
+          {
+            "class": 6803,
+            "modulus": 9240,
+            "first_multiplier": 1,
+            "winning_multiplier": 5,
+            "candidates_through_winner": 5,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 5003,
+            "modulus": 9240,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 5977539062203,
+            "modulus": 6975476775960,
+            "first_multiplier": 1,
+            "winning_multiplier": 1,
+            "candidates_through_winner": 1,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 2991747220603,
+            "modulus": 6975476775960,
+            "first_multiplier": 1,
+            "winning_multiplier": 2,
+            "candidates_through_winner": 2,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -563459070985,
+          1041,
+          -1361450758494616
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -563459070985,
+          1041,
+          -1361450758494616
+        ],
+        "coordinate_gcds": [
+          5,
+          3,
+          1
+        ],
+        "any_coordinate_hit": true
+      },
+      "signed_seed": {
+        "raw_point": [
+          -328610915850782,
+          591103,
+          -64738699234003271
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -328610915850782,
+          591103,
+          -64738699234003271
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 163040648155748312302574561929056009992,
+        "hermite_bound": 382707914039376234095052126901807353510,
+        "helper_certificate_roots": {
+          "mod_A": 17397414,
+          "mod_B": 216343223171892051390932687
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 1155,
+        "mixed_ratio_hit": false,
+        "raw_content_native_gcd": 1
+      },
+      "status": "generated"
+    },
+    {
+      "index": 3,
+      "N": 21353,
+      "tau": 1,
+      "public_square": 15478,
+      "private_root_commitment": "936800f38f47fdb82423e0095f5b6f05d363c57c854ef21874f1f814681cdd08",
+      "private_unit_draws": 1,
+      "generator": {
+        "A": 678379764817,
+        "B": 10923901488084313891529272907957501921,
+        "helper_primes": [
+          1284083,
+          528299,
+          2128731793205802467,
+          5131647642483539563
+        ],
+        "A_bits": 40,
+        "B_bits": 124,
+        "search_modulus_bits": [
+          18,
+          57
+        ],
+        "unit_class_attempts": [
+          1,
+          3
+        ],
+        "AP_searches": [
+          {
+            "class": 88315,
+            "modulus": 170824,
+            "first_multiplier": 1,
+            "winning_multiplier": 7,
+            "candidates_through_winner": 7,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 15827,
+            "modulus": 170824,
+            "first_multiplier": 1,
+            "winning_multiplier": 3,
+            "candidates_through_winner": 3,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 42827984194016723,
+            "modulus": 115883544945099208,
+            "first_multiplier": 1,
+            "winning_multiplier": 18,
+            "candidates_through_winner": 18,
+            "batch_candidates_evaluated": 64
+          },
+          {
+            "class": 32771664899174411,
+            "modulus": 115883544945099208,
+            "first_multiplier": 1,
+            "winning_multiplier": 44,
+            "candidates_through_winner": 44,
+            "batch_candidates_evaluated": 64
+          }
+        ],
+        "all_primality_and_congruence_checks_pass": true
+      },
+      "regular_seed": {
+        "raw_point": [
+          -1210727494264680059,
+          258051,
+          516705336068402471596384
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          -1210727494264680059,
+          258051,
+          516705336068402471596384
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false
+      },
+      "signed_seed": {
+        "raw_point": [
+          339793181275828333907,
+          -84637736,
+          57845788844141134199383
+        ],
+        "integer_content": 1,
+        "primitive_point": [
+          339793181275828333907,
+          -84637736,
+          57845788844141134199383
+        ],
+        "coordinate_gcds": [
+          1,
+          1,
+          1
+        ],
+        "any_coordinate_hit": false,
+        "positive_norm": 156650649432751594223040487343946834750570407621188466,
+        "hermite_bound": 316475107267563677304337555106253714529694996798894642,
+        "helper_certificate_roots": {
+          "mod_A": 356212485355,
+          "mod_B": 3536460191594953070237130378069905706
+        },
+        "raw_native_line_verified": true,
+        "native_factorization_requested": false,
+        "native_ratio": 1,
+        "ratio_equals_prescribed_one": true,
+        "ratio_minus_one_gcd": 21353,
+        "mixed_ratio_hit": false,
+        "raw_content_native_gcd": 1
+      },
+      "status": "generated"
+    }
+  ],
+  "summary": {
+    "attempted": 4,
+    "generated": 4,
+    "regular_verified": 4,
+    "regular_coordinate_hits": 2,
+    "signed_verified": 4,
+    "signed_coordinate_hits": 0,
+    "signed_mixed_ratio_hits": 0
+  },
+  "scope": "Separate frozen four-input smoke experiment. Plain native inputs, private-root RNG separated from generator. Only known helper primes are supplied to regular qfsolve; signed construction is a certificate-lattice SVP, with no native factorization requested. No asymptotic rate or target-cost prime search is inferred."
+}
