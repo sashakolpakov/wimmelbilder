@@ -2967,6 +2967,81 @@ all-input step is to produce those odd-order relations with a
 sufficient probability and bit-cost bound.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/64325c3fdfd00353dd86740303dcfdf0944e5cd5/research/2026-12-12-050333-807275Z-hourly-e0161f379805/haar-ideal-samples-private-norm-primes-and-odd-order-relations.md}{Uniform norm sampling, signed subset products and the conditional factor test}.
 
+\paragraph{Prescribing or reusing a split prime.}
+Let \(N=pq\) with distinct primes above three. In the orders of
+discriminant \(-8N\) and \(-24N\), one can prescribe a primitive
+ideal \(B\) by the orientations and factorization of its split primes,
+with \(\mathrm{Nm}(B)\le N^{1/4-\varepsilon}\). An exact uniform
+sampler returns a reduced ideal divisible by \(B\), with factored norm
+at most \(\sqrt{sN}\) for \(s=2,6\), respectively. An anchor supplied by an ideal lattice alone gives the
+same law and a factored cofactor norm. On an order
+selected by the acceptance procedure, valid adaptive requests have
+polynomial expected bit cost averaged over that selection.
+On a favorable order the inner-cap samples are within
+\(N^{-c_\varepsilon}\) of uniform modulo squares. Even if an earlier
+prime is deliberately prescribed again, a fresh simple prime gives a
+triangular unit minor in the sampled norm vectors with high probability
+at the stated sampling budget.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a58181536f0bf9a8fcde871b89768e25b52e6e05/research/2026-12-12-051301-487522Z-hourly-81a81e7b5d22/prescribed-split-ideals-in-reduced-forms-and-their-genus-classes.md}{Prescribed split ideals, genus distribution and the fresh-prime estimate}.
+
+For a different construction, translate a single uniform class by all
+integral ideals of norm at most \(\exp(aQ_N)\) and reduce each translate.
+With probability \(1-O(e^{-Q_N})\) on the selected order, any two
+reduced norms sharing a prime above \(\exp(K(a)Q_N)\) have identical
+oriented ideal factors above \(\exp(aQ_N)\). After direct native gcd
+tests, successive halving of the recorded multiplication relations adds
+only synchronized ramified classes.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a19ef8470e2343dac13b53fa44369cb116e73b1b/research/2026-12-12-051058-309736Z-hourly-51384287c74b/shared-large-primes-in-translates-of-a-reduced-ideal.md}{Shared-prime estimate for small translates and its signed row lattice}.
+
+A paired computation instead reused a prime of the immediately preceding
+Hensel complement, with reversed orientation, as a factor of the next
+anchor. It used the same eight exploratory fixtures as the earlier
+study and identical budgets of 20 slots and eight offsets per slot.
+The rule reused a prime in 65 of 152 post-initial slots. Both arms
+selected all 20 rows on each input. In all 16 matrices every nonzero
+Smith factor was one. The ordinary and recycling arms found 15,234
+and 8,204 equal-square word pairs, respectively. Integer row-span
+membership explained every one as an ordinary class equality, and
+neither arm produced a proper native gcd.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/b399143cc07f68478ba83795b53e375bb07fd831/research/2026-12-12-051123-034995Z-hourly-2b1785b2f514/recycling-split-primes-in-hensel-complement-anchors.md}{Frozen protocol, per-fixture counts, primary outputs and independent replay}.
+
+\paragraph{One odd-order relation after a prime twist.}
+For the same semiprimes, two admissible random prime twists of
+\(O(\log N)\) bits and an acceptance race give \(k\) independent uniform
+classes in one held order in \(k\operatorname{poly}(\log N)\) expected
+bit operations. The twists use a negative Jacobi symbol and specified
+residues modulo eight. These conditions make the kernel of the native
+sign map on involutions intersect the square subgroup trivially.
+Given one verified nonzero integer relation selected using only
+the public odd-order keys, the helper data, acceptance indicators and
+independent coins, divide the relation coefficients by their common
+power of two. The resulting word on the private classes is uniform in
+the Sylow two-subgroup. Its terminal involution splits \(N\) with
+conditional probability at least \(1/2\), counting the identity as a
+failure. The unresolved step is acquiring a relation with the required
+probability and bit cost.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4ce8aa1ea66c199d18b0d8bf624ba57a4a7ff41e/research/2026-12-12-051607-613134Z-hourly-f22c64c9d8fa/one-public-odd-order-relation-after-an-effective-prime-twist.md}{Effective prime twists and the one-relation theorem}.
+
+A second construction obtains two distinct admissible primes
+\(\ell\le2N^{1/4+\varepsilon}\), or a proper gcd, in expected
+\(\operatorname{poly}_\varepsilon(\log N)\) bit operations for fixed
+\(0<\varepsilon<1/4\). In these orders every reduced leading norm is
+\(O(N^{5/8+\varepsilon/2})\), including the norm of a representative
+of a public odd-order key. The estimate bounds the size of an integer
+a subsequent relation method may have to factor.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/068e5f351ba2750f3de86461f78f238c0c657831/research/2026-12-12-052003-441576Z-hourly-06bf90244ea7/shrinking-prime-twists-from-factored-quadratic-ideal-norms.md}{Smaller admissible twists from factored ideal norms}.
+
+A separate fixed-exponent pilot used six new 48-bit and six new 64-bit
+moduli. It took the smallest admissible prime in one arm and used
+discriminant \(-8N\) as a control. With twelve draws per arm per input,
+the odd part of \(\operatorname{lcm}(1,\ldots,1000)\) verified a relation
+on 36 of 144 prime-twist draws and 24 of 144 control draws.
+The corresponding numbers of splitting draws were 26 and 22,
+on three and two inputs respectively. In each arm the relations were
+concentrated on whole inputs, with every key on those inputs passing
+the same exponent test.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/e317e7104510d53343f1031c21eaed7ee93ab25d/research/2026-12-12-051945-746338Z-hourly-ac41f6eca7c5/one-fixed-odd-order-test-on-twelve-fresh-semiprimes.md}{Twelve-input protocol, per-fixture results and independent ideal-arithmetic replay}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
