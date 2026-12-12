@@ -1,8 +1,6 @@
 # Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization: Reductions, Algorithms, and Obstructions
 
-*A Distilled Synthesis of the `wimmelbilder` Development (Original repository copyright © 2026 Sasha Kolpakov, MIT License)*
-
-*Thanksgiving 2026 · Revised 11 December 2026*
+*Alexander Kolpakov — Thanksgiving 2026*
 
 
 ---
@@ -275,3 +273,5 @@ Each of the following operations, with the stated correctness guarantee and poly
 - V. Strassen, *Einige Resultate über Berechnungskomplexität*, Jahresber. Deutsch. Math.-Verein. 78 (1976/77), 1–8; A. Shamir, *Factoring numbers in O(log n) arithmetic steps*, Inform. Process. Lett. 8 (1979), 28–31. These are historical arithmetic-model references, not bit-polynomial factoring results or lower bounds.
 
 [*Conditional Relation Acquisition and Factor Recovery for Semiprimes*](../../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) studies how often a sampled relation must succeed and how to convert those successes into a factorization.
+
+Original repository copyright © 2026 Sasha Kolpakov, MIT License.
