@@ -1,0 +1,64 @@
+{
+  "full_rational_products_through_H": 48,
+  "largest_full_product_bits": 1602379,
+  "full_rational_gcd_comparisons": 9120,
+  "coordinate_valuation_primes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    29,
+    19,
+    23,
+    31,
+    37,
+    41,
+    43,
+    53,
+    61,
+    71,
+    73,
+    79,
+    89,
+    101,
+    107
+  ],
+  "maximum_elliptic_multiple_index": 2048,
+  "p_adic_input_precision": 256,
+  "distinct_native_indices": 200,
+  "native_gcd_comparisons": 1800,
+  "order_threshold_tests": 1105,
+  "factorial_threshold_tests": 1105,
+  "no_gp_cli_valid_cases": 7,
+  "no_gp_cli_invalid_cases": 4,
+  "no_gp_cli_examples": [
+    {
+      "N": 437,
+      "H": 60,
+      "gcd": 19
+    },
+    {
+      "N": 1585615607,
+      "H": 3,
+      "gcd": 8303
+    },
+    {
+      "N": 1585615607,
+      "H": 60,
+      "gcd": 19
+    },
+    {
+      "N": 411677380800000,
+      "H": 1,
+      "gcd": 48
+    },
+    {
+      "N": 98736387502615033861978100374209988134579339143224953095190908646009706259923330719068375783095814902027942735348420585673879787235600996098057179324093641925306621745702686316143206937510663853886234961835418398604736033416387041870220667566131653437862011930423397822709000000000,
+      "H": 1024,
+      "gcd": 48099614253928784992214431512369750
+    }
+  ]
+}

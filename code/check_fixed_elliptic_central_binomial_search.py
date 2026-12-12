@@ -7,19 +7,17 @@ small H are cross-checked against the actual full positive rational products.
 The receiver sees N, a unit-bit callback and the public point only.
 """
 from collections import Counter
-from fractions import Fraction
-from functools import cache
 from itertools import combinations
 from math import gcd, isqrt, prod
 import json
 import shutil
 import subprocess
 
+from fixed_elliptic_division_polynomials import psi_at
+
 if not __debug__:
     raise RuntimeError("Run Python without -O so all verification assertions execute.")
 
-GP = shutil.which('gp')
-assert GP, 'PARI/GP required'
 PRIMES = (19, 23, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107)
 REMOVED = (2, 3, 5, 7, 11, 13, 17, 29)
 MAX_INDEX = 8192
@@ -30,7 +28,10 @@ CURVE = '[0,-37,0,36,0]'
 
 
 def gp(program):
-    proc = subprocess.run([GP, '-q', '-f', '-s', '320000000'], input=program + '\nquit(0)\n', text=True, capture_output=True, check=True)
+    gp_path = shutil.which('gp')
+    if gp_path is None:
+        raise RuntimeError('The exact reference calculation requires PARI/GP on PATH.')
+    proc = subprocess.run([gp_path, '-q', '-f', '-s', '320000000'], input=program + '\nquit(0)\n', text=True, capture_output=True, check=True)
     assert '***' not in proc.stderr, proc.stderr
     return [line.strip() for line in proc.stdout.splitlines() if line.strip()]
 
@@ -73,38 +74,6 @@ for(i=1, #ps, inspect_prime(ps[i]));
         assert all((pre[2 * k] - 2 * pre[k] >= 0 for k in range(1, MAX_INDEX // 2 + 1)))
     assert set(prefix) == set(PRIMES)
     return (prefix, orders, e)
-
-
-@cache
-def psi_at(mod):
-    """Independent arithmetic for individual division polynomials modulo a composite."""
-    a = Fraction(144, 145) ** 2
-    b = Fraction(36 * 24 * 143 * 17, 145 ** 3)
-    x = a.numerator * pow(a.denominator, -1, mod) % mod
-    y = b.numerator * pow(b.denominator, -1, mod) % mod
-    b2 = -148
-    b4 = 72
-    b6 = 0
-    b8 = -36 ** 2
-    inv = pow(2 * y, -1, mod)
-
-    @cache
-    def val(k):
-        if k == 0:
-            return 0
-        if k == 1:
-            return 1
-        if k == 2:
-            return 2 * y % mod
-        if k == 3:
-            return (3 * x ** 4 + b2 * x ** 3 + 3 * b4 * x ** 2 + 3 * b6 * x + b8) % mod
-        if k == 4:
-            return 2 * y * (2 * x ** 6 + b2 * x ** 5 + 5 * b4 * x ** 4 + 10 * b6 * x ** 3 + 10 * b8 * x ** 2 + (b2 * b8 - b4 * b6) * x + (b4 * b8 - b6 * b6)) % mod
-        m = k // 2
-        if k % 2:
-            return (val(m + 2) * val(m) ** 3 - val(m - 1) * val(m + 1) ** 3) % mod
-        return val(m) * inv * (val(m + 2) * val(m - 1) ** 2 - val(m - 2) * val(m + 1) ** 2) % mod
-    return val
 
 
 def first_hit(read):
