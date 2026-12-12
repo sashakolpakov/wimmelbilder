@@ -1,0 +1,162 @@
+{
+  "even coset": {
+    "M": 24,
+    "empty_odd_coset": true
+  },
+  "free composite block, 2-adic cut": {
+    "M": 12600,
+    "bases": [
+      7,
+      15
+    ],
+    "checked_positive_words": 1080,
+    "flag_cells": 4,
+    "hard_count": 180,
+    "n": 3150,
+    "rejection_acceptance": "23/30",
+    "soft_mean": "23/240",
+    "unit_active_rows": 4,
+    "unit_rank": 3,
+    "unit_system_feasible": true
+  },
+  "gcd refines a block": {
+    "M": 12600,
+    "bases": [
+      3,
+      5,
+      7
+    ],
+    "checked_positive_words": 600,
+    "flag_cells": 4,
+    "hard_count": 0,
+    "n": 1050,
+    "rejection_acceptance": "1",
+    "soft_mean": "1/16",
+    "unit_active_rows": 1,
+    "unit_rank": 1,
+    "unit_system_feasible": true
+  },
+  "incompatible constant signs": {
+    "M": 72,
+    "bases": [
+      9
+    ],
+    "checked_positive_words": 0,
+    "flag_cells": 2,
+    "hard_count": 0,
+    "n": 36,
+    "rejection_acceptance": "0",
+    "soft_mean": "0",
+    "unit_active_rows": 2,
+    "unit_rank": 0,
+    "unit_system_feasible": false
+  },
+  "nonsquare block with squared prime": {
+    "M": 16200,
+    "bases": [
+      45
+    ],
+    "checked_positive_words": 4860,
+    "flag_cells": 2,
+    "hard_count": 1080,
+    "n": 8100,
+    "rejection_acceptance": "23/30",
+    "soft_mean": "23/120",
+    "unit_active_rows": 3,
+    "unit_rank": 2,
+    "unit_system_feasible": true
+  },
+  "nontrivial stride gcd": {
+    "M": 16200,
+    "bases": [
+      45
+    ],
+    "checked_positive_words": 2430,
+    "flag_cells": 2,
+    "hard_count": 540,
+    "n": 4050,
+    "rejection_acceptance": "23/30",
+    "soft_mean": "23/120",
+    "unit_active_rows": 3,
+    "unit_rank": 2,
+    "unit_system_feasible": true
+  },
+  "opposed equal rows, rare zeros": {
+    "M": 808,
+    "bases": [
+      101
+    ],
+    "checked_positive_words": 4,
+    "flag_cells": 2,
+    "hard_count": 0,
+    "n": 404,
+    "rejection_acceptance": "1/202",
+    "soft_mean": "1/404",
+    "unit_active_rows": 2,
+    "unit_rank": 1,
+    "unit_system_feasible": false
+  },
+  "partial unit and two-primary coset": {
+    "M": 360,
+    "bases": [
+      3,
+      5
+    ],
+    "checked_positive_words": 9,
+    "flag_cells": 2,
+    "hard_count": 6,
+    "n": 30,
+    "rejection_acceptance": "9/10",
+    "soft_mean": "9/40",
+    "unit_active_rows": 5,
+    "unit_rank": 2,
+    "unit_system_feasible": true
+  },
+  "partially fixed nonunit": {
+    "M": 360,
+    "bases": [
+      3,
+      5
+    ],
+    "checked_positive_words": 18,
+    "flag_cells": 2,
+    "hard_count": 0,
+    "n": 60,
+    "rejection_acceptance": "1",
+    "soft_mean": "1/32",
+    "unit_active_rows": 2,
+    "unit_rank": 2,
+    "unit_system_feasible": true
+  },
+  "square composite block": {
+    "M": 648,
+    "bases": [
+      81
+    ],
+    "checked_positive_words": 162,
+    "flag_cells": 2,
+    "hard_count": 108,
+    "n": 324,
+    "rejection_acceptance": "3/4",
+    "soft_mean": "3/8",
+    "unit_active_rows": 3,
+    "unit_rank": 1,
+    "unit_system_feasible": true
+  },
+  "squarefree signs at full period": {
+    "M": 120,
+    "bases": [
+      3,
+      5
+    ],
+    "checked_positive_words": 12,
+    "flag_cells": 4,
+    "hard_count": 4,
+    "n": 60,
+    "rejection_acceptance": "5/6",
+    "soft_mean": "5/48",
+    "unit_active_rows": 4,
+    "unit_rank": 3,
+    "unit_system_feasible": true
+  }
+}
