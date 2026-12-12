@@ -2511,6 +2511,97 @@ input moduli in the holdout collection supplied no eligible rectangles.
 The \href{https://github.com/sashakolpakov/wimmelbilder/tree/1712f7aad29c9455f411821b2ab7007631b58fbd/code/conic_height_checks}{reproducibility files} include the independently regenerated catalogues
 and the projective-window checks.
 
+\subsection{Constructing compatible conic coefficients from public residues}
+
+For any odd \(N>1\), let \(c_1,\ldots,c_k\) be written units modulo \(N\).
+There is a randomized construction costing
+\(\exp(O(k))\operatorname{poly}(\log(2N))\) expected bit operations
+on the reduced representatives. It gives pairwise coprime squarefree
+\(A_i=c_i\bmod N\), each a product of one or two known primes
+\(1\bmod8\). At every prime of one coefficient all the other
+coefficients are quadratic residues. In fact
+\(A_i=1\bmod\prod_{j<i} A_j\). For products \(A,B,C\) from any three
+disjoint subsets, the conic \(Ax^2+By^2=Cz^2\) is soluble, and one can
+compute points on all such conics within the same bound. The prime
+factors are supplied. They give the required local certificates for
+the rational point algorithm \cite{cremonarusin}.
+
+For native unit squares \(c_i\) there is a second construction with the
+same expected cost, using only the \(c_i\) and fresh randomness.
+Each \(A_i\) is now the product of exactly two distinct primes
+\(3\bmod8\). There is a common sign \(\tau\) with
+\((\tau N/\ell)=1\) at all the helper primes. For \(i<j\), \(A_j\)
+is a nonsquare at both primes of \(A_i\), and \(A_i\) a square at both
+primes of \(A_j\). It follows that both conics
+\[
+                 A_i x^2-A_j y^2=z^2,\qquad
+                 A_i u^2-A_j v^2=\tau Nw^2
+\]
+are soluble. For the signed equation a supplied native square root
+\(X^2=A_j/A_i\bmod N\) gives an explicit point with
+\(u/w=X,\ v/w=1\bmod N\) and native-unit denominator. Repeated input
+residues supply \(X=1\). Clearing one common denominator across these
+pairs gives the same signed gap times an integer square, while retaining the
+known squarefree parts of both entries.
+
+Here the expected time includes procuring the primes. On a candidate
+list the search modulus divides \(8N\prod_{j<i}A_j\). Choosing a prime
+candidate uniformly in a progression in \([Y,2Y]\), with \(Y\) a
+sufficiently large fixed power of the largest modulus, gives probability
+\(\gg1/\log Y\) on the favorable progressions by the effective
+prime-counting theorem of Thorner and Zaman. The algorithm keeps lists
+with disjoint helper primes. A possible exceptionally close real
+character involving one of those primes affects at most one list per
+stage. In the first construction the choice between one prime and a
+pair of primes handles the common progressions. In the second,
+interleaving the two signs \(\tau\) handles the shared possible
+obstruction from a character supported on \(8N\). Discarding one list
+per stage leaves a complete list after \(k\) stages. The modulus bit
+length increases by at most a constant factor at each stage. In the
+first version the displayed congruences already force exponential
+growth of the product bit length in \(k\).
+\href{https://arxiv.org/html/2108.10878}{Thorner and Zaman, Theorem~1.1}.
+
+There is no size restriction comparing a helper coefficient to \(N\) in
+the point construction. More generally, on \(Au^2-Bv^2=Cw^2\) with
+\(C=\tau NT\), assume \(A,B,T,N\) pairwise coprime and odd, with
+known factorizations away from \(N\). Impose the three certificate lines
+modulo \(A,B,NT\). They cut out a cyclic-index lattice of index
+\(J=ABNT\), on which the associated symmetric pairing divided by
+\(J\) is integral and unimodular. In its even-value sublattice a
+scaled cylinder of volume \(4\pi\sqrt2>16\) contains a null vector.
+A fixed collection of rational boxes and integer programming in
+dimension three find one in polynomial bit time. After primitive
+normalization in lattice coordinates the form becomes
+\(2ij+e j^2+\eta z^2\), with \(e\in\{0,1\}\) and \(\eta=\pm1\).
+For a unit physical target \((U,V,W)\bmod N\) with \(U=XV\), a single
+linear correction modulo \(N^2\) lifts the target to a null vector
+of this unimodular form modulo \(N\). Its parametrization is
+\[
+                  (-e t^2-\eta s^2,\ 2t^2,\ 2st).
+\]
+Where \(j\) is a unit use \(s/t=z/j\). On the complementary full
+prime-power block \(i+e j/2\) is a unit and one can instead take
+\(t/s=-\eta z/(2i+e j)\). A gcd with a power of \((j,N)\) separates
+these blocks. CRT and avoidance of at most one parameter at each
+known auxiliary prime give an ambient primitive point with both
+prescribed affine reductions. On the ordinary conic one may likewise
+lift any compatible native point, for example \((X,1,0)\).
+
+In the second coefficient construction all atomic primes may also be
+placed in a common, randomly selected coset \(\rho U_N^2\), where
+\(U_N=(\mathbb Z/N)^\times\). The law of the completed coset may depend
+on the time-capped rejection procedure. For the first primes \(r_i\)
+the construction keeps units \(h_i\) with \(r_i=\rho h_i^2\bmod N\).
+It therefore supplies roots of \(r_i/r_j\), and roots of the
+second-prime ratios for equal targets. Within one pair
+\(A_i=r_i s_i\), a square root of \(r_i/s_i\) would supply a
+square root of \(c_i\) by multiplication by \(s_i\). The coefficient
+search does not supply that root. It also leaves open the incidence of
+a proper native coordinate gcd among low-height points of the ordinary
+conics. These are additional arithmetic acquisition questions.
+\href{https://github.com/sashakolpakov/wimmelbilder/tree/f650569cafcf99bcac4a2d0fc129fdf3bb02a179/research/2026-12-12-032109-864042Z-hourly-b46dcff5074e}{Construction and companion proofs}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
