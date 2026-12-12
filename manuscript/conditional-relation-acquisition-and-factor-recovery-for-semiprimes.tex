@@ -3724,6 +3724,13 @@ is identical for all sign choices, although their physical values at
 \(1\) can differ by one.\enspace
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/0b4bb155a0ad3f87ba4a8698317207bf9885b67d/research/2026-12-12-073650-955417Z-hourly-c81cdacce3ed/fine-fourier-band-grams-for-translated-jacobi-panels.md}{Band energies and cross terms for translated panels}.
 
+Smoothing the arc with a Fej\'er kernel and enumerating offsets where the
+shifted harmonic is divisible by sufficiently many private primes extends
+this polynomial bound to every binary shift modulo the period, including
+the relative shift from two affine input maps with unit slopes on the same
+band.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/5d32948727f893b0f3e30dec8a0808317100eb5e/research/2026-12-12-074437-978727Z-hourly-44de91e31bd0/arbitrary-translations-in-fourier-band-grams-of-jacobi-panels.md}{Arbitrary translations and common-band affine cross terms}.
+
 For a signed reading take the even-site weight to be zero on the full
 period \(P=8\prod_i H_i\). In a contiguous band at angular distance
 \(\Delta\) from zero, summation by parts expresses the window term
@@ -3738,6 +3745,14 @@ symmetry only one real signed arc on the positive side of zero remains
 to determine each prefix to the accuracy needed for the least-prime
 test. Its evaluation at the target cost remains open.\enspace
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/a2759da2e8820cd758c20e9bf5a837368d2263de/research/2026-12-12-073600-372027Z-hourly-e585c160e10e/sharp-global-frequency-bands-of-a-jacobi-interval-reading.md}{Endpoint estimator, low-frequency reduction and finite checks}.
+
+Averaging over a fresh uniform native unit and a fresh panel for each draw
+also gives a threshold. With sufficiently many rows the expected prefix
+mass is below \(1/16\) before the least prime, by
+\(X(3/4+o(1))^m+X2^{-m}\), and is at least \(1/2\) from the prime onward.
+The off-zero-band estimator is bounded by \(O(\Delta^{-1}\log P)\) on
+each draw, with \(\log P=O(\log^2 N)\), so only the ensemble mean of the
+one-sided low-frequency reading would be needed for this test.
 
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
