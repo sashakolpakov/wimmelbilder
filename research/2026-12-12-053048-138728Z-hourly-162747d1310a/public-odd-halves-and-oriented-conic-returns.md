@@ -1,0 +1,60 @@
+# Public odd halves and oriented conic returns
+
+A class sampler that publishes the odd power of a random quadratic ideal class can also publish its unique odd square root. The extra computation takes one earlier squaring at acquisition and preserves the conditional law of the sampler's private two-primary component. This supplies a square root modulo the composite input for the leading norm of every word in the public classes. It also permits a change of quadratic field that produces a smaller, explicitly oriented norm. The second native root that would split the input has a precise class-group description.
+
+## Publishing the odd halves
+
+Let \(N=pq\) with distinct odd primes greater than three, and let \(\ell\nmid N\) be one of the admissible prime twists of the one-relation theorem. Write \(m=\ell N\), \(O=\mathcal O_{\mathbb Q(\sqrt{-m})}\), \(\Delta=\operatorname{disc}(O)\), and \(G=\operatorname{Cl}(O)=G_2\times G_{\rm odd}\). The factors of \(N\) are used only in the proof. The known twist construction obtains two distinct choices \(\ell\le 2N^{1/4+\varepsilon}\) in expected polynomial bit work for fixed \(0<\varepsilon<1/4\). Its race holds one order and produces independent Haar classes \(g_i\) there. Every reduced leading coefficient in that order is at most \(\sqrt{|\Delta|/3}=O(N^{5/8+\varepsilon/2})\). [Shrinking the prime twists](https://github.com/sashakolpakov/wimmelbilder/blob/618cfb265fb570f902e38fe1d6d1bb612a656468/research/2026-12-12-052003-441576Z-hourly-06bf90244ea7/shrinking-prime-twists-from-factored-quadratic-ideal-norms.md) · [One-relation theorem and held-order law](https://github.com/sashakolpakov/wimmelbilder/blob/4ce8aa1ea66c199d18b0d8bf624ba57a4a7ff41e/research/2026-12-12-051607-613134Z-hourly-f22c64c9d8fa/one-public-odd-order-relation-after-an-effective-prime-twist.md).
+
+Choose a public bound \(2^b>|G|\), for example with \(b=2\operatorname{bitlength}(|\Delta|)+8\) as in the one-relation theorem. For a prescribed depth \(d\ge1\), use \(B=b+d\) and retain the canonical reduced forms
+\[
+       h_{i,j}=g_i^{\,2^{B-j}},\qquad 0\le j\le d .
+\]
+All are in \(G_{\rm odd}\). Squaring is a bijection there, so \(h_{i,j}\) is determined uniquely by the public key \(h_{i,0}\) in the held group. The key remains uniform on the odd subgroup, and revealing the ladder leaves the independent private two-primary components Haar even after an adaptive selection based on the published forms. The extra cost is \(d\) squarings per sample and the cost of writing the retained forms. This operation uses the sampling preimage at acquisition. It gives no general inversion algorithm on a previously supplied odd class.
+
+For any signed binary exponents \(e_i\), the two products \(h=\prod_i h_{i,0}^{e_i}\) and \(k=\prod_i h_{i,1}^{e_i}\) provide a class and its unique odd half. The same construction works down the whole ladder. Binary powering with form reduction costs polynomial time in the written word and discriminant. Publish only the canonical forms and data computed from them. In particular the choices of representative and generator below can be deterministic functions of these forms. A relation \(h=1\) with a nonzero exponent vector would activate the earlier one-relation theorem. The relations \(h_{i,j+1}^2=h_{i,j}\) themselves impose no nonzero relation among the original keys alone: the abstract abelian presentation with only these relations is free on the deepest generators.
+
+## A root for every public word
+
+Let \(H,K\) be integral representatives of \(h,k\) with norms \(a,A\) coprime to \(N\). In the shrinking range a nonunit reduced leading norm immediately gives a proper gcd for large \(N\), since that norm is less than \(N\). More generally a primitive norm form \(F=[u,v,w]\) of discriminant \(\Delta\) supplies either a factor or a native-unit equivalent representative. Try \(F(1,0)\) first; if \(N\mid u\), each native prime divides \(v\) and neither divides \(w\), so \(F(1,1)\) is a unit. Complete the chosen vector to a unimodular basis and use the resulting form. The minimum statements below always refer to the original reduced representative.
+
+Write \(\sigma:O\to\mathbb Z/N\) for the scalar map sending \(\theta=\sqrt{-m}\) to zero, or \((1+\theta)/2\) to \(1/2\) in the half-integral basis. Then \(\sigma(\delta)^2=\mathrm{Nm}(\delta)\bmod N\). This holds as well for fractions with native-unit denominators. The integral ideal \(K^2\overline H\) is principal. Find a generator \(\gamma\) by exact Gauss reduction for the positive norm form on its basis: a generator has norm equal to the ideal norm, and any nonzero element of that norm generates by equality of index. All operands here are built from reduced or explicitly small representatives; the binary word itself does not expand into an unreduced ideal product. Define
+\[
+   K^2\overline H=(\gamma),\qquad
+   \mathrm{Nm}(\gamma)=A^2a,\qquad
+   r_K=\sigma(\gamma)/A\pmod N.                                    \tag{1}
+\]
+Thus \(r_K^2=a\bmod N\). The only generator ambiguity is global sign. In integral coordinates, if \(\gamma=(x+y\theta)/t\) with \(t=1\) or \(2\), then \(x^2+m y^2=a(tA)^2\) and \(r_K=x/(tA)\). This gives a conic point together with its native orientation, without factoring the leading norm. Experiments and prior work on transferring a supplied conic point between targets use the reverse passage from a point to its auxiliary ideal. [Reusing small ideal square roots on unmarked norm conics](https://github.com/sashakolpakov/wimmelbilder/blob/a112fb6535d7b3b167e63dd9d45cf1e70ab5b65b/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reusing-small-ideal-square-roots-on-unmarked-norm-conics.md).
+
+## Which returns change the root?
+
+For fixed \(H\), let \(I,J\) be any two native-unit ideal representatives of square roots of its class. They may be fractional, with native-unit denominators. Put \(I^2=(\alpha_I)H\), and likewise for \(J\). Formula (1) is equivalently \(r_I=\mathrm{Nm}(I)/\sigma(\alpha_I)\) modulo \(N\), up to sign. Rescaling \(I\) by a native unit in the localizations does not affect this tag up to sign. Rescaling \(H\) by \(\lambda\) multiplies all tags by \(\sigma(\lambda)\), so comparisons must use the same oriented target or transport to it first.
+
+The class of \(T=J/I\) lies in \(G[2]\), and \(T^2=(\alpha_J/\alpha_I)\). The native sign homomorphism sends it to the class of \(\sigma(\alpha_J/\alpha_I)/\mathrm{Nm}(T)\) among square roots of one modulo global sign. Direct division gives
+\[
+                   [r_J/r_I]=\rho([J/I])^{-1}=\rho([J/I]).       \tag{2}
+\]
+A mixed value splits \(N\) by the gcds with its two global signs. For these semiprime twists the synchronized kernel is generated by the ramified class at \(\ell\) and also the class at two if \(\Delta\) is even. Thus the at most four translates of a known half by this kernel enumerate all half **classes** inducing its native root up to sign. A returned half outside them suffices. A conic output with a native-unit denominator can also be compared just by dividing its native root by (1); a proper native denominator gcd already splits the input. The kernel formula uses the cited one-relation theorem. [Native-sign kernels and small-denominator class translates in the untwisted order](https://github.com/sashakolpakov/wimmelbilder/blob/69ab6690b3cb488ac16708b33e906eae9fc64dd4/research/2026-12-12-043254-870960Z-hourly-69db41ae1486/native-sign-kernels-and-small-denominator-class-translates.md).
+
+There is an explicit orientation change when the rational factorization of \(a\) is supplied. For a primitive ideal \(H\), choose any product \(D\mid H\) of its oriented split prime powers to be conjugated, and put \(c=\mathrm{Nm}(D)\). At a split prime the primitive ideal uses only one branch. A full orientation reversal uses its full local power; the following ideal equality also holds for partial divisors, which can introduce rational content. Replacing \(D\) by \(\overline D\) gives \(H'=H(c)D^{-2}\) of the same norm. From \(I^2=(\alpha_I)H\), the explicitly known half \(I'=ID^{-1}\) satisfies
+\[
+                (I')^2=(\alpha_I/c)H',\qquad r_{I'}=r_I.        \tag{3}
+\]
+Factors of \(H\) can be recovered from the factored rational norm and its lattice, with expected polynomial bit work for finite-field square roots if needed. The transported half need not have odd order. A separately acquired half of \(H'\) can be compared against (3); a different local orientation alone has supplied exactly the old root.
+
+There is also a minimum constraint on descent in this same field. For integral canonical reduced \(H\) of norm \(a\), the quotient \(\mathrm{Nm}(\beta)/a\) for \(0\ne\beta\in H\) is represented by the reduced positive form of \(H\), whose minimum is \(a\). Equivalently it is the norm of \((\beta)H^{-1}\) in the inverse class. Hence every such cofactor is at least \(a\). If \(a\le\sqrt{|\Delta|}/2\), all primitive orientations at that norm already have reduced leading coefficient \(a\): center their middle coefficient to \(|v|\le a\), then the other diagonal coefficient \((v^2+|\Delta|)/(4a)\ge a\). The usual boundary sign adjustment keeps the minimum. The assertion concerns the explicit cofactor operation and this orientation range.
+
+## A smaller norm in the complementary real field
+
+Take nonsquare \(a\) at a native-unit reduced representative and complete (1) to a root \(r_m^2=a\bmod m\). At the known odd prime \(\ell\), if \(\ell\mid a\) use zero. Otherwise \(a\) is a square there: take an equivalent representative of the half prime to \(\ell\) and apply (1) using the scalar map modulo \(\ell\). Such a representative follows by the same primitive-form argument used above for one ramified prime. Standard square-root extraction at the known prime and CRT suffice. In the lattice \(x\equiv r_m y\bmod m\), use the positive metric \(x^2+a y^2\). A shortest nonzero vector by Gauss reduction satisfies
+\[
+  x^2+a y^2\le (2/\sqrt3)m\sqrt a,\qquad
+  0<|t|=\frac{|x^2-a y^2|}{m}\le(2/\sqrt3)\sqrt a .             \tag{4}
+\]
+Indeed the scaled lattice has covolume \(m\sqrt a\), and the two-dimensional Hermite constant is \(2/\sqrt3\). Nonsquare \(a\) excludes zero norm difference. For a square \(a\), its ordinary integer root is already available for a direct comparison with (1).
+
+The integer child \(t=(x^2-a y^2)/m\) in (4) has magnitude \(O(N^{5/16+\varepsilon/4})\). The pair supplies a written real quadratic norm \(\mathrm{Nm}(x+y\sqrt a)=mt\). A proper gcd of \(y\) with \(N\) splits it. If \(N\mid y\), also \(N\mid x\), forcing \(x^2+a y^2\ge N^2\), impossible for large \(N\) by (4) and the twist bound. Thus on the unit branch \(x/y=r_K\bmod N\) exactly. Recursive factoring of \(|t|>1\) supplies the prime factors of an actually smaller integer. Lattice reduction guarantees its size while prescribing its native orientation.
+
+For example take \(N=1865\), \(\ell=13\), \(m=24245\), \(O=\mathbb Z[\theta]\). The prime ideal \(H=(29,12+\theta)\) satisfies \(H^3=(12+\theta)\), because \(12^2+m=29^3\) and the generator is on only one of the two branches at 29. Its norm 29 is reduced and nonprincipal (the positive norm \(u^2+m v^2\) never equals 29). Its odd half is \(\overline H\), and (1) gives \(r=12/29=1158\bmod1865\). The two lifts \(14213,19808\bmod24245\) admit the respective pairs \((x,y)=(12,29),(-317,11)\) inside the Hermite bound. They give \(t=-1,4\), and both give 1158 modulo 1865. For comparison the ramified class at the hidden factor five has normalized sign \((5-4849)/(5+4849)=374\bmod1865\). A half in that translate would return \(412\) up to sign; \(\gcd(374-1,1865)=373\) and \(\gcd(374+1,1865)=5\).
+
+One concrete remaining target is to acquire a second half of an oriented target using the factored child or another word, with quotient outside the explicit synchronized kernel in (2). The retained odd halves and the smaller real norm give inputs and a verification test for this search. Their construction provides no lower bound for its success probability or relation yield.
