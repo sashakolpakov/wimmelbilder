@@ -1,0 +1,6 @@
+From this directory, with PARI/GP installed:
+
+gp -q -f native-biquadratic-joint-norm-kernels.gp > fresh-output.txt
+cmp native-biquadratic-joint-norm-kernels-output.txt fresh-output.txt
+
+The six examples are finite checks of the class-group norm kernel. The proof and review cover arbitrary squarefree odd N coprime to six. The accompanying evidence does not include a general supplier of a uniform joint-fiber draw.
