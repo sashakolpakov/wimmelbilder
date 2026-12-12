@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "divisor_sum_cases": 127,
+    "exact_coupled_pair_cases": 3060,
+    "exact_cyclotomic_trace_cases": 2493,
+    "independent_time_mixed_responses": 288,
+    "irreducible_cubic": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "irreducible_quadratic": [
+      1,
+      1,
+      1
+    ],
+    "irreducible_tensor_elements": 15625,
+    "perturbed_padding_recoveries": 336,
+    "phi6_divisibility_cases": 32,
+    "split_matrix_controls": [
+      {
+        "all_entries_nonzero": 256,
+        "conditional_nonzero_determinants": 192,
+        "exponent": 1,
+        "nonzero_determinants": 480,
+        "total": 625
+      },
+      {
+        "all_entries_nonzero": 256,
+        "conditional_nonzero_determinants": 192,
+        "exponent": 3,
+        "nonzero_determinants": 480,
+        "total": 625
+      }
+    ]
+  },
+  "status": "PASS"
+}
