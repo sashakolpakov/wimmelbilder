@@ -1,0 +1,47 @@
+{
+  "rank": [
+    {
+      "n": 15,
+      "walsh_cells": 16,
+      "partial_totients": 3,
+      "ladder_bases": 16
+    },
+    {
+      "n": 45,
+      "walsh_cells": 16,
+      "partial_totients": 3,
+      "ladder_bases": 48
+    },
+    {
+      "n": 105,
+      "walsh_cells": 512,
+      "partial_totients": 42,
+      "ladder_bases": 1728
+    },
+    {
+      "n": 315,
+      "walsh_cells": 512,
+      "partial_totients": 42,
+      "ladder_bases": 5184
+    },
+    {
+      "n": 385,
+      "walsh_cells": 512,
+      "partial_totients": 42,
+      "ladder_bases": 8640
+    }
+  ],
+  "rings": [
+    {
+      "n": 45,
+      "collision_parents": 12,
+      "coefficients_with_shared_mask_checked": 24300
+    },
+    {
+      "n": 105,
+      "collision_parents": 6,
+      "coefficients_with_shared_mask_checked": 66150
+    }
+  ],
+  "envelope_joint_cells": 24
+}
