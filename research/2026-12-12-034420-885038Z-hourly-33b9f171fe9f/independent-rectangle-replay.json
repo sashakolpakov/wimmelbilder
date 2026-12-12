@@ -1,0 +1,51 @@
+{
+  "numerical_input_files": [
+    "actual_prime_rectangles.py",
+    "exhaustive_prime_rectangles.py",
+    "seeds.json",
+    "protocol.txt",
+    "exhaustive_protocol.txt"
+  ],
+  "primary_reproduced_sha256": "df43efb532e9a929bef4003a33a07d236f189e151859128c2ff643a7b4bdb369",
+  "exhaustive_reproduced_sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43",
+  "primary_outcome_bytes_per_input": 500000,
+  "exhaustive_columns": [
+    "N",
+    "tickets",
+    "six_primes",
+    "common_character",
+    "verified_points",
+    "hit_rectangles"
+  ],
+  "exhaustive_per_input": [
+    [
+      4087,
+      12582912,
+      52,
+      14,
+      42,
+      2
+    ],
+    [
+      21353,
+      12582912,
+      22,
+      5,
+      15,
+      2
+    ],
+    [
+      3127,
+      12582912,
+      37,
+      9,
+      27,
+      2
+    ]
+  ],
+  "independent_checks": [
+    "Replayed each frozen program in its own new directory using unchanged inputs.",
+    "Decompressed every primary outcome byte and verified counts and stream digests.",
+    "Recomputed every stored primitive conic identity and every recorded native gcd."
+  ]
+}
