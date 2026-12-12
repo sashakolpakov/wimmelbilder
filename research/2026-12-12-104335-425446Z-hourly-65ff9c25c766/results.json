@@ -1,0 +1,270 @@
+{
+  "coincident_block_checks": 58,
+  "distinct_local_laws": 18,
+  "generic_fiber_checks": 4926,
+  "global_sign_panels": 22,
+  "literal_parent_coefficient_states": 255512,
+  "panels": [
+    {
+      "block_size": 3,
+      "blocks": 48,
+      "cases": [
+        {
+          "divisor": 27,
+          "full_trace_error": "1.824777e-61",
+          "rounded_trace": 1,
+          "signs": [
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.284598e-60"
+        },
+        {
+          "divisor": 1,
+          "full_trace_error": "2.942492e-31",
+          "rounded_trace": 27,
+          "signs": [
+            1
+          ],
+          "simultaneous_prefix_bound": "5.884985e-31"
+        }
+      ],
+      "n": 27
+    },
+    {
+      "block_size": 2,
+      "blocks": 48,
+      "cases": [
+        {
+          "divisor": 45,
+          "full_trace_error": "1.604838e-25",
+          "rounded_trace": 1,
+          "signs": [
+            -1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "4.674766e-24"
+        },
+        {
+          "divisor": 9,
+          "full_trace_error": "3.741285e-24",
+          "rounded_trace": 5,
+          "signs": [
+            -1,
+            1
+          ],
+          "simultaneous_prefix_bound": "6.734312e-23"
+        },
+        {
+          "divisor": 5,
+          "full_trace_error": "4.031387e-21",
+          "rounded_trace": 9,
+          "signs": [
+            1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "4.033298e-20"
+        },
+        {
+          "divisor": 1,
+          "full_trace_error": "2.019783e-20",
+          "rounded_trace": 45,
+          "signs": [
+            1,
+            1
+          ],
+          "simultaneous_prefix_bound": "4.039565e-20"
+        }
+      ],
+      "n": 45
+    },
+    {
+      "block_size": 2,
+      "blocks": 48,
+      "cases": [
+        {
+          "divisor": 175,
+          "full_trace_error": "1.604838e-25",
+          "rounded_trace": 1,
+          "signs": [
+            -1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "1.817965e-23"
+        },
+        {
+          "divisor": 25,
+          "full_trace_error": "6.578312e-25",
+          "rounded_trace": 7,
+          "signs": [
+            -1,
+            1
+          ],
+          "simultaneous_prefix_bound": "4.145741e-23"
+        },
+        {
+          "divisor": 7,
+          "full_trace_error": "2.244771e-23",
+          "rounded_trace": 25,
+          "signs": [
+            1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.142679e-22"
+        },
+        {
+          "divisor": 1,
+          "full_trace_error": "1.687728e-22",
+          "rounded_trace": 175,
+          "signs": [
+            1,
+            1
+          ],
+          "simultaneous_prefix_bound": "3.375457e-22"
+        }
+      ],
+      "n": 175
+    },
+    {
+      "block_size": 1,
+      "blocks": 48,
+      "cases": [
+        {
+          "divisor": 105,
+          "full_trace_error": "5.014640e-23",
+          "rounded_trace": 1,
+          "signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.510248e-21"
+        },
+        {
+          "divisor": 15,
+          "full_trace_error": "3.737199e-12",
+          "rounded_trace": 7,
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "simultaneous_prefix_bound": "1.121160e-10"
+        },
+        {
+          "divisor": 21,
+          "full_trace_error": "6.700404e-12",
+          "rounded_trace": 5,
+          "signs": [
+            -1,
+            1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "2.814170e-10"
+        },
+        {
+          "divisor": 3,
+          "full_trace_error": "6.558883e-11",
+          "rounded_trace": 35,
+          "signs": [
+            -1,
+            1,
+            1
+          ],
+          "simultaneous_prefix_bound": "3.935330e-10"
+        },
+        {
+          "divisor": 35,
+          "full_trace_error": "4.490452e-11",
+          "rounded_trace": 3,
+          "signs": [
+            1,
+            -1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.143316e-09"
+        },
+        {
+          "divisor": 5,
+          "full_trace_error": "3.255432e-10",
+          "rounded_trace": 21,
+          "signs": [
+            1,
+            -1,
+            1
+          ],
+          "simultaneous_prefix_bound": "3.255432e-09"
+        },
+        {
+          "divisor": 7,
+          "full_trace_error": "2.446238e-10",
+          "rounded_trace": 15,
+          "signs": [
+            1,
+            1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.424733e-09"
+        },
+        {
+          "divisor": 1,
+          "full_trace_error": "1.768425e-09",
+          "rounded_trace": 105,
+          "signs": [
+            1,
+            1,
+            1
+          ],
+          "simultaneous_prefix_bound": "3.536849e-09"
+        }
+      ],
+      "n": 105
+    },
+    {
+      "block_size": 2,
+      "blocks": 48,
+      "cases": [
+        {
+          "divisor": 245,
+          "full_trace_error": "1.604838e-25",
+          "rounded_trace": 1,
+          "signs": [
+            -1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "2.545150e-23"
+        },
+        {
+          "divisor": 5,
+          "full_trace_error": "4.139263e-24",
+          "rounded_trace": 49,
+          "signs": [
+            -1,
+            1
+          ],
+          "simultaneous_prefix_bound": "6.269593e-23"
+        },
+        {
+          "divisor": 49,
+          "full_trace_error": "3.741285e-24",
+          "rounded_trace": 5,
+          "signs": [
+            1,
+            -1
+          ],
+          "simultaneous_prefix_bound": "3.666459e-22"
+        },
+        {
+          "divisor": 1,
+          "full_trace_error": "2.019452e-22",
+          "rounded_trace": 245,
+          "signs": [
+            1,
+            1
+          ],
+          "simultaneous_prefix_bound": "4.038903e-22"
+        }
+      ],
+      "n": 245
+    }
+  ]
+}
