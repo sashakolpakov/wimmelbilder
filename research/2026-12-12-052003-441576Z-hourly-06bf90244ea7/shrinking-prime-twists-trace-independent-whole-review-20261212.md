@@ -1,0 +1,13 @@
+# Independent whole review of the shrinking prime-twist source
+
+I read the entire workspace manuscript `shrinking-prime-twists-from-factored-quadratic-ideal-norms.md`, 10,159 bytes, SHA-256 `bd2b1a02f3a70cf01aadded9138105567ec7c2affc4ec88652a8902e2240e174`. Mathematical verdict: PASS. No correction is requested.
+
+The dyadic character exists in every listed excluded-residue case, with the other kernel residue admissible. For a negative-character ideal norm, a negative-character prime with odd valuation must be unramified and split in the auxiliary quadratic field. It therefore has dyadic character minus one and avoids the excluded residue. This is a valid extraction from the supplied factorization and does not require an explicit ideal or a native factorization.
+
+The raw ideal-count trial has the stated divisor-weighted mass and inverse-divisor thinning. Its arithmetic cost is polynomial per attempt. I checked the primitive convolution identity on the filtered units. The hyperbola split uses bounded dyadic partial sums on one side and the ordinary odd cube-free Burgess bound on the other. The truncation margin is positive for any fixed actual exponent above one quarter. Deleting the at-most-five local factors gives a Dirichlet polynomial with bounded absolute coefficient sum; separating small and large shifts preserves a uniform power saving, including after the previous helper is excluded.
+
+The fixed-modulus prime count forces one of two alternatives. Many negative primes directly give frequent first-branch success. Otherwise positive primes in the same fixed residue provide a genuine lower bound for the unweighted ideal count. The character cancellation then gives many negative ideal norms without any lower bound for an auxiliary L-value. The mixture consequently has inverse-polynomial acceptance on every sufficiently large semiprime, and the stated effective finite fallback makes the reduction uniform.
+
+I independently checked the cited Burgess primary statement while reviewing the preceding counting lemma and the fixed-modulus prime number theorem in Soprounov's primary author PDF. The helper bound implies the stated leading-norm bound for every reduced class, including powered public keys. The two-helper Haar race and the one-relation sign criterion apply unchanged. The final recurrence calculation has the strict factor beta to the one-quarter power and explicitly requires a bound on the actual smaller norm inputs, which may be non-semiprime. This is a proved helper-acquisition result; the public odd-key relation remains unacquired.
+
+This was a static proof audit. No new numerical experiment or success-rate extrapolation was used.
