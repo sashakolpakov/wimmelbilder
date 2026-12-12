@@ -1,0 +1,417 @@
+{
+  "coarse": {
+    "cases": [
+      {
+        "a": 1,
+        "calls": 3,
+        "max_phase_error_nano": 0,
+        "n": 15,
+        "profile": "exact",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 3,
+        "max_phase_error_nano": 0,
+        "n": 15,
+        "profile": "exact",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 1,
+        "calls": 3,
+        "max_phase_error_nano": 64346,
+        "n": 15,
+        "profile": "fixed",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 3,
+        "max_phase_error_nano": 64346,
+        "n": 15,
+        "profile": "fixed",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 1,
+        "calls": 3,
+        "max_phase_error_nano": 24920,
+        "n": 15,
+        "profile": "alternating",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 3,
+        "max_phase_error_nano": 24920,
+        "n": 15,
+        "profile": "alternating",
+        "result": {
+          "factor": 3,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 1,
+        "calls": 5,
+        "max_phase_error_nano": 0,
+        "n": 35,
+        "profile": "exact",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 5,
+        "max_phase_error_nano": 0,
+        "n": 35,
+        "profile": "exact",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 1,
+        "calls": 5,
+        "max_phase_error_nano": 49080,
+        "n": 35,
+        "profile": "fixed",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 5,
+        "max_phase_error_nano": 49080,
+        "n": 35,
+        "profile": "fixed",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 1,
+        "calls": 5,
+        "max_phase_error_nano": 16688,
+        "n": 35,
+        "profile": "alternating",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -1,
+        "calls": 5,
+        "max_phase_error_nano": 16688,
+        "n": 35,
+        "profile": "alternating",
+        "result": {
+          "factor": 5,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 3,
+        "calls": 11,
+        "max_phase_error_nano": 0,
+        "n": 77,
+        "profile": "exact",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -3,
+        "calls": 11,
+        "max_phase_error_nano": 0,
+        "n": 77,
+        "profile": "exact",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 3,
+        "calls": 11,
+        "max_phase_error_nano": 126084,
+        "n": 77,
+        "profile": "fixed",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -3,
+        "calls": 11,
+        "max_phase_error_nano": 126084,
+        "n": 77,
+        "profile": "fixed",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 3,
+        "calls": 11,
+        "max_phase_error_nano": 141110,
+        "n": 77,
+        "profile": "alternating",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": -3,
+        "calls": 11,
+        "max_phase_error_nano": 141110,
+        "n": 77,
+        "profile": "alternating",
+        "result": {
+          "factor": 11,
+          "method": "nonunit"
+        }
+      },
+      {
+        "a": 2,
+        "calls": 20,
+        "max_phase_error_nano": 0,
+        "n": 161,
+        "profile": "exact",
+        "result": {
+          "gcds": [
+            7,
+            23
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 22
+        }
+      },
+      {
+        "a": -2,
+        "calls": 20,
+        "max_phase_error_nano": 0,
+        "n": 161,
+        "profile": "exact",
+        "result": {
+          "gcds": [
+            23,
+            7
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 139
+        }
+      },
+      {
+        "a": 2,
+        "calls": 20,
+        "max_phase_error_nano": 178929,
+        "n": 161,
+        "profile": "fixed",
+        "result": {
+          "gcds": [
+            7,
+            23
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 22
+        }
+      },
+      {
+        "a": -2,
+        "calls": 20,
+        "max_phase_error_nano": 178929,
+        "n": 161,
+        "profile": "fixed",
+        "result": {
+          "gcds": [
+            23,
+            7
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 139
+        }
+      },
+      {
+        "a": 2,
+        "calls": 20,
+        "max_phase_error_nano": 88244,
+        "n": 161,
+        "profile": "alternating",
+        "result": {
+          "gcds": [
+            7,
+            23
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 22
+        }
+      },
+      {
+        "a": -2,
+        "calls": 20,
+        "max_phase_error_nano": 88244,
+        "n": 161,
+        "profile": "alternating",
+        "result": {
+          "gcds": [
+            23,
+            7
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 139
+        }
+      },
+      {
+        "a": 3,
+        "calls": 248,
+        "max_phase_error_nano": 0,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "exact",
+        "result": {
+          "gcds": [
+            2305843009213693951,
+            2305843009213693487
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 343765860978857483853792871568475273
+        }
+      },
+      {
+        "a": -3,
+        "calls": 248,
+        "max_phase_error_nano": 0,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "exact",
+        "result": {
+          "gcds": [
+            2305843009213693487,
+            2305843009213693951
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 4973146122160804933238593075971521864
+        }
+      },
+      {
+        "a": 3,
+        "calls": 248,
+        "max_phase_error_nano": 164662,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "fixed",
+        "result": {
+          "gcds": [
+            2305843009213693951,
+            2305843009213693487
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 343765860978857483853792871568475273
+        }
+      },
+      {
+        "a": -3,
+        "calls": 248,
+        "max_phase_error_nano": 164662,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "fixed",
+        "result": {
+          "gcds": [
+            2305843009213693487,
+            2305843009213693951
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 4973146122160804933238593075971521864
+        }
+      },
+      {
+        "a": 3,
+        "calls": 248,
+        "max_phase_error_nano": 59222,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "alternating",
+        "result": {
+          "gcds": [
+            2305843009213693951,
+            2305843009213693487
+          ],
+          "method": "decoded",
+          "orientation": -1,
+          "root": 343765860978857483853792871568475273
+        }
+      },
+      {
+        "a": -3,
+        "calls": 248,
+        "max_phase_error_nano": 59222,
+        "n": 5316911983139662417092385947539997137,
+        "profile": "alternating",
+        "result": {
+          "gcds": [
+            2305843009213693487,
+            2305843009213693951
+          ],
+          "method": "decoded",
+          "orientation": 1,
+          "root": 4973146122160804933238593075971521864
+        }
+      }
+    ],
+    "initial_nonunit_guard": {
+      "factor": 7,
+      "method": "nonunit"
+    },
+    "large_primes": [
+      2305843009213693951,
+      2305843009213693487
+    ],
+    "totals": {
+      "decoded_cases": 12,
+      "nonunit_cases": 18,
+      "oracle_calls": 1722
+    },
+    "zero_frequency_guard": {
+      "zero_frequency": 1
+    }
+  },
+  "complete": {
+    "nonzero_fibers": 3588,
+    "odd_moduli": 96,
+    "unit_frequencies": 364
+  }
+}

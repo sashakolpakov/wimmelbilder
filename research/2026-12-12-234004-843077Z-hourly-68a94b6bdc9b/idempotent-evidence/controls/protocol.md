@@ -1,0 +1,11 @@
+# Preregistered idempotent tensor controls
+
+Registered before code execution, 2026-12-12. All filters receive only public n and frequency/coefficient data. Known prime factorizations are used solely by the final grader for 2^omega(n). Use exact integer arithmetic and 192-bit Arb/acb intervals. No Monte Carlo or hidden-frequency supplier is used.
+
+Fixtures: n=5,9,13,15,21,25,27,35,45,49,77,105,125,143,175,385,1001. Let H be the least power of two with H²>=16n³. For every u modulo n form Q=u(u-1) modulo n. Compare every binary-product prefix against an independent geometric-sum formula, and at final H additionally sum the residual geometric period directly for n<=105. Retain exact root sets, reference prime factors, off-root squared mass, its n³/(4H²) bound, normalized idempotent and proper-gcd probabilities, and representative CDF cuts. Check all normalized site-prefix CDFs against the independently normalized geometric reference. Intermediate product prefixes need not isolate idempotents.
+
+Sparse banks use n=9,15,25,27,35,77,105,143, every k=1,2,3 subset of frequencies {0,1,2,3,4,5} whose pairwise differences are units modulo n. Compute the full quadratic Gauss Gram by direct averaging. Check its off-diagonal squared modulus is 1/n, and check the lower bound against all real sign coefficient vectors. Separately use certified matrix inversion to compute the optimal nontrivial-idempotent mass over all complex coefficients for each fixed bank, (2^omega-2)/n times 1*G^-1*1. Compare it with the stated k/[1-(k-1)/sqrt(n)] upper bound. Report maxima over this predeclared finite bank menu, not over unexamined frequencies. No sparse bound is applied to the long tensor's H Fourier terms.
+
+Negative control: n=35, frequencies (0,5) have a public proper-gcd difference and violate the unit Gauss magnitude. It must be retained rather than silently rejected.
+
+Save deterministic JSON, run twice and require identical bytes. Abort on any unexpected mismatch. These are forward law/Gram controls paying the displayed small numerical moduli, not an algorithm to sample the global quadratic tilt or an all-input factoring benchmark. Files are public-clear for the root-authorized idempotent discussion checkpoint. No other manuscript or archive file is edited.
