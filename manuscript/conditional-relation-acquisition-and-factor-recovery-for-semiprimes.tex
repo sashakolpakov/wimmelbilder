@@ -8395,6 +8395,87 @@ smaller base is at most \(n^{1/3}\); the short-front error
 window coefficient \(O(n^{2/9})\). Intersect every guessed interval
 with its allowed size range and enforce the public work bound.
 
+\paragraph{One crossing on four heights for every composite.}
+The preceding condition can be reduced to one adaptively located crossing
+even when the number of prime bases is unknown. Take the 63 fixed bands
+\([c_j,1.01c_j]\), \(c_j=(8/25)(5/6)^j\) for \(0\le j\le62\).
+Their allowed native slopes are disjoint since \(6/5>1.01(26/25)^4\).
+Choose two bands uniformly; draw two distinct eligible primes in a
+common cell in each. At a true-line packet the crossing of the two
+secants is \(Z=D^2/(s_i s_jd_i d_j)\), with \(s_i,s_j\mid D\) and proper
+native divisors \(d_i,d_j\). The two slopes differ by \(\gg n\) in
+the normalized abscissa. With cell width \(\lfloor(n/D)/G\rfloor\)
+and within-cell spacing at least this width divided by \(L^3\), the
+extrapolation coefficients have absolute sum \(O(GL^3)\).
+Normalized comparison margin \(Cn^{3/4}\) therefore permits padded
+bisection to relative width \(O((1+C)GL^3n^{-1/4})\) in \(O(L)\) calls.
+
+If \(\Omega(n)\le6\), there are at most \(2^6-2=62\) proper divisors.
+Among all 63 wide-front bands, \(G=L^5\), some two active lines share
+\(d_i=d_j\). On a complete true-line packet the chosen pair does so
+with probability at least \(1/\binom{63}{2}\); try the written front
+divisors and use \(d_i=D/\sqrt{s_i s_j Z}\).
+If \(\Omega(n)\ge7\), the smallest prime is at most \(n^{1/7}\).
+Stop the same mesh at \(9867n^{1/7}\), with cap
+\(D\le n^{18/125}\) and \(G=\lceil n^{1/1000}\rceil\). Now any
+two true lines give \(1<g=d_i d_j\ll n^{36/125}<n\), with \(g\mid n^2\).
+Search the estimated relative interval using the \emph{squared} public
+modulus: verified \(1<h<n,\ h\mid n^2\) gives a proper \(\gcd(h,n)\).
+For \(\alpha=36/125\), the dyadic unknown-divisor window coefficient
+is \(O(n^{\alpha-\alpha^2/2})=O(n^{0.246528})\), below the available
+saving \(n^{0.249}\). Alternate fronts and cap all wrong guesses.
+The probability that a chosen cell meets a switch is
+\(O(\tau(nD)L^2/G)\) per band by the preceding prime-pair counting
+argument. This tends to zero on each applicable front, using
+\(\tau(D)=O(L)\) and, on the narrow front, \(\tau(n)=n^{o(1)}\).
+The conditional reduction requires reliable adaptive comparisons on
+sufficiently many applicable four-height packets.
+
+A second sampling law uses \(D=3^a\) and the two fixed bands
+\(I=[1/64,1/48]\) and \(9I\). Strip primes through \(100L^8\).
+For the low-multiplicity case choose \(L^8\le S=n/D<3L^8\).
+The nearest power of three to \(p\sqrt x\) puts both minimizing
+operands below \(n\); no active \(e=3^j d\) is at \(j=0\) or \(a\).
+Hence the envelope satisfies \(F(9x)=3F(x)\), and corresponding true
+lines have the same native divisor. Sieve the outer quarters of
+matching cells in \(SI,9SI\); with the largest successful dyadic
+grid up to \(L^2\), its size tends to infinity by the prime number
+theorem. Only \(O(1)\) cells meet switches when \(\Omega(n)\le6\).
+For \(\Omega(n)\ge7\), instead take the least \(3^a\ge n^{1/7}\),
+and subbands \([1/64,17/1024]\), \([23/128,3/16]\), whose minimum
+high-to-low ratio is \(184/17>9\).
+Every good crossing then yields a divisor of \(n^2\) in the
+range \(O(n^{2/7})\), with window coefficient \(O(n^{12/49})\).
+Each applicable run tolerates a fixed positive fraction of jointly
+accurate four-height packets under its stated sampling law.
+
+On a rough semiprime \(n=pq\) in the low-multiplicity ternary
+construction, the admissible slopes \(p3^j,q3^k\) interlace in
+logarithmic order. Consecutive slopes \(e_i,e_{i+1}\) switch at
+the literal prime-argument coordinate \(nD/(e_i e_{i+1})=3^{i+1}\);
+\(e_{i+2}=e_i/3\). Secants within periods \(i<j\) at odd separation
+therefore have the exact public crossing \(3^{(i+j+1)/2}\).
+For a compensated query spanning switches, its kernel weights two
+positive slope drops and their known ternary rescalings. When these
+weights have the same sign the answer is public. Opposing weights
+can depend on the unknown share \(\theta=(e_i-e_{i+1})/(2e_i/3)\),
+where \(e_i^2=(nD/3^{i+1})/(1-2\theta/3)\).
+
+On a five-prime fixture the 63 secants gave 1,953 crossings, with
+104 pairs sharing a native divisor. Including two seven-factor
+fixtures, all 424 bisection brackets passed, with 8,749 deliberately
+wrong answers inside the allowed margin on the five-prime case.
+Three literal lattice-reduction searches recovered a divisor of \(n^2\)
+which did not divide \(n\). The two finite narrow fronts covered
+the actual small prime; their sizes do not satisfy the asymptotic
+universal stopping criterion.
+A separate 239-bit semiprime supplied 16 synchronized packets and
+16 verified splits at fine rounding. On that input, predictions
+made before reading the grading factors matched 28 physical signs
+in the stated range and 63 signs in a wider overlapping range.
+The full-multiplicity ternary controls used the actual least powers
+\(3^{86}\) and \(3^{80}\) on the two seven-factor fixtures; four
+longer-stop brackets each isolated a single candidate.
 \paragraph{Exact signed fibers near the largest attained product.}
 In a bounded positive rational lattice polygon, let \(K\) count distinct
 products \(uv\ge n\). Its cap \(uv\ge n\) is convex. Two sites in the same
