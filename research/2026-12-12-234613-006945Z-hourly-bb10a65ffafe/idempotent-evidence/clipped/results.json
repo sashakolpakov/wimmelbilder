@@ -1,0 +1,502 @@
+{
+  "counts": {
+    "blind_scans": 51,
+    "exhaustive_energy_intervals": 20,
+    "literal_vs_crt_sites": 3751,
+    "multi_prime_misses": 0,
+    "multi_prime_scans": 39,
+    "strict_positive_own_frequencies": 37,
+    "verified_proper_factors": 39
+  },
+  "inputs": [
+    {
+      "component_count": 1,
+      "graded_local_coefficients": [
+        {
+          "d": 3,
+          "h": 2,
+          "lower_micro": 231049
+        }
+      ],
+      "n": 3,
+      "scans": {
+        "alternating": null,
+        "corrupted": null,
+        "exact": null
+      }
+    },
+    {
+      "component_count": 1,
+      "graded_local_coefficients": [
+        {
+          "d": 9,
+          "h": 2,
+          "lower_micro": 200886
+        }
+      ],
+      "n": 9,
+      "scans": {
+        "alternating": null,
+        "corrupted": null,
+        "exact": null
+      }
+    },
+    {
+      "component_count": 1,
+      "graded_local_coefficients": [
+        {
+          "d": 25,
+          "h": 2,
+          "lower_micro": 195198
+        }
+      ],
+      "n": 25,
+      "scans": {
+        "alternating": null,
+        "corrupted": null,
+        "exact": null
+      }
+    },
+    {
+      "component_count": 1,
+      "graded_local_coefficients": [
+        {
+          "d": 49,
+          "h": 2,
+          "lower_micro": 195429
+        }
+      ],
+      "n": 49,
+      "scans": {
+        "alternating": null,
+        "corrupted": null,
+        "exact": null
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 3,
+          "h": 5,
+          "lower_micro": 166887
+        },
+        {
+          "d": 5,
+          "h": 12,
+          "lower_micro": 250018
+        }
+      ],
+      "n": 15,
+      "scans": {
+        "alternating": {
+          "factor": 3,
+          "frequency": 3
+        },
+        "corrupted": {
+          "factor": 3,
+          "frequency": 3
+        },
+        "exact": {
+          "factor": 3,
+          "frequency": 3
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 5,
+          "h": 7,
+          "lower_micro": 228654
+        },
+        {
+          "d": 7,
+          "h": 30,
+          "lower_micro": 218949
+        }
+      ],
+      "n": 35,
+      "scans": {
+        "alternating": {
+          "factor": 5,
+          "frequency": 5
+        },
+        "corrupted": {
+          "factor": 5,
+          "frequency": 5
+        },
+        "exact": {
+          "factor": 5,
+          "frequency": 5
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 9,
+          "h": 20,
+          "lower_micro": 209290
+        },
+        {
+          "d": 5,
+          "h": 27,
+          "lower_micro": 236673
+        }
+      ],
+      "n": 45,
+      "scans": {
+        "alternating": {
+          "factor": 9,
+          "frequency": 18
+        },
+        "corrupted": {
+          "factor": 3,
+          "frequency": 3
+        },
+        "exact": {
+          "factor": 9,
+          "frequency": 18
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 9,
+          "h": 56,
+          "lower_micro": 212470
+        },
+        {
+          "d": 7,
+          "h": 9,
+          "lower_micro": 228014
+        }
+      ],
+      "n": 63,
+      "scans": {
+        "alternating": {
+          "factor": 7,
+          "frequency": 7
+        },
+        "corrupted": {
+          "factor": 3,
+          "frequency": 3
+        },
+        "exact": {
+          "factor": 7,
+          "frequency": 7
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 7,
+          "h": 44,
+          "lower_micro": 230395
+        },
+        {
+          "d": 11,
+          "h": 35,
+          "lower_micro": 212692
+        }
+      ],
+      "n": 77,
+      "scans": {
+        "alternating": {
+          "factor": 11,
+          "frequency": 33
+        },
+        "corrupted": {
+          "factor": 11,
+          "frequency": 33
+        },
+        "exact": {
+          "factor": 11,
+          "frequency": 33
+        }
+      }
+    },
+    {
+      "component_count": 3,
+      "graded_local_coefficients": [
+        {
+          "d": 3,
+          "h": 35,
+          "lower_micro": 179992
+        },
+        {
+          "d": 5,
+          "h": 42,
+          "lower_micro": 251961
+        },
+        {
+          "d": 7,
+          "h": 30,
+          "lower_micro": 258217
+        }
+      ],
+      "n": 105,
+      "scans": {
+        "alternating": {
+          "factor": 5,
+          "frequency": 5
+        },
+        "corrupted": {
+          "factor": 5,
+          "frequency": 5
+        },
+        "exact": {
+          "factor": 5,
+          "frequency": 5
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 27,
+          "h": 110,
+          "lower_micro": 210458
+        },
+        {
+          "d": 5,
+          "h": 27,
+          "lower_micro": 236051
+        }
+      ],
+      "n": 135,
+      "scans": {
+        "alternating": {
+          "factor": 5,
+          "frequency": 25
+        },
+        "corrupted": {
+          "factor": 15,
+          "frequency": 15
+        },
+        "exact": {
+          "factor": 5,
+          "frequency": 25
+        }
+      }
+    },
+    {
+      "component_count": 3,
+      "graded_local_coefficients": [
+        {
+          "d": 3,
+          "h": 110,
+          "lower_micro": 169329
+        },
+        {
+          "d": 5,
+          "h": 132,
+          "lower_micro": 256635
+        },
+        {
+          "d": 11,
+          "h": 90,
+          "lower_micro": 257452
+        }
+      ],
+      "n": 165,
+      "scans": {
+        "alternating": {
+          "factor": 5,
+          "frequency": 20
+        },
+        "corrupted": {
+          "factor": 5,
+          "frequency": 5
+        },
+        "exact": {
+          "factor": 5,
+          "frequency": 20
+        }
+      }
+    },
+    {
+      "component_count": 2,
+      "graded_local_coefficients": [
+        {
+          "d": 9,
+          "h": 200,
+          "lower_micro": 220054
+        },
+        {
+          "d": 25,
+          "h": 27,
+          "lower_micro": 220866
+        }
+      ],
+      "n": 225,
+      "scans": {
+        "alternating": {
+          "factor": 25,
+          "frequency": 25
+        },
+        "corrupted": {
+          "factor": 25,
+          "frequency": 25
+        },
+        "exact": {
+          "factor": 25,
+          "frequency": 25
+        }
+      }
+    },
+    {
+      "component_count": 3,
+      "graded_local_coefficients": [
+        {
+          "d": 9,
+          "h": 245,
+          "lower_micro": 243811
+        },
+        {
+          "d": 5,
+          "h": 252,
+          "lower_micro": 215426
+        },
+        {
+          "d": 7,
+          "h": 135,
+          "lower_micro": 233763
+        }
+      ],
+      "n": 315,
+      "scans": {
+        "alternating": {
+          "factor": 7,
+          "frequency": 7
+        },
+        "corrupted": {
+          "factor": 7,
+          "frequency": 7
+        },
+        "exact": {
+          "factor": 7,
+          "frequency": 7
+        }
+      }
+    },
+    {
+      "component_count": 3,
+      "graded_local_coefficients": [
+        {
+          "d": 5,
+          "h": 77,
+          "lower_micro": 217751
+        },
+        {
+          "d": 7,
+          "h": 275,
+          "lower_micro": 233388
+        },
+        {
+          "d": 11,
+          "h": 35,
+          "lower_micro": 242234
+        }
+      ],
+      "n": 385,
+      "scans": {
+        "alternating": {
+          "factor": 11,
+          "frequency": 33
+        },
+        "corrupted": {
+          "factor": 11,
+          "frequency": 33
+        },
+        "exact": {
+          "factor": 11,
+          "frequency": 33
+        }
+      }
+    },
+    {
+      "component_count": 3,
+      "graded_local_coefficients": [
+        {
+          "d": 27,
+          "h": 245,
+          "lower_micro": 237666
+        },
+        {
+          "d": 5,
+          "h": 567,
+          "lower_micro": 219316
+        },
+        {
+          "d": 7,
+          "h": 135,
+          "lower_micro": 237381
+        }
+      ],
+      "n": 945,
+      "scans": {
+        "alternating": {
+          "factor": 5,
+          "frequency": 110
+        },
+        "corrupted": {
+          "factor": 5,
+          "frequency": 110
+        },
+        "exact": {
+          "factor": 5,
+          "frequency": 110
+        }
+      }
+    },
+    {
+      "component_count": 4,
+      "graded_local_coefficients": [
+        {
+          "d": 3,
+          "h": 770,
+          "lower_micro": 170905
+        },
+        {
+          "d": 5,
+          "h": 462,
+          "lower_micro": 242171
+        },
+        {
+          "d": 7,
+          "h": 660,
+          "lower_micro": 263598
+        },
+        {
+          "d": 11,
+          "h": 420,
+          "lower_micro": 273090
+        }
+      ],
+      "n": 1155,
+      "scans": {
+        "alternating": {
+          "factor": 33,
+          "frequency": 33
+        },
+        "corrupted": {
+          "factor": 33,
+          "frequency": 33
+        },
+        "exact": {
+          "factor": 33,
+          "frequency": 33
+        }
+      }
+    }
+  ]
+}

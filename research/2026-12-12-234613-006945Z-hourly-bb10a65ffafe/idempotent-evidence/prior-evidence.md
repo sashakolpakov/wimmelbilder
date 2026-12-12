@@ -1,0 +1,3 @@
+# Earlier registered controls
+
+The preceding edition contains the registered shell, sparse Gram, squarefree bandwidth, coarse semiprime harmonic, and signed-fiber protocols, their programs and all four exact outputs. Its complete public evidence manifest has SHA-256 c363432e716599c75223874329b1a7e0db9cfae1357062d07f5b5a8ed3895d21. Those original four programs were replayed together with the two programs in this edition after fetching the revision. [Original evidence and manifest](https://github.com/sashakolpakov/wimmelbilder/tree/dadb2bdcf0989e47892aedb7bfe2d49bd394ea61/research/2026-12-12-234004-843077Z-hourly-68a94b6bdc9b/idempotent-evidence)

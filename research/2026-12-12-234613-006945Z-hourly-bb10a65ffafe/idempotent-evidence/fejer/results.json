@@ -1,0 +1,253 @@
+{
+  "counts": {
+    "adversarial_rms_estimates": 1656,
+    "envelope_site_identities": 5290,
+    "literal_triangle_coefficients": 5290
+  },
+  "draws": [
+    {
+      "L": 1,
+      "draws": 32,
+      "n": 15,
+      "proposals": 32,
+      "sum_mod_n": 0,
+      "zero_sites": 5
+    },
+    {
+      "L": 2,
+      "draws": 32,
+      "n": 15,
+      "proposals": 62,
+      "sum_mod_n": 1,
+      "zero_sites": 6
+    },
+    {
+      "L": 3,
+      "draws": 32,
+      "n": 15,
+      "proposals": 64,
+      "sum_mod_n": 10,
+      "zero_sites": 4
+    },
+    {
+      "L": 1,
+      "draws": 32,
+      "n": 77,
+      "proposals": 32,
+      "sum_mod_n": 2,
+      "zero_sites": 0
+    },
+    {
+      "L": 2,
+      "draws": 32,
+      "n": 77,
+      "proposals": 62,
+      "sum_mod_n": 53,
+      "zero_sites": 0
+    },
+    {
+      "L": 19,
+      "draws": 32,
+      "n": 77,
+      "proposals": 67,
+      "sum_mod_n": 15,
+      "zero_sites": 11
+    },
+    {
+      "L": 1,
+      "draws": 32,
+      "n": 1001,
+      "proposals": 32,
+      "sum_mod_n": 962,
+      "zero_sites": 0
+    },
+    {
+      "L": 2,
+      "draws": 32,
+      "n": 1001,
+      "proposals": 65,
+      "sum_mod_n": 462,
+      "zero_sites": 0
+    },
+    {
+      "L": 250,
+      "draws": 32,
+      "n": 1001,
+      "proposals": 101,
+      "sum_mod_n": 938,
+      "zero_sites": 9
+    },
+    {
+      "L": 1,
+      "draws": 32,
+      "n": 170141183460469231731687303715884105727,
+      "proposals": 32,
+      "sum_mod_n": 147712310745568052301637450726196481090,
+      "zero_sites": 0
+    },
+    {
+      "L": 2147483648,
+      "draws": 32,
+      "n": 170141183460469231731687303715884105727,
+      "proposals": 95,
+      "sum_mod_n": 214302128843813671263912221863,
+      "zero_sites": 0
+    },
+    {
+      "L": 9223372036854775808,
+      "draws": 32,
+      "n": 170141183460469231731687303715884105727,
+      "proposals": 90,
+      "sum_mod_n": 170141183460469231655971604510689826765,
+      "zero_sites": 0
+    }
+  ],
+  "query_guards": [
+    {
+      "factor": 10,
+      "n": 35,
+      "reading": 24,
+      "zero": 1
+    },
+    {
+      "factor": 20,
+      "n": 45,
+      "reading": 24,
+      "zero": 1
+    },
+    {
+      "factor": 16,
+      "n": 77,
+      "reading": 60,
+      "zero": 1
+    },
+    {
+      "factor": 56,
+      "n": 105,
+      "reading": 48,
+      "zero": 1
+    }
+  ],
+  "sharp": [
+    {
+      "fejer_amplification": 1,
+      "n": 63,
+      "sharp_amplification_floor_million": 1965346,
+      "width": 11
+    },
+    {
+      "fejer_amplification": 1,
+      "n": 255,
+      "sharp_amplification_floor_million": 2509762,
+      "width": 43
+    },
+    {
+      "fejer_amplification": 1,
+      "n": 1023,
+      "sharp_amplification_floor_million": 3057660,
+      "width": 171
+    }
+  ],
+  "trees": [
+    {
+      "adversary": 0,
+      "factors": [
+        5,
+        7
+      ],
+      "heavy": 5,
+      "leaves": 25,
+      "max_overlap": 2,
+      "n": 35,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 1,
+      "factors": [
+        5,
+        7
+      ],
+      "heavy": 5,
+      "leaves": 25,
+      "max_overlap": 2,
+      "n": 35,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 0,
+      "factors": [
+        5,
+        9
+      ],
+      "heavy": 5,
+      "leaves": 21,
+      "max_overlap": 2,
+      "n": 45,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 1,
+      "factors": [
+        5,
+        9
+      ],
+      "heavy": 5,
+      "leaves": 21,
+      "max_overlap": 2,
+      "n": 45,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 0,
+      "factors": [
+        7,
+        11
+      ],
+      "heavy": 5,
+      "leaves": 19,
+      "max_overlap": 2,
+      "n": 77,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 1,
+      "factors": [
+        7,
+        11
+      ],
+      "heavy": 5,
+      "leaves": 19,
+      "max_overlap": 2,
+      "n": 77,
+      "native_above_threshold": 2
+    },
+    {
+      "adversary": 0,
+      "factors": [
+        3,
+        15,
+        21,
+        35
+      ],
+      "heavy": 7,
+      "leaves": 18,
+      "max_overlap": 2,
+      "n": 105,
+      "native_above_threshold": 3
+    },
+    {
+      "adversary": 1,
+      "factors": [
+        3,
+        15,
+        21,
+        35
+      ],
+      "heavy": 7,
+      "leaves": 18,
+      "max_overlap": 2,
+      "n": 105,
+      "native_above_threshold": 3
+    }
+  ]
+}
