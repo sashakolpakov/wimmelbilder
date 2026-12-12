@@ -1,0 +1,9 @@
+# Independent mathematical review of spatial parity increments
+
+PASS for `spatial-increments-of-parity-traces-on-modular-idempotents.md`, 9706 bytes, SHA-256 `c659fb368a994b1ad11bf809d987924b394492e377528eb9870e3a433b9e06fc`. This is a whole mathematical read, including the finite-evidence paragraph's scope, but not a replay or independent certification of that paragraph's numerical counts.
+
+I checked the midpoint involution and its unique fixed point; the adjacent wrapping identity and alternating increment formula; the degree-two window invoice; and the semiprime complete second moment. The three quadratic congruences cover exactly all two-prime difference labels in {-1,0,1}. The three gcds are coprime for odd n, and their product/full-zero support gives the stated multiplicity1,2,4. The short-h case has only offset1, so its closed form follows, including h=1. This support argument uses the distinct-two-prime promise; the midpoint and single-window identities do not.
+
+I independently checked the triangular-bump AP argument before the manuscript was written and then against the full text. Nonnegative Fourier coefficients give the Haar lower bound even with aliased frequencies. The nonzero quadratic Gauss bound is at most p_min^-1/2. Deleting four roots and applying the strict bound leaves a nonroot whose kernel differs from1 by less than pi/16, including complex signed weights. The adjacent identity forces an error exceeding0.8. Fixed weights across shifts are essential and explicitly stated. The general-modulus root-count replacement and the independent-random-progression/half-period comparisons also check.
+
+The theorem prices a finite arithmetic operation and limits a specified fixed-window approximation. It does not establish a lower bound for arbitrary shift-dependent evaluation or an acquired all-input quarter-time factorization. No source or Git state was changed by this review.
