@@ -1,0 +1,5 @@
+# Executable checks
+
+Before observing the checker output, fix n=9,15,21,25,27,45,175. Enumerate every integer choice in first_value, including the fresh native zero lifts, and compare its exact output mass with the literal first-target posterior by full field square-multiplicity counts. For each modulus check geometric tickets terminating after one, two and four ambient candidates for all three rational profiles (1,1), (-1,-1) and (-1,1/2,1). Check ordinary and tilted three-row banks on four fixed seeds per modulus with the actual second targets returned, verifying both identities defining S and Z and the native support of each second masked target. Test a 63-bit arbitrary odd modulus on a fixed two-row profile. Sparse finite checks validate code paths, and the manuscript independently proves the full tilted probabilities.
+
+The first 63-bit run used a general Fejér probability quotient. Its rational precision overhead led to replacing that computation with the bandwidth-two identity cos(2t)=1−2sin²(t) and the same certified sine enclosures. The declared input, three profiles and checks are retained without a time cutoff.

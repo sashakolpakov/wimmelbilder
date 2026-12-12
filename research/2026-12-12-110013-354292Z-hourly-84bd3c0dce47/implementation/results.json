@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "first_probability_checks": 9,
+      "geometric_tickets": 9,
+      "n": 9,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 15,
+      "geometric_tickets": 9,
+      "n": 15,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 21,
+      "geometric_tickets": 9,
+      "n": 21,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 25,
+      "geometric_tickets": 9,
+      "n": 25,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 27,
+      "geometric_tickets": 9,
+      "n": 27,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 45,
+      "geometric_tickets": 9,
+      "n": 45,
+      "smoke_rows": 24
+    },
+    {
+      "first_probability_checks": 175,
+      "geometric_tickets": 9,
+      "n": 175,
+      "smoke_rows": 24
+    }
+  ],
+  "larger_modulus": 4611686018427387905,
+  "larger_rows": {
+    "U": 4521426905250167124,
+    "rows": [
+      {
+        "A": 2232966628529052500,
+        "B": 2087312058537684958,
+        "E": 3510060678714144252,
+        "S": 3679663425828321754,
+        "Z": 3218653347353493806,
+        "second_target": 1457056813120601066
+      },
+      {
+        "A": 1193442288808952194,
+        "B": 2799140671076593504,
+        "E": 14344526989631822,
+        "S": 1455523025782990716,
+        "Z": 4006927486875177521,
+        "second_target": 590788865637540379
+      }
+    ]
+  },
+  "larger_seed": 359
+}

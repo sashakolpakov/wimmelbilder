@@ -1,0 +1,96 @@
+{
+  "laws": [
+    {
+      "n": 9,
+      "parents": 6,
+      "coefficient_states": 486,
+      "compared_cells": 486,
+      "second_target_averages": 9,
+      "native_posterior_comparisons": 12
+    },
+    {
+      "n": 15,
+      "parents": 8,
+      "coefficient_states": 1800,
+      "compared_cells": 1800,
+      "second_target_averages": 15,
+      "native_posterior_comparisons": 16
+    },
+    {
+      "n": 21,
+      "parents": 12,
+      "coefficient_states": 5292,
+      "compared_cells": 5292,
+      "second_target_averages": 21,
+      "native_posterior_comparisons": 24
+    },
+    {
+      "n": 25,
+      "parents": 20,
+      "coefficient_states": 12500,
+      "compared_cells": 12500,
+      "second_target_averages": 25,
+      "native_posterior_comparisons": 40
+    },
+    {
+      "n": 27,
+      "parents": 18,
+      "coefficient_states": 13122,
+      "compared_cells": 13122,
+      "second_target_averages": 27,
+      "native_posterior_comparisons": 36
+    },
+    {
+      "n": 45,
+      "parents": 24,
+      "coefficient_states": 48600,
+      "compared_cells": 48600,
+      "second_target_averages": 45,
+      "native_posterior_comparisons": 48
+    }
+  ],
+  "decodes": [
+    {
+      "n": 9,
+      "phi": 6,
+      "unit_bases": 6,
+      "proper_gcd_bases": 0
+    },
+    {
+      "n": 15,
+      "phi": 8,
+      "unit_bases": 8,
+      "proper_gcd_bases": 6
+    },
+    {
+      "n": 21,
+      "phi": 12,
+      "unit_bases": 12,
+      "proper_gcd_bases": 6
+    },
+    {
+      "n": 25,
+      "phi": 20,
+      "unit_bases": 20,
+      "proper_gcd_bases": 0
+    },
+    {
+      "n": 27,
+      "phi": 18,
+      "unit_bases": 18,
+      "proper_gcd_bases": 0
+    },
+    {
+      "n": 45,
+      "phi": 24,
+      "unit_bases": 24,
+      "proper_gcd_bases": 18
+    },
+    {
+      "n": 175,
+      "phi": 120,
+      "unit_bases": 120,
+      "proper_gcd_bases": 90
+    }
+  ]
+}
