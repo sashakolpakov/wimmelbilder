@@ -2628,14 +2628,77 @@ block is invertible on this subspace and on the quotient. A forbidden
 step would give three rational squares with difference \(C\) or \(2C\)
 after a common scaling, hence a right triangle of that area.
 
-Fixing six squareclasses instead leads to a surface of general type:
-its smooth resolution has \(K^2=64\). On the chart where both gaps and
-all entries are nonzero, a fixed horizontal row leaves a genus-five
-curve for the second row. If the two positive products of the three
-row coefficients have distinct squareclasses, no geometrically
-integral curve of genus zero or one defined over \(\mathbb Q\) meets
-that chart. These statements allow individual rational points and
-constructions which choose the six labels along with the point.
+\paragraph{The surface with fixed coefficients.}
+Fix \(C_{ij},\Delta\in\mathbb Q^\times\) for \(i=0,1\) and \(j=0,1,2\).
+The equations
+\[
+ C_{ij}x_{ij}^{2}=t+2j s^{2}+i\Delta w^{2}
+\]
+define a surface in \(\mathbb P^7\) after eliminating \(t\).
+Its minimal smooth resolution has \(K^2=64\) and is of general type.
+To compute this, work over \(\overline{\mathbb Q}\). Squaring the eight
+projective coordinates gives a cover of the plane \([t:S:W]\), with
+\(S=s^2,\ W=w^2\), branched on the lines
+\[
+ S=0,\qquad W=0,\qquad t+2jS+i\Delta W=0 .
+\]
+The seven ratios of the other line equations to a fixed one are
+independent modulo squares by their valuations on the seven lines.
+The cover thus has degree \(128\), and the eight sign changes around the
+lines have only the simultaneous sign change as a relation.
+
+Blow up the two fourfold intersections on \(S=0\) and the three
+triple intersections on \(W=0\), writing \(E_0,E_1\) and
+\(F_0,F_1,F_2\) for the respective exceptional curves and \(H\) for
+the pullback of a line. Each exceptional curve is branched because its sign
+change is the sum of those on the incident lines. At each crossing of the new branch divisor the two sign changes are
+independent, so the normalized
+cover \(\pi\) is smooth there, locally given by \((a,b)\mapsto(a^2,b^2)\).
+The reduced branch divisor has class
+\(8H-3\sum E_i-2\sum F_j\). Adding half of it to the canonical class
+\(-3H+\sum E_i+\sum F_j\) gives the canonical class upstairs as
+\(\pi^*(H-(E_0+E_1)/2)\). The divisor in parentheses has intersection
+zero with the strict transform of the line through the two fourfold points. For any
+other irreducible plane curve their total multiplicity is at most its
+degree.
+The intersections with the exceptional curves are \(1/2\) or zero.
+Its square is \(1/2\), so the canonical class upstairs is nef and big
+and has square \(128/2=64\).
+
+On the open set \(sw\prod x_{ij}\ne0\), scale to \(s=1\) and set
+\(t_i=t+i\Delta w^2\). The smooth projective row curve \(R_i\) covers
+the \(t_i\)-line by adjoining the three square roots given by that row.
+Its degree is eight, and it has ramification index two over
+\(0,-2,-4,\infty\) only. Riemann--Hurwitz gives genus one. The surface
+over \(R_0\times R_1\) is given on this chart by
+\(w^2=(t_1-t_0)/\Delta\). Fixing a row with \(t_i=t_*\) leaves a
+connected double cover of the other row curve. Indeed \(t_{1-i}-t_*\) has
+eight simple zeros because \(t_*\notin\{0,-2,-4\}\), and all its poles
+are double. Its smooth projective model has genus \(2\cdot1-1+8/2=5\).
+
+Write \(D_i=\prod_j C_{ij}\). If \(D_0D_1\) is positive and is not a
+rational square, the two row Jacobians are not \(\mathbb Q\)-isogenous.
+Indeed,
+\[
+ (X,Y)=\bigl(D_i(t_i+2),\,D_i^2\textstyle\prod_j x_{ij}\bigr),
+ \qquad Y^2=X^3-4D_i^2X ,
+\]
+gives a nonconstant rational map, hence an isogeny from each Jacobian
+to the indicated quadratic twist of \(E:Y^2=X^3-4X\).
+The automorphism \((X,Y)\mapsto(-X,iY)\) generates the maximal
+imaginary quadratic order \(\mathbb Z[i]\), which is therefore the
+full endomorphism ring in characteristic zero. All geometric
+endomorphisms of \(E\) are thus defined over \(\mathbb Q(i)\). The positive nonsquare
+\(D_0D_1\) remains nonsquare over \(\mathbb Q(i)\). A Galois element
+over that field reversing its square root acts by minus one on all
+homomorphisms between the twists, so none is nonzero over \(\mathbb Q\).
+Consequently a geometrically integral curve defined over \(\mathbb Q\)
+of geometric genus at most one cannot meet the open set. Nonconstant
+projections to both rows would make its Jacobian isogenous to both
+row Jacobians. A single nonconstant projection would give a map to the
+genus-five fiber, impossible by Riemann--Hurwitz. Two constant projections
+give only finitely many points. The argument allows individual rational
+points and constructions that choose the six coefficients together with a point.
 
 There is a direct construction of prime entries with both required
 gaps. For sufficiently large odd \(N\), set \(T=N^2\). From \(N\)
@@ -2695,7 +2758,7 @@ factor-revealing comparison is still required for an all-input factoring
 bound. \href{https://github.com/sashakolpakov/wimmelbilder/tree/076a2359e761d44c3dde568859da425a413ebf42/research/2026-12-12-034144-513875Z-hourly-1820f8783c43}{Prime-rectangle proof, progression obstructions and checks}.
 
 At the quarter budget one can select many rectangles simultaneously.
-Write \(Q_N=(\log N)^{1/4}(\log\log(3N))^{3/4}\). For every sufficiently
+Put \[Q_N=(\log N)^{1/4}(\log\log(3N))^{3/4}.\] For every sufficiently
 large odd \(N\), expected work \(\exp(O(Q_N))\) constructs a connected
 graph of prime triples with the same horizontal step and the same ordered
 residues modulo \(4N\). Each edge supplies the three ordinary conic
@@ -2862,9 +2925,7 @@ and a useful root on fresh inputs remains open.
 \paragraph{A registered test on four new inputs.}
 A new protocol fixed four deterministic prime-pair fixtures and the
 same multiplier menu before generating the moduli. The search received
-only each modulus. An initial launch stopped at a missing Python
-dependency before testing any candidate; the recorded relaunch used
-the installed dependency. The four acquisitions yielded, in order,
+only each modulus. The four acquisitions yielded, in order,
 six and six rectangles at 40 bits, then two and three at 48 bits.
 With \(m=1\), no rectangle exposed a factor at either cutoff. At the
 two 40-bit inputs the full menu split five and three rectangles at
@@ -2910,22 +2971,72 @@ the same label and word counts. Their prime sizes and acquisition
 work differed, and the measurements cover eight fixed inputs.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/1454730bba45a097b76b591940684e50777760ed/research/2026-12-12-045143-039719Z-hourly-36c118ca54d9/paired-native-sign-collisions-from-shear-complements-and-small-split-primes.md}{Paired protocol, complete collision counts and independent replay}.
 
-The recorded principal ideals give a stronger test than comparing
-pairs of rows. Let \(L\) be the integer span of their exponent rows,
-\(\phi\) the map from exponent vectors to ideal classes, and set
+Work in \(O=\mathbb Z[\theta]\) with \(\theta^2=-sN\), where \(N=pq\) for distinct odd primes and
+\(s\in\{1,2\}\). Map the exponent vectors of the supplied invertible
+ideals to their classes by \(\phi\). The recorded principal relations
+span a lattice \(L\subseteq\ker\phi\). To test all consequences of
+dividing these relations by powers of two, put
 \[
- S_2(L)=\{v\in\mathbb Z^n:2^a v\in L\text{ for some }a\ge0\}.
+ S_2(L)=\{v\in\mathbb Z^n:2^a v\in L\text{ for some }a\ge0\},
+ \qquad H=\phi(S_2(L)).
 \]
-For \(N=pq\) with distinct odd primes and \(s\in\{1,2\}\), a
-polynomial-time algorithm tests whether \(\phi(S_2(L))[2]\)
-contains a class whose normalized sign is mixed, and returns a
-factor if it does. It accepts relation matrices of any rank.
+The following computation decides in polynomial bit time whether
+\(H[2]\) contains a class with a mixed sign, including when the
+relation matrix has deficient rank.
+
+In Smith coordinates write \(L=\langle d_i e_i:1\le i\le r\rangle\)
+with \(d_i>0\). A basis for \(S_2(L)\) consists of
+\(d_i e_i/2^{v_2(d_i)}\) for those same indices. Map this basis back
+to ideal classes \(g_i\). The exponent of \(H\) divides \(2^b\),
+where \(b=\max_i v_2(d_i)\). The cases \(r=0\) and \(b=0\) give the
+trivial group. Otherwise write \(g(v)=\prod_i g_i^{v_i}\) and let
+\(K_j=\{v\in\mathbb Z^r:g(v)^{2^j}=1\}\). Starting with
+\(K_b=\mathbb Z^r\), compute down to \(K_1\). On a basis of \(K_j\)
+the map \(v\mapsto g(v)^{2^{j-1}}\) takes values in the classes of
+order dividing two. Its kernel is \(K_{j-1}\).
+
+Only a bounded number of classes can occur in each such image.
+Indeed, inversion sends a reduced form \([A,B,C]\) to \([A,-B,C]\).
+Uniqueness in the interior of the reduction domain leaves three
+possibilities for an ambiguous class, namely \(B=0\), \(|B|=A\), or \(A=C\).
+In those cases respectively,
+\[
+ AC=sN,\qquad A(4C-A)=4sN,\qquad (2A-B)(2A+B)=4sN .
+\]
+The number of divisor pairs of \(4spq\) is bounded by an absolute
+constant. Build a table of the image by adjoining the basis images
+one at a time and comparing reduced forms. Each new independent
+image doubles the table. Express the dependent images in this basis
+over \(\mathbb F_2\). Their linear relations together with twice
+each current basis vector generate the integer kernel. Reducing
+this lattice to Hermite normal form gives the next basis.
+All lattices contain \(2^b\mathbb Z^r\), so their reduced bases have
+polynomial bit length. Smith reduction, the \(b\) squaring stages
+and binary-form composition therefore have polynomial bit cost.
+
+The images of a basis of \(K_1\) generate \(H[2]\). For each choose
+an ideal \(J\) in its class of norm coprime to \(N\). For a primitive
+representative form \(F\), one of \(F(1,t)\), \(t=0,1,2\), suffices because at each of \(p,q\) its reduction has discriminant zero and excludes
+at most one residue. A change of basis with first column \((1,t)\)
+gives the required leading coefficient. The principal ideal \(J^2\)
+has a generator \(\gamma\) obtained by taking a shortest vector in
+its complex lattice. The multiplicative map \(\theta\mapsto0\bmod N\)
+gives \(z=\gamma(0)/\Nm(J)\) with \(z^2=1\bmod N\).
+The units of \(O\) are \(\pm1\), so changing the generator changes only the overall sign.
+Replacing
+\(J\) by \(\beta J\) between representatives of norm coprime to \(N\) multiplies
+\(z\) by \(\beta(0)^2/\Nm(\beta)=1\bmod N\), since conjugation has the same reduction at zero. Indeed
+\(\Nm(J)\in J\), so \(\Nm(J)\beta\in\beta J\subseteq O\) and the denominator
+\(\Nm(J)\) is invertible modulo \(N\). The same argument applies to \(\beta^{-1}\). Thus the signs modulo overall negation
+form a homomorphism. Testing \(\gcd(z-1,N)\) on the basis images
+finds a proper factor whenever any element of \(H[2]\) has mixed
+signs.
 On each of the eight fixtures the full matrix of recorded
 principal relations contained a minor of determinant \(\pm1\)
 using every row, so \(S_2(L)=L\). Membership in \(L\) predicted
 544 equalities of ordinary classes. The separate class computation
 confirmed ordinary equality in the four remaining shear collisions.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/97bbbbca5e4287a85ec52d5f49b186789af6ee75/research/2026-12-12-045323-041062Z-hourly-78baa01f2fde/which-class-collisions-follow-from-the-supplied-norm-relations.md}{Two-primary saturation theorem, eight matrices and independent checks}.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/97bbbbca5e4287a85ec52d5f49b186789af6ee75/research/2026-12-12-045323-041062Z-hourly-78baa01f2fde/which-class-collisions-follow-from-the-supplied-norm-relations.md}{Eight relation matrices and independent checks}.
 
 Keeping each entire complement as an ideal norm imposes a different
 restriction. For distinct primes \(p,q\equiv23\pmod{24}\), every
@@ -3043,17 +3154,125 @@ the same exponent test.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/e317e7104510d53343f1031c21eaed7ee93ab25d/research/2026-12-12-051945-746338Z-hourly-ac41f6eca7c5/one-fixed-odd-order-test-on-twelve-fresh-semiprimes.md}{Twelve-input protocol, per-fixture results and independent ideal-arithmetic replay}.
 
 \paragraph{Repeated prime factors and public odd halves.}
-After removing powers of two and three and detecting perfect powers,
-the one-relation reduction extends to odd composite inputs with
-two or more distinct prime factors. The construction needs neither
-the squarefree kernel nor the conductor of the selected quadratic
-order. Two distinct prime helpers can still be found below
-\(2N^{1/4+\varepsilon}\), with reduced public norms
-\(O(N^{5/8+\varepsilon/2})\). Given one verified nonzero relation
-chosen from the public odd-order keys, the probability of a proper
-split is at least \(1-2^{1-\omega(N)}\), where \(\omega(N)\) counts
-distinct prime factors. The native signs distinguish full
-prime-power blocks even in a nonmaximal order.
+Remove factors two and three, test for primality, and take an exact
+root of a nontrivial perfect power. Let the remaining composite be
+\(N\), with \(w=\omega(N)\ge2\) distinct prime factors. Fix
+\(0<\varepsilon<1/4\). The helper search still gives two distinct
+primes \(\ell\le2N^{1/4+\varepsilon}\) in expected
+\(\operatorname{poly}_{\varepsilon}(\log N)\) bit operations. It uses
+\((\ell/N)=-1\) and excludes the single residue of \(\ell\bmod8\)
+given, in order, by \(1,7,5,7\) for \(N\equiv1,3,5,7\bmod8\).
+For the character estimate, the nonprincipal primitive character
+inducing the Jacobi symbol has squarefree conductor at most \(N\).
+Burgess's bound is uniform up to this conductor, and deleting the
+Euler factors at \(6N\) and the first helper costs at most
+\(4^{w+3}=N^{o(1)}\) in the divisor expansion. The search itself uses
+Jacobi symbols and gcds.
+
+For each helper put \(\theta^2=-\ell N\) and take the order \(O\) with
+basis \(1,(1+\theta)/2\) if \(\ell N\equiv3\bmod4\), and
+\(1,\theta\) otherwise. Its discriminant \(\Delta\) is respectively
+\(-\ell N\) or \(-4\ell N\). Write \(G=\operatorname{Pic}(O)\) for
+its invertible ideal class group. Its canonical reduced forms have
+leading coefficient at most \(A=\lfloor\sqrt{|\Delta|/3}\rfloor\),
+so every reduced public key has norm \(O(N^{5/8+\varepsilon/2})\).
+
+\emph{Sampling without the conductor.}
+The sampler draws factored leading coefficients \(a\le A\) and indexes
+the roots \(b\bmod 2a\) of \(b^2\equiv\Delta\bmod 4a\), including
+multiple roots. Set
+\(H=1+\lfloor\log_2\lfloor\sqrt A\rfloor\rfloor\) and
+\(Z_*=2A\lceil\log_2(2A)\rceil\). Choose a factored \(s\) with raw
+mass \(1/(Hs)\) by drawing a uniform dyadic shell, then a uniform
+integer in it and thinning by the shell's lower endpoint divided by \(s\).
+Require \(s^2\mid\Delta\) and \(s^2\le A\). At \(U=\lfloor A/s^2\rfloor\)
+the factored ordered-pair proposal gives each coprime \(u,v\) with
+\(uv\le U\) raw mass \(1/(2Z(U))\), where
+\(Z(U)=\sum_{0\le j\le\lfloor\log_2 U\rfloor}2^j(j+1)\).
+Indeed choose \(j\) with these weights and \(i\) uniformly in
+\(\{0,\ldots,j\}\). Draw factored \(u\) from \([2^i,2^{i+1})\)
+and \(v\) from \([1,V]\), where \(V=\lfloor(2^{j+1}-1)/u\rfloor\).
+Require \(2^j\le uv\le U\) and coprimality, and retain with
+probability \(2^i V/2^{j+1}\). Multiplying gives the claimed mass.
+Put \(a=s^2uv\), draw one of \(4s\) slots uniformly, and retain with
+probability \(s^2Z(U)/Z_*\). Each descriptor now has the same raw
+mass \(1/(8HZ_*)\). Require
+\(s=\prod_{p^e\parallel a}p^{\lfloor\min(e,v_p(\Delta))/2\rfloor}\),
+computable from the supplied factors of \(a\). The ordered assignments
+of the prime powers of \(uv\) and the \(4s\) slots index all roots by
+the Chinese remainder theorem. At an odd \(p^e\parallel a\), there
+are \(p^{\lfloor e/2\rfloor}\) roots if \(p^e\mid\Delta\).
+Otherwise the valuation must be even, say \(2d<e\),
+and each unit root has \(p^d\) lifts. At two the unit equation has at
+most four roots, which accounts for the extra slots. Reject unused
+indices and retain only canonical primitive
+\((a,b,(b^2-\Delta)/(4a))\). Each class survives at exactly one
+descriptor, in expected polynomial bit work per trial.
+
+For the cost proof alone write \(N=n f^2\) with \(n\) squarefree.
+The two orders have conductor \(f\) and distinct fundamental
+discriminants \(D=\Delta/f^2\), since their helpers are distinct
+primes outside \(N\). Tatuzawa's bound gives
+\(L(1,\chi_D)\gg1/\log N\) for at least one. In the order
+class-number formula the extra factor is at least
+\(\prod_{p\mid f}(1-1/p)\ge1/(1+\omega(f))\). Thus on one arm
+\(|G|/\sqrt{|\Delta|}\gg1/\log^2N\), and its raw acceptance
+\(|G|/(8HZ_*)\) is inverse polynomial in \(\log N\). Run one trial
+per arm per round, taking the first arm with \(k\) acceptances and
+using a fixed tie rule. Conditional on the winner and the acceptance
+indicators, its classes \(g_i\) are independent and uniform. The
+expected cost is \(k\operatorname{poly}_\varepsilon(\log N)\).
+
+\emph{Reading signs at full prime powers.}
+Let \(\sigma:O\to\mathbb Z/N\mathbb Z\) evaluate \(\theta\) at zero,
+using \(1/2\bmod N\) in the half-integral basis. For a class in
+\(G[2]\), choose an ideal \(J\) of norm \(a\) coprime to \(N\) and
+write \(J^2=(\beta)\). Since \(\operatorname{Nm}\beta=a^2\) and
+conjugation acts trivially after evaluation,
+\(\rho([J])=\sigma(\beta)/a\) is a square root of one modulo \(N\),
+taken up to global sign. Changing representatives cancels a scalar
+square between numerator and denominator, so \(\rho\) is a
+homomorphism. For each full prime power \(P=p^e\parallel N\),
+\(I_P=(P,\theta)\) satisfies \(I_P^2=(P)\), since
+\(\gcd(P,\ell N/P)=1\). This proves invertibility even at a conductor
+prime. The ideal \((P+\theta)I_P/P\) has norm \(P+\ell N/P\) and
+square generated by \(P-\ell N/P+2\theta\). Its sign is \(-1\bmod P\)
+and \(+1\) at every other full prime power. Consequently \(\rho\)
+has image of size \(2^{w-1}\).
+
+The genus formula for the written order gives \(|G[2]|=2^w\) for
+odd \(\Delta\) and \(2^{w+1}\) for even \(\Delta\). The class
+\(T_\ell=[(\ell,\theta)]\), and for even \(\Delta\) also
+\(T_2=[(2,1+\theta)]\), have trivial sign. The norm characters with
+denominators \(N\) and \(\ell\), evaluated on representatives
+coprime to the respective denominator, take the values
+\((-1,(N/\ell))\) on \(T_\ell\) and
+\(((2/N),(2/\ell))\) on \(T_2\). Quadratic reciprocity and the
+helper residue rule make these characters injective on the indicated
+generators' subgroup. Its size, two or four respectively, therefore
+accounts for the whole kernel \(K\), and \(K\cap G^2=\{1\}\).
+
+Publish the odd-order keys \(g_i^{2^B}\) with \(2^B>|G|\), keeping
+the \(g_i\) private. Given a verified nonzero relation selected from
+these keys, the helper and acceptance data, and independent coins,
+divide its coefficients by their largest common power of two. The
+resulting word on the original classes has trivial odd component.
+One coefficient is odd, so conditional on the public data and the
+relation the word is uniform in the Sylow two-subgroup \(G_2\).
+For order at least four its last nonidentity square-chain element
+is a nontrivial square and lies outside \(K\). Including the identity,
+failure of the sign test thus has exact probability
+\(|K|/|G_2|\le 2^{1-w}\). To read a terminal form \((a,b,c)\),
+test \(\gcd(a,N)\). A proper gcd suffices. If \(N\mid a\), every
+\(p\mid N\) divides \(b\) by the discriminant equation, and
+primitivity forces \(p\nmid c\). The change of variables with first
+column \((1,1)\) gives native-unit leading coefficient \(a+b+c\).
+Square a native-unit representative, retain its principal generator,
+and take \(\gcd(\sigma(\beta)/\operatorname{Nm}J-1,N)\). Mixed signs
+give a proper product of full prime-power blocks, with conditional
+probability at least \(1-2^{1-w}\). Readout costs polynomial time in
+the written input and relation lengths. The cost of acquiring a
+successful public relation remains a separate requirement.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/4e5ae50e7ef8fe2121e57fe816f3f8592134dfa3/research/2026-12-12-053137-882182Z-hourly-18070c81e885/one-public-odd-order-relation-for-arbitrary-odd-composites.md}{One public relation for arbitrary odd composites}.
 
 In the semiprime prime-twist sampler one can retain an extra squaring
@@ -3254,27 +3473,125 @@ half. Producing the extra randomness from the input remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/3da140f104b4f8c3df2a93526988f691b5e918fd/research/2026-12-12-061157-534797Z-hourly-66d56f2c583b/native-signs-and-the-joint-norm-kernel-in-the-fixed-biquadratic-field.md}{Joint norm kernel, native signs and exact conversions}.
 
 \paragraph{A divisor from noisy Jacobi window readings.}
-Let \(N=pq\), where \(p<q\le 2p\) are odd primes. Set
-\(X=\lfloor\sqrt N\rfloor\), \(Y=\lceil X/2\rceil\) and
-\(L=\operatorname{bitlen}(N)\). An eligible window has width \(Y\)
-and integer right endpoint in \([Y+1,X]\). Its bit records whether
-some odd denominator in the window has Jacobi symbol \(-1\) for every
-numerator on a public list. Such a list can be generated in expected
-polynomial bit work. With probability at least \(3/8\), its first
-witness is \(p\), so the bit is the threshold at \(p\).
-Suppose the reader has at most \(B\) wrong starts in conditional
-expectation on these favorable trials, with the search pivots drawn
-independently of the error table. Uniform middle-third pivots,
-followed by a deterministic short-interval divisor search, find a
-verified factor using \(O(L)\) expected reader calls and
-\((1+B/N^{1/4})\operatorname{poly}(L)\) additional expected bit
-operations. Errors may cluster. Fresh trials require the same
-per-trial guarantee. Searching dyadic widths handles arbitrary odd
-composites with a relative error budget \(\varepsilon\) on the
-correct band. This gives an additional cost of
-\((1+\varepsilon N^{1/4})\operatorname{poly}(L)\) with polynomially
-many expected calls. The cost of supplying the window bits enters
-separately.
+Let \(p\) be the least prime factor of an odd composite \(N\), let
+\(X=\lfloor\sqrt N\rfloor\) and write \(L=\operatorname{bitlen}(N)\).
+For \(N=pq\) with \(p<q\le2p\), take \(Y=\lceil X/2\rceil\).
+A reader is given a public list of factored numerators and a width-\(Y\)
+window. Its bit says whether some odd \(r>1\) in the window gives Jacobi
+symbol \(-1\) for every numerator. With a known conditional mean budget
+of \(B\) wrong starts, the algorithm below finds a verified divisor in
+\(O(L)\) expected calls and \((1+B/N^{1/4})\operatorname{poly}(L)\)
+additional expected bit operations. The cost of answering a call is separate.
+
+\emph{Generating the list.}
+Check small inputs and the factor 3 directly. Hold a uniform unit
+\(u\bmod N\) fixed for the list, and put \(T=\lfloor\sqrt N/8\rfloor\).
+Draw a uniform \(R\in[T,2T]\) with its factorization by
+\href{https://doi.org/10.1007/s00145-003-0051-5}{Kalai's algorithm}
+and interval rejection, and independently draw a uniform unit \(v\).
+Reject a nonunit \(R\). Accept if \(z=uv^2/R\bmod N\) is \(t/b\) for
+distinct unit primes \(b,t\in(T,2T]\) congruent to 5 modulo 24.
+The difference of the two cross products for competing fractions has magnitude below \(N\), so the fraction is unique.
+For \(0\le z<N\), write \(zb-kN=t\). Since \((k,b)=1\) and \(2bt<N\),
+\(k/b\) occurs among the convergents of \(z/N\). Output
+\(H=Rbt\equiv u(bv)^2\pmod N\) on acceptance and otherwise retry.
+
+Here is the counting argument, including nonsquarefree \(N\).
+For fixed \(b,t\), the eligible units \(R\) have prescribed Legendre signs
+at the \(w=\omega(N)\) prime factors of \(N\), and each has exactly
+\(2^w\) antecedents \(v\) by lifting unit square roots at odd prime powers.
+On units expand the sign indicator into the average of \(2^w\) character
+products. For an odd \(r\le X\) whose squarefree kernel \(d\) contains a
+prime outside \(N\), multiplying any such product by \((R/d)\) gives a
+nonprincipal quadratic character with primitive conductor
+\(Q\le Nd\le N^{3/2}\). Inclusion--exclusion for the removed prime
+factors and the unit condition introduces at most \(\tau(Nr)=N^{o(1)}\)
+ordinary interval sums of lengths at most \(T+1\). The
+\href{https://arxiv.org/abs/2511.17778}{cubefree Burgess bound} with
+parameter four bounds their total by
+\((T+1)^{3/4}Q^{5/64}N^{o(1)}\le N^{63/128+o(1)}\).
+The same estimate applies to each nonconstant term without \((R/d)\).
+Thus the cell size is \((T+1)\varphi(N)/(2^wN)+O(N^{63/128+o(1)})\),
+with main term \(N^{1/2-o(1)}\). Each pair is consequently accepted with
+probability \((1+o(1))/N\) per raw trial. The prime number theorem
+modulo 24 supplies \(\gg T/\log T\) pool primes even after deleting
+those dividing \(N\), so the expected list-generation work is polynomial in \(L\).
+
+Conditional on acceptance and the pair, \(R\) is uniform in its cell.
+The same character estimate bounds the absolute mean of \((R/d)\)
+there by \(N^{-1/128+o(1)}\). Thus this \(r\) passes a row with
+probability at most \(1/2+o(1)\), since \((H/r)=-1\) requires
+\((H/d)=-1\) and zeros only remove witnesses. A union bound over
+\(r\le X\) shows that \(C L\) independent accepted rows, for a sufficiently
+large absolute \(C\) and conditional on each \(u\), eliminate all such
+witnesses with probability at least \(3/4\). A passing denominator with
+only primes of \(N\) in its squarefree kernel must contain a prime where
+\(u\) is negative. With probability \(1/2\), \((u/p)=-1\), in which
+case \(p\) itself passes every row. Elimination and \((u/p)=-1\) jointly have
+probability at least \(3/8\); call such a trial favorable.
+
+\emph{Searching with errors.}
+In the band \(Y<p\le U=\min(2Y,X)\), test the windows
+\([y-Y+1,y]\) for integer endpoints \(Y<y\le U\).
+Their starts are at most \(Y+1\le p\). On a favorable trial \(p\) is the first witness, so the bit equals one
+precisely for \(y\ge p\).
+A reader may choose any correlated answer table from the list and its
+own randomness. Let \(M\) count the wrong eligible entries and
+assume \(\mathbb E[M\mid\text{favorable}]\le B\) on the fixed input.
+Write \(j=\lfloor\log_2Y\rfloor\), \(D=2^{\lfloor j^2/L\rfloor}\),
+and stop when the surviving interval has at most
+\(H_0=\max(16,D,\lceil128B\rceil)\) integers.
+With \(n>H_0\) candidates starting at \(a\), choose a fresh uniform
+\(i\in[\lceil n/3\rceil,\lfloor2n/3\rfloor]\), independently of the
+table given the history, and query \(a+i-1\). A yes keeps the first
+\(i\) candidates, a no the rest. Conditioned on a favorable table and
+any reached history, the probability of a wrong pivot is at most
+\(4M/n\). Every update keeps at most \(3n/4\) candidates. Summing backward along
+the path gives \(\sum 1/n\le4/H_0\). Summing conditional probabilities and averaging
+bounds the chance of any wrong pivot on a favorable trial by
+\(16B/H_0\le1/8\). Fresh per-call answers also suffice when, before
+each pivot is drawn, the sum of their conditional error probabilities
+over eligible starts is at most \(B\) on every favorable history.
+
+\emph{Verifying the remaining interval.}
+Each block of \(D\) candidates costs \(\operatorname{poly}(L)\) bit
+operations. For \(D<8\) use division. Otherwise take eight pieces of
+length at most \(V=D/8\). A divisor \(d=c+v\) on a piece starting at
+\(c\) has \(0\le v<V\) and \(d\ge2^j\). Put \(F(x)=c+x\), \(m=4j\),
+\(n_0=4L\). Use the coefficient lattice of
+\[
+ N^{m-i}F(x)^i\ (0\le i<m),\qquad
+ x^k F(x)^m\ (0\le k<n_0-m),
+\]
+scaling \(x\) by \(V\). The determinant is
+\(N^{m(m+1)/2}V^{n_0(n_0-1)/2}\) by triangularity. The unscaled
+polynomials vanish modulo \(d^m\) at \(v\). For the first LLL vector,
+let \(g\) be its unscaled polynomial. Cauchy--Schwarz gives
+\[
+ |g(v)|\le\sqrt{n_0}\,2^{(n_0-1)/4}
+ N^{m(m+1)/(2n_0)}V^{(n_0-1)/2}<2^{jm}\le d^m.
+\]
+Indeed, using \(\log_2V\le j^2/L-3\), the base-two logarithm of the
+displayed upper bound minus \(jm\) is at most
+\(\tfrac12\log_2(4L)-5L+\tfrac54+\tfrac j2-\tfrac{j^2}{2L}<0\).
+Thus \(g(v)=0\). Rational polynomial factorization lists all integer
+roots of this nonzero polynomial, and division verifies their candidates.
+The dimension and coefficient bit lengths are polynomial in \(L\).
+
+Each trial uses \(O(L)\) calls, and verification takes
+\(O(1+\min(B,Y)/D)\) blocks on every path. For balanced inputs
+\(Y<p\le X\) for sufficiently large \(N\), and \(j=L/2+O(1)\)
+gives \(D\asymp N^{1/4}\). A trial succeeds with probability at least
+\((3/8)(7/8)=21/64\). Repeat with a fresh list and reader randomness;
+the same conditional guarantees after every prior failure suffice for
+the expected bounds. For an arbitrary odd composite try every
+\(Y=2^j<X\), \(j\ge1\), in each sweep. Given relative error budget
+\(\varepsilon\) on the correct band alone, use the public stop budget
+\(B_j=\varepsilon 2^j\) on each. Since \(j-j^2/L\le L/4\), every
+band costs at most \((1+\varepsilon N^{1/4})\operatorname{poly}(L)\)
+outside work. There are \(O(L)\) bands and the correct band retains
+the same success probability in every fresh sweep, giving the stated
+outside bound and \(O(L^2)\) expected calls.\enspace
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/a7298a9817e24d4a9279976ce1b9a90b0d342034/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/finding-a-divisor-from-noisy-jacobi-window-thresholds.md}{Noisy window thresholds and divisor verification}.
 
 \paragraph{A signed reading at two interval widths.}
