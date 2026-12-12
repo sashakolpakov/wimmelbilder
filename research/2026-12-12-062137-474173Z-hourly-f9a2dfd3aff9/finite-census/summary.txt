@@ -1,0 +1,11 @@
+Five finite checks of the ordered-prime challenge
+
+For the original N, the number of eligible off-diagonal ordered pairs out of all pairs was 2/6, 6/20, 12/20, and 2/12. Their unconditioned acceptance fractions after the balancing coin were 1/356400, 1/286910, 1/144950 and 1/355680. The two cases with repeated native prime powers were retained. On each of the four N only one order had eligible pairs. The fixture-wide order labels were s=6, 2, 6, 6 respectively. The primary class-translation version checked 6016 native tags over all possible private halves, both start orientations, both end orientations, and all compatible translators. It matched a modular square-root enumeration independent of class arithmetic.
+
+A second protocol selected the first j in 0..63 giving admissible off-diagonal pairs in both orders from two explicitly generated fixture primes. The selected case j=12 was N=2849191, with ordered pairs from pool 269,293,317,389. There were two eligible pairs per field. Despite unequal per-class raw masses, each had post-coin raw probability 1/1871408, totaling 1/467852. All 640 primary native tags matched. This is a coverage-selected input. It does not estimate how often both fields appear.
+
+The separate published-sampler replay used h=1, the first deterministic start orientation, and one fair global sign in every case. Each order, pair mass and root bin agreed over all five N. Its 768 signed contributing tickets exhaust the five small examples and involve no statistical error model.
+
+For the reproduction commands the package supplies its own byte-exact copy of run_endpoints.py in this directory, so ENDPOINTS=. is sufficient. All five inputs, fixture factors for selection/verification, scripts, records and hashes are public.
+
+The chosen-radicand corollary was checked separately following its addition to the manuscript, using these same five N. The prescribed primes A were 241, 337, 337, 769 and 73. Every pair retained its previous mass. On each eligible pair the computed uniform hidden root of A times bt, divided by the least root of bt, gave exactly the full equimultiple set of roots of A. The original constructor for this test receives the prime-field orientation at A and proper ideal arithmetic, without access to a native square root of A.

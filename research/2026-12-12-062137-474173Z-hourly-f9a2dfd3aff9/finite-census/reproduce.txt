@@ -1,0 +1,23 @@
+This is the finite supplement for the 5 modulo 24 ordered-prime challenge. The first four fixtures and the later purpose-selected two-field fixture have separate protocols. Both scripts require Python 3 and SymPy. The sibling endpoint study provides run_endpoints.py. Its SHA-256 is 2bc844f299bddc80aca8ceee6a527c9902481306a7fcefd35bc179ee62942786. The three arithmetic modules are public in research/2026-12-12-055512-741295Z-hourly-cc1d163ad954, at Git commit 56a2cd6de731a372820dedc2503bb8e1b7527a94. From this directory in an archive checkout, set ARITHMETIC to that folder, and ENDPOINTS to the directory containing the pinned run_endpoints.py.
+
+python3 check_challenge.py "$ARITHMETIC" "$ENDPOINTS" --workers 4 > fresh-challenge.json
+cmp challenge.json fresh-challenge.json
+python3 two_fields.py "$ARITHMETIC" "$ENDPOINTS" > fresh-two-fields.json
+cmp two-fields.json fresh-two-fields.json
+
+The first output lists every distinct ordered pair, its ordinary square roots modulo N, the number of principalized native tags, their multiplicity per sign class in each exhibited fiber, and the unconditional raw return probability. The second output also lists every visited candidate index, its two fixture primes and the eligibility counts used for the explicit coverage test. If the first four fixtures give no same-input comparison across the two fields, the dedicated fifth case documents that comparison conditional on two-field coverage. No exact native tag or thinning result was used in choosing that fixture.
+
+After the manuscript specified h=1 and a fixed orientation, the unchanged data supported an additional literal replay (all five inputs). The checker uses the first orientation B, enumerates every C with C squared equal to BT, principalizes against BT, and assigns both actual global signs. It verifies each original ordered-pair raw mass and exact native-root multiplicities with no held private h-fiber.
+
+python3 check_exact_sampler.py "$ARITHMETIC" "$ENDPOINTS" . > fresh-exact-sampler.json
+cmp exact-sampler.json fresh-exact-sampler.json
+
+A further predeclared test of the prescribed-radicand corollary keeps the same five N and uses the least eligible A for each. It uses A's native root list for checking membership of the promise and comparing output histograms. No such root is passed to the calculation using the ideals at A.
+
+python3 check_chosen_radicand.py "$ARITHMETIC" "$ENDPOINTS" . > fresh-chosen-radicand.json
+cmp chosen-radicand.json fresh-chosen-radicand.json
+
+For the independent root-set, weight, form-count and histogram check:
+
+python3 independent_arithmetic_check.py > fresh-independent-arithmetic.json
+cmp independent-arithmetic.json fresh-independent-arithmetic.json

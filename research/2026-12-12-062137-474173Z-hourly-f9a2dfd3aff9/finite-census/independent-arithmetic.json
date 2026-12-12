@@ -1,0 +1,271 @@
+{
+  "cases": [
+    {
+      "N": 1022117,
+      "eligible_by_field": {
+        "2": 0,
+        "6": 2
+      },
+      "factorization": [
+        [
+          1009,
+          1
+        ],
+        [
+          1013,
+          1
+        ]
+      ],
+      "ordered_pairs": 6,
+      "orders": {
+        "2": {
+          "balanced_pair_mass": "1/712800",
+          "classes": 1000,
+          "coin": "1",
+          "raw_pair_mass": "1/712800",
+          "two_torsion": 4
+        },
+        "6": {
+          "balanced_pair_mass": "1/712800",
+          "classes": 1216,
+          "coin": "12389/13200",
+          "raw_pair_mass": "1/669006",
+          "two_torsion": 8
+        }
+      },
+      "pool": [
+        149,
+        173,
+        197
+      ],
+      "prescribed_A": 241,
+      "roots_of_A": [
+        136091,
+        198897,
+        823220,
+        886026
+      ],
+      "success_probability": "1/356400"
+    },
+    {
+      "N": 1827299,
+      "eligible_by_field": {
+        "2": 6,
+        "6": 0
+      },
+      "factorization": [
+        [
+          1009,
+          1
+        ],
+        [
+          1811,
+          1
+        ]
+      ],
+      "ordered_pairs": 20,
+      "orders": {
+        "2": {
+          "balanced_pair_mass": "1/1721460",
+          "classes": 924,
+          "coin": "1",
+          "raw_pair_mass": "1/1721460",
+          "two_torsion": 4
+        },
+        "6": {
+          "balanced_pair_mass": "1/1721460",
+          "classes": 3072,
+          "coin": "3823/4414",
+          "raw_pair_mass": "1/1490970",
+          "two_torsion": 8
+        }
+      },
+      "pool": [
+        173,
+        197,
+        269,
+        293,
+        317
+      ],
+      "prescribed_A": 337,
+      "roots_of_A": [
+        12166,
+        895934,
+        931365,
+        1815133
+      ],
+      "success_probability": "1/286910"
+    },
+    {
+      "N": 1865641,
+      "eligible_by_field": {
+        "2": 0,
+        "6": 12
+      },
+      "factorization": [
+        [
+          43,
+          2
+        ],
+        [
+          1009,
+          1
+        ]
+      ],
+      "ordered_pairs": 20,
+      "orders": {
+        "2": {
+          "balanced_pair_mass": "1/1739400",
+          "classes": 1232,
+          "coin": "1",
+          "raw_pair_mass": "1/1739400",
+          "two_torsion": 4
+        },
+        "6": {
+          "balanced_pair_mass": "1/1739400",
+          "classes": 3360,
+          "coin": "3863/4460",
+          "raw_pair_mass": "1/1506570",
+          "two_torsion": 8
+        }
+      },
+      "pool": [
+        173,
+        197,
+        269,
+        293,
+        317
+      ],
+      "prescribed_A": 337,
+      "roots_of_A": [
+        144345,
+        774854,
+        1090787,
+        1721296
+      ],
+      "success_probability": "1/144950"
+    },
+    {
+      "N": 1951039,
+      "eligible_by_field": {
+        "2": 0,
+        "6": 2
+      },
+      "factorization": [
+        [
+          17,
+          2
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          157,
+          1
+        ]
+      ],
+      "ordered_pairs": 12,
+      "orders": {
+        "2": {
+          "balanced_pair_mass": "1/711360",
+          "classes": 1600,
+          "coin": "1",
+          "raw_pair_mass": "1/711360",
+          "two_torsion": 8
+        },
+        "6": {
+          "balanced_pair_mass": "1/711360",
+          "classes": 2160,
+          "coin": "395/456",
+          "raw_pair_mass": "1/616200",
+          "two_torsion": 16
+        }
+      },
+      "pool": [
+        197,
+        269,
+        293,
+        317
+      ],
+      "prescribed_A": 769,
+      "roots_of_A": [
+        349280,
+        477549,
+        883641,
+        939129,
+        1011910,
+        1067398,
+        1473490,
+        1601759
+      ],
+      "success_probability": "1/355680"
+    },
+    {
+      "N": 2849191,
+      "eligible_by_field": {
+        "2": 2,
+        "6": 2
+      },
+      "factorization": [
+        [
+          1531,
+          1
+        ],
+        [
+          1861,
+          1
+        ]
+      ],
+      "ordered_pairs": 12,
+      "orders": {
+        "2": {
+          "balanced_pair_mass": "1/1871408",
+          "classes": 2108,
+          "coin": "107484/116963",
+          "raw_pair_mass": "1/1719744",
+          "two_torsion": 4
+        },
+        "6": {
+          "balanced_pair_mass": "1/1871408",
+          "classes": 4608,
+          "coin": "1",
+          "raw_pair_mass": "1/1871408",
+          "two_torsion": 8
+        }
+      },
+      "pool": [
+        269,
+        293,
+        317,
+        389
+      ],
+      "prescribed_A": 73,
+      "roots_of_A": [
+        606387,
+        708742,
+        2140449,
+        2242804
+      ],
+      "success_probability": "1/467852"
+    }
+  ],
+  "chosen_radicand_signed_tickets": 768,
+  "direct_sampler_signed_tickets": 768,
+  "input_sha256": {
+    "challenge.json": "deda5f7f8e6bec072f6fa1949981b86793f1f5a6caaac286f046a8f9b291c3ca",
+    "chosen-radicand-protocol.txt": "ff5a2b58fad3d351de35d617bfa05f7db0378514d37aa14e3db62e4b628edbb2",
+    "chosen-radicand.json": "b0f5c3630b9b80773f6fd7b1709c37e17fe9b0b336b28387711b2d521e54986a",
+    "exact-sampler.json": "c4c4a1ce808e498ecb484c38288f560473e3bd4e631d35e36096d944daee35f8",
+    "protocol.txt": "a741b5a5e403cf450108381691460da9aac0df085d29fbc01d932921572399a6",
+    "two-field-protocol.txt": "9cd166a3ffa8b806bf894f8780b13401c05a3fe177bb19a38a9e041da139dfdd",
+    "two-fields.json": "7b8c23ee12d913e517c8c771d6d305df331873ad7540f293b8718d0c815fb222"
+  },
+  "method": "literal modular roots and independent primitive reduced-form enumeration",
+  "primary_reported_tags_checked": 6656,
+  "scope": "Checks stored root histograms and weights; does not rerun their ideal principalizations.",
+  "selected_index": 12,
+  "selection_trials": 13,
+  "status": "PASS",
+  "total_ordered_pairs": 70
+}

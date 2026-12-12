@@ -1,0 +1,298 @@
+{
+  "trials": [
+    {
+      "j": 0,
+      "p": 1511,
+      "q": 1801,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 1,
+      "p": 1511,
+      "q": 1811,
+      "predicted_pairs": {
+        "2": 2,
+        "6": 0
+      }
+    },
+    {
+      "j": 2,
+      "p": 1511,
+      "q": 1811,
+      "predicted_pairs": {
+        "2": 2,
+        "6": 0
+      }
+    },
+    {
+      "j": 3,
+      "p": 1511,
+      "q": 1823,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 4,
+      "p": 1511,
+      "q": 1823,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 5,
+      "p": 1511,
+      "q": 1823,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 6,
+      "p": 1523,
+      "q": 1831,
+      "predicted_pairs": {
+        "2": 2,
+        "6": 0
+      }
+    },
+    {
+      "j": 7,
+      "p": 1523,
+      "q": 1831,
+      "predicted_pairs": {
+        "2": 2,
+        "6": 0
+      }
+    },
+    {
+      "j": 8,
+      "p": 1523,
+      "q": 1847,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 9,
+      "p": 1523,
+      "q": 1847,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 10,
+      "p": 1523,
+      "q": 1847,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 11,
+      "p": 1523,
+      "q": 1847,
+      "predicted_pairs": {
+        "2": 0,
+        "6": 2
+      }
+    },
+    {
+      "j": 12,
+      "p": 1531,
+      "q": 1861,
+      "predicted_pairs": {
+        "2": 2,
+        "6": 2
+      }
+    }
+  ],
+  "selected": {
+    "N": 2849191,
+    "T": 210,
+    "pool": [
+      269,
+      293,
+      317,
+      389
+    ],
+    "orders": {
+      "2": {
+        "classes": 2108,
+        "f": 4,
+        "raw_denominator": 3439488,
+        "coin": "107484/116963",
+        "h": [
+          9,
+          -4,
+          633154
+        ]
+      },
+      "6": {
+        "classes": 4608,
+        "f": 8,
+        "raw_denominator": 7485632,
+        "coin": "1",
+        "h": [
+          25,
+          -4,
+          683806
+        ]
+      }
+    },
+    "records": [
+      {
+        "b": 269,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          1041007,
+          1076366,
+          1772825,
+          1808184
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1871408"
+      },
+      {
+        "b": 269,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 389,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          1041007,
+          1076366,
+          1772825,
+          1808184
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1871408"
+      },
+      {
+        "b": 293,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 389,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 389,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          598765,
+          1270586,
+          1578605,
+          2250426
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1871408"
+      },
+      {
+        "b": 389,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 389,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 389,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          598765,
+          1270586,
+          1578605,
+          2250426
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1871408"
+      }
+    ],
+    "success_probability": "1/467852"
+  }
+}

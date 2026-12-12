@@ -1,0 +1,14 @@
+The C++17 scanner reads no files. Its fixed inputs, prime and unit predicates, and Euclidean decoder are included in scan.cpp. The separate Python comparison reads only the already public fixture data in ../finite-census and the scanner output.
+
+c++ -std=c++17 -O2 -Wall -Wextra -pedantic scan.cpp -o /tmp/prime-pair-finite-scan
+/tmp/prime-pair-finite-scan > fresh-seeds.tsv
+cmp seeds.tsv fresh-seeds.tsv
+python3 check_histograms.py > fresh-histograms.json
+cmp histograms.json fresh-histograms.json
+
+No executable is required from the archive. The scanner uses signed 64-bit exact integers on these five small fixed inputs. The highest numerical value in the tested N list is 2849191. Square roots used for the fixture choices and interval endpoints are corrected by integral inequalities. The implementation uses signed remainders for the numerator and requires positive distinct primes in the prescribed open-left interval. Its stopping rule follows the increasing convergent denominators. The comparison also charges rejected seeds in the full uniform-unit denominator.
+
+The independent inverse-seed check uses the sibling finite-census/ data and the emitted seed list. It reconstructs the successful residues from the modular equations and verifies their continued-fraction convergents and the raw denominators.
+
+python3 independent_inverse_seeds.py "$PWD" > fresh-independent-seeds.json
+cmp independent_inverse_seeds.json fresh-independent-seeds.json
