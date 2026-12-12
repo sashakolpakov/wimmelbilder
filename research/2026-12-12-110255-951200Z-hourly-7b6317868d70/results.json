@@ -1,0 +1,42 @@
+[
+  {
+    "n": 15,
+    "coefficient_parent_tag_states": 3600,
+    "tag_pair_decisions": 16,
+    "fourier_controls": {
+      "coincident_one": 2,
+      "generic_zero": 10
+    },
+    "posterior_branch_controls": 24
+  },
+  {
+    "n": 33,
+    "coefficient_parent_tag_states": 43560,
+    "tag_pair_decisions": 100,
+    "fourier_controls": {
+      "coincident_one": 2,
+      "generic_zero": 28
+    },
+    "posterior_branch_controls": 24
+  },
+  {
+    "n": 35,
+    "coefficient_parent_tag_states": 58800,
+    "tag_pair_decisions": 144,
+    "fourier_controls": {
+      "coincident_one": 2,
+      "generic_zero": 38
+    },
+    "posterior_branch_controls": 24
+  },
+  {
+    "n": 77,
+    "coefficient_parent_tag_states": 711480,
+    "tag_pair_decisions": 900,
+    "fourier_controls": {
+      "coincident_one": 2,
+      "generic_zero": 104
+    },
+    "posterior_branch_controls": 24
+  }
+]
