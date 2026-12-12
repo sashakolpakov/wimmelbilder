@@ -2910,6 +2910,23 @@ the same label and word counts. Their prime sizes and acquisition
 work differed, and the measurements cover eight fixed inputs.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/1454730bba45a097b76b591940684e50777760ed/research/2026-12-12-045143-039719Z-hourly-36c118ca54d9/paired-native-sign-collisions-from-shear-complements-and-small-split-primes.md}{Paired protocol, complete collision counts and independent replay}.
 
+The recorded principal ideals give a stronger test than comparing
+pairs of rows. Let \(L\) be the integer span of their exponent rows,
+\(\phi\) the map from exponent vectors to ideal classes, and set
+\[
+ S_2(L)=\{v\in\mathbb Z^n:2^a v\in L\text{ for some }a\ge0\}.
+\]
+For \(N=pq\) with distinct odd primes and \(s\in\{1,2\}\), a
+polynomial-time algorithm tests whether \(\phi(S_2(L))[2]\)
+contains a class whose normalized sign is mixed, and returns a
+factor if it does. It accepts relation matrices of any rank.
+On each of the eight fixtures the full matrix of recorded
+principal relations contained a minor of determinant \(\pm1\)
+using every row, so \(S_2(L)=L\). Membership in \(L\) predicted
+544 equalities of ordinary classes. The separate class computation
+confirmed ordinary equality in the four remaining shear collisions.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/97bbbbca5e4287a85ec52d5f49b186789af6ee75/research/2026-12-12-045323-041062Z-hourly-78baa01f2fde/which-class-collisions-follow-from-the-supplied-norm-relations.md}{Two-primary saturation theorem, eight matrices and independent checks}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
