@@ -1,0 +1,81 @@
+{
+  "large": {
+    "grades": [
+      {
+        "reported_bits": 721,
+        "returned": "664613997892457936451903530140184963",
+        "wide_endpoint_agreement": true
+      },
+      {
+        "reported_bits": 720,
+        "returned": "996920996838686904677855295210326351",
+        "wide_endpoint_agreement": true
+      }
+    ],
+    "input_bits": 239
+  },
+  "multisite": {
+    "n": 1925,
+    "per_sign_vector": 150,
+    "tests": [
+      {
+        "banks": 1,
+        "each_nonempty_no_common": 0,
+        "one_common_site": 3,
+        "records": 8
+      },
+      {
+        "banks": 2,
+        "each_nonempty_no_common": 12,
+        "one_common_site": 27,
+        "records": 64
+      },
+      {
+        "banks": 3,
+        "each_nonempty_no_common": 174,
+        "one_common_site": 147,
+        "records": 512
+      }
+    ],
+    "units": 1200
+  },
+  "small": {
+    "143": {
+      "classified_exponents": 20160,
+      "different_progression": 1,
+      "discarded_nonunit_banks": 77,
+      "exact_progression": 23,
+      "exact_verified_endpoint": 46,
+      "other_rejected_endpoint": 2
+    },
+    "323": {
+      "classified_exponents": 34560,
+      "different_progression": 2,
+      "discarded_nonunit_banks": 29,
+      "exact_progression": 22,
+      "exact_verified_endpoint": 44,
+      "other_rejected_endpoint": 4
+    },
+    "35": {
+      "classified_exponents": 1152,
+      "different_progression": 4,
+      "discarded_nonunit_banks": 700,
+      "exact_progression": 20,
+      "exact_verified_endpoint": 40,
+      "other_rejected_endpoint": 8
+    },
+    "77": {
+      "classified_exponents": 5760,
+      "different_progression": 1,
+      "discarded_nonunit_banks": 132,
+      "exact_progression": 23,
+      "exact_verified_endpoint": 46,
+      "other_rejected_endpoint": 2
+    }
+  },
+  "theta": {
+    "arithmetic": "160-bit Arb plus two tails below 2^-120",
+    "direct_dual_pairs": 32,
+    "negative_summands": 1600
+  }
+}

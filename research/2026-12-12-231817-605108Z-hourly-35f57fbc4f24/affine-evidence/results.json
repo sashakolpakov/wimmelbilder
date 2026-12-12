@@ -1,0 +1,82 @@
+{
+  "arithmetic": {
+    "counts": {
+      "clear": 3,
+      "direct": 56,
+      "graded_native": 55,
+      "ladder": 7,
+      "nontrivial_clear": 1,
+      "retry": 3,
+      "trials": 69
+    },
+    "fixtures": 66,
+    "hand": {
+      "empty": {
+        "status": "clear",
+        "value": [
+          10,
+          8,
+          42
+        ],
+        "work": {
+          "clear": 1,
+          "trials": 1
+        }
+      },
+      "identical": {
+        "status": "clear",
+        "value": [
+          57,
+          17,
+          65
+        ],
+        "work": {
+          "clear": 1,
+          "trials": 1
+        }
+      },
+      "nonzero_clear": {
+        "status": "clear",
+        "value": [
+          73,
+          25,
+          68
+        ],
+        "work": {
+          "clear": 1,
+          "trials": 1
+        }
+      },
+      "rect128": {
+        "status": "factor",
+        "value": 11,
+        "work": {
+          "direct": 1,
+          "trials": 1
+        }
+      },
+      "scalar_full": {
+        "status": "factor",
+        "value": 7,
+        "work": {
+          "ladder": 1,
+          "retry": 1,
+          "trials": 2
+        }
+      },
+      "torus_full": {
+        "status": "factor",
+        "value": 7,
+        "work": {
+          "ladder": 1,
+          "trials": 1
+        }
+      }
+    }
+  },
+  "birthday": {
+    "ordered_patterns": 8192,
+    "positive_hit": 4828,
+    "two_by_two_tuples": 663552
+  }
+}

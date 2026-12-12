@@ -1,0 +1,48 @@
+{
+  "hand_fixtures": {
+    "anti_full": {
+      "counters": {
+        "whole_torus": 2
+      },
+      "factor": 7,
+      "genuine": true
+    },
+    "anti_one": {
+      "counters": {
+        "proper_block": 1
+      },
+      "factor": 7,
+      "genuine": true
+    },
+    "identical": {
+      "counters": {},
+      "factor": null,
+      "genuine": false
+    },
+    "scalar_full": {
+      "counters": {
+        "whole_scalar": 2
+      },
+      "factor": 7,
+      "genuine": true
+    },
+    "scalar_one": {
+      "counters": {
+        "proper_block": 1
+      },
+      "factor": 7,
+      "genuine": true
+    }
+  },
+  "totals": {
+    "certified_native_fixtures": 58,
+    "distinct_projected_pairs": 3227,
+    "fixtures": 65,
+    "incidental_splits": 6,
+    "proper_block": 39,
+    "proper_leaf": 10,
+    "proper_outputs": 64,
+    "whole_scalar": 17,
+    "whole_torus": 2
+  }
+}

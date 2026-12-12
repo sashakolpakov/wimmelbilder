@@ -1,0 +1,4866 @@
+{
+  "binary_length": [
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "length": "1208925819614629174706193",
+      "name": "three-state score",
+      "trace": {
+        "block": 1,
+        "block_updates": 4,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 3
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "length": "1208925819614629174706177",
+      "name": "identity blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "length": "1208925819614629174706177",
+      "name": "parity blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    }
+  ],
+  "comparisons": 62,
+  "failures": [],
+  "literal_distinct_vectors_total": 2980,
+  "missing_idle_countercontrols": [
+    {
+      "changed_with_idle": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exact_without_idle": [
+        [
+          0,
+          1
+        ]
+      ],
+      "length": 1
+    },
+    {
+      "changed_with_idle": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exact_without_idle": [
+        [
+          1,
+          0
+        ]
+      ],
+      "length": 2
+    },
+    {
+      "changed_with_idle": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exact_without_idle": [
+        [
+          0,
+          1
+        ]
+      ],
+      "length": 3
+    },
+    {
+      "changed_with_idle": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exact_without_idle": [
+        [
+          1,
+          0
+        ]
+      ],
+      "length": 4
+    }
+  ],
+  "scope": "exact integer reachable-vector spans; no native arithmetic supplier",
+  "small": [
+    {
+      "basis": [
+        [
+          1,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 0,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 2,
+      "index_if_full_rank": 1,
+      "length": 1,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 4,
+      "index_if_full_rank": 1,
+      "length": 2,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 8,
+      "index_if_full_rank": 1,
+      "length": 3,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 16,
+      "index_if_full_rank": 1,
+      "length": 4,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 32,
+      "index_if_full_rank": 1,
+      "length": 5,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 64,
+      "index_if_full_rank": 1,
+      "length": 6,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 128,
+      "index_if_full_rank": 1,
+      "length": 7,
+      "name": "SL2 idle seed=(1, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 0,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 2,
+      "index_if_full_rank": 36,
+      "length": 1,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 4,
+      "index_if_full_rank": 36,
+      "length": 2,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 8,
+      "index_if_full_rank": 36,
+      "length": 3,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 16,
+      "index_if_full_rank": 36,
+      "length": 4,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 32,
+      "index_if_full_rank": 36,
+      "length": 5,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 64,
+      "index_if_full_rank": 36,
+      "length": 6,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "distinct_literal_vectors": 128,
+      "index_if_full_rank": 36,
+      "length": 7,
+      "name": "SL2 idle seed=(6, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          2,
+          3
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 0,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 3,
+      "index_if_full_rank": 1,
+      "length": 1,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 7,
+      "index_if_full_rank": 1,
+      "length": 2,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 15,
+      "index_if_full_rank": 1,
+      "length": 3,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 31,
+      "index_if_full_rank": 1,
+      "length": 4,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 63,
+      "index_if_full_rank": 1,
+      "length": 5,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 127,
+      "index_if_full_rank": 1,
+      "length": 6,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 255,
+      "index_if_full_rank": 1,
+      "length": 7,
+      "name": "SL2 idle seed=(2, 3)",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 0,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 1,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 2,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 3,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 4,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 5,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 6,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 7,
+      "name": "SL2 idle seed=(0, 0)",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [],
+          []
+        ],
+        "remainder": 0,
+        "stable_block_stage": 0
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "length": 0,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          8
+        ],
+        [
+          0,
+          1,
+          14
+        ],
+        [
+          0,
+          0,
+          24
+        ]
+      ],
+      "distinct_literal_vectors": 3,
+      "length": 1,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 7,
+      "length": 2,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 15,
+      "length": 3,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 3,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 2
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 31,
+      "length": 4,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 3,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 2
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 63,
+      "length": 5,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 3,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 2
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 127,
+      "length": 6,
+      "name": "quadratic forms",
+      "trace": {
+        "block": 1,
+        "block_updates": 3,
+        "history": [
+          [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              0,
+              1,
+              14
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 2
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "length": 0,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 3,
+      "length": 1,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 7,
+      "length": 2,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 14,
+      "length": 3,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 3,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 28,
+      "length": 4,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 4,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 3
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 56,
+      "length": 5,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 4,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 3
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 112,
+      "length": 6,
+      "name": "three-state score",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1,
+            2
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 1,
+        "block_updates": 4,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 3
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "index_if_full_rank": null,
+      "length": 0,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 3,
+      "index_if_full_rank": 1,
+      "length": 1,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 9,
+      "index_if_full_rank": 1,
+      "length": 2,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 21,
+      "index_if_full_rank": 1,
+      "length": 3,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 46,
+      "index_if_full_rank": 1,
+      "length": 4,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 94,
+      "index_if_full_rank": 1,
+      "length": 5,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 190,
+      "index_if_full_rank": 1,
+      "length": 6,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 382,
+      "index_if_full_rank": 1,
+      "length": 7,
+      "name": "identity two-letter blocks",
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 1,
+      "length": 0,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 3,
+      "length": 1,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 0,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 9,
+      "length": 2,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 21,
+      "length": 3,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 1,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": null
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 46,
+      "length": 4,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 94,
+      "length": 5,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "distinct_literal_vectors": 190,
+      "length": 6,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 0,
+        "stable_block_stage": 1
+      }
+    },
+    {
+      "basis": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "distinct_literal_vectors": 382,
+      "length": 7,
+      "name": "parity two-letter blocks",
+      "selected": [
+        {
+          "accept": [
+            0
+          ],
+          "basis": []
+        },
+        {
+          "accept": [
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "accept": [
+            0,
+            1
+          ],
+          "basis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "trace": {
+        "block": 2,
+        "block_updates": 2,
+        "history": [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        "remainder": 1,
+        "stable_block_stage": 1
+      }
+    }
+  ]
+}

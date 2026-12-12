@@ -10247,6 +10247,65 @@ product and multipoint remainder tree evaluates each row exactly in
 zero divisors are allowed. At a balanced separating cutoff the cost
 is still \(n^{1/4}\) up to logarithmic factors.
 
+\paragraph{Certifying absence in the sum of two lists.}
+For two lists of exponent pairs, compare the unequal total exponents
+by powers of a uniform scalar unit. Within each common total
+exponent compare unequal first coordinates with powers of an
+independent norm-one unit. A monic product and remainder tree
+batches the cross comparisons. Coprime norms certify that every
+nonzero difference misses every native lattice. A whole gcd gives a
+positive exponent difference. With inverse-polynomial probability
+the tested base generates its cyclic group at a fixed native prime;
+a fresh powering ladder then separates two native primes with
+probability at least one half. This gives a factor or a verifiable
+clearance in expected time quasi-linear in the list lengths,
+with polynomial dependence on the written bit lengths. A translated
+interval of length \(H\) admits lists of size \(O(1+\sqrt H)\).
+
+\paragraph{One unmodulated Gaussian reading.}
+For \(n=pq\) with distinct odd primes, select a discriminant of
+Jacobi symbol \(-1\). Exactly one prime \(r\) is inert. On successful
+generation, a common equality \(z_i^k=\bar z_i\) in both coordinates
+at one prime for every row holds just when
+\(k\equiv r\pmod{r^2-1}\). Sum \(e^{-\pi k^2/\sigma^2}\)
+over those integers, including negative \(k\), with \(\sigma=16n^4\).
+By Poisson summation the raw mass differs from
+\(\sigma/(r^2-1)\) by less than \(1/8\). A supplied value within
+one of this mass determines \(r^2-1\) by rounding its reciprocal
+times \(\sigma\). The reduction still requires an efficient evaluation
+of this raw number. Across 96 small known-period panels the predicted
+progression held 88 times; endpoint rounding verified a divisor in
+all 88, and the eight other panels rejected.
+
+\paragraph{Equal values on a curve.}
+Suppose two public integer parameters \(x,x'\) admit points on the
+monic curve \(F(X,Y)=0\) sharing a value of \(H\) modulo
+\(M=p-1\) or \(p+1\) for a prime divisor \(p\) of the input.
+Put \(R(X,Z)=\operatorname{Res}_Y(F,Z-H)\). Then \(M\) divides
+\(\operatorname{Res}_Z(R(x,Z),R(x',Z))\), including with prime-power
+multiplicity. A nonzero value gives a factor search by scalar or
+norm-one powering and successive gcds. If the fiber of one fixed
+value has mass at least \(\eta\), write
+\(R=\sum_{i=0}^d R_i(Z)X^i\). An integer B\'ezout identity with
+constant \(C_0\ne0\) for its coefficient polynomials suffices:
+when each ordinary parameter has mass at most \(\eta/(2d)\),
+\(O((d+1)/\eta)\) independent parameter draws yield, with constant
+probability, a nonzero multiple of \(M\) by multiplying \(C_0\) by
+the positive differences of their distinct values. This uses no
+sample of the ordinate. At \(n=1219\), the parameters \(4,64\)
+on \(Y^2=X\) with projection \(H=X+Y\) give an integer resultant
+of \(12{,}474{,}000\) and recover 23. The parameters were chosen
+for agreement modulo 22. A joint remainder calculation can succeed
+even when every pairwise resultant vanishes. For the three translates
+by \(0,2,13\) of \(P(Z)=Z(Z-2)(Z-13)\), their quotient has additive
+Smith factors \(3,6,102960\). The last one annihilates the unit;
+powering with it yields \(\gcd(2^{102960}-1,667)=23\).
+For a fixed monic polynomial of degree \(e\), a centered shift
+set repeated \(m\) times needs only \(\min(e,m)\) integral translation
+updates to compute the entire joint support lattice: every translation
+difference lowers degree. Finding a concentrated fiber on every
+input within the quarter-exponent budget remains open.
+
 \paragraph{Divisor windows for Laurent bands.}
 On a dyadic interval, a band of halfwidth \(W\) for a polynomial in
 \(x,n/x\) of reduced Laurent degree \(d>0\) can be searched in

@@ -1,0 +1,13 @@
+# Preregistered finite audit: integral twist lattices
+
+Registered on 2026-12-12 before executing the checker. This is an independent structural control of the finite-dimensional lattice algorithm, not a native arithmetic sampler or factor extractor.
+
+Use exact integer vectors and python-flint only for Hermite normal forms. An optimized closure iterates integral letter images, includes a genuine identity letter, and stops at equality of consecutive HNF lattices or the requested binary length. Compare it to literal enumeration of every word at small lengths, followed by one HNF. Check a two-dimensional noncommuting SL(2,Z) palette, its three-dimensional degree-two homogeneous-form action, and deterministic state registers. Include seed contents greater than one, zero seeds and multiple accepting states. Independently compare all full-rank two-dimensional indices by gcds of two-by-two determinants.
+
+Fixtures are the upper and lower unipotents with off-diagonal entry one, identity, and seeds (1,0), (6,0), (2,3), (0,0). Test lengths 0 through 7. For degree-two forms use the seed (1,3,2), lengths 0 through 6. For the three-state register, upper/lower letters add respectively one/two modulo three and idle fixes every state; start at state zero with seed (1,0), and accept states {0}, {1}, {0,2}, or all states. Test lengths 0 through 6, then a binary length 2^80+17 using the proved equality stopping rule.
+
+Also test exact-length blocking without an idle letter: upper/lower unipotents and their inverses admit an identity word of length two. Compare block closure plus the remaining step to literal words for lengths 0 through 7, both with no state register and a two-state parity register in which every letter toggles. Test a binary length 2^80+1. A negative control uses the sole swap matrix: artificially adding idle changes the exact odd/even word lattices.
+
+Record all HNF bases, ranks, iteration counts, stabilized stages, determinant indices, and every comparison failure. Deterministic assertions abort on unexpected mismatch. No timing or large-dimension complexity claim is inferred. The finite check does not infer any distribution on the reachable words or supply an arithmetic common-fiber event. The asymptotic proof must charge dimension, palette size, written coefficient bits, numerical automaton size, and numerical identity-block length.
+
+Replay: `/Users/sasha/.venvs/global/bin/python3 -B check.py` from this directory. The final sorted JSON must replay byte-for-byte. These files are public-clear for the parent's authorized curve-fiber evidence checkpoint; no independent manuscript or Git action is requested.
