@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "F": 1,
+      "X": 64,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 3,
+      "prime_pairs": 78,
+      "recovered": 14,
+      "useful_allocations": 33
+    },
+    {
+      "F": 9,
+      "X": 64,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 15,
+      "prime_pairs": 78,
+      "recovered": 43,
+      "useful_allocations": 111
+    },
+    {
+      "F": 64,
+      "X": 64,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 33,
+      "prime_pairs": 78,
+      "recovered": 78,
+      "useful_allocations": 310
+    },
+    {
+      "F": 1,
+      "X": 128,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 7,
+      "prime_pairs": 253,
+      "recovered": 31,
+      "useful_allocations": 71
+    },
+    {
+      "F": 9,
+      "X": 128,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 21,
+      "prime_pairs": 253,
+      "recovered": 79,
+      "useful_allocations": 190
+    },
+    {
+      "F": 64,
+      "X": 128,
+      "eligible_fixed_ratios": 54,
+      "near_diagonal": 56,
+      "prime_pairs": 253,
+      "recovered": 184,
+      "useful_allocations": 524
+    }
+  ],
+  "distinct_pads": 36
+}
