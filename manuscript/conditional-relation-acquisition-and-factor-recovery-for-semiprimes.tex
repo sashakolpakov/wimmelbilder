@@ -8236,6 +8236,100 @@ fixtures at both endpoint errors \(\pm\lfloor n^{3/4}\rfloor\).
 Its finite interval scans matched all 525 complete witness-set checks;
 the polynomial bound above uses lattice searches for longer intervals.
 
+\paragraph{Three line crossings determine a native divisor.}
+A comparison of four first cutoffs can cancel a common affine drift
+and retain a proper divisor. Keep the preceding \(n,D\) fixed and put
+\(S=n/D\), \(x=\ell/S\), \(F(x)=2J(nD\ell)\).
+Orient the minimizing pair with \(\ell\) in the second operand.
+Then \(F(x)=\min_{de=nD}(d+Se x)\).
+Use three bands \([.08,.085], [.16,.17], [.32,.34]\).
+The \(26/25\) divisor coverage at \(p\sqrt x\), for the least
+prime \(p\mid n\), provides an operand pair within that factor of
+\(n\sqrt x\) on each side. Therefore all active \(e\) satisfy
+\((25/26)D/\sqrt x\le e\le(26/25)D/\sqrt x\); the ranges in the
+three bands are disjoint with gaps \(\gg D\). Both operands are
+less than \(n\), so \(1<\gcd(e,n)<n\).
+
+Put \(L=\operatorname{bitlen}(n)\). For each band choose a cell
+of \(h=\lfloor S/G\rfloor\) prime-argument slots uniformly, with
+dummies in the last cell. Draw two slots and retain distinct eligible
+primes at distance at least \(h/L^3\), taking any native gcd exit.
+Use \(G=L^5\) on the wide multiplier construction and
+\(G=\lceil n^{1/200}\rceil\) on the shorter one.
+The full band contains \(\gg S/L\) eligible primes, hence
+\(\gg Sh/L^2\) ordered same-cell pairs by Cauchy--Schwarz.
+The spacing condition discards \(O(S(1+h/L^3))\) pairs.
+At most \(O(\tau(nD))\) cells meet an envelope breakpoint, so the
+chance of drawing one is \(O(\tau(nD)L^2/G)=o(1)\) on each
+applicable construction. Thus three independent accepted pairs
+give three genuine lines with probability \(1-o(1)\), at polynomial
+expected sampling cost; the cells can be addressed without listing them.
+
+Let \(l_i(z)\) extrapolate the two readings from band \(i\).
+The difference \(l_i(z)-l_j(z)\) is a four-term sum. Normalize its
+weights by their sum of absolute values to obtain \(c_a\) satisfying
+\(\sum |c_a|=1\), \(\sum c_a=\sum c_a x_a=0\).
+Assume a sign supplier is correct whenever
+\(\left|\sum c_a F(x_a)\right|>C n^{3/4}\), jointly for all queried
+points of a fixed positive fraction of packets on each applicable law.
+For \(0\le z\le1\) the unnormalized weight sum in absolute values
+is \(O(GL^3)\). Two active lines have slope difference \(\gg n\).
+Their comparison therefore has the correct sign beyond horizontal
+distance \(\rho=O((1+C)GL^3 n^{-1/4})\) of their crossing.
+The same comparisons follow from six readings of
+\(A+Bx+gF(x)\), \(g\ne0\), with individual errors bounded by
+\(C|g|n^{3/4}\) on a good packet; their bit lengths are charged.
+An unknown sign of \(g\) is calibrated at zero.
+
+Write \(x_{ij}\) for the intersections of the extended lines.
+A third line can lie below the other two at their intersection.
+The common affine drift and gain preserve the horizontal coordinates
+\[
+  x_{ij}=\frac{D^2}{e_i e_j},\qquad
+  e_2=D\sqrt{\frac{x_{13}}{x_{12}x_{23}}}.
+\]
+All three crossings stay in a fixed compact subinterval of \((0,1)\).
+Bisection with a \(\rho\)-overlap at each midpoint retains a bracket of
+width \(2^{-s}+2\rho\) after \(s\) steps. \(O(L)\) steps suffice;
+if fresh conditional sign success is at least \(2/3\) beyond the
+margin, \(O(\log(2L))\) repetitions per query suffice.
+The crossing formula then encloses \(e_2\) to relative width
+\(O(\rho)\). For every \(b\mid D\) use the preceding divisor-window
+search on \(e_2/b\). The wide search factor \(n^{1/4}\rho\) is
+polynomial in \(L\); in the short case \(e_2\ll D\le n^{2/5}\)
+and \(n^{6/25}\rho=O(L^3 n^{-1/200})\).
+Capped searches, verified divisors and recursion give all-input
+factoring with polynomial expected overhead. Acquiring the comparison
+on the supplied unfactored packet remains the assumption.
+
+Finite controls verified all twenty sign-orientation and ambiguity
+trials on the five qualifying members of a seven-input panel.
+A separate check matched complete divisor lists on 21 intervals using
+233 slices, including 25 searched by lattice reduction.
+
+On \(n=1700026100063\), rounding the three reference crossings to
+intervals of width \(2^{-14}\) enclosed \(e_2\) between 11,897,561
+and 11,904,478. The lattice-backed decoder verified the factor
+1,000,003 on its 529th slice. The reference harness computed the
+crossings using the known prime factors.
+
+On the wide construction for balanced semiprimes, replacing exact multiplication by
+\(|uv-n|\le n^{1/3}\) with \(X=(k/a)u,\,Y=av,\ a\mid k\), can also change the
+compensated sign. Even with prescribed unit residue classes and
+roughness tests on balanced native operands, a rounded rational line
+and a \href{https://kurlberg.github.io/eprints/2dscar.pdf\#page=9}{dimension-two
+lower-bound sieve} give admitted pairs with
+actuated half-sum within \(O(n/L^{20})\) of \(n\sqrt x\).
+The relaxed secants consequently cross within \(O(1/G)\) of
+the geometric mean of the two cell centers. At fixed second pair
+there are only \(O(L)\) possible true crossings, and each first-band
+cell has probability \(O(L^2/G)\). Two public probes on opposite
+sides of the relaxed crossing therefore exhibit at least one
+opposite sign, with true normalized margin \(\gg n/(G^2L^3)\),
+on a fraction \(1-O(L^{-2})\) of the wide packets.
+In the exact 511-bit control, each of the three pairs of bands had
+a public probe with a certified disagreement above the target margin.
+
 \paragraph{A hidden-index distribution at shorter averaging length.}
 Let \(N=pq\) have two distinct odd primes with \(p<q\), and put
 \(\alpha=\log p/\log N\). A fresh hidden index \(J=J_0+\ell j\)
