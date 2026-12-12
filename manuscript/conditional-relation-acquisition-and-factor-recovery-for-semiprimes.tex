@@ -6618,6 +6618,111 @@ for a numerical fresh-query transcript with one setup loss for the whole
 verified search; a chosen-query decision has the distinct requirement
 above.
 
+\subsection{Returning the parent under shared target masks}
+
+Let \(n\ge3\) be odd, \(L=\lceil\log_2(2n)\rceil\), and use one Haar unit
+parent \(U\) for \(h\) independent uniform monic quadratics. At the sites
+\(U,U^2\), prescribe a word of unit target pairs \((a_i,b_i)\) generated
+independently of the parent and coefficients. A unit evaluation is multiplied
+by a fresh Haar unit square at each native prime power; a nonunit evaluation
+is replaced by a fresh Haar unit. The entire word and the polynomial bank
+are conditioned together. For a native prime \(p\), the two sites agree in
+the field precisely at \(U=1\bmod p\). At other parents their evaluations
+are independent. At coincidence the relative row likelihood is
+\(1+(1-1/p)\chi_p(a_ib_i)\). Write \(v_p=2-1/p\).
+
+Under all-equal target signs the coincidence set \(C\) has independent
+inclusion probabilities \(v_p^h/(p-2+v_p^h)\). The prime-band construction
+above returns its actual prime labels. Its expected cost is
+\(\operatorname{poly}(h,L)\mathcal L_{\min(n,\max(3,32L2^h))}[2/3,O(1)]\),
+by the bounded prime-factor search of
+\href{https://math.dartmouth.edu/~carlp/hyperI.pdf}{Lenstra, Pila and
+Pomerance, Corollary 1.2}. For a word let \(j_p\) count its opposite-sign
+rows at \(p\). Given \(C\), the ratio of its likelihood to the envelope is
+\(\prod_{p\in C}(2p-1)^{-j_p}\). Flip a fair coin after drawing \(C\).
+On one branch return a prime from a nonempty \(C\), restarting if it is
+empty. On the other draw the word from its prior and accept with this ratio.
+After preprocessing prime powers, any returned native prime is a verified
+proper factor. The total chance of a factor or a bank is at least \(1/2\)
+per attempt, and conditional on a bank the word and \(C\) have their true
+posterior law. Thus even an arbitrary dependent target prior can be used
+by a verified-search client, charged also for its prior draws.
+
+For one supplied unit \(g\) and targets \((1,g^{b_i})\) with independent
+prior fair bits \(b_i\), each shared over all primes, a modification returns
+the complete posterior \emph{on every run}. Let \(j=\sum b_i\) and define
+\[
+c_p(j)=
+\begin{cases}v_p^h,&\chi_p(g)=1,\\
+v_p^{h-j}p^{-j},&\chi_p(g)=-1.\end{cases}
+\]
+Keep a set \(K\) of known prime labels, initially empty. On the residual
+bases generate the envelope \(C\). On the first branch promote one prime
+from nonempty \(C\) into \(K\) and start over. On the other propose \(j\)
+from the \(h+1\) weights \(\binom hj\prod_{p\in K}(p-2+c_p(j))\).
+Retain it and \(C\) with probability
+\(\prod_{p\in C,\,\chi_p(g)=-1}(2p-1)^{-j}\), restarting on failure.
+Choose a uniform bit word of this weight and add the independent known-prime
+flags of probabilities \(c_p(j)/(p-2+c_p(j))\). For each fixed \(K\) this
+acceptance replaces the residual envelope weights by their true weights,
+while the proposal already integrates all known-prime flags. Every terminating
+state yields the same joint law. Promotion or acceptance has chance at least
+\(1/2\), and there are at most \(\omega(n)\) promotions.
+
+Lift the parent uniformly from field one at coincident bases. On the
+complementary cofactor require both \(U,U-1\) to be units and interpolate
+the independent singleton evaluations. A singleton target \(a\) uses the
+zero-site powers of a uniform ticket, retaining its uniform zero lifts there
+and taking \(a\) times a Haar unit square on the complement. At a coincident
+base the common field value is zero for opposite signs; otherwise it is zero
+with probability \(1/(2p-1)\) and uniform on nonzero values of the specified
+sign on the remaining branch. Choose uniform coefficients conditional on the
+field value and lift freely. These operations produce the bits, the numerical
+parent, and all coefficients at the stated prime-band cost. In particular
+\(h=O(L^{3/8}(\log(2L))^{5/8})\) fits quarter-scale expected work. Tests
+over six small moduli included 16,680 joint word and parent-type masses.
+The promotion kernel passed all 46,592 completed joint entries tested.
+
+At higher counts a public random mask gives an all-input conditional
+receiver. Strip primes through \(4L\); write \(s=\omega(n)\ge2\) on the
+remaining composite. Choose \(d\) uniformly from \(1,\dots,L\) and \(d\)
+independent Haar unit tags \(g_j\). In each row use targets
+\(1,\prod_j g_j^{b_{ij}}\) with fresh independent fair bits, conditioning at
+the fixed tags. The \(d\)-by-\(s\) binary matrix of tag signs is Haar by CRT.
+With probability at least \(1/(3L)\), \(d=s-1\), the matrix has full row
+rank, and its one nonzero null vector has a proper nonempty support \(J\).
+Indeed the conditional full-rank probability is \(\prod_{i=2}^s(1-2^{-i})
+\ge1/2\), and the null vector is then uniform nonzero. Walsh orthogonality
+gives the one-row mean likelihood
+\(1+\mathbf1_{\{J\subseteq C\}}\prod_{p\in J}(1-1/p)\). At \(h=32L\)
+the event \(E=\{J\subseteq C\}\) fails with probability at most
+\(n(7/4)^{-h}\). Given \(E\), the parent is uniform on
+\[
+ B=\frac{\varphi(n)}{\prod_{p\in J}(p-1)}
+   =\frac{n}{\operatorname{rad}(n)}\prod_{p\notin J}(p-1)
+\]
+possible residues. Before integrating the polynomials the surviving
+nonconstant Walsh term is \(\prod_{p\in J}\chi_p(f_i(U^2))\).
+On \(E\) this depends only on \(S_i=f_i(U)\), so the linear coefficients
+\(A_i\) stay independent uniform even over repeated powers.
+
+An actual aligned difference \((U-1)(U+1+A_i)\) then splits \(n\) with
+constant probability at such a setup: all primes of \(J\) divide it, and
+any fixed prime \(p\notin J\) misses both factors with probability
+\((1-1/(p-1))(1-1/p)\). For the bandwidth-two reports \(Z_i=f_i(1)+e_i\)
+above, the first-harmonic product of the first \(r=5L\) rows has conditional
+mean \(1+((3/2)^r-1)/B\) on \(E\), by primitive-character orthogonality.
+Its unconditional mean at this setup differs by at most
+\(2^r n(7/4)^{-32L}<1/16\). An absolute \(1/4\) estimate identifies the
+integer \(B\), since adjacent candidate means differ by more than two.
+At least one \(p-1\) divides \(B\). A unit power gcd splits with probability
+at least \(1/2\) if some other prime group order does not divide \(B\);
+if all do, the ordinary two-adic exponent ladder splits with the same
+lower bound. All proposed factors are verified. The finite Walsh check
+covered 1,568 cells and 90,450 native coefficient/parent states. The bank
+sampler prices the smaller-count range. Supplying the aligned difference
+or the stated unnormalized mean at \(32L\) remains a separate requirement.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
