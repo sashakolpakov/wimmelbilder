@@ -3972,6 +3972,71 @@ yield a verified split with constant probability on any odd input with
 two distinct prime divisors after small-factor preprocessing.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/bca1a66af2f46882a0e75ca09d41e85c686fb607/research/2026-12-12-090354-574048Z-hourly-1b2755d6a590/joint-evaluation-gcds-and-a-signed-product-on-one-power-orbit.md}{Joint evaluation gcds and a signed product on one power orbit}.
 
+\paragraph{Masses and differences on a single power orbit.}
+At two observations prescribed to be \(1,b\), put
+\(D=f(U)-f(U^2)\) and \(G_n(b)=\Pr(D=0\mid1,b)\).
+All unit displacements have the same mass. Trial division through
+\(O(\log(2n)/\epsilon)\) certifies it to relative error \(\epsilon\).
+At zero displacement the exact formula is
+\[
+ G_n(b)=\frac{\tau(n)}{n}\prod_{p\mid n}
+ \frac{p+(p-1)(b/p)}{p+(b/p)} .
+\]
+Thus \(\log G_n(b)\) is a constant plus a linear combination of the
+native Legendre signs. A randomly shifted Walsh transform on
+\(O(\log^2 n)\) prescribed targets separates their coefficients with
+constant probability, including on prime powers. Consequently a supplier
+of mean relative error \(O(n^{-\delta})\) over uniformly prescribed
+units on all odd inputs, for any fixed \(\delta>0\), would factor at its
+expected quarter-scale cost up to polynomial overhead, by querying at a
+fixed power of the input. Direct enumeration verified 6,027,976 parent
+and quadratic configurations.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4c010d9af813849035798ba31dd36ed65c41ae70/research/2026-12-12-091304-684017Z-hourly-2623dc796ab4/zero-displacement-masses-for-two-polynomial-observations.md}{Zero-displacement masses for two polynomial observations}.
+
+For \(k\) observations in one square class, let
+\(\Delta_*=n\operatorname{lcm}(1,\ldots,k)\). One exact draw represents
+both \(U^{a+s\Delta_*}-U^a\) and
+\(f(U^{a+s\Delta_*})-f(U^a)\) for every signed binary \(a,s\).
+The field orders at most \(k\) give zero on their full prime powers.
+Preprocessing costs polynomial expected work on every odd input when
+\(k\ge(1+\delta)\log_2 n\) for fixed \(\delta>0\).
+For distinct balanced primes in \([P,cP]\) with known \(P\), set
+\(\eta=\min(2^k/P,P/2^k)\). The construction uses a verified
+factorization of expected cost \(F(n)\) with probability \(O_c(\eta)\).
+Conversely an exact sampler for the gcd of one evaluation difference
+at any supplied nonzero lag yields a verified split in
+\(O_c(1/\eta)\) expected trials, with polynomial extra work per trial.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/32a7a4b38604149319641d6203778ad08ddc3047/research/2026-12-12-091315-408376Z-hourly-055d78c8adc5/signed-differences-at-binary-lags-of-one-power-orbit.md}{Signed differences at binary lags of one power orbit}.
+
+For the same hidden \(D\), the ratio of the complete Jacobi
+autocorrelations at \(D+a,D+b\) can be sampled exactly for any two
+supplied unit translates \(a,b\), jointly over a written list.
+If one translate may be zero, \(2\lceil\log_2(2n)\rceil+1\) ratios
+of complete counts of consecutive units, each from the same draw and
+accurate within \(1/(4n^2)\), suffice by rational interpolation to
+recover every prime dividing \(\gcd(D(D+1),n)\). At
+\(k\ge\lceil\log_2n\rceil\) this gives a conditional factor receiver.
+For individual Jacobi readings \((P(D)/n)\), a three-colour urn and
+fair signs preserve a verified factor finder's quarter-scale cost if
+each draw uses \(O(Q_n)\) independent polynomial square classes and
+the total degree, number of draws, and inverse success probability are
+\(\exp(O(Q_n))\) at fixed \(k\) on that input. The urn incurs a factor
+\(\binom{T+2}{2}\) for \(T\) draws after small-prime removal.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4edc9d1be582ca25065e50eb3b80682a3d26a16b/research/2026-12-12-091557-277441Z-hourly-2c73ebd3869a/jacobi-shift-panels-on-a-shared-polynomial-difference.md}{Jacobi readings of one hidden difference}.
+
+Adaptive gcd flags can also be sampled exactly on one draw, with
+the local witnesses at the prime powers reached by a query.
+Each ordinary polynomial must have full diagonal of coefficient content
+coprime to \(n\), and the numerical degree budget and descriptions
+enter the polynomial expected running time. After homogeneous tests
+including the coordinates, one final scrambler product of total
+exponent one is Haar on the unflagged component. For identical targets,
+an additional same-draw ratio \(R=V_1/V_2\) would already yield a
+proper divisor from \(\gcd(R^2-1,n)\) with constant probability
+when \(k\ge\lceil\log_2 n\rceil\), after removing small primes and
+testing for prime powers.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/73d5ab285c4486ac37143081b4e2bc9e5eccceca/research/2026-12-12-091815-497332Z-hourly-bca6f3bd0ee4/adaptive-gcd-flags-and-one-retained-product-on-a-power-orbit.md}{Adaptive exact gcd flags and one retained product}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
