@@ -1,0 +1,132 @@
+{
+  "Y": 36028797018963968,
+  "empty_prime_windows": [],
+  "encoding": {
+    "checked_native_words": 198612,
+    "empty_native_tickets": 22368,
+    "encoded_tickets": 37920,
+    "endpoint_tickets": 3720,
+    "first_alias_range_tickets": 34104,
+    "native_intervals": 3160,
+    "prime_windows": 6320,
+    "singleton_tickets": 10560
+  },
+  "encoding_digest": "4872688b2cd154e6ba2ce1fd9ca6634b9a6ce6ef1a2541d47231d0bb8726a0fe",
+  "pad": {
+    "B": 16677181699666569,
+    "P": [
+      33354363399333149,
+      23585096541828869,
+      19832623135436731
+    ],
+    "bisection_queries": 1186,
+    "fixtures": [
+      {
+        "S": 5,
+        "deleted": 6,
+        "factor": 5,
+        "gaps": 7,
+        "n": 25,
+        "native_divisors_in_interval": 10,
+        "pad_divisors": 864,
+        "pad_words_in_interval": 3,
+        "pad_words_in_reciprocal": 3,
+        "queries": 168,
+        "revealing": 4,
+        "v_bits": 338
+      },
+      {
+        "S": 5,
+        "deleted": 6,
+        "factor": 5,
+        "gaps": 7,
+        "n": 35,
+        "native_divisors_in_interval": 14,
+        "pad_divisors": 864,
+        "pad_words_in_interval": 3,
+        "pad_words_in_reciprocal": 3,
+        "queries": 165,
+        "revealing": 8,
+        "v_bits": 339
+      },
+      {
+        "S": 7,
+        "deleted": 8,
+        "factor": 7,
+        "gaps": 9,
+        "n": 49,
+        "native_divisors_in_interval": 12,
+        "pad_divisors": 880,
+        "pad_words_in_interval": 4,
+        "pad_words_in_reciprocal": 4,
+        "queries": 172,
+        "revealing": 4,
+        "v_bits": 342
+      },
+      {
+        "S": 7,
+        "deleted": 8,
+        "factor": 25,
+        "gaps": 9,
+        "n": 125,
+        "native_divisors_in_interval": 16,
+        "pad_divisors": 880,
+        "pad_words_in_interval": 4,
+        "pad_words_in_reciprocal": 4,
+        "queries": 170,
+        "revealing": 8,
+        "v_bits": 344
+      },
+      {
+        "S": 7,
+        "deleted": 4,
+        "factor": 35,
+        "gaps": 5,
+        "n": 175,
+        "native_divisors_in_interval": 20,
+        "pad_divisors": 880,
+        "pad_words_in_interval": 2,
+        "pad_words_in_reciprocal": 2,
+        "queries": 169,
+        "revealing": 16,
+        "v_bits": 344
+      },
+      {
+        "S": 9,
+        "deleted": 6,
+        "factor": 17,
+        "gaps": 7,
+        "n": 391,
+        "native_divisors_in_interval": 14,
+        "pad_divisors": 896,
+        "pad_words_in_interval": 3,
+        "pad_words_in_reciprocal": 3,
+        "queries": 171,
+        "revealing": 8,
+        "v_bits": 348
+      },
+      {
+        "S": 9,
+        "deleted": 8,
+        "factor": 7,
+        "gaps": 9,
+        "n": 1225,
+        "native_divisors_in_interval": 32,
+        "pad_divisors": 896,
+        "pad_words_in_interval": 4,
+        "pad_words_in_reciprocal": 4,
+        "queries": 171,
+        "revealing": 24,
+        "v_bits": 350
+      }
+    ],
+    "k": 3
+  },
+  "prime_test": "deterministic seven-base Miller-Rabin, candidates strictly below 2^64",
+  "protocol_sha256": "33efd21ffbf321d7ec69688bd8729e0d69bc6f21896cd11d2a18a6cf6366cfdb",
+  "r": [
+    36028797018963971,
+    36028797018963979
+  ],
+  "scope": "Exact finite encoding/deletion controls; no scalar supplier or prime-density experiment."
+}

@@ -1,0 +1,57 @@
+{
+  "binary_clients": [
+    {
+      "calls": 7,
+      "deleted": 2,
+      "factor": 5,
+      "n": 55,
+      "useful": 2
+    },
+    {
+      "calls": 8,
+      "deleted": 2,
+      "factor": 25,
+      "n": 125,
+      "useful": 2
+    },
+    {
+      "calls": 8,
+      "deleted": 2,
+      "factor": 7,
+      "n": 77,
+      "useful": 2
+    },
+    {
+      "calls": 10,
+      "deleted": 2,
+      "factor": 11,
+      "n": 143,
+      "useful": 2
+    },
+    {
+      "calls": 7,
+      "deleted": 2,
+      "factor": 7,
+      "n": 175,
+      "useful": 6
+    }
+  ],
+  "fourier": {
+    "checks": 34,
+    "max_error": 7.105e-15,
+    "one_bits": 33,
+    "zero_bits": 1
+  },
+  "intervals": {
+    "empty": 4997,
+    "intervals": 6175,
+    "left_1": 18,
+    "multi": 90,
+    "positive": 1178,
+    "right_v": 186,
+    "s_gt_r": 6006,
+    "s_lt_r": 169,
+    "singleton": 363,
+    "tickets": 18525
+  }
+}
