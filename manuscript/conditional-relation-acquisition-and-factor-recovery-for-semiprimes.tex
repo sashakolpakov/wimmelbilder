@@ -3623,6 +3623,56 @@ window for each input, the raw and paired variances rounded to
 The asymptotic variance orders allow these finite increases.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/a87574b3b91e6b79a93f4cbab5bce193465d4d79/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/two-scale-variance-for-signed-jacobi-interval-readings.md}{Two-scale Jacobi variance, finite-row bounds and exact checks}.
 
+\paragraph{Complete-period sign panels and their short windows.}
+For positive numerators \(H_1,\ldots,H_m\) and prescribed signs
+\(\eta_i\), define the soft weight on odd residues by
+\[
+       w(r)=2^{-m}\prod_{i=1}^m\bigl(1+\eta_i(H_i/r)\bigr).
+\]
+A zero symbol contributes a factor of \(1/2\). On any complete arithmetic
+progression modulo eight times the least common multiple of the odd row
+parts, both hard sign feasibility and uniform sampling of a feasible
+hard fiber cost expected polynomial bit work. The numerators may be
+unfactored. Split their odd parts and the progression constraint into
+a coprime basis. After the nonunit coordinates have been chosen, the
+remaining signs form an affine binary system. If its initial system with
+all free coordinates taken to be units is consistent, rejection by the
+change in row nullity samples the exact soft law. The acceptance probability
+is at least \(1/(1+\log_2 M)\), where \(M\) is the common period. This
+also gives a relative approximation of the normalizing constant. At full
+initial row rank the mean soft weight is exactly \(2^{-m}\). Exhaustive
+checks covered 71,424 progression and sign combinations, including 2,336
+with positive soft mass and inconsistent initial signs.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/2a359302a4d5acf28143e8d26f2460bae8fde184/research/2026-12-12-070715-970681Z-hourly-f4f9798841b7/complete-period-sampling-for-products-of-jacobi-signs.md}{Complete-period samplers and exact probability checks}.
+
+For \(m=O(\log N)\) accepted factored probes from the preceding construction,
+with probability \(1-N^{-1/2+o(1)}\) each row has two odd prime endpoints
+above \(T=\lfloor\sqrt N/8\rfloor\) that occur in no other row. Use the
+period \(P=8\prod_{\ell}\ell\) over odd primes dividing the numerators.
+A product character survives projection to a divisor \(J\mid P\) exactly
+when its conductor divides \(J\). The private endpoints therefore make
+the projected hard sign law uniform on units for every \(J\le T^2\)
+dividing \(P\). For unrelated moduli the canonical representative can
+introduce bias. One finite example of period 520 gave total variation
+\(17/240\) from uniform on units modulo 25. The periodic lift was exactly uniform there.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/3efffba69414aa7779600aaa1561fd281b88dbc5/research/2026-12-12-071413-004026Z-hourly-41b6d5cfbf8e/private-prime-coordinates-of-a-jacobi-factor-panel.md}{Private prime coordinates, projections and finite checks}.
+
+Extend \(w\) by zero on even residues. In the Fourier transform, zero
+or nonzero frequency at a private prime indicates whether its row was
+selected in the expansion of the product. Each frequency thus belongs
+to at most one subset. This gives a polynomial-size exact expression
+for a specified coefficient and an exact expected-polynomial-time sampler
+for the normalized squared Fourier magnitudes. For a Gaussian of width
+\(W\asymp\ell\), Poisson summation evaluates a whole private-prime
+frequency coordinate \(\ell\) to prescribed absolute precision with all
+other coordinates fixed. Two finite examples checked 960,960 coefficients
+and 144 Gaussian families. In a sharp window of width \(W=O(T)\) containing
+a native prime of weight one, a direct partial inversion retaining the background requires
+\(\Omega(2^m)\) further individual frequencies for error \(1/4\), provided
+\(2^{-m}\lfloor\sqrt N\rfloor\le1/4\). Acquiring the joint sum over the
+remaining frequencies at the factoring target cost is open.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/ee7d1dfe25dff64fe766986ab41af5a628ffebd1/research/2026-12-12-071530-757910Z-hourly-588e0cf3114e/fourier-sampling-for-the-soft-jacobi-factor-panel.md}{Fourier sampling, sharp intervals and a Gaussian coordinate sum}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
