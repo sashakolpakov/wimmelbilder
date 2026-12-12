@@ -1,0 +1,1713 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=1.08in,vmargin=0.96in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor}
+\usepackage{booktabs,microtype}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\Ceil}[1]{\left\lceil #1\right\rceil}
+\DeclareMathOperator{\poly}{poly}
+\title{Deterministic listing of bounded points on plane curves}
+\author{}
+\date{5 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We give deterministic algorithms to list all bounded rational points of
+a supplied plane curve and all bounded integer points of a supplied
+affine plane curve. For a rationally irreducible equation of degree $d$
+and equal bounds $H$, the bit costs are $H^{2/d}$ and $H^{1/d}$,
+respectively, times a polynomial in $d$, the written equation length,
+and $\log(H+1)$. Both results retain the classical dependence on unequal
+side bounds. The algorithm uses a bank of small primes to cover the
+rational points that are smooth in characteristic zero. It enumerates
+smooth classes modulo powers of those primes and computes an auxiliary
+equation from a lattice of coefficient congruences in each class.
+Exact polynomial intersections give the point lists, including the
+singular points, with no initial points or parametrizations required.
+\end{abstract}
+
+% Source section: introduction.tex
+\section{Introduction}
+
+Consider the task of finding every point on a given plane curve in a
+bounded box. For integer points of an affine equation \(f(x,y)=0\),
+the box has its literal meaning. We want all pairs of integers with
+\(\abs{x}\le B_1\) and \(\abs{y}\le B_2\). For rational points of a
+homogeneous equation \(F(X_1,X_2,X_3)=0\), the meaning is slightly
+different. A projective point is a direction, and the same direction can
+be written with many rational triples. Clear denominators and divide
+the resulting integers by their common divisor. The resulting
+\emph{primitive} triple is unique up to overall sign. It is this triple
+that must satisfy the three coordinate bounds. In the chart where
+\(X_3\ne0\), divide the coordinates by \(X_3\) to write the point as
+\([x:y:1]\). If \(x,y\) are integers, the triple \((x,y,1)\) is already
+primitive. For a rational pair, clearing denominators can give a
+different last coordinate.
+
+This distinction affects the work. For \(y=x^2\), for instance, the
+affine box contains
+\[
+       2\left\lfloor\min(B_1,\sqrt{B_2})\right\rfloor+1
+\]
+integer points. The projective curve \(X_1^2=X_2X_3\) also contains
+points such as \([2:1:4]\), whose affine coordinates in \(X_3=1\) are
+not both integers. Our affine bound accounts for the fixed last
+coordinate and for the different roles of \(x^2\) and \(y\). In the
+example, its main factor is \(\min(B_1,\sqrt{B_2})\).
+
+Theorems~\ref{thm:projective} and~\ref{thm:affine} give algorithms that
+produce the complete lists in the supplied boxes.
+Their cost includes writing the output. For a degree-\(d\) equation
+and equal side bounds \(H\), the main factors in the bit costs are
+\(H^{2/d}\) for projective rational points and \(H^{1/d}\) for affine
+integer points. The remaining factors are polynomial in the numerical
+degree, the written coefficient length, and the binary lengths of the
+bounds. This distinction between \(H\) and its binary length is
+important. A computation that tests one candidate for every integer
+up to \(H\) is already exponential in the number of bits used to
+write \(H\). With unequal side bounds, the main factor also depends
+on the monomials occurring in the equation.
+
+\subsection*{From local residues to a complete list}
+
+The search begins with a short list of small primes. A point of
+the curve is smooth if at least one first partial derivative of
+the equation is nonzero there. We need each bounded smooth point to
+reduce to a smooth point at some prime in the list. At such a point
+over \(\Q\), some partial derivative has a nonzero integer value
+of controlled bit length when evaluated at its integer coordinates.
+A list with enough distinct primes cannot consist entirely of divisors of that
+integer. This gives uniform coverage even when different points
+use different primes. Singular points over \(\Q\) are recovered
+separately by a finite intersection with a partial derivative.
+
+At a smooth residue modulo \(p\), at least one of the two local
+partial derivatives is nonzero modulo \(p\). In a suitable chart,
+one coordinate can therefore serve as a parameter. When we choose
+its next base-\(p\) digit, a linear congruence determines the next
+digit of the other coordinate. Iterating this step lists all the
+lifts of the class. At any given level the number of classes is at
+most the modulus \(q=p^j\) times a factor polynomial in the degree.
+Small primes make the initial scan inexpensive,
+and their powers let us reach a modulus matched to the height
+scale of the problem.
+
+For each final class we seek a second equation \(G=0\). The idea
+is to make an integer value \(G(P)\) simultaneously divisible by
+a large power of \(q\) and smaller in absolute value than that
+power. The first condition comes from a local power series for
+the curve. By requiring the first coefficients of the evaluation
+of \(G\) along that series to vanish to suitable precisions, we
+obtain linear congruences on the coefficients of \(G\).
+The second comes from lattice reduction, with each coefficient
+weighted by the largest possible size of its monomial in the
+box. Together the conditions force \(G(P)=0\) at every bounded
+point in that class. This constructs an auxiliary equation even
+for a class whose rational points are still unknown.
+
+An auxiliary equation is useful only if the intersection it
+defines is finite. We choose its monomials so that the leading
+monomial of the input equation divides none of them. The leading
+monomial of a nonzero polynomial multiple of the input equation
+would have to be divisible by that monomial. Thus the auxiliary
+equation excludes the input curve as a component, and exact
+elimination gives a finite list to test. In the projective problem
+we count the allowed monomials in a fixed homogeneous degree. In
+the affine problem we use a weighted region of exponents to make
+use of integrality in the fixed chart. The two counts explain both
+the different height scales and their dependence on the side bounds.
+
+The proof uses deterministic algorithms for integer normal forms,
+lattice reduction, and polynomial factorization. Section~\ref{sec:tools}
+states the guarantees we need from these algorithms. The prime
+coverage, the local congruences, the monomial estimates, and the
+point readout are proved below.
+
+\subsection*{Relation to earlier work}
+
+The height scales have precedents in point counting.
+\href{https://annals.math.princeton.edu/2002/155-2/p06}{Heath-Brown
+(2002, Theorem~3)} gives the weighted projective count with an
+epsilon loss.
+\href{https://arxiv.org/pdf/math/0506497#page=2}{Browning and
+Heath-Brown (2005, equations~(2) and~(3))} describe both that scale
+and its fixed-coordinate specialization, and give a sharper
+count in some lopsided boxes. For equal side bounds,
+\href{https://doi.org/10.1112/plms.70016}{Binyamini, Cluckers and Kato
+(2025, Theorem~1 and Corollary~12)} obtain counts with quadratic
+dependence on the degree, the same height exponents, and logarithmic
+height factors. Such estimates describe how many points can occur.
+Our complexity bounds also charge the construction of the equations
+that locate the points and the work of recovering the points from
+those equations.
+
+There is also substantial prior work on finding points.
+\href{https://arxiv.org/pdf/math/0005139#page=11}{Elkies (2000,
+Theorem~3)} uses real approximation and lattice reduction to list
+the points of height at most \(H\) in time
+\(O_{C,D,\varepsilon}(H^{2/d+\varepsilon})\) for a fixed curve \(C\)
+and divisor \(D\) of degree \(d\).
+\href{https://johncremona.github.io/theses/womack.pdf#page=65}{Womack
+(2003, \S2.9)} describes a \(p\)-adic point search on an intersection
+of two quadrics.
+\href{https://arxiv.org/pdf/0711.3774#page=25}{Fisher (2007 preprint,
+\S6.1)} discusses the use of Watkins's implementation in descent
+computations. The
+\href{https://math.mit.edu/~drew/SPQratpoints171.html#finding-the-plane}{Lor
+team's 2026 quartic search}, supervised by Sutherland, uses tangent
+congruences modulo prime powers to enumerate short coordinate vectors
+on a particular curve. Here the lattice coordinates are coefficients
+of the auxiliary equation. We obtain a deterministic complete listing
+with a bit-complexity bound uniform in the supplied plane equation and
+at the stated
+unequal-box scales. The proof uses
+the classical \(p\)-adic determinant principle, exact integer
+lattice algorithms, and polynomial elimination.
+
+\section{Statements and the bit model}\label{sec:statements}
+
+A primitive integer vector has relatively prime coordinates. A point
+of $\mathbb P^2(\Q)$ has exactly two primitive integer representatives,
+which differ by sign. We output the one whose first nonzero coordinate
+is positive. Given a polynomial $P$, write $\ell(P)$ for its written
+coefficient length, including signs. A sparse representation can first
+be expanded in fixed dimension in polynomial work in $\ell(P)$ and the
+\emph{numerical} degree. That degree is a parameter throughout. The
+coordinate bounds are integers supplied in binary. We count bit
+operations, including writing the output, and all polynomial factors in
+the following statements have absolute exponents in these dimensions.
+
+\begin{theorem}[Projective rational points]\label{thm:projective}
+Let $F\in\Z[X_1,X_2,X_3]$ be homogeneous of degree $d\ge1$ and
+irreducible over $\Q$. Let $B_1,B_2,B_3\ge1$. Put
+\[
+ V=B_1B_2B_3,\qquad T=\max_{X^a\text{ occurring in }F}
+                  \prod_{i=1}^3 B_i^{a_i},\qquad
+ P_*=(V^d/T)^{1/d^2}.
+\]
+There is a deterministic algorithm that lists all rational points on
+$F=0$ with primitive representatives satisfying $\abs{X_i}\le B_i$.
+Its bit work is
+\[
+ P_*\,\poly\!\left(d,\ell(F),\sum_i\log(B_i+1)\right).
+\]
+In particular, for $B_1=B_2=B_3=H$ the factor $P_*$ is $H^{2/d}$.
+\end{theorem}
+
+\begin{theorem}[Affine integer points]\label{thm:affine}
+Let $f\in\Z[X,Y]$ have degree $d\ge1$ and be irreducible over $\Q$.
+Let $B_1,B_2\ge2$, put $\lambda_i=\log_2 B_i$, and set
+\[
+ \Lambda=\max_{X^i Y^j\text{ occurring in }f}(i\lambda_1+j\lambda_2).
+\]
+There is a deterministic algorithm that lists all integer zeros of $f$
+with $\abs{X}\le B_1$ and $\abs{Y}\le B_2$. Its bit work is
+\[
+ 2^{\lambda_1\lambda_2/\Lambda}\,
+ \poly\!\left(d,\ell(f),\log(B_1+1)+\log(B_2+1)\right).
+\]
+For $B_1=B_2=H$, the leading factor is $H^{1/d}$. If one bound is
+1, three univariate slices give an exact listing with polynomial work
+in the input and the output length.
+\end{theorem}
+
+The maximum defining each scale is over the monomials with nonzero
+coefficient. Coefficient magnitudes enter only the polynomial factor.
+In each theorem irreducibility is over $\Q$. The equation can have
+several components over $\overline{\Q}$. For a reducible input one can
+factor over $\Q$, use the bounds separately for the factors, and
+remove duplicates. The total degree of a reducible equation cannot
+stand in for the degrees of its factors, since one component may be a
+line containing many bounded points.
+
+% Source section: preliminaries.tex
+\section{Exact computation and the algorithmic ingredients}\label{sec:tools}
+
+The proofs use integer normal forms, lattice reduction, and rational
+polynomial factorization. We state the versions needed here, including
+their complexity parameters. Their polynomial running-time theorems
+are the classical results cited below. The constructions specific to
+point listing---the congruence lattice, its index, the vanishing
+inequality, and the recovery of the points---are proved in the
+subsequent sections.
+
+\subsection{Integer lengths and polynomial arithmetic}
+
+An integer of absolute value at most $2^b$ can be written with $b+2$
+bits, allowing a sign and the value zero. We store a rational number
+as a pair of coprime integers with positive denominator. A residue
+modulo a positive integer $m$ is represented by an integer in
+$[0,m-1]$. Thus arithmetic modulo $m$ is charged in terms of
+$\log(m+1)$; explicitly listing all residues is a separate operation and
+costs at least $m$ steps.
+
+\begin{proposition}[Elementary exact arithmetic]\label{prop:arithmetic}
+Addition, multiplication, division with remainder, and the extended
+Euclidean algorithm on integers have deterministic bit cost
+polynomial in their input lengths. Determinants, ranks, and solutions
+of rational linear systems can be computed with bit cost polynomial
+in the dimensions and the written entries. This includes polynomial
+interpolation at distinct rational arguments. For polynomials in a fixed number of
+variables, addition, multiplication, differentiation, and substitution
+of explicitly given polynomials have polynomial bit cost in the
+numerical degrees and coefficient lengths of the expanded calculation.
+\end{proposition}
+
+The elementary integer algorithms suffice for these assertions; fast
+multiplication is unnecessary. School multiplication of two $b$-bit
+integers uses $O(b^2)$ bit operations. In the Euclidean algorithm the
+positive remainders decrease by at least a factor of two every two
+steps. Keeping the corresponding Bezout coefficients gives the
+extended algorithm within polynomial work as well. In particular,
+an inverse modulo $m$ is obtained only after checking that the
+relevant gcd is 1. No factorization of $m$ is required.
+
+For completeness, the size controls for the other operations can be
+seen directly. A polynomial of degree at most $D$ in $k$ variables
+has at most $(D+1)^k$ coefficients. If $\|P\|_1$ denotes the sum of
+the absolute values of the coefficients of $P$, then
+$\|PQ\|_1\leq\|P\|_1\|Q\|_1$. A product of $s$ integer polynomials
+with coefficient sums at most $A\ge1$ has coefficients of absolute
+value at most $A^s$, so each can be written in
+$\lceil s\log_2 A\rceil+2$ bits, including a sign.
+For rational polynomials, clear the denominators in each input first.
+The product of those denominators has logarithm bounded by the sum
+of their written lengths. Apply the integer estimate to the cleared
+polynomials and track the product of the clearing factors as a
+denominator for the result. Reducing fractions can only shorten
+this representation. Substituting integer linear forms of
+coefficient sum at most $M\ge1$ in a degree-$D$ polynomial increases
+its logarithmic coefficient bound by at most $D\log_2 M$.
+For rational linear forms $L_i=A_i/Q$ with positive common
+denominator $Q$, first clear the coefficient denominators of $P$.
+For the resulting integer polynomial $P$, put $M=\max_i\|A_i\|_1$.
+Then
+\[
+  \big\|Q^D P(A_1/Q,\ldots,A_k/Q)\big\|_1
+       \leq \|P\|_1\max(M,Q)^D.
+\]
+A term of degree $j$ gains at most $M^j$ from substitution and
+a factor $Q^{D-j}$ from denominator clearing.
+The substitutions below have bounded explicit degrees; we always
+charge for the resulting expanded coefficient arrays.
+
+For a matrix with integer entries of absolute value at most $2^b$,
+every $s$-row minor has absolute value at most $s!2^{sb}$, by the
+determinant expansion. Exact elimination can be performed using
+ratios of these minors, reducing fractions at each step, or using
+fraction-free elimination. Intermediate entries consequently have
+polynomial length. Rational entries reduce to this case by clearing
+denominators: the logarithm of their product is the sum of their
+logarithms, which is bounded by the written input length.
+Interpolation is a linear system whose coefficient matrix is
+Vandermonde. Its determinant is the product of the pairwise
+differences of the arguments, so distinct arguments give an invertible
+matrix. Forming its entries uses integer powers of explicitly bounded
+degree, and the preceding elimination bound applies.
+
+Several cutoffs in the proofs are displayed as real powers or
+logarithms. They do not require a real-number oracle. For example,
+$\lceil A^{1/s}\rceil$, for positive integers $A,s$, is obtained by
+binary search with the test $u^s\geq A$. Integer logarithmic
+upper bounds are obtained from binary lengths. Comparisons of the
+positive rational powers with rational bases used below become integer comparisons
+after clearing denominators and raising to an explicitly specified
+integer power. All these exponents have polynomial size in the
+parameters of the calculation.
+
+\subsection{Integer lattices and their index}
+
+A full-rank lattice in $\mathbb R^r$ is a subgroup
+$L=B\Z^r$, where the columns of the real invertible matrix $B$
+are a basis. Its determinant is $\det L=|\det B|$, the volume of
+a fundamental parallelepiped. Replacing $B$ by $BU$, where $U$
+is an integer matrix with determinant $1$ or $-1$, changes the
+basis but not the lattice. Such a matrix is called unimodular.
+For a subgroup $L\subseteq\Z^r$ of finite index,
+\[
+                    \det L=[\Z^r:L].
+\]
+One way to verify this identity is to put an integer basis in
+triangular normal form. Successively reducing coordinates modulo
+the positive diagonal entries gives precisely their product
+as the number of cosets, and the determinant is the same product.
+
+\begin{proposition}[Hermite normal form]\label{prop:hnf-algorithm}
+A nonsingular square integer matrix can be put in Hermite normal form by a
+deterministic algorithm whose bit cost is polynomial in its
+dimensions and the written input length. The requisite unimodular
+transformations can also be computed within this bound.
+\end{proposition}
+
+This is the polynomial-bit form of the normal-form theorem of
+Kannan and Bachem~\cite{KannanBachem}. The assertion about bit
+length is essential: merely performing integer row or column
+operations without a growth bound would not prove a complexity
+statement.
+
+We will use the column version for full-rank subgroups of
+$\Z^r$. In a consistent triangular convention, its off-diagonal
+entries are reduced modulo positive diagonal entries. If the
+index is $\Delta$, every diagonal entry is at most $\Delta$,
+and all the reduced entries have absolute value at most
+$\Delta$. The normalized basis therefore has entries of
+$O(\log(\Delta+1))$ bits. In the local construction we impose
+one congruence at a time, explicitly compute the new subgroup,
+and normalize it. A bound on the accumulated index then bounds
+the size of every normalized intermediate basis.
+
+\subsection{A short vector supplied by lattice reduction}
+
+For a basis $b_1,\ldots,b_r$, its Gram--Schmidt orthogonalization is
+\[
+ b_i^*=b_i-\sum_{j<i}\mu_{ij}b_j^*,
+ \qquad
+ \mu_{ij}=\frac{\langle b_i,b_j^*\rangle}{\langle b_j^*,b_j^*\rangle}.
+\]
+The vectors $b_i^*$ are mutually orthogonal, and
+$\det L=\prod_i\|b_i^*\|_2$.
+
+\begin{proposition}[LLL reduction]\label{prop:lll-algorithm}
+Given an integer basis of a full-rank lattice, a deterministic
+algorithm produces another basis satisfying
+\[
+ |\mu_{ij}|\leq\tfrac12\quad(j<i),\qquad
+ \|b_i^*\|_2^2\geq
+       \bigl(\tfrac34-\mu_{i,i-1}^2\bigr)\|b_{i-1}^*\|_2^2
+       \quad(i>1).
+\]
+Its bit cost is polynomial in the dimension and the written
+integer basis length.
+\end{proposition}
+
+This is the lattice-reduction algorithm of Lenstra, Lenstra, and
+Lovasz~\cite[Proposition 1.26]{LLL}, with reduction parameter
+$3/4$. Subtracting integer multiples of earlier basis vectors
+reduces the coefficients $\mu_{ij}$. When the second displayed
+inequality fails, the algorithm exchanges neighbouring vectors
+and repeats these reductions. These are unimodular changes, so
+the output generates the original lattice. The cited theorem
+controls the number of exchanges and the bit lengths of the
+intermediate rational Gram--Schmidt data.
+
+The consequence used here is
+\[
+                 \|b_1\|_2
+                   \leq 2^{(r-1)/4}(\det L)^{1/r}.
+\]
+We derive this inequality from the two reduction conditions
+in the local proof, so its particular constant will be accounted
+for in the vanishing cutoff. It is an approximation bound for
+a nonzero short vector, not an assumption that a shortest vector
+is available. The lattices we reduce have already been scaled
+by integer monomial weights. Thus the input to the algorithm
+is still an integer basis, and recovering the polynomial
+coefficients afterwards uses exact divisions by these weights.
+
+\subsection{Polynomial factors and rational roots}
+
+\begin{proposition}[Rational polynomial factorization]\label{prop:factor-algorithm}
+For a fixed number of variables, a nonzero polynomial over $\Q$ can
+be factored into irreducible rational polynomial factors by
+a deterministic algorithm with bit cost polynomial in the
+numerical degree and written coefficient length. A scalar
+factor may be returned as a single rational number; its
+integer prime factorization is not part of the assertion.
+\end{proposition}
+
+For one variable this is the factorization theorem
+of~\cite[Theorem 3.6]{LLL}. The reduction to a fixed number
+of variables is due to Kaltofen~\cite{Kaltofen}. The qualification
+on the number of variables matters: writing a dense polynomial
+is already potentially exponential when the number of variables
+varies. Our point-listing proofs use only two or three variables.
+
+Clearing rational denominators and dividing the integer
+coefficients by their gcd gives a primitive integer polynomial.
+These operations use Proposition~\ref{prop:arithmetic}, not
+integer factorization. For a nonzero univariate polynomial,
+the rational roots are exactly the roots of its linear
+rational factors. Repeated factors need only be retained once.
+Thus one obtains all rational roots by exact factorization and
+linear division, without approximating its complex roots.
+The rational-root theorem also bounds their output lengths:
+if $u/v$ is a root in lowest terms and the constant coefficient
+is nonzero, $u$ divides that coefficient and $v$ divides the
+leading coefficient. Zero roots are separated first. These
+divisibilities give a length bound; we do not enumerate the
+integer divisors.
+
+These same algorithms decide polynomial divisibility and
+recover common factors. In particular, to find a univariate gcd,
+normalize irreducible factors to be monic and keep each common
+factor with the smaller of its two multiplicities. The number
+and written sizes of the factors are bounded by the factorization
+algorithm's cost. This provides an exact polynomial-time gcd
+procedure, although a subresultant algorithm could be used instead.
+In the intersection argument we
+first construct a nonzero univariate resultant, list its
+rational roots, and solve the resulting finite univariate
+fibres. That argument explains why no point is lost at a
+special fibre or at infinity. Polynomial factorization alone
+would not supply a parametrization or a list of all rational
+points of a curve, and neither is assumed here.
+% Source section: prime-bank.tex
+\section{A prime bank that covers every smooth point}\label{sec:bank}
+
+We first choose a list of small primes that collectively cover
+all smooth bounded points. At each prime \(p\) we then enumerate
+the smooth residues and their lifts to the required power
+\(q=p^j\). The number of prime powers visited per prime is \(j\),
+and the dominant cost of the enumeration comes from the number of
+classes at the last power. We will bound it directly.
+
+\subsection{A prime for every bounded smooth point}
+
+In either theorem divide the equation by its \emph{content}, the
+greatest common divisor of its coefficients. This leaves the
+zero set unchanged. Write \(P\) for the resulting polynomial.
+At least one of its coefficients survives modulo each prime.
+Otherwise that prime would divide the content after normalization.
+This ensures we reduce a nonzero polynomial even at primes where
+the degree drops or smoothness fails at some points.
+
+Let \(H=\max_i B_i\) and let \(\|P\|_1\) be the sum of the
+absolute values of the coefficients. At any integer vector in the
+box, each partial derivative has absolute value at most
+\[
+                  A=d\|P\|_1H^{d-1}.
+\]
+Indeed, differentiating a monomial of degree at most \(d\)
+multiplies its coefficient by an exponent at most \(d\) and
+leaves a monomial of degree at most \(d-1\). All its variables
+have absolute value at most \(H\ge1\). Summing over terms proves
+the bound. In particular \(\log_2(A+1)\) is at most a polynomial
+in the input parameters. Multiplication and powering of integers
+of that bit length compute \(A\) exactly.
+
+Take
+\[
+                     K=1+\Ceil{\log_2(A+1)}.
+\]
+Any \(K\) distinct primes are enough for coverage. At a smooth
+rational point in the projective box, one gradient coordinate
+evaluated at its primitive integer representative is a nonzero
+integer \(b\) with \(\abs{b}\le A\). Primitivity means that some
+coordinate survives modulo every prime, so reducing the triple
+always defines a projective point. Because \(P\) is homogeneous,
+the equation and the vanishing or nonvanishing of its gradient
+at the reduction are invariant under multiplication of that
+triple by a nonzero scalar. In the affine case, the integer pair
+reduces directly and the same argument starts with a nonzero
+partial derivative \(b\). If the point were singular modulo all
+the selected primes, their product would divide \(b\). The product
+is at least \(2^K>A\), which is impossible. Thus at least one prime
+finds this point in the smooth classes. The proof gives the same
+list of primes for every point without knowing any of them.
+
+For a concrete choice, let \(M\) be the smallest power of two at
+least \(64(K+1)^2\). Then \(64(K+1)^2\le M<128(K+1)^2\).
+For \(M\ge20.5\), Rosser and Schoenfeld's estimate
+\cite[Eq.~(3.8)]{RosserSchoenfeld} gives
+\[
+             \pi(2M)-\pi(M)>\frac{3M}{5\log M},
+\]
+where \(\pi(x)\) counts primes at most \(x\) and the logarithm is
+natural. The function \(x/\log x\) increases for \(x>e\). If
+\(M_0=64(K+1)^2\), then
+\(\log M_0=\log 64+2\log(K+1)\le6(K+1)\), by
+\(\log(K+1)\le K\). The right side of the displayed prime
+estimate is therefore at least
+\(3M_0/(30(K+1))>K\). We can search the integer interval
+\((M,2M]\) and keep its first \(K\) primes. Trial division up to
+the square root of each tested integer is enough. This is
+polynomial bit work because the \emph{numerical} size \(2M\)
+is polynomial in \(K\), and \(K\) is polynomial in the written
+input. We only use trial division in this small interval.
+
+\subsection{Finding the first layer}
+
+At each chosen prime, evaluate the equation and its first
+derivatives at every affine pair over \(\F_p\) or every
+projective point over \(\F_p\), as appropriate. In the projective
+case we can enumerate the representatives
+\[
+        [x:y:1]\ (x,y\in\F_p),\qquad
+        [x:1:0]\ (x\in\F_p),\qquad [1:0:0].
+\]
+The evaluation scan is polynomial in the written input since
+there are at most \(p^2+p+1\) representatives and \(p\) has
+polynomial numerical size. We retain exactly the zeros with
+nonzero gradient.
+
+To price the subsequent lifts it helps to bound how many zeros
+there can be. In the chart \(X_3=1\), dehomogenizing a nonzero
+form of fixed degree gives a nonzero polynomial in \(X_1,X_2\).
+The pairs of exponents of \(X_1,X_2\) are distinct for distinct
+degree-\(d\) monomials, since the omitted exponent is determined
+by their sum. The reduced affine input is nonzero as well, by
+the content normalization. In either case write the polynomial
+as a polynomial in \(Y\) with coefficients in \(\F_p[X]\).
+One nonzero coefficient has at most \(d\) roots in \(\F_p\).
+Outside those roots the specialized polynomial in \(Y\) is
+nonzero and itself has at most \(d\) roots. Giving each of the
+exceptional \(X\) values all \(p\) possible \(Y\) values yields
+at most \(2dp\) zeros altogether. The line \(X_3=0\) adds
+at most \(p+1\) projective zeros. This bound also applies when the
+equation on that line vanishes identically.
+
+\subsection{Lifting a smooth class}
+
+For a projective residue choose a nonzero coordinate, and use the
+chart in which it is \(1\). This chart works on every lift because
+the chosen coordinate remains a unit modulo \(p^e\). Dividing
+the entire triple by it gives the unique representative in that
+chart. By Euler's identity
+\(\sum_i X_i P_{X_i}=dP\), at least one of the two remaining
+partial derivatives is nonzero modulo \(p\). If both were zero,
+the identity at a zero of \(P\) would make the derivative
+of the chosen coordinate zero as well, since its coordinate
+is \(1\). This argument does not divide by \(d\). For an affine
+smooth residue one of its two derivatives is nonzero by
+definition. Denote the chart coordinates by \(x,y\), swapping
+them if necessary so that the derivative in \(y\) is a unit
+modulo \(p\), and write \(g(x,y)\) for the equation in these
+coordinates.
+
+Suppose \((x,y)\) is a zero modulo \(p^e\), using chosen integer
+representatives. Its lifts are
+\((x+p^e u,y+p^e v)\) with \(u,v\in\F_p\). In the polynomial
+expansion, terms of displacement degree at least two are
+multiples of \(p^{2e}\), which is divisible by \(p^{e+1}\) for
+\(e\ge1\). The condition for a lift is therefore the one linear
+congruence
+\[
+       \frac{g(x,y)}{p^e}+g_x(x,y)u+g_y(x,y)v\equiv0\pmod p.
+\]
+The quotient is an integer since we started with a root
+modulo \(p^e\). We can compute it modulo \(p\) by evaluating
+\(g\) modulo \(p^{e+1}\), taking the representative divisible by
+\(p^e\), and dividing by \(p^e\). The derivative \(g_y\) is a
+unit modulo \(p\) because all lifts retain their original
+reduction. For each of the \(p\) choices of \(u\) the congruence
+gives exactly one \(v\).
+
+Starting from at most \(2dp+p+1\) smooth residues, there are
+at most \((2dp+p+1)p^{e-1}\) visited classes at level \(e\).
+Summing the geometric series from \(e=1\) to \(e=j\) gives
+\(O((d+1)p^j)\) classes including the intermediate levels.
+All reductions at the original prime stay in their chosen
+charts, and each possible pair of next digits appears precisely
+when it solves the lifted equation. Thus a target covered at
+\(p\) reaches its class modulo \(p^j\). Every transition uses
+arithmetic with numbers of bit length polynomial in the input
+and in \(\log(p^j)\).
+
+In both applications the monomial calculation gives an explicitly
+computable positive integer cutoff \(L\). We take \(j\) least
+positive with \(q=p^j>L\). If \(j>1\), then \(p^{j-1}\le L\),
+and hence \(q\le pL\). The latter also holds if \(j=1\), since
+\(L\ge1\). Thus the count of classes is \(L\) times a polynomial
+in the written input, even if \(L\) is much larger than its
+binary length. The cutoff is chosen so that the local
+calculation of Section~\ref{sec:local} applies in every final
+class. The singular points over \(\Q\) are found separately in
+Section~\ref{sec:readout}.
+% Source section: local-coefficient-lattice.tex
+\section{An auxiliary equation in one smooth residue class}
+\label{sec:local}
+
+Let \(q=p^j\), where \(p\) is a known prime and \(j\geq 1\). We are
+given a class modulo \(q\) on the supplied curve whose reduction modulo
+\(p\) is smooth. In the affine problem this means that the class solves
+the equation modulo \(q\) and at least one of the two partial derivatives
+is nonzero modulo \(p\). In the projective problem the class is
+represented by a vector modulo \(q\) with a unit coordinate, taken up to
+multiplication by a unit. Smoothness means that some entry of the
+homogeneous gradient is nonzero modulo \(p\). The residue data
+determine an auxiliary equation that vanishes at every bounded point
+in the class. We can construct it before finding any of those points.
+The residue data let us impose a high
+divisibility condition on the value of the auxiliary equation. The
+coordinate bounds then tell us how small its coefficients must be for
+that value to vanish over the integers.
+
+\subsection{A local graph with computable coefficients}
+
+In the projective case, fix a unit coordinate of the class and use it
+as the coordinate equal to \(1\) in an affine chart. Every primitive
+integer representative \(P\) in the class has \(p\nmid P_k\) at this
+coordinate \(k\). The other two chart coordinates are rational numbers
+\(P_i/P_k\), so they can be evaluated modulo every power of \(p\). In this
+chart at least one of the two partial derivatives is a unit modulo
+\(q\). Indeed, if both vanished modulo \(p\), Euler's identity
+\(\sum_i X_i F_{X_i}=dF\) at the reduced solution would force the remaining
+partial to vanish there as well because \(X_k=1\) in the chart. The
+identity follows by differentiating each degree-\(d\) monomial. The
+argument never divides by \(d\), so it applies even when \(p\) divides
+\(d\). In the affine case the input already gives both
+coordinates, and one chart partial is a unit by smoothness.
+
+In either case, order the two chart coordinates as \(X,Y\), choosing
+\(Y\) to have the unit partial, and let \(a,b\) be integer representatives
+of the two normalized residues modulo \(q\). Substitute
+\(X=a+x\), \(Y=b+y\) into the chart equation and write it as \(f_0(x,y)=0\).
+We have
+\[
+ f_0(0,0)\equiv 0\pmod q,\qquad
+ f_{0,y}(0,0)\in(\mathbb Z/q\mathbb Z)^\times .
+\]
+An actual point of the class has \(x\equiv y\equiv0\pmod q\), with any
+denominators prime to \(p\).
+
+Fix a precision \(t\geq1\) and set \(R_t=\mathbb Z/q^t\mathbb Z\).
+First lift \(y=0\) to a root \(y_0\) of \(f_0(0,y)=0\) in \(R_t\).
+The starting root is given modulo \(q\). If the integer \(y_*\) represents
+a root modulo \(q^h\), every lift is represented by \(y_*+q^h v\) for one
+\(v\) modulo \(q\). In the binomial expansion of the polynomial in this
+new argument, terms of order at least two in \(q^h v\) vanish modulo
+\(q^{h+1}\), since \(2h\geq h+1\). The linear term gives
+\[
+ f_0(0,y_*)/q^h+v f_{0,y}(0,y_*)\equiv0\pmod q .
+\]
+The quotient in this congruence is determined by the value modulo
+\(q^{h+1}\). The derivative remains a unit modulo \(q\) because every
+lift still reduces to zero modulo \(q\). An inverse modulo \(q\) can be
+found by the extended Euclidean algorithm, so one division gives the
+next digit. This only requires a unit derivative and works at the
+composite modulus \(q\) as well as at \(p\).
+
+Next compute
+\[
+ Y_t(x)=y_0+y_1x+\cdots+y_{t-1}x^{t-1}\quad\text{in } R_t[x]/(x^t)
+\]
+so that \(f_0(x,Y_t(x))=0\) in this truncated polynomial ring. Suppose the
+coefficients below order \(i\geq 1\) have been fixed, and denote the
+current polynomial by \(Y_{<i}(x)\). Adding \(y_i x^i\) changes the
+substitution, modulo \(x^{i+1}\), by
+\[
+ f_0(x,Y_{<i}(x)+y_i x^i)-f_0(x,Y_{<i}(x))
+ \equiv y_i x^i f_{0,y}(0,y_0) \pmod{x^{i+1}}.
+\]
+Terms quadratic in \(y_i x^i\) vanish because \(2i\geq i+1\), and
+\(f_{0,y}(x,Y_{<i}(x))\) can be replaced here by its constant term.
+The multiplier is a unit in \(R_t\) because it is already a unit
+modulo \(q\). One modular division therefore cancels the coefficient
+of order \(i\) and leaves every earlier coefficient unchanged. Starting
+with \(f_0(0,y_0)=0\) constructs all the coefficients up to order
+\(t-1\).
+
+At an actual point of the class we may substitute \(x\) into this
+truncated identity, because \(x^t=0\) in \(R_t\). The two values \(y\)
+and \(Y_t(x)\) are congruent to zero modulo \(q\), and both satisfy the
+chart equation in \(R_t\). Their difference satisfies
+\[
+ 0=f_0(x,y)-f_0(x,Y_t(x))=(y-Y_t(x))\,D(x,y,Y_t(x)),
+\]
+where \(D\) is the polynomial divided difference in the second
+variable. For a term involving \(y^k\), this uses the identity
+\(u^k-v^k=(u-v)\sum_{h=0}^{k-1}u^{k-1-h}v^h\). Reducing \(x,y,Y_t(x)\)
+modulo \(q\) makes all the arguments zero, and the difference factor
+reduces to \(f_{0,y}(0,0)\). It is consequently a unit in \(R_t\).
+Cancelling this unit gives \(y=Y_t(x)\) in \(R_t\), as required for every
+point in the original class.
+
+\subsection{The congruences on auxiliary coefficients}
+
+A monomial order is a total well-order of the monomials, compatible
+with multiplication: if \(m<m'\), then \(mh<m'h\) for every monomial
+\(h\). The leading monomial of a nonzero polynomial is its largest
+monomial in this order. A monomial lies outside the ideal generated by
+another monomial precisely when it is not divisible by that monomial.
+
+Choose a monomial order on the original polynomial ring and a list of
+distinct monomials \(m_1,\ldots,m_r\) outside the ideal generated by the
+leading monomial of the curve equation. In the projective case all
+these monomials have the same degree \(D\). In the affine case their
+degrees may differ. The choices of the lists used for the two bounds
+will be made below. For each \(\nu\), express \(m_\nu\) in the chart and
+substitute \(X=a+x\), \(Y=b+Y_t(x)\). In projective coordinates the fixed
+chart coordinate is \(1\). Write the resulting truncated polynomial as
+\[
+  \sum_{i=0}^{t-1} h_{i\nu}x^i
+  \quad\text{in }R_t[x]/(x^t).
+\]
+The entries \(h_{i\nu}\) can be computed before any point search. For
+\(c=(c_1,\ldots,c_r)\in\mathbb Z^r\) put \(G=\sum_\nu c_\nu m_\nu\) and
+impose the linear congruences
+\begin{equation}
+ \sum_{\nu=1}^r h_{i\nu}c_\nu\equiv0\pmod{q^{t-i}},
+ \qquad 0\leq i<t.
+ \label{eq:local-congruences}
+\end{equation}
+The constant term must vanish modulo \(q^t\). The term of order \(i\)
+already contains a factor \(q^i\) when evaluated in the residue class,
+so its coefficient only needs to vanish modulo \(q^{t-i}\). By the
+local graph calculation this gives divisibility by \(q^t\) for the
+whole sum. In the affine case
+this is \(G(P)\equiv0\pmod{q^t}\) directly. In the projective case
+homogeneity gives
+\[
+ G(P)=P_k^D G(P_1/P_k,P_2/P_k,P_3/P_k).
+\]
+Since \(P_k\) is a unit modulo \(q^t\), the same divisibility holds for
+the integer \(G(P)\) in the original coordinates.
+
+For example, take the curve \(Y=X^2\) and the class \((1,1)\) modulo
+\(q=5\). With \(X=1+x\), the equation gives \(Y=1+2x+x^2\).
+At precision \(t=2\), we can omit \(x^2\) because \(x\) is a multiple
+of \(5\). For the monomials \(1,X,Y\), which are allowed in the
+lexicographic order with \(X\) first, the two congruences on the
+coefficients of \(G=c_0+c_1X+c_2Y\) are
+\[
+ c_0+c_1+c_2\equiv0\pmod{25},
+ \qquad c_1+2c_2\equiv0\pmod5.
+\]
+The coefficient of \(x\) needs only one factor of \(5\) because
+\(x\) already supplies the other. The choice \(G=Y-2X+1\)
+satisfies both conditions and evaluates to \((X-1)^2\) on the
+curve. This value is a multiple of \(25\). The size estimate below
+is the step that can force an auxiliary value to be zero.
+
+Let \(\mathcal L\) be the set of coefficient vectors satisfying
+\eqref{eq:local-congruences}. It is the kernel of a homomorphism
+\[
+ \mathbb Z^r\longrightarrow
+        \bigoplus_{i=0}^{t-1}\mathbb Z/q^{t-i}\mathbb Z .
+\]
+In particular, \(\mathcal L\) contains \(q^t\mathbb Z^r\) and has full rank,
+and its index equals the size of the image. The target group has order
+\(\prod_{i=0}^{t-1}q^{t-i}=q^{t(t+1)/2}\), so this also bounds the index.
+For a full-rank sublattice of \(\mathbb Z^r\), the index is its
+determinant. On a triangular Hermite basis, the product of the positive
+pivots is both the determinant and the number of possible coordinate
+remainders upon successive division by the pivots.
+
+To compute a basis, start with the identity and impose the rows one
+at a time. Let \(B\) be the current integer basis matrix, with basis
+vectors as columns. Write the next restriction in the coordinates of
+that basis by multiplying the congruence row by \(B\), reducing entries
+modulo its modulus \(m\). A zero row can be skipped. Otherwise the
+extended Euclidean algorithm gives a
+unimodular column transformation \(U\) that turns the row into
+\((g,0,\ldots,0)\), where \(g\) is the gcd of its entries. For two
+entries \(a,b\) with \(g>0\), choose \(s,t_0\) with \(as+bt_0=g\).
+The columns \((s,t_0)^{\mathsf T}\) and \((-b/g,a/g)^{\mathsf T}\)
+give such a transformation of determinant one. Applying this operation
+successively reduces the whole row. The new restriction is \(g z_1=0\)
+modulo \(m\), equivalent to \(z_1\) being a multiple of
+\(m/\gcd(m,g)\). A basis after this row is therefore \(BU\) with its
+first column multiplied by that integer.
+
+After each restriction return the basis to Hermite normal form, using
+Proposition~\ref{prop:hnf-algorithm}. This keeps every entry bounded in
+absolute value by the current index, since the diagonal pivots multiply
+to that index and the other entries are reduced remainders. All
+intermediate indices are at most \(q^{t(t+1)/2}\). For a single row the
+integer gcds are at most \(m\) and the entries of each two-coordinate
+Euclidean change have bit length \(O(1+\log m)\). There are at most
+\(r\) such changes. Multiplying their matrices adds at most
+\(O(r(1+\log m+\log r))\) bits to the entry bounds. Thus the matrix
+passed to each Hermite normalization has polynomial bit length as well.
+
+The table calculation uses residues of bit length at most \(t\log_2q+1\)
+and truncated polynomials with at most \(t\) coefficients. The defining
+polynomial has polynomially many monomials in its numerical degree,
+since the number of variables is fixed. Each substitution can be done
+by truncated multiplication and modular reduction. The linear recursion
+makes at most \(t\) coefficient choices, and the table has \(rt\)
+entries. This bounds the total bit cost by a polynomial in
+\(r,t,\log q\), the written equation and the numerical degrees involved.
+
+\subsection{Short coefficients and exact vanishing}
+
+\begin{lemma}[Weighted local vanishing]
+\label{lem:local-lattice}
+Let \(r\geq2\), and let \(w_\nu\) be positive integers with
+\(\lvert m_\nu(P)\rvert\leq w_\nu\) at every target point in the original
+box. Put \(\mathcal W=\prod_{\nu=1}^r w_\nu\). If
+\begin{equation}
+ r^{2r}2^{r(r-1)}\mathcal W^4 < q^{2r(r-1)},
+ \label{eq:local-threshold}
+\end{equation}
+one can deterministically construct a nonzero \(G\) supported on the
+chosen monomials that vanishes at every target point in the class.
+The bit cost is polynomial in the written data and in the numerical
+degrees. The polynomial \(G\) lies outside the principal ideal of the
+curve equation.
+\end{lemma}
+
+\begin{proof}
+Multiply coordinate \(\nu\) of the coefficient lattice by \(w_\nu\).
+This produces a full-rank integral lattice of determinant at most
+\(\mathcal W q^{t(t+1)/2}\), since a diagonal scaling multiplies the
+determinant by the product of its scales. Apply deterministic LLL
+with reduction parameter \(3/4\) to this integer basis, as in
+Proposition~\ref{prop:lll-algorithm}.
+
+For the length bound, let \(b_i^*\) be the orthogonal Gram--Schmidt
+vectors of the reduced basis. The size reduction bound on the adjacent
+coefficient is \(1/2\), so the Lov\'asz condition gives
+\(\|b_{i+1}^*\|_2^2\geq (3/4-1/4)\|b_i^*\|_2^2\). The determinant is
+\(\prod_i\|b_i^*\|_2\), the volume of the parallelepiped spanned by
+the basis, and \(b_1=b_1^*\). Iterating the length inequality and
+multiplying it over the basis gives a determinant of at least
+\(2^{-r(r-1)/4}\|b_1\|_2^r\). Thus the first vector is a nonzero vector
+\(c'=(w_1c_1,\ldots,w_rc_r)\) satisfying
+\[
+ \lVert c'\rVert_2
+      \leq 2^{(r-1)/4}\mathcal W^{1/r}q^{t(t+1)/(2r)} .
+\]
+We obtain \(c\) by exact coordinatewise division. The reduced vector
+comes from the scaled lattice, so the resulting integers \(c_\nu\)
+still satisfy \eqref{eq:local-congruences}. LLL has deterministic
+polynomial bit cost in the rank and bit length of the scaled integer
+basis. Scaling adds at most the bit lengths of the supplied weights to
+those of the unscaled entries.
+
+At a target point the box gives
+\[
+ |G(P)|\leq \sum_{\nu=1}^r |c_\nu|w_\nu
+       \leq\sqrt r\,\lVert c'\rVert_2 .
+\]
+Increasing \(t\) raises the guaranteed divisibility, but it also
+raises the determinant bound. After dividing the bound for
+\(|G(P)|\) by \(q^t\), the \(q\)-dependent factor is
+\(q^{-t(2r-t-1)/(2r)}\). Its saving exponent is a concave quadratic
+in \(t\) with maximum at \(r-\tfrac12\), so \(r-1\) and \(r\)
+give the same largest saving among integers. We use the smaller
+precision \(t=r-1\). The bound for \(|G(P)|\) is then less than
+\(q^t\) whenever
+\[
+ q>\sqrt 2\,r^{1/(r-1)}\mathcal W^{2/[r(r-1)]},
+\]
+because the exponent \(t(t+1)/(2r)\) is then \((r-1)/2\). Raising the
+last condition to the power \(2r(r-1)\) gives
+\eqref{eq:local-threshold}. Since \(q^t\) already divides the integer
+\(G(P)\), its absolute value can be smaller than \(q^t\) only if
+\(G(P)=0\). The integer comparison in
+\eqref{eq:local-threshold} avoids rounding the displayed real powers.
+All its exponents are polynomial in \(r\). In the applications, with
+coordinate bounds \(B_i\), we use \(w_\nu=\prod_i B_i^{e_{i,\nu}}\)
+for the exponents \(e_{i,\nu}\) of \(m_\nu\). Their bit lengths, and the
+bit length of \(\mathcal W\), are polynomial in the numerical monomial
+degrees, \(r\), and the written box sizes.
+
+The monomials are distinct and \(c\) is nonzero, so \(G\) is nonzero.
+For a monomial order the leading monomial of a product is the product
+of the leading monomials. Any other pair of terms gives a strictly
+smaller monomial, by compatibility with multiplication. Thus the
+leading monomial of a nonzero multiple of the defining equation would
+be divisible by its leading monomial. Every monomial in \(G\) was
+chosen outside that leading monomial ideal, which proves the claimed
+nonmembership.
+\end{proof}
+% Source section: projective.tex
+\section{Rational points in a projective box}\label{sec:projective}
+
+To prove Theorem~\ref{thm:projective}, we now choose the monomials
+used in Lemma~\ref{lem:local-lattice}. We want a small product of
+box weights relative to the number of monomials. We also need to
+exclude nonzero multiples of the curve equation. An order that
+takes account of the box achieves both.
+
+\subsection{Which monomials to keep}
+
+For an exponent vector \(u=(u_1,u_2,u_3)\) put
+\(w_u=\prod_i B_i^{u_i}\). Then \(\abs{X^u(P)}\le w_u\)
+throughout the box. Order monomials first by total degree, then
+by \(w_u\), and finally lexicographically by their exponent
+vectors. Multiplying both monomials by the same monomial preserves
+each comparison. It adds a degree, multiplies both weights by the
+same positive number, and translates both exponent vectors by
+the same vector. This is thus a monomial order. Since \(F\)
+is homogeneous, its largest monomial with nonzero coefficient
+in this order, say \(X^a\), has weight \(T\) from the theorem.
+
+Fix an auxiliary degree \(D\ge d\). Retain every degree-\(D\)
+monomial except the multiples of \(X^a\). To see that these
+cannot support a nonzero polynomial multiple of \(F\), let
+\(X^b\) be the largest monomial of a nonzero polynomial \(J\).
+The largest term in \(FJ\) is the product of their leading
+terms. Every other pair contains at least one smaller monomial
+and gives a smaller product, by multiplicativity of the order.
+The leading term thus survives and has monomial \(X^{a+b}\),
+which was excluded.
+
+There are \(\binom{D+2}{2}\) degree-\(D\) monomials, by
+counting triples of nonnegative integers with sum \(D\).
+The excluded ones are exactly \(X^a\) times the monomials of
+degree \(D-d\), so the number retained is
+\[
+             r=\binom{D+2}{2}-A_D,\qquad
+             A_D=\binom{D-d+2}{2}.
+\]
+For fixed \(D\), the difference is smallest when \(d=1\), where
+it equals \(D+1\). In particular \(r\ge2\).
+
+\subsection{How their weights determine the modulus}
+
+For each \(i\) let \(S_i\) be the sum of the \(i\)-th exponents
+over the retained monomials. Their product of box weights is
+\(W=\prod_i B_i^{S_i}\). In the full degree-\(D\) list, the three
+exponent sums are equal by symmetry and add up to
+\(D\binom{D+2}{2}\). The sum for coordinate \(i\) among the
+excluded terms is \(A_D(a_i+(D-d)/3)\). Each excluded exponent
+has \(a_i\) added to the corresponding coordinate exponent
+in the smaller degree list. Subtracting gives
+\begin{equation}\label{eq:projective-weight-sum}
+       S_i=\frac{rD}{3}+A_D\left(\frac d3-a_i\right).
+\end{equation}
+The condition in Lemma~\ref{lem:local-lattice} is
+\begin{equation}\label{eq:projective-threshold}
+       q>\sqrt 2\,r^{1/(r-1)}\prod_i B_i^{2S_i/[r(r-1)]}.
+\end{equation}
+We need an explicit estimate of the exponent of each \(B_i\)
+in this expression, because the bounds can be very large.
+
+Write \(g=(d-1)(d-2)/2\) and \(c=1-g\). Expanding the binomial
+coefficients gives
+\[
+ r=dD+c,\qquad r-1=dD-g,\qquad
+ A_D=\tfrac12D^2+\tfrac12(3-2d)D+g .
+\]
+So \eqref{eq:projective-weight-sum} becomes
+\[
+ S_i=\frac{d-a_i}{2}D^2+
+      \left(\frac c3+\frac{3-2d}{2}
+                          \left(\frac d3-a_i\right)\right)D
+      +g\left(\frac d3-a_i\right).
+\]
+Here \(\abs{c}\le d^2\), \(0\le g\le d^2/2\),
+\(\abs{3-2d}/2\le d\), and \(\abs{d/3-a_i}\le d\).
+Since \(D\ge d\), the linear and constant terms together
+have absolute value at most \(3d^2D\). Also
+\(g\le dD/2\), hence \(r(r-1)\ge d^2D^2/4\). The difference
+between \(r(r-1)\) and \(d^2D^2\) is
+\(dD(c-g)-cg\). Its absolute value is at most \(3d^3D\)
+by the same inequalities. Subtracting the leading ratio now gives
+\[
+ \begin{aligned}
+ \left|\frac{2S_i}{r(r-1)}-\frac{d-a_i}{d^2}\right|
+ &\le
+ \frac{6d^2D+\dfrac{d-a_i}{d^2}\,3d^3D}{d^2D^2/4}
+ \le \frac{36}{D}.
+ \end{aligned}
+\]
+The estimates include \(d=1\), when \(g=0\).
+
+An error of at most \(36/D\) in each exponent increases the threshold
+by at most \(V^{36/D}\). We want this factor bounded independently
+of the box. It is enough for \(D\) to grow with the binary length
+of \(V\), since taking a logarithm turns \(V^{36/D}\) into an
+error of size \(36\log_2 V/D\).
+Take \(D=\max\{d,36\Ceil{\log_2(V+1)}\}\), with
+\(V=B_1B_2B_3\). Then \(V^{36/D}\le2\). Also
+\(r^{1/(r-1)}\le2\) for \(r\ge2\), since \(r\le2^{r-1}\).
+It follows that the right side of
+\eqref{eq:projective-threshold} is at most
+\[
+        4\sqrt2\prod_i B_i^{(d-a_i)/d^2}
+        =4\sqrt2\,P_*<8P_* .
+\]
+The product is \(P_*\) because \(T=\prod_i B_i^{a_i}\).
+Thus a finite, polynomially sized \(D\) attains the desired
+box scale up to an absolute constant.
+
+\subsection{The complete listing and its bit cost}
+
+Set \(L=8\Ceil{P_*}\). The ceiling is the smallest positive
+integer whose \(d^2\)-th power is at least
+\[
+                    A_*=\prod_i B_i^{d-a_i}.
+\]
+All exponents are nonnegative integers. The bit length of \(A_*\)
+is \(O(1+d\sum_i\log_2 B_i)\), and binary search between \(1\)
+and \(A_*\) computes the ceiling using exact powers. The powers
+compared during that search have at most \(d^2\log_2(A_*+1)+1\)
+bits. This also covers \(A_*=1\).
+
+Run Section~\ref{sec:bank} with this \(L\). At each final
+class modulo \(p^j>L\), construct the auxiliary polynomial
+of degree \(D\) from Lemma~\ref{lem:local-lattice}. It cannot
+have a common factor with the rationally irreducible \(F\),
+since that would imply divisibility by \(F\), already excluded
+by the leading-monomial argument. List their rational
+intersections by Section~\ref{sec:readout} and filter by the
+original bounds and the residue class. In the residue test,
+first check that the chosen chart coordinate of the candidate
+is a unit. In that case normalize by that coordinate to
+compare with the class. Every bounded smooth target is in at
+least one final class, and there the auxiliary vanishes at
+the target. After adding the separate singular list, the
+listing is complete.
+
+The numerical degree \(D\) and list size \(r\) are polynomial in
+the written parameters and \(d\). Each monomial weight has
+bit length \(O(1+D\sum_i\log_2 B_i)\). Every modulus used
+satisfies \(p^j\le pL\), where \(p\) is numerically polynomial
+in the written parameters. Also \(1\le P_*\le V\), since
+\(1\le T\le V^d\). Hence \(\log L\) is polynomial in the
+written input. The local construction and exact intersection
+at each leaf therefore have polynomial bit cost. The number
+of visited classes per prime is \(O((d+1)p^j)\), bounded by
+\(O((d+1)pL)\). The initial scans and the singular calculation
+are polynomial in the written input. Summing these costs over
+the bank, and using \(L\le16P_*\), gives the asserted work
+before removing duplicates.
+
+Write each result as a primitive triple with first nonzero
+coordinate positive, as in Section~\ref{sec:statements}.
+If there are \(m\) candidate records, comparison sorting
+takes \(O(m\log(m+1))\) comparisons. Each comparison is
+polynomial in the written input. The factor \(\log(m+1)\)
+is also polynomial, by the preceding bound on the total
+number of leaf outputs and \(\log P_*\le\log V\).
+Thus sorting and removing duplicates preserve the bit bound.
+For equal side bounds \(H\), homogeneity gives \(T=H^d\) and
+\(V=H^3\), hence \(P_*=H^{2/d}\).
+
+\paragraph{An example with many outputs.}
+For fixed \(d\ge2\), consider \(X_1^{d-1}X_3-X_2^d=0\).
+It is linear in \(X_3\) and its two coefficients in
+\(\Q[X_1,X_2]\) are coprime. In any factorization a factor
+independent of \(X_3\) would divide both, so the form is
+irreducible over \(\Q\).
+For each pair of positive coprime integers \(a,b\le
+\lfloor H^{1/d}\rfloor\) it contains
+\[
+                         [a^d:a^{d-1}b:b^d].
+\]
+The triple is primitive because its first and third coordinates
+are coprime. Its second-to-first coordinate ratio is \(b/a\),
+so the points are distinct, and all coordinates are at most \(H\).
+Among the pairs with \(1\le a,b\le M\), at most
+\[
+           \sum_{k=2}^{M}\lfloor M/k\rfloor^2
+       \le M^2\left(\frac14+\int_2^\infty x^{-2}\,dx\right)
+       =\frac34M^2
+\]
+have any common divisor greater than one. Thus the output
+contains at least a constant times \(H^{2/d}\) points for large
+\(H\). Writing the list alone takes at least that order of work.
+% Source section: affine.tex
+\section{Integer points in an affine box}\label{sec:affine}
+
+We prove Theorem~\ref{thm:affine} for an irreducible polynomial
+\(f\in\Z[X,Y]\) of degree \(d\geq1\) and bounds \(B_1,B_2\geq2\).
+Put
+\[
+ \lambda_i=\log_2 B_i,\qquad
+ m_0=\max_{X^iY^j\text{ in }f}(i\lambda_1+j\lambda_2),\qquad
+ P_{\mathrm{aff}}=2^{\lambda_1\lambda_2/m_0}.
+\]
+Here \(m_0\) is the quantity \(\Lambda\) in the statement of the theorem.
+Since \(f\) is nonconstant and both \(\lambda_i\) are at least one,
+\(m_0\geq1\). Dividing \(f\) by the greatest common divisor of its
+coefficients changes neither its zero set nor the monomials occurring
+in it. We use the resulting primitive polynomial for reduction modulo
+the bank primes.
+
+An affine auxiliary polynomial can use several total degrees. The
+quantity we want to control for \(X^iY^j\) is its maximum absolute
+value in the box, which is at most \(B_1^iB_2^j\). Its base-two logarithm
+is \(i\lambda_1+j\lambda_2\). This suggests choosing exponents in a
+triangle with sides along the coordinate axes and a sloping edge
+adapted to the two side bounds. We use integer weights to specify that
+edge and to compute the prime-power cutoff exactly.
+
+\subsection{The weighted triangle and the leading term}
+
+Set
+\[
+ k=1+\lceil\log_2(B_1B_2)\rceil,\qquad
+ u=\lceil k\lambda_1\rceil,\qquad v=\lceil k\lambda_2\rceil.
+\]
+These are exact integer operations. The ceiling of the base-two
+logarithm of a positive integer is the least exponent of a power of
+two that reaches it. In particular, \(u\) and \(v\) are the least
+exponents such that \(2^u\geq B_1^k\) and \(2^v\geq B_2^k\), respectively.
+Both \(B_1^k\) and \(B_2^k\) have polynomial bit length.
+
+Order monomials by \(ui+vj\), using a fixed lexicographic order for
+ties. Adding the same exponent pair on both sides preserves the
+comparison, and the positivity of \(u,v\) gives only finitely many
+monomials of bounded weight. Thus this is a monomial order. Its largest
+monomial in \(f\) is denoted by \(X^aY^b\). Define
+\[
+ m=au+bv,\qquad U=\max(u,v),\qquad E=m+U,\qquad L=E(1+2U).
+\]
+In particular \(a+b\geq1\), \(m>0\), and \(L\geq m\).
+
+Inside the triangle \(ui+vj\leq L\) in the nonnegative quadrant we
+use the monomials
+\[
+ \mathcal S=\{X^iY^j: ui+vj\leq L,\quad i<a\text{ or }j<b\}.
+\]
+The omitted monomials are exactly the multiples of \(X^aY^b\).
+To see why this is the appropriate division rule, consider a
+monomial divisible by \(X^aY^b\). Subtract a suitable monomial
+multiple of \(f\) to cancel it. Every new monomial is smaller in the
+chosen order and its weight remains at most \(L\). Eliminating the
+largest remaining divisible monomial at each step therefore ends in
+this finite triangle. The remainder uses only \(\mathcal S\).
+Conversely the largest monomial of a product of nonzero polynomials is
+the product of their largest monomials. The product of the leading
+coefficients is nonzero, and every product involving a smaller monomial
+is strictly smaller by compatibility with multiplication. It follows
+that a nonzero polynomial supported on \(\mathcal S\) is outside
+\((f)\).
+
+\subsection{Counting the boundary strips}
+
+The exponent set for \(\mathcal S\) consists of two disjoint portions
+of the triangle. Take first the columns \(0\leq i<a\), then the rows
+\(0\leq j<b\) starting at \(i=a\). For example, a leading monomial
+\(X^2Y\) leaves the columns \(i=0,1\) and the part of the row \(j=0\)
+with \(i\geq2\). The columns in general have first weight \(ui\) and
+step \(v\). The rows have first weight \(ua+vj\) and step \(u\). Thus
+every strip has first weight \(c\leq m\) and positive step \(s\leq U\).
+The strips work also when \(a=0\) or \(b=0\), with the corresponding
+portion empty.
+
+A strip contributes
+\[
+ n(c,s)=1+\left\lfloor\frac{L-c}{s}\right\rfloor
+ \quad\text{monomials and total weight}\quad
+ c\,n(c,s)+\frac{s\,n(c,s)(n(c,s)-1)}2 .
+\]
+Write \(r=|\mathcal S|\) and
+\(R=\sum_{X^iY^j\in\mathcal S}(ui+vj)\).
+The sum of the reciprocal steps of the strips is
+\[
+ C=\frac{a}{v}+\frac{b}{u}=\frac{m}{uv}.
+\]
+Since \((L-c)/s\leq n(c,s)\leq (L-c)/s+1\), summing over the
+strips gives
+\[
+ C(L-m)\leq r\leq C(L+U).
+\]
+The last weight of each strip is at most \(L\) and exceeds \(L-s\).
+Its mean weight is the average of its first and last weights.
+Consequently \(r(L-U)\leq2R\leq r(L+m)\). These bounds account for
+the endpoints of the strips even when the sloping edge misses lattice
+points. They show where the scale \(1/C=uv/m\) comes from. The count is
+close to \(CL\), while the average weight is close to \(L/2\).
+
+For the algorithm we need a single exact upper bound on the resulting
+ratio. Because there is at least one strip, \(C\geq1/U\). Therefore
+\(r-1\geq C(L-m)-1\geq C(L-E)>0\). Our choice
+\(L-E=2UE\) gives \(C(L-E)\geq2E\geq E+m\). Hence
+\begin{equation}\label{eq:affine-weight-estimate}
+ \frac{2R}{r(r-1)}
+ \leq\frac{L+m}{C(L-E)}
+ =\frac{uv}{m}+\frac{E+m}{C(L-E)}
+ \leq\frac{uv}{m}+1 .
+\end{equation}
+The extra \(1\) is a finite-size bound. It will contribute a bounded
+factor to the modulus cutoff.
+
+\subsection{How large a modulus is needed}
+
+Let \(q=p^h\) and take a class of \(f=0\bmod q\) with a nonzero partial
+derivative modulo \(p\). In the local construction of
+Section~\ref{sec:local}, the coordinate with unit partial derivative is
+the dependent coordinate. Translating to the given class lets the
+local series be evaluated at any target point, since the translated
+free coordinate is a multiple of \(q\). The coefficient vector still
+uses the monomials in the original \(X,Y\). In particular, its
+evaluation bound uses \(B_1,B_2\) without any change of coordinates in
+the box. At precision \(t=r-1\), the congruences give a lattice of index
+at most \(q^{t(t+1)/2}\) whose vectors make all target values divisible by
+\(q^t\).
+
+For \(X^iY^j\in\mathcal S\), use the exact integer scale
+\(w_{ij}=B_1^iB_2^j\) on its coefficient and put
+\(W=\prod_{\mathcal S}w_{ij}\). Multiplying separate coordinates by these
+scales multiplies the determinant by \(W\). The determinant measures
+the volume of a fundamental parallelepiped of the lattice. The
+first-vector LLL estimate in
+Lemma~\ref{lem:local-lattice} bounds a Euclidean length using the
+\(r\)-th root of that volume, so the contribution of the box scales to
+that length is the geometric mean \(W^{1/r}\). If \(c'\) denotes the
+short vector in the scaled lattice, the auxiliary polynomial is
+\(G=\sum_{\mathcal S}(c'_{ij}/w_{ij})X^iY^j\). At a target point \(P\)
+in the box, its value satisfies
+\[
+ |G(P)|
+ \leq \sum_{X^iY^j\in\mathcal S}|c'_{ij}|
+ \leq \sqrt r\,\lVert c'\rVert_2
+ \leq \sqrt r\,2^{(r-1)/4}W^{1/r}q^{t(t+1)/(2r)} .
+\]
+At \(t=r-1\), the power of \(q\) on the right is \(q^{(r-1)/2}\).
+Thus a sufficient strict inequality for \(|G(P)|<q^t\) is
+\begin{equation}\label{eq:affine-local-cutoff}
+ q>\sqrt2\,r^{1/(r-1)}W^{2/[r(r-1)]}.
+\end{equation}
+The integer \(G(P)\) is divisible by \(q^t\), so it then vanishes
+throughout the target set of this class.
+
+By the upward rounding of \(u\) and \(v\),
+\(\log_2 w_{ij}\leq(ui+vj)/k\), and hence \(W\leq 2^{R/k}\).
+Inequality~\eqref{eq:affine-weight-estimate} now bounds the right side of
+\eqref{eq:affine-local-cutoff} by
+\[
+ \sqrt2\,r^{1/(r-1)}\,2^{1/k}\,P',
+ \qquad P'=2^{uv/(km)}.
+\]
+Here \(r^{1/(r-1)}\leq2\) for integers \(r\geq2\), because
+\(r\leq 2^{r-1}\), and \(2^{1/k}\leq2\). Thus \(8P'\) is strictly
+above the local cutoff. The constant \(8\) absorbs the lattice length
+factor and the finite strip estimate.
+
+The effect of rounding the slopes is also bounded. Write
+\(\lambda'_1=u/k\), \(\lambda'_2=v/k\), and \(m'=m/k\). Then \(m'\) is the
+maximum of \(i\lambda'_1+j\lambda'_2\) on the support of \(f\), so
+\(m'\geq m_0\). Also
+\[
+ \lambda'_1\lambda'_2-\lambda_1\lambda_2
+ \leq \frac{\lambda_1+\lambda_2}{k}+\frac{1}{k^2}
+ \leq1,
+\]
+where the last inequality uses \(\lambda_1+\lambda_2\leq k-1\).
+Since \(m_0\geq1\), this gives
+\[
+ \frac{uv}{km}=\frac{\lambda'_1\lambda'_2}{m'}
+ \leq\frac{\lambda_1\lambda_2+1}{m_0}
+ \leq \frac{\lambda_1\lambda_2}{m_0}+1 .
+\]
+In particular \(P'\leq 2P_{\mathrm{aff}}\). The algorithm uses
+\(L_{\mathrm{mod}}=8\lceil P'\rceil\). To compute the ceiling, find the
+least positive integer \(z\) with \(z^{km}\geq 2^{uv}\). Binary search
+and integer powering suffice.
+
+The cost of these computations is controlled by the written sizes.
+The integers \(u,v\) are at most \(k(k-1)\), since each
+\(\lambda_i\leq k-1\). Also \(m\leq dU\) and
+\(L\leq(d+1)U(1+2U)\). Every monomial considered has total degree at
+most \(L\), so enumerating the triangle involves at most
+\(\binom{L+2}{2}\) exponent pairs. The bit length of each \(w_{ij}\) is
+at most \(1+L(\log_2 B_1+\log_2 B_2)\), and that of \(W\) is at most
+the sum of these lengths. Both exponents \(km,uv\) in the integer
+power comparisons are polynomial in the same parameters. The work
+for the monomial enumeration, exact weights, and cutoff therefore
+depends polynomially on the numerical degree and the bit lengths of
+the side bounds.
+
+\subsection{Assembling the list and its work bound}
+
+Use the bank of Section~\ref{sec:bank} with
+\(H=\max(B_1,B_2)\). Each bounded smooth integer point has a nonzero
+integer partial derivative of absolute value at most
+\(d\lVert f\rVert_1H^{d-1}\). The product of the bank primes is larger
+than this bound, so at least one prime preserves a nonzero derivative
+at that point. For a bank prime \(p\), lift every smooth affine zero to
+the least positive power \(q=p^h>L_{\mathrm{mod}}\). The preceding
+power is at most \(L_{\mathrm{mod}}\), including the case \(h=1\).
+Hence \(q\leq pL_{\mathrm{mod}}\). This controls the extra work from
+rounding the cutoff to a prime power. The lifting procedure visits
+\(O((d+1)q)\) residue records per prime. With polynomially many bank
+primes of polynomial numerical size, and
+\(L_{\mathrm{mod}}=O(P_{\mathrm{aff}})\), the total number of records
+is \(P_{\mathrm{aff}}\) times a polynomial in the written parameters.
+
+At each leaf, construct the auxiliary using the local lemma. Its
+precision \(t=r-1\) is polynomially bounded, and the arithmetic for
+one leaf uses moduli of bit length at most \(t\log_2 q+1\).
+The inequality \(q\leq pL_{\mathrm{mod}}\) bounds \(\log_2 q\) in
+terms of the written input. In fact \(P_{\mathrm{aff}}\leq\max(B_1,B_2)\),
+since \(m_0\geq\min(\lambda_1,\lambda_2)\), and
+\(L_{\mathrm{mod}}=O(P_{\mathrm{aff}})\).
+The scaled lattice basis and the coefficients of the auxiliary have
+polynomial bit length by the local construction. A nonzero constant
+auxiliary certifies an empty target set in its class. Otherwise the
+auxiliary and \(f\) are coprime over \(\Q\), since \(f\) is irreducible
+and the leading-monomial condition excludes multiples of \(f\).
+Homogenize each polynomial at its own degree and apply the exact
+intersection procedure in Section~\ref{sec:readout}. A homogenized
+polynomial has a term of its own degree with no factor \(Z\), so this
+step creates no line-at-infinity component. Discard points at infinity
+and keep just the integer points in the original box and residue class.
+The intersection is finite, and this procedure has polynomial bit
+cost per leaf in the two degrees and coefficient lengths. Every
+target in the class belongs to this intersection by
+\eqref{eq:affine-local-cutoff}.
+
+For a point singular in characteristic zero, both affine partial
+derivatives vanish. Intersect \(f\) with a nonzero partial derivative
+and check the other derivative on the resulting list. A nonzero
+constant derivative gives an empty singular list. A nonconstant
+partial has smaller degree than \(f\), so coprimality and the same
+intersection procedure apply. After checking the original box,
+append these points to the smooth lists. Sorting removes duplicates.
+The logarithm of the number of candidates is polynomial in the
+written parameters, so sorting fits the same bit bound. This proves
+the work bound in Theorem~\ref{thm:affine}.
+
+If one bound is \(1\), fix that coordinate to \(-1,0,1\) in turn.
+For a nonzero slice, the remaining computation is exact univariate
+root listing followed by the integer and interval tests. If a slice,
+say at \(X=x_0\), vanishes identically, division in \(X\) over
+\(\Q[Y]\) shows that \(X-x_0\) divides \(f\). Irreducibility forces
+\(f\) to be a scalar multiple of that line equation. In this case
+the list includes the whole permitted interval in \(Y\), which can
+be written with work polynomial in its output length.
+
+For equal bounds \(B_1=B_2=B\), the maximum in \(m_0\) is
+\(d\log_2 B\), giving \(P_{\mathrm{aff}}=B^{1/d}\).
+The equation \(Y=X^d\) also illustrates what the unequal bounds do.
+There \(m_0=\max(d\lambda_1,\lambda_2)\), so
+\(P_{\mathrm{aff}}=\min(B_1,B_2^{1/d})\). This is precisely the bound
+on \(|X|\) imposed by the two coordinates, and the box contains
+\(2\lfloor P_{\mathrm{aff}}\rfloor+1\) integer points on that curve.
+At equal bounds this shows that, for fixed \(d\), an algorithm that
+writes every point already incurs the power \(B^{1/d}\) in general.
+% Source section: readout-and-scope.tex
+\section{Reading out the points exactly}\label{sec:readout}
+
+The local construction confines the desired points to the
+intersection of the defining equation and an auxiliary equation.
+Let $A$ and $B$ be
+homogeneous polynomials in three variables of degrees $a,b>0$, with
+no common polynomial factor over $\Q$. We may clear coefficient
+denominators separately. The product of the denominators for each
+form has bit length at most the sum of their written lengths.
+
+\subsection{Choosing a direction for elimination}
+
+Choose an integer vector $e$ where $AB$ is nonzero. It suffices to
+test the grid $\{0,\ldots,a+b\}^3$. If the product vanished throughout
+the grid, fixing the first two entries would give a univariate
+polynomial of degree at most $a+b$ vanishing at $a+b+1$ values of
+the third entry. Every coefficient in the third variable would then
+vanish on the grid of the first two entries. Applying the same root
+bound twice more would make the entire product zero. Thus the search
+finds $e$ in polynomial work in the numerical degrees and the written
+coefficients.
+
+Divide $e$ by the gcd of its coordinates. Its direction is unchanged,
+and homogeneity keeps both values nonzero. The resulting primitive
+vector can be taken to $(0,1,0)$ by integer row operations of
+determinant $\pm1$. Apply the extended Euclidean algorithm to two
+entries and then to their gcd and the remaining entry, using the
+two-coordinate transformations from Section~\ref{sec:local} in
+transposed form. The final gcd is one. A possible sign change and
+permutation puts it in the second coordinate. The inverse of this
+row transformation is an integer matrix whose second column is the
+primitive vector. In the resulting coordinates the direction
+$[0:1:0]$ is off both curves. The matrices and the transformed
+equations have polynomial bit length. The matrices are of order
+three, and expanding a degree-$a$ or degree-$b$ form after a linear
+substitution in three variables gives polynomially many monomials.
+
+\subsection{The resultant and its fibers}
+
+In the new coordinates write $A_0(X,Y)=A(X,Y,1)$ and
+$B_0(X,Y)=B(X,Y,1)$. As polynomials in $Y$ they have degrees $a,b$
+and nonzero constant leading coefficients, namely their homogeneous
+values at $(0,1,0)$. Both total degrees are unchanged by
+dehomogenization. If $A_0,B_0$ shared a nonconstant factor over
+$\Q[X,Y]$, homogenizing the factorizations at their degrees would
+give a common factor of $A,B$. Hence the dehomogenizations are
+coprime. They are also coprime as polynomials in $Y$ over the field
+$\Q(X)$. Indeed their nonzero constant leading coefficients make
+them primitive over $\Q[X]$, meaning that no nonconstant polynomial
+in $X$ divides all their coefficients. To see why passing to
+$\Q(X)$ creates no common factor, clear denominators of a putative
+common factor of positive $Y$-degree and remove its coefficient
+gcd to obtain a primitive polynomial $D\in\Q[X][Y]$.
+Write the quotient of $A_0$ by $D$ as $(u/v)E$, with $E$ primitive
+and $u,v\in\Q[X]$ coprime. Clearing denominators and removing the
+coefficient gcd gives the quotient in this form. If an irreducible
+polynomial $\pi(X)$ divided $v$, reducing $vA_0=uDE$ modulo $\pi$
+would give zero on the left and a product of nonzero polynomials
+over the field $\Q[X]/(\pi)$ on the right. Thus $v$ is constant
+and $D$ divides $A_0$ in $\Q[X,Y]$. The same reasoning for $B_0$
+contradicts coprimality. This is the part of Gauss's lemma needed here.
+
+Consider over $\Q(X)$ the linear map
+\[
+   (U,V)\longmapsto A_0U+B_0V,
+   \qquad \deg_Y U<b,\quad \deg_Y V<a,
+\]
+whose target is the space of polynomials in $Y$ of degree below
+$a+b$. Its matrix in monomial bases has order $a+b$ and entries in
+$\Q[X]$. Its determinant $R(X)$ is the Sylvester resultant. The map
+has zero kernel because $A_0U=-B_0V$ and coprimality imply that
+$B_0$ divides $U$, which has smaller degree unless it is zero. The
+same equation then gives $V=0$. Thus $R(X)$ is not the zero
+polynomial. Every determinant term takes $b$ entries from the
+$A_0$ columns and $a$ entries from the $B_0$ columns, so
+$\deg_X R\leq 2ab$.
+
+If $(x_0,y_0)$ is a common zero, every polynomial in the image of
+the map specialized at $X=x_0$ vanishes at $y_0$. The image cannot
+contain $1$. The specialized map is singular, which proves
+$R(x_0)=0$. We can therefore compute all possible rational first
+coordinates by factoring the single nonzero univariate polynomial
+$R$. For each rational root $x_0$, compute the gcd of
+$A_0(x_0,Y)$ and $B_0(x_0,Y)$ over $\Q$ and take its rational roots.
+The leading coefficients are constant, so neither specialized
+polynomial is zero and each vertical fiber is finite. The factor
+theorem makes the gcd test exact in both directions. A root of
+$R$ may give an empty fiber. A constant $R$ gives an
+empty affine list. On $Z=0$ the point $[0:1:0]$ is excluded by our
+coordinate choice. Setting $X=1$ covers all the other directions
+on that line. The gcd of $A(1,Y,0)$ and $B(1,Y,0)$ gives those
+rational points by the same argument. These polynomials are
+nonzero, again by the coefficients at $(0,1,0)$.
+
+For concreteness, one can compute $R$ by evaluating the Sylvester
+matrix at $2ab+1$ distinct small integer values of $X$, computing
+the exact determinants, and interpolating in $\Q[X]$. This uses
+Proposition~\ref{prop:arithmetic}. The matrices have order $a+b$.
+Their entries have polynomial bit length, as do the determinants
+by the determinant expansion or Hadamard's inequality. The
+interpolation has polynomial size and polynomial bit cost. For a
+nonzero integer polynomial a nonzero reduced rational root has
+numerator dividing the nonzero constant coefficient and denominator
+dividing the leading coefficient, after powers of the variable
+are removed. This follows by clearing denominators and using
+coprimality of numerator and denominator. Thus every rational
+root here has polynomial written length. Specializing at such a
+root can increase coefficient lengths only polynomially, since
+the coordinate denominator is raised to a power at most the
+numerical degree. Gcd calculations and the extraction of linear
+factors use Propositions~\ref{prop:arithmetic} and
+\ref{prop:factor-algorithm}. There are at most $2ab$ candidate affine
+first coordinates and at most $\min(a,b)$ second coordinates per
+fiber. The chart at infinity contributes at most $\min(a,b)$ more
+points. This proves finiteness and a polynomial cost directly from
+the elimination calculation.
+
+\subsection{Normalization, filters, and singular points}
+
+Move each point back by the integer coordinate change. In the
+projective case clear its coordinate denominators and divide by
+the gcd of the integer coordinates. A rational scaling between two
+primitive integer triples must be $1$ or $-1$. In lowest terms
+its denominator would have to divide all coordinates of the first
+triple and its numerator all coordinates of the second. We choose
+the sign making the first nonzero coordinate positive. For a class
+modulo $q$, the candidate must have a unit in the coordinate used by
+that class. If it does, normalize in that coordinate and compare the
+two remaining residues. Also check
+the original equation and the original coordinate bounds on that
+primitive triple.
+
+For an affine input and auxiliary polynomial, homogenize each at
+its own degree before the intersection calculation. Neither
+homogenization has the line at infinity as a factor since each
+has a term of its recorded total degree. A common homogeneous
+factor other than the chart coordinate would give a common affine
+factor. After undoing the elimination coordinate change discard
+the points at infinity of the original affine chart. For each
+remaining point take its two affine coordinates and test that both
+are integers in the box and belong to the required residue class.
+A nonzero constant auxiliary gives the empty list directly. Every
+genuine target in the class satisfies the auxiliary equation by
+Lemma~\ref{lem:local-lattice}, and the filters remove all extraneous
+intersection points. This proves completeness within the class.
+
+For the separate singular list, choose any nonzero partial derivative
+of the original polynomial. If it is constant, the singular locus
+is empty. Otherwise it is coprime to the original polynomial by
+irreducibility and its smaller degree. Intersect it with the original
+curve as above, then test all partials and the original bounds.
+Every singular point vanishes on the selected derivative, so it
+occurs in this finite candidate list. It passes the remaining tests
+exactly when it is singular. No residue-class condition is needed
+for this list. The elimination runs over $\Q$ throughout, even when
+the input has several geometric components. Finally, sort the
+canonical representatives to
+remove duplicates between classes or between the smooth and
+singular searches. The cost is polynomial per candidate in its
+written length and the logarithm of the number of candidates.
+
+\section{An application to exact restrictions on bounded searches}
+
+Suppose an integer search specifies its candidates by a bounded
+rational polytope in fixed dimension, with optional affine integer
+congruences. Suppose it tests several polynomial equalities with
+written rational coefficients in the same two integer affine readings
+$u,v$. These readings may be two
+linear combinations of a larger tuple. The listing theorem can turn
+the equalities into a finite union of affine restrictions on the
+original candidate coordinates. An allowed pair $(u_0,v_0)$ imposes
+the two affine equations $u=u_0$ and $v=v_0$ on the tuple. If an entire
+line in the $(u,v)$-plane passes the tests, one affine equation
+describes its inverse image.
+
+For instance, the tests $(v-u)(v-u^2)=0$ and $(v-u)(u-2)=0$
+allow the line $v=u$ and the extra point $(2,4)$. The line can be
+imposed by subtracting the two affine readings, while the extra point
+fixes each reading individually. That one line equation represents
+every bounded tuple whose readings lie on it.
+
+In general, bound the readings by optimizing each affine function
+over the real input polytope. This gives valid rational bounds even
+when the original tuple must also satisfy integer congruences.
+In dimension $k$, enumerate sets of $k$ input inequalities, solve
+their boundary equations when the system is nonsingular, and keep
+the solutions satisfying every inequality. To see that these
+solutions contain an optimizer, start at a maximum of the affine
+function, which exists by compactness when the polytope is nonempty.
+If the normals of the tight inequalities do not span $\mathbb R^k$,
+take a nonzero direction orthogonal to them. Both small steps in
+that direction and its opposite are feasible because all other
+inequalities have slack. The objective must be constant along
+this direction. Boundedness lets us move to the next tight
+inequality, whose normal has nonzero inner product with the
+direction and so lies outside the old span. Each such move
+increases the rank of the tight normals while keeping the same
+objective value. A point of full rank solves one of the enumerated
+systems. Applying the argument to the negative objective gives a
+minimum. The argument also works for a constant objective, so
+if no systems yield a feasible solution the polytope is empty.
+The number of systems is polynomial for fixed $k$. Equalities
+can be written as pairs of inequalities, so the method also
+covers lower-dimensional bounded polytopes.
+Taking integer ceilings of absolute bounds, with each side at least
+one, gives the box for the listing theorem. One may first translate
+each reading by an integer and substitute that translation into the
+test polynomials.
+Discard any identically zero test. If a surviving test is a nonzero
+constant, the allowed set is empty. If no tests survive, every
+candidate passes. Otherwise factor one polynomial from the tests
+into distinct irreducible factors over $\Q$, using the polynomial
+bit-cost theorem for a fixed number of variables \cite{Kaltofen}.
+A zero of the chosen polynomial must lie on at least one of these
+factors. For each factor, test divisibility of the other polynomials
+using a rational linear system for the coefficients of a quotient
+of degree at most the difference of the two degrees.
+
+When a common factor is a line, pull its equation back to the
+original tuple by substituting the two affine readings. For a common
+nonlinear factor, apply Theorem~\ref{thm:affine} in a box containing
+all attained readings, using its narrow-side case if needed. Clear
+the factor's coefficient denominators before applying the theorem.
+Each listed integer point gives two affine
+restrictions. When a factor fails to divide one of the polynomials,
+compute their finite intersection by Section~\ref{sec:readout} and
+retain only integer pairs in the box that satisfy every original
+test. Each branch of the resulting union implies the original tests,
+and every qualifying tuple belongs to a branch. The cost for common
+lines and finite intersections is polynomial in the written data.
+For common nonlinear factors also charge the numerical listing
+scales from Theorem~\ref{thm:affine}.
+
+The restrictions are imposed before projection, so any retained
+coordinates describe one tuple that passes all the tests. An integer
+affine projection can then remove auxiliary coordinates and retain
+just the record of interest. Remove the explicit affine congruences
+within one piece by expressing their solution set as a lattice coset
+and substituting a basis for that lattice. An inconsistent system gives
+an empty piece. Concretely, start with $x=x_0+Bz$, initially
+$x_0=0$ and $B=I$. A new congruence becomes a single integer row in
+$z$ modulo its modulus $m$. The Euclidean column transformation
+in Section~\ref{sec:local} reduces this row to $(g,0,\ldots,0)$.
+If its right side is $b$, solvability is exactly
+$\gcd(g,m)\mid b$; extended Euclid supplies one solution.
+The homogeneous solutions have first coordinate divisible by
+$m/\gcd(g,m)$. Updating the coset and its basis therefore imposes
+one more congruence. A zero row is either redundant or inconsistent.
+Hermite normalization controls the basis lengths as before.
+The offset can be reduced into a fundamental parallelepiped after
+each update by solving for its rational basis coordinates and
+subtracting their integer parts. The index is at most the product
+of the processed moduli, so this calculation has polynomial bit cost.
+The resulting condition is
+again a bounded rational polytope in fixed-dimensional integer
+coordinates. The theorem of Barvinok and Woods represents the set of
+distinct projected records as a short generating function in this
+setting \cite[Theorem 1.7]{BarvinokWoods}. More precisely, for a supplied
+bounded rational polytope in a fixed dimension and a supplied integer
+linear map to a fixed-dimensional lattice, their algorithm computes,
+in polynomial time in the written input, a rational expression for
+the generating function of the image of its integer points.
+An affine constant in the map only multiplies the expression by
+a monomial. Its finite polynomial is formally
+$\sum_{z\in S}x^z$, where $S$ is the set of records in that piece, with
+each distinct record counted once.
+
+Here ``short'' refers to the written rational expression, rather than
+to the number of records it represents. For example,
+\(\sum_{j=0}^{M}x^j=(1-x^{M+1})/(1-x)\) for an integer \(M\geq1\).
+The expression on the right has binary length \(O(\log(M+1))\),
+whereas expanding it writes \(M+1\) monomials. The projection algorithm
+returns the compact expression; it need not write one term per record.
+
+For a rational polynomial weight in the retained coordinates, the
+operator $x_i\partial/\partial x_i$ multiplies the coefficient of $x^z$
+by $z_i$. Substituting these commuting operators into the weight
+polynomial applies it to each record. The sum of the weighted
+coefficients is the value of the resulting finite Laurent polynomial
+at $x_1=\cdots=x_s=1$, even if individual terms in a short rational
+expression require cancellation at that point. This is an algebraic
+identity. An algorithm using a short expression would need to account
+for that cancellation and the cost of applying the weight. The identity
+applies to weights on the retained records. If weights vary with forgotten coordinates,
+the intended weighted sum depends on how those lifts are counted.
+Different pieces can also project to the same record, so their separate
+masses require an overlap rule if each record is to count once. The
+application starts from a supplied polyhedral carrier, supplied affine
+readings and test polynomials, and a specified rule for the weights.
+
+\section{Scope of the complexity bounds}
+
+The output examples show why the equal-bound height powers are needed
+in the worst case when the algorithm writes the entire list. The
+polynomial overhead in the two bounds accounts for the auxiliary degree,
+construction of the coefficient lattice in each class, and exact
+elimination. A search using additional
+information about a particular curve or box can have a smaller cost.
+The theorem guarantees completeness in the supplied finite box for
+every rationally irreducible equation in its domain, including curves
+of arbitrary genus.
+% Source section: references.tex
+\begin{thebibliography}{9}
+
+\bibitem{BarvinokWoods}
+A.~Barvinok and K.~Woods,
+\emph{Short rational generating functions for lattice point problems},
+J. Amer. Math. Soc. \textbf{16} (2003), 957--979.
+\href{https://www2.oberlin.edu/faculty/kwoods/research/gf-jams.pdf}{Article}.
+
+\bibitem{Kaltofen}
+E.~Kaltofen,
+\emph{Polynomial-time reductions from multivariate to bi- and univariate
+integral polynomial factorization},
+SIAM J. Comput. \textbf{14} (1985), 469--489.
+\href{https://doi.org/10.1137/0214035}{DOI}.
+\href{https://kaltofen.math.ncsu.edu/bibliography/85/Ka85_sicomp.pdf}{Author's copy}.
+
+\bibitem{KannanBachem}
+R.~Kannan and A.~Bachem,
+\emph{Polynomial algorithms for computing the Smith and Hermite normal
+forms of an integer matrix},
+SIAM J. Comput. \textbf{8} (1979), 499--507.
+\href{https://doi.org/10.1137/0208040}{DOI}.
+
+\bibitem{LLL}
+A.~K.~Lenstra, H.~W.~Lenstra, Jr., and L.~Lov\'asz,
+\emph{Factoring polynomials with rational coefficients},
+Math. Ann. \textbf{261} (1982), 515--534.
+\href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf}{Article}.
+
+\bibitem{RosserSchoenfeld}
+J.~B.~Rosser and L.~Schoenfeld,
+\emph{Approximate formulas for some functions of prime numbers},
+Illinois J. Math. \textbf{6} (1962), 64--94.
+\href{https://doi.org/10.1215/ijm/1255631807}{DOI}.
+
+\end{thebibliography}
+\end{document}

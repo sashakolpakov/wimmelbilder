@@ -12,7 +12,7 @@ Mathematical algorithm bounds, finite Lean statements, and supplied reference im
 
 | Path | Description |
 |---|---|
-| [`manuscript/algebraic-routes-to-semiprime-factoring.pdf`](manuscript/algebraic-routes-to-semiprime-factoring.pdf) | Compiled LaTeX synthesis paper (also in [`.tex`](manuscript/algebraic-routes-to-semiprime-factoring.tex) and [`.md`](manuscript/algebraic-routes-to-semiprime-factoring.md)) |
+| [Synthesis paper (PDF)](../manuscript/algebraic-routes-to-semiprime-factoring.pdf) | Compiled LaTeX synthesis paper (also in [`.tex`](../manuscript/algebraic-routes-to-semiprime-factoring.tex) and [`.md`](manuscript/algebraic-routes-to-semiprime-factoring.md)) |
 | [`formalization/`](formalization/README.md) | Standalone 55-module Lean 4.35.0 library organized into 5 thematic sub-packages (`Collars`, `BinomialSelector`, `FourierGaussian`, `BooleanCarries`, `OrderAndCost`) |
 | [`code/`](code/README.md) | Six Python 3.10+ standard-library modules containing exact reference routines, numerical illustrations, and finite checks |
 | [`lakefile.toml`](lakefile.toml), [`lean-toolchain`](lean-toolchain), [`lake-manifest.json`](lake-manifest.json) | Pinned Lake configuration (`leanprover/lean4:v4.35.0`, Mathlib `56a005855ea1...`) |
@@ -63,7 +63,7 @@ lake build Wimmelbilder
 ### 3. Rebuild PDF Manuscript (Requires `pdflatex`)
 
 ```sh
-cd clean/manuscript
+cd manuscript
 pdflatex algebraic-routes-to-semiprime-factoring.tex
 pdflatex algebraic-routes-to-semiprime-factoring.tex
 ```

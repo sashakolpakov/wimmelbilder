@@ -8,9 +8,13 @@ each fixed semiprime; expectation is over the algorithm's randomness.
 
 ## Manuscripts
 
-1. Start with the five routes to semiprime factorization. The survey compares their algorithms and obstructions, then points to later results in the technical edition. [Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization (PDF)](clean/manuscript/algebraic-routes-to-semiprime-factoring.pdf)
-2. Read the technical edition for the conditions under which relations yield factors, the proofs for quaternion and finite-torus constructions, and the reduction from finding a square root in a short interval. The all-input quarter-scale factoring bound remains open. [Conditional Relation Acquisition and Factor Recovery for Semiprimes (PDF)](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) · [LaTeX source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex)
-3. For the independent geometric theorem, see the deterministic algorithms for listing all bounded rational projective points or affine integer points on a supplied plane curve irreducible over the rationals. [Deterministic Listing of Bounded Points on Plane Curves (PDF)](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf)
+Each PDF and its standalone LaTeX source are in the [manuscript directory](manuscript/).
+
+| Manuscript | PDF | LaTeX |
+|---|---|---|
+| Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization · A survey of five approaches | [PDF](manuscript/algebraic-routes-to-semiprime-factoring.pdf) | [Source](manuscript/algebraic-routes-to-semiprime-factoring.tex) |
+| Conditional Relation Acquisition and Factor Recovery for Semiprimes · Technical results and their acquisition hypotheses | [PDF](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) | [Source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex) |
+| Deterministic Listing of Bounded Points on Plane Curves · Algorithms for a supplied curve and search box | [PDF](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf) | [Source](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.tex) |
 
 ## Complete factorization bound
 

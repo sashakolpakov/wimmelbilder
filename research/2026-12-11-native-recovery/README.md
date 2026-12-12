@@ -2,7 +2,7 @@
 
 This snapshot preserves the current native quaternion and finite-torus sources, their review receipts and linked local Markdown dependencies. The [index](INDEX.md) supplies portable locations; the [manifest](RECOVERY_MANIFEST.json) records original paths, byte counts and SHA-256 hashes. Original source bytes, including original local links, are preserved.
 
-The current [reference manuscript, MS420](../../manuscript/conditional-annihilators-and-feedback.md#ms420-native-joint-sources-and-factor-revealing-selection) and [preprint-style companion](../../manuscript/native-quaternion-sources-and-factor-recovery.pdf), with [LaTeX source](../../manuscript/native-quaternion-sources-and-factor-recovery.tex), explain the reviewed results. They do not claim a complete all-input expected L[1/4,O(1)] factoring algorithm.
+The [technical paper](../../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) covers the quaternion constructions and their factor-recovery hypotheses. The all-input expected $L[1/4,O(1)]$ factoring bound remains open.
 
 The constructive additions are an exact fixed-arity polynomially weighted torus sampler and compatible native lifts. The promised compression and rational-filter results identify sufficient factor-revealing operations and their exact contracts; those operations remain unacquired at target complexity. Conic-path and shared-factor tests retain the private-sign incidence and explain why particular proposed cancellations do not close the gap.
 

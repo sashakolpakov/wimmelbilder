@@ -23,7 +23,6 @@
 \newcommand{\ord}{\operatorname{ord}}
 \newcommand{\rad}{\operatorname{rad}}
 \newcommand{\Prob}{\Pr}
-\newcommand{\archivelink}[2]{\href{https://github.com/sashakolpakov/wimmelbilder/blob/fcd42fb41927639a6e1cf198431c884093c857b3/#1}{#2}}
 \title{Conditional Relation Acquisition and Factor Recovery for Semiprimes}
 \author{Semiprime Research Project}
 \date{11 December 2026}
@@ -52,9 +51,12 @@ We also construct positive affine relations with prescribed factored
 divisors using only smaller residual factorization calls. On balanced
 inputs, a short adaptive bank from this construction has no square
 relation among its numerical entries with probability tending to one.
-We also construct a short conic representation from a supplied modular
-root and identify the independent rational-point problem that would
-turn this construction into a factor comparison.
+Uniform products of elliptic coordinates yield independently signed
+square roots of prime ratios with a common denominator. We construct a
+short conic representation from a supplied modular root and show how
+the choice of integral lattice changes the information in a primitive
+point or isotropic plane. In each case we specify which additional
+independent output would give a factor.
 \end{abstract}
 
 \section{What information can yield a factor?}\label{sec:setting}
@@ -93,17 +95,18 @@ relations and gives a checkable matrix certificate. Sections
 can actually be sampled and a rational weight for which normalization
 carries arithmetic information. Sections~\ref{sec:compression}
 and~\ref{sec:interval} turn verified outputs into independent
-prime-power sign comparisons. The proofs of these norm and
-private-root results incorporate the earlier technical edition
-\cite{native} and the interval extension \cite{interval}. The complexity comparison in
-Section~\ref{sec:boundary} specifies the arithmetic hypotheses of
-a different descent that attains an exponent of $1/3$.
+prime-power sign comparisons. Section~\ref{sec:boundary} states
+the hypotheses and cost of a separate relation descent at exponent $1/3$.
 Section~\ref{sec:affine} gives an all-input positive affine-relation
 source and explains why its available square roots do not by themselves
-close a square relation.
+close a square relation. It also gives constructions of prime ratios
+with common denominators, a cyclic elliptic reading at its seed, and
+a nonunit test for an elliptic divisibility sequence.
 Section~\ref{sec:signedconic} gives a short conic representation that
 preserves a supplied root, together with the distinct recovery
-interface in which that root is withheld.
+interface in which that root is withheld. It then compares primitive
+finite zeros, finite isometries, and rational lifts of planes in two
+integral lattices for a rational quadratic space.
 
 \section{From local order support to a global exponent}\label{sec:relations}
 
@@ -221,7 +224,7 @@ powering with increasing operand sizes. Verification uses at most
 $O(\ell)$ modular multiplications per trial. Sampling a unit by
 a gcd test permits immediate return of any proper divisor encountered.
 The elementary bounds above suffice without a factoring oracle for
-$R$ or for $B!$ \cite{core,relations,batch}.
+$R$ or for $B!$.
 
 For comparison, a factorer with a supplied expected time bound can
 be stopped at twice that bound. With probability at least $1/2$ it
@@ -260,7 +263,7 @@ requires a bound on the rate and cost of supplying those data.
 The matrix example starts with a single unit. A second example
 starts with many algebraic relations, each of which still contains
 unknown prime-ideal valuations. Their cancellations can be computed
-before any row finishes its descent \cite{idealrefine,pool,ge}.
+before any row finishes its descent \cite{ge}.
 This identifies exactly which part of a descent can be acquired
 from the written rows.
 
@@ -305,7 +308,7 @@ the saturation, sums, products and inverses; an invertible integral
 ideal of norm $q$ has inverse contained in $q^{-1}\mathcal O$.
 Every refined norm is at most an original norm. Together with the
 decreasing potential these facts give polynomial bit cost in the
-written pool \cite{idealrefine}.
+written pool.
 
 Each $B_i$ has a prime-ideal divisor outside every other $B_j$.
 It follows that a signed product of atoms with coefficient vector
@@ -331,8 +334,7 @@ coefficient: a nonzero parity vector mapping to a square in the
 row group can be corrected by twice an integer vector representing
 its square root there. Acquisition of such a relation and use of
 the odd coefficient with the independently saved private roots
-require the terminal procedures and genuine-row model
-\cite{pool,core}. Manufacturing additional products of old rows
+require the stated terminal procedures and a fresh private root for each genuine row. Manufacturing additional products of old rows
 adds no fresh private signs. The outstanding quantitative question
 is the growth of $m-r_V$ per unit of work on genuine new rows.
 
@@ -348,27 +350,23 @@ reductions.
 The unit-input quadratic congruence algorithm of
 Adleman--Estes--McCurley supplies a solution to
 $x^2+d y^2=c\bmod N$ for odd $N$ and units $c,d$, in expected
-polynomial bit time \cite{aem,mccurley}. For the rational quaternion
-construction we also use the constructive fixed-rank quinary isotropy
-result \cite{quinary}. With the unit modular norm and native
-class-halving algorithms specified there, it supplies a nonzero
-rational zero of an indefinite nonsingular quadratic form in five
-rational variables in expected polynomial bit time, with linear
-output bit height for compact fixed-rank input. The smooth-target repair in
-Appendix~\ref{sec:repair} converts this point to the desired local
-residue. Applied to
-\[
- s^2+x^TGx-bY^2=0
-\]
-it supplies an unrestricted quaternion $\gamma$ of norm $b$ with
-native-unit denominators and $O(L)$-bit coordinates on the compact
-inputs of Section~\ref{sec:compression} \cite{normlift}. Explicitly,
-for its matrix $G$, the vector $e=(v,-u,0)$ has native unit norm
+polynomial bit time \cite{aem,mccurley}. The exact rational norm
+needed in Section~\ref{sec:compression} has an additional structure.
+Its equation is $s^2+x^{\mathsf T}Gx=bY^2$ with $b$ a positive
+$O(L)$-bit integer and $G=C^{\mathsf T}C$ for the explicitly given,
+rationally invertible $C$ of \eqref{eq:C}. Compute
+$b=s_0^2+d_1^2+d_2^2+d_3^2$ by the unconditional randomized
+four-square algorithm of Pollack and Trevi\~no \cite{four}. It has
+expected polynomial bit cost. Then $(s_0,C^{-1}d,1)$ is an exact
+rational zero of $O(L)$-bit height. Its denominators may share primes
+with $N$. Appendix~\ref{sec:repair} converts this zero and a smooth
+modular target into a rational zero with unit denominators there.
+To form the target, the vector $e=(v,-u,0)$ has native unit norm
 $a=e^TGe$. Solve $s^2+a z^2=b\bmod N$ and use $(s,ze,1)$ as
 the target. The $Y$ derivative is the unit $-2b$. Keeping the scalar
 coordinate $s$ is essential for this construction. Section
 \ref{sec:compression} proves what is obtained if a second operation
-can force a pure quaternion.
+can force a pure quaternion. Appendix~\ref{sec:generalquinary} gives the fixed-rank extension for an arbitrary nonsingular indefinite quinary form.
 \section{Exact polynomial sampling on finite norm tori}\label{sec:tori}
 
 For units $c,d\pmod N$, with $N$ odd, write
@@ -672,8 +670,9 @@ has such an output of $O(L)$-bit height. A proper-factor output is also
 allowed. One successful compression gives a proper factor with
 probability at least $1/2$ on a non-prime-power input.
 
-The reduction uses the exact-norm and smooth-repair contracts of
-Section~\ref{sec:arithmetic}. It does not acquire the compression operation.
+The four-square construction in Section~\ref{sec:arithmetic} and
+the repair in Appendix~\ref{sec:repair} give the public input to this
+operation. The cost of obtaining its output is a separate hypothesis.
 \end{theorem}
 
 \begin{proof}
@@ -729,8 +728,7 @@ $b$, still of $O(L)$-bit height. Then $A'=1+q,B'=q$ has the required
 real Gram.
 
 This use of the three-square vector and the private target establishes
-existence only. Neither is supplied to the compressor. The acquired
-five-variable norm solver retains its scalar coordinate; imposing
+existence only. Neither is supplied to the compressor. The four-square construction of the public row allows a scalar coordinate; imposing
 scalar zero leaves a four-variable problem and is exactly the extra
 operation under test.
 \end{proof}
@@ -824,7 +822,7 @@ output at quarter-scale cost remains open.
 
 \subsection{When the finder also accepts a random stride}
 
-A stronger interface gives a smaller width dependence \cite{interval}.
+Allowing a random stride improves the dependence on the width.
 Now the finder receives $b,s,W$, with $b$ uniform and $s$ an
 independent uniform unit, and the bounds $\tau,T$ hold conditional
 on nonemptiness of $b+s\{0,\ldots,W-1\}$. The numerical $s$ alone
@@ -916,7 +914,7 @@ with specified divisors, and with square roots of two associated ratios
 modulo $N$. The entries need not be smaller than $N$: it is their
 remaining cofactors that enter recursive factorization calls. The
 following source applies to every odd input after small-prime
-preprocessing \cite{affinerelations}.
+preprocessing.
 Here preprocessing removes prime divisors at most $L^3$ by trial
 division; any such divisor is already a verified factor. Finitely many
 small inputs can be factored directly.
@@ -989,12 +987,43 @@ the same raw ticket probability, independent of $U$; no enumeration
 of the slots is needed. Finally retain only entries coprime to $N$.
 On any rejection restart the entire trial with a fresh conic point.
 
-The lattice count in \cite{affinerelations} bounds the rejected
-short-vector addresses by a fraction $N^{-\varepsilon+o(1)}$ and
-proves a constant lower bound for raw acceptance. In each good lattice
-the number of eligible points is
-$(1/16+o(1))T^2/D^2$. The argument uses $H_i\ge N^\delta$, which
-follows from $H_iH_j=NA_k\ge N$ and the upper bounds on $H_j$.
+Here are the size and rejection bounds. Write $(A,B,C)=(A_1,A_2,A_3)$.
+The equations $Ak=B\bmod C$ and $Ak=UB\bmod N$ give the basis
+$(ACN,0),(Ak,B)$. The inequality $H_iH_j=NA_k$ for distinct
+indices and the upper bounds on $H_j$ give $H_i\ge N^\delta$.
+A nonzero vector of length at most $S$ cannot have $b=0$, since
+$ACN=DH_2>S$. Write $b=Bgy$, $a=Agx$ with $g=(b,N)$.
+There are $O(S/(Bg))$ nonzero choices of $y$, and $Ax=By\bmod C$
+leaves $O(1+S/(ACg))$ choices of $x$ per $y$. Each vector gives at
+most $g$ addresses $U\bmod N$. Summing over $g\mid N$ gives
+\[
+ O\!\left((S^2/P)\sum_{g\mid N}1/g+(S/B)\tau(N)\right)
+\]
+bad addresses. Here $\tau$ counts divisors. If $r$ is the number of
+distinct prime divisors of $N$, each admissible $U$ has $4^r$ pairs
+of signed square roots. At each odd $p\mid N$, the unit circle has
+$p-\left(\frac{-1}{p}\right)-4$ points off its axes, each with
+$p^{e-1}$ lifts at $p^e\Vert N$. Scaling by square roots of $C_0,D_0$
+is a bijection for this count. After preprocessing, the number of
+admissible addresses is therefore $\asymp N/4^r$. Since
+$S^2/P=N^{1-\varepsilon}$, $S/B\le N^{1-\delta-\varepsilon/2}$
+and $4^r\tau(N)=N^{o(1)}$, the rejected fraction is
+$N^{-\varepsilon+o(1)}$.
+
+For a planar lattice of determinant $\Delta$ and shortest length
+$\lambda$, the box count is its area divided by $\Delta$, up to
+$O(T/\lambda+1)$. To see this, slice the box along the shortest
+vector. Parallel lattice lines are spaced $\Delta/\lambda$ apart.
+The slice length is piecewise linear, with total variation $O(T)$.
+Summing these lengths and rounding endpoints gives the stated error,
+using $\lambda^2=O(\Delta)$. For every $p\mid N$, $p\mid b$ selects
+an index-$p$ sublattice with shortest length at least $S$.
+The sum of their upper bounds is
+$O((T^2/D^2)\sum_{p\mid N}p^{-1}+r(T/S+1))=o(T^2/D^2)$.
+Thus $(1/16+o(1))T^2/D^2$ box points per good lattice have unit
+denominator, giving a constant acceptance probability with the
+common slot bound. Each accepted physical pair determines its unique
+address, so its probability on balanced $N=pq$ is $O(P/T^2)$.
 All tickets, lattice coordinates and modular operations have
 $O(\log N)$ bit length. Dividing the displayed box bounds by $A_i$
 gives $O(H_iN^\varepsilon)=O(N^{1-3\delta/4})$.
@@ -1019,22 +1048,40 @@ $\exp(CQ_N)$. Use fresh sampler coins for each call. With probability
 $1-o(1)$, every returned entry has an odd-valuation prime absent
 from all earlier entries, from the prescribed supports, and from
 the other two entries of its row. Thus no nonempty product of a
-subset of these numerical entries is an integer square
-\cite{affinerelations}. This conclusion allows adaptive choices of
+subset of these numerical entries is an integer square.
+This conclusion allows adaptive choices of
 the prescribed factors.
 
-For the count, take a cutoff $Y=\exp(BQ_N)$ with $B$ sufficiently
-larger than $C$. The rectangular lattice law makes a specified
-prime divide an unintended entry with probability
-$O(1/Y+N^{-\delta-\varepsilon})$ when that prime exceeds $Y$.
-A Rankin bound controls the alternative in which a cofactor has no
-odd-valuation prime above $Y$: its probability is at most
+To see the probability estimate, put $X_i=T/A_i$. Fixing one
+cofactor leaves at most $O(1+T/(A_jA_k))$ choices for a second entry
+in one progression, with the remaining entry determined. Since
+$A_jA_k/T=H_i/N^{1+\varepsilon}\le N^{-\delta-\varepsilon}$,
+the preceding point-mass bound gives $O(1/X_i)$ for each cofactor
+value. For $Y=\exp(BQ_N)$ and $\sigma=1-1/\log Y$, the series of
+integers with $Y$-smooth squarefree kernel is
+$\zeta(2\sigma)\prod_{\ell\le Y,\ \ell\ {\rm prime}}
+(1+\ell^{-\sigma})=\exp(O(\log Y))$. The probability that a given
+cofactor has such a kernel is consequently
+$O(\exp(-c_\delta\log N/\log Y+O(\log Y)))$, because
+$X_i\ge N^{\delta+\varepsilon}$. Each of $F$ forbidden primes above
+$Y$ divides a cofactor with probability
+$O(1/Y+N^{-\delta-\varepsilon})$.
+
+For a within-row collision at a prime $\ell\nmid P$, count the first
+entry in a progression modulo $A_i\ell$ and the second in a
+progression modulo $A_jA_k\ell$. Their joint divisibility probability
+is at most
 \[
- \exp\!\left(-c_\delta\frac{\log N}{\log Y}
-                  +O(\log Y)\right),
+ O\!\left(\ell^{-2}+(A_i+A_jA_k)/(T\ell)+P/T^2\right).
 \]
-apart from the corresponding boundary and repeated-prime errors.
-These estimates remain summable over the stated adaptive bank.
+Only $\ell=O(\min(X_i,X_j))$ can occur. Summation for $\ell>Y$
+costs $O(1/Y+N^{-\delta-\varepsilon}\log N)$, since
+$A_i/T,A_jA_k/T\le N^{-\delta-\varepsilon}$ and
+$(P/T^2)X_i\le N^{-\delta-\varepsilon}$. Put the prime divisors
+of $P$ and of earlier entries on the forbidden list. For at most
+$\exp(CQ_N)$ calls both its size and the number of trials are
+$\exp(O(Q_N))$. Taking $B$ sufficiently large makes the sum of these
+conditional failure bounds $o(1)$.
 In any proposed nonempty square product, choose its latest row;
 a selected entry in that row has a new odd prime, which cannot
 cancel. This excludes the square-relation strategy for this source
@@ -1055,22 +1102,53 @@ On the tuple branch it supplies roots modulo $N$ of $a_i/b$ and $(b-a_i)/b$ for 
 $i$. Conditional on the numerical tuple, all $2d$ roots are
 independently uniform on their respective four-element fibers.
 In particular, $b$ is the reduced denominator of each of these
-$2d$ fractions. For $d=2$ the shared operand has size $O(N^{2/3})$
-\cite{commonreduced}.
+$2d$ fractions. For $d=2$ the shared operand has size $O(N^{2/3})$.
 
 To obtain the addresses $s_i$, draw $d$ independent unit-coordinate
 solutions to $x_i^2+y_i^2=1\bmod N$ and put $s_i=x_i^2$. The circle
 sampler uses $z/\bar z$ for a uniform unit in
 $(\mathbb Z/N\mathbb Z)[\sqrt{-1}]$. Each supported address has
 sixteen root pairs. Reconstruct physical tuples in the lattice
-$a_i=s_i b\bmod N$, of determinant $N^d$. At box scale
-$T\asymp_d N^{d/(d+1)}$, a short-vector bound in the dual gives
-a positive probability that a reduced basis certifies a fundamental
-cell small compared with the box. On such addresses enumerate the
-box and keep the unit tuples with $\gcd(a_i,b)=1$ for all $i$.
-A small-prime sieve and a count of pairs sharing a larger prime give
-positive overall acceptance when each list is padded to the same
-public length \cite{commonreduced}. This samples the eligible tuples
+$a_i=s_i b\bmod N$, of determinant $N^d$. Write $n=d+1$. The dual vectors are
+$(h_1,\ldots,h_d,k)/N$ with $k+\sum_i h_i s_i=0\bmod N$.
+The address-vector density is bounded by $O_d(1)$ relative to
+uniform residues, since each circle has $\asymp N$ unit points and
+each supported scalar address has sixteen lifts. A fixed nonzero
+$h$ with $\|h\|_\infty\le B<N$ gives at most $2B/g+1$ possible
+$k$ of size at most $B$, each costing $O_d(g/N)$, where
+$g=(h_1,\ldots,h_d,N)\le B$. The chance of a nonzero dual numerator
+in this box is therefore $O_d(B^n/N)$. In an LLL basis the inverse
+last Gram--Schmidt length is the norm of a dual vector, and every
+basis vector has length at most a dimension constant times that
+last length. Taking $B$ a sufficiently large multiple of $N/T$,
+and then $T=C_d N^{d/n}$ with $C_d$ sufficiently large,
+gives probability at least $3/4$ of centered cell radius at most
+$\eta T$ for any prescribed fixed $\eta>0$.
+
+Use $T/8<a_i<3T/8$ and $5T/8<b<7T/8$. Write $V=T^n/N^d$.
+There are $O_d(V)$ box positions on each good address, enumerable
+in fixed dimension: the Gram--Schmidt lengths are $O_d(T)$, their
+product is $N^d$, and $V$ is bounded in terms of $d,C_d$.
+For a fixed cutoff $D_1$, put $P_1=\prod_{\ell\le D_1}\ell$ over
+primes. For large balanced inputs the lattice has full image modulo
+$P_1$. The fraction of these residue classes with no shared prime
+between $b$ and any $a_i$ is
+\[
+ \prod_{\ell\mid P_1}\bigl[1-1/\ell+
+             (1-1/\ell)^d/\ell\bigr]\gg_d 1 ,
+\]
+since the losses are $O_d(1/\ell^2)$. Choosing $\eta P_1<1/32$
+and tiling the box by cells of $P_1\Lambda$ shows that
+$\gg_d V$ centers of each good address pass this sieve.
+Across all addresses, the expected loss from unit $b$ sharing a
+prime $\ell>D_1$ with a numerator is $O_d(V/D_1)$: each physical
+tuple has a unique address of mass $O_d(N^{-d})$, and at most
+$O_d(T^n/\ell^2)$ tuples share a specified prime. For a nonunit $b$
+put $g=(b,N)$. Its numerators must be multiples of $g$ and give
+at most $g^d$ compatible addresses; summing over such $b$ costs
+$O_d(V(1/p+1/q))$. Choose $D_1$ large first, then $\eta$, then
+$C_d$. A constant fraction of tickets survive when each good
+address list is padded to the same upper bound. This samples the eligible tuples
 uniformly on the certified addresses. Each returned tuple determines
 its addresses, and no reconstruction or acceptance step reads a root
 sign. For these independent addresses any reconstruction with
@@ -1085,211 +1163,439 @@ the independent comparison open.
 
 \subsection{Uniform products at sampled elliptic addresses}
 
-Let $G=((\mathbb Z/N\mathbb Z)^\times)^2$ denote the subgroup of
-unit squares. After fixed small-prime trial division, an expected
-polynomial bit algorithm for odd $N$ produces 24 records with
+Let $R=\Z/N\Z$, $G=(R^\times)^2$ and $L=\lceil\log_2(2N)\rceil$.
+All moduli in this subsection are odd. Trial division through a fixed
+cutoff returns the small factors, and the construction applies to the
+remaining modulus. We first construct 24 records whose complement
+product is exactly uniform on $G$. From each record one can publish
+$c,x$ and the signed point
 \[
- x_i^2+y_i^2=1,\qquad (c_ix_i)^2+z_i^2=1,\qquad
- P_i=(c_i^2x_i^2,c_i^2x_i y_i z_i)
+ x^2+y^2=1,\qquad (cx)^2+z^2=1,\qquad
+ P=(c^2x^2,c^2xyz)\quad\text{on}\quad V^2=U(U-1)(U-c^2).
 \]
-on $V^2=U(U-1)(U-c_i^2)$, with all coordinates in these two
-circle equations and $c_i^2-1$ units. The address
-$H=\prod_i(1-x_i^2)$ is exactly uniform on $G$.
-Given every $c_i,x_i$ and signed $P_i$, the retained $\prod_i y_i$
-is uniform among all native roots of $H$
-\cite{haarelliptic}.
+Given every published record, $\prod y$ is uniform on the square-root
+fiber of $\prod(1-x^2)$. We use primes $p\mid N$ only in the analysis
+unless a gcd has revealed them.
 
-For $p\mid N$, the raw $y_i^2$ is uniform on the nonzero squares
-whose complements are nonzero squares modulo $p$, with all higher
-lifts uniform. A Jacobi-sum bound shows that its 24-fold product
-has relative pointwise error at most $p^{-4}/4$ from uniformity
-for $p\ge53$. One uniform $U\bmod N$ generates independent events
-$p\mid U$ across the native primes. Trial-divide $\gcd(U,N)$ and
-thin each event with probability $p^{-3}$. Only on the resulting
-$p^{-4}$ tickets need one compute exact local convolution counts.
-Rejecting whole banks with the resulting rational probabilities
-removes the residual bias in polynomial expected work. All these
-decisions depend on the squares. The simultaneous signs of $y_i,z_i$
-remain hidden at every native prime power.
+\paragraph{The law of a circle record.}
+Independently draw $(x,y),(x',z)$ on the unit circle and put $c=x'/x$.
+Require the four coordinates and $x'^2-x^2$ to be units. One can draw
+the regular points directly from a uniform parameter $t\bmod N$ by
+$(x,y)=((1-t^2)/(1+t^2),2t/(1+t^2))$, rejecting nonunit denominators
+and coordinates. The inverse is $t=y/(1+x)$. At $p^e\parallel N$ the
+full circle has $p-(\frac{-1}p)$ points in the residue field, by the
+split or nonsplit quadratic norm, each with $p^{e-1}$ lifts. Four are
+on the axes. Each regular first point excludes exactly four further
+second points $(\pm x,\pm y)$ at $p$. Thus $x^2$ and $y^2$ each have
+uniform first-digit law on
+\[
+ S_p=\{a\in\mathbb F_p^\times:a,1-a\in G_p\},\qquad
+ G_p=(\mathbb F_p^\times)^2,\qquad s_p=|S_p|=(p-4-(\tfrac{-1}p))/4 .
+\]
+All lifts above an allowed residue are uniform, since both unit square
+roots lift uniquely once their signs are fixed. Local choices are
+independent by CRT. All fixed guards used here cost polynomial expected
+work. Their local success is $1-O(1/p)$ and is bounded away from zero
+after trial division. The product of the inverted probabilities is at
+most a fixed power of $\prod_{p\mid N}(1-1/p)^{-1}\le1+\omega(N)$.
 
-For $T=\lfloor\sqrt N/4\rfloor$, another rejection returns distinct
-primes $T/2<a<b\le T$ congruent to $3\bmod8$ with $H=a/b\bmod N$.
-They are uniform among pairs in the same native squareclass, and
-$b\prod_i y_i$ gives a uniform root of $ab$ conditional on the
-pair and public bank. Cauchy--Schwarz applied to the squareclass
-populations gives acceptance $\gg1/\log^2N$ on every sufficiently
-large residual input. An eligible primitive pair is shortest up
-to sign in $a\equiv Hb\bmod N$ and can be found by Gauss reduction.
+\paragraph{One product and its exact correction.}
+For a nontrivial character $\xi$ of $G_p$, extend it to $\psi$ on
+$\mathbb F_p^\times$ and write $\lambda$ for the quadratic character.
+Expanding both square indicators gives
+\[
+ 4\sum_{a\in S_p}\xi(a)=J(\psi,\lambda)+J(\psi\lambda,\lambda)-2.
+\]
+The two Jacobi sums have modulus $\sqrt p$ by the Gauss sum identity.
+For $p\ge53$ the normalized mean is at most $3/\sqrt p$ in modulus.
+If $\mu_p$ is the product law of 24 rows and $\rho_p=|G_p|\mu_p$,
+Fourier inversion gives
+$|\rho_p(h)-1|\le (p/2)(3/\sqrt p)^{24}\le p^{-4}/4$.
+The law at $p^e$ is uniform on the lifts of each $h$.
 
-There is a joint version for the products of $x_i^2$ and $1-x_i^2$
-from the same rows. Group rows in pairs, writing $s=x_1^2$,
-$t=x_2^2$, and require $s-t$ to be a unit. The Jacobian of
-$(s,t)\mapsto(st,(1-s)(1-t))$ has determinant $s-t$,
-so every supported pair of endpoints has uniform higher lifts.
-After trial division through 4096, 52 independent paired blocks,
-a character bound and a local correction with $p^{-8}$ tickets
-give exact Haar measure on $G^2$.
-Publishing $c_i$ and the signed $P_i$ retains independent uniform
-roots of the two products. At each prime power the signs of
-$x_i,y_i$ are free and their product fixes the sign of $z_i$
-\cite{jointelliptichaar}. In an exact check modulo $53^2$, the 66
-reduced block endpoints lifted to $185{,}394$ endpoints, each with two
-ordered preimages. Taking $z_i$ from just the first row of each
-block also gives a third jointly uniform square with an independent
-private root.
+The following exact correction will be used twice. Suppose that an
+$m$-coordinate CRT product has uniform higher lifts and local relative
+density $\rho_p$ satisfying $|\rho_p-1|\le\alpha_p/4$, where
+$\alpha_p=p^{-j}$. Its desired local acceptance is
+$A_p=(1-\alpha_p/2)/\rho_p$, which belongs to $[1-\alpha_p,1]$.
+Draw one uniform integer $U\bmod N$ and trial-divide $\gcd(U,N)$.
+Keep each discovered prime with fresh probability $p^{1-j}$. These
+indicators are independent with success probabilities $\alpha_p$.
+At a kept prime compute the actual local counts, then reject the whole
+bank with probability $(1-A_p)/\alpha_p$. Integrating the indicator
+gives acceptance $A_p$. Hence conditioning on acceptance cancels the
+density at every prime, and its mean is $\prod_{p\mid N}(1-\alpha_p/2)$,
+bounded below by an absolute constant. Factoring the gcd by repeated
+trial division costs at most polynomial bit overhead times
+$1+\sum_{p\mid\gcd(U,N)}p$, of mean at most $1+\omega(N)$. Direct
+finite-group convolution in $G_p^m$ costs $O(p^{2m}\operatorname{poly}(L))$
+per ticket at fixed bank length. Since $\sum_p p^{-2}<\infty$, for $m=1,j=4$ the total expected work
+is polynomial in $L$. All acceptance decisions use squared coordinates.
+With $c,x,P$ disclosed, independently flipping both $y,z$ at each prime
+power acts transitively on the possible roots $y$, with equal weights.
 
-For fixed $d\ge2$, combine these banks and test their $d$ square
-outputs for representations $a_i/b\bmod N$. There is a fixed
-$c_d>0$ such that at height $T=\lfloor c_d N^{d/(d+1)}\rfloor$
-the filter returns distinct primes $a_1,\ldots,a_d,b$ in
-$(T/2,T]$, all $3\bmod8$, with independently uniform roots of the
-$d$ fractions. It samples uniformly from the compatible ordered
-prime tuples having a unique integer representation of the ratio
-vector in this box. This subset contains at least half of the
-compatible tuples for all sufficiently large residual $N$.
-Fixed-dimensional integer programming tests uniqueness
-\cite{jointelliptichaar}. For $d=2$, dividing the two roots fixes a
-root on the third edge. An independent third square agrees with
-that quotient address with probability exactly $1/|G|$ after the
-two-edge filter.
+Now take $T=\lfloor\sqrt N/4\rfloor$. The primes $T/2<a\le T$,
+$a\equiv3\bmod8$, excluding divisors of $N$, form a pool of size
+$P_0\gg T/\log T$ by the prime number theorem in the fixed progression.
+If $n_i$ are their counts in the $F=2^{\omega(N)}$ unit squareclasses,
+there are $\sum_i\binom{n_i}{2}\ge(P_0^2/F-P_0)/2$ eligible pairs
+$a<b$. Here $F=N^{o(1)}$ since $N\ge(\omega(N)+1)!$.
+Such an $a/b$ is unique modulo $N$ by the determinant bound. The vector
+$(a,b)$ is primitive and has squared length $\le2T^2<N$, the
+determinant of the lattice $a\equiv Hb\bmod N$, so Gauss reduction
+recovers it up to sign whenever it exists. Since $|G|=\varphi(N)/F$,
+a fresh corrected $H$ succeeds with probability $\gg1/\log^2 N$.
+Acceptance gives uniform eligible pairs and $b\prod y$ is a uniform
+root of $ab$ conditional on them and the public bank.
 
-A single elliptic point suffices for two prime ratios at the
-smaller height $T=\lfloor\sqrt N/4\rfloor$ when $\omega(N)$ is
-bounded, including every sufficiently large semiprime after
-small-prime exits. Using the circle $x^2+y^2=2$ gives a point
-on $V^2=U(U-2)(U-2c^2)$. The address $x^2$
-is uniform among unit squares with $2-x^2$ also a unit square.
-Gauss reduction finds a candidate $a/b=x^2\bmod N$. Test
-whether $a<b<\ell=2b-a$ are all primes in $(T/2,T]$ congruent
-to $3\bmod8$. A positive relative density of the prime pool has
-one native squareclass, so the relative three-term progression
-theorem gives acceptance $\gg_{\omega(N)}(\log N)^{-3}$.
-The accepted progression is uniform among eligible triples.
-The two roots $x,y$ of $a/b,\ell/b$ are independently uniform
-conditional on the triple and signed point. Their quotient fixes
-the third edge of the triangle \cite{primeprogressionroots}.
+\paragraph{Two and three jointly uniform products.}
+After trial division through 4096, group rows in ordered pairs and
+require their first squared coordinates $s,t$ to differ modulo every
+$p\mid N$. Locally these are uniform distinct elements of $S_p$.
+The outputs are $u=st$, $v=(1-s)(1-t)$ and, optionally, $w=z_1^2$
+from the first row. Conditional on $s,t$, the first digit of $w$ is
+uniform on $S_p\setminus\{1-s\}$. The new guard again has cost bounded
+by the product estimate above. For characters $\xi,\eta$ of $G_p$,
+at least one nontrivial, expansion into four Jacobi sums gives
+\[
+ \left|s_p^{-1}\sum_{a\in S_p}\xi(a)\eta(1-a)\right|\le5/\sqrt p .
+\]
+Each sum has modulus at most $\sqrt p$ because at least one extended
+character is nonprincipal. The mean of $\xi(u)\eta(v)$ before deleting
+$s=t$ is the square of this mean. Deleting the diagonal gives an upper
+bound $(25/p+1/s_p)/(1-1/s_p)\le40/p$. A nontrivial character of $w$
+has conditional mean of modulus at most
+$(5s_p/\sqrt p+1)/(s_p-1)\le6/\sqrt p$. Thus every nontrivial block
+coefficient in dimension two or three is at most $p^{-1/4}$.
+The determinant of the Jacobian of $(s,t)\mapsto(u,v)$ is $s-t$.
+Every choice of the next pair of output digits therefore has exactly
+one pair of input digits above a fixed lift. For three outputs the
+third variable $w$ maps identically. This proves uniform lifting at all
+powers. For 52 independent blocks the relative discrepancy is at most
+$p^3p^{-52/4}=p^{-10}$. Apply the preceding correction with $j=8$.
+The one-block counts require at most $p^3$ trials and convolution costs
+$O(p^6\operatorname{poly}(L))$ per selected prime.
+
+Here the published data are $c,P$ for each row. The signs of $x,y$ are
+independent at each prime power and their product determines that of
+$z$. In the four independent sign bits for a pair of rows, the root
+products $x_1x_2,y_1y_2,z_1$ have masks $(1,0,1,0),(0,1,0,1),
+(1,1,0,0)$. These are linearly independent, proving the stated
+conditional sign law for both dimensions. For example at $53$ the
+set $S_p$ has twelve elements and the distinct ordered pairs give
+$66$ endpoints, each with the two orders of its two roots. The
+invertible Jacobian gives $66\cdot53^2=185394$ endpoints upstairs
+at $53^2$, each with the same two preimages.
+
+\paragraph{A common prime denominator.}
+For fixed $d\ge2$ take enough independent corrected blocks to obtain
+$d$ independent square labels and root signs. Set
+$T=\lfloor c_d N^{d/(d+1)}\rfloor$ with $c_d>0$ to be chosen. Use the
+preceding prime pool in $(T/2,T]$, at this new height, and again denote
+its size by $P_0$. Compatible ordered tuples of distinct primes
+$(a_1,\ldots,a_d,b)$ occupy a common squareclass. Their count is
+$M_0=\sum_i(n_i)_{d+1}\gg_d P_0^{d+1}/F^d$ by convexity, since
+replacing powers by falling factorials loses $O_d(P_0^d)$.
+
+We bound collisions even with composite competing coordinates. For
+fixed denominator $b$ let $A_b$ be the other primes in its squareclass,
+viewed as nonzero residues modulo $b$, and put $n_b=|A_b|$. If a
+distinct competing denominator $b'$ in the box gives the same vector,
+each original numerator satisfies
+$b'a_i-ba_i'=k_iN$ with $0<|k_i|\le D=\lceil T^2/N\rceil$.
+The case $b'=b$ forces equality. Otherwise the interval length is
+less than $b$, so the values $s'=b'/N\bmod b$ are nonzero and
+distinct. With $I=\{\pm1,\ldots,\pm D\}$ and
+$C(s')=|\{a\in A_b:s'a\in I\}|$, collisions at $b$ number at
+most $\sum_{s'\ne0} C(s')^d$. Multiplicative Parseval gives
+\[
+ \sum_{s'\ne0}|C(s')-n_b|I|/(b-1)|^2
+   \le n_b\max_{\chi\ne1}\left|\sum_{k\in I}\chi(k)\right|^2 .
+\]
+Here $D=b^{1-1/d+o(1)}$. The character maximum is
+$\ll D b^{-\delta_d+o(1)}$ for some $\delta_d>0$: for $d=2$ use
+Burgess with parameter two, $\ll D^{1/2}b^{3/16+o(1)}$, and for
+$d\ge3$ use P\'olya--Vinogradov, $\ll\sqrt b\log b$ \cite{ik}.
+Both $C$ and its mean are at most $2D$. Bounding their difference
+to the power $d$ by $(2D)^{d-2}$ times its square now gives
+\[
+ \sum_{s'} C(s')^d\ll_d n_b^d D^d/T^{d-1}
+                   +n_bD^d b^{-2\delta_d+o(1)} .
+\]
+Summing over $b$, use $\sum_b n_b^d=(1+o(1))M_0$ and
+$\sum_b n_b\le P_0^2$. Relative to $M_0$ the second term is $o(1)$
+because $D^d/P_0^{d-1}=N^{o(1)}$ and $F=N^{o(1)}$. The first costs
+$O_d(T^{d+1}/N^d)$, less than $1/2$ with slack for small enough
+$c_d$. For each proposed ratio vector, fixed-dimensional integer
+programming searches the box for the numerators, denominator and
+congruence quotients. After finding one witness, exclude it by
+searching separately above and below each coordinate. Accept only
+a unique integer witness consisting of distinct pool primes. The
+success probability is $\ge M_0/(2|G|^d)\gg_d(\log N)^{-(d+1)}$.
+Every retained tuple has equal probability and all root signs survive.
+For $d=2$ its third edge has the supplied quotient of the first two
+roots. A fresh third independent square label hits that precise ratio
+with probability $1/|G|$.
+
+\paragraph{One point for a prime progression.}
+Suppose $\omega(N)\le r$ for a fixed $r$. Scale two independent
+norm-one circles by $1+i$ in $R[i]$ to obtain circles $x^2+y^2=2$
+and $(x')^2+z^2=2$. With the same regularity guards and $c=x'/x$,
+the public point $(c^2x^2,c^2xyz)$ satisfies
+$V^2=U(U-2)(U-2c^2)$. Each admissible first point excludes the same
+four additional second points at each native prime. Hence $x^2$ is
+uniform on $\{u\in G:2-u\in G\}$, and given $c$ and the point,
+the signs of $x,y$ are independently uniform. With
+$T=\lfloor\sqrt N/4\rfloor$ recover a possible $a/b=x^2$ by Gauss
+reduction and test whether $a<b<2b-a$ are distinct pool primes.
+At least one of the at most $2^r$ squareclasses contains
+$\gg_r T/\log T$ of these primes. The quantitative relative
+three-term progression theorem for the primes gives
+$\gg_r T^2/(\log T)^3$ increasing progressions in any such subset
+\cite{gtprogressions}. Each determines a distinct eligible address by the
+determinant bound, giving acceptance $\gg_r(\log N)^{-3}$.
+All eligible triples have equal mass and their two root labels are
+$a/b$ and $(2b-a)/b$. Their quotient alone gives the sign on the
+remaining edge.
 
 \subsection{A cyclic elliptic reading at its own seed}
 
-Let $L=\lceil\log_2(2N)\rceil$. After trial division through $L^3$
-and a fixed constant, and the usual primality and perfect-power tests,
-consider a residual $N$ with at least two distinct prime divisors.
-Draw two independent uniform unit-coordinate circle points $(x,y),(x',z)$
-modulo $N$. Set $c=x'/x$ and
+Trial-divide through $L^3$ and a sufficiently large fixed constant,
+and apply primality and perfect-power tests. Take a residual $N$ with
+at least two distinct prime factors. Draw a regular circle pair and
+$P=(c^2x^2,c^2xyz)$ as above. Also require $[3]P,[4]P$ to be
+nonidentity modulo every $p\mid N$. Division-polynomial gcds test
+these guards, and a proper gcd gives a verified split. For this
+experiment the seed signs $x,y,z$ may all be disclosed.
+
+\paragraph{The two possible readings.}
+Let $n=\ord(P)$ in $E_c(R)$ and take $Q=[k]P$ for a uniform scalar
+modulo $n$. For each pole $e=0,1,c^2$ set
+$(d_e,r_e)=(1,cx),(-1,z),(-1,cy)$, respectively. Thus
+$U(P)-e=d_e r_e^2$. Write $L_Q$ for the tangent at $Q$ and $L_1$
+for the line through $P,[2]Q$, interpreted as affine ordinate
+functions. Define
 \[
- E_c:\ V^2=U(U-1)(U-c^2),\qquad P=(c^2x^2,c^2xyz).
+ w_e=\frac{L_Q(e)}{U(Q)-e},\qquad
+ r'_e=\frac{L_1(e)}{d_e r_e w_e}.
 \]
-Test that $c^2-1$ is a unit and that $[3]P,[4]P$ reduce to nonidentity
-points at every prime of $N$. A proper gcd splits $N$.
+Evaluating the cubic minus each squared line at $e$ gives first
+$U([2]Q)-e=w_e^2$ and then $U(P+[2]Q)-e=d_e(r'_e)^2$.
+Use the finite chart where $Q,[2]Q$ are affine and all output roots
+are units. Every denominator in these formulas, including those
+defining the two line slopes, must be a unit. The physical $y$ reading is $r'_{c^2}/c$.
 
-Take $Q=[k]P$ with $k$ uniform modulo $n=\operatorname{ord}(P)$.
-The tangent at $Q$ and the chord through $P,[2]Q$ supply the three
-signed roots at address $U(P+[2]Q)/c^2$ on the chart where the
-denominators and roots are units \cite{cyclicseed}. Condition on this
-chart and on the address being the original $x^2$. The requested
-output is just the signed root of $1-x^2$ in the $y$ coordinate.
-At each prime power, the ordinate of $P+[2]Q$ now equals one of the
-two signs of $V(P)$. Equality of the points would force $[2]Q=O$,
-outside the chart. The condition is therefore exactly
-$[2](Q+P)=O$. One possible output, $-y$, is public.
-For even $n$ the two equiprobable scalar choices differ by $n/2$.
-Unconditioned uniform scalar draws hit this chart and address with
-probability $\gcd(2,n)/n$.
+Condition this chart on $U(P+[2]Q)=U(P)$. At every native prime
+power the unit ordinate forces $P+[2]Q=P$ or $-P$.
+The first alternative is impossible on the chart since it gives
+$[2]Q=O$. Thus $[2](k+1)P=O$. Conversely every such $k$ has
+$[2]Q=-[2]P$. The guards on $[3]P,[4]P$ keep the line slopes and
+radicals defined at every prime. In particular $U([2]P)\ne U(P)$
+locally and $[2]P$ is neither the identity nor a pole. There are
+exactly $\gcd(2,n)$ equal-weight scalar classes. One is $k=-1$.
+Here the connector is the tangent at $P$, while the tangent at $-P$
+has the opposite ordinate, so $r'_e=-r_e$. The known output is
+$-y$. For even $n$ the other reading comes from
+$Q=-P+H$, $H=[n/2]P$. Unconditioned scalar draws hit the finite
+seed fiber with probability $\gcd(2,n)/n$.
 
-With absolute positive probability over the public seeds, the two
-$y$ outputs agree modulo one prime and are negatives modulo another.
-The local proof counts a positive proportion of parameters $c$ for
-which the two-primary subgroup is $C_4\times C_2$ and the seed has two
-possible two-primary components with comparable probabilities.
-Distinct local components can give different sign changes under
-translation by $[n/2]P$. If another prime has larger two-adic order
-in $P$, that translation vanishes at the two selected primes and
-is nonzero at a prime of maximal depth. Swapping the two circles
-interchanges the $y,z$ sign changes, giving the bound for the fixed
-$y$ coordinate. The reduction kernels at odd prime powers have odd
-order \cite{cyclicseed}.
+For $T_e=(e,0)$, translation $Q\mapsto Q+T_e$ fixes $[2]Q$.
+It fixes the radical $w_e$ and negates the other two. To verify the
+signs put $u=U(Q)-e$, $v=V(Q)$ and $k_e=(e-f)(e-g)$ for the two
+remaining poles. Translation gives $(u,v)\mapsto(k_e/u,-k_ev/u^2)$,
+which fixes $w_e=(k_e-u^2)/(2v)$. The three $w_f$ determine $Q$:
+from $w_f=v/(U(Q)-f)-L'_Q$, ratios of pairwise differences determine
+$U(Q)$ by a nonconstant fractional linear function, and a difference
+then determines $v$. Their product has constant sign relative to
+$V([2]Q)$, since the squares agree as rational functions on the curve.
+A nonidentity translation consequently changes both remaining signs.
+The identities persist at every prime power on the stated unit chart.
 
-A conditional sampler within total variation $1/2-\eta$ on every
-admitted seed therefore yields a verified split in $O(1/\eta)$
-expected calls. Alternatively, if the conditional mean of the
-canonical representative is known within $\Delta$, twice this estimate
-minus the known representative locates the other root within
-$2\Delta$. Monic quadratic small-root recovery costs
-$(1+\Delta/\sqrt N)\operatorname{poly}(L)$ by subdividing the interval.
-The conditional means of its $O(L)$ individual bits also suffice at
-any fixed additive error below $1/4$. Given the factorization, point
-counting and repeated doubling give the exact law in polynomial bit
-work. Acquiring any of these conditioned readings on unfactored inputs
-remains open at the target cost \cite{cyclicseed}.
+\paragraph{Why the second reading separates primes.}
+Over $\mathbb F_p$ at fixed $c^2\ne0,1$, the seed is uniform on the
+nonpole points in $T_0+2E_c(\mathbb F_p)$. Indeed the three squareclasses
+of $U(P),U(P)-1,U(P)-c^2$ are those of $1,-1,-1$.
+Translation by $T_0$ changes the abscissa to $c^2/U$, and all three
+differences of the translated point are squares exactly for those
+classes. The full rational two-torsion halving criterion identifies
+this locus with the stated coset \cite{ecdivision}. Each point has
+four sign preimages. The coset has size $\#E_c(\mathbb F_p)/4$,
+so the number of triples above $c$ is $p+O(\sqrt p)$ by Hasse.
+Removing poles and $[3]P=O$ or $[4]P=O$ costs $O(1)$ triples per
+good $c$. The two singular values of $c$ each have $O(p)$ circle
+pairs. All local estimates therefore refer to the actual sampled
+law, with total bad-guard probability $O(\sum_{p\mid N}1/p)=O(L^{-2})$
+on the rough residual.
 
-At a sufficiently large prime $p\mid N$, write $\ell=\log p$ and
-$q_p=\ell^{1/4}(\log\ell)^{3/4}$. Fix $B,D>0$. Prepare a bank of
-nonzero integer scalars with total binary length at most $\exp(Dq_p)$
-before the fresh circle draw. With probability at least
-$1-\exp(-Bq_p)$, every scalar $t$ in the bank simultaneously satisfies
+For $p\equiv1\bmod4$ require $\lambda(c)=\lambda(1-c^2)=-1$.
+Expansion of the two character indicators counts $p/4+O(\sqrt p)$
+such $c$, using the Hasse bound for the cubic $v^2=c(1-c^2)$.
+Among the nonzero two-torsion only $T_0$ is a double: $T_e$ doubles
+back from a rational half exactly when $e-f,e-g$ are squares,
+and its half abscissae are $e\pm\sqrt{(e-f)(e-g)}$.
+For $T_0$ these abscissae are $\pm c$, both nonsquares, so there
+are no points of order eight. For $p\equiv3\bmod4$, instead require
+$u^2=1-c^2\ne0$ and $\lambda(1+u)=-1$. Both $1\pm u$ have the
+same sign since their product is $c^2$. Counting $v=1+u$ with
+$v,2-v$ both nonsquares gives $p/4+O(1)$ admissible $c$: each $v$
+gives two nonzero values of $c$ and each $c$ occurs for two $v$.
+Here only $T_1$ is a double and its half abscissae $1\pm u$ are
+nonsquares. Thus in both families the two-primary subgroup is
+$C_4\times C_2$. The uniform coset $T_0+2E$ gives, up to $O(1/p)$
+for the finitely many deleted points, a fair two-primary component
+in $\{O,T_0\}$ in the first family and $\{T_0,T_{c^2}\}$ in the second.
+
+Fix two distinct prime divisors for the analysis. With absolute
+positive probability their local families occur and their component
+labels differ. The odd-order kernel of reduction at a good odd
+prime preserves the two-primary labels through all powers. If a
+third prime has greater two-adic order in $P$, then $H=[n/2]P$
+vanishes at both selected sites and is nonzero at a site of maximal
+depth. Otherwise the differing labels survive at the selected sites.
+Two different labels have different sign masks in at least one of
+$y,z$. These two coordinates have equal probabilities of a mixed
+mask: swapping the original circles takes $c$ to $1/c$, interchanges
+$y,z$, and induces $(U,V)\mapsto(U/c^2,V/c^3)$, which interchanges
+the poles $1,c^2$. The designated $y$ therefore has a mixed alternative
+with absolute positive probability. At these seeds its conditional
+mass is $1/2$, and the gcd of its difference from the known root
+with $N$ is a proper factor.
+
+A sampler within total variation $1/2-\eta$ on each admitted seed
+returns this alternative with probability at least $\eta$ on the mixed
+seeds; independent public seeds give a verified split in $O(1/\eta)$
+expected calls. If instead a mean of canonical integer representatives
+is reported within $\Delta$, twice the report minus the known
+representative locates the other within $2\Delta$. Subdivide the interval
+into $O(1+\Delta/\sqrt N)$ pieces of length at most $\sqrt N/8$.
+On each apply the monic small-root algorithm to
+$(s+X)^2-y^2\bmod N$ at the piece center $s$ and verify all roots
+and gcds \cite{eccoppersmith}. Its lattice dimension is polynomial in
+$L$ even at this constant fraction of $\sqrt N$ (take the exponent
+loss of order $1/L$). Alternatively twice each of the $O(L)$ individual
+bit means minus the known bit recovers the other bit by rounding at any
+additive mean error strictly below $1/4$. Given the factors, point
+counting \cite{ecpointcount} gives the multiple
+$\prod_{p^e\parallel N}p^{e-1}\#E_c(\mathbb F_p)$ of $n$.
+Multiply $P$ by its odd part and repeatedly double to recover its
+final nonzero involution, if any. This supplies the exact tickets
+without factoring the group orders.
+
+\paragraph{Prepared multiples and the raw return count.}
+Fix a large native prime $p$, put $l=\log p$ and
+$q=l^{1/4}(\log l)^{3/4}$. For fixed $B,D>0$, prepare nonzero
+integer scalars of total binary length $\le e^{Dq}$ independently of
+the fresh circle pair. Except with probability $e^{-Bq}$ they all obey
 \[
-  \operatorname{ord}_{E_c(\mathbb F_p)}([t]P)
-       \ge p\exp\bigl(-C_{B,D}\sqrt{\ell\log\ell}\bigr).
+ \ord([t]P\bmod p)\ge p\exp(-C_{B,D}\sqrt{l\log l}).
 \]
-The bank may depend on $p$ and earlier independent trials. The bound
-charges its full list even if the current draw determines which entry
-to use \cite{seedorders}. For a different reading, let
-$m=\operatorname{ord}([2]P)\le N^3$. The raw number of accepted
-seed returns for $0\le k<K$ is $C(K)=\lfloor K/m\rfloor$.
-A single estimate $\widetilde C$ within one of $C(K)$ at the first
-dyadic $K\ge16N^6$ determines $m$ by rounding $K/\widetilde C$.
-Then $[m]P$ gives the translation between the two scalar choices
-when $n$ is even. No efficient supplier for this count is known
-\cite{seedorders}.
+Here are the estimates that make the statement uniform over the bank.
+Write $M=\#E_c(\mathbb F_p)$. A single possible $M$ has probability
+$O((\log p)^a/\sqrt p)$ for an absolute $a$: Lenstra's class-number
+bound gives $O(\sqrt p(\log p)^a)$ isomorphism classes per Hasse
+order \cite{ecclassbound}, and the degree-twelve function
+$j(c)=256(1-c^2+c^4)^3/[c^4(1-c^2)^2]$ gives at most twelve parameters
+per class, each of mass $O(1/p)$ by the seed count above.
+
+Take $Y=e^{Aq}$ and $Z=\exp(Kq^2/\log q)$ for constants $A,K$
+chosen successively. If the $Y$-smooth part of $M$ exceeds $Z$, it
+has a divisor $d\in[Z,ZY]$ obtained by successively multiplying
+prime factors, and $ZY<\sqrt p$ for large $p$. The Hasse interval has
+$O(\sqrt p/d)$ multiples of such a $d$. Its total exceptional mass is
+at most a fixed power of $l$ times
+\[
+ Z^{-\alpha}\prod_{\ell\le Y\ {\rm prime}}(1-\ell^{-1+\alpha})^{-1},
+ \qquad \alpha=\frac{\log q}{2\log Y}.
+\]
+The log of the product is $O(\sqrt q\log\log Y)=o(q)$ by the sum of
+reciprocals of primes. The log of the first factor is $-Kq/(2A)$.
+The primes $>Y$ dividing $(p-1)\prod_t|t|$ number $O(l+e^{Dq})$.
+The chance that any divides $M$ is therefore
+$O(l^a(l+e^{Dq})(p^{-1/2}+Y^{-1}))$, again by counting Hasse-interval
+multiples. Outside these events the part of $E_c(\mathbb F_p)$
+supported above $Y$ is cyclic: two independent rational points of
+order $\ell\ne p$ would force $\ell\mid p-1$ by the Weil pairing,
+and the $p$-primary part is cyclic as $M<2p$. Every prepared scalar
+is a unit on this group. The uniform seed coset projects uniformly
+onto it. The chance that a uniform projection fails to generate it
+is at most $O(l/Y)$, plus $O(1/p)$ for the seed guards. Choosing
+$A>B+D+3$ and $K>2A(B+3)$ gives the error bound. The retained
+cyclic order is at least $M/Z$, proving the stated size.
+
+Finally let $m=\ord([2]P)\le N^3$, using
+$\#E_c(\Z/p^e)\le p^{e-1}(\sqrt p+1)^2$.
+The accepted indices $0\le k<K$ satisfy $m\mid k+1$, so their
+count is $C(K)=\lfloor K/m\rfloor$. At the first dyadic
+$K\ge16N^6$, a report $\widetilde C$ within one of $C(K)$ differs
+from $K/m$ by at most two. Consequently $K/\widetilde C$ rounds
+to $m$. The point $[m]P$ gives the orbit involution when $n$ is even.
+The cheap evaluations at one specified index do not provide this
+count or the conditioned sampler.
 
 \subsection{A nonunit test for one fixed elliptic sequence}
 
-Fix $E:V^2=U(U-1)(U-36)$ and the rational point
-$P=(36x^2,36xyz)$ for $(x,y,z)=(24,143,17)/145$.
-Write $U([j]P)=A_j/D_j^2$ in lowest terms with $D_j>0$.
-The point has infinite order: it is a nonidentity point in the
-torsion-free formal group at the good prime $29$. The sequence
+Fix $E:V^2=U(U-1)(U-36)$ and $P=(36x^2,36xyz)$ from
+$(x,y,z)=(24,143,17)/145$. Write $U([j]P)=A_j/D_j^2$ in
+lowest terms, $D_j>0$. The point has infinite order:
+$U(P)=(144/145)^2$ has valuation $-2$ at the good prime 29, so $P$
+lies in its torsion-free formal group. Put
 \[
-  B_H=\prod_{j=1}^H \frac{D_{H+j}}{D_j}
+ B_H=\prod_{j=1}^H\frac{D_{H+j}}{D_j},\qquad
+ C(u)=\lfloor2u\rfloor-2\lfloor u\rfloor\in\{0,1\}.
 \]
-consists of positive integers. Indeed, for any prime $p$ and
-$e\ge1$, the positive indices satisfying $v_p(D_j)\ge e$, together with
-their negatives and zero, form a subgroup of $\mathbb Z$.
-This is the inverse image of a formal subgroup under $j\mapsto[j]P$.
-If its positive generator is $r$, this level contributes
-$\lfloor 2H/r\rfloor-2\lfloor H/r\rfloor\ge0$ to $v_p(B_H)$
-\cite{fixedellbin}.
+At every prime the neighborhood of the identity on this integral
+Weierstrass model has the formal parameter $-U/V$. If the abscissa
+has negative valuation, the valuations of $U,V$ are $-2e,-3e$
+respectively, as follows from the equation. The points with parameter
+in $p^e\Z_p$ form a subgroup under the integral formal group law
+\cite{ecbook}. Thus the $j$ with $v_p(D_j)\ge e$, together with
+their negatives and zero, form a subgroup of $\Z$. If its positive
+generator is $r_e$, its contribution to $v_p(B_H)$ is $C(H/r_e)$.
+A level containing no positive indices contributes zero. This proves
+integrality even at the bad primes.
 
-Suppose that a query at a binary index $H$ returns the single bit
-$\mathbf1_{\gcd(B_H,N)>1}$. After removing the fixed primes
-$2,3,5,7,11,13,17,29$, put $h_p=\ord(P\bmod p)$ at each $p\mid N$.
-The first nonunit occurs at $H_0=\lceil\min_{p\mid N}h_p/2\rceil$.
-Growth by a factor of $3/2$ with downward rounding and a minimum
-increment of one brackets this change while $H<\min h_p$.
-Binary search gives $H_0$. Test the individual division polynomials
-at indices $2H_0-1,2H_0$ by gcd with $N$. These tests either split
-$N$ or identify a common local order $h$. In the latter case,
-formal-group lifting gives $v_p(B_{hk})=v_p\binom{2k}{k}$ at every
-$p\mid N$. The same search in $k$ finds the first nonunit at
-$k=(p_*+1)/2$, where $p_*$ is the least prime divisor. For example,
-at $N=437$ both local orders are six, and $k=10$ recovers $19$.
+Remove $2,3,5,7,11,13,17,29$, containing the primes of bad reduction
+and the prime factors of the initial denominators and ordinate
+numerator. At any remaining $p$ write $h_p=\ord(P\bmod p)\ge3$ and
+$c_p=v_p(D_{h_p})\ge1$. For odd $p$ the formal logarithm preserves
+valuations on $p\Z_p$, so $v_p(D_{jh_p})=c_p+v_p(j)$ and all
+other denominator valuations vanish. It follows that
+\[
+ v_p(B_H)=c_p C(H/h_p)+\sum_{i\ge1} C(H/(h_pp^i)).
+\]
+With $h=\min_{p\mid N}h_p$, the bit $\mathbf1_{\gcd(B_H,N)>1}$
+therefore first becomes one at $H_0=\lceil h/2\rceil$ and stays one
+until $H=h-1$. Starting at one, replace $H$ by
+$\max(H+1,\lfloor3H/2\rfloor)$ until this happens. The first step
+beyond $H_0-1$ still lies below $h$, so binary search within that
+bracket finds $H_0$.
 
-Each deterministic split uses $O(\log p_*)$ bit queries at indices
-$H=O(p_*^2)$ and polynomial additional bit work in $\log N$, also
-for repeated prime factors. Recursion gives complete factor recovery.
-The bound on queries leaves the cost of supplying each nonunit bit
-as a separate requirement \cite{fixedellbin}.
-A finite check factored 833 inputs in 1,679 recursive splits.
-Its oracle used exact rational products for $H\le48$ and the known
-test primes for larger indices, so its running time gives no
-large-index supplier bound.
+Evaluate the individual division polynomials $\psi_j(P)$ at
+$j=2H_0-1,2H_0$ by their usual bounded-window doubling recurrences.
+Their only fixed rational denominators, including $2V(P)$, are units.
+At a native prime the value vanishes exactly when $h_p\mid j$.
+One of the two gcds is greater than one. If neither supplies a
+proper factor, a candidate $j\le h+1<2h$ has gcd $N$, forcing
+$h_p=j=h$ for every $p\mid N$. With $H=hk$ the displayed local
+valuation becomes $v_p\binom{2k}{k}$ by the factorial valuation
+formula. For $1\le k<p_*$, $p_*$ the least prime divisor, the new
+bit is one precisely when $2k\ge p_*$. The same bracketing and
+binary search now returns $k_0=(p_*+1)/2$ and the divisor $2k_0-1$.
+For $N=437$ both local orders are six and $k_0=10$ recovers 19.
+Hasse gives $h\le(\sqrt{p_*}+1)^2$. Thus each split requires
+$O(\log p_*)$ bit queries at indices $H=O(p_*^2)$ and polynomial
+additional bit work in $L$, including for repeated prime factors.
+The supplier of these bits at binary indices remains a separate
+requirement. A finite check factored 833 inputs in 1,679 recursive
+splits, using exact rational products for $H\le48$ and known test
+primes at larger indices.
 
 \section{Short conic representations from a supplied root}\label{sec:signedconic}
 
 Two distinct primes can turn a modular square-root relation into an
 exact representation of a signed copy of the input. The construction
 uses the certificate lattice of Cremona--Rusin
-\cite{cremonarusin,signedconic}. The following direct argument retains
+\cite{cremonarusin}. The following direct argument retains
 the full modulus, including repeated native prime powers.
 
 \begin{theorem}[A short representation preserving the root]\label{thm:signedconic}
@@ -1414,10 +1720,35 @@ and the public sign $e$ above. Take a ternary form $F$ with a public
 change of basis to $2ij+\lambda l^2$ whose matrix and inverse
 are integral at each $p\mid N$ and whose $\lambda$ is a unit there.
 A modular vector is primitive if its coordinates generate the unit ideal.
-For instance the example above admits $F=-c^2+287d^2+rt f^2$,
-since $136^2=287+rt$. The general auxiliary construction, including
-a negative Jacobi symbol for the coefficient of $d^2$, is given
-in \cite{quinaryprimitive}.
+In the example, $F=-c^2+287d^2+rt f^2$ has the primitive zero
+$(136,1,1)$ since $136^2=287+rt$.
+
+Here is a public choice for every pair in Theorem~\ref{thm:signedconic}.
+Choose $k_0$ uniformly modulo $N$, lift it to an even $k_0\equiv1
+\bmod rt$ with $\sqrt{rt}<k_0\le\sqrt{rt}+2Nrt+1$, and set
+$s=k_0^2-rt$. Keep $\gcd(s,N)=1$ and $(s/N)=-1$.
+At each $p\mid N$, $rt$ is a nonzero square. Exactly two residues
+of $k_0$ make $s=0\bmod p$, and
+$\sum_{k\bmod p}(\frac{k^2-rt}{p})=-1$: the number of pairs
+$(k,v)$ with $(k-v)(k+v)=rt$ is $p-1$. Conditional on the
+unit test the mean sign is $-1/(p-2)$. For the nonsquare $N$,
+the Jacobi expectation is the product of these means over primes
+of odd valuation. If that set is $\{3\}$ the sign is negative
+with certainty. In every other case the expectation is at most
+$1/3$. The unit test has probability $\prod_{p\mid N}(1-2/p)$,
+at least $2/((\omega(N)+1)(\omega(N)+2))$ by ordering the odd
+primes. Thus the complete rejection has expected polynomial cost.
+
+Take $F(z)=-z_1^2+s z_2^2+rt z_3^2$, with primitive zero
+$z_0=(k_0,1,1)$. For $D_0=\operatorname{diag}(-1,s,rt)$ write
+$[u,v]=u^{\mathsf T}D_0v$. The content of $D_0 z_0$ is a unit at
+$N$, so B\'ezout gives a rational $v$ integral there with
+$[z_0,v]=1$. Replacing $v$ by $v-F(v)z_0/2$ gives $F(v)=0$.
+Put $w=D_0z_0\times D_0v$. The matrix $(z_0,v,w)$ has determinant
+$F(z_0)F(v)-[z_0,v]^2=-1$. Its Gram matrix splits as a hyperbolic
+plane and $\lambda=srt$, by taking determinants. We will use also
+$s\equiv1\bmod rt$ and $(k_0/t)^2=r/t\bmod s$; all these auxiliary
+data are independent of the choice of the withheld root.
 
 \begin{proposition}\label{prop:quinaryprimitive}
 Suppose $r/t$ is a square modulo $N$. For each integer $k\ge2$,
@@ -1453,13 +1784,34 @@ For a uniform $u\bmod N$, completely trial-factor $\gcd(u,N)$.
 The prime incidences are independent with probabilities $1/p$, so
 the expected number of trial divisors is bounded by a constant times
 $1+\sum_{p\mid N}p\,\Pr(p\mid u)=1+\omega(N)$.
-Independently thin each detected prime to the required local
-probability. At the selected, known primes the recurrence gives an
-exact conditional sampler. On the remaining unfactored product the
-public ternary parametrization supplies uniform primitive zeros and
-a linear Hensel step lifts the required ternary values. The explicit
-branches, free digits, and constant fiber sizes are in
-\cite{quinaryprimitive}.
+Independently keep each detected $p$ with probability
+$pS_h/(A+S_h)$. At a kept prime use the conditional recurrence.
+For $h=1$, write $z=pz'$, choose $z'\bmod p^{K-1}$ uniformly,
+choose a unit $b$ there and one of the two binary slopes modulo $p$.
+After division by $p$ the derivative in $a$ is a unit, so Hensel
+lifting gives one $a\bmod p^{K-1}$. Give both heads one uniform last
+digit. For $h\ge2$, division by $p^2$ leaves precision $K-2$.
+There are seven independent free digits upon lifting back (two per
+head and one per tail coordinate). At $h=2$ propose the reduced
+tail uniformly modulo $p$ and accept with probability
+$(1+\mathbf1_{F(z')=0})/2$. In split binary coordinates a nonzero
+product has one free unit coordinate, and a zero product with primitive
+head has two possible axes and one free unit. Draw accordingly and
+lift smoothly. At $h>2$ choose between a smooth tail with nonzero head
+and a recursively singular tail with weights $A^2,S_{h-2}$.
+Smooth lifts have constant multiplicity at every step.
+
+On the remaining unfactored divisor $m$ draw both heads uniformly
+modulo $m^k$. A uniform primitive pair $(u,v)\bmod m$ and an
+independent uniform unit $c_0$ give the smooth ternary zero
+$c_0(u^2,-\lambda v^2/2,uv)\bmod m$. The ratios $l/i$ or
+$-\lambda l/(2j)$ recover the projective parameter on the two charts,
+and each projective class has $\varphi(m)$ primitive representatives.
+The final unit gives the uniform vector on each line. Lift the tail
+one base-$m$ digit at a time holding the heads fixed. For every new
+digit, a B\'ezout right inverse to its primitive gradient projects a
+uniform triple onto the desired affine fiber of size $m^2$. CRT with
+the kept prime powers completes the draw.
 
 For $Q$ the unit-$b$ mass is instead $2(1-1/p)$, equally divided
 between the two native slopes. The mass with both heads divisible by
@@ -1572,8 +1924,20 @@ the map has constant fibers and its image is the full norm-one group.
 The ternary determinant-one factor is conjugation on traceless
 two-by-two matrices by a uniform invertible matrix over $R$.
 The split ternary form is a unit multiple of the determinant on
-this space, and the conjugation map is onto with scalar kernel
-\cite{quinarycomponents}. Neither construction needs the root $X$.
+this space: use the matrix with rows $(l,i)$ and $(2j/\lambda,-l)$.
+Only scalars commute with all traceless matrices. Over $\mathbb F_p$ the
+special orthogonal group acts on the $p+1$ conic lines. A line
+stabilizer has order at most $p(p-1)$: its null generator has $p-1$
+images on that line, and its orthogonal anisotropic vector can change
+by a multiple of the generator once determinant one fixes its sign.
+The third vector is then fixed by its pairings and value. Thus the
+image of $\mathrm{PGL}_2$, already of size $p(p^2-1)$, is the whole
+group. At every higher digit the space of skew-adjoint correction
+matrices has dimension three, and the projective linear image grows
+by exactly $p^3$. CRT proves surjectivity over $R$. A uniform random
+matrix is invertible with probability
+$\prod_{p\mid N}(1-p^{-1})(1-p^{-2})$. Both parametrizations use
+only the public coefficients.
 Multiply by the binary sign matrix
 $\operatorname{diag}(\widetilde\delta_2,1)$ and the ternary scalar
 $\widetilde\delta_3 I_3$, using the unique lifts of the supplied signs.
@@ -1586,10 +1950,21 @@ Each determinant-one output has exactly $N$ preimages.
 
 For the plane count put $M=N^k$. There are
 $M^4\prod_{p\mid N}(1-p^{-2})$ first columns with smooth tail
-everywhere by the lifting calculation above. Send such a column to
-the first null vector $e_i$ in the ternary hyperbolic plane. The
-coordinate changes over $R$ preserving the kernel line are given
-in \cite{quinarycomponents}. After subtracting a multiple of $e_i$,
+everywhere by the smooth lifting calculation. Send such a column to
+the first null vector $e_i$ as follows. The isometry
+$(i,j,l)\mapsto(i-\lambda s_1l-\lambda s_1^2j/2,j,l+s_1j)$
+makes $i$ a unit with probability at least $\varphi(N)/N$ for uniform
+$s_1\bmod N$. At a prime where $j$ is a unit there is one forbidden
+choice, and where $j$ vanishes $i$ is already a unit. Write
+$u=(a,b,l)$, $w(u)=NB(a,b)/e+\lambda l^2$ and $[\, ,\,]_w$ for
+its polar form divided by two. The change
+\[
+ (i,j,u)\longmapsto(i,j-[u,h]_w-iw(h)/2,\ u+ih)
+\]
+preserves $2ij+w(u)$. On the chosen column take $h=-u/i$ and scale
+$(i,j)$ by inverse factors to give $(1,0)$. Modulo $N$ the tail
+change is independent of the heads, and a vector in its kernel has
+$i=0$ so its heads stay fixed. After subtracting a multiple of $e_i$,
 the second column has binary coordinates $(A,B)$ and tail $(0,0,L)$.
 Full rank with the prescribed kernel requires $N\mid L$ and
 $V_0=A+\xi B$ a unit, where $\xi$ lifts $X$ to a root in $R$.
@@ -1625,7 +2000,7 @@ Only a fraction $1/N$ of the planes in each root fiber lift to level
 $N^{k+1}$. In the displayed chart $L$ is divisible by $N$, so
 $L^2/N$ is well defined modulo $N^k$. Lifting fixes the last free
 digit of $A-\xi B$ uniquely, and the resulting plane lifts at every
-native prime \cite{quinarycomponents}. For $N=3$, $k=2$ and
+native prime. Indeed the tail slope can be lifted arbitrarily and the unit $V_0$ then determines the opposite head slope at the higher precision. For $N=3$, $k=2$ and
 $t=r=e=\lambda=1$, enumeration modulo nine gives $972$ planes
 per root, of which $324$ lift.
 
@@ -1635,35 +2010,108 @@ For the minimized form $Q'$, supply an isometry $g$ modulo $N^{k+1}$
 whose determinant modulo $N$ is one global sign $\sigma\in\{1,-1\}$.
 A deterministic polynomial bit algorithm produces an exact rational
 isometry $G$ with $G=g\bmod N^k$ and with $G,G^{-1}$ integral
-at every prime dividing $N$ \cite{rationalnativelift}. The common
+at every prime dividing $N$. The common
 sign is necessary because $\det G=\pm1$ over $\mathbb Q$.
 
 In a diagonal basis integral and invertible at $N$, write the Gram
 entries as $q_i=N^{w_i}d_i$ with $w_i\in\{0,1\}$ and $d_i$
-native units. Gcd tests partition the prime powers of $N$ according
-to diagonal sign masks on which the Cayley denominator is invertible.
-Pairs of rational reflections realize the selected local signs by
-one rational isometry $S$. For $g_0=S^{-1}g$ the finite Cayley
+native units. For each of the $2^5$ diagonal sign matrices $E$,
+compute $\det(I+Eg)$. Their average is one modulo every odd $p$
+by multilinearity, so a successful mask exists at every $p\mid N$.
+For such a mask its determinant is $\sigma$: the reduction of $Eg$
+is block upper triangular with orthogonal diagonal blocks, and
+an orthogonal matrix without eigenvalue $-1$ has determinant $+1$
+by reciprocal pairing. Taking $\gcd(n,\det(I+Eg)^L)$ on each
+remaining divisor $n\mid N$ separates the full prime powers where
+the mask fails. This gives disjoint unitary divisors carrying masks.
+
+Start with a fixed rational diagonal mask of determinant $\sigma$.
+On each resulting divisor $m$, its difference from the selected
+mask is an even number of flips. For a pair of coordinates $i,j$
+use the product of the reflections in $v=m^3e_i+(N/m)^3e_j$ and
+in $e_i$. If $m=N$ use the diagonal pair of flips directly. In
+general the two valuations of the Gram entries differ by at most
+$h$ at $p^h\Vert N$. Thus at primes of $m$ the $j$ term dominates
+in $v^{\mathsf T}\mathcal Qv$, and the reflection in $v$ reduces
+to the sign flip in $e_j$. At the other primes it reduces to the
+flip in $e_i$. The off-diagonal reflection entries have valuation
+at least $3h-h>0$ there. This builds a native-integral rational
+isometry $S$ matching all the masks modulo their primes. For $g_0=S^{-1}g$ the finite Cayley
 parameter $(I-g_0)(I+g_0)^{-1}$ is skew-adjoint modulo $N^{k+1}$.
 When $w_i\ge w_j$, lift its $(i,j)$ entry and set the opposite entry
 to $-(q_i/q_j)$ times that lift. Dividing the skew equation loses
 at most one base-$N$ digit. The resulting rational skew-adjoint $A$
 therefore gives the required $G=S(I-A)(I+A)^{-1}$.
 
-For the signed-conic auxiliary data of \cite{quinaryprimitive},
-with $\lambda=srt$, a supplied root $X$ also gives a rational
-isotropic seed plane with kernel line $(X,1)$. Applying the above
-lift to a uniform isometry from the $(1,1)$ component at level
-$N^{k+1}$ gives a rational plane whose reduction modulo $N^k$
-is exactly uniform among the liftable planes with that kernel.
-A specified liftable plane can itself be realized: in the chart
-with first column $e_i$, normalize its second column to
-$(a,1,0,0,Nd)$. The lift condition is
-$ta^2-r+e\lambda N d^2=0\bmod N^k$. A rational point on this
-conic with first coordinate $-X\bmod N$ gives a secant of
-native-unit denominator through the prescribed residue. Its second
-intersection has the required reduction \cite{rationalnativelift}.
-These rational outputs retain the supplied binary direction.
+For the constructed auxiliary $s$, put $D_1=Ns$. CRT extends
+$X$ to $\widetilde X\bmod D_1$ using the known $k_0/t\bmod s$.
+Consider $tB_1^2-rA_1^2=eD_1 z^2$ with $B_1=\widetilde X A_1
+\bmod D_1$. The known-prime lines at $r,t$ exist since
+$s=1\bmod rt$. The parity-lattice argument of
+Theorem~\ref{thm:signedconic} with $N$ replaced by $D_1$ supplies
+a nonzero null vector. Here only the null vector is needed, before
+any coordinate-content removal.
+
+For clarity one can preserve the sheet even if that vector has
+native content. Use the lattice of the three certificate lines
+without the parity restriction. Its quotient is cyclic of order
+$J=D_1rt$ by CRT, and the Gram matrix of the conic divided by $J$
+on this lattice is integral by polarization at the odd moduli.
+Its determinant is $\pm1$ by the lattice index. Make the null
+vector primitive in lattice coordinates. Unimodularity supplies
+an integral vector pairing to one with it. Add a multiple of the
+null vector so that the new value is $\epsilon_0\in\{0,1\}$.
+These two vectors span a unimodular plane whose orthogonal complement
+has value $\eta=\pm1$. In the resulting lattice basis the vectors
+$(-\epsilon_0-\eta u^2,2,2u)$ are null. Divide by their lattice
+content of one or two. The lattice-to-ambient map has Smith factors
+$1,1,J$. At each $p\mid J$ its kernel modulo $p$ is one line; the
+displayed projective directions indexed by $u\bmod p$ are distinct.
+A uniform $u\bmod J$ therefore gives a primitive ambient vector
+with probability at least $\varphi(J)/J$. At $p^h\Vert D_1$, a
+nonunit $A_1$ would imply $p\mid B_1$ and the certificate line
+would give $p^{h+1}\mid tB_1^2-rA_1^2$. The equation would force
+$p\mid z$, contradicting primitivity. In particular $A_1,B_1$
+are units at $N$.
+
+Now $a=rA_1,\ b=tB_1,\ L_0=Nz$ give
+$t a^2-r b^2=-eNsrt z^2$ and $a/b=X\bmod N$. Together with $e_i$,
+$(a,b,0,0,L_0)$ spans a rational isotropic plane with the prescribed
+kernel. Its reduction is a direct summand at each native power.
+
+The $(1,1)$ component at level $N^{k+1}$ is transitive on the
+planes in its fixed-root fiber at that level. To see this in the
+normalized chart, write $U=A-\xi B,\ V=A+\xi B$, with $V$ a unit.
+The isometry
+\[
+ L_0\mapsto L_0+Ns_1V,\qquad
+ U\mapsto U-(e\lambda/t)(2s_1L_0+Ns_1^2V)
+\]
+clears $L_0$; the residual $U/V$ vanishes modulo $N^k$, so the
+shear $U\mapsto U-(U/V)_{\rm col}V$ kills it without changing
+$NtUV$ modulo $N^{k+1}$. Here the subscript denotes the value
+at the fixed column. Both changes have positive block signs.
+Every plane reaches the same coordinate plane. Its orbit under
+a uniform $(1,1)$ isometry at level $N^{k+1}$ therefore reduces
+uniformly to its image at level $N^k$ (all fibers of this map of
+group orbits have equal size). Those reductions are exactly the
+liftable fixed-root planes. The rational isometry construction above
+realizes that uniform finite marginal.
+
+One can also realize a specified liftable plane. Undoing the first
+column by the exact rational shears already given, normalize the
+second to $(a',1,0,0,Nd')$. The lift condition is
+$t(a')^2-r+e\lambda N(d')^2=0\bmod N^k$. On that rational conic
+use the point $(a_0,d_0)=(-a/b,z/b)$. Since $a'-a_0=2X\bmod N$
+is a unit, take a slope $v=(d'-d_0)/(a'-a_0)\bmod N^k$.
+At the second intersection on this secant the increment in abscissa is
+\[
+ -\,2(ta_0+e\lambda N d_0v)/(t+e\lambda N v^2).
+\]
+The denominator is a native unit. The target solves the same linear
+equation for its nonzero increment, so the intersection reduces to
+$(a',d')$ to the stated precision. Inverting the earlier shears
+gives rational columns realizing the specified finite plane.
 
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
@@ -1685,19 +2133,36 @@ Theorem~\ref{thm:interval} is taken on the precise input law the
 reduction can submit, and why constructing the source in
 Theorem~\ref{thm:relations} is the outstanding part of that route.
 
-For scale, a separate multilevel descent has conditional expected
-cost
+For comparison, consider a multilevel relation descent with the
+following explicit conditional work bounds. Put
+$\Lambda=(\log N)^{1/3}(\log\log N)^{2/3}/\sqrt[3]{6.06}$.
+Each bound is for the total bit work within a capped epoch; the
+numbers in the right column are upper bounds for its logarithm
+divided by $\Lambda$, up to $o(1)$.
 \[
- L_N\!\left[1/3,\frac{7.29}{\sqrt[3]{6.06}}\right],
- \qquad \frac{7.29}{\sqrt[3]{6.06}}<4.
+\begin{array}{lr}
+\text{factor base, dense elimination and algebraic square roots} &7.29\\
+\text{number-field setup and character evaluations} &4.43\\
+\text{private attempts and small-prime coordinate tests} &31687/4500\\
+\text{all raw relation proposals in the descent trees} &7.29\\
+\text{algebraic tests on rationally accepted proposals} &209741/30000
+\end{array}
 \]
-Its arithmetic inputs include rational and algebraic relation supply
-and concentration for a shared pool of number fields, bounded
-small-prime recovery, and the character and algebraic-square-root
-operations of that descent \cite{descent}. The estimate includes
-rejected proposals, failed epochs, construction of the square relation
-and processing all verified divisors. It gives a benchmark under these
-particular hypotheses.
+The assumptions are a shared pool of number fields with the indicated
+rational and algebraic relation supply and concentration, bounded
+small-prime recovery, and character and algebraic-square-root
+operations attaining the tabulated costs. Assume further that each
+fresh epoch, conditional on reaching it, produces a verified proper
+factor with probability bounded below by a positive constant.
+Taking the maximum in the table, summing the geometric restart
+costs and processing at most $O(L)$ operands in the factor worklist
+gives
+\[
+ L_N[1/3,\,7.29/\sqrt[3]{6.06}],\qquad
+ 7.29^3=387.420489<4^3\cdot6.06.
+\]
+This is a conditional comparison: the given stage bounds and
+success assumption are additional arithmetic inputs.
 
 At exponent $1/4$, the results here leave several concrete
 alternatives. A verified relation source with a favorable cost and
@@ -1722,7 +2187,7 @@ problem.
 \appendix
 \section{Repair of a smooth local target on a rational quadric}\label{sec:repair}
 
-The following construction \cite{repair} proves the lifting step
+The following construction proves the lifting step
 used for both the public norm row and the existence of a promised pure
 row. Let $q(X)=X^tAX$ with $A$ a symmetric nonsingular integral
 matrix of rank $k\ge3$. A nonzero rational zero, after clearing
@@ -1773,6 +2238,136 @@ use a fixed number of factors of input-order bit height; canonical
 lifts give output bit length linear in the combined input bit length.
 All gcds, lift steps and random trials have polynomial expected total
 bit cost.
+\section{A rational zero of a general indefinite quinary form}
+\label{sec:generalquinary}
+
+The four-square step of Section~\ref{sec:arithmetic} applies to the
+specific Gram matrix in \eqref{eq:C}. The following result also applies
+when an arbitrary quinary Gram matrix is given.
+
+\begin{proposition}
+For fixed dimension five, a nonsingular indefinite rational quadratic
+form has a nonzero rational zero constructible in randomized expected
+polynomial bit time. For an integral Gram matrix of height $H\ge2$,
+a zero can be returned in integral coordinates of $O(\log H)$ bits.
+\end{proposition}
+
+\begin{proof}
+Clear denominators and choose the overall sign for signature $(4,1)$
+or $(3,2)$. First reduce the Gram matrix $Q$ to one with cyclic odd
+discriminant, keeping its rational similarity.
+The lattice minimization is that of Castel \cite[Sections 2B--2F]{castel}.
+Here are the steps and the height bound. If $\Delta=\det Q$ is even,
+choose a three-dimensional bilinearly isotropic subspace modulo two.
+In rank four the nonsingular quotient has a metabolic plane
+(both the alternating form and $I_4$ do), and the radical supplies a
+third vector. In rank three take the radical and an isotropic line.
+In smaller ranks the radical suffices. If the odd Smith invariants
+$d_1\mid\cdots\mid d_5$ have $d_4>1$, take $m=d_3$ when $d_3>1$
+and use three Smith radical vectors modulo $m$. Otherwise take
+$m=d_4$, use two radical vectors, and split a ternary complementary
+summand. Its Gram matrix is unimodular modulo $m$. Diagonalize by
+successive unit pivots: at each odd prime the degree-two zero bound
+excludes at most $2/p$ of the vectors, so a uniform vector has unit
+norm with inverse-polynomial probability. Split its line by
+orthogonal projection and Smith basis operations. In diagonal
+coordinates $(a,b,c)$ the algorithm of Section~\ref{sec:arithmetic}
+solves $ax^2+by^2=-c\bmod m$, giving a third primitive isotropic
+vector. Take the inverse image of the isotropic three-space, with
+$m=2$ in the dyadic step. It has index $m^2$. Dividing its Gram by
+$m$ gives an integral Gram with determinant $\Delta/m$.
+Integral HNF representatives of the inverse image have entries
+$O(m^2)$; the product of all $m$ is at most $|\Delta_{\rm initial}|$.
+Thus the accumulated change and the new matrix have height
+$H^{O(1)}$. Stop at odd cyclic discriminant $\Delta$.
+
+Let $q=|\Delta|$. Choose $X\bmod q$ with $b=X^{\mathsf T}
+\operatorname{adj}(Q)X$ coprime to $q$. At each prime of $q$ the
+adjugate has rank one, giving acceptance $\varphi(q)/q$; use $X=0$
+if $q=1$. We require an explicitly factored $m\equiv-b/2\bmod q$.
+Choose two distinct primes $\ell_1,\ell_2\equiv5\bmod8$ coprime
+to $q$, by trial up to $O((1+\log(2q))^2)$ (the prime number
+theorem in this fixed progression). Put $D=2q\ell_1\ell_2$,
+$a=-b/2\bmod q$ and $Y=(2D)^C$ with $C$ a sufficiently large
+absolute constant. To test any full progression modulo $D$, draw
+uniformly from its integers in $(Y,2Y]$ and test primality.
+Thorner--Zaman \cite[Corollary 1.4 and Remark 1.5]{tz} gives
+$\gg Y/(\varphi(D)\log Y)$ primes per such progression in the
+absence of an exceptional real character. In its presence the same
+bound holds for every class with negative exceptional sign: the
+additional term in the main term is positive there at both endpoints,
+and its increment is positive, while the endpoint errors are
+$O(e^{-cC}Y/\varphi(D))$ in the logarithmically weighted count.
+Thus each favorable candidate succeeds with probability
+$\gg1/\log Y$.
+
+Choose fairly between the following trials. For one prime $m$,
+prescribe $a\bmod q$, the nonsquare sign at a randomly chosen probe
+$\ell_i$, and a free unit at the other probe. For a pair $m=P_1P_2$,
+prescribe $v,a/v\bmod q$ for uniform $v$ and prescribe the signs
+$(-,+)$ at $\ell_1$ and $(+,-)$ at $\ell_2$, respectively.
+Use uniform representatives of the prescribed signs and odd parity.
+The probes distinguish the pair of primes. If the exceptional
+character uses a probe, the one-prime trial leaves that probe free
+with probability at least $1/2$, and then half the completed classes
+are favorable. Otherwise the character factors through $q$. For a
+negative sign on $a$ use the one-prime trial; for a positive sign on
+$a$, half the $v$ give two favorable classes. The overall chance is
+$\gg1/\log^2 Y$. This argument does not require computing an
+exceptional character.
+
+The integral bordered matrix
+\[
+ M=\begin{pmatrix}Q&X\\X^{\mathsf T}&(2m+b)/\Delta\end{pmatrix}
+\]
+has squarefree determinant $d=2m$ and signature $(4,2)$ by the
+Schur complement. The discriminant group $M^{-1}\Z^6/\Z^6$ is
+cyclic of order $d$. Smith form gives a generator whose squared
+pairing is $\mu/d\bmod\Z$ with $\mu$ a unit. Assign to each odd
+$P_i\mid m$ its nonsquare probe; that probe has $(m/\ell_i)=-1$
+and $(\ell_i/P_j)=-1$ precisely at $j=i$ by reciprocity. Put
+$A=\prod_{(\mu/P_i)=-1}\ell_i$. Since $(-2/\ell_i)=-1$, compute
+$c^2=-d\bmod A$ at the known probes, using $c=0$ if $A=1$. The
+positive Gram matrix
+\[
+ S=\begin{pmatrix}A&c\\c&(c^2+d)/A\end{pmatrix}
+\]
+has determinant $d$. Its second dual coordinate has pairing $A/d$
+and generates the discriminant group. Compute $z^2A=\mu\bmod d$
+at the known primes, including the trivial unit residue at two.
+In the discriminant of $M\oplus(-S)$ adjoin the graph of the cyclic
+identification given by $z$. Its generator has integral self-pairing
+and pairs integrally with the original lattice. HNF therefore gives an
+integral overlattice of index $d$, determinant one and signature $(4,4)$.
+
+An indefinite unimodular lattice of signature $(j,j)$ splits over
+$\Q$ by the classification of indefinite unimodular forms. To find the
+split directions, take a rational congruence diagonalizing its Gram
+$T$, replace diagonal entries by their absolute values, and undo the
+congruence. The positive majorant $T_+$ has determinant one and
+$|T(v,w)|\le\|v\|_{T_+}\|w\|_{T_+}$. Reduce $T_+$ by LLL.
+If its first vector is isotropic for $T$ use it. Otherwise its
+$T_+$-squared length is at least one, by integrality. The LLL
+inequalities then bound all Gram--Schmidt lengths below by fixed
+positive constants. Their product is one, giving fixed upper
+bounds also. Size reduction bounds the entries of $T$ in this
+basis by constants, so exhaustive search for a null vector
+takes bounded work on this finite set of split forms. A primitive
+integral null vector has an integral vector pairing to one with
+it. These span a unimodular plane with unimodular orthogonal
+complement of signature $(j-1,j-1)$. Repetition yields four
+independent mutually orthogonal null vectors. Their span intersects
+the original dimension-five subspace in dimension at least
+$4+5-8=1$. Solving this linear intersection and undoing the
+changes gives the desired zero. All remaining matrices have fixed
+dimension. The changes from diagonalization and LLL, and the
+fixed number of B\'ezout and HNF operations, have entries of height
+$H^{O(1)}$: for LLL this follows from the reduced length bounds
+and the polynomial bounds on the eigenvalues of $T_+$ and its
+inverse. The prime searches also operate on $O(\log H)$-bit
+integers. This proves the stated bounds.
+\end{proof}
+
 \begin{thebibliography}{99}
 \bibitem{aem} L. M. Adleman, D. R. Estes, and K. S. McCurley,
 \emph{Solving bivariate quadratic congruences in random polynomial time},
@@ -1792,102 +2387,39 @@ Theorem 4.9, three-square theorem.
 \bibitem{shoup} V. Shoup, \emph{A Computational Introduction to
 Number Theory and Algebra}, version 2.1, Section 12.5.3.
 \url{https://www.shoup.net/ntb/ntb-v2_1.pdf}.
-\bibitem{torus} Research archive, \emph{Joint Polynomial Tilts of
-Native Residual Norm Tori}.
-\archivelink{research/2026-12-11-native-recovery/sources/joint-polynomial-tilts-of-native-residual-norm-tori-discussion.md}{Archived source and proof}.
-\bibitem{filter} Research archive, \emph{A Rational Critical-Trace
-Filter and Its Two Normalization Interfaces}.
-\archivelink{research/2026-12-11-native-recovery/sources/a-rational-critical-trace-filter-and-its-two-normalization-interfaces-discussion.md}{Archived source and proof}.
-\bibitem{compression} Research archive, \emph{Promised Native One-Row
-Compressions and Private Root Recovery}.
-\archivelink{research/2026-12-11-native-recovery/sources/promised-native-one-row-compressions-and-private-root-recovery-discussion.md}{Archived source and proof}.
-\bibitem{normlift} Research archive, \emph{Exact Native Quaternion
-Normalizers from Smooth Quinary Targets}.
-\archivelink{research/2026-12-11-native-recovery/sources/exact-native-quaternion-normalizers-from-smooth-quinary-targets-discussion.md}{Archived source and proof}.
-\bibitem{repair} Research archive, \emph{Ramified Congruence Conditions
-on Binary Hermitian Unit Vectors}, section on arbitrary smooth targets.
-\archivelink{research/2026-12-11-native-recovery/sources/ramified-congruence-conditions-on-binary-hermitian-unit-vectors-discussion.md}{Archived source and proof}.
-\bibitem{quinary} Research archive, \emph{Five-Variable Isotropy from a
-Two-Prime Border and a Binary Discriminant Form}.
-\archivelink{research/2026-12-11-native-recovery/sources/five-variable-isotropy-from-a-two-prime-border-and-a-binary-discriminant-form-discussion.md}{Archived source and proof}.
-\bibitem{core} Semiprime Research Project,
-\emph{Conditional Relation Acquisition and Probabilistic Semiprime Factorization}, Sections 2--9, 24, 247 and 249,
-and update MS420.
-\archivelink{manuscript/conditional-annihilators-and-feedback.md}{Reference manuscript}.
-\bibitem{relations} Semiprime Research Project,
-\archivelink{notes/sprint-relations.md}{Relation completion from sample-selected exponents}.
-\bibitem{batch} Semiprime Research Project,
-\archivelink{notes/sprint-sources.md}{Batch completion from accepted relations};
-\archivelink{notes/polynomial-reduction.md}{conditional expected-polynomial reduction}.
-\bibitem{native} Semiprime Research Project,
-\archivelink{manuscript/native-quaternion-sources-and-factor-recovery.tex}{Native Quaternion Sources and Factor Recovery},
-earlier technical edition, Sections 2--4.1.
 \bibitem{ge} G. Ge, \emph{Recognizing Units in Number Fields},
 \emph{Mathematics of Computation} \textbf{63} (1994), 377--387,
 \href{https://doi.org/10.1090/S0025-5718-1994-1242057-X}{Sections 2 and 5}.
-\bibitem{idealrefine} Semiprime Research Project,
-\archivelink{notes/gcd-free-ideal-refinement.md}{Gcd-free ideal refinement for pooled partial rows}.
-\bibitem{pool} Semiprime Research Project,
-\archivelink{notes/pooled-ideal-valuation-kernel.md}{The valuation kernel of pooled partial rows}.
-\bibitem{descent} Semiprime Research Project,
-\archivelink{notes/gentry-harmonic-complete-descent.md}{Complete descent with small modular squares and a canonical rational divisor}.
-\bibitem{interval} Semiprime Research Project,
-\archivelink{research/2026-12-11-193303-369496Z-hourly-caa563304315/factoring-from-any-square-root-in-a-short-random-interval.md}{Factoring from any square root in a short random interval},
-Sections 1--2.
-\bibitem{affinerelations} Semiprime Research Project,
-\emph{Positive Affine Relations with Prescribed Divisors and
-Protected Square Roots}, research note, 11 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/57c411fb41fe844348e20058475dfd67247eb244/research/2026-12-11-231330-454531Z-hourly-2fe4ba96d4df/positive-affine-relations-with-prescribed-divisors-and-protected-square-roots.md}{Archived statement and proof}, Sections 1--5.
 \bibitem{cremonarusin} J. E. Cremona and D. Rusin,
 \emph{Efficient Solution of Rational Conics}, Sections 2.2 and 2.6.
 \url{https://johncremona.github.io/papers/conics.pdf}.
-\bibitem{signedconic} Semiprime Research Project,
-\emph{Short Representations of a Signed Input from Marked Prime Ratios},
-research note, 11 December 2026, Sections 1--3.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/f0a0741379a3dacb3c23c7cec8c7d683b2bf5c73/research/2026-12-11-234423-044140Z-hourly-c323c68cdc6e/short-representations-of-a-signed-input-from-marked-prime-ratios.md}{Archived statement and proof}.
+\bibitem{four} P. Pollack and E. Trevi\~no,
+\emph{Finding the Four Squares in Lagrange's Theorem},
+Integers \textbf{18A} (2018), A15.
+\url{https://www.pollack-math.net/finding4squares.pdf}.
+\bibitem{gtprogressions} B. Green and T. Tao,
+\href{https://arxiv.org/abs/math/0404188}{The primes contain arbitrarily long arithmetic progressions},
+\emph{Ann. of Math.} 167 (2008), 481--547, Theorem 3.5 and Section 11.
+\bibitem{ecdivision} L. Halbeisen and N. Hungerb\"uhler,
+\href{https://people.math.ethz.ch/~halorenz/publications/pdf/div2.pdf}{Halving formulae for points on elliptic curves},
+Theorem 1 and Corollary 2.
+\bibitem{ecclassbound} H. W. Lenstra, Jr.,
+\href{https://annals.math.princeton.edu/1987/126-3/p09}{Factoring integers with elliptic curves},
+\emph{Ann. of Math.} 126 (1987), 649--673, Proposition 1.9.
+\bibitem{eccoppersmith} D. Coppersmith,
+\href{https://doi.org/10.1007/s001459900030}{Small solutions to polynomial equations, and low exponent RSA vulnerabilities},
+\emph{J. Cryptology} 10 (1997), 233--260, Theorem 1.
+\bibitem{ecpointcount} R. Schoof,
+\href{https://doi.org/10.1090/S0025-5718-1985-0777280-6}{Elliptic curves over finite fields and the computation of square roots mod $p$},
+\emph{Math. Comp.} 44 (1985), 483--494.
+\bibitem{ecbook} J. H. Silverman,
+\href{https://doi.org/10.1007/978-0-387-09494-6}{The arithmetic of elliptic curves},
+2nd ed., Graduate Texts in Mathematics 106, Springer, 2009, Chapters IV and VII.
 
-\bibitem{quinaryprimitive} Semiprime Research Project,
-\emph{Primitive Quinary Zeros Before and After Minimization at the Input},
-research note, 12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a1222224a27027f1347350edf2958bb3d6afbee2/research/2026-12-12-002511-025600Z-hourly-7f689589768f/primitive-quinary-sampling-before-and-after-native-minimization.md}{Archived statement and proof}.
-
-\bibitem{quinarycomponents} Semiprime Research Project,
-\emph{Finite Isometry Groups and Uniform Planes on a Minimized Quinary Form},
-research note, 12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/684b9f04e3d6be9a236457c76ecbf444732817ab/research/2026-12-12-004640-544616Z-hourly-2cb97c312f48/finite-isometry-components-and-uniform-planes-on-a-minimized-quinary-form.md}{Archived statement and proof}.
-
-\bibitem{rationalnativelift} Semiprime Research Project,
-\emph{Rational Realization of Liftable Finite Isometries and Isotropic Planes},
-research note, 12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/11fcec02bb5bc76e0dc5e51d1751595e9c1851ae/research/2026-12-12-005414-595659Z-hourly-35516061b3ef/rational-realization-of-liftable-native-isometries-and-isotropic-planes.md}{Archived statement and proof}.
-\bibitem{commonreduced} Semiprime Research Project,
-\emph{A Common Denominator for Independently Marked Complementary Fractions},
-research note, 12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/413cda510bad32d545e938bb128f2ed148c8c835/research/2026-12-12-010003-311575Z-hourly-73f01f5ef723/common-denominators-for-independently-marked-complementary-fractions.md}{Archived statement and proof}.
-
-\bibitem{cyclicseed} Semiprime Research Project,
-\emph{Factoring from a cyclic elliptic reading at its own seed},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/728a6706514ec476a3fcddcf2b05dc41466dcd21/research/2026-12-12-011702-281323Z-hourly-bfff26a60ec5/factoring-from-a-cyclic-elliptic-reading-at-its-own-seed.md}{Archived source and proof}.
-\bibitem{seedorders} Semiprime Research Project,
-\emph{Prepared scalar multiples and elliptic seed return counts},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/8266334085115a2191b368a6cb9c87c03e907c4a/research/2026-12-12-012001-127235Z-hourly-f605edb469f3/prepared-scalar-multiples-and-elliptic-seed-return-counts.md}{Archived source and proof}.
-\bibitem{fixedellbin} Semiprime Research Project,
-\emph{Factoring from unit bits of fixed elliptic central binomials},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/a341e3de0b6e8444423fd79764562d8b624d2da8/research/2026-12-12-012553-021228Z-hourly-f662a9b334cb/factoring-from-unit-bits-of-fixed-elliptic-central-binomials.md}{Archived source and proof}.
-\bibitem{haarelliptic} Semiprime Research Project,
-\emph{Exact Haar products of elliptic complements and half-size prime pairs},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/22f6e8b64bbc865b9577cdb5a14b06af71617826/research/2026-12-12-014626-656879Z-hourly-e90c19ea99ce/exact-haar-products-of-elliptic-complements-and-half-size-prime-pairs.md}{Archived source and proof}.
-\bibitem{jointelliptichaar} Semiprime Research Project,
-\emph{Joint elliptic square products and prime stars at every odd modulus},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/b57336795bd99d68e589e77cb0d10c756cf395c2/research/2026-12-12-015237-693492Z-hourly-b16a2ed0ca34/joint-elliptic-square-products-and-prime-stars-at-every-odd-modulus.md}{Archived source and proof}.
-\bibitem{primeprogressionroots} Semiprime Research Project,
-\emph{Two independently signed square roots from three primes in arithmetic progression},
-12 December 2026.
-\href{https://github.com/sashakolpakov/wimmelbilder/blob/5fe9d8930ac60f84e372b447541e9e9ecc45e89c/research/2026-12-12-015329-437524Z-hourly-6ea307bf1666/two-independent-square-roots-from-three-primes-in-arithmetic-progression.md}{Archived source and proof}.
+\bibitem{castel} P. Castel, \emph{Solving quadratic equations in dimension 5 or more
+without factoring}, The Open Book Series \textbf{1} (2013), 213--233.
+\href{https://doi.org/10.2140/obs.2013.1.213}{doi:10.2140/obs.2013.1.213}.
+\bibitem{tz} J. Thorner and A. Zaman, \emph{Refinements to the prime number theorem for arithmetic progressions}, Mathematische Zeitschrift \textbf{306} (2024), article 54.
+\href{https://doi.org/10.1007/s00209-023-03414-3}{doi:10.1007/s00209-023-03414-3}.
 \end{thebibliography}
 \end{document}

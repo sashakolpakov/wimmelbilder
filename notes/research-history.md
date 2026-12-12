@@ -765,7 +765,7 @@ At a fixed width, canonical scale-three corrections reduce to two polynomials of
 
 The actual prefix queries now have an explicit diagonal quotient. Each reached cut adds at most one unresolved direction; after a positive upper branch, at most two remain before the next answer. The next probability theorem must bound the paid cost of acquiring a useful relation in this state. A base-five extension also supplies exact quarter-prefix and periodic multiscale readouts.
 
-The [manuscript](../manuscript/conditional-annihilators-and-feedback.md) contains the mathematical development. The [critical path](crown-jewel-critical-path.md) specifies the full route to the unconditional theorem and the remaining construction, and the [complexity table](complexity-for-blake.md) separates established bounds from their remaining hypotheses.
+The [technical paper](../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) presents the relation-acquisition results. The [critical path](crown-jewel-critical-path.md) specifies the full route to the unconditional theorem and the remaining construction, and the [complexity table](complexity-for-blake.md) separates established bounds from their remaining hypotheses.
 
 ### Repository
 

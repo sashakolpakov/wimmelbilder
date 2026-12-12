@@ -223,8 +223,7 @@ It does not bound how many prefixes survive, the work of other orders,
 semantic equivalences between different descriptors, or any other
 factoring algorithm.
 
-Section 33 of the [manuscript](../manuscript/conditional-annihilators-and-feedback.md)
-adds a survival argument under the stronger conditions
+The survival bound uses the stronger conditions
 \(b+1\le t\) and \(2t+2\le\min(\alpha,\beta)\), without extra pins.
 All \(2^{t-1}\) odd prefix pairs satisfying
 \(xy\equiv N\pmod{2^t}\) survive constant-only pruning. Together with

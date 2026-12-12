@@ -261,8 +261,7 @@ python3 code/reverse_moment_contraction.py checks --output code/results/reverse-
 
 Both suites are bounded small controls. They introduce no new large-input
 factoring results. The theoretical low-interleaved residual-state bound
-appears in Section 33 of the
-[manuscript](../manuscript/conditional-annihilators-and-feedback.md).
+is described in the [carry-window analysis](../notes/carry-window-counter.md).
 
 ## Affine case inference and sampled directions
 

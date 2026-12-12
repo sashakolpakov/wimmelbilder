@@ -109,7 +109,7 @@ shared-DAG implementation and machine costs remain ordinary arguments.
 
 The current source target is more quantitative. [Local collision mass](local-collision-mass.md) has the checked identity $s=A+B-2Q$ and sufficient lower bound $s\ge|A-B|$ for two independent draws from an arbitrary joint local law. Uniform-marginal coupling and polynomial-cost rejection have explicit limits for this fixed pair event. [Norm-one torus sources](torus-local-concentration.md) supply an exact public sampler, complete fixed-power conditioning laws, and exact coefficient/readout probabilities. At $E=N+1$, the negative-character filter is erased from the powered-output distribution; raw gcd exits have a separate exact full-attempt formula. A public source with the needed inverse-polynomial local concentration remains unconstructed.
 
-The [manuscript](../manuscript/conditional-annihilators-and-feedback.md) is theoretical. Numerical runs and their outcomes are retained in working notes and saved data, outside that manuscript. The critical-path review distinguishes explicit polynomial-size graph covers from succinct covers and does not impose an explicit-expansion bound on the latter.
+The [technical paper](../manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) presents the mathematical results. Numerical runs and their outcomes are retained in working notes and saved data, outside that manuscript. The critical-path review distinguishes explicit polynomial-size graph covers from succinct covers and does not impose an explicit-expansion bound on the latter.
 
 ## Weighted search and the counting target
 

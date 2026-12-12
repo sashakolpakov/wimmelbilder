@@ -1299,8 +1299,7 @@ $b+1\le t$ and $2t+2\le\min(\alpha,\beta)$, the completed uncapped counter
 visits at least $2^{t-1}$ distinct nonterminal states. Odd prefix pairs
 satisfying the product congruence modulo $2^t$ survive constant pruning,
 and odd linear/quadratic window coefficients recover both prefixes from
-the canonical key. The full argument is in
-[the manuscript, Section 33](../manuscript/conditional-annihilators-and-feedback.md#33-literal-carry-window-restriction-and-a-prefix-state-bound).
+the canonical key. See the [carry-window analysis](carry-window-counter.md) for the hypotheses and the prefix-recovery argument.
 This is exponential for balanced lengths once the displayed conditions
 hold. It is not a lower bound for other orders, stronger algebraic
 simplifications, capped direct-factor attempts or factoring in general.
