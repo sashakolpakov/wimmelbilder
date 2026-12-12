@@ -1,0 +1,3 @@
+# Additional registration for exactly scaled terminal gaps
+
+Before running this separate check, fix native moduli 25,35,49,77,125,175 and separately use the scale factors n,11,17 at each input. Every scale factor has least prime at least the native least prime. Enumerate the fine rank cells of (n-q)c using an integer rank index; verify the actual two terminal gaps by independent divisor lists. Compare the common-rank pair to the complete Cartesian enumeration of a first site and an independent uniform digit in [0,c), including all endpoints of rank cells and uniqueness. Report numbers of tested configurations and fine cells. The factor-revealing fixed-upper source remains unchanged.
