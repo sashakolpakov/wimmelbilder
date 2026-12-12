@@ -3754,6 +3754,40 @@ The off-zero-band estimator is bounded by \(O(\Delta^{-1}\log P)\) on
 each draw, with \(\log P=O(\log^2 N)\), so only the ensemble mean of the
 one-sided low-frequency reading would be needed for this test.
 
+\paragraph{One factored numerator and the odd-square correction.}
+Write \(X=\lfloor\sqrt N\rfloor\), \(Q=8N\), \(J=32N\).
+Draw a uniform factored \(R\le JQ\), require \((R,Q)=1\), and put
+\(s=Q+[R^{-1}]_Q\). Requiring \(s\) prime and \(s\nmid R\) gives, in
+expected polynomial bit time, a fully factored \(H=Rs<4096N^3\) with
+\(H\equiv1\bmod Q\) and zero complete character mean. At an odd
+denominator \(x\), a complete progression contributes zero when a prime
+outside \(N\) occurs to odd order. Otherwise it contributes the product
+of \(1-1/\ell\) over the external primes dividing \(x\). Consequently,
+subtracting \(B(A)=\sum_{a\le A,\,a\ {\rm odd}}\varphi(a)/a\), with
+\(A=\lfloor\sqrt y\rfloor\), separates prefixes \(y\) before the least
+prime of \(N\) from those containing it. A centered M\"obius sum on
+dyadic factored draws computes \(B(A)\) to fixed absolute error in
+expected polynomial bit time. The endpoint corrections
+\(B(A)-4A/\pi^2\) are \(+0.404,-0.200,+0.401\) for
+\(A=257,4096,10007\), respectively. The unfiltered law gave the predicted
+threshold in all 110 prefixes checked on four inputs, including prime
+powers and \(5\cdot131\).
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a9d7db9e759ad520db8923ff9dac4bc9f46ae595/research/2026-12-12-075839-762950Z-hourly-d1961cb49170/calibrating-odd-square-contributions-in-jacobi-prefix-means.md}{Odd-square calibration, periodic marks and exact checks}.
+
+For this single character the period has \(O(\log N)\) bits.
+The complementary frequency band already has a bounded estimator. A
+constant-absolute-error estimate for the remaining signed low-frequency
+mean in the identity class would suffice for divisor recovery. Two
+related low-frequency readings can be priced with the same
+complementary-band estimator, namely a reference conditioned only modulo eight,
+and the difference between two prescribed unit classes whose ratio is a
+supplied square modulo \(N\). The reference has the universal square
+background; the two prescribed classes agree on every complete local
+mean. In the identity class the native nonsquare terms survive. An exact
+filtered-law check on seven inputs covered all 56 prefixes. The largest
+error against the complete mean was \(10/48033\).
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/8483ba2841959c6f14bee3181d81fb7ec4fecde5/research/2026-12-12-080406-318231Z-hourly-9551260808a4/a-single-factored-jacobi-numerator-in-the-identity-class.md}{Single factored numerator, signed estimates and finite tests}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
