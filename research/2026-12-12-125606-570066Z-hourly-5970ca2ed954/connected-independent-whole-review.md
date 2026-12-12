@@ -1,0 +1,9 @@
+# Independent proof review and bracket checks
+
+Reviewed by the connected-relations research worker, Thanksgiving 2026.
+
+I read all 10,577 bytes of factoring-from-quadratic-mean-square-readings-with-exceptional-cutoffs.md, SHA-256 1336d2e1c414c950e9c3c764c05c5999e88726af6e856e0d6adcd4007a7a917b. The ranked divisor subtraction counts one coprime operand per uninformative pair even at repeated native prime powers. The positive odd exponent can bring the required ratio from [1,2n] into [1/3,3], within the available budget. The two inserted large primes make the modulus a nonsquare for every native composite.
+
+On the stopping bracket the larger operand advances by at most T+sqrt(2 J_3 T). The bound is uniform down to the first above-threshold integer. In the stated parameter range the two known prime labels occupy opposite operands and the larger operand is the last multiple of its label at the upper cutoff. Exact division and native gcd verify every exit. Conditional on the pad, distinct sorted pairs yield distinct moduli with equal probability. Dividing the exceptional-pair budget by the prime-pair population and then by T gives the factor H_0^(2−γ)Y^(−2γ) times logarithms. Every fresh middle third still has order T possible integers under any search history reaching it. Amplification and the union bound are valid with the stated independent coins and uniform runtime cap.
+
+My fresh execution of check.py reproduced results.json, SHA-256 71fa24e0b3aa5784abddd0fb725072beda3b5439d4d934d2309bfd6c475c4e9d. A separate exact checker under /tmp/semiprime-stripped-first-alias-windows tested 45 last-multiple brackets using seven native residuals and the auxiliary primes 1,000,003 and 1,000,033. In each case the larger operand occurred among the two candidates and verified by division. That separate check concerns the endpoint algebra. Neither finite test establishes the oracle's exceptional-count assumption. Whole proof and replay pass.
