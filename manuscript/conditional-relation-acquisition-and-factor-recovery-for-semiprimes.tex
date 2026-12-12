@@ -3673,6 +3673,72 @@ a native prime of weight one, a direct partial inversion retaining the backgroun
 remaining frequencies at the factoring target cost is open.\enspace
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/ee7d1dfe25dff64fe766986ab41af5a628ffebd1/research/2026-12-12-071530-757910Z-hourly-588e0cf3114e/fourier-sampling-for-the-soft-jacobi-factor-panel.md}{Fourier sampling, sharp intervals and a Gaussian coordinate sum}.
 
+\paragraph{Coprime row components and global frequency bands.}
+Put \(X=\lfloor\sqrt N\rfloor\) and \(T=\lfloor\sqrt N/8\rfloor\).
+Rejecting shared prime factors when a row \(R_i b_i c_i\) is drawn
+makes all \(3m\) written components pairwise coprime in expected
+polynomial bit work. A sieved Burgess estimate preserves the
+least-prime sign test conditional on every earlier row. For these
+panels a Cartesian packet of \(2F+1\) consecutive marked frequencies
+per component can be summed jointly over the odd sites of a physical
+interval by extracting a common additive phase and summing polynomial
+moments of the offsets. The bit cost is polynomial in \(F,\log N\) and the
+precision. For an interval of \(W\) integers the packet contributes
+at most \(W2^{-m}(1+(2F+1)^3/T)^m\) in absolute value. For
+\(m=C\log N\) with \(C\) sufficiently large, even
+\(L_N[1/4,O(1)]\) such packets of target-cost width contribute \(o(1)\)
+to a window containing a prime of weight one. Two finite rows gave
+agreement on 534,164 full-row coefficients.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/35d88d69ba6a2a7cd0059e91a6d73362dbcba67c/research/2026-12-12-072121-420278Z-hourly-f9ad4ba21541/pairwise-coprime-jacobi-probes-and-common-center-windows.md}{Coprime acquisition, packet bounds and finite checks}.
+
+For a global angular arc of width \(\delta\asymp1/X\), use the odd
+period \(\prod_i H_i\) and retain the odd sites of the physical
+interval. Reserve two endpoint primes \(p,q\) from one active row.
+After all other coordinates are fixed, the arc selects
+\(n=\delta pq+O(1)\asymp T\) consecutive residues modulo \(pq\).
+Every prescribed Legendre sign pair occupies
+\(n\varphi(pq)/(4pq)+O(T^{7/8+o(1)})\) sites. This yields an exact
+expected-polynomial-time sampler of either Fourier coefficient sign
+under absolute or squared magnitudes. The thinning corrects for the
+one-site variation in \(n\). A finite example gives exactly \(1/60\)
+at each negative frequency after correction. On a central arc the positive and negative
+real contributions each have absolute mass
+\(\gg\delta W_o2^{-m}(T-1)^m\), where \(W_o\) counts odd sites in
+the physical interval. Their difference still requires fine signed
+summation.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/dbdb222031d6af67f3a9774fe35754b8df756be0/research/2026-12-12-073547-274407Z-hourly-61b9b89c8444/sampling-both-fourier-signs-in-a-short-angular-band.md}{Sign-conditioned sampling and exact point probabilities}.
+
+Write \(L=\lceil\log_2(2N)\rceil\). Screening each factored \(R_i\)
+to have \(O(\log L)\) distinct primes preserves expected polynomial
+acquisition and the sign test. For any rational arc, its Fourier power and its
+cross term between two sign choices with relative shift \(h\) can then
+be evaluated deterministically to error \(2^{-b}\) times the full-period
+energy. The work is polynomial in \(L\) and the
+written endpoints for \(b=O(L)\) and \(|h|\le N^{O(1)}\).
+For small row subsets the method counts multiples of divisors in
+the arc. For larger subsets the private prime coordinates give a
+uniform arc-discrepancy bound. A full-period FFT on two finite rows
+checked 448 cross terms to within \(4.10\times10^{-16}\).
+At every frequency the individual power
+is identical for all sign choices, although their physical values at
+\(1\) can differ by one.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/0b4bb155a0ad3f87ba4a8698317207bf9885b67d/research/2026-12-12-073650-955417Z-hourly-c81cdacce3ed/fine-fourier-band-grams-for-translated-jacobi-panels.md}{Band energies and cross terms for translated panels}.
+
+For a signed reading take the even-site weight to be zero on the full
+period \(P=8\prod_i H_i\). In a contiguous band at angular distance
+\(\Delta\) from zero, summation by parts expresses the window term
+as the expectation of a weighted difference of two physical values.
+A dyadic sampling envelope gives absolute error \(\varepsilon\) at
+constant confidence with
+\(O(\Delta^{-2}\varepsilon^{-2}\log^2(2P))\) evaluations, regardless
+of the lengths of either interval. For \(D=L_N[1/4,O(1)]\) the
+complement of the frequencies within \(1/D\) of zero is thus
+affordable at constant error. The DC term is explicit. By conjugate
+symmetry only one real signed arc on the positive side of zero remains
+to determine each prefix to the accuracy needed for the least-prime
+test. Its evaluation at the target cost remains open.\enspace
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a2759da2e8820cd758c20e9bf5a837368d2263de/research/2026-12-12-073600-372027Z-hourly-e585c160e10e/sharp-global-frequency-bands-of-a-jacobi-interval-reading.md}{Endpoint estimator, low-frequency reduction and finite checks}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
