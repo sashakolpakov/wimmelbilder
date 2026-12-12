@@ -2694,6 +2694,36 @@ its signs. The expected frequency of a proper coordinate gcd or another
 factor-revealing comparison is still required for an all-input factoring
 bound. \href{https://github.com/sashakolpakov/wimmelbilder/tree/076a2359e761d44c3dde568859da425a413ebf42/research/2026-12-12-034144-513875Z-hourly-1820f8783c43}{Prime-rectangle proof, progression obstructions and checks}.
 
+At the quarter budget one can select many rectangles simultaneously.
+Write \(Q_N=(\log N)^{1/4}(\log\log(3N))^{3/4}\). For every sufficiently
+large odd \(N\), expected work \(\exp(O(Q_N))\) constructs a connected
+graph of prime triples with the same horizontal step and the same ordered
+residues modulo \(4N\). Each edge supplies the three ordinary conic
+points above. Inside a block of \(M=2^{\Theta(Q_N)}\) consecutive
+positions, join two valid centers when their position difference is a
+positive square. An independent set has at most \(r(M)\) vertices.
+Successive minimum-degree deletion therefore finds a component of
+minimum degree \(\exp(\Omega(Q_N))\) under the fixed-power estimate for
+\(r(M)/M\), or \(\exp(\Omega(\sqrt{Q_N}))\) under the Green--Sawhney
+estimate. \href{https://github.com/sashakolpakov/wimmelbilder/blob/41507a7e5e91ae428fa0bf294f824030df2bcdde/research/2026-12-12-034847-925580Z-hourly-4180c58fb4ae/dense-graphs-of-prime-rectangles-at-the-quarter-budget.md}{Dense-graph construction}.
+
+For an outer conic \(P'x^2-Py^2=\kappa z^2\), set
+\(D=\kappa P(x-y)(x+y)\equiv z^2\pmod N\). On unit records, gcd
+refinement and integer square roots compute the exact space of positive
+square products among the signed \(D\)'s in polynomial time. On this
+space the comparison of the two modular square roots is multiplicative
+up to a global sign, so testing a basis detects every mixed sign
+available from these records. A fixed numerical study extended 28
+lower prime triples at three moduli through 229,292 trials. The 351
+prime extensions gave 702 primitive points. Of the upper rows, 350
+extended beyond the original census height ceiling. A coordinate exposed a
+proper divisor at 76 points in 73 extensions, and one further point
+had a coordinate divisible by the full modulus. The 625 points with
+all three coordinates invertible produced no square dependency, either
+in the 56 fixed-lower-prime groups or in the three groups pooled by
+modulus. The incidence under the graph sampler remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/fbb8c995baa517fa1201d9d478de71c9c907c54c/research/2026-12-12-035514-756091Z-hourly-d350cfd52827/signed-square-dependencies-on-a-fixed-sample-of-shared-prime-rows.md}{Protocol, exact ranks and independent replay}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
