@@ -1,0 +1,5 @@
+# Jackson-kernel address control
+
+Registered before code and numerical computation for this control. The modulus n, the least native prime p, and B=floor(sqrt(n)/2) are used to grade the forward law. The output interface itself requires only a uniform address and the complete-period word sampler.
+
+For n=9,15,21,25,35,49,77,121,143,221,289, compare all p native residue classes by exact arithmetic in the n-th cyclotomic field. At every j compute the fourth power of the absolute finite Fourier sum directly at the word of roots of unity indexed by j, group by j modulo p and require that every sum equals (n/p)(2B³+B)/3. Check every residue of the address signal and the native coset by cyclic permutation. Count configurations. Separately pin the trinomial energy and the frequency-support separation algebraically on the two squared inputs 257² and (2⁶¹−1)². No fast point counter, large-kernel random draws or runtime extrapolation is part of this test. This is supplementary to the separately registered physical-word check.

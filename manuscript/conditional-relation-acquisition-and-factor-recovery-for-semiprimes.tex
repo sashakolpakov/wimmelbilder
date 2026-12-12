@@ -9423,6 +9423,80 @@ At a separately prescribed prime \(\ell\), acquisition of
 207 one-ratio conditional laws, 4,164 two-ratio laws with 556,896
 zero-fill records, and seven choices of the neutral modulus.
 
+\paragraph{Sampling characters at the least prime divisor.}
+Let \(p\) be the least prime divisor of an odd composite \(n\).
+A single hidden \(T\) uniform modulo \(p\) determines the signs
+\(\chi_p(T-a_i)\) at written shifts with pairwise differences coprime
+to \(n\). Replace every zero by an independent fair sign. These
+observations have an exact sampler on input \(n\) alone, even if the
+next shift depends on preceding signs. For \(k\) observations its
+expected bit cost is \(2^{O(k)}\) times a polynomial in the input
+length. For fixed shifts, a system of parity queries of rank \(r\)
+costs \(2^{O(r)}\operatorname{poly}(k,\log n)\) after reducing
+the shifts. In particular one parity of a long list has polynomial
+expected cost.
+
+For each nonempty subset \(S\), the corresponding sign moment is
+\(p^{-1}\sum_z\chi_p(\prod_{i\in S}(z-a_i))\). Its absolute
+value is at most \((|S|-1)/\sqrt p\). Fourier inversion bounds the
+relative error of every word against fair signs by \(B/\sqrt p\),
+where \(B=k2^k\) for the whole word and \(B=k2^r\) for the parity
+outputs. A single random ticket opens an initial segment of dyadic
+factor-search ranges. A range reaching \(R\) opens with probability
+\(O(\min(1,B/\sqrt R))\). The factorial product tree tests that range
+in \(\sqrt R\operatorname{poly}(\log n)\) work. When the search reaches
+\(p\), subtract the fair mass already emitted on the other branch and
+sample from the remaining exact masses. For large \(p\), Harvey's
+Frobenius computation evaluates each needed character sum in
+\(\sqrt p\operatorname{poly}(k,\log n)\) bit operations. The
+Hasse--Weil bound identifies its integer trace from the residue modulo
+\(p\). For small \(p\) direct summation suffices.
+\href{https://arxiv.org/pdf/math/0610973}{Harvey, Theorem~1} and
+\href{https://doi.org/10.1137/S0097539704443793}{Bostan, Gaudry and Schost}.
+
+The fixed-list sampler also handles actual zeros. On a supplied
+progression of \(m\) addresses with unit step modulo \(n\), at most
+\(p-1\) addresses remain after the complete cycles modulo \(p\).
+Correcting that remainder costs at most
+\(O(\min(1,\sqrt n/m)n^{1/4}\operatorname{poly}(\log n))\) in
+additional expected work. This permits any prescribed nonempty residue
+bin of a unit modulus \(h\le n^{1/4}\exp(O(Q_n))\) for a canonical
+address in \([0,n)\), when \(k=O(Q_n)\). On balanced semiprimes the
+complete-cycle reports over \(\exp(O(Q_n))\) fresh such batches differ
+from fair answers by at most \(n^{-1/4+o(1)}\) in total variation.
+Using complete factorization only on the outer correction branch
+also covers every prescribed progression of length
+\(m\ge n^{1/2+\varepsilon}\), for fixed \(\varepsilon>0\), at the
+quarter-scale expected cost.
+\href{https://math.dartmouth.edu/~carlp/PDF/paper85.pdf}{Lenstra and
+Pomerance, Theorem~10.5}.
+
+A blurred public address can locate the same integer \(X\) to
+\(O(\sqrt n)\) root-mean-square circular error while leaving its
+residue modulo \(p\) exactly uniform. Take
+\(D=\lfloor\sqrt n/2\rfloor\) and independent noise \(E\) of mass
+proportional to \(\lvert\sum_{a=0}^{D-1}e^{2\pi iaE/n}\rvert^4\).
+Its Fourier support ends at \(2(D-1)<n/p\), below every nonconstant
+frequency coming from the native prime. Thus \(Z=X+E\bmod n\) is
+uniform and independent of the native field address. Even at a
+prescribed \(Z\) the complete-period sampler applies. For balanced
+semiprimes the localization order is optimal under this independence
+condition. On a distinct-prime semiprime, independent gated samples
+of the two raw local vectors also give the joint law of the raw signs
+at the least prime and the filled Jacobi signs at the same hidden
+integer. Rejection permits any attainable prescribed Jacobi word in
+\(2^{O(k)}\operatorname{poly}(\log n)\) expected bit operations.
+Finding \(p\) on every input with adequate probability remains open.
+
+The reference implementation used trial search and explicit field
+counts on 18 input and word-length pairs. Of 1,482 possible random
+tickets, 538 found the least prime and 944 emitted fair signs. Mixing
+the exact branch probabilities reproduced the physical word law on
+every input. The finite tests also verified 64 changes of variables
+and 69,898 conditional field cells. Direct cyclotomic arithmetic
+checked exact independence for 12,007 blurred-address and native-residue
+pairs across eleven composite moduli.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

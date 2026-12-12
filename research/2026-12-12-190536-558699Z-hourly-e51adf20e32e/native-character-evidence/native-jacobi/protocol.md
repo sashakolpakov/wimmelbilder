@@ -1,0 +1,5 @@
+# Same-integer Jacobi and native field checks
+
+Register before implementation. For pairs (3,5), (5,7), (7,11), (11,17), (17,67) and (19,71) and shifts 0,1 and 0,1,2, enumerate canonical integers X modulo pq. Compute the complete joint histogram of the raw p-character word and the independently zero-filled Jacobi word. Compare to the exact product of independently computed raw p and q word histograms, including every prescribed attainable Jacobi panel and the full joint masses, checking impossible words as well. As a second exact test, for p=257,q=521 check the larger-prime branch at k=2 for every dyadic ticket. Reconstruct all raw q residual masses from their exact figures on this finite field. Test costs here refer only to a small rational implementation, without the asymptotic point-counting routines.
+
+Pre-run amendment after writing the formulas: the gate is identically open for q=521. Include q=4099 with the same smaller prime to exercise partial-opening and restore the complete verified law. This addition preceded both executions.

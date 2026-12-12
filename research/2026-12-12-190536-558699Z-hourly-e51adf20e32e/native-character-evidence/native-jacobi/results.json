@@ -1,0 +1,116 @@
+{
+  "joint": [
+    {
+      "full_mass_cells": 12,
+      "k": 2,
+      "p": 3,
+      "physical_fill_records": 60,
+      "positive_Jacobi_words": 4,
+      "q": 5
+    },
+    {
+      "full_mass_cells": 24,
+      "k": 3,
+      "p": 3,
+      "physical_fill_records": 120,
+      "positive_Jacobi_words": 8,
+      "q": 5
+    },
+    {
+      "full_mass_cells": 20,
+      "k": 2,
+      "p": 5,
+      "physical_fill_records": 140,
+      "positive_Jacobi_words": 4,
+      "q": 7
+    },
+    {
+      "full_mass_cells": 40,
+      "k": 3,
+      "p": 5,
+      "physical_fill_records": 280,
+      "positive_Jacobi_words": 8,
+      "q": 7
+    },
+    {
+      "full_mass_cells": 24,
+      "k": 2,
+      "p": 7,
+      "physical_fill_records": 308,
+      "positive_Jacobi_words": 4,
+      "q": 11
+    },
+    {
+      "full_mass_cells": 56,
+      "k": 3,
+      "p": 7,
+      "physical_fill_records": 616,
+      "positive_Jacobi_words": 8,
+      "q": 11
+    },
+    {
+      "full_mass_cells": 24,
+      "k": 2,
+      "p": 11,
+      "physical_fill_records": 748,
+      "positive_Jacobi_words": 4,
+      "q": 17
+    },
+    {
+      "full_mass_cells": 88,
+      "k": 3,
+      "p": 11,
+      "physical_fill_records": 1496,
+      "positive_Jacobi_words": 8,
+      "q": 17
+    },
+    {
+      "full_mass_cells": 24,
+      "k": 2,
+      "p": 17,
+      "physical_fill_records": 4556,
+      "positive_Jacobi_words": 4,
+      "q": 67
+    },
+    {
+      "full_mass_cells": 80,
+      "k": 3,
+      "p": 17,
+      "physical_fill_records": 9112,
+      "positive_Jacobi_words": 8,
+      "q": 67
+    },
+    {
+      "full_mass_cells": 24,
+      "k": 2,
+      "p": 19,
+      "physical_fill_records": 5396,
+      "positive_Jacobi_words": 4,
+      "q": 71
+    },
+    {
+      "full_mass_cells": 88,
+      "k": 3,
+      "p": 19,
+      "physical_fill_records": 10792,
+      "positive_Jacobi_words": 8,
+      "q": 71
+    }
+  ],
+  "larger_prime": [
+    {
+      "find": 16,
+      "p": 257,
+      "q": 521,
+      "repair": 16,
+      "tickets": 16
+    },
+    {
+      "find": 32,
+      "p": 257,
+      "q": 4099,
+      "repair": 16,
+      "tickets": 64
+    }
+  ]
+}

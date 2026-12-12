@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "B": 1,
+      "address_class_pairs": 27,
+      "n": 9,
+      "native_classes": 3,
+      "p": 3,
+      "raw_coset_sum": 3
+    },
+    {
+      "B": 1,
+      "address_class_pairs": 45,
+      "n": 15,
+      "native_classes": 3,
+      "p": 3,
+      "raw_coset_sum": 5
+    },
+    {
+      "B": 2,
+      "address_class_pairs": 63,
+      "n": 21,
+      "native_classes": 3,
+      "p": 3,
+      "raw_coset_sum": 42
+    },
+    {
+      "B": 2,
+      "address_class_pairs": 125,
+      "n": 25,
+      "native_classes": 5,
+      "p": 5,
+      "raw_coset_sum": 30
+    },
+    {
+      "B": 2,
+      "address_class_pairs": 175,
+      "n": 35,
+      "native_classes": 5,
+      "p": 5,
+      "raw_coset_sum": 42
+    },
+    {
+      "B": 3,
+      "address_class_pairs": 343,
+      "n": 49,
+      "native_classes": 7,
+      "p": 7,
+      "raw_coset_sum": 133
+    },
+    {
+      "B": 4,
+      "address_class_pairs": 539,
+      "n": 77,
+      "native_classes": 7,
+      "p": 7,
+      "raw_coset_sum": 484
+    },
+    {
+      "B": 5,
+      "address_class_pairs": 1331,
+      "n": 121,
+      "native_classes": 11,
+      "p": 11,
+      "raw_coset_sum": 935
+    },
+    {
+      "B": 5,
+      "address_class_pairs": 1573,
+      "n": 143,
+      "native_classes": 11,
+      "p": 11,
+      "raw_coset_sum": 1105
+    },
+    {
+      "B": 7,
+      "address_class_pairs": 2873,
+      "n": 221,
+      "native_classes": 13,
+      "p": 13,
+      "raw_coset_sum": 3927
+    },
+    {
+      "B": 8,
+      "address_class_pairs": 4913,
+      "n": 289,
+      "native_classes": 17,
+      "p": 17,
+      "raw_coset_sum": 5848
+    }
+  ],
+  "checked_addresses": 1005,
+  "checked_pairs": 12007,
+  "squares": [
+    {
+      "cutoff": "254",
+      "energy": "1398144",
+      "n": "66049",
+      "p": "257"
+    },
+    {
+      "cutoff": "2305843009213693948",
+      "energy": "1021663693910592569580442026530374379295028804977688575",
+      "n": "5316911983139663487003542222693990401",
+      "p": "2305843009213693951"
+    }
+  ]
+}
