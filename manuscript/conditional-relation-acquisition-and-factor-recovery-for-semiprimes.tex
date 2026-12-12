@@ -3125,6 +3125,65 @@ in the same 17 fields. All four direct prime-ideal splits occurred on
 inputs the earlier uniform projected test had already recovered.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/2a9d354fc48bbc3031f5baa60b1971e84ed654dc/research/2026-12-12-054348-706813Z-hourly-8b226dcaf2fc/testing-prime-ideal-squares-on-twelve-matched-helper-fields-per-input.md}{Frozen selection rule, per-field records and independent replay}.
 
+\paragraph{Comparing word banks from public class squares.}
+For odd composite \(N\) coprime to six, after removing perfect powers,
+consider the two orders \(\mathbb Z[\sqrt{-2N}]\) and
+\(\mathbb Z[\sqrt{-6N}]\). Racing exact class samplers supplies uniform
+class squares and private native roots in expected polynomial bit time.
+Let \(A\) record the seed exponents of each word modulo two and let
+\(V\) record the words selected in each public comparison. Put
+\(d=\operatorname{rank}_{\mathbb F_2}(VA)\).
+A mixed sign on a zero-incidence combination gives a public factor.
+Otherwise the conditional split probability over the private lifts is
+\(1-2^{-d(\omega(N)-1)}\), including when \(N\) has repeated prime factors.
+
+There is also an exact polynomial-expected-time sampler for the public
+output of a single raw trial conditioned on a canonical norm \(t^2\)
+with \(t\le N^{1/4}\) and \((t,6N)=1\). It provides a private half with
+the original law further conditioned on inducing the ordinary root
+\([t]\). The unconditioned one-trial probability of acceptance with
+such a norm lies between constant multiples of
+\(2^{\omega(N)}N^{-1/4}/(\log N)^3\) and
+\(2^{\omega(N)}N^{-1/4}/\log N\).
+Restoring the full private-root law for this event is polynomial-time
+equivalent to factoring. A finite check in 20 orders verified all 832
+private halves of 44 eligible public ideals.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/56a2cd6de731a372820dedc2503bb8e1b7527a94/research/2026-12-12-055512-741295Z-hourly-cc1d163ad954/protected-native-roots-from-squared-ideal-classes.md}{Protected native roots, exact conditional sampling and comparison ranks}.
+
+For a semiprime and an odd conductor whose unramified prime factors
+are supplied, one can sample uniformly among the halves of a given
+square in the smaller order that extend to a specified base half.
+If the conductor has \(r\) distinct unramified prime factors, each base
+half has exactly \(2^r\) such lifts. The algorithm also handles a
+conductor \(N^j\) from its written integer value alone. Lifts above
+the same base half induce the same native sign after extension.
+A retained downstairs odd-half ladder of sufficient depth also yields
+the two-primary and odd components of any specified lift of the key.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/e6508ddc01299a46bc2addfadd50b0e36ed11553/research/2026-12-12-055843-195471Z-hourly-ff6de09e876e/lifting-specified-ideal-halves-through-quadratic-conductors.md}{Exact conductor fibers and sampling over a specified half}.
+
+There is a quantitative restriction on banks made from fresh raw
+class draws. Write \(L=\log N\) and
+\(Q=L^{1/4}(\log L)^{3/4}\). If trial division through
+\(\exp(bQ)\), for a sufficiently large fixed \(b\), gives no factor,
+consider an adaptive bank of \(\exp(O(Q))\) retained native-unit canonical leading
+coefficients from \(\exp(O(Q))\) expected raw trials in these two
+orders. Except with probability \(\exp(-\Omega(L/Q))\), each fresh
+norm introduces a prime of odd valuation absent from earlier retained
+norms. No nonempty subset then has square product. The estimate
+permits adaptive rejection and leaves comparisons formed from reused
+class words open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/6b66b4ff41ba8603fdaaab22966372363eb67603/research/2026-12-12-055901-292515Z-hourly-6e96b51760cb/square-norm-targets-and-fresh-prime-pivots-in-class-square-samples.md}{Fresh norm pivots and an order-five synchronized family}.
+
+On the twelve held inputs, two matched banks used 64 words per field,
+with successive doublings \(h^{2^j}\) or successive odd exponents
+\(h^{2j+1}\), \(0\le j<64\). On the recorded lifts each bank split four
+inputs, with a five-input union. A separate computation supplied only with the public
+keys rebuilt all 30 zero-incidence basis certificates and split all
+five inputs. The conditional variances of the input counts were zero
+and \(1/4\). Their union was fixed for every choice of lifts. All six
+64-bit inputs had zero dependency dimension in both banks.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/1fb96e09ed73505473576ccf45665092fd43959d/research/2026-12-12-054942-661328Z-hourly-adc0763c7b59/paired-word-banks-from-public-squares-of-uniform-ideal-classes.md}{Paired replay, public-only certificates and independent ideal arithmetic}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
