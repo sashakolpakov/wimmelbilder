@@ -1,0 +1,842 @@
+{
+  "counterexamples": {
+    "distant_different_base": [
+      {
+        "J": 4,
+        "deprojected": [
+          1,
+          15
+        ],
+        "original": [
+          3,
+          5
+        ],
+        "padded": [
+          59,
+          165
+        ],
+        "r": 11,
+        "s": 59,
+        "value": 112,
+        "w": 15
+      },
+      {
+        "J": 4,
+        "deprojected": [
+          1,
+          15
+        ],
+        "original": [
+          3,
+          5
+        ],
+        "padded": [
+          61,
+          165
+        ],
+        "r": 11,
+        "s": 61,
+        "value": 113,
+        "w": 15
+      },
+      {
+        "J": 4,
+        "deprojected": [
+          1,
+          15
+        ],
+        "original": [
+          3,
+          5
+        ],
+        "padded": [
+          67,
+          165
+        ],
+        "r": 11,
+        "s": 67,
+        "value": 116,
+        "w": 15
+      }
+    ],
+    "distant_wrong_round": [
+      {
+        "J": 2,
+        "deprojected": [
+          1,
+          3
+        ],
+        "original": [
+          1,
+          3
+        ],
+        "padded": [
+          17,
+          21
+        ],
+        "r": 7,
+        "s": 17,
+        "value": 19,
+        "w": 3
+      },
+      {
+        "J": 2,
+        "deprojected": [
+          1,
+          3
+        ],
+        "original": [
+          1,
+          3
+        ],
+        "padded": [
+          19,
+          21
+        ],
+        "r": 7,
+        "s": 19,
+        "value": 20,
+        "w": 3
+      },
+      {
+        "J": 2,
+        "deprojected": [
+          1,
+          3
+        ],
+        "original": [
+          1,
+          3
+        ],
+        "padded": [
+          21,
+          23
+        ],
+        "r": 7,
+        "s": 23,
+        "value": 22,
+        "w": 3
+      }
+    ],
+    "small_coprime_square": [
+      {
+        "J": 3,
+        "actual": 7,
+        "base": [
+          1,
+          5
+        ],
+        "padded": [
+          5,
+          9
+        ],
+        "r": 3,
+        "scaled": 9,
+        "w": 5
+      },
+      {
+        "J": 4,
+        "actual": 8,
+        "base": [
+          1,
+          7
+        ],
+        "padded": [
+          7,
+          9
+        ],
+        "r": 3,
+        "scaled": 12,
+        "w": 7
+      },
+      {
+        "J": 4,
+        "actual": 16,
+        "base": [
+          1,
+          7
+        ],
+        "padded": [
+          7,
+          25
+        ],
+        "r": 5,
+        "scaled": 20,
+        "w": 7
+      }
+    ],
+    "small_shared_prime_square": [
+      {
+        "J": 7,
+        "actual": 19,
+        "base": [
+          3,
+          11
+        ],
+        "padded": [
+          11,
+          27
+        ],
+        "r": 3,
+        "scaled": 21,
+        "w": 33
+      },
+      {
+        "J": 8,
+        "actual": 20,
+        "base": [
+          3,
+          13
+        ],
+        "padded": [
+          13,
+          27
+        ],
+        "r": 3,
+        "scaled": 24,
+        "w": 39
+      },
+      {
+        "J": 10,
+        "actual": 22,
+        "base": [
+          3,
+          17
+        ],
+        "padded": [
+          17,
+          27
+        ],
+        "r": 3,
+        "scaled": 30,
+        "w": 51
+      }
+    ]
+  },
+  "nearby": [
+    {
+      "G": 131072,
+      "H": 218,
+      "J": 4,
+      "acceptance": [
+        46399,
+        7152362
+      ],
+      "cells": 602,
+      "eligible_ordered": 185596,
+      "eligible_unordered": 92798,
+      "empty_cells": 0,
+      "full_checks": 864,
+      "max_gap": [
+        321,
+        131293
+      ],
+      "max_occupancy": 26,
+      "min_gap": [
+        3,
+        262109
+      ],
+      "min_occupancy": 7,
+      "one_pair_mass": [
+        1,
+        92798
+      ],
+      "padding": 164,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131236,
+      "t": 5,
+      "w": 15
+    },
+    {
+      "G": 131072,
+      "H": 187,
+      "J": 5,
+      "acceptance": [
+        158850,
+        24513269
+      ],
+      "cells": 701,
+      "eligible_ordered": 158850,
+      "eligible_unordered": 79425,
+      "empty_cells": 0,
+      "full_checks": 1016,
+      "max_gap": [
+        270,
+        131447
+      ],
+      "max_occupancy": 23,
+      "min_gap": [
+        3,
+        262109
+      ],
+      "min_occupancy": 6,
+      "one_pair_mass": [
+        1,
+        79425
+      ],
+      "padding": 15,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131087,
+      "t": 6,
+      "w": 21
+    },
+    {
+      "G": 131072,
+      "H": 163,
+      "J": 6,
+      "acceptance": [
+        137876,
+        21388045
+      ],
+      "cells": 805,
+      "eligible_ordered": 137876,
+      "eligible_unordered": 68938,
+      "empty_cells": 0,
+      "full_checks": 938,
+      "max_gap": [
+        240,
+        132541
+      ],
+      "max_occupancy": 22,
+      "min_gap": [
+        3,
+        196661
+      ],
+      "min_occupancy": 3,
+      "one_pair_mass": [
+        1,
+        68938
+      ],
+      "padding": 143,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131215,
+      "t": 7,
+      "w": 27
+    },
+    {
+      "G": 131072,
+      "H": 163,
+      "J": 6,
+      "acceptance": [
+        137876,
+        21388045
+      ],
+      "cells": 805,
+      "eligible_ordered": 137876,
+      "eligible_unordered": 68938,
+      "empty_cells": 0,
+      "full_checks": 938,
+      "max_gap": [
+        400,
+        132541
+      ],
+      "max_occupancy": 22,
+      "min_gap": [
+        5,
+        196661
+      ],
+      "min_occupancy": 3,
+      "one_pair_mass": [
+        1,
+        68938
+      ],
+      "padding": 143,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131215,
+      "t": 7,
+      "w": 35
+    },
+    {
+      "G": 131072,
+      "H": 145,
+      "J": 7,
+      "acceptance": [
+        61169,
+        9503300
+      ],
+      "cells": 904,
+      "eligible_ordered": 122338,
+      "eligible_unordered": 61169,
+      "empty_cells": 0,
+      "full_checks": 1093,
+      "max_gap": [
+        360,
+        131797
+      ],
+      "max_occupancy": 20,
+      "min_gap": [
+        5,
+        262109
+      ],
+      "min_occupancy": 4,
+      "one_pair_mass": [
+        1,
+        61169
+      ],
+      "padding": 8,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131080,
+      "t": 8,
+      "w": 45
+    },
+    {
+      "G": 131072,
+      "H": 131,
+      "J": 8,
+      "acceptance": [
+        109656,
+        17178161
+      ],
+      "cells": 1001,
+      "eligible_ordered": 109656,
+      "eligible_unordered": 54828,
+      "empty_cells": 0,
+      "full_checks": 1102,
+      "max_gap": [
+        448,
+        132383
+      ],
+      "max_occupancy": 17,
+      "min_gap": [
+        7,
+        262109
+      ],
+      "min_occupancy": 4,
+      "one_pair_mass": [
+        1,
+        54828
+      ],
+      "padding": 59,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131131,
+      "t": 9,
+      "w": 63
+    },
+    {
+      "G": 131072,
+      "H": 109,
+      "J": 10,
+      "acceptance": [
+        30196,
+        4764281
+      ],
+      "cells": 1203,
+      "eligible_ordered": 90588,
+      "eligible_unordered": 45294,
+      "empty_cells": 0,
+      "full_checks": 1278,
+      "max_gap": [
+        270,
+        134669
+      ],
+      "max_occupancy": 16,
+      "min_gap": [
+        5,
+        262109
+      ],
+      "min_occupancy": 2,
+      "one_pair_mass": [
+        1,
+        45294
+      ],
+      "padding": 55,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131127,
+      "t": 11,
+      "w": 75
+    },
+    {
+      "G": 131072,
+      "H": 119,
+      "J": 9,
+      "acceptance": [
+        49803,
+        7802711
+      ],
+      "cells": 1102,
+      "eligible_ordered": 99606,
+      "eligible_unordered": 49803,
+      "empty_cells": 0,
+      "full_checks": 1207,
+      "max_gap": [
+        406,
+        132383
+      ],
+      "max_occupancy": 17,
+      "min_gap": [
+        7,
+        262109
+      ],
+      "min_occupancy": 3,
+      "one_pair_mass": [
+        1,
+        49803
+      ],
+      "padding": 66,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131138,
+      "t": 10,
+      "w": 77
+    },
+    {
+      "G": 131072,
+      "H": 109,
+      "J": 10,
+      "acceptance": [
+        30196,
+        4764281
+      ],
+      "cells": 1203,
+      "eligible_ordered": 90588,
+      "eligible_unordered": 45294,
+      "empty_cells": 0,
+      "full_checks": 1278,
+      "max_gap": [
+        486,
+        134669
+      ],
+      "max_occupancy": 16,
+      "min_gap": [
+        9,
+        262109
+      ],
+      "min_occupancy": 2,
+      "one_pair_mass": [
+        1,
+        45294
+      ],
+      "padding": 55,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131127,
+      "t": 11,
+      "w": 99
+    },
+    {
+      "G": 131072,
+      "H": 100,
+      "J": 11,
+      "acceptance": [
+        41339,
+        6555000
+      ],
+      "cells": 1311,
+      "eligible_ordered": 82678,
+      "eligible_unordered": 41339,
+      "empty_cells": 0,
+      "full_checks": 1385,
+      "max_gap": [
+        343,
+        135173
+      ],
+      "max_occupancy": 14,
+      "min_gap": [
+        7,
+        262109
+      ],
+      "min_occupancy": 2,
+      "one_pair_mass": [
+        1,
+        41339
+      ],
+      "padding": 28,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131100,
+      "t": 12,
+      "w": 105
+    },
+    {
+      "G": 131072,
+      "H": 77,
+      "J": 15,
+      "acceptance": [
+        62600,
+        10097087
+      ],
+      "cells": 1703,
+      "eligible_ordered": 62600,
+      "eligible_unordered": 31300,
+      "empty_cells": 0,
+      "full_checks": 1719,
+      "max_gap": [
+        190,
+        131611
+      ],
+      "max_occupancy": 12,
+      "min_gap": [
+        5,
+        203459
+      ],
+      "min_occupancy": 1,
+      "one_pair_mass": [
+        1,
+        31300
+      ],
+      "padding": 59,
+      "primes": 10749,
+      "singleton_cells": 4,
+      "slots": 131131,
+      "t": 16,
+      "w": 125
+    },
+    {
+      "G": 131072,
+      "H": 81,
+      "J": 14,
+      "acceptance": [
+        66068,
+        10622259
+      ],
+      "cells": 1619,
+      "eligible_ordered": 66068,
+      "eligible_unordered": 33034,
+      "empty_cells": 0,
+      "full_checks": 1647,
+      "max_gap": [
+        280,
+        132287
+      ],
+      "max_occupancy": 12,
+      "min_gap": [
+        7,
+        196661
+      ],
+      "min_occupancy": 2,
+      "one_pair_mass": [
+        1,
+        33034
+      ],
+      "padding": 67,
+      "primes": 10749,
+      "singleton_cells": 0,
+      "slots": 131139,
+      "t": 15,
+      "w": 147
+    },
+    {
+      "G": 131072,
+      "H": 72,
+      "J": 16,
+      "acceptance": [
+        539,
+        87408
+      ],
+      "cells": 1821,
+      "eligible_ordered": 58212,
+      "eligible_unordered": 29106,
+      "empty_cells": 0,
+      "full_checks": 1844,
+      "max_gap": [
+        238,
+        131363
+      ],
+      "max_occupancy": 13,
+      "min_gap": [
+        7,
+        131111
+      ],
+      "min_occupancy": 1,
+      "one_pair_mass": [
+        1,
+        29106
+      ],
+      "padding": 40,
+      "primes": 10749,
+      "singleton_cells": 5,
+      "slots": 131112,
+      "t": 17,
+      "w": 175
+    },
+    {
+      "G": 131072,
+      "H": 65,
+      "J": 18,
+      "acceptance": [
+        4026,
+        655525
+      ],
+      "cells": 2017,
+      "eligible_ordered": 52338,
+      "eligible_unordered": 26169,
+      "empty_cells": 2,
+      "full_checks": 2011,
+      "max_gap": [
+        288,
+        132697
+      ],
+      "max_occupancy": 10,
+      "min_gap": [
+        9,
+        261167
+      ],
+      "min_occupancy": 0,
+      "one_pair_mass": [
+        1,
+        26169
+      ],
+      "padding": 33,
+      "primes": 10749,
+      "singleton_cells": 16,
+      "slots": 131105,
+      "t": 19,
+      "w": 243
+    },
+    {
+      "G": 131072,
+      "H": 65,
+      "J": 18,
+      "acceptance": [
+        4026,
+        655525
+      ],
+      "cells": 2017,
+      "eligible_ordered": 52338,
+      "eligible_unordered": 26169,
+      "empty_cells": 2,
+      "full_checks": 2011,
+      "max_gap": [
+        480,
+        132697
+      ],
+      "max_occupancy": 10,
+      "min_gap": [
+        15,
+        261167
+      ],
+      "min_occupancy": 0,
+      "one_pair_mass": [
+        1,
+        26169
+      ],
+      "padding": 33,
+      "primes": 10749,
+      "singleton_cells": 16,
+      "slots": 131105,
+      "t": 19,
+      "w": 315
+    },
+    {
+      "G": 131072,
+      "H": 52,
+      "J": 23,
+      "acceptance": [
+        20435,
+        3408392
+      ],
+      "cells": 2521,
+      "eligible_ordered": 40870,
+      "eligible_unordered": 20435,
+      "empty_cells": 9,
+      "full_checks": 2474,
+      "max_gap": [
+        275,
+        133673
+      ],
+      "max_occupancy": 10,
+      "min_gap": [
+        11,
+        258917
+      ],
+      "min_occupancy": 0,
+      "one_pair_mass": [
+        1,
+        20435
+      ],
+      "padding": 20,
+      "primes": 10749,
+      "singleton_cells": 50,
+      "slots": 131092,
+      "t": 24,
+      "w": 385
+    },
+    {
+      "G": 131072,
+      "H": 6,
+      "J": 216,
+      "acceptance": [
+        1153,
+        393228
+      ],
+      "cells": 21846,
+      "eligible_ordered": 2306,
+      "eligible_unordered": 1153,
+      "empty_cells": 12250,
+      "full_checks": 1153,
+      "max_gap": [
+        1,
+        131111
+      ],
+      "max_occupancy": 2,
+      "min_gap": [
+        1,
+        262109
+      ],
+      "min_occupancy": 0,
+      "one_pair_mass": [
+        1,
+        1153
+      ],
+      "padding": 4,
+      "primes": 10749,
+      "singleton_cells": 8443,
+      "slots": 131076,
+      "t": 217,
+      "w": 431
+    }
+  ],
+  "nearby_totals": {
+    "eligible_ordered": 1550384,
+    "exact_minima": 23958,
+    "inputs": 17,
+    "signed_perturbations": 47916
+  },
+  "protocol": "1b5e1e60acff7d655e370c0edecfda355cfdf8c56b8e101412c13417f8a68cf4",
+  "same_prime": {
+    "admissible_pairs": 485,
+    "endpoint_comparisons": 2425,
+    "higher_prime_powers": 4,
+    "inputs": 485,
+    "prime_inputs": 167
+  },
+  "split_boxes": [
+    {
+      "moduli": 0,
+      "n": 15,
+      "positive": 0
+    },
+    {
+      "moduli": 0,
+      "n": 27,
+      "positive": 0
+    },
+    {
+      "moduli": 0,
+      "n": 35,
+      "positive": 0
+    },
+    {
+      "moduli": 0,
+      "n": 45,
+      "positive": 0
+    },
+    {
+      "moduli": 0,
+      "n": 77,
+      "positive": 0
+    },
+    {
+      "moduli": 1,
+      "n": 105,
+      "positive": 0
+    }
+  ]
+}
