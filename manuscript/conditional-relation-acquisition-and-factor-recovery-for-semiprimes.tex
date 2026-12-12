@@ -7188,6 +7188,182 @@ fixed rule at singular curves or infinity. The two candidates
 this rule can use information outside the local hypotheses.
 Across all rules and inputs the largest ratio to the sufficient
 list-agreement threshold was \(0.00594750\).
+\subsection{Spatial increments of a trace over the modular idempotents}
+
+For odd \(n\), put \(Q(x)=x(x-1)\), \(g_b(x)=(-1)^{[x+b]_n}\),
+where \([\,\cdot\,]_n\) is the least nonnegative residue, and
+\(e_n(y)=\exp(2\pi i y/n)\). The mean over \(t\bmod n\) of
+\(Z_t(b)=\sum_{x\bmod n}g_b(x)e_n(tQ(x))\) is the trace
+\(T(b)=\sum_{Q(x)=0\bmod n}g_b(x)\). Computing one \(Z_t(b)\)
+to absolute error \(\epsilon\) takes polynomial bit work in
+\(\log n+\log(1/\epsilon)\): split the canonical parity at its wrap
+and apply \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v174-n2-p03-p.pdf\#page=2}{Hiary's incomplete quadratic sum algorithm}.
+At the central shift \(b_*=(n-1)/2\), reflection \(x\mapsto1-x\)
+preserves \(Q\) and reverses the parity of every pair apart from
+\(x=2^{-1}\). Hence \(Z_t(b_*)=e_n(-t/4)\) and \(T(b_*)=0\).
+An arithmetic progression of any binary length can be averaged at
+this shift by one geometric sum.
+
+At each shift only one residue wraps, so
+\(T(b+1)+T(b)=2{\bf1}_{Q(-b-1)=0\bmod n}\). It follows that
+\(\Delta_h(b)=(-1)^hT(b+h)-T(b)\) is twice an alternating
+root count in a physical interval of length \(h\), for
+\(1\le h\le n\). Listing roots of the translated monic quadratic
+in blocks of radius \(\lfloor\sqrt n/16\rfloor\) gives its exact
+value in \(O(1+h/\sqrt n)\operatorname{poly}(\log n)\) bit work,
+including both pieces of a wrapping interval. For \(n=pq\) with
+distinct odd primes, the same cost gives the complete, unnormalized
+second moment over uniform shifts:
+\[
+ n\,\mathbb E_b\Delta_h(b)^2=
+ 4\left[4h+2\sum_{1\le r<h}(h-r)(-1)^r c(r)\right],
+ \qquad c(r)=\#\{x:Q(x)=Q(x+r)=0\bmod n\}.
+\]
+The identity counts pairs of positions in the alternating sum.
+A supporting offset has, at each prime, one of the differences
+\(-1,0,1\). It is therefore a root of one of the three quadratics
+\((r-i)(r-j)\) for distinct labels \(i,j\) in this set. A zero
+local difference contributes two witnesses; either signed difference
+contributes one. Three root lists and gcds determine every term
+without the factorization. For \(h\le\min(p,q)-1\) the formula reduces
+to \(8(h+1)\) after multiplication by \(n\).
+At \(n=10403,\ h=120\), 30 LLL block calls found precisely the
+offsets 1 and 102, giving \(n\mathbb E_b\Delta_h^2=1112\).
+Direct calculation at all starting shifts agreed, as did all 517
+length checks on distinct-prime semiprimes through 81.
+
+A single short progression cannot reproduce this trace at every
+shift. For \(t=a+dj,\ 0\le j<H\), take weights \(\sum_jw_j=1\)
+and \(V=\sum_j|w_j|\), fixed across the physical queries. Write
+\(K(v)=\sum_jw_j e_n((a+dj)v)\). If
+\[
+ (4096HV^2)^{-1}>\min(p,q)^{-1/2}+4/n ,
+\]
+some \(b\) has real error exceeding \(0.8\). Indeed, take periodic
+triangular functions \(B_\delta(y)=(1-\|y\|/\delta)_+\) at
+\(av/n,dv/n\), of widths \(1/(64V),1/(64VH)\).
+Their Fourier coefficients are nonnegative and sum to one. The
+product's mean over residues is at least the product of the widths;
+replacing \(v\) by \(Q(x)\) changes it by at most
+\(\min(p,q)^{-1/2}\) by the complete quadratic Gauss bound.
+Removing the four roots costs at most \(4/n\). At a remaining
+point inside both supports \(\lvert K(Q(x))-1\rvert<\pi/16\).
+The adjacent real errors at \(b=-x-1,b+1\) sum to \(2\Re K(Q(x))\),
+proving the claim. It concerns one fixed progression; its weights
+cannot be chosen afresh at each queried shift.
+
+\subsection{The mean square at a prescribed quadratic multiplier}
+
+Replace \(Q(x)\) by \(Q_a(x)=x(x-a)\) in \(Z_t(b)\), for any
+\(a\bmod n\). With \(d=\gcd(t,n),\ m=n/d\), the whole spatial
+correlation has the exact value
+\[
+ \mathbb E_b Z_t(b+c)\overline{Z_t(b)}=m\,\rho_m(c),
+ \qquad \rho_m(c)=(-1)^{[c]_m}\bigl(1-2[c]_m/m\bigr).
+\]
+Indeed \(\rho_n(c)\) is the mean parity product obtained by counting
+wraps. In the expanded square put \(x=y+r\). The \(y\)-sum vanishes
+unless \(m\mid r\), and then equals \(n\). There are \(d\) lifts
+of each residue modulo \(m\); their alternating signs sum to the
+canonical parity at that residue. Folding the two parity factors
+thus gives \(\sum_{j<d}\rho_n(c+jm)=\rho_m(c)/d\).
+In particular \(m\) is the complete zero-lag energy at specified
+\(t\), for every odd modulus. Averaging over \(t\) gives
+\[
+ S(n)=\mathbb E_{t,b}|Z_t(b)|^2=\frac{J(n)}n,\qquad
+ J(n)=\sum_{m\mid n}m\varphi(m),\qquad
+ J(p^e)=\frac{p^{2e+1}+1}{p+1}.
+\]
+Here \(\varphi(m)\) counts the multipliers of additive order \(m\).
+The local formula and multiplicativity give \(S\) exactly from the
+factorization. Conversely, absolute error one for \(S\) suffices
+for complete factorization with expected polynomial additional work.
+
+To prove the converse, strip \(2,3,5\), and take two inputs
+\(w=n,n^2\). For each choose a power \(u\) of three in
+\([8w,24w)\). Since \(S(u)\ge3u/4\), multiplication of the
+reading at \(uw\) by \(w/S(u)\) recovers \(J(w)\) by rounding.
+If \(p^e\parallel n\) with \(3\nmid e\), then \(e\) or \(2e\)
+is one modulo three. Thus \(K=J(n)J(n^2)\) contains
+\(\Phi_6(p)=p^2-p+1\): when \(j=1\bmod3\),
+\((X^{2j+1}+1)/(X+1)\) contains \(\Phi_6(X)\).
+For completeness, at \(p\) a random irreducible quadratic and
+irreducible cubic give the tensor algebra \(\mathbb F_{p^6}\).
+Products of nonzero elements from the two subfields have index
+\(\Phi_6(p)\), so the \(K\)-th power of any tensor has matrix
+rank at most one there. At every other prime \(\ell\) we have
+\(\ell-1\nmid K\), since \(K\) is odd. Two split polynomials give
+independent evaluation coordinates. Four nonzero entries in a
+minor have independent powered values in a group of size at
+least two, so the minor is nonzero with conditional probability
+at least one half. These local polynomial types have absolute
+positive probabilities after the small primes are stripped, with distinct roots in the split case.
+A gcd of all minors separates the two components with constant
+probability. This is the cyclotomic subfield mechanism
+of \cite{cyclobs}.
+
+Replace each proper separating gcd \(d'\) of a block \(b\) by
+\(\gcd(b,(d')^{\lceil\log_2 n\rceil})\) to retain complete native
+powers. Recognize prime powers directly, set aside exact cubes,
+and use the same \(K\) on the remaining blocks. The cube root of
+the product set aside is at most \(n^{1/3}\). Repeating there
+makes the sum of the bit lengths of \emph{all} padded queries
+\(O(\log n)\). What remains to be acquired is the mean over \(t\).
+For balanced \(n=pq\), a uniform \(t\) has a proper gcd with
+probability \((p+q-2)/n\); the energy at every unit \(t\) equals \(n\).
+
+For independent uniform multipliers \(t,u\) there is a distinct
+target on an odd semiprime. Subtract the two public roots by
+setting \(Y_t(b)=Z_t(b)-g_b(0)-g_b(a)\) for unit \(a\).
+For either mixed square root \(v^2=1\bmod n,\ v\ne\pm1\), the
+two remaining roots differ by \(av\). Independent orthogonality gives
+\[
+ \mathbb E_{b,t,u}Y_t(b)\overline{Y_u(b)}
+ =2+2\rho_n(av)=4-8\left\|[(a/2)v]_n/n\right\|.
+\]
+For \(a=2\) an error \(\epsilon\) therefore places the folded
+representative of \(v\) in a width \(O(1+n\epsilon)\) interval.
+The quadratic-root windows used above recover a verified factor
+in \(O(1+\sqrt n\,\epsilon)\operatorname{poly}(\log n)\) further work.
+
+One family with different multipliers does admit a complete
+evaluation. Let \(B_c(t,u)=\mathbb E_b Z_t(b+c)\overline{Z_u(b)}\).
+For unit \(t,u\) with \(u^{-1}-t^{-1}=h\bmod n\), completion of the
+square in each Fourier coefficient gives
+\[
+ \left(\frac{tu}{n}\right)e_n((t-u)a^2/4) B_c(t,u)
+ =n\sum_{k\bmod n}|\widehat g_n(k)|^2 e_n(hk^2/4+ck),
+ \qquad \widehat g_n(k)=\frac{2}{n(1+e_n(-k))}.
+\]
+The left side is constant for every such pair, including a random
+admissible pair. The right side is computable to error \(2^{-b}\)
+in \(\operatorname{poly}(b+\log n)\) bit operations. Indeed its
+real amplitude is \(1/[n\sin^2(\pi z/(2n))]\), \(z=|n-2k|\).
+Split \(z\) into \(O(\log n)\) dyadic ranges \([D,\min(2D,n)]\).
+On the complex disk of radius \(3D/4\) about each range midpoint,
+the amplitude is \(O(n/D^2)\), since the real part of \(z\)
+lies between \(D/4\) and \(2n-D/4\). The Taylor series on the
+range has geometric remainder ratio at most \(2/3\), so degree
+\(O(b+\log n)\) suffices for error \(2^{-b}/(2n)\) per term.
+Taylor coefficients are computed by sine-series arithmetic and
+series inversion at the midpoint. Converting from the scaled
+coordinate to normalized powers of the integer summation index
+costs \(O(b+\log n)\) guard bits. Hiary's marked quadratic-sum
+algorithm then evaluates each term of the polynomial-weighted
+sum. The original multiplier-dependent phase and Jacobi sign
+are still required for the uncompensated average.
+
+
+A finite replay compared 2,493 spatial correlations and 3,060
+compensated reciprocal-lag pairs by exact cyclotomic arithmetic,
+including repeated prime powers. It recovered the integers in
+336 perturbed padding checks, using a larger padding factor and
+smaller perturbation than the theorem permits. In the
+degree-three by degree-two field tensor over \(\mathbb F_5\), every
+one of the 15,625 elements had all its two-row minors vanish after
+powering by \(\Phi_6(5)\). These tests measure the local identities;
+they do not estimate the double mean at an unfactored input.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
