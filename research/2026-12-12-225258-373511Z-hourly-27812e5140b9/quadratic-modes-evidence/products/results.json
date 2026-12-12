@@ -1,0 +1,94 @@
+{
+  "products": {
+    "cap_before_allocation": true,
+    "edge": 432,
+    "large": [
+      {
+        "K": 1048575,
+        "n": 1022117,
+        "result": [
+          355754,
+          506183
+        ],
+        "work": {
+          "base_polynomial_products": 30561,
+          "dyadic_polynomial_coefficient_count": 0,
+          "evaluation_points": 1023,
+          "maximum_polynomial_degree": 1024,
+          "monic_remainders": 2046,
+          "quadratic_polynomial_products": 10187,
+          "truncated_products": 6097
+        }
+      },
+      {
+        "K": 65517,
+        "n": 392318858461667547569595655490009919272404068553904357377,
+        "result": [
+          16123452589622925007405700229856453571239462846755729434,
+          305650766295506447513434204305372423582634578492155049444
+        ],
+        "work": {
+          "base_polynomial_products": 7545,
+          "dyadic_polynomial_coefficient_count": 0,
+          "evaluation_points": 255,
+          "maximum_polynomial_degree": 256,
+          "monic_remainders": 510,
+          "quadratic_polynomial_products": 2515,
+          "truncated_products": 1497
+        }
+      }
+    ],
+    "random": 800,
+    "round63_coordinates": 96
+  },
+  "thresholds": {
+    "all_panel_sha256": "2a37904b027877271982adb4fe4d7bdc90584cc2fc3cf71922c1bd1b2e0b8f94",
+    "firsts": {
+      "fixed/h=1/1": 26,
+      "fixed/h=1/3": 3,
+      "fixed/h=1/5": 4,
+      "fixed/h=1/absent": 19,
+      "fixed/h=2/1": 26,
+      "fixed/h=2/absent": 26,
+      "fixed/h=4/1": 26,
+      "fixed/h=4/absent": 26,
+      "random/h=1/1": 302,
+      "random/h=1/11": 86,
+      "random/h=1/13": 32,
+      "random/h=1/3": 144,
+      "random/h=1/5": 234,
+      "random/h=1/7": 89,
+      "random/h=1/9": 9,
+      "random/h=1/absent": 144,
+      "random/h=2/1": 302,
+      "random/h=2/11": 109,
+      "random/h=2/13": 40,
+      "random/h=2/3": 55,
+      "random/h=2/5": 223,
+      "random/h=2/7": 107,
+      "random/h=2/9": 15,
+      "random/h=2/absent": 189,
+      "random/h=4/1": 302,
+      "random/h=4/11": 116,
+      "random/h=4/13": 44,
+      "random/h=4/3": 49,
+      "random/h=4/5": 211,
+      "random/h=4/7": 108,
+      "random/h=4/absent": 210
+    },
+    "odd_prefix_comparisons": 32760,
+    "outcomes": {
+      "fixed/no hit": 26,
+      "fixed/no inert": 52,
+      "fixed/some zero component": 37,
+      "fixed/verification miss": 26,
+      "random/no hit": 210,
+      "random/no inert": 286,
+      "random/other verified divisor": 1,
+      "random/returned target": 527,
+      "random/some zero component": 688,
+      "random/verification miss": 302
+    },
+    "panels": 1092
+  }
+}

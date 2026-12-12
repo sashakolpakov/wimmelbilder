@@ -1,0 +1,6807 @@
+{
+  "all_assertions_passed": true,
+  "composite_outcomes": {
+    "h=3/absent_no_inert": 153,
+    "h=3/earlier_than_least_inert": 13,
+    "h=3/incidental_no_inert": 4,
+    "h=3/least_inert": 310,
+    "h=4/absent_no_inert": 153,
+    "h=4/earlier_than_least_inert": 13,
+    "h=4/incidental_no_inert": 4,
+    "h=4/least_inert": 310
+  },
+  "composite_records": 960,
+  "inert": [
+    {
+      "early_hit_upper_numerator": 7,
+      "first_row_early_hits": 5,
+      "first_row_high_order_count": 18,
+      "full_shortest_shell": {
+        "squared_norm": 26,
+        "vectors": [
+          [
+            -5,
+            1
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            1,
+            -5
+          ],
+          [
+            5,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 5,
+      "seeds": 25,
+      "two_bank_all_unit_pairs": 484,
+      "two_bank_full_pairs": 480,
+      "two_bank_full_probability": [
+        96,
+        125
+      ],
+      "two_bank_nonfull_unit_pairs": 4,
+      "unit_signature_counts": {
+        "1": 20,
+        "6": 2
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 7,
+      "first_row_early_hits": 5,
+      "first_row_high_order_count": 18,
+      "full_shortest_shell": {
+        "squared_norm": 26,
+        "vectors": [
+          [
+            -5,
+            1
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            1,
+            -5
+          ],
+          [
+            5,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 5,
+      "seeds": 25,
+      "two_bank_all_unit_pairs": 441,
+      "two_bank_full_pairs": 440,
+      "two_bank_full_probability": [
+        88,
+        125
+      ],
+      "two_bank_nonfull_unit_pairs": 1,
+      "unit_signature_counts": {
+        "1": 20,
+        "6": 1
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 9,
+      "first_row_early_hits": 9,
+      "first_row_high_order_count": 40,
+      "full_shortest_shell": {
+        "squared_norm": 50,
+        "vectors": [
+          [
+            -7,
+            1
+          ],
+          [
+            -1,
+            7
+          ],
+          [
+            1,
+            -7
+          ],
+          [
+            7,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 18,
+            "vectors": [
+              [
+                -3,
+                -3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            1
+          ]
+        },
+        {
+          "index": 8,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 7,
+      "seeds": 49,
+      "two_bank_all_unit_pairs": 2116,
+      "two_bank_full_pairs": 2064,
+      "two_bank_full_probability": [
+        2064,
+        2401
+      ],
+      "two_bank_nonfull_unit_pairs": 52,
+      "unit_signature_counts": {
+        "1": 36,
+        "2": 2,
+        "3": 4,
+        "8": 4
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 9,
+      "first_row_early_hits": 9,
+      "first_row_high_order_count": 40,
+      "full_shortest_shell": {
+        "squared_norm": 50,
+        "vectors": [
+          [
+            -7,
+            1
+          ],
+          [
+            -1,
+            7
+          ],
+          [
+            1,
+            -7
+          ],
+          [
+            7,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            1
+          ]
+        },
+        {
+          "index": 8,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 7,
+      "seeds": 49,
+      "two_bank_all_unit_pairs": 2025,
+      "two_bank_full_pairs": 2012,
+      "two_bank_full_probability": [
+        2012,
+        2401
+      ],
+      "two_bank_nonfull_unit_pairs": 13,
+      "unit_signature_counts": {
+        "1": 40,
+        "3": 2,
+        "8": 3
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 21,
+      "first_row_early_hits": 21,
+      "first_row_high_order_count": 100,
+      "full_shortest_shell": {
+        "squared_norm": 122,
+        "vectors": [
+          [
+            -11,
+            1
+          ],
+          [
+            -1,
+            11
+          ],
+          [
+            1,
+            -11
+          ],
+          [
+            11,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 50,
+            "vectors": [
+              [
+                -5,
+                -5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            4
+          ]
+        },
+        {
+          "index": 12,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 24,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 11,
+      "seeds": 121,
+      "two_bank_all_unit_pairs": 13924,
+      "two_bank_full_pairs": 13632,
+      "two_bank_full_probability": [
+        13632,
+        14641
+      ],
+      "two_bank_nonfull_unit_pairs": 292,
+      "unit_signature_counts": {
+        "1": 100,
+        "2": 8,
+        "3": 2,
+        "12": 7,
+        "24": 1
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 21,
+      "first_row_early_hits": 21,
+      "first_row_high_order_count": 100,
+      "full_shortest_shell": {
+        "squared_norm": 122,
+        "vectors": [
+          [
+            -11,
+            1
+          ],
+          [
+            -1,
+            11
+          ],
+          [
+            1,
+            -11
+          ],
+          [
+            11,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 50,
+            "vectors": [
+              [
+                -5,
+                -5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "index": 12,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 11,
+      "seeds": 121,
+      "two_bank_all_unit_pairs": 13689,
+      "two_bank_full_pairs": 13608,
+      "two_bank_full_probability": [
+        13608,
+        14641
+      ],
+      "two_bank_nonfull_unit_pairs": 81,
+      "unit_signature_counts": {
+        "1": 108,
+        "2": 2,
+        "12": 7
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 23,
+      "first_row_early_hits": 17,
+      "first_row_high_order_count": 146,
+      "full_shortest_shell": {
+        "squared_norm": 170,
+        "vectors": [
+          [
+            -13,
+            1
+          ],
+          [
+            -1,
+            13
+          ],
+          [
+            1,
+            -13
+          ],
+          [
+            13,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            5
+          ]
+        },
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            5,
+            5
+          ]
+        },
+        {
+          "index": 14,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 13,
+      "seeds": 169,
+      "two_bank_all_unit_pairs": 27556,
+      "two_bank_full_pairs": 27184,
+      "two_bank_full_probability": [
+        27184,
+        28561
+      ],
+      "two_bank_nonfull_unit_pairs": 372,
+      "unit_signature_counts": {
+        "1": 144,
+        "2": 4,
+        "3": 4,
+        "6": 4,
+        "14": 10
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 23,
+      "first_row_early_hits": 17,
+      "first_row_high_order_count": 146,
+      "full_shortest_shell": {
+        "squared_norm": 170,
+        "vectors": [
+          [
+            -13,
+            1
+          ],
+          [
+            -1,
+            13
+          ],
+          [
+            1,
+            -13
+          ],
+          [
+            13,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            5
+          ]
+        },
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            5,
+            5
+          ]
+        },
+        {
+          "index": 14,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 13,
+      "seeds": 169,
+      "two_bank_all_unit_pairs": 27225,
+      "two_bank_full_pairs": 27072,
+      "two_bank_full_probability": [
+        27072,
+        28561
+      ],
+      "two_bank_nonfull_unit_pairs": 153,
+      "unit_signature_counts": {
+        "1": 150,
+        "3": 4,
+        "6": 2,
+        "14": 9
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 31,
+      "first_row_early_hits": 25,
+      "first_row_high_order_count": 258,
+      "full_shortest_shell": {
+        "squared_norm": 290,
+        "vectors": [
+          [
+            -17,
+            1
+          ],
+          [
+            -1,
+            17
+          ],
+          [
+            1,
+            -17
+          ],
+          [
+            17,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 128,
+            "vectors": [
+              [
+                -8,
+                -8
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            5
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            2
+          ]
+        },
+        {
+          "index": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            8
+          ]
+        },
+        {
+          "index": 8,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            4
+          ]
+        },
+        {
+          "index": 18,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 17,
+      "seeds": 289,
+      "two_bank_all_unit_pairs": 81796,
+      "two_bank_full_pairs": 80064,
+      "two_bank_full_probability": [
+        80064,
+        83521
+      ],
+      "two_bank_nonfull_unit_pairs": 1732,
+      "unit_signature_counts": {
+        "1": 240,
+        "2": 16,
+        "3": 8,
+        "4": 4,
+        "8": 4,
+        "18": 14
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 31,
+      "first_row_early_hits": 25,
+      "first_row_high_order_count": 258,
+      "full_shortest_shell": {
+        "squared_norm": 290,
+        "vectors": [
+          [
+            -17,
+            1
+          ],
+          [
+            -1,
+            17
+          ],
+          [
+            1,
+            -17
+          ],
+          [
+            17,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 128,
+            "vectors": [
+              [
+                -8,
+                -8
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            7
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            2
+          ]
+        },
+        {
+          "index": 8,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            4
+          ]
+        },
+        {
+          "index": 18,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 17,
+      "seeds": 289,
+      "two_bank_all_unit_pairs": 81225,
+      "two_bank_full_pairs": 80728,
+      "two_bank_full_probability": [
+        80728,
+        83521
+      ],
+      "two_bank_nonfull_unit_pairs": 497,
+      "unit_signature_counts": {
+        "1": 262,
+        "2": 6,
+        "3": 2,
+        "8": 2,
+        "18": 13
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 45,
+      "first_row_early_hits": 37,
+      "first_row_high_order_count": 316,
+      "full_shortest_shell": {
+        "squared_norm": 362,
+        "vectors": [
+          [
+            -19,
+            1
+          ],
+          [
+            -1,
+            19
+          ],
+          [
+            1,
+            -19
+          ],
+          [
+            19,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 162,
+            "vectors": [
+              [
+                -9,
+                -9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            7
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            5
+          ]
+        },
+        {
+          "index": 5,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            18,
+            3
+          ]
+        },
+        {
+          "index": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 40,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 19,
+      "seeds": 361,
+      "two_bank_all_unit_pairs": 128164,
+      "two_bank_full_pairs": 125536,
+      "two_bank_full_probability": [
+        125536,
+        130321
+      ],
+      "two_bank_nonfull_unit_pairs": 2628,
+      "unit_signature_counts": {
+        "1": 292,
+        "2": 32,
+        "3": 16,
+        "5": 2,
+        "20": 14,
+        "40": 2
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 45,
+      "first_row_early_hits": 37,
+      "first_row_high_order_count": 316,
+      "full_shortest_shell": {
+        "squared_norm": 362,
+        "vectors": [
+          [
+            -19,
+            1
+          ],
+          [
+            -1,
+            19
+          ],
+          [
+            1,
+            -19
+          ],
+          [
+            19,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 162,
+            "vectors": [
+              [
+                -9,
+                -9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            7
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            5,
+            3
+          ]
+        },
+        {
+          "index": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 40,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 19,
+      "seeds": 361,
+      "two_bank_all_unit_pairs": 127449,
+      "two_bank_full_pairs": 126544,
+      "two_bank_full_probability": [
+        126544,
+        130321
+      ],
+      "two_bank_nonfull_unit_pairs": 905,
+      "unit_signature_counts": {
+        "1": 320,
+        "2": 14,
+        "3": 8,
+        "20": 14,
+        "40": 1
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 45,
+      "first_row_early_hits": 45,
+      "first_row_high_order_count": 484,
+      "full_shortest_shell": {
+        "squared_norm": 530,
+        "vectors": [
+          [
+            -23,
+            1
+          ],
+          [
+            -1,
+            23
+          ],
+          [
+            1,
+            -23
+          ],
+          [
+            23,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 242,
+            "vectors": [
+              [
+                -11,
+                -11
+              ],
+              [
+                11,
+                11
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            4
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 128,
+            "vectors": [
+              [
+                -8,
+                8
+              ],
+              [
+                8,
+                -8
+              ]
+            ]
+          },
+          "seed": [
+            8,
+            4
+          ]
+        },
+        {
+          "index": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            22,
+            3
+          ]
+        },
+        {
+          "index": 11,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            11
+          ]
+        },
+        {
+          "index": 24,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            0
+          ]
+        },
+        {
+          "index": 48,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 5,
+      "p": 23,
+      "seeds": 529,
+      "two_bank_all_unit_pairs": 276676,
+      "two_bank_full_pairs": 271344,
+      "two_bank_full_probability": [
+        271344,
+        279841
+      ],
+      "two_bank_nonfull_unit_pairs": 5332,
+      "unit_signature_counts": {
+        "1": 444,
+        "2": 40,
+        "3": 8,
+        "4": 8,
+        "6": 2,
+        "11": 4,
+        "24": 18,
+        "48": 2
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 45,
+      "first_row_early_hits": 45,
+      "first_row_high_order_count": 484,
+      "full_shortest_shell": {
+        "squared_norm": 530,
+        "vectors": [
+          [
+            -23,
+            1
+          ],
+          [
+            -1,
+            23
+          ],
+          [
+            1,
+            -23
+          ],
+          [
+            23,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 242,
+            "vectors": [
+              [
+                -11,
+                -11
+              ],
+              [
+                11,
+                11
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            11
+          ]
+        },
+        {
+          "index": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            1
+          ]
+        },
+        {
+          "index": 11,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            11
+          ]
+        },
+        {
+          "index": 24,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            0
+          ]
+        },
+        {
+          "index": 48,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 5,
+      "p": 23,
+      "seeds": 529,
+      "two_bank_all_unit_pairs": 275625,
+      "two_bank_full_pairs": 273940,
+      "two_bank_full_probability": [
+        273940,
+        279841
+      ],
+      "two_bank_nonfull_unit_pairs": 1685,
+      "unit_signature_counts": {
+        "1": 482,
+        "2": 20,
+        "4": 2,
+        "11": 2,
+        "24": 18,
+        "48": 1
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 85,
+      "first_row_early_hits": 65,
+      "first_row_high_order_count": 756,
+      "full_shortest_shell": {
+        "squared_norm": 842,
+        "vectors": [
+          [
+            -29,
+            1
+          ],
+          [
+            -1,
+            29
+          ],
+          [
+            1,
+            -29
+          ],
+          [
+            29,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 392,
+            "vectors": [
+              [
+                -14,
+                -14
+              ],
+              [
+                14,
+                14
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            2
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                10
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            1
+          ]
+        },
+        {
+          "index": 5,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            13,
+            5
+          ]
+        },
+        {
+          "index": 7,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "seed": [
+            5,
+            2
+          ]
+        },
+        {
+          "index": 30,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 60,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            0
+          ]
+        },
+        {
+          "index": 120,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            23,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 29,
+      "seeds": 841,
+      "two_bank_all_unit_pairs": 702244,
+      "two_bank_full_pairs": 690704,
+      "two_bank_full_probability": [
+        690704,
+        707281
+      ],
+      "two_bank_nonfull_unit_pairs": 11540,
+      "unit_signature_counts": {
+        "1": 708,
+        "2": 72,
+        "3": 20,
+        "5": 8,
+        "7": 4,
+        "30": 22,
+        "60": 3,
+        "120": 1
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 85,
+      "first_row_early_hits": 65,
+      "first_row_high_order_count": 756,
+      "full_shortest_shell": {
+        "squared_norm": 842,
+        "vectors": [
+          [
+            -29,
+            1
+          ],
+          [
+            -1,
+            29
+          ],
+          [
+            1,
+            -29
+          ],
+          [
+            29,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 392,
+            "vectors": [
+              [
+                -14,
+                -14
+              ],
+              [
+                14,
+                14
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            11
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                10
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          },
+          "seed": [
+            27,
+            1
+          ]
+        },
+        {
+          "index": 5,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            13,
+            5
+          ]
+        },
+        {
+          "index": 30,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 60,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 2,
+      "p": 29,
+      "seeds": 841,
+      "two_bank_all_unit_pairs": 700569,
+      "two_bank_full_pairs": 697440,
+      "two_bank_full_probability": [
+        697440,
+        707281
+      ],
+      "two_bank_nonfull_unit_pairs": 3129,
+      "unit_signature_counts": {
+        "1": 778,
+        "2": 28,
+        "3": 4,
+        "5": 2,
+        "30": 23,
+        "60": 2
+      },
+      "zero_banks": 4
+    },
+    {
+      "early_hit_upper_numerator": 65,
+      "first_row_early_hits": 65,
+      "first_row_high_order_count": 896,
+      "full_shortest_shell": {
+        "squared_norm": 962,
+        "vectors": [
+          [
+            -31,
+            1
+          ],
+          [
+            -1,
+            31
+          ],
+          [
+            1,
+            -31
+          ],
+          [
+            31,
+            -1
+          ]
+        ]
+      },
+      "h": 3,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 450,
+            "vectors": [
+              [
+                -15,
+                -15
+              ],
+              [
+                15,
+                15
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            4
+          ]
+        },
+        {
+          "index": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 128,
+            "vectors": [
+              [
+                -8,
+                8
+              ],
+              [
+                8,
+                -8
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            6
+          ]
+        },
+        {
+          "index": 5,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            12,
+            6
+          ]
+        },
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 50,
+            "vectors": [
+              [
+                -5,
+                -5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            4
+          ]
+        },
+        {
+          "index": 24,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            30,
+            14
+          ]
+        },
+        {
+          "index": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 64,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 31,
+      "seeds": 961,
+      "two_bank_all_unit_pairs": 917764,
+      "two_bank_full_pairs": 899648,
+      "two_bank_full_probability": [
+        899648,
+        923521
+      ],
+      "two_bank_nonfull_unit_pairs": 18116,
+      "unit_signature_counts": {
+        "1": 792,
+        "2": 72,
+        "3": 32,
+        "4": 8,
+        "5": 8,
+        "6": 16,
+        "24": 2,
+        "32": 25,
+        "64": 3
+      },
+      "zero_banks": 3
+    },
+    {
+      "early_hit_upper_numerator": 65,
+      "first_row_early_hits": 65,
+      "first_row_high_order_count": 896,
+      "full_shortest_shell": {
+        "squared_norm": 962,
+        "vectors": [
+          [
+            -31,
+            1
+          ],
+          [
+            -1,
+            31
+          ],
+          [
+            1,
+            -31
+          ],
+          [
+            31,
+            -1
+          ]
+        ]
+      },
+      "h": 4,
+      "nonfull_signature_examples": [
+        {
+          "index": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 450,
+            "vectors": [
+              [
+                -15,
+                -15
+              ],
+              [
+                15,
+                15
+              ]
+            ]
+          },
+          "seed": [
+            0,
+            14
+          ]
+        },
+        {
+          "index": 3,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            1
+          ]
+        },
+        {
+          "index": 6,
+          "repeated_bank_shell": {
+            "squared_norm": 50,
+            "vectors": [
+              [
+                -5,
+                -5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "seed": [
+            13,
+            8
+          ]
+        },
+        {
+          "index": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            0
+          ]
+        },
+        {
+          "index": 64,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            0
+          ]
+        }
+      ],
+      "nonresidue": 3,
+      "p": 31,
+      "seeds": 961,
+      "two_bank_all_unit_pairs": 915849,
+      "two_bank_full_pairs": 910060,
+      "two_bank_full_probability": [
+        910060,
+        923521
+      ],
+      "two_bank_nonfull_unit_pairs": 5789,
+      "unit_signature_counts": {
+        "1": 864,
+        "2": 38,
+        "3": 22,
+        "6": 6,
+        "32": 26,
+        "64": 1
+      },
+      "zero_banks": 4
+    }
+  ],
+  "legendre_words": [
+    {
+      "blocking_rows_checked": 48,
+      "collision_probability": [
+        1,
+        5
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 24,
+      "p": 5,
+      "walsh_square_sum": 16,
+      "walsh_upper_numerator": 100,
+      "word_collision_pairs": 5
+    },
+    {
+      "blocking_rows_checked": 64,
+      "collision_probability": [
+        1,
+        5
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 32,
+      "p": 5,
+      "walsh_square_sum": 16,
+      "walsh_upper_numerator": 464,
+      "word_collision_pairs": 5
+    },
+    {
+      "blocking_rows_checked": 90,
+      "collision_probability": [
+        1,
+        7
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 36,
+      "p": 7,
+      "walsh_square_sum": 32,
+      "walsh_upper_numerator": 112,
+      "word_collision_pairs": 7
+    },
+    {
+      "blocking_rows_checked": 120,
+      "collision_probability": [
+        1,
+        7
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 48,
+      "p": 7,
+      "walsh_square_sum": 48,
+      "walsh_upper_numerator": 472,
+      "word_collision_pairs": 7
+    },
+    {
+      "blocking_rows_checked": 210,
+      "collision_probability": [
+        1,
+        11
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 60,
+      "p": 11,
+      "walsh_square_sum": 64,
+      "walsh_upper_numerator": 215,
+      "word_collision_pairs": 11
+    },
+    {
+      "blocking_rows_checked": 280,
+      "collision_probability": [
+        1,
+        11
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 0,
+      "one_zero_blocking_rows": 80,
+      "p": 11,
+      "walsh_square_sum": 112,
+      "walsh_upper_numerator": 769,
+      "word_collision_pairs": 11
+    },
+    {
+      "blocking_rows_checked": 288,
+      "collision_probability": [
+        21,
+        169
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 8,
+      "one_zero_blocking_rows": 72,
+      "p": 13,
+      "walsh_square_sum": 144,
+      "walsh_upper_numerator": 251,
+      "word_collision_pairs": 21
+    },
+    {
+      "blocking_rows_checked": 384,
+      "collision_probability": [
+        15,
+        169
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 2,
+      "one_zero_blocking_rows": 96,
+      "p": 13,
+      "walsh_square_sum": 176,
+      "walsh_upper_numerator": 801,
+      "word_collision_pairs": 15
+    },
+    {
+      "blocking_rows_checked": 480,
+      "collision_probability": [
+        31,
+        289
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 14,
+      "one_zero_blocking_rows": 96,
+      "p": 17,
+      "walsh_square_sum": 224,
+      "walsh_upper_numerator": 416,
+      "word_collision_pairs": 31
+    },
+    {
+      "blocking_rows_checked": 640,
+      "collision_probability": [
+        21,
+        289
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 4,
+      "one_zero_blocking_rows": 128,
+      "p": 17,
+      "walsh_square_sum": 272,
+      "walsh_upper_numerator": 1208,
+      "word_collision_pairs": 21
+    },
+    {
+      "blocking_rows_checked": 594,
+      "collision_probability": [
+        35,
+        361
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 16,
+      "one_zero_blocking_rows": 108,
+      "p": 19,
+      "walsh_square_sum": 256,
+      "walsh_upper_numerator": 476,
+      "word_collision_pairs": 35
+    },
+    {
+      "blocking_rows_checked": 792,
+      "collision_probability": [
+        23,
+        361
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 4,
+      "one_zero_blocking_rows": 144,
+      "p": 19,
+      "walsh_square_sum": 304,
+      "walsh_upper_numerator": 1264,
+      "word_collision_pairs": 23
+    },
+    {
+      "blocking_rows_checked": 858,
+      "collision_probability": [
+        55,
+        529
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 32,
+      "one_zero_blocking_rows": 132,
+      "p": 23,
+      "walsh_square_sum": 416,
+      "walsh_upper_numerator": 620,
+      "word_collision_pairs": 55
+    },
+    {
+      "blocking_rows_checked": 1144,
+      "collision_probability": [
+        33,
+        529
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 10,
+      "one_zero_blocking_rows": 176,
+      "p": 23,
+      "walsh_square_sum": 464,
+      "walsh_upper_numerator": 1400,
+      "word_collision_pairs": 33
+    },
+    {
+      "blocking_rows_checked": 1344,
+      "collision_probability": [
+        101,
+        841
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 72,
+      "one_zero_blocking_rows": 168,
+      "p": 29,
+      "walsh_square_sum": 784,
+      "walsh_upper_numerator": 979,
+      "word_collision_pairs": 101
+    },
+    {
+      "blocking_rows_checked": 1792,
+      "collision_probability": [
+        57,
+        841
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 28,
+      "one_zero_blocking_rows": 224,
+      "p": 29,
+      "walsh_square_sum": 848,
+      "walsh_upper_numerator": 2045,
+      "word_collision_pairs": 57
+    },
+    {
+      "blocking_rows_checked": 1530,
+      "collision_probability": [
+        103,
+        961
+      ],
+      "h": 3,
+      "offdiagonal_collision_pairs": 72,
+      "one_zero_blocking_rows": 180,
+      "p": 31,
+      "walsh_square_sum": 800,
+      "walsh_upper_numerator": 1087,
+      "word_collision_pairs": 103
+    },
+    {
+      "blocking_rows_checked": 2040,
+      "collision_probability": [
+        59,
+        961
+      ],
+      "h": 4,
+      "offdiagonal_collision_pairs": 28,
+      "one_zero_blocking_rows": 240,
+      "p": 31,
+      "walsh_square_sum": 880,
+      "walsh_upper_numerator": 2149,
+      "word_collision_pairs": 59
+    }
+  ],
+  "protocol_sha256": "0011a31b710355c8bfe17f40cde2ba8edd23894254509a86043df70a26d2491b",
+  "scope": "Exact finite forward grading; no bare-input generation or large-prefix acquisition theorem.",
+  "split": [
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 16,
+        "vectors": [
+          [
+            -4,
+            0
+          ],
+          [
+            0,
+            -4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 4,
+      "kernel_containment_counts": [
+        0,
+        2,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 5,
+      "seeds": 25,
+      "two_bank_all_unit_pairs": 16,
+      "two_bank_full_pairs": 12,
+      "two_bank_full_probability": [
+        12,
+        625
+      ],
+      "two_bank_nonfull_unit_pairs": 4,
+      "unit_signature_counts": {
+        "0": 2,
+        "2": 2
+      },
+      "zero_banks": 21
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 16,
+        "vectors": [
+          [
+            -4,
+            0
+          ],
+          [
+            0,
+            -4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 1,
+      "kernel_containment_counts": [
+        0,
+        1,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 5,
+      "seeds": 25,
+      "two_bank_all_unit_pairs": 1,
+      "two_bank_full_pairs": 0,
+      "two_bank_full_probability": [
+        0,
+        1
+      ],
+      "two_bank_nonfull_unit_pairs": 1,
+      "unit_signature_counts": {
+        "2": 1
+      },
+      "zero_banks": 24
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 36,
+        "vectors": [
+          [
+            -6,
+            0
+          ],
+          [
+            0,
+            -6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 4,
+      "kernel_containment_counts": [
+        0,
+        4,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 7,
+      "seeds": 49,
+      "two_bank_all_unit_pairs": 256,
+      "two_bank_full_pairs": 240,
+      "two_bank_full_probability": [
+        240,
+        2401
+      ],
+      "two_bank_nonfull_unit_pairs": 16,
+      "unit_signature_counts": {
+        "0": 12,
+        "34": 4
+      },
+      "zero_banks": 33
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 36,
+        "vectors": [
+          [
+            -6,
+            0
+          ],
+          [
+            0,
+            -6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 4,
+      "kernel_containment_counts": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 7,
+      "seeds": 49,
+      "two_bank_all_unit_pairs": 81,
+      "two_bank_full_pairs": 72,
+      "two_bank_full_probability": [
+        72,
+        2401
+      ],
+      "two_bank_nonfull_unit_pairs": 9,
+      "unit_signature_counts": {
+        "0": 6,
+        "34": 3
+      },
+      "zero_banks": 40
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 100,
+        "vectors": [
+          [
+            -10,
+            0
+          ],
+          [
+            0,
+            -10
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 64,
+      "kernel_containment_counts": [
+        8,
+        8,
+        8,
+        0,
+        4,
+        0,
+        0,
+        8,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 100,
+            "vectors": [
+              [
+                -10,
+                0
+              ],
+              [
+                0,
+                -10
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 100,
+            "vectors": [
+              [
+                -10,
+                0
+              ],
+              [
+                0,
+                -10
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            6
+          ]
+        },
+        {
+          "kernel_mask": 17,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 130,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 135,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            3
+          ]
+        }
+      ],
+      "p": 11,
+      "seeds": 121,
+      "two_bank_all_unit_pairs": 4096,
+      "two_bank_full_pairs": 3892,
+      "two_bank_full_probability": [
+        3892,
+        14641
+      ],
+      "two_bank_nonfull_unit_pairs": 204,
+      "unit_signature_counts": {
+        "0": 40,
+        "1": 6,
+        "4": 6,
+        "16": 2,
+        "17": 1,
+        "20": 1,
+        "130": 7,
+        "135": 1
+      },
+      "zero_banks": 57
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 100,
+        "vectors": [
+          [
+            -10,
+            0
+          ],
+          [
+            0,
+            -10
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 9,
+      "kernel_containment_counts": [
+        0,
+        7,
+        0,
+        0,
+        2,
+        0,
+        0,
+        7,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            6
+          ]
+        },
+        {
+          "kernel_mask": 130,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 11,
+      "seeds": 121,
+      "two_bank_all_unit_pairs": 2401,
+      "two_bank_full_pairs": 2348,
+      "two_bank_full_probability": [
+        2348,
+        14641
+      ],
+      "two_bank_nonfull_unit_pairs": 53,
+      "unit_signature_counts": {
+        "0": 40,
+        "16": 2,
+        "130": 7
+      },
+      "zero_banks": 72
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 144,
+        "vectors": [
+          [
+            -12,
+            0
+          ],
+          [
+            0,
+            -12
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 25,
+      "kernel_containment_counts": [
+        0,
+        18,
+        0,
+        0,
+        4,
+        12,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            10
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                -4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            5
+          ]
+        },
+        {
+          "kernel_mask": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 13,
+      "seeds": 169,
+      "two_bank_all_unit_pairs": 10000,
+      "two_bank_full_pairs": 9616,
+      "two_bank_full_probability": [
+        9616,
+        28561
+      ],
+      "two_bank_nonfull_unit_pairs": 384,
+      "unit_signature_counts": {
+        "0": 76,
+        "2": 8,
+        "16": 4,
+        "32": 2,
+        "34": 10
+      },
+      "zero_banks": 69
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 144,
+        "vectors": [
+          [
+            -12,
+            0
+          ],
+          [
+            0,
+            -12
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 9,
+      "kernel_containment_counts": [
+        0,
+        11,
+        0,
+        0,
+        0,
+        9,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 18,
+            "vectors": [
+              [
+                -3,
+                -3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            8
+          ]
+        },
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 13,
+      "seeds": 169,
+      "two_bank_all_unit_pairs": 6561,
+      "two_bank_full_pairs": 6440,
+      "two_bank_full_probability": [
+        6440,
+        28561
+      ],
+      "two_bank_nonfull_unit_pairs": 121,
+      "unit_signature_counts": {
+        "0": 70,
+        "2": 2,
+        "34": 9
+      },
+      "zero_banks": 88
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 256,
+        "vectors": [
+          [
+            -16,
+            0
+          ],
+          [
+            0,
+            -16
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 4,
+      "kernel_containment_counts": [
+        0,
+        28,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 17,
+      "seeds": 289,
+      "two_bank_all_unit_pairs": 38416,
+      "two_bank_full_pairs": 37632,
+      "two_bank_full_probability": [
+        37632,
+        83521
+      ],
+      "two_bank_nonfull_unit_pairs": 784,
+      "unit_signature_counts": {
+        "0": 168,
+        "2": 28
+      },
+      "zero_banks": 93
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 256,
+        "vectors": [
+          [
+            -16,
+            0
+          ],
+          [
+            0,
+            -16
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 4,
+      "kernel_containment_counts": [
+        0,
+        17,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 17,
+      "seeds": 289,
+      "two_bank_all_unit_pairs": 28561,
+      "two_bank_full_pairs": 28272,
+      "two_bank_full_probability": [
+        28272,
+        83521
+      ],
+      "two_bank_nonfull_unit_pairs": 289,
+      "unit_signature_counts": {
+        "0": 152,
+        "2": 17
+      },
+      "zero_banks": 120
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 324,
+        "vectors": [
+          [
+            -18,
+            0
+          ],
+          [
+            0,
+            -18
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            18,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 169,
+      "kernel_containment_counts": [
+        32,
+        32,
+        32,
+        0,
+        12,
+        24,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 324,
+            "vectors": [
+              [
+                -18,
+                0
+              ],
+              [
+                0,
+                -18
+              ],
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 162,
+            "vectors": [
+              [
+                -9,
+                -9
+              ],
+              [
+                -9,
+                9
+              ],
+              [
+                9,
+                -9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            11
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 324,
+            "vectors": [
+              [
+                -18,
+                0
+              ],
+              [
+                0,
+                -18
+              ],
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 7,
+          "repeated_bank_shell": {
+            "squared_norm": 81,
+            "vectors": [
+              [
+                -9,
+                0
+              ],
+              [
+                0,
+                -9
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                9,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            5
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            8
+          ]
+        },
+        {
+          "kernel_mask": 17,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            14
+          ]
+        },
+        {
+          "kernel_mask": 33,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            13
+          ]
+        },
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 36,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            13,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 39,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            4
+          ]
+        }
+      ],
+      "p": 19,
+      "seeds": 361,
+      "two_bank_all_unit_pairs": 65536,
+      "two_bank_full_pairs": 62050,
+      "two_bank_full_probability": [
+        62050,
+        130321
+      ],
+      "two_bank_nonfull_unit_pairs": 3486,
+      "unit_signature_counts": {
+        "0": 154,
+        "1": 25,
+        "2": 14,
+        "4": 25,
+        "7": 2,
+        "16": 8,
+        "17": 2,
+        "20": 2,
+        "32": 6,
+        "33": 1,
+        "34": 14,
+        "36": 1,
+        "39": 2
+      },
+      "zero_banks": 105
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 324,
+        "vectors": [
+          [
+            -18,
+            0
+          ],
+          [
+            0,
+            -18
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            18,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 64,
+      "kernel_containment_counts": [
+        15,
+        19,
+        15,
+        0,
+        2,
+        17,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 324,
+            "vectors": [
+              [
+                -18,
+                0
+              ],
+              [
+                0,
+                -18
+              ],
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 162,
+            "vectors": [
+              [
+                -9,
+                -9
+              ],
+              [
+                -9,
+                9
+              ],
+              [
+                9,
+                -9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            14
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 324,
+            "vectors": [
+              [
+                -18,
+                0
+              ],
+              [
+                0,
+                -18
+              ],
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            13
+          ]
+        },
+        {
+          "kernel_mask": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            10
+          ]
+        },
+        {
+          "kernel_mask": 34,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 39,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            4
+          ]
+        }
+      ],
+      "p": 19,
+      "seeds": 361,
+      "two_bank_all_unit_pairs": 50625,
+      "two_bank_full_pairs": 49748,
+      "two_bank_full_probability": [
+        49748,
+        130321
+      ],
+      "two_bank_nonfull_unit_pairs": 877,
+      "unit_signature_counts": {
+        "0": 174,
+        "1": 14,
+        "2": 4,
+        "4": 14,
+        "16": 2,
+        "32": 2,
+        "34": 14,
+        "39": 1
+      },
+      "zero_banks": 136
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          11,
+          1,
+          1
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          11,
+          1,
+          3
+        ],
+        [
+          11,
+          1,
+          4
+        ],
+        [
+          11,
+          1,
+          5
+        ],
+        [
+          11,
+          1,
+          6
+        ],
+        [
+          11,
+          1,
+          7
+        ],
+        [
+          11,
+          1,
+          8
+        ],
+        [
+          11,
+          1,
+          9
+        ],
+        [
+          11,
+          1,
+          10
+        ],
+        [
+          11,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 484,
+        "vectors": [
+          [
+            -22,
+            0
+          ],
+          [
+            0,
+            -22
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            22,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 121,
+      "kernel_containment_counts": [
+        40,
+        52,
+        40,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        20,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 242,
+            "vectors": [
+              [
+                -11,
+                -11
+              ],
+              [
+                -11,
+                11
+              ],
+              [
+                11,
+                -11
+              ],
+              [
+                11,
+                11
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            8
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 7,
+          "repeated_bank_shell": {
+            "squared_norm": 121,
+            "vectors": [
+              [
+                -11,
+                0
+              ],
+              [
+                0,
+                -11
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                11,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            2
+          ]
+        },
+        {
+          "kernel_mask": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            6
+          ]
+        },
+        {
+          "kernel_mask": 33,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            9
+          ]
+        },
+        {
+          "kernel_mask": 512,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 516,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            9,
+            2
+          ]
+        },
+        {
+          "kernel_mask": 8194,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 8199,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 23,
+      "seeds": 529,
+      "two_bank_all_unit_pairs": 160000,
+      "two_bank_full_pairs": 154098,
+      "two_bank_full_probability": [
+        154098,
+        279841
+      ],
+      "two_bank_nonfull_unit_pairs": 5902,
+      "unit_signature_counts": {
+        "0": 270,
+        "1": 35,
+        "2": 30,
+        "4": 35,
+        "7": 2,
+        "32": 3,
+        "33": 1,
+        "512": 3,
+        "516": 1,
+        "8194": 18,
+        "8199": 2
+      },
+      "zero_banks": 129
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          11,
+          1,
+          1
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          11,
+          1,
+          3
+        ],
+        [
+          11,
+          1,
+          4
+        ],
+        [
+          11,
+          1,
+          5
+        ],
+        [
+          11,
+          1,
+          6
+        ],
+        [
+          11,
+          1,
+          7
+        ],
+        [
+          11,
+          1,
+          8
+        ],
+        [
+          11,
+          1,
+          9
+        ],
+        [
+          11,
+          1,
+          10
+        ],
+        [
+          11,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 484,
+        "vectors": [
+          [
+            -22,
+            0
+          ],
+          [
+            0,
+            -22
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            22,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 36,
+      "kernel_containment_counts": [
+        19,
+        29,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            2
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 242,
+            "vectors": [
+              [
+                -11,
+                -11
+              ],
+              [
+                -11,
+                11
+              ],
+              [
+                11,
+                -11
+              ],
+              [
+                11,
+                11
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            16
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 484,
+            "vectors": [
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -22
+              ],
+              [
+                0,
+                22
+              ],
+              [
+                22,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 8194,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            2,
+            2
+          ]
+        },
+        {
+          "kernel_mask": 8199,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        }
+      ],
+      "p": 23,
+      "seeds": 529,
+      "two_bank_all_unit_pairs": 130321,
+      "two_bank_full_pairs": 128760,
+      "two_bank_full_probability": [
+        128760,
+        279841
+      ],
+      "two_bank_nonfull_unit_pairs": 1561,
+      "unit_signature_counts": {
+        "0": 296,
+        "1": 18,
+        "2": 10,
+        "4": 18,
+        "8194": 18,
+        "8199": 1
+      },
+      "zero_banks": 168
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          1,
+          3
+        ],
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          7,
+          1,
+          5
+        ],
+        [
+          7,
+          1,
+          6
+        ],
+        [
+          7,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 784,
+        "vectors": [
+          [
+            -28,
+            0
+          ],
+          [
+            0,
+            -28
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            28,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 121,
+      "kernel_containment_counts": [
+        104,
+        98,
+        104,
+        0,
+        4,
+        0,
+        4,
+        0,
+        4,
+        28,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 392,
+            "vectors": [
+              [
+                -14,
+                -14
+              ],
+              [
+                -14,
+                14
+              ],
+              [
+                14,
+                -14
+              ],
+              [
+                14,
+                14
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            9
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 7,
+          "repeated_bank_shell": {
+            "squared_norm": 196,
+            "vectors": [
+              [
+                -14,
+                0
+              ],
+              [
+                0,
+                -14
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                14,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            5
+          ]
+        },
+        {
+          "kernel_mask": 23,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            22
+          ]
+        },
+        {
+          "kernel_mask": 64,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            8,
+            14
+          ]
+        },
+        {
+          "kernel_mask": 256,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            12
+          ]
+        },
+        {
+          "kernel_mask": 512,
+          "repeated_bank_shell": {
+            "squared_norm": 32,
+            "vectors": [
+              [
+                -4,
+                4
+              ],
+              [
+                4,
+                -4
+              ]
+            ]
+          },
+          "seed": [
+            11,
+            16
+          ]
+        },
+        {
+          "kernel_mask": 514,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 519,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            4
+          ]
+        }
+      ],
+      "p": 29,
+      "seeds": 841,
+      "two_bank_all_unit_pairs": 456976,
+      "two_bank_full_pairs": 426112,
+      "two_bank_full_probability": [
+        426112,
+        707281
+      ],
+      "two_bank_nonfull_unit_pairs": 30864,
+      "unit_signature_counts": {
+        "0": 392,
+        "1": 88,
+        "2": 60,
+        "4": 88,
+        "7": 8,
+        "23": 4,
+        "64": 4,
+        "256": 4,
+        "512": 2,
+        "514": 22,
+        "519": 4
+      },
+      "zero_banks": 165
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          1,
+          3
+        ],
+        [
+          7,
+          1,
+          4
+        ],
+        [
+          7,
+          1,
+          5
+        ],
+        [
+          7,
+          1,
+          6
+        ],
+        [
+          7,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 784,
+        "vectors": [
+          [
+            -28,
+            0
+          ],
+          [
+            0,
+            -28
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            28,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 49,
+      "kernel_containment_counts": [
+        50,
+        53,
+        50,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        25,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 392,
+            "vectors": [
+              [
+                -14,
+                -14
+              ],
+              [
+                -14,
+                14
+              ],
+              [
+                14,
+                -14
+              ],
+              [
+                14,
+                14
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            13
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 784,
+            "vectors": [
+              [
+                -28,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                0,
+                28
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 23,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            22
+          ]
+        },
+        {
+          "kernel_mask": 514,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 519,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            4
+          ]
+        }
+      ],
+      "p": 29,
+      "seeds": 841,
+      "two_bank_all_unit_pairs": 390625,
+      "two_bank_full_pairs": 382848,
+      "two_bank_full_probability": [
+        382848,
+        707281
+      ],
+      "two_bank_nonfull_unit_pairs": 7777,
+      "unit_signature_counts": {
+        "0": 480,
+        "1": 46,
+        "2": 26,
+        "4": 46,
+        "23": 2,
+        "514": 23,
+        "519": 2
+      },
+      "zero_banks": 216
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 900,
+        "vectors": [
+          [
+            -30,
+            0
+          ],
+          [
+            0,
+            -30
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            30,
+            0
+          ]
+        ]
+      },
+      "h": 3,
+      "independent_minor_checks": 484,
+      "kernel_containment_counts": [
+        84,
+        100,
+        84,
+        0,
+        28,
+        44,
+        0,
+        0,
+        12,
+        4,
+        4,
+        36,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 450,
+            "vectors": [
+              [
+                -15,
+                -15
+              ],
+              [
+                -15,
+                15
+              ],
+              [
+                15,
+                -15
+              ],
+              [
+                15,
+                15
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 7,
+          "repeated_bank_shell": {
+            "squared_norm": 225,
+            "vectors": [
+              [
+                -15,
+                0
+              ],
+              [
+                0,
+                -15
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                15,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            8
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            22
+          ]
+        },
+        {
+          "kernel_mask": 17,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            22
+          ]
+        },
+        {
+          "kernel_mask": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            17,
+            18
+          ]
+        },
+        {
+          "kernel_mask": 32,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                10
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            15
+          ]
+        },
+        {
+          "kernel_mask": 33,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                10
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            3
+          ]
+        },
+        {
+          "kernel_mask": 36,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                10
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          },
+          "seed": [
+            3,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 256,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            13
+          ]
+        },
+        {
+          "kernel_mask": 272,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            11,
+            17
+          ]
+        },
+        {
+          "kernel_mask": 273,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            18,
+            12
+          ]
+        },
+        {
+          "kernel_mask": 276,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            12,
+            18
+          ]
+        },
+        {
+          "kernel_mask": 512,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            6
+          ]
+        },
+        {
+          "kernel_mask": 516,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            15,
+            8
+          ]
+        },
+        {
+          "kernel_mask": 1024,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 1025,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            8,
+            15
+          ]
+        },
+        {
+          "kernel_mask": 2048,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            24
+          ]
+        },
+        {
+          "kernel_mask": 2082,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2087,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            7
+          ]
+        }
+      ],
+      "p": 31,
+      "seeds": 961,
+      "two_bank_all_unit_pairs": 614656,
+      "two_bank_full_pairs": 588182,
+      "two_bank_full_probability": [
+        588182,
+        923521
+      ],
+      "two_bank_nonfull_unit_pairs": 26474,
+      "unit_signature_counts": {
+        "0": 482,
+        "1": 67,
+        "2": 66,
+        "4": 67,
+        "7": 6,
+        "16": 16,
+        "17": 4,
+        "20": 4,
+        "32": 12,
+        "33": 2,
+        "36": 2,
+        "256": 8,
+        "272": 2,
+        "273": 1,
+        "276": 1,
+        "512": 3,
+        "516": 1,
+        "1024": 3,
+        "1025": 1,
+        "2048": 8,
+        "2082": 25,
+        "2087": 3
+      },
+      "zero_banks": 177
+    },
+    {
+      "character_kernels": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          5,
+          1,
+          4
+        ],
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "full_shortest_shell": {
+        "squared_norm": 900,
+        "vectors": [
+          [
+            -30,
+            0
+          ],
+          [
+            0,
+            -30
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            30,
+            0
+          ]
+        ]
+      },
+      "h": 4,
+      "independent_minor_checks": 144,
+      "kernel_containment_counts": [
+        27,
+        55,
+        27,
+        0,
+        6,
+        27,
+        0,
+        0,
+        6,
+        0,
+        0,
+        29,
+        0
+      ],
+      "nonfull_signature_examples": [
+        {
+          "kernel_mask": 1,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2,
+          "repeated_bank_shell": {
+            "squared_norm": 450,
+            "vectors": [
+              [
+                -15,
+                -15
+              ],
+              [
+                -15,
+                15
+              ],
+              [
+                15,
+                -15
+              ],
+              [
+                15,
+                15
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            4
+          ]
+        },
+        {
+          "kernel_mask": 4,
+          "repeated_bank_shell": {
+            "squared_norm": 900,
+            "vectors": [
+              [
+                -30,
+                0
+              ],
+              [
+                0,
+                -30
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 16,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            6,
+            21
+          ]
+        },
+        {
+          "kernel_mask": 17,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            22
+          ]
+        },
+        {
+          "kernel_mask": 20,
+          "repeated_bank_shell": {
+            "squared_norm": 200,
+            "vectors": [
+              [
+                -10,
+                -10
+              ],
+              [
+                10,
+                10
+              ]
+            ]
+          },
+          "seed": [
+            22,
+            7
+          ]
+        },
+        {
+          "kernel_mask": 256,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                -6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "seed": [
+            10,
+            16
+          ]
+        },
+        {
+          "kernel_mask": 272,
+          "repeated_bank_shell": {
+            "squared_norm": 8,
+            "vectors": [
+              [
+                -2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          "seed": [
+            11,
+            17
+          ]
+        },
+        {
+          "kernel_mask": 2048,
+          "repeated_bank_shell": {
+            "squared_norm": 72,
+            "vectors": [
+              [
+                -6,
+                6
+              ],
+              [
+                6,
+                -6
+              ]
+            ]
+          },
+          "seed": [
+            4,
+            24
+          ]
+        },
+        {
+          "kernel_mask": 2082,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            1,
+            1
+          ]
+        },
+        {
+          "kernel_mask": 2087,
+          "repeated_bank_shell": {
+            "squared_norm": 2,
+            "vectors": [
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          },
+          "seed": [
+            7,
+            7
+          ]
+        }
+      ],
+      "p": 31,
+      "seeds": 961,
+      "two_bank_all_unit_pairs": 531441,
+      "two_bank_full_pairs": 526782,
+      "two_bank_full_probability": [
+        526782,
+        923521
+      ],
+      "two_bank_nonfull_unit_pairs": 4659,
+      "unit_signature_counts": {
+        "0": 612,
+        "1": 25,
+        "2": 28,
+        "4": 25,
+        "16": 2,
+        "17": 1,
+        "20": 1,
+        "256": 4,
+        "272": 2,
+        "2048": 2,
+        "2082": 26,
+        "2087": 1
+      },
+      "zero_banks": 232
+    }
+  ],
+  "transcript_bytes": 728169,
+  "transcript_sha256": "15676bf749e74cabc88f54dd9d7af70870c936662019e9c03040dc56130a6f1e"
+}

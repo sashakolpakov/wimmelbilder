@@ -1,0 +1,875 @@
+[
+  {
+    "boxes": 3,
+    "candidates": 4,
+    "crossings": 1,
+    "guard_bits": 78,
+    "name": "exact root at x=y, binary exponent",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      1009
+    ]
+  },
+  {
+    "boxes": 4,
+    "candidates": 6,
+    "crossings": 24,
+    "guard_bits": 154,
+    "name": "known ratio x/y=2, matched constant operand scaling",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      2,
+      1009
+    ]
+  },
+  {
+    "boxes": 5,
+    "candidates": 9,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "repeated zero of sparse terms",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 4,
+    "crossings": 4,
+    "guard_bits": 76,
+    "name": "no true integer root",
+    "sign_changing_gaps": 1,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 26,
+    "candidates": 15,
+    "crossings": 24,
+    "guard_bits": 102,
+    "name": "proper cofactor cancellation, signed terms",
+    "sign_changing_gaps": 4,
+    "verified_divisors": [
+      11
+    ]
+  },
+  {
+    "boxes": 5,
+    "candidates": 6,
+    "crossings": 80,
+    "guard_bits": 190,
+    "name": "positive offset one in raw units on a binary-power root",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      1009
+    ]
+  },
+  {
+    "boxes": 0,
+    "candidates": 0,
+    "crossings": 0,
+    "guard_bits": 30,
+    "name": "degree one and empty tropical crossing",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 10,
+    "candidates": 14,
+    "crossings": 672,
+    "guard_bits": 262,
+    "name": "public nearest even Fermat level",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      1009,
+      1013
+    ]
+  },
+  {
+    "boxes": 10,
+    "candidates": 14,
+    "crossings": 672,
+    "guard_bits": 269,
+    "name": "public nearest even Fermat level",
+    "sign_changing_gaps": 2,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 163,
+    "candidates": 43,
+    "crossings": 201,
+    "guard_bits": 148,
+    "name": "exact-grid control 0",
+    "sign_changing_gaps": 22,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 54,
+    "name": "exact-grid control 1",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 60,
+    "candidates": 36,
+    "crossings": 58,
+    "guard_bits": 125,
+    "name": "exact-grid control 2",
+    "sign_changing_gaps": 5,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 8,
+    "candidates": 5,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 3",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 4,
+    "candidates": 4,
+    "crossings": 3,
+    "guard_bits": 76,
+    "name": "exact-grid control 4",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 7,
+    "candidates": 6,
+    "crossings": 4,
+    "guard_bits": 70,
+    "name": "exact-grid control 5",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 9,
+    "candidates": 12,
+    "crossings": 6,
+    "guard_bits": 73,
+    "name": "exact-grid control 6",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      5,
+      13
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 54,
+    "name": "exact-grid control 7",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 24,
+    "candidates": 14,
+    "crossings": 20,
+    "guard_bits": 98,
+    "name": "exact-grid control 8",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      5,
+      13
+    ]
+  },
+  {
+    "boxes": 8,
+    "candidates": 9,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 9",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      11
+    ]
+  },
+  {
+    "boxes": 140,
+    "candidates": 31,
+    "crossings": 178,
+    "guard_bits": 136,
+    "name": "exact-grid control 10",
+    "sign_changing_gaps": 20,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 2,
+    "candidates": 1,
+    "crossings": 1,
+    "guard_bits": 52,
+    "name": "exact-grid control 11",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 49,
+    "candidates": 14,
+    "crossings": 49,
+    "guard_bits": 125,
+    "name": "exact-grid control 12",
+    "sign_changing_gaps": 6,
+    "verified_divisors": [
+      11
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 8,
+    "crossings": 4,
+    "guard_bits": 76,
+    "name": "exact-grid control 13",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 122,
+    "candidates": 73,
+    "crossings": 141,
+    "guard_bits": 148,
+    "name": "exact-grid control 14",
+    "sign_changing_gaps": 11,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 2,
+    "crossings": 1,
+    "guard_bits": 52,
+    "name": "exact-grid control 15",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 18,
+    "candidates": 9,
+    "crossings": 16,
+    "guard_bits": 90,
+    "name": "exact-grid control 16",
+    "sign_changing_gaps": 3,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 48,
+    "name": "exact-grid control 17",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 32,
+    "candidates": 14,
+    "crossings": 48,
+    "guard_bits": 120,
+    "name": "exact-grid control 18",
+    "sign_changing_gaps": 7,
+    "verified_divisors": [
+      5,
+      11
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 52,
+    "name": "exact-grid control 19",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 7,
+    "candidates": 10,
+    "crossings": 5,
+    "guard_bits": 76,
+    "name": "exact-grid control 20",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 7,
+    "candidates": 1,
+    "crossings": 5,
+    "guard_bits": 76,
+    "name": "exact-grid control 21",
+    "sign_changing_gaps": 1,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 173,
+    "candidates": 55,
+    "crossings": 197,
+    "guard_bits": 148,
+    "name": "exact-grid control 22",
+    "sign_changing_gaps": 14,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 25,
+    "candidates": 23,
+    "crossings": 23,
+    "guard_bits": 98,
+    "name": "exact-grid control 23",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 134,
+    "candidates": 39,
+    "crossings": 149,
+    "guard_bits": 148,
+    "name": "exact-grid control 24",
+    "sign_changing_gaps": 17,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 54,
+    "name": "exact-grid control 25",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 18,
+    "candidates": 18,
+    "crossings": 17,
+    "guard_bits": 94,
+    "name": "exact-grid control 26",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 8,
+    "crossings": 5,
+    "guard_bits": 76,
+    "name": "exact-grid control 27",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 24,
+    "candidates": 18,
+    "crossings": 20,
+    "guard_bits": 94,
+    "name": "exact-grid control 28",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 52,
+    "name": "exact-grid control 29",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 26,
+    "candidates": 15,
+    "crossings": 23,
+    "guard_bits": 98,
+    "name": "exact-grid control 30",
+    "sign_changing_gaps": 6,
+    "verified_divisors": [
+      7,
+      11
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 9,
+    "crossings": 4,
+    "guard_bits": 73,
+    "name": "exact-grid control 31",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 178,
+    "candidates": 40,
+    "crossings": 217,
+    "guard_bits": 148,
+    "name": "exact-grid control 32",
+    "sign_changing_gaps": 25,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 61,
+    "candidates": 37,
+    "crossings": 60,
+    "guard_bits": 120,
+    "name": "exact-grid control 33",
+    "sign_changing_gaps": 6,
+    "verified_divisors": [
+      7,
+      11
+    ]
+  },
+  {
+    "boxes": 176,
+    "candidates": 32,
+    "crossings": 201,
+    "guard_bits": 148,
+    "name": "exact-grid control 34",
+    "sign_changing_gaps": 17,
+    "verified_divisors": [
+      11,
+      13
+    ]
+  },
+  {
+    "boxes": 60,
+    "candidates": 40,
+    "crossings": 58,
+    "guard_bits": 120,
+    "name": "exact-grid control 35",
+    "sign_changing_gaps": 9,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 9,
+    "candidates": 5,
+    "crossings": 6,
+    "guard_bits": 73,
+    "name": "exact-grid control 36",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 60,
+    "candidates": 23,
+    "crossings": 59,
+    "guard_bits": 120,
+    "name": "exact-grid control 37",
+    "sign_changing_gaps": 5,
+    "verified_divisors": [
+      5,
+      11
+    ]
+  },
+  {
+    "boxes": 41,
+    "candidates": 11,
+    "crossings": 47,
+    "guard_bits": 120,
+    "name": "exact-grid control 38",
+    "sign_changing_gaps": 7,
+    "verified_divisors": [
+      7,
+      11
+    ]
+  },
+  {
+    "boxes": 65,
+    "candidates": 26,
+    "crossings": 70,
+    "guard_bits": 115,
+    "name": "exact-grid control 39",
+    "sign_changing_gaps": 5,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 37,
+    "candidates": 19,
+    "crossings": 48,
+    "guard_bits": 110,
+    "name": "exact-grid control 40",
+    "sign_changing_gaps": 8,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 7,
+    "crossings": 4,
+    "guard_bits": 76,
+    "name": "exact-grid control 41",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 67,
+    "candidates": 75,
+    "crossings": 141,
+    "guard_bits": 148,
+    "name": "exact-grid control 42",
+    "sign_changing_gaps": 7,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 52,
+    "name": "exact-grid control 43",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 9,
+    "candidates": 8,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 44",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 7,
+    "crossings": 4,
+    "guard_bits": 76,
+    "name": "exact-grid control 45",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 9,
+    "candidates": 12,
+    "crossings": 6,
+    "guard_bits": 70,
+    "name": "exact-grid control 46",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 8,
+    "candidates": 12,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 47",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 9,
+    "candidates": 5,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 48",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 23,
+    "candidates": 28,
+    "crossings": 20,
+    "guard_bits": 98,
+    "name": "exact-grid control 49",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 4,
+    "candidates": 5,
+    "crossings": 3,
+    "guard_bits": 76,
+    "name": "exact-grid control 50",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 2,
+    "crossings": 1,
+    "guard_bits": 50,
+    "name": "exact-grid control 51",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 7,
+    "candidates": 7,
+    "crossings": 4,
+    "guard_bits": 73,
+    "name": "exact-grid control 52",
+    "sign_changing_gaps": 1,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 59,
+    "candidates": 13,
+    "crossings": 56,
+    "guard_bits": 120,
+    "name": "exact-grid control 53",
+    "sign_changing_gaps": 7,
+    "verified_divisors": [
+      5,
+      11
+    ]
+  },
+  {
+    "boxes": 21,
+    "candidates": 26,
+    "crossings": 16,
+    "guard_bits": 98,
+    "name": "exact-grid control 54",
+    "sign_changing_gaps": 4,
+    "verified_divisors": [
+      7,
+      11
+    ]
+  },
+  {
+    "boxes": 8,
+    "candidates": 8,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 55",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 12,
+    "candidates": 10,
+    "crossings": 12,
+    "guard_bits": 90,
+    "name": "exact-grid control 56",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 53,
+    "candidates": 45,
+    "crossings": 58,
+    "guard_bits": 120,
+    "name": "exact-grid control 57",
+    "sign_changing_gaps": 5,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 133,
+    "candidates": 33,
+    "crossings": 193,
+    "guard_bits": 136,
+    "name": "exact-grid control 58",
+    "sign_changing_gaps": 13,
+    "verified_divisors": [
+      5,
+      7
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 7,
+    "crossings": 5,
+    "guard_bits": 76,
+    "name": "exact-grid control 59",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 5,
+    "candidates": 8,
+    "crossings": 6,
+    "guard_bits": 76,
+    "name": "exact-grid control 60",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      13
+    ]
+  },
+  {
+    "boxes": 21,
+    "candidates": 4,
+    "crossings": 20,
+    "guard_bits": 102,
+    "name": "exact-grid control 61",
+    "sign_changing_gaps": 1,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 6,
+    "candidates": 9,
+    "crossings": 4,
+    "guard_bits": 73,
+    "name": "exact-grid control 62",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 3,
+    "candidates": 3,
+    "crossings": 1,
+    "guard_bits": 48,
+    "name": "exact-grid control 63",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  },
+  {
+    "boxes": 92,
+    "candidates": 39,
+    "crossings": 131,
+    "guard_bits": 142,
+    "name": "exact-grid control 64",
+    "sign_changing_gaps": 16,
+    "verified_divisors": [
+      5,
+      13
+    ]
+  },
+  {
+    "boxes": 8,
+    "candidates": 7,
+    "crossings": 6,
+    "guard_bits": 70,
+    "name": "exact-grid control 65",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 7,
+    "crossings": 4,
+    "guard_bits": 73,
+    "name": "exact-grid control 66",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      7
+    ]
+  },
+  {
+    "boxes": 57,
+    "candidates": 45,
+    "crossings": 54,
+    "guard_bits": 120,
+    "name": "exact-grid control 67",
+    "sign_changing_gaps": 7,
+    "verified_divisors": [
+      5,
+      11
+    ]
+  },
+  {
+    "boxes": 18,
+    "candidates": 18,
+    "crossings": 18,
+    "guard_bits": 98,
+    "name": "exact-grid control 68",
+    "sign_changing_gaps": 2,
+    "verified_divisors": [
+      7,
+      13
+    ]
+  },
+  {
+    "boxes": 58,
+    "candidates": 31,
+    "crossings": 54,
+    "guard_bits": 120,
+    "name": "exact-grid control 69",
+    "sign_changing_gaps": 10,
+    "verified_divisors": [
+      7,
+      11
+    ]
+  },
+  {
+    "boxes": 6,
+    "candidates": 8,
+    "crossings": 4,
+    "guard_bits": 73,
+    "name": "exact-grid control 70",
+    "sign_changing_gaps": 0,
+    "verified_divisors": [
+      5
+    ]
+  },
+  {
+    "boxes": 5,
+    "candidates": 6,
+    "crossings": 4,
+    "guard_bits": 70,
+    "name": "exact-grid control 71",
+    "sign_changing_gaps": 0,
+    "verified_divisors": []
+  }
+]

@@ -1,0 +1,2897 @@
+{
+  "exact_grid_controls": [
+    {
+      "bisections": 2072,
+      "brute": true,
+      "calls": 148,
+      "candidate_count": 31,
+      "guard_bits": 148,
+      "n": 91,
+      "name": "exact-grid control 0",
+      "real_boxes": 45,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          -4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          -3,
+          -3,
+          3
+        ],
+        [
+          0,
+          -336397,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 31,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 3,
+      "guard_bits": 54,
+      "n": 169,
+      "name": "exact-grid control 1",
+      "real_boxes": 3,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          -7,
+          -2,
+          7
+        ]
+      ]
+    },
+    {
+      "bisections": 961,
+      "brute": true,
+      "calls": 66,
+      "candidate_count": 17,
+      "guard_bits": 125,
+      "n": 169,
+      "name": "exact-grid control 2",
+      "real_boxes": 23,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          -4,
+          1,
+          4
+        ],
+        [
+          -7,
+          3,
+          7
+        ],
+        [
+          -3,
+          1,
+          3
+        ],
+        [
+          5,
+          -3,
+          0
+        ],
+        [
+          0,
+          -187162430,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 152,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 5,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 3",
+      "real_boxes": 7,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -7,
+          2,
+          7
+        ],
+        [
+          -2,
+          2,
+          2
+        ],
+        [
+          6,
+          -3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 82,
+      "brute": true,
+      "calls": 7,
+      "candidate_count": 4,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 4",
+      "real_boxes": 3,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -6,
+          3,
+          6
+        ],
+        [
+          -3,
+          2,
+          3
+        ],
+        [
+          0,
+          -14484821,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 92,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 5,
+      "guard_bits": 70,
+      "n": 35,
+      "name": "exact-grid control 5",
+      "real_boxes": 5,
+      "returned_divisors": [
+        5,
+        7
+      ],
+      "targets": [],
+      "terms": [
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          -5,
+          -3,
+          5
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 108,
+      "brute": true,
+      "calls": 9,
+      "candidate_count": 8,
+      "guard_bits": 73,
+      "n": 65,
+      "name": "exact-grid control 6",
+      "real_boxes": 5,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          -2,
+          2,
+          2
+        ],
+        [
+          0,
+          -363,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 32,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 54,
+      "n": 169,
+      "name": "exact-grid control 7",
+      "real_boxes": 1,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          -6,
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "bisections": 347,
+      "brute": true,
+      "calls": 26,
+      "candidate_count": 11,
+      "guard_bits": 98,
+      "n": 65,
+      "name": "exact-grid control 8",
+      "real_boxes": 12,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          6,
+          -3,
+          0
+        ],
+        [
+          -3,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          39034,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 163,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 8,
+      "guard_bits": 76,
+      "n": 143,
+      "name": "exact-grid control 9",
+      "real_boxes": 7,
+      "returned_divisors": [
+        11
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -4,
+          1,
+          4
+        ],
+        [
+          -3,
+          1,
+          3
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 1624,
+      "brute": true,
+      "calls": 140,
+      "candidate_count": 19,
+      "guard_bits": 136,
+      "n": 35,
+      "name": "exact-grid control 10",
+      "real_boxes": 42,
+      "returned_divisors": [
+        5,
+        7
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          6,
+          -3,
+          0
+        ],
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          5,
+          -2,
+          0
+        ],
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          -5,
+          3,
+          5
+        ],
+        [
+          0,
+          2803,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 15,
+      "brute": true,
+      "calls": 2,
+      "candidate_count": 1,
+      "guard_bits": 52,
+      "n": 65,
+      "name": "exact-grid control 11",
+      "real_boxes": 2,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          7,
+          -2,
+          0
+        ],
+        [
+          4,
+          -2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 771,
+      "brute": true,
+      "calls": 51,
+      "candidate_count": 9,
+      "guard_bits": 125,
+      "n": 143,
+      "name": "exact-grid control 12",
+      "real_boxes": 19,
+      "returned_divisors": [
+        11
+      ],
+      "targets": [
+        11
+      ],
+      "terms": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          0,
+          -58465688,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 106,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 13",
+      "real_boxes": 4,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [],
+      "terms": [
+        [
+          7,
+          -3,
+          0
+        ],
+        [
+          -7,
+          -1,
+          7
+        ],
+        [
+          6,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 1362,
+      "brute": true,
+      "calls": 85,
+      "candidate_count": 30,
+      "guard_bits": 148,
+      "n": 169,
+      "name": "exact-grid control 14",
+      "real_boxes": 25,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          -4,
+          1,
+          4
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          5,
+          -2,
+          0
+        ],
+        [
+          7,
+          -3,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          188928818,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 28,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 52,
+      "n": 65,
+      "name": "exact-grid control 15",
+      "real_boxes": 3,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          -2,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "bisections": 217,
+      "brute": true,
+      "calls": 19,
+      "candidate_count": 8,
+      "guard_bits": 90,
+      "n": 25,
+      "name": "exact-grid control 16",
+      "real_boxes": 9,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          -7,
+          1,
+          7
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          -234400,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 24,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 48,
+      "n": 25,
+      "name": "exact-grid control 17",
+      "real_boxes": 1,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -5,
+          3,
+          5
+        ],
+        [
+          5,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 634,
+      "brute": true,
+      "calls": 47,
+      "candidate_count": 13,
+      "guard_bits": 120,
+      "n": 55,
+      "name": "exact-grid control 18",
+      "real_boxes": 19,
+      "returned_divisors": [
+        5,
+        11
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          -2,
+          -3,
+          2
+        ],
+        [
+          2,
+          -3,
+          0
+        ],
+        [
+          4,
+          -2,
+          0
+        ],
+        [
+          6,
+          -3,
+          0
+        ],
+        [
+          0,
+          48563,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 29,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 3,
+      "guard_bits": 52,
+      "n": 91,
+      "name": "exact-grid control 19",
+      "real_boxes": 3,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -4,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 112,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 8,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 20",
+      "real_boxes": 6,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          2,
+          -1,
+          0
+        ],
+        [
+          3,
+          -1,
+          0
+        ],
+        [
+          0,
+          392,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 95,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 1,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 21",
+      "real_boxes": 6,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          2,
+          -3,
+          0
+        ],
+        [
+          5,
+          -2,
+          0
+        ],
+        [
+          7,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 2101,
+      "brute": true,
+      "calls": 151,
+      "candidate_count": 32,
+      "guard_bits": 148,
+      "n": 91,
+      "name": "exact-grid control 22",
+      "real_boxes": 45,
+      "returned_divisors": [
+        7,
+        13
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -2,
+          -3,
+          2
+        ],
+        [
+          -5,
+          -3,
+          5
+        ],
+        [
+          3,
+          -3,
+          0
+        ],
+        [
+          4,
+          -2,
+          0
+        ],
+        [
+          -7,
+          2,
+          7
+        ],
+        [
+          0,
+          -124376817,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 473,
+      "brute": true,
+      "calls": 34,
+      "candidate_count": 16,
+      "guard_bits": 98,
+      "n": 65,
+      "name": "exact-grid control 23",
+      "real_boxes": 15,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          7,
+          -1,
+          0
+        ],
+        [
+          -6,
+          -2,
+          6
+        ],
+        [
+          -2,
+          3,
+          2
+        ],
+        [
+          1,
+          -3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 1557,
+      "brute": true,
+      "calls": 120,
+      "candidate_count": 14,
+      "guard_bits": 148,
+      "n": 91,
+      "name": "exact-grid control 24",
+      "real_boxes": 35,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -4,
+          3,
+          4
+        ],
+        [
+          -5,
+          3,
+          5
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          0,
+          -2846843,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 31,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 54,
+      "n": 143,
+      "name": "exact-grid control 25",
+      "real_boxes": 1,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          -3,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "bisections": 293,
+      "brute": true,
+      "calls": 23,
+      "candidate_count": 12,
+      "guard_bits": 94,
+      "n": 35,
+      "name": "exact-grid control 26",
+      "real_boxes": 11,
+      "returned_divisors": [
+        5,
+        7
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          -5,
+          2,
+          5
+        ],
+        [
+          6,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          0,
+          13276,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 114,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 169,
+      "name": "exact-grid control 27",
+      "real_boxes": 5,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          -6,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "bisections": 373,
+      "brute": true,
+      "calls": 29,
+      "candidate_count": 12,
+      "guard_bits": 94,
+      "n": 35,
+      "name": "exact-grid control 28",
+      "real_boxes": 13,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          -6,
+          -3,
+          6
+        ],
+        [
+          -4,
+          3,
+          4
+        ],
+        [
+          0,
+          345729,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 29,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 3,
+      "guard_bits": 52,
+      "n": 91,
+      "name": "exact-grid control 29",
+      "real_boxes": 3,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          -5,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "bisections": 421,
+      "brute": true,
+      "calls": 31,
+      "candidate_count": 13,
+      "guard_bits": 98,
+      "n": 77,
+      "name": "exact-grid control 30",
+      "real_boxes": 15,
+      "returned_divisors": [
+        7,
+        11
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          7,
+          -1,
+          0
+        ],
+        [
+          -4,
+          -2,
+          4
+        ],
+        [
+          3,
+          -3,
+          0
+        ],
+        [
+          0,
+          853854,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 104,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 73,
+      "n": 65,
+      "name": "exact-grid control 31",
+      "real_boxes": 4,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -6,
+          1,
+          6
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 2325,
+      "brute": true,
+      "calls": 162,
+      "candidate_count": 25,
+      "guard_bits": 148,
+      "n": 169,
+      "name": "exact-grid control 32",
+      "real_boxes": 51,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          -7,
+          -1,
+          7
+        ],
+        [
+          -6,
+          1,
+          6
+        ],
+        [
+          6,
+          -2,
+          0
+        ],
+        [
+          -5,
+          1,
+          5
+        ],
+        [
+          0,
+          -58293001,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 926,
+      "brute": true,
+      "calls": 61,
+      "candidate_count": 22,
+      "guard_bits": 120,
+      "n": 77,
+      "name": "exact-grid control 33",
+      "real_boxes": 23,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -6,
+          -1,
+          6
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          -1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "bisections": 2144,
+      "brute": true,
+      "calls": 152,
+      "candidate_count": 24,
+      "guard_bits": 148,
+      "n": 143,
+      "name": "exact-grid control 34",
+      "real_boxes": 43,
+      "returned_divisors": [
+        11,
+        13
+      ],
+      "targets": [
+        11
+      ],
+      "terms": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          -6,
+          -3,
+          6
+        ],
+        [
+          5,
+          -2,
+          0
+        ],
+        [
+          0,
+          -8227595,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 1025,
+      "brute": true,
+      "calls": 67,
+      "candidate_count": 23,
+      "guard_bits": 120,
+      "n": 91,
+      "name": "exact-grid control 35",
+      "real_boxes": 25,
+      "returned_divisors": [
+        7,
+        13
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -3,
+          1,
+          3
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          -1,
+          -3,
+          1
+        ],
+        [
+          6,
+          -2,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 114,
+      "brute": true,
+      "calls": 10,
+      "candidate_count": 5,
+      "guard_bits": 73,
+      "n": 55,
+      "name": "exact-grid control 36",
+      "real_boxes": 7,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          -3,
+          2,
+          3
+        ],
+        [
+          6,
+          -1,
+          0
+        ],
+        [
+          0,
+          12963,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 795,
+      "brute": true,
+      "calls": 60,
+      "candidate_count": 20,
+      "guard_bits": 120,
+      "n": 55,
+      "name": "exact-grid control 37",
+      "real_boxes": 21,
+      "returned_divisors": [
+        5,
+        11
+      ],
+      "targets": [],
+      "terms": [
+        [
+          6,
+          -2,
+          0
+        ],
+        [
+          -2,
+          -2,
+          2
+        ],
+        [
+          -7,
+          1,
+          7
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          7,
+          -3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 730,
+      "brute": true,
+      "calls": 52,
+      "candidate_count": 11,
+      "guard_bits": 120,
+      "n": 77,
+      "name": "exact-grid control 38",
+      "real_boxes": 20,
+      "returned_divisors": [
+        7,
+        11
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -6,
+          3,
+          6
+        ],
+        [
+          -3,
+          2,
+          3
+        ],
+        [
+          -2,
+          -1,
+          2
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          0,
+          -5552522,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 992,
+      "brute": true,
+      "calls": 81,
+      "candidate_count": 22,
+      "guard_bits": 115,
+      "n": 35,
+      "name": "exact-grid control 39",
+      "real_boxes": 30,
+      "returned_divisors": [
+        5,
+        7
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -3,
+          -3,
+          3
+        ],
+        [
+          7,
+          -2,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          -6,
+          -1,
+          6
+        ],
+        [
+          -4,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "bisections": 502,
+      "brute": true,
+      "calls": 39,
+      "candidate_count": 13,
+      "guard_bits": 110,
+      "n": 25,
+      "name": "exact-grid control 40",
+      "real_boxes": 15,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          4,
+          -2,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          0,
+          -5365,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 106,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 41",
+      "real_boxes": 5,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          -7,
+          -2,
+          7
+        ]
+      ]
+    },
+    {
+      "bisections": 1599,
+      "brute": true,
+      "calls": 113,
+      "candidate_count": 33,
+      "guard_bits": 148,
+      "n": 169,
+      "name": "exact-grid control 42",
+      "real_boxes": 33,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          -2,
+          -2,
+          2
+        ],
+        [
+          -6,
+          2,
+          6
+        ],
+        [
+          -4,
+          -1,
+          4
+        ],
+        [
+          -3,
+          -1,
+          3
+        ],
+        [
+          -1,
+          3,
+          1
+        ],
+        [
+          0,
+          -9622561,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 29,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 52,
+      "n": 91,
+      "name": "exact-grid control 43",
+      "real_boxes": 1,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          -3,
+          -2,
+          3
+        ]
+      ]
+    },
+    {
+      "bisections": 154,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 8,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "exact-grid control 44",
+      "real_boxes": 8,
+      "returned_divisors": [
+        7,
+        13
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          5,
+          -3,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          -773122,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 112,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 143,
+      "name": "exact-grid control 45",
+      "real_boxes": 4,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          -3,
+          -3,
+          3
+        ],
+        [
+          7,
+          -3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 108,
+      "brute": true,
+      "calls": 10,
+      "candidate_count": 8,
+      "guard_bits": 70,
+      "n": 25,
+      "name": "exact-grid control 46",
+      "real_boxes": 7,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          -6,
+          -2,
+          6
+        ],
+        [
+          0,
+          30875,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 162,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 11,
+      "guard_bits": 76,
+      "n": 143,
+      "name": "exact-grid control 47",
+      "real_boxes": 7,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -2,
+          3,
+          2
+        ],
+        [
+          -3,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 162,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 5,
+      "guard_bits": 76,
+      "n": 169,
+      "name": "exact-grid control 48",
+      "real_boxes": 7,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          -7,
+          -3,
+          7
+        ],
+        [
+          -4,
+          -3,
+          4
+        ],
+        [
+          0,
+          188331234,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 456,
+      "brute": true,
+      "calls": 31,
+      "candidate_count": 21,
+      "guard_bits": 98,
+      "n": 91,
+      "name": "exact-grid control 49",
+      "real_boxes": 13,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -3,
+          -3,
+          3
+        ],
+        [
+          -6,
+          1,
+          6
+        ],
+        [
+          5,
+          -3,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 64,
+      "brute": true,
+      "calls": 5,
+      "candidate_count": 4,
+      "guard_bits": 76,
+      "n": 169,
+      "name": "exact-grid control 50",
+      "real_boxes": 2,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          6,
+          -1,
+          0
+        ],
+        [
+          0,
+          4826640,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 26,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 50,
+      "n": 35,
+      "name": "exact-grid control 51",
+      "real_boxes": 1,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -3,
+          1,
+          3
+        ],
+        [
+          7,
+          -3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 98,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 5,
+      "guard_bits": 73,
+      "n": 55,
+      "name": "exact-grid control 52",
+      "real_boxes": 5,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          -4,
+          -1,
+          4
+        ],
+        [
+          -1,
+          3,
+          1
+        ],
+        [
+          0,
+          14608,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 764,
+      "brute": true,
+      "calls": 54,
+      "candidate_count": 12,
+      "guard_bits": 120,
+      "n": 55,
+      "name": "exact-grid control 53",
+      "real_boxes": 22,
+      "returned_divisors": [
+        5,
+        11
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -2,
+          -2,
+          2
+        ],
+        [
+          7,
+          -1,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 297,
+      "brute": true,
+      "calls": 21,
+      "candidate_count": 16,
+      "guard_bits": 98,
+      "n": 77,
+      "name": "exact-grid control 54",
+      "real_boxes": 10,
+      "returned_divisors": [
+        7,
+        11
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          3,
+          -3,
+          0
+        ],
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          -4,
+          3,
+          4
+        ],
+        [
+          0,
+          -42880,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 162,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 5,
+      "guard_bits": 76,
+      "n": 143,
+      "name": "exact-grid control 55",
+      "real_boxes": 5,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          -5,
+          -3,
+          5
+        ],
+        [
+          2,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 186,
+      "brute": true,
+      "calls": 16,
+      "candidate_count": 8,
+      "guard_bits": 90,
+      "n": 25,
+      "name": "exact-grid control 56",
+      "real_boxes": 9,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          6,
+          -2,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          -1,
+          0
+        ],
+        [
+          0,
+          31750,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 859,
+      "brute": true,
+      "calls": 66,
+      "candidate_count": 31,
+      "guard_bits": 120,
+      "n": 77,
+      "name": "exact-grid control 57",
+      "real_boxes": 23,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [],
+      "terms": [
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          -6,
+          -3,
+          6
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          -5,
+          -1,
+          5
+        ],
+        [
+          1,
+          -2,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 1634,
+      "brute": true,
+      "calls": 143,
+      "candidate_count": 28,
+      "guard_bits": 136,
+      "n": 35,
+      "name": "exact-grid control 58",
+      "real_boxes": 42,
+      "returned_divisors": [
+        5,
+        7
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          -6,
+          -3,
+          6
+        ],
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          -7,
+          -2,
+          7
+        ],
+        [
+          -3,
+          -2,
+          3
+        ],
+        [
+          0,
+          1994484,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 118,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 169,
+      "name": "exact-grid control 59",
+      "real_boxes": 4,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -5,
+          -1,
+          5
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          6,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 112,
+      "brute": true,
+      "calls": 9,
+      "candidate_count": 7,
+      "guard_bits": 76,
+      "n": 169,
+      "name": "exact-grid control 60",
+      "real_boxes": 3,
+      "returned_divisors": [
+        13
+      ],
+      "targets": [
+        13
+      ],
+      "terms": [
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          -4,
+          2,
+          4
+        ],
+        [
+          0,
+          -114244,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 375,
+      "brute": true,
+      "calls": 28,
+      "candidate_count": 4,
+      "guard_bits": 102,
+      "n": 169,
+      "name": "exact-grid control 61",
+      "real_boxes": 12,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          7,
+          -2,
+          0
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -2,
+          3,
+          2
+        ],
+        [
+          6,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 107,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 8,
+      "guard_bits": 73,
+      "n": 77,
+      "name": "exact-grid control 62",
+      "real_boxes": 5,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -7,
+          2,
+          7
+        ],
+        [
+          2,
+          -3,
+          0
+        ],
+        [
+          0,
+          -38974195,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 25,
+      "brute": true,
+      "calls": 3,
+      "candidate_count": 2,
+      "guard_bits": 48,
+      "n": 25,
+      "name": "exact-grid control 63",
+      "real_boxes": 1,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          -3,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "bisections": 1405,
+      "brute": true,
+      "calls": 101,
+      "candidate_count": 15,
+      "guard_bits": 142,
+      "n": 65,
+      "name": "exact-grid control 64",
+      "real_boxes": 32,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          3,
+          -3,
+          0
+        ],
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          -237176,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 129,
+      "brute": true,
+      "calls": 11,
+      "candidate_count": 7,
+      "guard_bits": 70,
+      "n": 35,
+      "name": "exact-grid control 65",
+      "real_boxes": 7,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [],
+      "terms": [
+        [
+          3,
+          -1,
+          0
+        ],
+        [
+          -4,
+          -2,
+          4
+        ],
+        [
+          -5,
+          -3,
+          5
+        ]
+      ]
+    },
+    {
+      "bisections": 106,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 4,
+      "guard_bits": 73,
+      "n": 77,
+      "name": "exact-grid control 66",
+      "real_boxes": 4,
+      "returned_divisors": [
+        7
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -1,
+          3,
+          1
+        ],
+        [
+          -7,
+          -3,
+          7
+        ],
+        [
+          0,
+          58461480,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 703,
+      "brute": true,
+      "calls": 51,
+      "candidate_count": 30,
+      "guard_bits": 120,
+      "n": 55,
+      "name": "exact-grid control 67",
+      "real_boxes": 19,
+      "returned_divisors": [
+        5,
+        11
+      ],
+      "targets": [],
+      "terms": [
+        [
+          3,
+          -1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          -5,
+          -1,
+          5
+        ],
+        [
+          -6,
+          -2,
+          6
+        ]
+      ]
+    },
+    {
+      "bisections": 363,
+      "brute": true,
+      "calls": 26,
+      "candidate_count": 9,
+      "guard_bits": 98,
+      "n": 91,
+      "name": "exact-grid control 68",
+      "real_boxes": 10,
+      "returned_divisors": [
+        7,
+        13
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          5,
+          -2,
+          0
+        ],
+        [
+          -7,
+          -2,
+          7
+        ],
+        [
+          0,
+          125530661,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 817,
+      "brute": true,
+      "calls": 56,
+      "candidate_count": 21,
+      "guard_bits": 120,
+      "n": 77,
+      "name": "exact-grid control 69",
+      "real_boxes": 21,
+      "returned_divisors": [
+        11
+      ],
+      "targets": [],
+      "terms": [
+        [
+          -2,
+          3,
+          2
+        ],
+        [
+          6,
+          -3,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          -2,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 99,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 6,
+      "guard_bits": 73,
+      "n": 55,
+      "name": "exact-grid control 70",
+      "real_boxes": 4,
+      "returned_divisors": [
+        5
+      ],
+      "targets": [
+        5
+      ],
+      "terms": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          -6,
+          3,
+          6
+        ],
+        [
+          0,
+          -5314933,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 90,
+      "brute": true,
+      "calls": 8,
+      "candidate_count": 6,
+      "guard_bits": 70,
+      "n": 25,
+      "name": "exact-grid control 71",
+      "real_boxes": 4,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          -3,
+          -1,
+          3
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "bisections": 60,
+      "brute": false,
+      "calls": 3,
+      "candidate_count": 3,
+      "guard_bits": 78,
+      "n": 1018081,
+      "name": "exact root at x=y, binary exponent",
+      "real_boxes": 1,
+      "returned_divisors": [
+        1009
+      ],
+      "targets": [
+        1009
+      ],
+      "terms": [
+        [
+          6277101735386680763835789423207666416102355444464034512896,
+          1,
+          0
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512896,
+          -1,
+          6277101735386680763835789423207666416102355444464034512896
+        ]
+      ]
+    },
+    {
+      "bisections": 267,
+      "brute": false,
+      "calls": 10,
+      "candidate_count": 6,
+      "guard_bits": 154,
+      "n": 2036162,
+      "name": "known ratio x/y=2, matched constant operand scaling",
+      "real_boxes": 4,
+      "returned_divisors": [
+        2,
+        1009
+      ],
+      "targets": [
+        1009
+      ],
+      "terms": [
+        [
+          6277101735386680763835789423207666416102355444464034512897,
+          1,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512896,
+          -1009,
+          0
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512897,
+          1,
+          6277101735386680763835789423207666416102355444464034512897
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512896,
+          -2018,
+          6277101735386680763835789423207666416102355444464034512896
+        ]
+      ]
+    },
+    {
+      "bisections": 110,
+      "brute": true,
+      "calls": 9,
+      "candidate_count": 8,
+      "guard_bits": 76,
+      "n": 91,
+      "name": "repeated zero of sparse terms",
+      "real_boxes": 3,
+      "returned_divisors": [
+        7,
+        13
+      ],
+      "targets": [
+        7
+      ],
+      "terms": [
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          -14,
+          0
+        ],
+        [
+          0,
+          49,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 81,
+      "brute": true,
+      "calls": 7,
+      "candidate_count": 3,
+      "guard_bits": 76,
+      "n": 143,
+      "name": "no true integer root",
+      "real_boxes": 4,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          -2,
+          -3,
+          2
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 470,
+      "brute": true,
+      "calls": 30,
+      "candidate_count": 14,
+      "guard_bits": 102,
+      "n": 187,
+      "name": "proper cofactor cancellation, signed terms",
+      "real_boxes": 15,
+      "returned_divisors": [
+        11
+      ],
+      "targets": [
+        11
+      ],
+      "terms": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          -11,
+          0
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          -1,
+          -17,
+          1
+        ]
+      ]
+    },
+    {
+      "bisections": 401,
+      "brute": false,
+      "calls": 17,
+      "candidate_count": 6,
+      "guard_bits": 190,
+      "n": 1022117,
+      "name": "positive offset one in raw units on a binary-power root",
+      "real_boxes": 4,
+      "returned_divisors": [
+        1009
+      ],
+      "targets": [
+        1009
+      ],
+      "terms": [
+        [
+          6277101735386680763835789423207666416102355444464034512897,
+          1,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512896,
+          -1009,
+          0
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512897,
+          1,
+          6277101735386680763835789423207666416102355444464034512897
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512896,
+          -1013,
+          6277101735386680763835789423207666416102355444464034512896
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 0,
+      "brute": true,
+      "calls": 1,
+      "candidate_count": 0,
+      "guard_bits": 30,
+      "n": 77,
+      "name": "degree one and empty tropical crossing",
+      "real_boxes": 0,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 930,
+      "brute": false,
+      "calls": 31,
+      "candidate_count": 14,
+      "guard_bits": 262,
+      "n": 1022117,
+      "name": "public nearest even Fermat level",
+      "real_boxes": 8,
+      "returned_divisors": [
+        1009,
+        1013
+      ],
+      "targets": [
+        1009,
+        1013
+      ],
+      "terms": [
+        [
+          6277101735386680763835789423207666416102355444464034512897,
+          1,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512896,
+          -2022,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512895,
+          1022117,
+          0
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512897,
+          1,
+          6277101735386680763835789423207666416102355444464034512897
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512896,
+          -2022,
+          6277101735386680763835789423207666416102355444464034512896
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512895,
+          1022117,
+          6277101735386680763835789423207666416102355444464034512895
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "bisections": 990,
+      "brute": false,
+      "calls": 31,
+      "candidate_count": 13,
+      "guard_bits": 269,
+      "n": 2021027,
+      "name": "public nearest even Fermat level",
+      "real_boxes": 8,
+      "returned_divisors": [],
+      "targets": [],
+      "terms": [
+        [
+          6277101735386680763835789423207666416102355444464034512897,
+          1,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512896,
+          -2844,
+          0
+        ],
+        [
+          6277101735386680763835789423207666416102355444464034512895,
+          2021027,
+          0
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512897,
+          1,
+          6277101735386680763835789423207666416102355444464034512897
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512896,
+          -2844,
+          6277101735386680763835789423207666416102355444464034512896
+        ],
+        [
+          -6277101735386680763835789423207666416102355444464034512895,
+          2021027,
+          6277101735386680763835789423207666416102355444464034512895
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "cases": [
+    {
+      "center": "2022",
+      "counts": [
+        4,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1009,
+        1013
+      ],
+      "n": 1022117,
+      "name": "balanced unit width",
+      "patches": [
+        [
+          980,
+          1043
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1,
+        "1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "1"
+    },
+    {
+      "center": "1013/2",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 2,
+      "divisors": [
+        1009
+      ],
+      "n": 1022117,
+      "name": "zero-width rational reciprocal",
+      "patches": [
+        [
+          1009,
+          1009
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "0"
+    },
+    {
+      "center": "2040",
+      "counts": [
+        2,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1009,
+        1031
+      ],
+      "n": 1040279,
+      "name": "two real roots in separate pieces",
+      "patches": [
+        [
+          1009,
+          1009
+        ],
+        [
+          1031,
+          1031
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1,
+        "1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "0"
+    },
+    {
+      "center": "2000",
+      "counts": [
+        0,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [],
+      "n": 1022117,
+      "name": "empty",
+      "patches": [],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1,
+        "1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "1"
+    },
+    {
+      "center": "194",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        101
+      ],
+      "n": 1010707,
+      "name": "unbalanced mixed mode",
+      "patches": [
+        [
+          101,
+          101
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": -1,
+        "2": 1
+      },
+      "tested_range": [
+        64,
+        127
+      ],
+      "width": "1"
+    },
+    {
+      "center": "101",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        101
+      ],
+      "n": 1050703,
+      "name": "repeated prime and equality",
+      "patches": [
+        [
+          101,
+          101
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "1": 1
+      },
+      "tested_range": [
+        64,
+        127
+      ],
+      "width": "0"
+    },
+    {
+      "center": "1009",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1013
+      ],
+      "n": 1022117,
+      "name": "pure cofactor",
+      "patches": [
+        [
+          1013,
+          1013
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "0"
+    },
+    {
+      "center": "0",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1009,
+        1013
+      ],
+      "n": 1022117,
+      "name": "higher tensor degree broad band",
+      "patches": [
+        [
+          1009,
+          1013
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-8": 1,
+        "-7": -16000,
+        "-6": 120176936,
+        "-5": -562477104000,
+        "-4": 1836114872527292,
+        "-3": -4432569062327504000,
+        "-2": 8186017512653460234328,
+        "-1": -11797245166526122343280000,
+        "0": 13408145869107551603733290470,
+        "1": -11797245166526122343280000,
+        "2": 8186017512653460234328,
+        "3": -4432569062327504000,
+        "4": 1836114872527292,
+        "5": -562477104000,
+        "6": 120176936,
+        "7": -16000,
+        "8": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "54875873536"
+    },
+    {
+      "center": "2000036",
+      "counts": [
+        6,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1000003,
+        1000033
+      ],
+      "n": 1000036000099,
+      "name": "larger operands",
+      "patches": [
+        [
+          999019,
+          1001018
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "-1": 1,
+        "1": 1
+      },
+      "tested_range": [
+        2,
+        1100000
+      ],
+      "width": "1"
+    },
+    {
+      "center": "42420",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 24,
+      "divisors": [
+        1009
+      ],
+      "n": 1022117,
+      "name": "unit-valued divided mode",
+      "patches": [
+        [
+          1009,
+          1009
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "0": -1,
+        "2": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "1"
+    },
+    {
+      "center": "7890481",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 130321,
+      "divisors": [
+        1009
+      ],
+      "n": 1022117,
+      "name": "restricted universal divisor 19^4",
+      "patches": [
+        [
+          1009,
+          1009
+        ]
+      ],
+      "residue": 2,
+      "stride": 19,
+      "terms": {
+        "0": 16,
+        "1": -32,
+        "2": 24,
+        "3": -8,
+        "4": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "1"
+    },
+    {
+      "center": "2022",
+      "counts": [
+        2,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [],
+      "n": 1022117,
+      "name": "same band empty on another address",
+      "patches": [
+        [
+          980,
+          1043
+        ]
+      ],
+      "residue": 3,
+      "stride": 19,
+      "terms": {
+        "-1": 1,
+        "1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "1"
+    },
+    {
+      "center": "1020",
+      "counts": [
+        1,
+        0
+      ],
+      "denominator": 1,
+      "divisors": [
+        1013
+      ],
+      "n": 1022117,
+      "name": "very large written stride",
+      "patches": [
+        [
+          920,
+          1120
+        ]
+      ],
+      "residue": 1013,
+      "stride": 9223372036854775808,
+      "terms": {
+        "1": 1
+      },
+      "tested_range": [
+        512,
+        2047
+      ],
+      "width": "100"
+    },
+    {
+      "center": "3",
+      "counts": [
+        0,
+        1
+      ],
+      "denominator": 1,
+      "divisors": [
+        3
+      ],
+      "n": 30021,
+      "name": "small factor singleton branch",
+      "patches": [
+        [
+          3,
+          3
+        ]
+      ],
+      "residue": 0,
+      "stride": 1,
+      "terms": {
+        "1": 1
+      },
+      "tested_range": [
+        2,
+        7
+      ],
+      "width": "0"
+    }
+  ],
+  "lll": 22,
+  "singleton": 1,
+  "universal_divisibility": [
+    {
+      "modulus": 24,
+      "n": 1022117,
+      "terms": {
+        "0": -1,
+        "2": 1
+      },
+      "universal": true
+    },
+    {
+      "modulus": 24,
+      "n": 1022117,
+      "terms": {
+        "-2": 1,
+        "0": -1
+      },
+      "universal": true
+    },
+    {
+      "modulus": 240,
+      "n": 1022117,
+      "terms": {
+        "0": -1,
+        "4": 1
+      },
+      "universal": true
+    },
+    {
+      "modulus": 24,
+      "n": 1022117,
+      "terms": {
+        "-1": -1,
+        "1": 1
+      },
+      "universal": false
+    },
+    {
+      "modulus": 35,
+      "n": 10403,
+      "terms": {
+        "0": -1,
+        "2": 1
+      },
+      "universal": false
+    }
+  ]
+}

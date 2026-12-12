@@ -1,0 +1,7 @@
+# Independent code and replay review
+
+I read the complete production arithmetic and registered grader and replayed the checker with the global Python environment. Its output matched the recorded JSON byte for byte, SHA-256 `13eb11da79e5e0367cedc9829e623b3e44e3599f493482a2d066d0847435d444`. The tested production file has SHA-256 `4c539ae8daadf0b40dc029472ac8fe59efa68fd51069571634847880b9740ba8`.
+
+The baby polynomial has the expected roots and slopes without requiring invertibility of the slope. Evaluating each block at the current starting point and advancing by the full block power covers every index exactly once, including the residual tail. The multipoint divisors are monic even for repeated nodes. Reversal gives unit constant term for the Newton inverse; the iteration also works for composite and even moduli. Each quadratic polynomial multiplication uses three scalar products with the stated quadratic multiplication law. The size cap applies before numerical block allocation.
+
+The separate literal loop verifies 432 deterministic edge cases, 800 seeded unrestricted cases and the large examples of lengths 1,048,575 and 65,517. The separate known-prime grader checks that a split place accepts either projection, and an inert place requires actual equality; different rows may hit at different exponents. The bisection verifies the returned index by ordinary division. These finite computations exercise one translated bank, with the explicitly charged arithmetic. They do not implement an asymptotically short binary-cutoff oracle.
