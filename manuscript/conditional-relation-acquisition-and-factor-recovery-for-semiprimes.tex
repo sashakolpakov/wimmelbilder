@@ -4037,6 +4037,38 @@ when \(k\ge\lceil\log_2 n\rceil\), after removing small primes and
 testing for prime powers.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/73d5ab285c4486ac37143081b4e2bc9e5eccceca/research/2026-12-12-091815-497332Z-hourly-bca6f3bd0ee4/adaptive-gcd-flags-and-one-retained-product-on-a-power-orbit.md}{Adaptive exact gcd flags and one retained product}.
 
+For an odd nonsquare modulus with a fixed upper bound on the number
+of distinct prime factors, the common-class simulation also allows
+the client to choose a new observation count \(k\) after any earlier
+draws. For each possible prime base a relative size estimate and its
+residue modulo \(\operatorname{lcm}(1,\ldots,K)\), with \(K=O(Q_n)\)
+sufficiently large, approximate the probability of field order one
+simultaneously at every \(k\). The list of descriptions has
+\(\exp(O(Q_n))\) entries for a fixed bound on the number of bases.
+For mixed targets the target ratios can contribute further independent
+signs across draws. On \(1009\cdot1013\), one ten-observation example
+gave zero Jacobi answer with probability 0.43787144 for all-one
+targets and 0.00000399847 when the first target was \(17\).
+The target has positive global Jacobi symbol in both cases. More
+generally, near \(k=\log_2 P\) for distinct balanced primes of size
+\(P\), repeated readings for such a prescribed first target distinguish
+a unit square from a nonsquare at both primes with bounded error.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/437a5b26e30d04abdaa6b142ca077b0c3b6c28a6/research/2026-12-12-092240-639922Z-hourly-2865b8eb8967/variable-observation-counts-in-shared-difference-jacobi-panels.md}{Variable observation counts in shared-difference Jacobi panels}.
+
+For any one held word of unit targets, mixing five cases simulates the
+same adaptive polynomial readings for a verified search on an arbitrary
+odd nonsquare modulus. If the first two addresses at a prime lie in
+distinct groups and just one group has conflicting signs, the difference
+is concentrated on one nonzero Legendre sign class. When all
+odd-exponent primes impose such a sign and no prime forces zero, their
+product fixes the single direction \((D/n)\). A five-colour urn incurs
+a factor \(\binom{T+4}{4}\) over \(T\) draws per held word. The same
+urn serves after multiplying all targets by one public unit and each
+by its own unit square. The resulting bound covers a fixed number of
+supplied words, with a separate urn for each. A growing menu of
+unrelated target words incurs the product of the corresponding costs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/cba61fb1671040dd90da3ea40345d7290acd3662/research/2026-12-12-092500-331561Z-hourly-6809169bcf37/mixed-target-words-in-shared-difference-jacobi-panels.md}{Mixed target words in Jacobi panels of one hidden difference}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
