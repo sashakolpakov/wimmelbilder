@@ -1,0 +1,519 @@
+{
+  "implementation": "Exact HNF basis and two full-power parameter charts. PARI qfsolve used only on computed integral Gram of determinant \u00b11.",
+  "rows": [
+    {
+      "N": 45,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": false,
+      "A_factors": [
+        19,
+        131
+      ],
+      "B_factors": [
+        11,
+        1699
+      ],
+      "prescribed_triples": 100,
+      "infinity_blocks": {
+        "1": 75,
+        "5": 25
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        1
+      ],
+      "first_witness": [
+        478057816758404476057,
+        -84363143098205388173,
+        -3112062661929977235248
+      ],
+      "maximum_component_bits": 84
+    },
+    {
+      "N": 45,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": true,
+      "A_factors": [
+        19,
+        131
+      ],
+      "B_factors": [
+        11,
+        1699
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "5": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        0
+      ],
+      "first_witness": [
+        61933044358394962243620193,
+        -4628265537196950222340907,
+        3024355819506207654004247160
+      ],
+      "maximum_component_bits": 92
+    },
+    {
+      "N": 77,
+      "T": 1,
+      "tau": -1,
+      "prescribed_root": 1,
+      "ordinary": false,
+      "A_factors": [
+        43,
+        211
+      ],
+      "B_factors": [
+        3,
+        2203
+      ],
+      "prescribed_triples": 196,
+      "infinity_blocks": {
+        "1": 178,
+        "11": 18
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        1
+      ],
+      "first_witness": [
+        940413372561934184794,
+        -2657689959665361501077,
+        22406370725898010617877
+      ],
+      "maximum_component_bits": 94
+    },
+    {
+      "N": 77,
+      "T": 1,
+      "tau": -1,
+      "prescribed_root": 1,
+      "ordinary": true,
+      "A_factors": [
+        43,
+        211
+      ],
+      "B_factors": [
+        3,
+        2203
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "1": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        0
+      ],
+      "first_witness": [
+        37263123102780452155,
+        -26163469508613655556,
+        2841511338845328821749
+      ],
+      "maximum_component_bits": 72
+    },
+    {
+      "N": 225,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": false,
+      "A_factors": [
+        19,
+        83
+      ],
+      "B_factors": [
+        11,
+        307
+      ],
+      "prescribed_triples": 100,
+      "infinity_blocks": {
+        "225": 14,
+        "1": 38,
+        "9": 36,
+        "25": 12
+      },
+      "nonzero_nilpotents_on_infinity_block": 44,
+      "first_target": [
+        1,
+        1,
+        1
+      ],
+      "first_witness": [
+        -949762935568783138280023,
+        646916265154686392383652,
+        202819717455725432918627
+      ],
+      "maximum_component_bits": 81
+    },
+    {
+      "N": 225,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": true,
+      "A_factors": [
+        19,
+        83
+      ],
+      "B_factors": [
+        11,
+        307
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "1": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        0
+      ],
+      "first_witness": [
+        -13958179501786920491,
+        5853430071573317959,
+        -437656468859791090200
+      ],
+      "maximum_component_bits": 69
+    },
+    {
+      "N": 45,
+      "T": 17,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": false,
+      "A_factors": [
+        59,
+        971
+      ],
+      "B_factors": [
+        19,
+        2371
+      ],
+      "prescribed_triples": 100,
+      "infinity_blocks": {
+        "9": 38,
+        "1": 38,
+        "45": 12,
+        "5": 12
+      },
+      "nonzero_nilpotents_on_infinity_block": 34,
+      "first_target": [
+        1,
+        1,
+        1
+      ],
+      "first_witness": [
+        6633721595342012766897800990701,
+        -6635016979543290988719744159149,
+        -26515807149430469580025003443044
+      ],
+      "maximum_component_bits": 109
+    },
+    {
+      "N": 45,
+      "T": 17,
+      "tau": 1,
+      "prescribed_root": 1,
+      "ordinary": true,
+      "A_factors": [
+        59,
+        971
+      ],
+      "B_factors": [
+        19,
+        2371
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "9": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        0
+      ],
+      "first_witness": [
+        -456037451576878052205347,
+        -510884308318558159525532,
+        12509526779244419183910945
+      ],
+      "maximum_component_bits": 84
+    },
+    {
+      "N": 77,
+      "T": 17,
+      "tau": -1,
+      "prescribed_root": 1,
+      "ordinary": false,
+      "A_factors": [
+        59,
+        3299
+      ],
+      "B_factors": [
+        43,
+        4283
+      ],
+      "prescribed_triples": 196,
+      "infinity_blocks": {
+        "1": 149,
+        "7": 29,
+        "77": 5,
+        "11": 13
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        1
+      ],
+      "first_witness": [
+        1306893612644741961227651076790,
+        -3596064320822598019641803128519,
+        -39565759335777526863360032649451
+      ],
+      "maximum_component_bits": 135
+    },
+    {
+      "N": 77,
+      "T": 17,
+      "tau": -1,
+      "prescribed_root": 1,
+      "ordinary": true,
+      "A_factors": [
+        59,
+        3299
+      ],
+      "B_factors": [
+        43,
+        4283
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "1": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        1,
+        1,
+        0
+      ],
+      "first_witness": [
+        -40045606224845211236636135,
+        -25185915864332240126588532,
+        13975412854269944524173528263
+      ],
+      "maximum_component_bits": 94
+    },
+    {
+      "N": 45,
+      "T": 17,
+      "tau": 1,
+      "prescribed_root": 2,
+      "ordinary": false,
+      "A_factors": [
+        59,
+        787
+      ],
+      "B_factors": [
+        19,
+        683
+      ],
+      "prescribed_triples": 100,
+      "infinity_blocks": {
+        "1": 50,
+        "9": 50
+      },
+      "nonzero_nilpotents_on_infinity_block": 34,
+      "first_target": [
+        2,
+        1,
+        1
+      ],
+      "first_witness": [
+        -599150667246094792320793,
+        1131146093322152140825801,
+        -290656278658084369837364
+      ],
+      "maximum_component_bits": 99
+    },
+    {
+      "N": 45,
+      "T": 17,
+      "tau": 1,
+      "prescribed_root": 2,
+      "ordinary": true,
+      "A_factors": [
+        59,
+        787
+      ],
+      "B_factors": [
+        19,
+        683
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "45": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 1,
+      "first_target": [
+        2,
+        1,
+        0
+      ],
+      "first_witness": [
+        -347257410083172147494045941831,
+        598923539473305745592298272137,
+        -30729092436506986011269721669060
+      ],
+      "maximum_component_bits": 105
+    },
+    {
+      "N": 77,
+      "T": 1,
+      "tau": -1,
+      "prescribed_root": 2,
+      "ordinary": false,
+      "A_factors": [
+        43,
+        211
+      ],
+      "B_factors": [
+        3,
+        3499
+      ],
+      "prescribed_triples": 196,
+      "infinity_blocks": {
+        "11": 22,
+        "1": 140,
+        "7": 32,
+        "77": 2
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        2,
+        1,
+        1
+      ],
+      "first_witness": [
+        213968330320457825374903,
+        377722557631755403530591,
+        -3749057564193799782834320
+      ],
+      "maximum_component_bits": 84
+    },
+    {
+      "N": 77,
+      "T": 1,
+      "tau": -1,
+      "prescribed_root": 2,
+      "ordinary": true,
+      "A_factors": [
+        43,
+        211
+      ],
+      "B_factors": [
+        3,
+        3499
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "1": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        2,
+        1,
+        0
+      ],
+      "first_witness": [
+        490716547305164949917,
+        -11968695616896621683,
+        -46725790262243765672692
+      ],
+      "maximum_component_bits": 76
+    },
+    {
+      "N": 225,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 19,
+      "ordinary": false,
+      "A_factors": [
+        19,
+        107
+      ],
+      "B_factors": [
+        11,
+        2083
+      ],
+      "prescribed_triples": 100,
+      "infinity_blocks": {
+        "1": 38,
+        "9": 37,
+        "225": 13,
+        "25": 12
+      },
+      "nonzero_nilpotents_on_infinity_block": 47,
+      "first_target": [
+        19,
+        1,
+        1
+      ],
+      "first_witness": [
+        -31177620590958110554067,
+        -8453593690173450201368,
+        38800237244167467512107
+      ],
+      "maximum_component_bits": 98
+    },
+    {
+      "N": 225,
+      "T": 1,
+      "tau": 1,
+      "prescribed_root": 19,
+      "ordinary": true,
+      "A_factors": [
+        19,
+        107
+      ],
+      "B_factors": [
+        11,
+        2083
+      ],
+      "prescribed_triples": 1,
+      "infinity_blocks": {
+        "1": 1
+      },
+      "nonzero_nilpotents_on_infinity_block": 0,
+      "first_target": [
+        19,
+        1,
+        0
+      ],
+      "first_witness": [
+        7060688569861183043419,
+        1361096592414540408976,
+        -242700535940377264359075
+      ],
+      "maximum_component_bits": 78
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "convergent_searches": {
+    "factor": 228,
+    "witness": 824
+  },
+  "largest_returned_abs_k": 143,
+  "conductor": 4849845,
+  "helper_primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "native_prime_sample": [
+    9699713,
+    9699769,
+    9699817,
+    9699841,
+    9699889,
+    9699913,
+    9699929,
+    9699953,
+    9700073,
+    9700153,
+    9700169,
+    9700289,
+    9700337,
+    9700417,
+    9700433,
+    9700441,
+    9700577,
+    9700601,
+    9700609,
+    9700657,
+    9700777,
+    9700913,
+    9701017,
+    9701113
+  ],
+  "balanced_pairs": 276,
+  "pairs_with_every_abs_k_through_3_excluded": 258,
+  "scope": "The finite exclusion uses only necessary residue tests; each prime pair is distinct and both primes are 1 modulo 8."
+}
