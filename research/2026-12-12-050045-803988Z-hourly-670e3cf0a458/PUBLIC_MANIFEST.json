@@ -1,0 +1,43 @@
+{
+  "scope": "Public team-authored Hensel complement proof, finite certificates and reviews. Superseded source excluded.",
+  "workspace_manuscript": "/Users/sasha/rumor/hensel-complement-classes-and-the-scope-of-square-collisions.md",
+  "reproduce": "python3 check_examples.py > replay.json; compare replay.json with checked_examples.json (requires SymPy).",
+  "files": [
+    {
+      "name": "hensel-complement-classes-and-the-scope-of-square-collisions.md",
+      "source": "/tmp/20261212-hensel-complement-class-audit/hensel-complement-classes-and-the-scope-of-square-collisions.md",
+      "bytes": 14564,
+      "sha256": "1749997bee3f8d12136e6ddd1be628f3a29c5116e920820da6755b1b17bb3caa"
+    },
+    {
+      "name": "check_examples.py",
+      "source": "/tmp/20261212-hensel-complement-class-audit/check_examples.py",
+      "bytes": 1985,
+      "sha256": "bb2e0537ce88ae89273e9f3396721e1373887c9dd7aa70be6a079a1e5a99f575"
+    },
+    {
+      "name": "checked_examples.json",
+      "source": "/tmp/20261212-hensel-complement-class-audit/checked_examples.json",
+      "bytes": 1808,
+      "sha256": "2ea2d1367614cc069f525f497c59a2283d237397ac71f35f9951efec5b896331"
+    },
+    {
+      "name": "connected-relations-independent-whole-review.md",
+      "source": "/tmp/20261212-hensel-complement-class-audit/connected-relations-independent-whole-review.md",
+      "bytes": 1423,
+      "sha256": "d824a0358223f45be412059a21ac41138ed24e4f45b5d6e8402dfe28739eb6dd"
+    },
+    {
+      "name": "connected-relations-final-population-whole-review.md",
+      "source": "/tmp/20261212-hensel-complement-class-audit/connected-relations-final-population-whole-review.md",
+      "bytes": 1370,
+      "sha256": "4246b05bf0cbac3e4ed7749c218c6b5eedbaba2a9696d97cef7badd7d46f9d05"
+    },
+    {
+      "name": "author-validation-and-public-clearance.md",
+      "source": "/tmp/20261212-hensel-complement-class-audit/author-validation-and-public-clearance.md",
+      "bytes": 2745,
+      "sha256": "144b4361b5644e5d1c5e1215c4bd1858b4a7bc245b3cb6ce548ab7a611cb7cec"
+    }
+  ]
+}

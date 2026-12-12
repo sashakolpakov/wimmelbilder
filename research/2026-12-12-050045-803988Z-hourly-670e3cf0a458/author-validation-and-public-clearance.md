@@ -1,0 +1,13 @@
+# Author validation and public release
+
+The final manuscript `hensel-complement-classes-and-the-scope-of-square-collisions.md` has 14,564 bytes and SHA-256 `1749997bee3f8d12136e6ddd1be628f3a29c5116e920820da6755b1b17bb3caa`. The workspace copy at `/Users/sasha/rumor/hensel-complement-classes-and-the-scope-of-square-collisions.md` is byte-identical. I read the full source, checked the final scalar-specialization and bibliography edits, and authorize publication of these exact bytes under the parent's requested research checkpoint.
+
+The canonical graph-ideal identity, positive modulus-77 example, full-norm genus obstruction, supported-denominator residual ideal extraction and parity-kernel interface are checked. The added theorem applies to every distinct pair of primes congruent to minus one modulo the fixed modulus in (9). Native-unit rows and full-norm labels are explicit hypotheses. For the power-of-three case the congruence is 23 modulo 24, and the asymptotic fraction is 1/64 among unordered distinct pairs in the common interval [X,2X]. This is a theorem about that operation, not a lower bound for factoring or for arbitrary atom recombinations. The finite denominator support must remain fixed for the density statement.
+
+I directly read Ivan Soprounov's author PDF, *A short proof of the Prime Number Theorem for arithmetic progressions*, Theorem 2.1 on page 1. It states the fixed-modulus asymptotic for any reduced residue class, as used in (13). The final source links that exact page.
+
+The accompanying `check_examples.py` is team-authored public code. It uses Python 3 and SymPy, accepts no external fixture, and prints the public `checked_examples.json`. A fresh execution with `/Users/sasha/.venvs/global/bin/python3 check_examples.py` reproduced the stored JSON byte for byte. The checks are the complete strict-shrinking offset ranges at two explicitly specified small inputs and one exact positive identity. They are finite certificates, not a sampled success-rate study. No private collaborator data or private trace content is included.
+
+The connected-relations reviewer independently checked the initial proof and arithmetic, then read the full final 14,564-byte source including the population extension. Both receipts are retained; the final receipt binds the publication bytes. Credit for the progression-family observation and fixed-support extension appears in the manuscript.
+
+The public package consists of the final manuscript, the exact script and JSON, this validation, and the two independent receipts. The superseded predecessor is preserved locally for provenance and is not requested for this publication. The archive publisher owns queueing, commit and push; this author has made no Git changes.

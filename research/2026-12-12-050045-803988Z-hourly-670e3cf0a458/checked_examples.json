@@ -1,0 +1,105 @@
+{
+  "scope": "Finite exact certificate checks, not a sampled success-rate study.",
+  "negative_families": [
+    {
+      "N": 1457,
+      "s": 1,
+      "u": 27,
+      "t": 28,
+      "all_integer_z_with_v_less_than_N": [
+        -1,
+        1
+      ],
+      "rows": [
+        {
+          "z": -1,
+          "x": -134,
+          "v": 719,
+          "factors_of_uv": {
+            "3": 3,
+            "719": 1
+          }
+        },
+        {
+          "z": 0,
+          "x": 28,
+          "v": 83,
+          "factors_of_uv": {
+            "3": 3,
+            "83": 1
+          }
+        },
+        {
+          "z": 1,
+          "x": 190,
+          "v": 1391,
+          "factors_of_uv": {
+            "3": 3,
+            "13": 1,
+            "107": 1
+          }
+        }
+      ],
+      "parity_rank": 3,
+      "nonempty_binary_square_relations": []
+    },
+    {
+      "N": 1927,
+      "s": 2,
+      "u": 27,
+      "t": 13,
+      "all_integer_z_with_v_less_than_N": [
+        -1,
+        1
+      ],
+      "rows": [
+        {
+          "z": -1,
+          "x": -149,
+          "v": 965,
+          "factors_of_uv": {
+            "3": 3,
+            "5": 1,
+            "193": 1
+          }
+        },
+        {
+          "z": 0,
+          "x": 13,
+          "v": 149,
+          "factors_of_uv": {
+            "3": 3,
+            "149": 1
+          }
+        },
+        {
+          "z": 1,
+          "x": 175,
+          "v": 1277,
+          "factors_of_uv": {
+            "3": 3,
+            "1277": 1
+          }
+        }
+      ],
+      "parity_rank": 3,
+      "nonempty_binary_square_relations": []
+    }
+  ],
+  "positive_canonical_example": {
+    "N": 77,
+    "s": 1,
+    "u": 9,
+    "t": 20,
+    "v": 53,
+    "generator": [
+      46,
+      -3
+    ],
+    "root": 43,
+    "gcds": [
+      7,
+      11
+    ]
+  }
+}
