@@ -2805,6 +2805,36 @@ share a lower row. These counts describe four fixed inputs and
 do not establish a general success probability.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/58c72d368eac1c9b82581cdddfe1c2b66a983bc2/research/2026-12-12-041736-969885Z-hourly-e9a839331e39/all-sheet-norm-conics-on-a-prospective-four-modulus-panel.md}{Prospective protocol, complete counts and independent replay}.
 
+\paragraph{Transferring one point to other rectangles.}
+A primitive point \(a^2+Nb^2=Cd^2\) can also be used on a different
+helper coefficient. Assume \(N>3\) is odd and nonsquare, \(C\) is
+positive, odd and squarefree, and \(\gcd(Cd,N)=1\). In the quadratic
+order of discriminant \(-N\) or \(-4N\) used in the
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/7efb3b03c64f3769786e20663fba37215319d457/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reusing-small-ideal-square-roots-on-unmarked-norm-conics.md}{donor construction}, the point yields an invertible ideal
+\(K\) of norm \(e\), where \(e=d\) for odd \(d\) and \(e=d/2\) for even
+\(d\). This extraction uses modular inversion and lattice arithmetic.
+Let \(I\) be an invertible target ideal of norm coprime to \(N\), with
+reference root \(h^2\equiv\mathrm{Nm}(I)\pmod N\). The class test \([I]=[K]^{-2}\) determines whether
+\(IK^2\) has a generator \(\gamma\). Sending \(\sqrt{-N}\) to zero
+modulo \(N\) sends \(\gamma/e\) to a root to compare with \(h\).
+Within each matching class, the generators satisfy a multiplicative
+rectangle identity up to sign. Testing one row and one column in each
+class therefore detects any split in a bank of \(T\) target ideals and
+\(S\) donor ideals using at most \(T+S\) generators.
+
+A retrospective comparison withheld all target points and retained one
+donor point per tested modulus. At 24 bits, the donor had denominator
+nine and agreed with its own reference root. Four of 672 oriented
+products were principal, recovering the factors 2953 and 3659 on two
+of the six previously successful target rectangles. At 32 bits the
+denominator-111 donor gave zero principal products in 112 tests,
+including those for the rectangle that previously split at denominator
+359. The larger inputs supplied no donor. An independent PARI/GP replay
+agreed on every product. These comparisons establish that a donor can
+recover a target's factor-revealing root from its public coefficients.
+The frequency of such matches on fresh inputs remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/7efb3b03c64f3769786e20663fba37215319d457/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reproduction.md}{Comparison plan, inputs and reproduction commands}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
