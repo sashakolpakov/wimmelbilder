@@ -1,0 +1,160 @@
+{
+  "category_gates": {
+    "cases": [
+      {
+        "component": "smaller",
+        "exact_match": true,
+        "n": 143,
+        "residual": 96,
+        "residual_probability": "3/4",
+        "search_tickets": 128,
+        "tickets": 128,
+        "trial_divisions": 576
+      },
+      {
+        "component": "larger",
+        "exact_match": true,
+        "n": 143,
+        "residual": 96,
+        "residual_probability": "3/4",
+        "search_tickets": 96,
+        "tickets": 128,
+        "trial_divisions": 480
+      },
+      {
+        "component": "smaller",
+        "exact_match": true,
+        "n": 221,
+        "residual": 96,
+        "residual_probability": "3/4",
+        "search_tickets": 128,
+        "tickets": 128,
+        "trial_divisions": 672
+      },
+      {
+        "component": "larger",
+        "exact_match": true,
+        "n": 221,
+        "residual": 48,
+        "residual_probability": "3/8",
+        "search_tickets": 96,
+        "tickets": 128,
+        "trial_divisions": 576
+      }
+    ],
+    "independent_native_product_exact": true,
+    "total_tickets": 512
+  },
+  "conics": [
+    {
+      "accepted_lifts": 10416,
+      "all_correct_16_seed_probability": "65536/1977985201462558877934081",
+      "basepoint_tangent_returns": 99,
+      "class_sizes": [
+        6,
+        6,
+        6,
+        4,
+        6,
+        6,
+        6,
+        4,
+        9,
+        9,
+        9,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "conic_calls": 16632,
+      "lifts_per_X": 16,
+      "local_counts_p": [
+        2,
+        2,
+        3,
+        2
+      ],
+      "local_counts_q": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "minimum_acceptance": "8/21",
+      "mixed_infinity_accepted": 1842,
+      "n": 143,
+      "outcomes": {
+        "accepted": 10416,
+        "coordinate": 3984,
+        "denominator": 2232
+      },
+      "p_reference": 11,
+      "projective": {
+        "mixed_infinity_directions": 24,
+        "primitive_pairs": 20160,
+        "projective_directions": 168,
+        "representatives_per_direction": 120
+      },
+      "q_reference": 13,
+      "unit_sites": 99,
+      "weighted_uniform_law": true
+    },
+    {
+      "accepted_lifts": 28272,
+      "all_correct_16_seed_probability": "268435456/7011372354671045074462890625",
+      "basepoint_tangent_returns": 165,
+      "class_sizes": [
+        12,
+        12,
+        12,
+        9,
+        12,
+        12,
+        12,
+        9,
+        12,
+        12,
+        12,
+        9,
+        8,
+        8,
+        8,
+        6
+      ],
+      "conic_calls": 41580,
+      "lifts_per_X": 16,
+      "local_counts_p": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "local_counts_q": [
+        4,
+        4,
+        4,
+        3
+      ],
+      "minimum_acceptance": "8/21",
+      "mixed_infinity_accepted": 4038,
+      "n": 221,
+      "outcomes": {
+        "accepted": 28272,
+        "coordinate": 8592,
+        "denominator": 4716
+      },
+      "p_reference": 13,
+      "projective": {
+        "mixed_infinity_directions": 30,
+        "primitive_pairs": 48384,
+        "projective_directions": 252,
+        "representatives_per_direction": 192
+      },
+      "q_reference": 17,
+      "unit_sites": 165,
+      "weighted_uniform_law": true
+    }
+  ]
+}
