@@ -2937,6 +2937,36 @@ experiment selects individual prime factors of the complements, which
 can have different ideal classes.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/c35adfe2db51512931f32834bcc4cadc7d04950a/research/2026-12-12-050045-803988Z-hourly-670e3cf0a458/hensel-complement-classes-and-the-scope-of-square-collisions.md}{Full-complement sign theorem and fixed-support progression bound}.
 
+\paragraph{Recovering a factor from three odd-order relations.}
+For \(N=pq\) with distinct primes above three, run the uniform
+reduced-ideal samplers for discriminants \(-8N\) and \(-24N\) until
+one order produces \(k\) acceptances. Choosing the winner by
+acceptance counts yields \(k\) independent uniform classes
+\(g_1,\ldots,g_k\) in that order, together with their factored norms,
+in \(k\operatorname{poly}(\log N)\) expected bit operations.
+There is a restriction on relations obtained just by composing a
+fixed menu of signed subset products. When both \(k\) and the menu size
+are at most \(\exp(O(Q_N))\), omit the identity and identify a word with
+its inverse. Each remaining canonical reduced norm has,
+with joint probability \(1-O(e^{-Q_N})\), a prime that occurs
+once and divides no other norm in the menu. These primes may also
+be required to avoid a list of \(\exp(O(Q_N))\) primes fixed before
+sampling. Including the singleton words gives a signed identity
+minor in the recorded composition relations.
+
+A different test supplies only the order and the odd-order keys
+\(h_i=g_i^{2^B}\), with \(2^B\) larger than the class number,
+to a relation procedure. Suppose it returns verified integer relations
+of rank at least three, chosen independently of the hidden two-primary
+coordinates. After saturation at two, three basis words evaluated
+on the original classes give independent uniform elements of the
+Sylow \(2\)-subgroup. They generate that subgroup with conditional
+probability at least \((1-2^{-3})(1-2^{-2})(1-2^{-1})=21/64\);
+its involutions then give a proper factor. The outstanding
+all-input step is to produce those odd-order relations with a
+sufficient probability and bit-cost bound.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/64325c3fdfd00353dd86740303dcfdf0944e5cd5/research/2026-12-12-050333-807275Z-hourly-e0161f379805/haar-ideal-samples-private-norm-primes-and-odd-order-relations.md}{Uniform norm sampling, signed subset products and the conditional factor test}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
