@@ -6767,6 +6767,186 @@ all 340 endpoint perturbations on the 85 proper rank setups recovered the
 predicted denominator. This reduction requires either the fine one-row mean
 or both higher-count means before normalization.
 
+\subsection{Sampling a regular physical coordinate}
+
+Sample uniformly from all tuples \((\beta,X,Y,Z)\) satisfying
+\(X^2+Y^2-aZ^2=1\bmod n\), where \(a=\prod_j g_j^{\beta_j}\).
+For a public normal \((b,c)\) of unit squared length \(w=b^2+c^2\),
+set \(s=bX+cY,\ u=-cX+bY\). The coordinate \(s=t\) gives
+\(u^2-awZ^2=w-t^2\). If \(w-t^2\) is a unit, the number of solutions at
+\(p^e\parallel n\) is \(p^{e-1}(p-\chi_p(aw))\), independent of \(t\).
+This prices the full conditional mask and point at a supplied regular
+coordinate. Propose a mask and a uniform primitive pair modulo \(n\).
+At each prime one of the two axes is hit with probability \(2/(p+1)\).
+Trial-factor the two coordinate gcds and reject if any hit has
+\(\chi_p(aw)=1\). The retained mask has weight proportional to its
+fiber count; acceptance is at least
+\(\prod_{p\mid n}(p-1)/(p+1)\ge1/(1+\omega(n))\).
+With this mask the unit norm-congruence algorithm of
+\href{https://doi.org/10.1090/S0025-5718-1987-0866095-8}{Adleman,
+Estes and McCurley} supplies a seed in the binary norm fiber. Multiply
+it by \(v/\bar v\) for a uniform unit of the quadratic algebra.
+The norm is onto and the conjugation quotient has kernel the scalar
+units, so this samples the full fiber uniformly in polynomial expected
+bit work. For an independently uniform supplied \(t\), factor also
+\(\gcd(w-t^2,n)\). The expected sum of the primes found is at most
+\(2\omega(n)\), and their number \(k\) satisfies
+\(\mathbb E2^k\le\prod_{p\mid n}(1+2/p)\). Enumerate the mask sign vectors
+on these known components and weight them by their local solution counts
+before applying regular thinning on the complement. For
+\(\nu=v_p(w-t^2)<e\), a split norm has \((\nu+1)\varphi(p^e)\)
+solutions, from the possible valuations of the first split coordinate.
+An inert norm has \(p^{e-1}(p+1)\) solutions at even \(\nu\) and none
+at odd \(\nu\). At zero modulo \(p^e\), the respective counts are
+\(p^e+e\varphi(p^e)\) and \(p^{2\lfloor e/2\rfloor}\), the latter
+requiring both coordinates divisible by \(p^{\lceil e/2\rceil}\).
+
+Write \(\mathcal D\) for the squarefree divisors whose support vectors
+lie in \(\ker M\). Dividing the mask-averaged fiber count by the
+whole-quadric count gives the normalized reading
+\[
+ n\Pr(s=t)=
+ \frac{\sum_{D\in\mathcal D}(-1)^{\omega(D)}(w/D)/D}
+      {\sum_{D\in\mathcal D}1/D}.
+\]
+Inspect just one axis of a uniform primitive pair to select each prime
+with probability \(1/(p+1)\), independently. The product \(D\) of selected
+primes has weights \(1/D\); its factors are obtained by trial division of
+the coordinate gcd. Reject until \((g_j/D)=1\) for every tag. This costs
+polynomial expected work and the single returned sign
+\((-1)^{\omega(D)}(w/D)\) is an unbiased bounded score.
+For a nonempty proper support \(J\) generating the kernel, take \(t=0\)
+and a fresh normal with unit norm \(w\). Its norm is Haar on the units
+by norm surjectivity for the Gaussian algebra. With probability \(1/2\),
+regardless of the parity of \(|J|\), the reading is
+\(R=(D_*-1)/(D_*+1)\), where \(D_*=\prod_{p\in J}p\).
+An error at most \(1/(16n)\) in \(R\) suffices to round
+\(n(1-R)/(1+R)=n/D_*\). On these setups the bounded score detects
+\(D_*\) with probability \(1/(D_*+1)\). The uniform conditional sampler
+and the precision for a normalized reading are distinct requirements.
+Exact arithmetic checked 6,860 slices. A separate even-support check
+on \(105,315\) changed the reading from \(1\) to \(7/8\) by rotation.
+
+At the singular coordinate \(X=1\), the fixed coefficient \(a=1\)
+gives two local axes \((Y-Z)(Y+Z)=0\). Choosing different nonzero
+axes at two primes provides a proper gcd with constant probability.
+If \(a\) ranges freely over all units before conditioning and \(n\)
+is squarefree, there is instead an exact construction. Draw \(Z\)
+uniformly and a unit \(r\) independently, put \(Y=rZ\), and set
+\(a=r^2\) on the cofactor of \(\gcd(Z,n)\), with an independent uniform
+unit on that gcd. Every \(Z\) has precisely \(\varphi(n)\) completions.
+For the same free-coefficient law on \(n=m^2\), the local layers
+\(v_p(Y)=v_p(Z)=j<e\) for \(p^e\parallel m\) have equal mass,
+and the terminal layer \(p^e\mid Y,Z\) has relative weight \(p/(p-1)\).
+Thus each native exponent in \(\gcd(Z,m)\) is zero with probability at
+most \(1/2\) and full with probability at most \(3/5\).
+At two or more distinct bases this yields a verified split with
+probability at least \(1-1/4-9/25=39/100\).
+
+\paragraph{A coupled correction at every observation date.}
+For a native prime \(p\), successive Haar units equal one in the field at
+rate \(f=1/(p-1)\); uniform residues hit zero at rate \(s=1/p\). Retain
+each fast hit independently with probability \(s/f\) to obtain the slow
+process. The first fast hit \(T_p\sim\mathrm{Geom}(f)\) is discarded with
+probability \(1/p\), independently of its date. Exactly then the first
+slow hit is delayed by a further independent \(G_p\sim\mathrm{Geom}(s)\).
+One uniform-residue gcd names these discarded-first-hit primes. The last
+delay endpoint \(B\) has \(\mathbb EB\le\sum_{p\mid n}(2p-1)/p\le2\omega(n)\).
+Simulate the common fast arrivals on the unmarked cofactor up to \(B\);
+each unit-ticket gcd has expected discovered prime sum at most
+\(3\omega(n)/2\). This gives in polynomial expected work the entire signed
+difference of any polynomial-time test of the two accumulated prime sets,
+including nonlinear tests; after \(B\) every such difference is zero.
+For a specified singleton, the time-weighted sum over its delay interval
+has mean \(2(p-1)\), from
+\(\mathbb E[G_pT_p+G_p(G_p-1)/2]/p\). It is supported on a mark of
+probability \(1/p\), so every nonzero-mean statistic vanishing off that
+mark has relative variance at least \(p-1\). Direct finite tests matched
+3,825 joint histories and 569 nonlinear histories at the stated horizons.
+
+\subsection{Auxiliary-prime residues of quadric counts}
+
+For an odd prime \(\ell\nmid n\) let \(k=(\ell-1)/2\),
+\(\ell^*=(-1)^k\ell\), and \(\bar x=\ell^{-1}\sum_{i=1}^{\ell}x_i\).
+The form \(Q_b(x)=\frac12\sum_i(x_i-\bar x)^2+b^{-1}\bar x^2\)
+is invariant under cyclic permutation of the \(\ell\) coordinates.
+On \(Q_b=1\) the fixed points are precisely diagonal square roots of
+\(b\), and all other orbits have size \(\ell\). Thus the raw count
+modulo \(\ell\) is \(2^{\omega(n)}\mathbf1_{\{b\text{ is a square}\}}\).
+The native smooth field count and its lifts give the full integer
+\(n^{2k}\prod_{p\mid n}(1+\chi_p(\ell^*b)/p^k)\). For tagged coefficients
+\(b=b_0\prod_j g_j^{\beta_j}\), the real mean divided by \(n^{2k}\) is
+\(\sum_{D\in\mathcal D}(\ell^*b_0/D)/D^k\). For \(k\ge2\), sieving
+up to \(Y\) and omitting larger divisors has error at most
+\(Y^{1-k}/(k-1)\). More dimensions therefore lower the cost of absolute
+precision in the normalized real count, while also shrinking the
+contribution of a hidden divisor.
+
+Points of the full masked union have an exact polynomial-expected-time
+sampler. Propose a mask and use two uniform-residue gcd tickets; at each
+negative native sign retain the mask with local probability
+\((p^k-1)/(p^k+1)\). The probability of a veto is dominated by the
+two-ticket incidence and the overall acceptance is at least
+\(1/(1+\omega(n))\). Given the word, the written norm-one vector
+\((1,-1,0,\ldots,0)\) supplies a stereographic chart. The local fraction
+with its axial coordinate \(-1\bmod p\) is
+\([p^k+(p-1)\epsilon_p]/[p(p^k+\epsilon_p)]\), with
+\(\epsilon_p=\chi_p(\ell^*b)\), also dominated by two tickets. On the
+closed bases, sample a uniform zero of the perpendicular field form,
+lift the perpendicular coordinates freely and lift the axial coordinate
+at its simple root. The local probability of visiting that branch pays
+for the zero rejection. On the open cofactor stereographic projection
+is bijective wherever \(1+Q_b(v)\) is a unit.
+
+One additional coordinate replaces the fixed square-root set by a norm
+fiber. Use
+\[
+ P_b(x,t)=\tfrac12\sum_i(x_i-\bar x)^2+\bar x^2-bt^2 .
+\]
+The fixed points of rotation on \(P_b=1\) solve \(y^2-bt^2=1\).
+Their number is \(n\prod_{p\mid n}(1-\chi_p(b)/p)\), by the unit
+norm count. In particular \(b=1\) leaves exactly \(\varphi(n)\)
+solutions, with \(y-t=u,\ y+t=u^{-1}\) for each unit \(u\).
+The diagonal equation
+\[
+ x_1^2+\cdots+x_\ell^2-\ell t^2=\ell\pmod n
+\]
+has the same rotation-fixed locus since \(\ell\) is a unit. Its raw
+count therefore equals \(\varphi(n)\bmod\ell\). Its residues at small distinct odd auxiliary
+primes of product exceeding \(n\) reconstruct the totient by CRT,
+and the unit-exponent ladder above gives verified factorization.
+An auxiliary prime dividing the input is detected by division.
+The number of auxiliary primes, their sizes, and all dimensions are
+polynomial in \(L\), and each output residue has \(O(\log L)\) bits.
+These prescribed inputs are deterministic. Given the factors, Euler's
+product computes every requested residue in polynomial time.
+With masks retained, their mean count modulo \(\ell\) instead gives
+the same integer \(n\sum_{D\in\mathcal D}(-1)^{\omega(D)}/D\)
+modulo every auxiliary prime. On a proper one-relation setup its
+distance from \(n\) is the verified divisor \(n/D_*\). The real
+normalized count of \(P_b=1\) is
+\(\prod_{p\mid n}(1-\chi_p(\ell^*b)/p^{k+1})\), by the
+even-dimensional field count and smooth lifts. Its absolute
+approximation and its uniform point sampler require different numerical
+information from the integer residues.
+Exhaustion on eight dimension/modulus pairs verified 70 forms in each
+family, the eight diagonal totient residues and 400 mask panels.
+
+Even partially correct lists of residues can suffice. For distinct
+auxiliary primes let \(S_\ell\) be the supplied residue lists,
+\(A=\log_2(2n)\), \(B_0=\sum_\ell|S_\ell|\log_2\ell\ge A\), and
+\(G=\sum_{\ell:\,\varphi(n)\bmod\ell\in S_\ell}\log_2\ell\).
+If \(G>4\sqrt{AB_0}\), impose \(f(a)=0\bmod\ell\) on every listed
+residue using integer polynomials of degree less than
+\(j=1+\lceil\sqrt{2B_0/A}\rceil\). The coefficient lattice has index
+at most \(2^{B_0}\). Scaling coefficient \(i\) by \(n^i\) and applying
+LLL gives a nonzero polynomial whose absolute value for \(0\le x\le n\)
+is at most \(\sqrt j\,2^{(j-1)/4+B_0/j}n^{(j-1)/2}<2^G\).
+Every agreeing prime divides \(f(\varphi(n))\), forcing an integer
+root. Test the integer roots by the exponent ladder. Work is polynomial
+in the written lists and bit lengths. Producing lists with this
+agreement remains a separate requirement.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
