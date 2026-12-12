@@ -1,0 +1,5 @@
+# Final threshold manuscript and finite evidence
+
+The public 17,095-byte version of *The largest prime factor as a threshold for repeated quadratic readings* has SHA-256 `5ab619d583869145effe70c63c89535d4b1f5e23b911c792967f4b5006a56b84`. Removing only the appended finite-check section returns the 15,884-byte source `cf72753d736e77a0e2a1eece327da8a775349aea0a00546ab6e7ea1d7e3dacc5` covered by the independent proof review. I checked the local odds and binary-search inequalities, the interval-search and truncation guards for the ratio, and the conditional-height argument, including its explicit geometric proposal on the factored side.
+
+I reran both companion Python programs with their default settings and compared each output to its frozen JSON. The final two paragraphs transcribe 44,186 local configurations, 64 full mean comparisons and 960 ratio checks from the independent program and 56 large-count ratio comparisons from the separate author program. Both replays matched byte for byte. The absolute-height tests supplied the modulus factors to the emulator. The unconditional ratio and conditional-factor-recovery assertions rely on the mathematical proof.
