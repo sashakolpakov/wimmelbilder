@@ -1,0 +1,138 @@
+{
+  "source": {
+    "path": "shared-angular-readings-and-residue-labels-in-an-unknown-divisor-gap.md",
+    "sha256": "8069aff33d812d56ee2270021bed390c4522bc13e4f9d85ee528c51562081988"
+  },
+  "files": [
+    {
+      "path": "native/shared_gap.py",
+      "bytes": 5867,
+      "sha256": "beec824f80dce991a93aa86bd0d51087f233f38649ef805881c3fb6af9a96759"
+    },
+    {
+      "path": "native/check_native.py",
+      "bytes": 2918,
+      "sha256": "f397a87c0116d0e3c31d68c2cec1a24f75f89a8b6d7b0efff1b4ece8a4cafdf6"
+    },
+    {
+      "path": "native/native-results.json",
+      "bytes": 300,
+      "sha256": "7267be9cd575f707691255b7255d793eaf57fc6eef07689efcb84af0f179da62"
+    },
+    {
+      "path": "native/protocol.md",
+      "bytes": 865,
+      "sha256": "21f2447576d49b39e8318f1a524ff7de465bd23f2b29809f416369fc568c12c8"
+    },
+    {
+      "path": "native/side-grade.json",
+      "bytes": 90,
+      "sha256": "d9be1fff04d30bb401abed99d8eb72be282310af90e47285d66cb2b37f6187ef"
+    },
+    {
+      "path": "native/side-input.json",
+      "bytes": 100,
+      "sha256": "db6cb3267661fe5ee85d32c6b8d18587919c9067a0efa78292e6dc46cedb5f19"
+    },
+    {
+      "path": "native/side-protocol.md",
+      "bytes": 993,
+      "sha256": "c36dd7654a5b1ff079a061d8538f11e620450039ad25b9f55360b138fe108ec5"
+    },
+    {
+      "path": "native/side_residue.py",
+      "bytes": 3027,
+      "sha256": "e01b86bebc722cb4a4f0533b563e2bc8e05e2e94cb40cf43c0d1ddcf86b4decd"
+    },
+    {
+      "path": "native/side-results.json",
+      "bytes": 657,
+      "sha256": "52e67f48daa2cde4617c6c7890e990ab9b905246fc3631bcac2d478525a0434a"
+    },
+    {
+      "path": "native/lattice.py",
+      "bytes": 1963,
+      "sha256": "b30ff724e82b111c8c0f8a7a9e459296125ab404562bf1095067da35854c7d25"
+    },
+    {
+      "path": "native/check_side.py",
+      "bytes": 4563,
+      "sha256": "824103522442435d24190aedab85ca56743600f21f777b0add92cbfba0bd2d31"
+    },
+    {
+      "path": "native/check_generate.py",
+      "bytes": 1411,
+      "sha256": "8272aeabdc32bc22171dfc9277f63ae3ef3914a2b46c865c01024c14ec75db71"
+    },
+    {
+      "path": "native/generate-results.json",
+      "bytes": 134,
+      "sha256": "3dff1e6cf8a01f75430eb1058b34efdbab2be87732580327a2baed7e80a7c220"
+    },
+    {
+      "path": "native/conductor-independent-whole-review.md",
+      "bytes": 3172,
+      "sha256": "5fbee62cfb1e68b224a47b3c27b1950cb71fd73e3ea9398caf0bb719e22f5931"
+    },
+    {
+      "path": "native/README.md",
+      "bytes": 1332,
+      "sha256": "eda21c8704b709b9207a4cd51aa73e06b7f45ce1200fd41131a86f82700814c3"
+    },
+    {
+      "path": "whole-period/protocol.md",
+      "bytes": 2296,
+      "sha256": "e9937f9ac2edbad715c9053d34799bbc7057c335a44ba590a8a0ea4df56ce9d4"
+    },
+    {
+      "path": "whole-period/audit.py",
+      "bytes": 7074,
+      "sha256": "f4a264e79e7c9093da0b7a15d3c3bf654535e3cd182794273af5c64d7ef653f5"
+    },
+    {
+      "path": "whole-period/results.json",
+      "bytes": 1726,
+      "sha256": "6aeb14ac8b5ec3c23806758c30985918a87363231230645c895b786eee21c391"
+    },
+    {
+      "path": "whole-period/residue-protocol.md",
+      "bytes": 678,
+      "sha256": "5733dc9f74272e25905f751f47d54bf21882b50f32e73c43e3c8afbb59272776"
+    },
+    {
+      "path": "whole-period/residue_check.py",
+      "bytes": 1584,
+      "sha256": "b7314e435a9515bcf1b211bf1992441d8be5bc1c99491ae4aaf9f87ac7c14555"
+    },
+    {
+      "path": "whole-period/residue-results.json",
+      "bytes": 120,
+      "sha256": "abe2a46f133dd0266ef0edec71b7ac8d6a9a88aa23fd9b6ff0369c216125cb0b"
+    },
+    {
+      "path": "whole-period/connected-central-whole-review.md",
+      "bytes": 2562,
+      "sha256": "5bb76025ffbf098c97c31f00e7b8e30714f848b0a6d6d734ac42b7e1254bc484"
+    },
+    {
+      "path": "separate-latte/README.md",
+      "bytes": 511,
+      "sha256": "537cbcff855c161dd19ad10691fe08b3ac59103815502694ff90a1827c2cf779"
+    },
+    {
+      "path": "separate-latte/protocol.md",
+      "bytes": 611,
+      "sha256": "60f525fe2dbdb1e577d5c181a0aa0306ed7f826cc5c36c5faf91b041f53a94bc"
+    },
+    {
+      "path": "separate-latte/check.py",
+      "bytes": 834,
+      "sha256": "70a8fe1a00ccd681b44758e9474c75cd71d462ff2e6be476b9531ce7f8a0855b"
+    },
+    {
+      "path": "separate-latte/results.json",
+      "bytes": 215,
+      "sha256": "25bb975a884a6030a0380cc24e582099f6c317e680e3a4040c93a99a17a8d698"
+    }
+  ]
+}

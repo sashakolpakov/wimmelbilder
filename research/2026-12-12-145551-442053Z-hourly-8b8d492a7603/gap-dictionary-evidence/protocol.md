@@ -1,0 +1,10 @@
+# Exact controls for virtual divisor-gap reports
+
+Frozen before running the checker. These are small exhaustive arithmetic controls, not factoring benchmarks and not a sampler for the unknown true gap.
+
+1. For every integer bound 1 through 200 and mesh parameter R in {2,3,5,11}, construct the integer mesh with increments max(1,floor(k/R)). Check every nonnegative length against its lower mesh representative, including zero, and the claimed relative deficit.
+2. For every n from 4 through 90, every integer address 1 through n-1, and R in {2,5,11}, determine consecutive divisor endpoints by independent trial enumeration. Replace both lengths about the address by their lower mesh representatives. Compute the exact rational total variation of the two uniform interval laws and check the 1/R bound.
+3. For every distinct odd-prime pair p<q<=31, form n=pq. For R in {2,3,5,11}, partition the entire integer parameter domain 2<=u<=isqrt(n) using the public u and ceil(n/u)-u mesh thresholds and all address seams. Test a sparse dictionary {1,p-1,p,q-1,q,n-1} with duplicates removed, the full dictionary {1,...,n-1}, and the public central dictionary {1,isqrt(n),n-1}. The first sparse test deliberately uses known factors only to choose challenging fixture addresses; the compiler receives just n and that written list. The central dictionary was added before the first run because the endpoint-containing dictionaries force the true parameter into a singleton run and do not exercise nonzero approximation errors. Select the left endpoint of the run containing p and check all address classifications and exact rational TV<=3/R. Check all three virtual interval distributions separately. Compare the compiled runs with an independent census of the exact signatures at every integer u.
+4. For the same semiprimes and R, enumerate g<=2R and test the discriminant g^2+4n. Check that every genuine small gap is detected, and all accepted outputs are proper factors. No random experiments or large-input claims are made.
+
+The output will be sorted JSON containing counts and exact maxima. The script, results and this protocol are public-clear.

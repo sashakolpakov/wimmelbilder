@@ -1,0 +1,3 @@
+# Direct fixed-dimension box count with a near-resonant pair of slopes
+
+Before computation, take N=2^89-1, B=2^70, a=(N+1)/2 and the fixed companion a+1. Count triples (i,j,k) with 0<=i,j<B and 0<=ai+(a+1)j-Nk<2B. Reduction of twice the expression shows that precisely i+j even qualify since 0<=i+3j<4B and 4B<N. The exact result should be B^2/2. Enlarge the last coordinate range to [0,N) for a total B^2 control. Use the public conda-forge LattE integrale 1.7.6 osx-64 command in an isolated prefix. This exercises the actual binary on two boxes at large integer height, not a bound on runtime for all boxes.

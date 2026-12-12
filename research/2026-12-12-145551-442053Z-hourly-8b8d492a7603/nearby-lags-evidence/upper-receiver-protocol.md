@@ -1,0 +1,3 @@
+# Repeated-base and upper-address receiver supplement
+
+Before running, fix N=19^2, 19^5, 19*23*29, 19^2*23^3, 23*29*31*37, 1009*1013, and 1009^2*1013. Compute exact half-arc disagreement over the true divisor gap by two partial arithmetic progressions using the supplied factorizations only inside the grading oracle. In independent binary searches on the integer upper addresses, perturb every scalar by either +1/16, -1/16 or alternating signs of size 1/16. Stop only at the first classified terminal address, verify it by division and compare it to the actual largest proper divisor. Record every run's number of calls and final verified factor. These are mocked coarse means at known inputs, separately from the lower sampler implementation.

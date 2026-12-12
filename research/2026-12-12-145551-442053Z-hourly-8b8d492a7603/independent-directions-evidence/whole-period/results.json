@@ -1,0 +1,67 @@
+{
+  "finite": {
+    "brute_frequency_tuples": 56448,
+    "directions": 24,
+    "discrepancy_inequalities": 304128,
+    "occupied_signed_boxes": 18690
+  },
+  "mean": {
+    "2": {
+      "direction_tuples": 81,
+      "exact_mean": "1017/8",
+      "harmonic_upper": "429180635449/250047000"
+    },
+    "3": {
+      "direction_tuples": 729,
+      "exact_mean": "11739/16",
+      "harmonic_upper": "3330012550448791/157529610000"
+    }
+  },
+  "samples": {
+    "35": {
+      "dyadic_baseline": 128,
+      "dyadic_local": 384,
+      "dyadic_probes": 9534,
+      "finite_tight_baseline": 235,
+      "finite_tight_local": 277,
+      "finite_tight_nonzero_baseline": 107,
+      "finite_tight_probes": 8007
+    },
+    "77": {
+      "dyadic_baseline": 128,
+      "dyadic_local": 384,
+      "dyadic_probes": 22624,
+      "finite_tight_baseline": 265,
+      "finite_tight_local": 247,
+      "finite_tight_nonzero_baseline": 137,
+      "finite_tight_probes": 17432
+    },
+    "105": {
+      "dyadic_baseline": 128,
+      "dyadic_local": 384,
+      "dyadic_probes": 19524,
+      "finite_tight_baseline": 275,
+      "finite_tight_local": 237,
+      "finite_tight_nonzero_baseline": 147,
+      "finite_tight_probes": 13186
+    },
+    "143": {
+      "dyadic_baseline": 128,
+      "dyadic_local": 384,
+      "dyadic_probes": 47872,
+      "finite_tight_baseline": 337,
+      "finite_tight_local": 175,
+      "finite_tight_nonzero_baseline": 209,
+      "finite_tight_probes": 29002
+    },
+    "221": {
+      "dyadic_baseline": 128,
+      "dyadic_local": 384,
+      "dyadic_probes": 72896,
+      "finite_tight_baseline": 363,
+      "finite_tight_local": 149,
+      "finite_tight_nonzero_baseline": 235,
+      "finite_tight_probes": 36533
+    }
+  }
+}

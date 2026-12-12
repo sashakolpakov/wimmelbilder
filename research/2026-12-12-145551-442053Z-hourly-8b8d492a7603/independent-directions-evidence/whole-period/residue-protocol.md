@@ -1,0 +1,3 @@
+# Binary residue rejection control
+
+Register before evaluation. At N=25,35,77,143 and angular period P=9,15,21, test the balanced integer address isqrt(N). Use direction pairs (0,0),(1,2),(2,2),(3,P-1), and modulus m in {1,2,3,5,11,P}. Use both the complete joint law of X mod m and two angle half-bins (nonzero public offsets), and the marginal acceptance of the rejection proposal when the gap is long enough. Exhaust the possible residue/bin categories on these small fixtures, including impossible categories. Directly measure exact tile probability, envelope and normalizer including noncoprime progression steps. The general binary m method does not enumerate m residues.
