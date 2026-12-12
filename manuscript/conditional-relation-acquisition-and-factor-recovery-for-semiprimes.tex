@@ -3253,6 +3253,59 @@ exact uniform draw from that fiber and an exact uniform quadratic
 half. Producing the extra randomness from the input remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/3da140f104b4f8c3df2a93526988f691b5e918fd/research/2026-12-12-061157-534797Z-hourly-66d56f2c583b/native-signs-and-the-joint-norm-kernel-in-the-fixed-biquadratic-field.md}{Joint norm kernel, native signs and exact conversions}.
 
+\paragraph{A divisor from noisy Jacobi window readings.}
+Let \(N=pq\), where \(p<q\le 2p\) are odd primes. Set
+\(X=\lfloor\sqrt N\rfloor\), \(Y=\lceil X/2\rceil\) and
+\(L=\operatorname{bitlen}(N)\). An eligible window has width \(Y\)
+and integer right endpoint in \([Y+1,X]\). Its bit records whether
+some odd denominator in the window has Jacobi symbol \(-1\) for every
+numerator on a public list. Such a list can be generated in expected
+polynomial bit work. With probability at least \(3/8\), its first
+witness is \(p\), so the bit is the threshold at \(p\).
+Suppose the reader has at most \(B\) wrong starts in conditional
+expectation on these favorable trials, with the search pivots drawn
+independently of the error table. Uniform middle-third pivots,
+followed by a deterministic short-interval divisor search, find a
+verified factor using \(O(L)\) expected reader calls and
+\((1+B/N^{1/4})\operatorname{poly}(L)\) additional expected bit
+operations. Errors may cluster. Fresh trials require the same
+per-trial guarantee. Searching dyadic widths handles arbitrary odd
+composites with a relative error budget \(\varepsilon\) on the
+correct band. This gives an additional cost of
+\((1+\varepsilon N^{1/4})\operatorname{poly}(L)\) with polynomially
+many expected calls. The cost of supplying the window bits enters
+separately.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a7298a9817e24d4a9279976ce1b9a90b0d342034/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/finding-a-divisor-from-noisy-jacobi-window-thresholds.md}{Noisy window thresholds and divisor verification}.
+
+\paragraph{A signed reading at two interval widths.}
+Let \(p\) be the least prime factor of an odd composite \(N\).
+For \(I=(A,U]\) with \(0\le A<U<2p\) and \(W=U-A\), write
+\(S_H(I)=\sum_r(H/r)\) over odd nonsquares \(r\in I\).
+Use the same \(H=1+Nk\) for the paired reading
+\(S_H(I)-2S_H(I/4)\), dividing both endpoints by four.
+With \(k\) uniform over a complete period, its mean counts the
+distinct prime divisors of \(N\) in \(I\), and its variance is
+\(O(W)\). The variance is \(\Theta(W)\) when
+\(W\ge C U^{1/3}\) for a sufficiently large absolute \(C\).
+On windows of width \(W\ge\alpha U\) the single reading has
+variance \(\Theta_\alpha(W\log U)\).
+
+Sampling \(0\le k<K\) with \(K\ge C_0 W U^2\) preserves the linear
+variance bound and gives mean error at most \(1/8\).
+On the correct dyadic band, thresholding that mean at \(1/2\)
+detects whether the window reaches \(p\).
+Estimating one bit with error probability \(\delta\) uses
+\(O(W\log(2/\delta))\) independent paired readings. At constant
+confidence, evaluating the sums explicitly costs
+\(O(W^2\operatorname{poly}(\log N+\log K))\) bit operations.
+A predeclared check of three windows on each of three semiprimes found
+the correct native prime count in every exact mean. The paired variance
+was larger in eight of nine windows and equal in one. On the widest
+window for each input, the raw and paired variances rounded to
+22.17 and 38.50, 236.26 and 425.29, and 948.85 and 1,668.72.
+The asymptotic variance orders allow these finite increases.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a87574b3b91e6b79a93f4cbab5bce193465d4d79/research/2026-12-12-064212-858488Z-hourly-c2b6904448b9/two-scale-variance-for-signed-jacobi-interval-readings.md}{Two-scale Jacobi variance, finite-row bounds and exact checks}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
