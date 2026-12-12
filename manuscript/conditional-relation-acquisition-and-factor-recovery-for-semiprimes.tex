@@ -8033,6 +8033,131 @@ cutoff \(i\) on a fixed fraction of those inputs would split \(n\)
 in expected \(O(\log^2 n)\) calls by testing \(i^2-nk\) for squareness
 and verifying the resulting operand gcd. Finite enumeration checked 712
 qualifying modulus occurrences and 1,424 orientation-corrected masses.
+\paragraph{Positive labels from dense divisors.}
+For the preceding box with \(t=\lfloor n/2\rfloor\) every admissible
+pair of a multiple of the odd composite \(n\) gives a proper
+divisor by a gcd. Suppose the least prime of \(n\) exceeds \(10^5\).
+Write \(J(w)=\min_{de=w}(d+e)/2\) for the first positive cutoff of
+an odd nonsquare. There is an exact sampler of a population of
+\(\gg n/\log n\) such multiples with a public certificate
+\(J(w)\le t\). Put \(K=\operatorname{lcm}(23,25,\ldots,73)\).
+Draw a uniform factored \(v\) in
+\([\lceil W/(nK)\rceil,\lfloor(W+B)/(nK)\rfloor]\), requiring
+odd \(v\), nonsquare \(w=nKv\), and consecutive divisors of \(v\)
+in ratio at most three. For \(v=\prod_i s_i^{a_i}\) in increasing
+prime order, the last condition is precisely
+\(s_i\le3\prod_{j<i}s_j^{a_j}\) for each \(i\), since the intervals
+\([d,3d]\) for a prefix and their prime-power dilates then overlap.
+By \href{https://arxiv.org/pdf/2310.13038\#page=6}{Weingartner,
+Theorem 8}, the count up to \(x\) of these odd integers is
+\(c_{3,2}x/\log(3x)+O(x/\log^2 x)\), with \(c_{3,2}>0\).
+Subtracting at endpoints a fixed positive relative distance apart
+and removing \(O(\sqrt x)\) potential squares gives polynomial
+expected sampling cost.
+
+For the hidden least prime \(p\) and \(q=n/p\), set
+\(x=p\sqrt{Kv/n}\). For sufficiently large \(n\),
+\(1\le x/24\le v\). The divisor preceding \(x/24\) gives
+\(d\mid v\) with \(24\le x/d\le72\); the nearest odd integer
+\(u\) divides \(K\). The operand allocation \(b=ud\mid Kv\)
+satisfies \(23/24\le b/x\le25/24\), so
+\(qb\) and \(pKv/b\) have half-sum below \(t\).
+The certificate uses only the factorization of \(v\).
+The ranked prime pad described above can replace \(K\) by
+\(M\) of logarithmic size \(\Theta(j^2)\). When \(M^4\le n\)
+and some \(p\mid n\) satisfies \(3\sqrt M\le p\le\sqrt n\),
+the nearest divisor of \(v\) provides log error at most
+\(\tfrac12\log3\) around \(p\sqrt{v/n}\). The complementary
+pad divisors reduce the residual error to \(2^{-j}\), certifying
+\(J(w)\le\sqrt w\cosh(2^{-j})\) for \(j\ge4\).
+For a divisor of \(Mv\) write \(g=\gcd(d,v)\); the residual
+divides the subpad left after removing all prime powers sharing
+a prime with \(v/g\). Summing the subpad ranks over \(g\mid v\)
+prices a full multiplier rank in polynomial expected time since
+\(\mathbb E\tau(v)=O(\log^2 n)\) after rejection.
+In a narrower corridor \(t^2-W\asymp B\asymp n^{1+2c}\),
+\(t\asymp n\), with both operands below \(n\), the positive
+fraction for balanced semiprimes is \(n^{c-1/2+o(1)}\)
+for \(1/4<c<1/2\). Here there are order \(n^c\) first operands
+in the middle of the interval and order \(n^{2c-1/2}\) second
+operands per first, even in prescribed odd classes ensuring a
+nonsquare product. At most \(\tau(w/n)=n^{o(1)}\) of these
+present the same modulus. The full operand ranges give the matching
+upper bound. The finite rank check matched 1,447 full ranks and
+90 minima for supplied native allocations.
+
+\paragraph{Recovering a factor from a coarse first cutoff.}
+One can certify a positive input while preserving squarefreeness.
+Let \(D_0=3710369067405\) be the product of the odd primes through
+37. Of its 2,048 divisors, 1,530 lie in
+\([9867,376038215]\), including both endpoints;
+their largest neighboring ratio is \(20387/19635<26/25\).
+Adjoin consecutive primes until \(D^3\ge n^2\), testing them
+against \(n\). The original covered interval and its prime dilate
+overlap at every step, so the final coverage extends up to
+\(D/9867\). The last prime is \(O(\log n)\) by the
+\href{https://www.shoup.net/ntb/ntb-v2.pdf\#page=123}{Chebyshev
+prime estimates}. Rejection with certified primality draws a
+prime \(\ell\) in \([W/(nD),(W+B)/(nD)]\) in polynomial
+expected bit work by the prime number theorem. It exceeds all
+primes of \(D\) for large \(n\); a nontrivial gcd with \(n\)
+already splits the input. Put \(k=D\ell\), \(w=nk\). The
+single power of \(\ell\) makes \(w\) nonsquare. The covered interval
+contains \(x=p\sqrt{k/n}\), since \(.49p\le x\le\sqrt n\le D/9867\)
+for large \(n\). Some \(b\mid D\) lies in \([25x/26,x]\), and
+\(J(w)\le\tfrac12(26/25+25/26)\sqrt w<t\).
+This proves a label on the actual public \(w\), with no hidden
+factor required to generate it.
+
+A single prime \(g>2t\) gives \(J(g^2w)=gJ(w)\), because both
+copies must separate below cutoff \(gt\). To allow exceptional
+moduli and to preserve squarefreeness, use two distinct primes
+\(r<s\) with \(r>2t\). The base minimizer supplies a padded pair
+of half-sum at most \(sJ(w)\); every competing pair below this
+threshold has one prime per operand since \(rs>2st\).
+Consequently \(rJ(w)\le J(rsw)\le sJ(w)\).
+Fix \(0<\delta\le1/2\) and \(0<\gamma\le1\). Suppose a capped
+procedure on each incoming odd nonsquare \(m\) with
+\(J(m)\le1.01\sqrt m\) estimates \(J(m)\) within
+\(O(m^{1/2-\delta})\) with probability at least \(2/3\), except
+for \(O(X^{1-\gamma})\) moduli in each dyadic block \([X,2X)\).
+Choose \(G\asymp n^a\), \(a>\max(3,2/\delta,4/\gamma)\), and
+\(H=\lfloor G/(100(t+1))\rfloor\).
+Partition \([G,2G)\) into equal \(H\)-slot cells, padding the last
+with dummy slots, and sample two slots of one uniformly chosen
+cell. Retain distinct primes. If \(u_i\) are the prime counts
+and \(K'\) is the number of cells, the ordered population is
+\(\sum_i u_i(u_i-1)\ge(\sum_i u_i)^2/K'-\sum_i u_i
+\gg GH/(\log G)^2\). Each unordered pair has equal mass, and
+\(m=wrs\) determines its pair at fixed \(w\). The exceptional
+probability on this actual draw is
+\[
+ O\!\left(w^{1-\gamma}(t+1)G^{-2\gamma}(\log G)^2\right)=o(1).
+\]
+The padded value satisfies the promise because
+\(J(m)/\sqrt m\le\sqrt{s/r}\,t/\sqrt w<1.01\). A successful
+reading \(y\) obeys
+\[
+  |y/r-J(w)|\le O((4G^2w)^{1/2-\delta}/G)+Ht/G<1/4.
+\]
+Round, test the discriminant for squareness and verify the resulting
+gcd. The resulting factorization needs \(O(\log n)\)-bit arguments
+at each recursive split. Thus a quarter-time scalar supplier
+would give quarter-time expected factorization, including on
+squarefree inputs if that is its sole domain.
+
+A polynomial-time scalar in its own argument length would suffice
+with the weaker error
+\(\sqrt m\exp[-c(\log\log m)^4/(\log\log\log m)^3]\)
+for fixed \(c>0\). Take \(\log G=\exp(AQ_n+O(1))\); then
+\(Q_n^4=(\log n)(\log\log n)^3\) and
+\(\log Q_n\sim\tfrac14\log\log n\). Large constant \(A\)
+makes the divided error less than \(1/8\), and the increased bit
+work remains \(\exp(O(Q_n))\). In finite tests, 2,425 exact
+square-dilation endpoints and 23,958 distinct-prime padded minima
+agreed with direct enumeration, including 47,916 signed rounding
+perturbations. This receiver assumes an estimate of the first
+cutoff on a supplied modulus.
 \paragraph{A hidden-index distribution at shorter averaging length.}
 Let \(N=pq\) have two distinct odd primes with \(p<q\), and put
 \(\alpha=\log p/\log N\). A fresh hidden index \(J=J_0+\ell j\)
