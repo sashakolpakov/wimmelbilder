@@ -1,0 +1,54 @@
+{
+  "raw_source_pairs": 363,
+  "cases": [
+    {
+      "N": 15,
+      "progression_pairs": 10491,
+      "prefixes": 3,
+      "max_error": "0",
+      "max_error_decimal": 0.0
+    },
+    {
+      "N": 25,
+      "progression_pairs": 25510,
+      "prefixes": 5,
+      "max_error": "0",
+      "max_error_decimal": 0.0
+    },
+    {
+      "N": 35,
+      "progression_pairs": 48033,
+      "prefixes": 5,
+      "max_error": "10/48033",
+      "max_error_decimal": 0.0002081902025690671
+    },
+    {
+      "N": 77,
+      "progression_pairs": 221496,
+      "prefixes": 8,
+      "max_error": "25/221496",
+      "max_error_decimal": 0.00011286885541951096
+    },
+    {
+      "N": 105,
+      "progression_pairs": 392772,
+      "prefixes": 10,
+      "max_error": "0",
+      "max_error_decimal": 0.0
+    },
+    {
+      "N": 143,
+      "progression_pairs": 690544,
+      "prefixes": 11,
+      "max_error": "8/43159",
+      "max_error_decimal": 0.00018536110660580645
+    },
+    {
+      "N": 221,
+      "progression_pairs": 1555227,
+      "prefixes": 14,
+      "max_error": "7/172803",
+      "max_error_decimal": 4.050855598571784e-05
+    }
+  ]
+}
