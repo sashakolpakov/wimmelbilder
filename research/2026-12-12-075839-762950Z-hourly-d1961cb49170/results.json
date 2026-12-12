@@ -1,0 +1,92 @@
+{
+  "calibration": [
+    {
+      "A": 257,
+      "M": 32767,
+      "certified_cutoff_error_upper": 1.843569910119814e-06,
+      "cutoff_error_bound": 0.00392162846766564,
+      "endpoint_effect": 0.4035996103432865
+    },
+    {
+      "A": 4096,
+      "M": 524287,
+      "certified_cutoff_error_upper": 6.026327558166291e-07,
+      "cutoff_error_bound": 0.003906257450594808,
+      "endpoint_effect": -0.19997207673848516
+    },
+    {
+      "A": 10007,
+      "M": 1048575,
+      "certified_cutoff_error_upper": 7.453515823537051e-07,
+      "cutoff_error_bound": 0.0047717139927997525,
+      "endpoint_effect": 0.4009744144865141,
+      "tickets": {
+        "absolute_95pct_budget": 0.30487258628027497,
+        "observed_abs_error": 0.0029841009186384326,
+        "raw_proposals": 208984,
+        "samples": 8192
+      }
+    }
+  ],
+  "rows": [
+    {
+      "N": 25,
+      "accepted_prime_count": 32,
+      "corrected_prefixes": {
+        "4": "0",
+        "5": "1"
+      },
+      "max_abs_error": 0.0,
+      "max_before": 0.0,
+      "min_after": 1.0,
+      "prefixes": 5,
+      "prime": 5,
+      "square_25_surplus": null
+    },
+    {
+      "N": 625,
+      "accepted_prime_count": 560,
+      "corrected_prefixes": {
+        "25": "40319707/33600000",
+        "4": "-1/800000",
+        "5": "799999/800000"
+      },
+      "max_abs_error": 8.720238095238095e-06,
+      "max_before": 1.25e-06,
+      "min_after": 0.9999912797619047,
+      "prefixes": 25,
+      "prime": 5,
+      "square_25_surplus": "1/5"
+    },
+    {
+      "N": 655,
+      "accepted_prime_count": 585,
+      "corrected_prefixes": {
+        "25": "1839241/1532700",
+        "4": "-1/2452320",
+        "5": "2452319/2452320"
+      },
+      "max_abs_error": 3.099106152541267e-06,
+      "max_before": 4.0777712533437723e-07,
+      "min_after": 0.9999969008938474,
+      "prefixes": 25,
+      "prime": 5,
+      "square_25_surplus": "1/5"
+    },
+    {
+      "N": 3127,
+      "accepted_prime_count": 2372,
+      "corrected_prefixes": {
+        "52": "6623/24921939840",
+        "53": "24921946463/24921939840",
+        "55": "24921934493/24921939840"
+      },
+      "max_abs_error": 1.0940159624428336e-06,
+      "max_before": 1.0940159624428336e-06,
+      "min_after": 0.9999997854500879,
+      "prefixes": 55,
+      "prime": 53,
+      "square_25_surplus": "0"
+    }
+  ]
+}
