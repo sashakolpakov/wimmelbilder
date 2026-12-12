@@ -1,0 +1,668 @@
+{
+  "address_sign_checks": 15256,
+  "coefficient_address_pairs": 531189,
+  "field_cases": [
+    {
+      "address_sign_checks": 216,
+      "coefficient_address_pairs": 729,
+      "k": 3,
+      "p": 3,
+      "posteriors": [
+        {
+          "collision": "13/15",
+          "normalizer": "5/3",
+          "signs": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "5/7",
+          "normalizer": "7/9",
+          "signs": [
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "13/15",
+          "normalizer": "5/3",
+          "signs": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "address_sign_checks": 1000,
+      "coefficient_address_pairs": 15625,
+      "k": 3,
+      "p": 5,
+      "posteriors": [
+        {
+          "collision": "25/37",
+          "normalizer": "37/25",
+          "signs": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "3/7",
+          "normalizer": "21/25",
+          "signs": [
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "25/37",
+          "normalizer": "37/25",
+          "signs": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "address_sign_checks": 2744,
+      "coefficient_address_pairs": 117649,
+      "k": 3,
+      "p": 7,
+      "posteriors": [
+        {
+          "collision": "37/67",
+          "normalizer": "67/49",
+          "signs": [
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "13/43",
+          "normalizer": "43/49",
+          "signs": [
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "37/67",
+          "normalizer": "67/49",
+          "signs": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "address_sign_checks": 1296,
+      "coefficient_address_pairs": 6561,
+      "k": 4,
+      "p": 3,
+      "posteriors": [
+        {
+          "collision": "1",
+          "normalizer": "199/81",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "55/81",
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "71/81",
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "1",
+          "normalizer": "199/81",
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "address_sign_checks": 10000,
+      "coefficient_address_pairs": 390625,
+      "k": 4,
+      "p": 5,
+      "posteriors": [
+        {
+          "collision": "5737/6337",
+          "normalizer": "6337/3125",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            -1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            -1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            -1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "collision": "579/779",
+          "normalizer": "2337/3125",
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "collision": "771/971",
+          "normalizer": "2913/3125",
+          "signs": [
+            1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "collision": "5737/6337",
+          "normalizer": "6337/3125",
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "higher_digits": [
+    {
+      "addresses": [
+        0,
+        1,
+        2
+      ],
+      "coefficient_words": 729,
+      "k": 3,
+      "n": 9
+    },
+    {
+      "addresses": [
+        0,
+        3,
+        6
+      ],
+      "coefficient_words": 729,
+      "k": 3,
+      "n": 9
+    },
+    {
+      "addresses": [
+        0,
+        1,
+        4
+      ],
+      "coefficient_words": 729,
+      "k": 3,
+      "n": 9
+    }
+  ],
+  "singleton_reverse": [
+    {
+      "n": 9,
+      "raw_draws": 54,
+      "unit_targets": 6
+    },
+    {
+      "n": 25,
+      "raw_draws": 500,
+      "unit_targets": 20
+    },
+    {
+      "n": 15,
+      "raw_draws": 120,
+      "unit_targets": 8
+    },
+    {
+      "n": 45,
+      "raw_draws": 1080,
+      "unit_targets": 24
+    }
+  ],
+  "ticket_domination": [
+    {
+      "k": 3,
+      "p": 101,
+      "sign_counts": 4,
+      "tickets": 36
+    },
+    {
+      "k": 3,
+      "p": 257,
+      "sign_counts": 4,
+      "tickets": 36
+    },
+    {
+      "k": 3,
+      "p": 1009,
+      "sign_counts": 4,
+      "tickets": 36
+    },
+    {
+      "k": 4,
+      "p": 257,
+      "sign_counts": 5,
+      "tickets": 64
+    },
+    {
+      "k": 4,
+      "p": 1009,
+      "sign_counts": 5,
+      "tickets": 64
+    }
+  ]
+}
