@@ -1,0 +1,290 @@
+{
+  "cases": [
+    {
+      "conjugate": {
+        "T": [
+          -6,
+          -6
+        ],
+        "j": [
+          20,
+          5
+        ],
+        "models": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            21
+          ]
+        ]
+      },
+      "distinct_fields": {
+        "T": [
+          -6,
+          -1
+        ],
+        "discriminants": [
+          -16,
+          -11
+        ],
+        "j": [
+          3,
+          2
+        ],
+        "models": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "t": [
+          2,
+          -3
+        ]
+      },
+      "encoding": "x+r*y",
+      "nonsquare": 2,
+      "r": 5
+    },
+    {
+      "conjugate": {
+        "T": [
+          3,
+          3
+        ],
+        "j": [
+          21,
+          28
+        ],
+        "models": [
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            43
+          ]
+        ]
+      },
+      "distinct_fields": {
+        "T": [
+          2,
+          -5
+        ],
+        "discriminants": [
+          -12,
+          -19
+        ],
+        "j": [
+          0,
+          1
+        ],
+        "models": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "t": [
+          -4,
+          3
+        ]
+      },
+      "encoding": "x+r*y",
+      "nonsquare": 3,
+      "r": 7
+    },
+    {
+      "conjugate": {
+        "T": [
+          18,
+          18
+        ],
+        "j": [
+          113,
+          14
+        ],
+        "models": [
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            111
+          ]
+        ]
+      },
+      "distinct_fields": {
+        "T": [
+          -18,
+          -6
+        ],
+        "discriminants": [
+          -40,
+          -28
+        ],
+        "j": [
+          9,
+          2
+        ],
+        "models": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "t": [
+          -2,
+          -4
+        ]
+      },
+      "encoding": "x+r*y",
+      "nonsquare": 2,
+      "r": 11
+    },
+    {
+      "conjugate": {
+        "T": [
+          -6,
+          -6
+        ],
+        "j": [
+          64,
+          129
+        ],
+        "models": [
+          [
+            1,
+            14
+          ],
+          [
+            1,
+            157
+          ]
+        ]
+      },
+      "distinct_fields": {
+        "T": [
+          -22,
+          10
+        ],
+        "discriminants": [
+          -48,
+          -16
+        ],
+        "j": [
+          0,
+          12
+        ],
+        "models": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "t": [
+          2,
+          -6
+        ]
+      },
+      "encoding": "x+r*y",
+      "nonsquare": 2,
+      "r": 13
+    }
+  ],
+  "maxima": {
+    "1": {
+      "attained": [
+        [
+          1,
+          1
+        ]
+      ],
+      "maximum": "1/2"
+    },
+    "2": {
+      "attained": [
+        [
+          2,
+          2
+        ]
+      ],
+      "maximum": "2/9"
+    },
+    "3": {
+      "attained": [
+        [
+          1,
+          1
+        ]
+      ],
+      "maximum": "1/2"
+    },
+    "4": {
+      "attained": [
+        [
+          2,
+          2
+        ]
+      ],
+      "maximum": "2/9"
+    },
+    "5": {
+      "attained": [
+        [
+          1,
+          1
+        ]
+      ],
+      "maximum": "1/2"
+    },
+    "6": {
+      "attained": [
+        [
+          2,
+          2
+        ]
+      ],
+      "maximum": "2/9"
+    },
+    "7": {
+      "attained": [
+        [
+          1,
+          1
+        ]
+      ],
+      "maximum": "1/2"
+    }
+  },
+  "stats": {
+    "Schur characteristic-polynomial comparisons": 472,
+    "conjugate fixtures": 4,
+    "direct intertwining-nullspace checks": 72,
+    "distinct_fields fixtures": 4,
+    "full Kronecker characteristic-polynomial comparisons": 56,
+    "graded maxima for full Schur menu": 28,
+    "unequal bare weight no-coincidence controls": 320
+  }
+}

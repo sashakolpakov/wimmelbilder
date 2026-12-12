@@ -1,0 +1,56 @@
+{
+  "axis_checks": 240,
+  "divergent": [
+    {
+      "j": 15,
+      "zero_site": 59
+    },
+    {
+      "j": 20,
+      "zero_site": 79
+    },
+    {
+      "j": 30,
+      "zero_site": 59
+    },
+    {
+      "j": 40,
+      "zero_site": 79
+    },
+    {
+      "j": 45,
+      "zero_site": 59
+    }
+  ],
+  "native_at_20": {
+    "59": {
+      "offset": [
+        51,
+        22
+      ],
+      "source": [
+        51,
+        22
+      ],
+      "target": null
+    },
+    "79": {
+      "offset": [
+        73,
+        0
+      ],
+      "source": null,
+      "target": null
+    }
+  },
+  "public": {
+    "factor": 79,
+    "input": 4661,
+    "offset": [
+      4181,
+      553
+    ],
+    "stage": "source coordinate"
+  },
+  "tested_offsets": 60
+}

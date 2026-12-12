@@ -10118,6 +10118,50 @@ A separate planted 150-bit example checked recovery from a close
 angle. A construction guaranteeing small informative integer
 lifts on general inputs remains open.
 
+\subsubsection*{Translated elliptic graphs and fixed Frobenius modes}
+
+Translate the graph of each supplied map \(f_i:E\to E'\) by
+\((P_i,Q_i)\), and set \(c_i=Q_i-f_i(P_i)\).
+The translated graph is the fiber at \(c_i\) of
+\((x,y)\mapsto y-f_i(x)\). For a signed product of graph line
+bundles with exponents \(m_i\), the change of class in
+\(\operatorname{Pic}^0(E\times E')\) is therefore
+\[
+  \left(-\sum_i[m_i]\widehat f_i(c_i),\ \sum_i[m_i]c_i\right).
+\]
+With the maps and required duals supplied, elliptic additions
+compute these points over a composite and can expose a factor.
+For the graphs of \(1,-1\) on \(y^2=x^3-36x\) modulo \(4661\),
+a planted common offset \(C=[20](12,36)=(4181,553)\) gave the
+class \((-[2]C,O)\). Doubling exposed \(\gcd(1106,4661)=79\).
+Across 60 specified offsets the two axis restrictions agreed in
+all 240 native checks.
+
+For the conjugate-curve construction, compare an ordinary
+Frobenius-conjugate pair with an ordinary, geometrically
+nonisogenous pair descending to the split prime field.
+After division by \(r\) over \(\mathbb F_{r^2}\), the two
+eigenphases agree at the conjugate site and are multiplicatively
+independent at the split site. Hence in
+\((V_1^\vee)^{\otimes k}\otimes V_2^{\otimes k}\) the unweighted
+fixed fractions are \(4^{-k}\binom{2k}{k}\) and, for even \(k\),
+\(4^{-k}\binom{k}{k/2}^2\), with split fraction zero for odd \(k\).
+Among common positive weights invariant under separate
+\(\mathrm{SU}(2)\) basis changes, the largest difference is
+\(1/2\) for odd \(k\) and \(2/9\) for even \(k\ge2\).
+Pairing copies by their exterior squares leaves respectively
+one degree-one or one degree-two symmetric power on each side.
+The retained components have dimensions four and nine.
+The four-dimensional determinant gives
+\(r^2\det(1-F)=(T_1-T_2)^2\), where the \(T_i\) are extension-field
+traces. A public residue giving this local distinction at the
+unknown prime divisors would split the input. Computing that residue
+within the quarter-exponent budget remains open. On eight elliptic pairs
+over specified fields,
+472 exact characteristic-polynomial comparisons, 72 direct
+kernel calculations, and 56 full tensor checks agreed with the
+fixed-space formulas through degree seven.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
