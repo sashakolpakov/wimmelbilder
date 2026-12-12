@@ -2887,6 +2887,29 @@ can supply a mixed root for a given ideal square. The divisor-window
 searches above measure how often specified multipliers capture a
 witness on these finite panels.
 
+\paragraph{A paired test of two ways to choose split primes.}
+A separate protocol fixed four 40-bit and four 48-bit semiprimes.
+Both arms worked in \(\mathbb Z[\sqrt{-sN}]\), with
+\(s\in\{1,2\}\) chosen so that 3 splits. One arm extracted split
+primes from factorizations of \((t^2+sN)/u\), varying \(t\) in
+steps of \(6u\) for a fixed power \(u\) of three. The other took the
+least eligible odd split primes. Each arm obtained 32 distinct prime
+ideals and tested the identity and their powers of exponents
+\(\pm1,\ldots,\pm16\), giving 1,025 words per arm per modulus.
+Acquisition required 126 complement factorizations in the first arm
+and 1,295 odd candidate tests in the second.
+
+In the first arm, all 548 pairs with equal squared classes already
+had equal ordinary classes and yielded a synchronized sign. Cancelling
+shared oriented cofactors explained 544 of those pairs. In the second
+arm, eight pairs had equal ordinary classes and six had a mixed sign
+modulo \(N\). Those six split two 40-bit inputs. Neither arm split
+any of the four 48-bit inputs. Among the synchronized pairs, 324 in the first arm and eight in the
+second gave a proper gcd only at the twist modulus. Both arms used
+the same label and word counts. Their prime sizes and acquisition
+work differed, and the measurements cover eight fixed inputs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/1454730bba45a097b76b591940684e50777760ed/research/2026-12-12-045143-039719Z-hourly-36c118ca54d9/paired-native-sign-collisions-from-shear-complements-and-small-split-primes.md}{Paired protocol, complete collision counts and independent replay}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
