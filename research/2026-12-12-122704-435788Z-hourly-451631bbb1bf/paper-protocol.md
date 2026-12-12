@@ -1,0 +1,3 @@
+# Supplement for the final paper's choice of S
+
+The first declared run used the smallest odd S for which 3^S>=n as specified in protocol.md. Its results remain in results.json. The received final manuscript b50e83c6 uses the smallest odd S≥ceil(log₃ n)+1, equivalently the smallest odd S with 3^S>=3n. Before running that version, prescribe repeating exactly the same six fixtures and comparisons, changing only this threshold. The default check.py invocation must continue reproducing the original output; --paper selects the final convention and emits paper-results.json. This supplement tests two powers of 3 separately without changing the two-modulus budget on any one fixture.
