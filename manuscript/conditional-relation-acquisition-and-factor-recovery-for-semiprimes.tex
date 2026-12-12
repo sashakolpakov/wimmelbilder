@@ -6032,6 +6032,117 @@ finite tests enumerated every unit in 22 modulus/count cases, checked
 variant, and compared the control with exact-prime inputs on six balanced
 pairs at two counts using 90-decimal-digit arithmetic.
 
+\paragraph{Simulating verified searches from coefficient rows at arbitrary counts.}
+Suppose \(n=pq\) with distinct odd primes, \(p<q\). A client asks for
+at most \(T\) fresh banks in the equal-target quadratic experiment.
+It chooses each count \(1\le h\le H\) from its previous transcript
+and receives both coefficients of every row. The parent is common
+within a bank. If the client finds a verifiable proper divisor with
+probability \(\xi\), a procedure using \(n\) alone finds one with
+probability \(\gg\xi/(\sqrt T\log(2n))\) per run, in polynomial expected
+work in \(T,H,\log n\) beyond the client. The procedure also gives a
+constant-factor success comparison for one bank by making four
+equiprobable guesses for the two native parent types.
+
+Write \(\alpha_\ell(h)=(2-1/\ell)^h/(\ell-2+(2-1/\ell)^h)\)
+for a coincident parent at \(\ell\). In the mixed case suppose
+\(U=1\bmod p\) and \(U\ne1\bmod q\). Draw \(V\bmod n\) uniformly
+subject to \(V,V-1,V+1\) being units. At \(q\), this represents the
+generic parent conditional on \(U\ne-1\). At \(p\) it supplies an
+auxiliary address. Put \(t_0=1,t_1=V,t_2=V^2\). For a monic
+quadratic \(f\), its three readings \(Y_i=f(t_i)\) obey
+\(Y_2=aY_0+bY_1+c\), with
+\[
+ a=(t_2-t_1)/(t_0-t_1),\quad b=(t_2-t_0)/(t_1-t_0),\quad
+ c=(t_2-t_0)(t_2-t_1).
+\]
+All three coefficients are units. At fixed \(V\), conditional on
+all evaluations being units, the row is uniform among the pairs of
+coefficients with \((Y_0/p)=(Y_1/q)=(Y_2/q)=1\).
+The three remaining local signs specify eight cells with distinct
+public Jacobi sign vectors. A local sign triple occurs
+\(\ell^2/8+O(\ell)\) times: expand the three sign indicators,
+discard their zero lines, and sum the last product to obtain
+\(\sum_{x,y}\chi(xy(ax+by+c))=\ell\chi(-abc)\).
+
+Choose two independent uniform units of Jacobi sign minus. With
+probability \(1/4\) their ordered native sign pairs are \((-,+),(+,-)\).
+Their products then represent every requested local sign pair in
+every later bank. In an eight-cell calculation, write \(d_i\) for the
+representative at site \(i\). To construct a seed, solve
+\(-ad_0x^2-bd_1y^2+d_2z^2=c\) with all coordinates units.
+Choose \(z\) until \(z,c-d_2z^2\) are units, then divide through
+to obtain \(x^2+D y^2=m\) with \(D,m\) units. The algorithm
+of Adleman, Estes and McCurley gives a verifiable solution in
+expected polynomial bit time \cite{aem,mccurley}. Multiply
+\(x+y\sqrt{-D}\) by \((1-Dt^2+2t\sqrt{-D})/(1+Dt^2)\) for uniform
+\(t\); each prime excludes at most six parameters from the denominator
+and the two coordinate numerators. The unit solution gives seed
+evaluations \(\lambda_i=d_i(x^2,y^2,z^2)_i\).
+
+Set \(Q(X)=\lambda_2 X_2^2-a\lambda_0X_0^2-b\lambda_1X_1^2\),
+with \(B(X,X)=Q(X)\). Each trial chooses a fresh fair cell, a uniform
+\(s\in\{\pm1\}^3\), and uniform \(v\bmod n\) in three coordinates.
+When \(Q(v),B(s,v)\) are units, take the second intersection
+\(X=s-2B(s,v)v/Q(v)\). Require unit coordinates and keep \(X\) with
+probability \(1/g(X)\), where \(g(X)\) counts sign triples \(s'\)
+for which \(c-B(s',X)\) is a unit. At a prime at most three charts
+fail. Indeed four failures would give one from each antipodal pair
+and force \(B(s',X)^2=c^2\) throughout the sign cube, contrary to its
+nonzero coefficient of \(s'_0s'_1\). At least two charts work at
+both primes. In each working chart exactly \(\varphi(n)\) directions
+return \(X\), namely the unit multiples of \(X-s\). Every allowed
+coefficient pair has \(4^3\) square-root triples in its cell.
+Consequently its one-proposal mass is exactly \(\varphi(n)/n^3\).
+The sign count gives constant expected proposals after small-prime
+division. Either pure parent type uses ordinary square sampling
+and interpolation (a uniform linear coefficient in the coincident case).
+
+For the adaptive bound, trial-divide through \(C(H+1)\), stopping
+at \(\sqrt n\). Guess \(p'\) uniformly from a relative mesh of
+spacing \(1/(C\sqrt T)\) bracketing \([2,\sqrt n]\) on both sides and put \(q'=n/p'\).
+There are \(O(\sqrt T\log(2n))\) entries. Throughout
+the narrow intervals between the true and surrogate sizes,
+\[
+ \left|\frac{d}{d\log x}\log\frac{\alpha_x(h)}{1-\alpha_x(h)}\right|
+ =\left|\frac{h}{2x-1}-\frac{x}{x-2}\right|\le 2.
+\]
+The derivative of this log-odds slope is
+\(-2hx/(2x-1)^2+2x/(x-2)^2=O(1)\). Each log type probability
+therefore has bounded second derivative, also at \(n/x\).
+Use the exact rational surrogate type probabilities at every call.
+On any fixed path, augmented by its hidden types and parents, only
+the at most \(2T\) type terms depend on the mesh parameter.
+The second derivative of the log path likelihood is \(O(T)\).
+Taylor expansion towards the bracketing point in the direction of
+its first derivative shows that this point has at least a constant
+times the true path likelihood. The favorable point can vary with
+the path. Averaging uniformly over the mesh gives the stated
+domination, conditional on one correct ordered tag pair.
+Conditional on each fixed parent the probability lost to zero
+evaluations is \(O(h(1/p+1/q))\), since local likelihood is at most
+four times uniform. The generic exceptional parent contributes
+\(O(1/p+1/q)\) per bank. An independent branch testing
+\(O(T(H+1))\) random gcds absorbs this total error: each gives a
+proper gcd with probability \((p+q-2)/n\). The resulting verified
+success bound needs no lower estimate of \(\xi\). The procedure
+leaves both the true native orientation and the CRT address hidden.
+Returning the actual value \(f(U)\) alongside the coefficients changes
+the experiment: on a mixed type, \(f(1)-f(U)\) vanishes at the
+coincident prime, and outside the exceptional parent its chance of
+vanishing at the generic prime is \((q-1)/q^2\).
+
+An exhaustive direction count at \(13\cdot17\), \(V=2\), found
+\(4{,}020\) and \(3{,}960\) eligible coefficient pairs in the two
+orientations. All \(510{,}720\) unit root triples had at least three
+common charts. An independent enumeration at \(11\cdot13\) and
+\(17\cdot19\) recovered the one-proposal masses \(120/2924207\)
+and \(288/33698267\). Further finite checks tested the rotation and
+adaptive type probabilities. These enumerations concern known-prime
+or certified-chart arithmetic. The verified-search statement still
+requires a client that succeeds on the unlabelled coefficients.
+
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
