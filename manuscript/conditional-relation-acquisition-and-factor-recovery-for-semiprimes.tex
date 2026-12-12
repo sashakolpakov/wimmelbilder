@@ -7413,6 +7413,63 @@ spatial-shift phase histograms. Thirteen padded inputs returned
 proper divisors from the supplied readings. The factor-gap check
 covered 160 pair and padding choices.
 
+\paragraph{Exponentially thin relative windows suffice.}
+For some absolute \(c>0\), the same all-input factoring reduction needs
+absolute-error-one readings only for odd nonsquares \(w\) and
+\[
+              1\le j^2/w\le1+\exp(-c\sqrt{\log w}).
+\]
+To see why, strip 2 and 3 from a remaining composite \(n\).
+Put \(M_k=\prod_{i=1}^k((2^i+1)(2^i+3))^2\) and take the largest
+\(k\) with \(M=M_k\le n^{1/4}\). Bounded inputs can be treated
+directly, and \(k=\Theta(\sqrt{\log n})\). A nontrivial gcd of \(M\)
+and \(n\) already splits \(n\). Otherwise any \(v\in[-\log3,\log3]\)
+can be approximated within \(2^{1-k}\) by \(\log(D/E)\) for some
+\(DE=M\). Indeed, with \(\nu_i=\log((2^i+3)/(2^i+1))\), allocating
+the two copies gives contributions \(-2\nu_i,0,2\nu_i\).
+Their covering radius on \([-3\nu_i,3\nu_i]\) is \(\nu_i\),
+with \(3\nu_1>\log3,\ \nu_{i-1}<2\nu_i,\ \nu_k<2^{1-k}\).
+Successive choices certify this approximation without listing
+the divisors of \(M\).
+
+Only two fixed moduli per recursive input are needed. Take the
+least odd \(S\ge\lceil\log_3 n\rceil+1\) and set
+\(\kappa=3^SM,\ w=n^2\kappa,\ J=\lfloor\sqrt{w(1+4^{1-k})}\rfloor\).
+Both moduli are odd nonsquares and \(\kappa<27n^{5/4}\).
+Write \(C_w(j)\) for the unordered pair count in the preceding
+formula. Throughout \(0\le j\le J\) its factor-revealing part is
+\[
+                 C_w(j)-C_\kappa(\lfloor j/n\rfloor).
+\]
+Above threshold the smaller operand exceeds
+\((\sqrt2-1)\sqrt w>\kappa\) for all sufficiently large \(n\).
+It follows that neither operand can be coprime to \(n\); if neither
+has a proper gcd, both divide by \(n\) to give exactly the
+subtracted \(\kappa\)-pair. Below threshold the count is zero.
+The same relative bound applies to the auxiliary query because
+\(\lfloor j/n\rfloor^2/\kappa\le j^2/w\).
+
+For any prime \(p\mid n,\ p\le\sqrt n\), some odd \(1\le s\le S\) has
+\(p^2/3^s\in[1/3,3]\). Approximate \(\log(p^2/3^s)\) as above:
+the operands
+\(d=(n/p)3^{(S+s)/2}D,\ e=np\,3^{(S-s)/2}E\) have product \(w\),
+\(\gcd(d,n)=n/p\) and \(|\log(d/e)|\le2^{1-k}\).
+Their half-sum \(i\) satisfies
+\(i^2/w=1+\sinh^2(\tfrac12\log(d/e))\le1+4^{1-k}\).
+The proof uses $p,s,D/E$ only to certify existence. The difference
+of counts is monotone, so a binary search finds
+the first positive value and the pair \(j\pm\sqrt{j^2-w}\).
+For sufficiently small absolute \(c\), all above-threshold calls
+meet the stated promise and have \(O(\log n)\)-bit moduli.
+The largest allowed absolute displacement can still be of order
+\(\sqrt w\exp(-c\sqrt{\log w})\); the near-threshold divisor
+algorithm alone does not price all these readings.
+A finite check used known factorizations to supply the energy on
+six inputs. Five binary searches recovered verified factors and
+one input split by the initial gcd. With the final choice of \(S\),
+the subtraction removed 80 of 5,663 factor pairs; all 11,336
+jump and boundary checks agreed with direct enumeration.
+
 \subsection{The original reciprocal-lag phase on squarefull moduli}
 
 For an odd squarefull \(n\) and a unit \(A\), the unnormalized
