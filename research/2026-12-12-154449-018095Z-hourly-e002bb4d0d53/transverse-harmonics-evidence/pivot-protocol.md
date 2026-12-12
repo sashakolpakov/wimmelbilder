@@ -1,0 +1,3 @@
+# Direct known-prime pivot check
+
+December 12, 2026. Test the previously derived pivot identity against direct common-quantile rank cells, with candidate inputs n=25,35,49,55,77,125,143,175,221 and prime pivots r=5,7,11,13,17,19. Include true/false comparisons, ties, and known factors that are present but are not the least. On M=nr use a=1−(r−1)/2 and b=(r−1)/2. On true comparisons compare the entire integer linear form distribution to M+I−J by integer cross multiplication with explicit independent I,J. On false comparisons assert exactly equal class counts in all r residues. Verify the constant lower bound for the resonant amplitude directly using rigorous FLINT balls. No new asymptotic claim is inferred from these cases.

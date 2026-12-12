@@ -1,0 +1,123 @@
+{
+  "counts": {
+    "cyclic_rectangles": 240260,
+    "dyadic_box_thresholds": 48656,
+    "frame_line_preimages": 187018,
+    "frames": 15950,
+    "line_thresholds": 1188,
+    "projective_lines": 503
+  },
+  "fields": [
+    {
+      "frames": 6,
+      "largest_rectangle_discrepancy": "1/2",
+      "largest_weighted_bound_ratio": "1/100",
+      "lines": 3,
+      "prime": 2
+    },
+    {
+      "frames": 48,
+      "largest_rectangle_discrepancy": "2/3",
+      "largest_weighted_bound_ratio": "1/50",
+      "lines": 4,
+      "prime": 3
+    },
+    {
+      "frames": 480,
+      "largest_rectangle_discrepancy": "4/5",
+      "largest_weighted_bound_ratio": "1/49",
+      "lines": 6,
+      "prime": 5
+    },
+    {
+      "frames": 2016,
+      "largest_rectangle_discrepancy": "6/7",
+      "largest_weighted_bound_ratio": "1/49",
+      "lines": 8,
+      "prime": 7
+    },
+    {
+      "frames": 13200,
+      "largest_rectangle_discrepancy": "10/11",
+      "largest_weighted_bound_ratio": "1/60",
+      "lines": 12,
+      "prime": 11
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "49/1944",
+      "lines": 14,
+      "prime": 13
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "421/27104",
+      "lines": 18,
+      "prime": 17
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "1069/60984",
+      "lines": 20,
+      "prime": 19
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "110591/6708240",
+      "lines": 24,
+      "prime": 23
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "52025/2180178",
+      "lines": 30,
+      "prime": 29
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "75455/3270267",
+      "lines": 32,
+      "prime": 31
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "190324319/11240555040",
+      "lines": 44,
+      "prime": 43
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "35087236037/1764105932160",
+      "lines": 62,
+      "prime": 61
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "24017446727540936059/1393176850060637880000",
+      "lines": 98,
+      "prime": 97
+    },
+    {
+      "frames": 20,
+      "largest_rectangle_discrepancy": null,
+      "largest_weighted_bound_ratio": "11269932512624551229723443/665025122307837525475140900",
+      "lines": 128,
+      "prime": 127
+    }
+  ],
+  "largest_bound_ratio": {
+    "prime": 13,
+    "ratio": "49/1944"
+  },
+  "lines": "homogeneous",
+  "zero_frequency": "excluded"
+}

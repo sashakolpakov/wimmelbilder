@@ -1,0 +1,182 @@
+{
+  "counts": {
+    "literal_frame_checks": 2400,
+    "pair_height_grades": 240366
+  },
+  "results": [
+    {
+      "H": 4,
+      "X": 512,
+      "either_modulus_any_frame": 181,
+      "moduli": [
+        1543,
+        2053
+      ],
+      "pairs": 2850,
+      "per_frame_hits": [
+        [
+          36,
+          29,
+          29,
+          29,
+          23
+        ],
+        [
+          0,
+          19,
+          25,
+          25,
+          29
+        ]
+      ],
+      "primes": 75,
+      "raw_nonzero_frequencies": 48,
+      "selected_frame_and_modulus": 29
+    },
+    {
+      "H": 8,
+      "X": 512,
+      "either_modulus_any_frame": 377,
+      "moduli": [
+        1543,
+        2053
+      ],
+      "pairs": 2850,
+      "per_frame_hits": [
+        [
+          56,
+          75,
+          58,
+          58,
+          65
+        ],
+        [
+          0,
+          51,
+          46,
+          46,
+          56
+        ]
+      ],
+      "primes": 75,
+      "raw_nonzero_frequencies": 112,
+      "selected_frame_and_modulus": 60
+    },
+    {
+      "H": 4,
+      "X": 1024,
+      "either_modulus_any_frame": 231,
+      "moduli": [
+        3079,
+        4099
+      ],
+      "pairs": 9453,
+      "per_frame_hits": [
+        [
+          0,
+          37,
+          46,
+          46,
+          48
+        ],
+        [
+          0,
+          44,
+          25,
+          25,
+          37
+        ]
+      ],
+      "primes": 137,
+      "raw_nonzero_frequencies": 48,
+      "selected_frame_and_modulus": 33
+    },
+    {
+      "H": 8,
+      "X": 1024,
+      "either_modulus_any_frame": 637,
+      "moduli": [
+        3079,
+        4099
+      ],
+      "pairs": 9453,
+      "per_frame_hits": [
+        [
+          0,
+          103,
+          114,
+          114,
+          106
+        ],
+        [
+          91,
+          86,
+          77,
+          77,
+          81
+        ]
+      ],
+      "primes": 137,
+      "raw_nonzero_frequencies": 112,
+      "selected_frame_and_modulus": 105
+    },
+    {
+      "H": 4,
+      "X": 4096,
+      "either_modulus_any_frame": 727,
+      "moduli": [
+        12289,
+        16411
+      ],
+      "pairs": 107880,
+      "per_frame_hits": [
+        [
+          0,
+          121,
+          146,
+          146,
+          166
+        ],
+        [
+          0,
+          103,
+          112,
+          112,
+          99
+        ]
+      ],
+      "primes": 464,
+      "raw_nonzero_frequencies": 48,
+      "selected_frame_and_modulus": 113
+    },
+    {
+      "H": 8,
+      "X": 4096,
+      "either_modulus_any_frame": 1957,
+      "moduli": [
+        12289,
+        16411
+      ],
+      "pairs": 107880,
+      "per_frame_hits": [
+        [
+          0,
+          302,
+          329,
+          329,
+          345
+        ],
+        [
+          307,
+          237,
+          240,
+          240,
+          228
+        ]
+      ],
+      "primes": 464,
+      "raw_nonzero_frequencies": 112,
+      "selected_frame_and_modulus": 263
+    }
+  ]
+}

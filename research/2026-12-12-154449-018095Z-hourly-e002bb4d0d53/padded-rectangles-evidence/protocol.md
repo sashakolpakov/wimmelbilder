@@ -1,0 +1,5 @@
+# Registered checks for the prime-padded rectangle sampler
+
+Verify the native rank-pair identity on small composite inputs using direct enumeration of each constant-rank interval of the two native floors. Compare complete residue histograms with the three-variable integer representation. For varying invertible frames test the reference decision and the exact conditional CDF decision against a single common ticket. Include axes and a frame deliberately containing the hidden direction. Check the dyadic packing bound independently for small prime fields.
+
+For a 239-bit public balanced fixture, compare selected true rectangle counts in supplied affine frames using a direct rounding-rank lattice model and the independent three-variable model. The production input uses an unused public prime modulus exceeding the square root and both arbitrary and deliberately simple frames. Keep the factors separate for grading. Record how many candidates were tested; distinguish product-return paths from Haar-reference paths. These checks support implementation accuracy, not a cryptographic-sized running-time extrapolation.

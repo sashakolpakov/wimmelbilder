@@ -8661,6 +8661,78 @@ report at every \(m\), including binary moduli. At \(m\ge n\)
 it returns the whole integer pair, but the resulting bounds do not price
 that operation or factor recovery in all-input quarter-time.
 
+\paragraph{Which Fourier measurements of the common quantile can be sampled?}
+Write \(h=(p-1)/2\), \(D=X_3-X_1\), and \(W=X_1+hD-n\).
+The integer joint law has a useful simple form. Take independent
+\(I\) uniform on \(\{0,\ldots,h-2\}\) and \(B\) uniform on
+\(\{0,\ldots,h-1\}\). Then \(W=I-B\). Given \(W\),
+\(D\) is uniform on \(\{1,\ldots,2q\}\) if \(W\ge0\), and on
+\(\{0,\ldots,2q-1\}\) otherwise. Indeed, in the preceding
+quantile expansion \(W=k+hd\) is the unique representative of
+\(k\bmod h\) in \([I-h+1,I]\) with
+\(I=\lfloor(h-1)v\rfloor\). The two lifts of \(k\bmod h\) give
+consecutive values of \(d\), determining the two endpoints.
+Convolving the centered residue errors of \(I\) and \(B\) cancels
+their linear terms. Consequently every joint cell has relative error
+from uniform at most \(E+(1+E)m/(2q)\), where
+\(E=m^2/[h(h-1)]\). A public bound on this error prices exact
+rejection by charging full factorization only on uncertain tickets.
+
+For an unpadded harmonic \(H=\mathbb E\exp(2\pi i(aX_1+bX_3)/m)\),
+put \(s=a+b\bmod m\). Averaging the independent \(J\) gives a
+geometric series of frequency \(s(p-1)-2b\). At fixed \(v\), the
+sum over \(k\) splits into three interval sums of frequency \(s\).
+If \(s\ne0\), \(m\le\sqrt n\), and \(|H|>\epsilon\), these bounds
+put \(p\) in a list of \(O(1+1/\epsilon)\) integers computable from
+\(n,m,a,b\) by solving a linear congruence. Trial division against
+the list gives a verified factor or certifies \(|H|\le\epsilon\).
+Halving the tolerance around a retained uniform ticket gives an
+exact coin of mean \((1+\Re H)/2\) or a factor in polynomial expected
+bit work. A semiprime split completes the original coin. More
+generally, an exposed uniform \(s\) permits a standalone exact coin
+on all inputs at every binary \(m\), even when \(b\) is chosen after
+seeing \(s\). The three-interval bound costs
+\(O((1+m/|s|_m)\operatorname{polylog}(2nm))\) for nonzero \(s\),
+whose average is polynomial. Prescribing \(s=1\) can reveal a
+native comparison: on \(nr\) with a known prime \(r\), let
+\(m=r\), \(b=(r-1)/2\). If \(p<r\) the projected residue is
+uniform. If \(p\ge r\) its law is the known triangular difference
+above with \(h=(r-1)/2\), whose first harmonic has magnitude at
+least \(4/\pi^2\).
+
+There is also an exact sampler for jointly labelled rectangles.
+Pad to \(nm\) with a known prime \(m>\sqrt n\). Now
+\(D\bmod m\) is uniform independently of \(W\), so the Fourier
+support in \((D,X_1)\) lies on \(u=hv\pmod m\).
+For each supplied invertible affine frame, enumerate the nonzero
+frequency pairs in that frame with
+\(\max(1,|r_1|)\max(1,|r_2|)\le H_0\), using centered residues.
+A point on the supporting line gives the divisor
+\(2[uv^{-1}]_m+1\). If none is found, partition the remaining
+dyadic frequency boxes into tiles of area at most \(H_0\).
+A tile contains at most one supporting point since a difference
+would have been checked. The two interval Fourier bounds give a
+probability error \(O(\log^2(2m)/H_0)\) per rectangle from its
+uniform area. Doubling \(H_0\) near the cumulative boundaries of
+a retained uniform ticket simulates any written rectangular
+partition in polynomial expected work, with a verified-divisor
+exit on general composites. On semiprimes, after a split the three
+independent integer variables and two winding variables give the
+exact label by \href{https://doi.org/10.1287/moor.19.4.769}{Barvinok's fixed-dimensional counting theorem}.
+
+Finding a suitable frame on every input remains open. For primes
+\(X\le p\le q\le2X\), frames whose entries are prewritten
+degree-\(d\) polynomials in \(pq\bmod m\) hit a specified short
+frequency for at most \((d+1)J\) prime pairs, where \(J\) is the
+number of band primes. The supporting-line equation gives at most
+\(d\) roots per \(p\) apart from one exceptional \(p\). At
+\(X=4096\) a finite menu of five frames, two primes and height eight
+hit 1,957 of 107,880 pairs. A public input-dependent selector hit
+263. Separate exact checks compared 1,725 unpadded phase histograms
+and 749 padded residue cells to the physical quantile law. Four
+rectangles on a 239-bit semiprime also matched direct native lattice
+counts, with grading factors supplying the endpoints and aligned frames.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
