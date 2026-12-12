@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "sample": "fixed",
+      "n": 11413,
+      "attempts": 1323,
+      "rank_two": 97,
+      "factor_exits": 3,
+      "distinct_polynomials": 97
+    },
+    {
+      "sample": "multiple",
+      "n": 2021,
+      "attempts": 279,
+      "rank_two": 18,
+      "factor_exits": 2,
+      "distinct_polynomials": 18
+    },
+    {
+      "sample": "multiple",
+      "n": 3127,
+      "attempts": 231,
+      "rank_two": 20,
+      "distinct_polynomials": 20
+    },
+    {
+      "sample": "multiple",
+      "n": 5183,
+      "attempts": 269,
+      "rank_two": 20,
+      "distinct_polynomials": 20
+    },
+    {
+      "sample": "multiple",
+      "n": 11413,
+      "attempts": 243,
+      "rank_two": 19,
+      "factor_exits": 1,
+      "distinct_polynomials": 19
+    },
+    {
+      "sample": "multiple",
+      "n": 23393,
+      "attempts": 399,
+      "rank_two": 20,
+      "distinct_polynomials": 20
+    }
+  ],
+  "distinct_input_seed_cases": 180,
+  "distinct_case_fields": 175,
+  "cited_witness_case": [
+    "11413-100"
+  ]
+}

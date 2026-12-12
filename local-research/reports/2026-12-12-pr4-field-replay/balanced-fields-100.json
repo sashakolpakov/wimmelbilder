@@ -1,0 +1,3539 @@
+{
+  "N": 11413,
+  "anchor_nodes": [
+    5711,
+    5807,
+    7823,
+    7919
+  ],
+  "fixed_anchor_v": 5711,
+  "fields_requested": 100,
+  "fields_constructed": 97,
+  "verified_factor_exits": 3,
+  "rank_counts": {
+    "2": 97
+  },
+  "irreducibility_attempts_total": 1323,
+  "distinct_field_hashes": 97,
+  "anchor_h_enumerated": 11412,
+  "anchor_pair_tests": 41,
+  "rows": [
+    {
+      "seed": 100,
+      "exit": "field",
+      "irreducibility_attempts": 29,
+      "field_sha256": "53c0dc768b672f059e824afc65d0db3d25cabd898b919d6db2712305ea047c03",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 39,
+        "10": 43,
+        "11": 33
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 31,
+          "root": 2,
+          "A_residue": 29,
+          "B_residue": 10,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 101,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "f90cdc4fe17063f53514bbb673b5f04f09c44f8b9dd34e23c5277bb9699769ac",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 46,
+        "01": 39,
+        "10": 32,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 11,
+          "A_residue": 11,
+          "B_residue": 2,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 102,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "23ed66a68284952d493b9f35493b814eb19860e9f3a3a3de656daa0eef236415",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 56,
+        "01": 33,
+        "10": 35,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 9,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 103,
+      "exit": "derivative_gcd",
+      "factor": 113,
+      "irreducibility_attempts": 12
+    },
+    {
+      "seed": 104,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "91fe374e74f120da0b76a23c8170b29e3ca01cd02bcf3103d8d3d21f7f619754",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 47,
+        "01": 43,
+        "10": 45,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 7,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 105,
+      "exit": "field",
+      "irreducibility_attempts": 13,
+      "field_sha256": "28c620b854b1d37794e47e69e25d71ecd17eaafb4cf8e70dde205f564fe189bf",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 47,
+        "01": 40,
+        "10": 53,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 11,
+          "A_residue": 11,
+          "B_residue": 2,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 6,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 106,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "dc72e4a8bd788cd3d9eec65d674a79f7ceffa5b0582155cd25b1e2036660fe26",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 40,
+        "10": 38,
+        "11": 40
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 31,
+          "root": 26,
+          "A_residue": 11,
+          "B_residue": 23,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 107,
+      "exit": "field",
+      "irreducibility_attempts": 19,
+      "field_sha256": "d7056ae3792038a7368d8502abc2fd88a90c3c2c62cb21ed40e444ff7bf9a0dc",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 51,
+        "01": 39,
+        "10": 48,
+        "11": 33
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 108,
+      "exit": "field",
+      "irreducibility_attempts": 13,
+      "field_sha256": "738237a5efbe8ac191a6d0bec8df737be10473217657d92ea590bf3293a45dc7",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 39,
+        "01": 35,
+        "10": 49,
+        "11": 34
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 109,
+      "exit": "field",
+      "irreducibility_attempts": 15,
+      "field_sha256": "d16317f28dcdfc8ca553dc7ab8ac88b11a8715b8ab76764613a98ea56f57fa9c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 52,
+        "01": 42,
+        "10": 38,
+        "11": 39
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 31,
+          "root": 4,
+          "A_residue": 30,
+          "B_residue": 11,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 110,
+      "exit": "field",
+      "irreducibility_attempts": 6,
+      "field_sha256": "d5d960c1fc8a4de34ecd8fc5c30aa958971664da15f3584504e6c152981a8c1e",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 41,
+        "10": 46,
+        "11": 36
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 111,
+      "exit": "field",
+      "irreducibility_attempts": 55,
+      "field_sha256": "250cc4216d90fb4e4d6261295a46977f8a47ead67d96e9382648836bc5cbfb0f",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 37,
+        "01": 44,
+        "10": 41,
+        "11": 48
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 112,
+      "exit": "field",
+      "irreducibility_attempts": 12,
+      "field_sha256": "e3b088807609e87e45cdab55e5eb6a896d2c229967775eca2255c01c108cae20",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 46,
+        "01": 38,
+        "10": 53,
+        "11": 49
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 16,
+          "A_residue": 5,
+          "B_residue": 8,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 31,
+          "root": 30,
+          "A_residue": 27,
+          "B_residue": 8,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 113,
+      "exit": "field",
+      "irreducibility_attempts": 9,
+      "field_sha256": "15d031d3cd9baab36a4ba0a30acb2bae5d6344bb56c90043191b30ed6a71489d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 42,
+        "10": 36,
+        "11": 30
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 8,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 114,
+      "exit": "field",
+      "irreducibility_attempts": 10,
+      "field_sha256": "524445204bfccfb9109ba8186766e616e0f8b02d474a7844bef1f8371f307846",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 30,
+        "01": 30,
+        "10": 36,
+        "11": 42
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 18,
+          "A_residue": 2,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 115,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "ce4033c23d71725928a135fb6a022ae072797c02f88ce65754dbeccb1c3c4dca",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 51,
+        "01": 39,
+        "10": 31,
+        "11": 39
+      },
+      "good_primes": 162,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 11,
+          "A_residue": 11,
+          "B_residue": 2,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 0,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 116,
+      "exit": "field",
+      "irreducibility_attempts": 6,
+      "field_sha256": "3f7538255fec17cdca1181e52c7c287c3dee97f3ba6443625c6ec1b74188ac87",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 36,
+        "01": 35,
+        "10": 52,
+        "11": 41
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 7,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 2,
+          "A_residue": 3,
+          "B_residue": 6,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 117,
+      "exit": "field",
+      "irreducibility_attempts": 14,
+      "field_sha256": "56b26bc1460a261955dee2f2bb078ca12ca10423672aa02125c7a80201286f1d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 51,
+        "01": 39,
+        "10": 41,
+        "11": 39
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 5,
+          "A_residue": 21,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 118,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "cd0050c16b818a872f0ed2c3617c2b225de761a0c573d948aef556d07ddff345",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 35,
+        "01": 39,
+        "10": 30,
+        "11": 45
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 6,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 5,
+          "A_residue": 21,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 119,
+      "exit": "field",
+      "irreducibility_attempts": 9,
+      "field_sha256": "8f3e1fcff8be689b65ce238629b22a33f9b29dda4fe612635f44410625c81530",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 40,
+        "10": 44,
+        "11": 45
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 8,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 120,
+      "exit": "derivative_gcd",
+      "factor": 101,
+      "irreducibility_attempts": 3
+    },
+    {
+      "seed": 121,
+      "exit": "field",
+      "irreducibility_attempts": 6,
+      "field_sha256": "973f38cfa83423f60c7b604d0eb06eadc60372dc88fc754976b7c3ec9e2772ea",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 42,
+        "10": 41,
+        "11": 30
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 23,
+          "A_residue": 3,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 122,
+      "exit": "field",
+      "irreducibility_attempts": 19,
+      "field_sha256": "360d050591678733085145718240397c869b316a5d82b722f565275c79023681",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 38,
+        "01": 44,
+        "10": 41,
+        "11": 41
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 123,
+      "exit": "field",
+      "irreducibility_attempts": 11,
+      "field_sha256": "f89540831589eada852231cb530d1c940b30849d44005112142229e1f6654383",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 37,
+        "01": 44,
+        "10": 40,
+        "11": 40
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 6,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 124,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "91e79d68e6e038722ffd8398e7e07f88c4ef839f44570cd72d3c03a63e345bd2",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 42,
+        "10": 35,
+        "11": 52
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 25,
+          "A_residue": 12,
+          "B_residue": 25,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 125,
+      "exit": "field",
+      "irreducibility_attempts": 32,
+      "field_sha256": "3a2674484d68c2971366c26e87654dd8c9e2b01891d857f8c70d94943b506b6d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 42,
+        "01": 42,
+        "10": 39,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 16,
+          "A_residue": 5,
+          "B_residue": 8,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 126,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "7860c6e07884690f2b0c0648b5a8a84f57739c4237641a4cc2b831a95ea0f9ce",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 33,
+        "01": 33,
+        "10": 39,
+        "11": 43
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 6,
+          "A_residue": 6,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 13,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 127,
+      "exit": "field",
+      "irreducibility_attempts": 6,
+      "field_sha256": "229402a3da0a3266bbb52d4e19250620aa277c34a00f8792b73e1bc1e7157c87",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 47,
+        "10": 43,
+        "11": 38
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 6,
+          "A_residue": 3,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 128,
+      "exit": "field",
+      "irreducibility_attempts": 14,
+      "field_sha256": "56224ad08b78fe5720fb9996fd2e93d6e52b1d54d73e84f7c0540637714aa9a3",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 39,
+        "10": 34,
+        "11": 44
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 129,
+      "exit": "field",
+      "irreducibility_attempts": 15,
+      "field_sha256": "5d6ba6a9e8a3ca5afa656a56ea77b88c0c0c299294b266d54594f04c1d016642",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 51,
+        "01": 47,
+        "10": 36,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 130,
+      "exit": "field",
+      "irreducibility_attempts": 6,
+      "field_sha256": "627ceac3e3d082c301cd03c98c2d7e5fb7d201a81c602775963d7922928849ae",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 36,
+        "01": 44,
+        "10": 30,
+        "11": 46
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 131,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "1ecbf0ff7e6ae4fdb739c92ab7f981a54b3e2b1cc97ca26747d61891f1502dc3",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 36,
+        "01": 49,
+        "10": 41,
+        "11": 42
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 132,
+      "exit": "field",
+      "irreducibility_attempts": 28,
+      "field_sha256": "77ec7844625df6a77270e9d3f0c546f5a27f213e7fce56539f09dd310ee10ac6",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 41,
+        "10": 48,
+        "11": 54
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 8,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 10,
+          "A_residue": 5,
+          "B_residue": 8,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 133,
+      "exit": "field",
+      "irreducibility_attempts": 17,
+      "field_sha256": "0cf73f53973e3f614f39e22dd1ae228d1b229ecc5582fc6f06bffa133f327eb1",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 52,
+        "01": 41,
+        "10": 32,
+        "11": 52
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 134,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "2f7a289639b7b7b62c0becc7a1d95b58cb891ba4702e2cf768f4cdf3d71655f8",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 37,
+        "01": 44,
+        "10": 39,
+        "11": 45
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 6,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 135,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "2f416acbf279b927ff06b164c40dfc2ad45576089f692b2af1c0bf2077b0aaa4",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 35,
+        "10": 32,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 8,
+          "A_residue": 11,
+          "B_residue": 2,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 136,
+      "exit": "field",
+      "irreducibility_attempts": 18,
+      "field_sha256": "951ee39f53f2b60ad286646a4bc00caa9ff2c6f60c81ab142b2e353373026a09",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 39,
+        "01": 37,
+        "10": 43,
+        "11": 36
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 9,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 137,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "d2b9a167d2ee0aecc991867c545cb8227c0f56abb2d2580e977ab646a3b0b773",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 42,
+        "01": 42,
+        "10": 36,
+        "11": 44
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 13,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 138,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "35aef8dec77aa0e051c07d10543cea287550ea751c25b5096045a4be0f4be874",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 26,
+        "10": 39,
+        "11": 40
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 6,
+          "A_residue": 6,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 139,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "7c404abd97ad32886ae96c92f6676137aaecb5605ffd9c11b6da1227361a1faf",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 48,
+        "10": 28,
+        "11": 34
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 13,
+          "A_residue": 15,
+          "B_residue": 18,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 140,
+      "exit": "field",
+      "irreducibility_attempts": 3,
+      "field_sha256": "5fedbb7304da0ab0896f256b89050b1a986441f1878d223a0e5428073d6d7fcc",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 41,
+        "10": 35,
+        "11": 32
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 6,
+          "A_residue": 3,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 141,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "5b2456a1b55b226dd085ba0abedced2d7dd8e8704459620f1b7fb847c5da991f",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 33,
+        "10": 33,
+        "11": 37
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 37,
+          "root": 6,
+          "A_residue": 2,
+          "B_residue": 31,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 142,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "3c71ce0fd1009a77b8525e9efbcb36ebc36986b2518c3bbdc43733d1610d55d5",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 52,
+        "10": 42,
+        "11": 35
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 18,
+          "A_residue": 2,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 143,
+      "exit": "field",
+      "irreducibility_attempts": 11,
+      "field_sha256": "409bca3c346af527fc6b981fefadd97042f15dec52a5b54dd55cbe184552148d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 42,
+        "01": 46,
+        "10": 30,
+        "11": 45
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 144,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "f00d5c6ec76704b0eec8e7239c7a43f7877355554a0d178a3d4316086191ded6",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 33,
+        "01": 40,
+        "10": 36,
+        "11": 38
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 145,
+      "exit": "field",
+      "irreducibility_attempts": 40,
+      "field_sha256": "531a1a40b1b6a48fb9b29bf3219112d0f32a4340084bf94de5109cfef03283b8",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 43,
+        "10": 31,
+        "11": 38
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 146,
+      "exit": "field",
+      "irreducibility_attempts": 13,
+      "field_sha256": "3fe43f620c071bc83cd5b51331ec2762d0e7b4c8df02ad828466da2e1480dae0",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 41,
+        "10": 35,
+        "11": 32
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 6,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 6,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 147,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "82250a5137a5229a11caf83ef4ef22b510d2d128f14bb22424c9fed13294a5eb",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 48,
+        "10": 44,
+        "11": 41
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 8,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 148,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "890a62028f0868cb1603c81dd2777ed5658f361b7d3c133260c4953b253a4b83",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 49,
+        "10": 49,
+        "11": 34
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 6,
+          "A_residue": 12,
+          "B_residue": 5,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 149,
+      "exit": "field",
+      "irreducibility_attempts": 17,
+      "field_sha256": "839acd20eeba2a92289330d0b136a1762f989c88f1c0e17f4e4cdd4d58b0920c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 36,
+        "01": 50,
+        "10": 38,
+        "11": 35
+      },
+      "good_primes": 163,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 37,
+          "root": 31,
+          "A_residue": 22,
+          "B_residue": 14,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 150,
+      "exit": "field",
+      "irreducibility_attempts": 12,
+      "field_sha256": "bff2ec44e9aaf98230c36989952700cb45daf3442468888130e1e951c579f54d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 40,
+        "10": 38,
+        "11": 34
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 0,
+          "A_residue": 13,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 151,
+      "exit": "field",
+      "irreducibility_attempts": 13,
+      "field_sha256": "249e518308d59089fe9febae15126d8618d53ce9379cec5da13560698c24c0cd",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 41,
+        "10": 42,
+        "11": 51
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 152,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "c35a509ec25f64284b45fd8f2b1fe6ad129fc0152f0743edc78bf4ed183aefbc",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 36,
+        "10": 36,
+        "11": 57
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 6,
+          "A_residue": 3,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 153,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "12c26676969fc73bf459d558bf0f2ad89b1212a074071ec63847d13a02e6a68f",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 37,
+        "01": 32,
+        "10": 35,
+        "11": 33
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 154,
+      "exit": "field",
+      "irreducibility_attempts": 16,
+      "field_sha256": "e2a02cf6605056b5c50e49c8498940f9aa83cde8256d83a5e27b22eecd11cd44",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 55,
+        "10": 42,
+        "11": 32
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 0,
+          "A_residue": 13,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 155,
+      "exit": "field",
+      "irreducibility_attempts": 34,
+      "field_sha256": "c2095943ffbd74c909a63cc7d10e0dd59cb39cc74d0673c9e652c573d7f2dc7c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 32,
+        "01": 42,
+        "10": 46,
+        "11": 19
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 0,
+          "A_residue": 13,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 156,
+      "exit": "field",
+      "irreducibility_attempts": 14,
+      "field_sha256": "c12cc14a750acbca2df3baaaa9bf3ee6e1c696e5eeedcaf8a917ae35a4a41289",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 44,
+        "10": 47,
+        "11": 35
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 157,
+      "exit": "field",
+      "irreducibility_attempts": 5,
+      "field_sha256": "4fe6dc5e27803fc8a570211eaa190c7a8157035a7f52254579bec6b7626ccaab",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 56,
+        "10": 40,
+        "11": 42
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 158,
+      "exit": "field",
+      "irreducibility_attempts": 21,
+      "field_sha256": "db31115c89de3502e09efb2412ee56c155a07f8669321d9f994c81f9b8431f5d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 48,
+        "01": 49,
+        "10": 36,
+        "11": 28
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 9,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 159,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "d1edd0edf97a21aa1a0fe42f667b06a01c82fb968e2f55746ecbcfd92d7ec946",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 36,
+        "10": 42,
+        "11": 43
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 6,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 6,
+          "A_residue": 3,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 160,
+      "exit": "field",
+      "irreducibility_attempts": 32,
+      "field_sha256": "fcb18a33127ebebf1a264a31cd0641757617e60b097e603dac19b8b823653c8c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 43,
+        "10": 42,
+        "11": 49
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 13,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 161,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "8ee58c1fcb8c3aa9b815da8e48a0a49f075baf355b01e263ae5255dac9f99af3",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 37,
+        "10": 34,
+        "11": 42
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 8,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 162,
+      "exit": "field",
+      "irreducibility_attempts": 40,
+      "field_sha256": "f28c8ee967e2d314bc1312e8926b6e2975c26f0255d39bbef26bf648b4a75202",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 40,
+        "10": 51,
+        "11": 39
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 8,
+          "A_residue": 2,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 163,
+      "exit": "field",
+      "irreducibility_attempts": 16,
+      "field_sha256": "488d8eb4fc338c1f1ea946d9afddd2571e67a0527c43ba5c1bf818f696fdccc1",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 50,
+        "01": 44,
+        "10": 39,
+        "11": 41
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 0,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 6,
+          "A_residue": 12,
+          "B_residue": 5,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 164,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "ee5d250bfe3080171dc385a3c11341fb70b8f1dc85f35cd530b39386b515b908",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 47,
+        "01": 47,
+        "10": 59,
+        "11": 55
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 2,
+          "A_residue": 3,
+          "B_residue": 6,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 165,
+      "exit": "field",
+      "irreducibility_attempts": 26,
+      "field_sha256": "335afadef71a9f6c55994d141c1dfcd4f0d68e9501b40ec2a9f22e980f60c485",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 41,
+        "01": 43,
+        "10": 39,
+        "11": 42
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 166,
+      "exit": "field",
+      "irreducibility_attempts": 3,
+      "field_sha256": "8eae86de9d737a73e261ef3ebb37e8f3fb8baf684d67c59d42c94345ebd1033c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 53,
+        "01": 41,
+        "10": 38,
+        "11": 35
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 8,
+          "A_residue": 2,
+          "B_residue": 5,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 167,
+      "exit": "field",
+      "irreducibility_attempts": 16,
+      "field_sha256": "7025386a8b95fc5577865a511c7d3e82b609f166187600752f34680ca7085ec7",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 38,
+        "01": 33,
+        "10": 27,
+        "11": 49
+      },
+      "good_primes": 163,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 8,
+          "A_residue": 2,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 168,
+      "exit": "field",
+      "irreducibility_attempts": 20,
+      "field_sha256": "b2472a09a0e3f926f2fef6bae99ff4a6c1886b489aa27a296e1f541899e39c5e",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 32,
+        "01": 47,
+        "10": 47,
+        "11": 33
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 6,
+          "A_residue": 6,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 169,
+      "exit": "field",
+      "irreducibility_attempts": 27,
+      "field_sha256": "fdc6a05c565026abe074558e1163ca78cef3f3a3db04ea1884cec63808dbb059",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 34,
+        "01": 45,
+        "10": 41,
+        "11": 43
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 170,
+      "exit": "field",
+      "irreducibility_attempts": 14,
+      "field_sha256": "d493d74078cbbba71e6737e9d37ecacf075a8b7a1e73f634f838d0c4893866d8",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 34,
+        "10": 46,
+        "11": 30
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 6,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 37,
+          "root": 3,
+          "A_residue": 17,
+          "B_residue": 9,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 171,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "19affb42bdbe90d605a1c3b87c8a02a7c7e794ac4221f6d402789485e383b1cc",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 51,
+        "01": 40,
+        "10": 37,
+        "11": 28
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 172,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "ad723c3524bd12278bae6cffb6d6299e775346e1b06e7196743370608e4e38fb",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 45,
+        "01": 48,
+        "10": 66,
+        "11": 48
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 0,
+          "A_residue": 13,
+          "B_residue": 16,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 6,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 173,
+      "exit": "field",
+      "irreducibility_attempts": 27,
+      "field_sha256": "d22b7c8a85eef4d92e07c0c443dee276bfcc1accecf6aea3ec7ea6fe4f99b9e9",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 34,
+        "01": 38,
+        "10": 47,
+        "11": 36
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 6,
+          "A_residue": 6,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 0,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 174,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "7e503725f4aa954916fc0302464858acfbc0459d658a3fa581e9dd79af8652d2",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 59,
+        "01": 39,
+        "10": 37,
+        "11": 46
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 4,
+          "A_residue": 10,
+          "B_residue": 10,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 175,
+      "exit": "field",
+      "irreducibility_attempts": 25,
+      "field_sha256": "996491d9d7c0572a81cff86c444a2a71307b55d30b890556d8cfd7353bc4d884",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 47,
+        "01": 46,
+        "10": 45,
+        "11": 32
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 13,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 13,
+          "A_residue": 15,
+          "B_residue": 18,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 176,
+      "exit": "field",
+      "irreducibility_attempts": 36,
+      "field_sha256": "8270f326af4505d7f56e9db8509a494e2afb1468a217b84366418716b88d8501",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 64,
+        "01": 34,
+        "10": 39,
+        "11": 35
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 9,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 177,
+      "exit": "field",
+      "irreducibility_attempts": 2,
+      "field_sha256": "d3d600c7f136e1dd40526dfc057a8ee678f4a99d8c1d8b540dd0f4241566086c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 37,
+        "01": 37,
+        "10": 40,
+        "11": 30
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 17,
+          "root": 5,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 178,
+      "exit": "field",
+      "irreducibility_attempts": 23,
+      "field_sha256": "faf3193f2a9af3245f9b5ec9aea488c2dc68b9b72666963694788f0fbf9647cf",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 36,
+        "10": 36,
+        "11": 35
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 7,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 179,
+      "exit": "field",
+      "irreducibility_attempts": 17,
+      "field_sha256": "33d8594427e42eb70999350e430a137fe5f00c0a81248d49abab2d4c021acd88",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 36,
+        "01": 36,
+        "10": 37,
+        "11": 39
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 13,
+          "A_residue": 15,
+          "B_residue": 18,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 180,
+      "exit": "field",
+      "irreducibility_attempts": 11,
+      "field_sha256": "947c6cd7283c7a9cf24689833636f50ef7d8a4db85e2f46bc06cdbab316c4869",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 51,
+        "10": 36,
+        "11": 40
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 7,
+          "A_residue": 12,
+          "B_residue": 5,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 181,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "17fb9ef79e4f4ce95255bf193844f115e34eec0d6fa68b4548ad366f40faa8d9",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 41,
+        "10": 38,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 12,
+          "A_residue": 2,
+          "B_residue": 6,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 182,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "0040f5080d3b4ca519db2d4d292bb1f7ed05c570d94c233671087bcc58c8f0c3",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 35,
+        "01": 34,
+        "10": 37,
+        "11": 39
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 11,
+          "A_residue": 11,
+          "B_residue": 2,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 1,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 183,
+      "exit": "field",
+      "irreducibility_attempts": 25,
+      "field_sha256": "c7c888b679ed89d71c1758c27224fec89329189e13239ad5b52aecf67203fcf1",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 43,
+        "01": 34,
+        "10": 36,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 1,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 184,
+      "exit": "field",
+      "irreducibility_attempts": 42,
+      "field_sha256": "b8884d988a20b1eb56f1b8eb5e8e9efd183833a8064c5a82808d790e69ac80df",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 59,
+        "01": 46,
+        "10": 50,
+        "11": 31
+      },
+      "good_primes": 163,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 6,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 185,
+      "exit": "field",
+      "irreducibility_attempts": 15,
+      "field_sha256": "e841ff316bf379c84d3431f2735a429d58c5907103e734bb33293d64a0424619",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 49,
+        "01": 46,
+        "10": 38,
+        "11": 32
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 186,
+      "exit": "field",
+      "irreducibility_attempts": 11,
+      "field_sha256": "3a4ae9b8b074f1b2591131c02bfc688beb4dc0940158362182a451d1a4a6fece",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 39,
+        "01": 32,
+        "10": 43,
+        "11": 35
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 6,
+          "A_residue": 12,
+          "B_residue": 5,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 187,
+      "exit": "field",
+      "irreducibility_attempts": 12,
+      "field_sha256": "ebb509d20cbe6e160dbba3df090057d121d881899bac187c9316ffcc00e4cb34",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 42,
+        "01": 39,
+        "10": 33,
+        "11": 37
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 0,
+          "A_residue": 3,
+          "B_residue": 13,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 1,
+          "A_residue": 7,
+          "B_residue": 10,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 188,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "5af4649d45a8cf440032d04070d8ed61b8931d69db42379b02c2463ca88d6612",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 44,
+        "01": 35,
+        "10": 38,
+        "11": 45
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 9,
+          "A_residue": 1,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 29,
+          "root": 8,
+          "A_residue": 2,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 189,
+      "exit": "field",
+      "irreducibility_attempts": 8,
+      "field_sha256": "b752d82b1007679bc4aaac6be7263f5d1f73e6d7ed946b4ce8f501d0901011bb",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 49,
+        "01": 38,
+        "10": 40,
+        "11": 34
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 19,
+          "root": 17,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 190,
+      "exit": "field",
+      "irreducibility_attempts": 7,
+      "field_sha256": "a4b87be168d649ce9eb1de0b269acd2c35cb303562a47782fbd55ffc0e3e2e7d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 35,
+        "01": 36,
+        "10": 45,
+        "11": 37
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 191,
+      "exit": "field",
+      "irreducibility_attempts": 1,
+      "field_sha256": "410ea380a52402407b0a0447fd258535e67436507cc19b99c0440cbe20cb7172",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 38,
+        "01": 39,
+        "10": 48,
+        "11": 33
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 13,
+          "root": 0,
+          "A_residue": 8,
+          "B_residue": 12,
+          "row": [
+            1,
+            0
+          ]
+        },
+        {
+          "prime": 13,
+          "root": 5,
+          "A_residue": 3,
+          "B_residue": 7,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 192,
+      "exit": "field",
+      "irreducibility_attempts": 5,
+      "field_sha256": "30c70c09f2c166d787b3613dc70699023b8a9ca817dffa6706688e0b7ae0bf0d",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 44,
+        "10": 35,
+        "11": 31
+      },
+      "good_primes": 166,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 5,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 193,
+      "exit": "derivative_gcd",
+      "factor": 101,
+      "irreducibility_attempts": 5
+    },
+    {
+      "seed": 194,
+      "exit": "field",
+      "irreducibility_attempts": 4,
+      "field_sha256": "cf2864729b28de5142d607facc329303c5f677997dba2ac9d97e2007e74191aa",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 44,
+        "10": 39,
+        "11": 31
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 11,
+          "root": 7,
+          "A_residue": 7,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 195,
+      "exit": "field",
+      "irreducibility_attempts": 38,
+      "field_sha256": "8504d1bb0cfb8873234c41b90708154495e616475800daffd80ce8fa08ef548c",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 56,
+        "01": 49,
+        "10": 39,
+        "11": 41
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 16,
+          "A_residue": 5,
+          "B_residue": 8,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 47,
+          "root": 37,
+          "A_residue": 41,
+          "B_residue": 35,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 196,
+      "exit": "field",
+      "irreducibility_attempts": 20,
+      "field_sha256": "dfa6e054d79cd1d8bd13eae980a101c39250caaa84f2553850f503e3ef4b8bb0",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 48,
+        "01": 38,
+        "10": 38,
+        "11": 38
+      },
+      "good_primes": 165,
+      "independent_witnesses": [
+        {
+          "prime": 19,
+          "root": 9,
+          "A_residue": 12,
+          "B_residue": 15,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 197,
+      "exit": "field",
+      "irreducibility_attempts": 11,
+      "field_sha256": "f0de1794a3152bd158c2fa491ff5a40a5e7a9004d4c8466651021067f6c951c1",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 39,
+        "10": 35,
+        "11": 48
+      },
+      "good_primes": 164,
+      "independent_witnesses": [
+        {
+          "prime": 17,
+          "root": 8,
+          "A_residue": 14,
+          "B_residue": 7,
+          "row": [
+            1,
+            1
+          ]
+        },
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 198,
+      "exit": "field",
+      "irreducibility_attempts": 44,
+      "field_sha256": "8dae5e8d1a12f9a156143bce31cb40e7ca17124f671f5e01c1990994f5aa7753",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 40,
+        "01": 35,
+        "10": 37,
+        "11": 30
+      },
+      "good_primes": 162,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 41,
+          "root": 13,
+          "A_residue": 7,
+          "B_residue": 14,
+          "row": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 199,
+      "exit": "field",
+      "irreducibility_attempts": 10,
+      "field_sha256": "9620ec1e2410b536c2261deace6fb761268f85765638d672f60229bec1473be5",
+      "local_witness_rank": 2,
+      "sign_rows": {
+        "00": 46,
+        "01": 32,
+        "10": 40,
+        "11": 40
+      },
+      "good_primes": 163,
+      "independent_witnesses": [
+        {
+          "prime": 23,
+          "root": 5,
+          "A_residue": 4,
+          "B_residue": 11,
+          "row": [
+            0,
+            1
+          ]
+        },
+        {
+          "prime": 31,
+          "root": 30,
+          "A_residue": 27,
+          "B_residue": 8,
+          "row": [
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "seconds": 0.7027297080494463,
+  "limitations": [
+    "toy N below source guard",
+    "fixed first-match exhaustive anchors",
+    "no source-law or relation-rate estimate",
+    "rank 2 proves no square relation in each certified field; rank below 2 is inconclusive"
+  ]
+}

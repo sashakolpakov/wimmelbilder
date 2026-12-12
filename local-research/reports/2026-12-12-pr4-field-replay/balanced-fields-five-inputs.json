@@ -1,0 +1,2868 @@
+{
+  "groups": [
+    {
+      "N": 2021,
+      "oracle_factor_pair": [
+        43,
+        47
+      ],
+      "anchor_nodes": [
+        1019,
+        1051,
+        1499,
+        1531
+      ],
+      "denominators_tested": 2,
+      "h_enumerated": 4040,
+      "pair_tests": 15,
+      "outcomes": {
+        "field": 18,
+        "derivative_gcd": 2
+      },
+      "witness_ranks": {
+        "2": 18
+      },
+      "irreducibility_attempts_all_exits": 279,
+      "rows": [
+        {
+          "seed": 100,
+          "exit": "field",
+          "irreducibility_attempts": 12,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 7,
+              "A_residue": 7,
+              "B_residue": 1,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "exit": "field",
+          "irreducibility_attempts": 22,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 9,
+              "A_residue": 6,
+              "B_residue": 14,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 102,
+          "exit": "derivative_gcd",
+          "factor": 43,
+          "irreducibility_attempts": 6
+        },
+        {
+          "seed": 103,
+          "exit": "field",
+          "irreducibility_attempts": 14,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 29,
+              "root": 25,
+              "A_residue": 13,
+              "B_residue": 3,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 5,
+              "A_residue": 30,
+              "B_residue": 14,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 104,
+          "exit": "field",
+          "irreducibility_attempts": 45,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 0,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 7,
+              "B_residue": 1,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 105,
+          "exit": "field",
+          "irreducibility_attempts": 31,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 12,
+              "A_residue": 1,
+              "B_residue": 8,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 106,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 8,
+              "A_residue": 12,
+              "B_residue": 4,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 107,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 3,
+              "A_residue": 3,
+              "B_residue": 3,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 7,
+              "B_residue": 1,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 108,
+          "exit": "field",
+          "irreducibility_attempts": 3,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 13,
+              "A_residue": 15,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 109,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 10,
+              "A_residue": 2,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 9,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 110,
+          "exit": "field",
+          "irreducibility_attempts": 19,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 23,
+              "root": 10,
+              "A_residue": 14,
+              "B_residue": 10,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 1,
+              "A_residue": 3,
+              "B_residue": 22,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 111,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 22,
+              "A_residue": 20,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 112,
+          "exit": "field",
+          "irreducibility_attempts": 24,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 17,
+              "root": 9,
+              "A_residue": 12,
+              "B_residue": 4,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 2,
+              "A_residue": 2,
+              "B_residue": 17,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 113,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 10,
+              "A_residue": 2,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 4,
+              "A_residue": 18,
+              "B_residue": 7,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 114,
+          "exit": "field",
+          "irreducibility_attempts": 22,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 2,
+              "A_residue": 3,
+              "B_residue": 3,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 12,
+              "A_residue": 1,
+              "B_residue": 8,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 115,
+          "exit": "field",
+          "irreducibility_attempts": 8,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 8,
+              "A_residue": 6,
+              "B_residue": 10,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 21,
+              "A_residue": 24,
+              "B_residue": 14,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "exit": "field",
+          "irreducibility_attempts": 15,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 10,
+              "A_residue": 2,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 12,
+              "A_residue": 1,
+              "B_residue": 8,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 117,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 17,
+              "root": 11,
+              "A_residue": 1,
+              "B_residue": 10,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 22,
+              "A_residue": 20,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 118,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 1,
+              "A_residue": 6,
+              "B_residue": 10,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 119,
+          "exit": "derivative_gcd",
+          "factor": 43,
+          "irreducibility_attempts": 20
+        }
+      ]
+    },
+    {
+      "N": 3127,
+      "oracle_factor_pair": [
+        53,
+        59
+      ],
+      "anchor_nodes": [
+        1567,
+        2207,
+        2383,
+        3023
+      ],
+      "denominators_tested": 1,
+      "h_enumerated": 3126,
+      "pair_tests": 13,
+      "outcomes": {
+        "field": 20
+      },
+      "witness_ranks": {
+        "2": 20
+      },
+      "irreducibility_attempts_all_exits": 231,
+      "rows": [
+        {
+          "seed": 100,
+          "exit": "field",
+          "irreducibility_attempts": 7,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 41,
+              "root": 1,
+              "A_residue": 27,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 102,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 103,
+          "exit": "field",
+          "irreducibility_attempts": 37,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 37,
+              "root": 2,
+              "A_residue": 5,
+              "B_residue": 27,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 104,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 4,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 105,
+          "exit": "field",
+          "irreducibility_attempts": 39,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 7,
+              "A_residue": 6,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 106,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 1,
+              "A_residue": 8,
+              "B_residue": 14,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 107,
+          "exit": "field",
+          "irreducibility_attempts": 12,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 14,
+              "A_residue": 3,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 108,
+          "exit": "field",
+          "irreducibility_attempts": 15,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 37,
+              "root": 36,
+              "A_residue": 8,
+              "B_residue": 30,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 109,
+          "exit": "field",
+          "irreducibility_attempts": 7,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 4,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 110,
+          "exit": "field",
+          "irreducibility_attempts": 9,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 4,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 111,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 9,
+              "A_residue": 17,
+              "B_residue": 19,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 112,
+          "exit": "field",
+          "irreducibility_attempts": 25,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 113,
+          "exit": "field",
+          "irreducibility_attempts": 36,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 18,
+              "A_residue": 5,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 114,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 115,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 25,
+              "A_residue": 26,
+              "B_residue": 5,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "exit": "field",
+          "irreducibility_attempts": 15,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 7,
+              "A_residue": 6,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 117,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 15,
+              "A_residue": 2,
+              "B_residue": 8,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 118,
+          "exit": "field",
+          "irreducibility_attempts": 3,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 4,
+              "A_residue": 7,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 119,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 8,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 2,
+              "A_residue": 12,
+              "B_residue": 12,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 5183,
+      "oracle_factor_pair": [
+        71,
+        73
+      ],
+      "anchor_nodes": [
+        2593,
+        3089,
+        3793,
+        4289
+      ],
+      "denominators_tested": 1,
+      "h_enumerated": 5182,
+      "pair_tests": 23,
+      "outcomes": {
+        "field": 20
+      },
+      "witness_ranks": {
+        "2": 20
+      },
+      "irreducibility_attempts_all_exits": 269,
+      "rows": [
+        {
+          "seed": 100,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 2,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "exit": "field",
+          "irreducibility_attempts": 20,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 4,
+              "A_residue": 6,
+              "B_residue": 3,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 102,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 2,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 103,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 4,
+              "A_residue": 6,
+              "B_residue": 3,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 104,
+          "exit": "field",
+          "irreducibility_attempts": 28,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 13,
+              "A_residue": 15,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 105,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 106,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 107,
+          "exit": "field",
+          "irreducibility_attempts": 28,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 108,
+          "exit": "field",
+          "irreducibility_attempts": 25,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 4,
+              "A_residue": 6,
+              "B_residue": 3,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 109,
+          "exit": "field",
+          "irreducibility_attempts": 8,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 7,
+              "root": 0,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 110,
+          "exit": "field",
+          "irreducibility_attempts": 13,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 111,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 2,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 112,
+          "exit": "field",
+          "irreducibility_attempts": 9,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 14,
+              "A_residue": 14,
+              "B_residue": 20,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 113,
+          "exit": "field",
+          "irreducibility_attempts": 73,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 114,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 115,
+          "exit": "field",
+          "irreducibility_attempts": 11,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 5,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 117,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 16,
+              "A_residue": 9,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 118,
+          "exit": "field",
+          "irreducibility_attempts": 17,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 1,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 119,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 9,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 11413,
+      "oracle_factor_pair": [
+        101,
+        113
+      ],
+      "anchor_nodes": [
+        5711,
+        5807,
+        7823,
+        7919
+      ],
+      "denominators_tested": 1,
+      "h_enumerated": 11412,
+      "pair_tests": 41,
+      "outcomes": {
+        "field": 19,
+        "derivative_gcd": 1
+      },
+      "witness_ranks": {
+        "2": 19
+      },
+      "irreducibility_attempts_all_exits": 243,
+      "rows": [
+        {
+          "seed": 100,
+          "exit": "field",
+          "irreducibility_attempts": 29,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 23,
+              "root": 5,
+              "A_residue": 4,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 2,
+              "A_residue": 29,
+              "B_residue": 10,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 11,
+              "A_residue": 11,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 5,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 102,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 9,
+              "A_residue": 12,
+              "B_residue": 15,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 5,
+              "A_residue": 4,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 103,
+          "exit": "derivative_gcd",
+          "factor": 113,
+          "irreducibility_attempts": 12
+        },
+        {
+          "seed": 104,
+          "exit": "field",
+          "irreducibility_attempts": 8,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 0,
+              "A_residue": 8,
+              "B_residue": 12,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 7,
+              "A_residue": 2,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 105,
+          "exit": "field",
+          "irreducibility_attempts": 13,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 11,
+              "A_residue": 11,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 6,
+              "A_residue": 8,
+              "B_residue": 12,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 106,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 23,
+              "root": 5,
+              "A_residue": 4,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 26,
+              "A_residue": 11,
+              "B_residue": 23,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 107,
+          "exit": "field",
+          "irreducibility_attempts": 19,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 7,
+              "A_residue": 7,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 5,
+              "A_residue": 4,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 108,
+          "exit": "field",
+          "irreducibility_attempts": 13,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 5,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 109,
+          "exit": "field",
+          "irreducibility_attempts": 15,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 1,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 4,
+              "A_residue": 30,
+              "B_residue": 11,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 110,
+          "exit": "field",
+          "irreducibility_attempts": 6,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 4,
+              "A_residue": 10,
+              "B_residue": 10,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 9,
+              "A_residue": 1,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 111,
+          "exit": "field",
+          "irreducibility_attempts": 55,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 5,
+              "A_residue": 7,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 1,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 112,
+          "exit": "field",
+          "irreducibility_attempts": 12,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 16,
+              "A_residue": 5,
+              "B_residue": 8,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 31,
+              "root": 30,
+              "A_residue": 27,
+              "B_residue": 8,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 113,
+          "exit": "field",
+          "irreducibility_attempts": 9,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 17,
+              "root": 9,
+              "A_residue": 1,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 8,
+              "A_residue": 14,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 114,
+          "exit": "field",
+          "irreducibility_attempts": 10,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 8,
+              "A_residue": 10,
+              "B_residue": 10,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 18,
+              "A_residue": 2,
+              "B_residue": 5,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 115,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 11,
+              "A_residue": 11,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 17,
+              "root": 0,
+              "A_residue": 3,
+              "B_residue": 13,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "exit": "field",
+          "irreducibility_attempts": 6,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 7,
+              "A_residue": 2,
+              "B_residue": 6,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 2,
+              "A_residue": 3,
+              "B_residue": 6,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 117,
+          "exit": "field",
+          "irreducibility_attempts": 14,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 13,
+              "root": 1,
+              "A_residue": 3,
+              "B_residue": 7,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 5,
+              "A_residue": 21,
+              "B_residue": 5,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 118,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 6,
+              "A_residue": 7,
+              "B_residue": 10,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 5,
+              "A_residue": 21,
+              "B_residue": 5,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 119,
+          "exit": "field",
+          "irreducibility_attempts": 9,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 17,
+              "root": 8,
+              "A_residue": 14,
+              "B_residue": 7,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 5,
+              "A_residue": 4,
+              "B_residue": 11,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 23393,
+      "oracle_factor_pair": [
+        149,
+        157
+      ],
+      "anchor_nodes": [
+        11699,
+        11731,
+        14387,
+        14419
+      ],
+      "denominators_tested": 1,
+      "h_enumerated": 23392,
+      "pair_tests": 51,
+      "outcomes": {
+        "field": 20
+      },
+      "witness_ranks": {
+        "2": 20
+      },
+      "irreducibility_attempts_all_exits": 399,
+      "rows": [
+        {
+          "seed": 100,
+          "exit": "field",
+          "irreducibility_attempts": 20,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 1,
+              "A_residue": 7,
+              "B_residue": 3,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 101,
+          "exit": "field",
+          "irreducibility_attempts": 24,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 11,
+              "root": 2,
+              "A_residue": 6,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 10,
+              "A_residue": 10,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 102,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 1,
+              "A_residue": 7,
+              "B_residue": 3,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 103,
+          "exit": "field",
+          "irreducibility_attempts": 33,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 1,
+              "A_residue": 7,
+              "B_residue": 3,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 104,
+          "exit": "field",
+          "irreducibility_attempts": 12,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 0,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 4,
+              "A_residue": 3,
+              "B_residue": 22,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 105,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 4,
+              "A_residue": 10,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 106,
+          "exit": "field",
+          "irreducibility_attempts": 12,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 10,
+              "A_residue": 9,
+              "B_residue": 12,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 107,
+          "exit": "field",
+          "irreducibility_attempts": 111,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 20,
+              "A_residue": 25,
+              "B_residue": 27,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 108,
+          "exit": "field",
+          "irreducibility_attempts": 29,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 10,
+              "A_residue": 9,
+              "B_residue": 12,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 19,
+              "root": 9,
+              "A_residue": 2,
+              "B_residue": 5,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 109,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 0,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 10,
+              "A_residue": 10,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 110,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 7,
+              "root": 1,
+              "A_residue": 5,
+              "B_residue": 5,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 29,
+              "root": 1,
+              "A_residue": 26,
+              "B_residue": 28,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 111,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 2,
+              "A_residue": 9,
+              "B_residue": 12,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 2,
+              "A_residue": 17,
+              "B_residue": 13,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 112,
+          "exit": "field",
+          "irreducibility_attempts": 4,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 29,
+              "root": 27,
+              "A_residue": 25,
+              "B_residue": 27,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 47,
+              "root": 10,
+              "A_residue": 45,
+              "B_residue": 4,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 113,
+          "exit": "field",
+          "irreducibility_attempts": 14,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 23,
+              "root": 7,
+              "A_residue": 20,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 41,
+              "root": 27,
+              "A_residue": 28,
+              "B_residue": 26,
+              "row": [
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 114,
+          "exit": "field",
+          "irreducibility_attempts": 29,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 13,
+              "root": 10,
+              "A_residue": 10,
+              "B_residue": 5,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 115,
+          "exit": "field",
+          "irreducibility_attempts": 5,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 3,
+              "root": 0,
+              "A_residue": 2,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 11,
+              "root": 3,
+              "A_residue": 7,
+              "B_residue": 3,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "exit": "field",
+          "irreducibility_attempts": 2,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 11,
+              "A_residue": 18,
+              "B_residue": 2,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 7,
+              "A_residue": 20,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 117,
+          "exit": "field",
+          "irreducibility_attempts": 16,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 31,
+              "root": 21,
+              "A_residue": 29,
+              "B_residue": 20,
+              "row": [
+                1,
+                0
+              ]
+            },
+            {
+              "prime": 43,
+              "root": 38,
+              "A_residue": 23,
+              "B_residue": 39,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 118,
+          "exit": "field",
+          "irreducibility_attempts": 74,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 2,
+              "A_residue": 9,
+              "B_residue": 12,
+              "row": [
+                0,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 7,
+              "A_residue": 20,
+              "B_residue": 16,
+              "row": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "seed": 119,
+          "exit": "field",
+          "irreducibility_attempts": 1,
+          "witness_rank": 2,
+          "independent_witnesses": [
+            {
+              "prime": 19,
+              "root": 6,
+              "A_residue": 12,
+              "B_residue": 15,
+              "row": [
+                1,
+                1
+              ]
+            },
+            {
+              "prime": 23,
+              "root": 4,
+              "A_residue": 3,
+              "B_residue": 22,
+              "row": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fields_per_input_requested": 20,
+  "seconds": 0.7249620410148054,
+  "note": "small fixed selected inputs, first-match anchor enumeration, changed source law, not rate evidence"
+}

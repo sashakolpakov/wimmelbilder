@@ -1,0 +1,7 @@
+# Independent certificate replay on 12 December 2026
+
+The merged PR and its reviewed head have the same Git tree for `local-research/`, f64f46b16c8c9be09c95307da43aae045359800d. I read the extraction and verification scripts, ran the standard-library verifier on the 132,011-byte certificates.json, and compared its complete output byte for byte with summary.json. Its SHA-256 is 017d9d2f9e840897ea7684785c8ee43c63663ef798a15c3143da5a36cfd5b80a.
+
+The verifier checks a degree-13 polynomial by the Frobenius criterion modulo 10009: there is no linear factor and the polynomial divides the thirteenth Frobenius iterate minus the variable. Since 13 is prime, this proves irreducibility. For each separate field case it checks separable reduction at the witness primes, simple roots, nonvanishing of the named elements and two independent sign vectors by direct square tables. It also verifies all proper divisor exits by integer division. The extraction script regenerates each seed against the original generator to validate the proposal total, and the supplied test log reports 101 passes and the two named CUDA skips. This release replay covered the independent certificate check; the original benchmark and suite runs are described and dated in replay.md.
+
+Together the fixed and five-input reports cover 180 distinct input/seed pairs, 175 of which produced fields. Reusing 20 seeds of the fixed input makes the two nominal batches dependent. These finite specializations were taken below the upstream input-size guard.
