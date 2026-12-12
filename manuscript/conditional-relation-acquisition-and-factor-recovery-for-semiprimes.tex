@@ -6723,6 +6723,50 @@ covered 1,568 cells and 90,450 native coefficient/parent states. The bank
 sampler prices the smaller-count range. Supplying the aligned difference
 or the stated unnormalized mean at \(32L\) remains a separate requirement.
 
+\paragraph{Precision for the unnormalized likelihood.}
+For this same fixed public sign matrix \(M\), let \(Z_h\) be the Haar-parent
+mean of the \(h\)th power of its one-row likelihood relative to two uniform
+unit readings, before posterior normalization. A set \(T\) of prime bases
+lies in the coincidence set with probability \(\prod_{p\in T}(p-1)^{-1}\).
+Its Walsh weight is \(\prod_{p\in T}(1-1/p)\) if the indicator vector of
+\(T\) lies in \(\ker M\), and zero otherwise. Thus
+\[
+  Z_1=\sum_{\mathbf1_T\in\ker M}\frac{1}{\prod_{p\in T}p}.
+\]
+A single score \(w(C)^h\) can be evaluated in polynomial expected work.
+Sample a Haar unit \(U\), trial-factor \(\gcd(U-1,n)\), and enumerate
+the subsets of its distinct prime bases. The expected sum of the discovered
+primes is \(\sum_{p\mid n}p/(p-1)\), and the expected number of subsets is
+\(\prod_{p\mid n}(1+1/(p-1))\le1+\omega(n)\). The per-subset Walsh weight
+has denominator dividing \(\operatorname{rad}(n)\).
+On the successful rank setup above, \(Z_1=1+1/D\), with
+\(D=\prod_{p\in J}p\). An absolute \(1/(4n)\) reading recovers the
+integer \(n/D\) by rounding \(n(Z_1-1)\). The score exceeds one only
+when every \(p\in J\) divides \(U-1\), so low per-score cost alone does
+not supply this precision.
+
+There is also a counting interpretation. For \(a=\prod_jg_j^{b_j}\), the
+number of solutions to \(x^2+y^2-az^2=1\bmod p\) is \(p^2+p\chi_p(a)\),
+by summing the binary sum-of-squares fibers over \(z\). Each field solution
+has a nonzero gradient and lifts \(p^{2(e-1)}\) times modulo \(p^e\).
+By CRT the mask-averaged number of solutions modulo \(n\) is \(n^2Z_1\).
+
+Two adjacent higher counts allow constant absolute errors instead. Write
+\(V=\prod_{p\in J}(p-1)\) and \(c=V/D\ge3/4\) after the small-prime
+strip. Then \(Z_h=1+((1+c)^h-1)/V\) and
+\[
+       \frac{Z_{h+1}-1}{Z_h-1}-1=c+\frac{c}{(1+c)^h-1}.
+\]
+For \(h=32L\), absolute errors at most \(1/4\) in both means perturb the
+result by at most \(6n(7/4)^{-h}<1/(2n^2)\) from \(c\).
+Continued fractions therefore recover \(c\) exactly. Its reduced denominator
+divides \(D\), and contains the largest prime of \(J\), which divides none
+of the factors of \(V\). It is a verified proper factor for proper \(J\).
+The finite calculation over six moduli checked 73,340 parent--panel pairs;
+all 340 endpoint perturbations on the 85 proper rank setups recovered the
+predicted denominator. This reduction requires either the fine one-row mean
+or both higher-count means before normalization.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
