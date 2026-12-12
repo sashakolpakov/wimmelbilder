@@ -1,0 +1,71 @@
+{
+  "bounded_searches": 4411,
+  "small_cdfs": 336,
+  "small_same_ticket_labels": 393,
+  "common_subgroups": 174,
+  "paths": {
+    "constant": 117,
+    "common-native": 186,
+    "proper-semiprime": 90,
+    "proper-factor": 153,
+    "common-clear": 8
+  },
+  "large": [
+    {
+      "n_bits": 40,
+      "multiplier": "1",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 0
+    },
+    {
+      "n_bits": 40,
+      "multiplier": "1",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 0
+    },
+    {
+      "n_bits": 40,
+      "multiplier": "589930652583555654592307",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 0
+    },
+    {
+      "n_bits": 40,
+      "multiplier": "589930652583555654592307",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 0
+    },
+    {
+      "n_bits": 239,
+      "multiplier": "1",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 3
+    },
+    {
+      "n_bits": 239,
+      "multiplier": "1",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 3
+    },
+    {
+      "n_bits": 239,
+      "multiplier": "238166896155445927080392797382664725088075286077103218771911846604948396272492586081405051944353659951349833692695485250801336978506737782039613",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 3
+    },
+    {
+      "n_bits": 239,
+      "multiplier": "238166896155445927080392797382664725088075286077103218771911846604948396272492586081405051944353659951349833692695485250801336978506737782039613",
+      "path": "common-clear",
+      "tests": 2,
+      "label": 3
+    }
+  ]
+}

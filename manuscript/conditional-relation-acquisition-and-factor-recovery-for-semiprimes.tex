@@ -9031,6 +9031,57 @@ On the native-size pad \(C=n\), joint eight-bin reports of the two
 neighboring high rows \(1+nc\) and \(1+n(c+1)\) at prescribed binary
 addresses would recover the least prime when \(n>144\).
 
+\paragraph{Measuring a periodic address at a disclosed pad.}
+Prescribe \(r=0\) and a prime \(C>n\). The latent address satisfies
+\(v=[-2p^{-1}W]_C\). Even if a caller selects an arbitrary signed
+binary frequency \(a\) after seeing \(C\), an interval label of
+\([av]_C/C\) can be drawn exactly, with a possible verified factor
+exit on general composites. On semiprimes the algorithm always
+completes the draw. It tests \(\gcd(n,2ha+Cz)\) for
+\(1\le h\le H\) and \(|2ha/C+z|\le H/h\). A clear height bounds
+the interval discrepancy from uniform by \(O(\log n/H)\). When
+\(n\mid 2ha+Cz\), the reference becomes uniform on a known finite
+subgroup, translated by a scaled continuous triangular variable.
+Its CDF error is \(O(H/p)\). A bounded least-factor search through
+\(M\) costs \(\sqrt M\,\operatorname{polylog} n\); the same uniform
+ticket must enter both successive boundary collars. This yields
+polynomial expected bit cost. At a fresh random prime \(C\) of order
+\(n^3\), a frequency coprime to \(n\) and committed in advance through
+magnitude \(n^5\) admits an exact draw on general inputs as well.
+One 239-bit call at \(a=n^5-1\) matched native-factor grading after
+14,414,770 candidate tests.
+
+When several reports concern the same \(v\), let each fresh bit
+have bias determined by the sine or cosine of \(2\pi av/C\).
+A depth-\(d\) adaptive transcript admits an exact draw with a possible
+verified factor exit in \(\exp(O(d))\) times polynomial expected
+bit work. Each path probability expands in at most \(3^d\) Fourier
+modes. A shared small alias gives the same continuous triangular
+limit for the native prime and the public substitute \(P=n\);
+in its absence the characteristic functions are small.
+For a fixed list of hard interval reports an arithmetic test
+instead certifies total variation error at most \(\epsilon\) for a
+joint draw from the substitute, or finds a factor. If each row
+comes with \(n\mid Cz_i-2a_i t_i\) and \(\gcd(t_i,C)=1\), an exact
+joint sampler instead has expected cost polynomial in the written
+data and \(TJ\), where \(T=\operatorname{lcm}_i t_i\) and
+\(J=1+\sum_i B_i(1+\lceil |z_i-2a_i t_i/C|/t_i\rceil)\) for
+\(B_i\) written cuts in row \(i\). The choice of
+conditioning matters: at prescribed residues near \(C/2^j\), even
+the single frequency \(a=n\) would reveal the bits of \(q\) with
+constant-accuracy sine and cosine averages when \(C>100n\).
+
+At \(r=0\), two independent \emph{fine} address labels suffice if
+\(p\le n^{1/3}\). With \(B=512\lceil\sqrt n\rceil\) regular bins and
+\(C>\max(n,2B)\), each midpoint lies within \(1/B\) of a fraction
+with denominator \(p\). A three-dimensional LLL reduction and a gcd
+return a proper divisor with probability above \(0.95\), following
+constant trial division. This includes every input with at least
+three prime factors counted with multiplicity. On five known-factor
+fixtures, a decoder omitting the initial trial division returned
+639 verified divisors from 640 supplied pairs. Acquiring these entire
+fine labels has a different cost from one periodic interval query.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

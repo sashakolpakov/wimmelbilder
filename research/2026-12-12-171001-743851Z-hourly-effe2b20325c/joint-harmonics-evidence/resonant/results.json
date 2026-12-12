@@ -1,0 +1,123 @@
+{
+  "small": [
+    {
+      "n": 35,
+      "T": 6,
+      "categories": 90,
+      "native_offset_keys": 2,
+      "exact_singleton_tickets": 2,
+      "physical_I_J": 2,
+      "branches": {
+        "native": 24
+      }
+    },
+    {
+      "n": 49,
+      "T": 6,
+      "categories": 48,
+      "native_offset_keys": 4,
+      "exact_singleton_tickets": 2,
+      "physical_I_J": 6,
+      "branches": {
+        "native": 24
+      }
+    },
+    {
+      "n": 143,
+      "T": 6,
+      "categories": 60,
+      "native_offset_keys": 8,
+      "exact_singleton_tickets": 3,
+      "physical_I_J": 20,
+      "branches": {
+        "native": 24
+      }
+    },
+    {
+      "n": 289,
+      "T": 6,
+      "categories": 150,
+      "native_offset_keys": 14,
+      "exact_singleton_tickets": 3,
+      "physical_I_J": 56,
+      "branches": {
+        "native": 24
+      }
+    },
+    {
+      "n": 385,
+      "T": 21,
+      "categories": 159,
+      "native_offset_keys": 2,
+      "exact_singleton_tickets": 2,
+      "physical_I_J": 2,
+      "branches": {
+        "native": 24
+      }
+    },
+    {
+      "n": 125,
+      "T": 10,
+      "categories": 274,
+      "native_offset_keys": 2,
+      "exact_singleton_tickets": 2,
+      "physical_I_J": 2,
+      "branches": {
+        "native": 24
+      }
+    }
+  ],
+  "large": {
+    "n_bits": 239,
+    "pad_bits": 521,
+    "written_row_boundaries": 36,
+    "bins_product": 331776,
+    "compiled_open_intervals": 26,
+    "trials": [
+      {
+        "labels": [
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        "stages": 15,
+        "divisions": 16383,
+        "categories": 53,
+        "T": 1,
+        "branch": "public",
+        "height": 16384
+      },
+      {
+        "labels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          3
+        ],
+        "stages": 17,
+        "divisions": 65535,
+        "categories": 53,
+        "T": 1,
+        "branch": "public",
+        "height": 65536
+      }
+    ]
+  }
+}

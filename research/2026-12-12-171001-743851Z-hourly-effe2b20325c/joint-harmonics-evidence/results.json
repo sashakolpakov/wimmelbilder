@@ -1,0 +1,28 @@
+{
+  "small_probabilities": 112,
+  "small_exits": {
+    "gcd": 48,
+    "trial": 8
+  },
+  "large_bits": 239,
+  "large_planted": {
+    "heights": 1,
+    "gcds": 8,
+    "shared": 1,
+    "divisions": 1,
+    "exit": "gcd",
+    "height": 1
+  },
+  "large_public": {
+    "heights": 16,
+    "gcds": 1966066,
+    "shared": 144,
+    "divisions": 65535,
+    "exit": "clear",
+    "height": 32768
+  },
+  "large_decoded": [
+    0,
+    0
+  ]
+}
