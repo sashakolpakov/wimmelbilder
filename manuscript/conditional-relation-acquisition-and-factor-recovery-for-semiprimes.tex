@@ -7364,6 +7364,104 @@ one of the 15,625 elements had all its two-row minors vanish after
 powering by \(\Phi_6(5)\). These tests measure the local identities;
 they do not estimate the double mean at an unfactored input.
 
+\subsection{The first deviation from the central quadratic mean}
+
+At \(b_*+j\), iteration of the adjacent-shift identity gives
+\(Z_t(b_*+j)=(-1)^j e_m(-t/4)\sum_{i=-j}^j(-1)^i e_m(ti^2)\)
+for \(Q(x)=x(x-1)\) at odd modulus \(m\). Define
+\(A_m(j)=\mathbb E_t|Z_t(b_*+j)|^2\). For \(j^2<2m\),
+\[
+ A_m(j)=1+4j
+       -8\,\#\{uv=m:\ 1\le u<v,\ u+v\le 2j\}
+       -4\,{\bf1}_{m\ {\rm square},\ \sqrt m\le j}.
+\]
+Equal absolute values of the two indices contribute \(1+4j\).
+Distinct magnitudes \(i>k\ge0\) survive the multiplier average
+only when \(i^2-k^2=m\), giving \(u=i-k,\ v=i+k\).
+Both are odd, so the eight ordered signed terms have a minus
+sign, with only four terms when \(k=0\). For \(j^2<m\) this is
+the known baseline exactly.
+
+When \(\sqrt m\le j<\sqrt{2m}\), the smaller operands lie in
+\([j-\sqrt{j^2-m},\sqrt m]\), an interval above \(\sqrt m/(1+\sqrt2)\)
+of width \(O(m^{1/4}\sqrt{j-\sqrt m})\). The divisor windows of
+\href{https://doi.org/10.1007/s001459900030}{Coppersmith, \S6}
+list every such operand in
+\(O((1+\sqrt{j-\sqrt m})\operatorname{poly}(\log(2m)))\) bit work.
+This evaluates the complete multiplier mean at the specified shift.
+
+In the whole range \(j^2<2m\), absolute error one for these means
+would factor every integer in polynomial additional work. Strip
+2 and 3, handle primes and exact squares, and for a remaining
+nonsquare composite block \(n\) try \(m=3^s n\) for
+\(0\le s\le\lfloor\log_3 n\rfloor\). Rounding gives the pair
+count exactly. Subtract each known pair
+\(\{3^\ell,3^{s-\ell}n\}\) that meets the cutoff. Every remaining
+pair gives a proper gcd with \(n\). For an unknown prime divisor
+\(p\le\sqrt n,\ q=n/p\), one trial places \(q/(3^s p)\) in \([1,3)\),
+so \(\{3^s p,q\}\) enters before \(j^2=2m\).
+Binary search for the first positive remaining count then gives
+the pair \(j\pm\sqrt{j^2-m}\), which is verified directly.
+For balanced primes in \(X<p<1.01X,\ 1.9X<q<2X\), every
+factor-revealing pair in every such padding has larger-to-smaller
+ratio at least \(3/2\). Its first \(j-\sqrt m\) is at least a
+positive constant times \(\sqrt m\). Thus the unconditional
+near-threshold computation does not cover all required readings.
+
+Exact finite checks verified 1,996 factor-pair formulas and 18,092
+spatial-shift phase histograms. Thirteen padded inputs returned
+proper divisors from the supplied readings. The factor-gap check
+covered 160 pair and padding choices.
+
+\subsection{The original reciprocal-lag phase on squarefull moduli}
+
+For an odd squarefull \(n\) and a unit \(A\), the unnormalized
+sum of the uncompensated phase at unit inverse lag is exactly
+\[
+ \sum_{(z(z-1),n)=1}\left(\frac zn\right)e_n(A(2-z-z^{-1}))
+ =\left(\frac{-1}n\right)e_n(4A)G_n(A),\qquad
+ G_n(A)=\varepsilon_n\left(\frac An\right)\sqrt n ,
+\]
+where \(\varepsilon_n=1\) or \(i\) for \(n=1\) or \(3\bmod4\),
+respectively. At \(p^e\parallel n,\ e\ge2\), summing the last
+base-\(p\) digit kills every class except \(z=\pm1\bmod p\).
+The unit test on \(z-1\) removes the positive class. In the negative
+class put \(z=-v^2,\ v=1\bmod p\), then \(w=v-v^{-1}\).
+Both substitutions are bijective on the indicated residue classes
+by their unit derivatives. The phase becomes \(4+w^2\).
+Only \(p\mid w\) contributes to the full local quadratic Gaussian,
+so CRT gives the formula. See
+\href{https://backoffice.biblio.ugent.be/download/01HCVTGMV5BVBGG2VA2EZY5Z67/01HJ1755WHQ87JCMFN45M90JJS\#page=4}{Broucke and Vindas, Theorem 2.2}
+for the Gaussian phase.
+
+Writing its numerator as \(R\), the conditional mean divides \(R\)
+by \(n\rho\), where \(\rho=\prod_{p\mid n}(1-2/p)\).
+If \(H\) is the number of independent uniform draws through the
+first admissible residue, \(HR/n\) is unbiased and has relative
+variance \(1-\rho\). Its expected number of trials is at most
+\(2\omega(n)+1\), since the \(i\)-th odd prime is at least \(2i+1\).
+For \(n=(pq)^2\) with distinct odd primes, the magnitude of the
+conditional mean is \(1/(pq-2(p+q)+4)\); absolute error below
+\(1/(4(pq)^2)\) recovers the factor sum by reciprocal rounding.
+A second exact case occurs at \(n=m^3,\ h=m\): after the substitution
+\(s=t/(1+mt/2)\bmod m^2\) the phase is \(e_{m^2}(-a^2s^2/4)\)
+on units, and summing the lifts of each unit modulo \(m\) gives zero.
+
+If the restriction that \(z-1\) be a unit is dropped, the positive
+stationary class survives as well. At each \(p^e\parallel n\) the
+two-class sum becomes \(G_{p^e}(-B)(1+e_{p^e}(4B))\), where \(B\)
+includes the CRT twist of \(A\). Multiplying the local sums gives
+\[
+ R_n^{\rm full}(A)=G_n(-A)\sum_{x^2=x\bmod n}e_n(4Ax).
+\]
+On a square modulus \(n=m^2\), the Jacobi weight on units is one:
+\(y=-Az\) identifies \(e_n(-2A)R_n^{\rm full}(A)\) with the
+Kloosterman sum \(\sum_{y\ {\rm unit}}e_n(y+A^2/y)\).
+The explicit one-class computation above has eliminated the choices
+of idempotent that survive in this full sum. The finite test checked
+95 stationary residue classes, 320 exclusion lists and 15,980 cube
+phases; all twelve complete cube sums vanished exactly.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
