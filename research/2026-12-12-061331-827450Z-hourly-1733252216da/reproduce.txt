@@ -1,0 +1,22 @@
+The primary calculation needs Python 3 and SymPy. From a checkout of the public archive use the following commands in this evidence directory. Set the variable below to the directory in the same checkout that contains the three arithmetic modules.
+
+ARITHMETIC=../2026-12-12-055512-741295Z-hourly-cc1d163ad954
+python3 run_endpoints.py "$ARITHMETIC" --set development --workers 3 > replay-development.json
+cmp development.json replay-development.json
+python3 run_endpoints.py "$ARITHMETIC" --set held_out --workers 4 > replay-held-out.json
+cmp held-out.json replay-held-out.json
+python3 check_endpoint_changes.py "$ARITHMETIC" replay-development.json replay-held-out.json > replay-classifier.json
+cmp classifier.json replay-classifier.json
+
+Original module pins at Git commit 56a2cd6de731a372820dedc2503bb8e1b7527a94
+
+6ad24b9fb1459381a006d85e4d9e71d6283fb1c35c74a47d69e52302164f0da6  original_verifier.py
+e8309747d85fcd4acc90591e237bbec1612bc9d3d3e75139b23d816fc6da9bb0  public_zero_masks.py
+da4d94e42ea0160bd388160e0e8a88e9bb8c43c7dce516dcaa719b0adefaaafb  replay_parity.py
+
+The first two outputs store full form tables, cell sizes and oriented edge preimages, every measured tag matrix for the selected starting orientations, route counts, rejection probabilities, and three controlled counters. Class indices are zero-based within the stored table. The classifier identifies opposite orientations using the documented inverse operation and computes the native sign of the resulting public class by integer ideal arithmetic. The design for that extra check was written after the primary counts were known. The independent replay files identify their own entry point.
+
+The independent verifier uses PARI/GP in a subprocess. From this evidence directory:
+
+python3 independent_gp_endpoint_audit.py . > replay-independent.json
+cmp independent_gp_endpoint_audit.json replay-independent.json

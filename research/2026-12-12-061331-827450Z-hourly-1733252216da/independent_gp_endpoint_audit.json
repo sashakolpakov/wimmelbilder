@@ -1,0 +1,65 @@
+[
+  {
+    "N": 10961,
+    "index": 0,
+    "partition": "development",
+    "rows": 64,
+    "same_pairs": 256,
+    "opposite_pairs": 256,
+    "mixed": 256
+  },
+  {
+    "N": 40723,
+    "index": 1,
+    "partition": "development",
+    "rows": 416,
+    "same_pairs": 3200,
+    "opposite_pairs": 3200,
+    "mixed": 3200
+  },
+  {
+    "N": 24769,
+    "index": 5,
+    "partition": "development",
+    "rows": 128,
+    "same_pairs": 1024,
+    "opposite_pairs": 1024,
+    "mixed": 1536
+  },
+  {
+    "N": 155989,
+    "index": 2,
+    "partition": "held-out",
+    "rows": 416,
+    "same_pairs": 3200,
+    "opposite_pairs": 3200,
+    "mixed": 3200
+  },
+  {
+    "N": 605203,
+    "index": 3,
+    "partition": "held-out",
+    "rows": 608,
+    "same_pairs": 3968,
+    "opposite_pairs": 3968,
+    "mixed": 3968
+  },
+  {
+    "N": 2396279,
+    "index": 4,
+    "partition": "held-out",
+    "rows": 1216,
+    "same_pairs": 8448,
+    "opposite_pairs": 8448,
+    "mixed": 8448
+  },
+  {
+    "N": 8959,
+    "index": 6,
+    "partition": "held-out",
+    "rows": 128,
+    "same_pairs": 1024,
+    "opposite_pairs": 1024,
+    "mixed": 1024
+  }
+]
