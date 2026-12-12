@@ -7750,6 +7750,349 @@ absolute lookup. Finite checks found agreement in 14,660 direct
 signed means, 177,474 two-prime ranks and 6,633 increment lists.
 The finite implementation scanned the small blocks in its fixtures.
 
+\paragraph{Localizing a deterministic divisor search.}
+There is a direct algorithm on the supplied modulus. For integers
+\(1\le U\le V\le n\), \(V/U\le3\), \(\theta=(V-U)/U\), it lists
+all divisors in time
+\[
+       (1+V^{1/4}+n^{1/5}\theta^{3/5})\operatorname{polylog}(2n).
+\]
+A singleton needs one division. To search for a prime divisor
+of a composite residual \(R\) in a clipped interval \([l,u]\),
+put \(m=\lceil(R/((u-l)/l)^2)^{1/5}\rceil\) for \(u>l\).
+Cover it with slices starting at \(\sigma\) and ending before
+\(\lceil(1+1/m)\sigma\rceil\).
+Gauss reduction on the two-dimensional lattice
+\((Ra,m(\sigma^2b-Ra))\) of determinant \(Rm\sigma^2\)
+gives \((a,b)\ne(0,0)\) such that
+\[
+  |a(R/p)+bp-(aR/\sigma+b\sigma)|\le4\sqrt R/m^{3/2}
+\]
+for every divisor \(p\) in the slice, by expanding
+\((1+(p/\sigma-1))^{-1}\). This is the local construction of
+\href{https://arxiv.org/pdf/2105.11105\#page=5}{Harvey and Hittmeir,
+Proposition 3.3}. Put \(\lambda=\lceil4\sqrt{R/m^3}\rceil\) and
+\(k=\lfloor aR/\sigma+b\sigma\rfloor-\lambda\).
+Use the
+\href{https://doi.org/10.1007/s40993-026-00824-0}{deterministic high-order algorithm}
+to get either a factor or a unit \(\beta\) of order \(>2\lambda+1\).
+Check \(\gcd(\beta^i-1,R)\) for \(1\le i\le2\lambda\), so the
+baby residues \(\beta^i,\ 0\le i\le2\lambda\), are distinct
+at every prime unless a factor has already been returned.
+For a prime \(p\) in the slice the giant residue
+\(\beta^{aR+b-k}\) matches the baby at \(i=a(R/p)+bp-k\)
+modulo \(p\), with the actual integer index in \([0,2\lambda]\).
+
+At a full match modulo \(R\) test the integer roots of
+\(bZ^2-(k+i)Z+aR=0\). A slice containing a genuine prime at
+that giant has its unique baby index and recovers the prime
+in this equation. With the remaining giants, evaluate their
+linear-factor product at all babies by a product tree. A
+proper gcd recovers a factor, and a saturated gcd requires a
+scan at that one baby, since the individual differences are
+all nonzero modulo \(R\). Otherwise the interval has no prime
+divisor. Recurse on both children of every verified split,
+including incidental factors. Balancing the numbers of slices
+and babies gives \(O((1+R^{1/5}((u-l)/l)^{3/5})
+\operatorname{polylog}(2R))\) work for the prime list.
+
+A bounded product-tree search removes all primes through \(\sqrt V\)
+with their full multiplicities. Its cost is
+\(O(V^{1/4}\operatorname{polylog}(2n))\). Write \(n=BR\), where
+the removed part \(B\) is now completely factored. An operand through
+\(V\) is now either \(g\mid B\) or \(gp\) with \(p\mid R\) prime.
+For each \(g\) use the prime search on its pulled-back interval.
+The factor \(\tau(B)\ll_\epsilon B^\epsilon\) is absorbed in the
+claimed cost, using \(\epsilon=1/5\) on the variable term and
+\(\epsilon=1/17\) on the setup because
+\(V^{1/4}+n^{1/5}V^{-3/5}\ge n^{1/17}\).
+For the quadratic mean through \(J<\sqrt{2n}\) with
+\(\delta=J-\sqrt n\ge0\), \(\theta\ll n^{-1/4}\sqrt\delta\).
+Taking the cheaper of this method and the direct root window yields
+\[
+ (1+\min\{\sqrt\delta,\ n^{1/8}+n^{1/20}\delta^{3/10}\})
+                    \operatorname{polylog}(2n).
+\]
+The exponent for \(\delta=n^s,\ 1/4<s<1/2\), is \(1/20+3s/10\).
+At relative width \(\exp(-c\sqrt{\log n})\) in the operand
+interval, the leading numerical exponent is still \(1/5\).
+Direct arithmetic on finite fixtures checked 46,616 small
+intervals, 920 whole jump lists and 60 saturated product gcds.
+\paragraph{Uniform factored integers in a supplied short interval.}
+One can generate the complete positive population of the preceding
+bit experiment efficiently. The required auxiliary algorithm returns a
+uniform integer with its entire factorization in \([A,A+H]\), for
+integer \(1\le H\le A\). Put \(Y=\lceil4(A+H)/H\rceil\).
+When \(A\le2Y^2\), draw the integer and factor it directly.
+Otherwise designate one representation \(x=mr\) for each output.
+If its largest prime exceeds \(Y\), use that prime for \(r\).
+In the other case let \(r\) be the first product of the prime
+factors in increasing order, with multiplicities, that reaches \(Y\).
+Then \(r\le Y^2\) in the latter case and \(m\le H/4\) in both.
+
+Choose one of the \(L=1+\lfloor\log_2H\rfloor\) bands \(M=2^b\),
+\(0\le b<L\), uniformly and draw a uniform factored \(m\in[M,2M)\).
+This uses \href{https://doi.org/10.1137/0217012}{Bach's dyadic sampler}
+or \href{https://doi.org/10.1007/s00145-003-0051-5}{Kalai's sampler}
+with broad-interval rejection. Set \(K=1+\lfloor H/M\rfloor\) and
+draw \(r=\lceil A/m\rceil+u\), \(0\le u<K\) uniformly. Require
+\(A\le mr\le A+H,\ r\ge Y\), and retain with probability \(MK/(2H)\).
+The absolute mass of each eligible pair is \(1/(2HL)\).
+Test the large-prime case by primality and comparison with the
+known factors of \(m\). Factor a remaining \(r\) only when \(r\le
+Y^2\) and \(m\) is already known to have no prime factor above \(Y\).
+The sorted-prefix test then determines eligibility. Exactly one
+pair survives per target integer, including ties among prime factors.
+Thus at most \(2L\) attempts are needed on average.
+
+To price trial division in this last branch, take a fixed \(D>0\).
+For \(Y\ge e^{2D}\), Rankin's inequality with
+\(\sigma=1-D/\log Y\) bounds the fraction of an entire band with
+all prime factors through \(Y\) by
+\[
+   2M^{-D/\log Y}\prod_{p\le Y}(1-p^{-\sigma})^{-1}
+   \ll_D (\log(2Y))^{O_D(1)}e^{-D\log M/\log Y}.
+\]
+The Euler-product bound uses \(p^{-\sigma}\le e^D/p\) and
+\href{https://www.shoup.net/ntb/ntb-v2_0.pdf\#page=134}{Mertens'
+reciprocal prime estimate}. Every band permitting the rare
+factorization has \(M>A/(2Y^2)\). For
+\(\log Y\le C\sqrt{\log(2A)}\), take \(D>4(C+1)^2\).
+The probability bound pays for \(O(Y\operatorname{polylog}(2A))\)
+trial work, giving polynomial expected bit cost. Using
+\href{https://www.cs.umd.edu/~gasarch/TOPICS/factoring/rigorous.pdf\#page=28}{Lenstra--Pomerance,
+Theorem 10.5}, the same conclusion holds for
+\(\log Y\le C(\log(2A))^{2/3}/(\log\log(3A))^{1/3}\), since
+\((\log Y)^{3/2}\sqrt{\log(2\log Y)}=O_C(\log(2A))\).
+
+\paragraph{Drawing a positive quadratic reading exactly.}
+In \(X\le w<2X\) consider odd nonsquares and all cutoffs with
+\(w\le j^2\le(1+\eta)w\), \(C_w(j)>0\), where the written rational
+\(0<\eta\le1/4\) satisfies \(\log(1/\eta)=O(\sqrt{\log(2X)})\).
+Take \(P=\lceil\sqrt X\rceil\), \(G=\lceil4P\sqrt\eta\rceil\) and
+\(F=\lceil2P\eta\rceil+2\). Draw a uniform factored \(d\) in
+\([\max(1,\lfloor P/2\rfloor),2P]\), then a uniform factored \(e\)
+in \([d+1,d+G]\) by the interval method. Set \(w=de\), and draw
+\(j=\lfloor\sqrt w\rfloor+1+u\) with \(0\le u<F\) uniformly.
+Require the stated shell conditions and \(d+e\le2j\). Every
+eligible witness occurs, since \(e-d\le2\sqrt{2X\eta}<G\).
+All proposal triples have the same mass, and there are exactly
+\(C_w(j)\) witnesses for this pair. Enumerate the divisors from
+the known factors and accept with probability \(1/C_w(j)\).
+
+The full divisor enumeration takes polynomial expected bit work:
+\(\tau(de)\le\tau(d)\tau(e)\) and the divisor hyperbola gives
+\(\sum_{a<e\le a+G}\tau(e)\ll G\log(2P)+\sqrt P\) for \(a\asymp P\),
+with \(G\gg\sqrt P\). A constant fraction of triples are legal.
+For instance, take \(P\le d\le1.05P\), \(d\equiv1\bmod4\), and
+\(0<e-d\le P\sqrt\eta/4\), \(e-d\equiv2\bmod4\), so \(w\equiv3\bmod4\).
+Offsets between \(P\eta/4\) and \(P\eta/3\) work for large \(X\).
+Cauchy--Schwarz bounds the total acceptance probability below
+by the square of the legal fraction divided by the mean witness
+count over proposals (counted as zero off the legal set).
+This is \(\gg1/\log^2(2X)\).
+The output is uniform over positive pairs and includes its
+factorization and a uniform witness. The procedure generates a
+new pair. It leaves the conditional bit at a prescribed \((w,j)\)
+open. Finite enumeration verified 2,053 uniform interval atoms
+and 5,622 uniform positive pairs from 5,773 witness triples.
+The reference uses trial division on the rare branch.
+\paragraph{Fixing the cutoff and a residue class.}
+The interval algorithm extends to a unit class \(c\bmod M\),
+without factoring \(M\). Write \(T=H/M\),
+\(Z=\lceil4(A+H)/T\rceil\) and use the preceding canonical
+factorization \(x=mr\) with threshold \(Z\). Draw a uniform
+factored \(m\in[D,2D)\) from a uniformly selected dyadic band
+\(D\le T\), rejecting nonunits and \(m>T\). From the first \(r_0\)
+in the residue \(c/m\bmod M\) at or above \(A/m\), draw
+\(r=r_0+iM\) with \(i\) uniform below \(C_D=1+\lceil T/D\rceil\).
+Thin with probability \(DC_D/\lceil4(T+1)\rceil\).
+Every target then has the same absolute mass
+\([\, (1+\lfloor\log_2T\rfloor)\lceil4(T+1)\rceil\,]^{-1}\).
+At least \(\lfloor T\rfloor\) targets are present under the large-input
+assumption below.
+
+There is polynomial expected bit cost whenever
+\[
+  \log(2MA/H)\le c_0(\log A)^{2/3}(\log\log A)^{1/3}
+\]
+for a sufficiently small absolute \(c_0>0\).
+With \(L=\log A,\ z=\log Z>\sqrt L\), the previous
+Dirichlet-series bound on an active band may use the exponent
+\(1-\sigma\), \(\sigma=\log L/(10z)\). The logarithm of the smooth
+probability is at most
+\(-L\log L/(11z)+O(L^{1/10}\log(2z))\) for large \(A\).
+This pays the \(\exp(O(\sqrt{z\log(2z)}))\) expected factoring cost
+on \(r\le Z^2\) at the stated boundary; the smaller \(z\) case
+uses trial division. The smoothness bound is on the original dyadic
+sample of \(m\), before any residue restriction.
+
+Now prescribe an index \(t\), a modulus interval \([W,W+B]\)
+and a unit class \(a\bmod M\). Suppose \(1\le B\le h=t^2-W\le W/64\)
+and \(\log(2MW/B)\le c_1(\log W)^{2/3}(\log\log W)^{1/3}\)
+with \(c_1\) sufficiently small. Let \(P=\sqrt W,\ G=\sqrt h\)
+and \(M'=\operatorname{lcm}(M,2)\), combining parity and the
+supplied class into one unit class \(a'\). Draw factored \(d\)
+uniformly from \([t-\lfloor G\rfloor,t]\). Require \((d,M')=1\)
+and use the progression sampler for exactly
+\(F=\lceil4B/(M'\lfloor P\rfloor)\rceil+2\) consecutive candidates
+\(e\equiv a'/d\bmod M'\), starting at the first permitted integer
+at least \(\max(d+1,\lceil W/d\rceil)\).
+Require \(W\le de\le W+B,\ d+e\le2t\), and nonsquareness.
+Each witness has absolute mass \(1/[(1+\lfloor G\rfloor)F]\).
+The correction \(1/C_{de}(t)\) makes each admissible positive
+modulus equally likely and returns a uniform witness.
+
+For \(t-G/2\le d\le t-G/3\) we have
+\(d(2t-d)-W\ge3h/4\). A fraction \(\gg1/\log(2W)\) of the initial
+proposals pass the feasibility conditions: whole periods provide
+the unit \(d\)'s, each has \(\gg B/(M'P)\) allowed \(e\)'s, and at
+most \(O(\sqrt P)\) of these give a square. For a unit class of
+stride \(k\) on a length \(U\) interval around \(P\), each divisor
+\(v\le O(\sqrt P)\) contributes at most \(1+U/(kv)\) multiples.
+Thus the average divisor count is logarithmic whenever
+\(U/k\gg\sqrt P\), as occurs in both draws. Cauchy--Schwarz again
+gives acceptance \(\gg(\log(2W))^{-4}\). Its exact probability
+is the desired population size divided by \((1+\lfloor G\rfloor)F\).
+Stopping after \(\lceil C\epsilon^{-2}\log(1/\delta)\rceil\)
+successes and using this known denominator gives relative error
+\(\epsilon\) with failure probability \(\delta\), by the binomial
+tails at the two corresponding fixed stopping-time bounds.
+The expected bit cost is polynomial in the written lengths,
+\(1/\epsilon\), and \(\log(1/\delta)\). The width condition keeps
+this population count distinct from the bit of a prescribed modulus.
+Exact enumeration checked 42,767 progression instances and
+738 witnesses for 728 positive modulus instances. The reference
+sampler produced 64 certified factored progression integers and
+24 positive moduli with witnesses. At the same cutoff, subtracting
+the populations on two intervals differing only at their last integer
+would give that integer's positivity bit with subunit absolute error.
+In the other direction, a new witness at cutoff \(t\) exists exactly
+when \(w=t^2-k^2\) with \(0<k<t\) and odd \(t-k\). For odd \(b\)
+with at least two native primes, take \(b\mid t\), \(t\) even of
+order \(b2^{\operatorname{bitlen}(b)^2}\), and restrict to
+\(w\equiv-1\pmod b\) with \(t^2-w\) between \(t^2/256\) and
+\(t^2/128\), rounding endpoints as necessary. Uniformly sampling
+the newly admitted witnesses would then yield an odd root
+\(k^2\equiv1\pmod b\), and a proper \(\gcd(k-1,b)\) with probability
+at least \(1/2-O(b/t)\). Both positive marginal populations in
+this example have the preceding polynomial-cost samplers.
+
+\paragraph{A prescribed divisor on one operand.}
+Let \(n\) be given without its prime factors. We can also sample
+uniformly from the positive moduli having a witness with \(n\mid d\)
+or \(n\mid e\), and draw a uniform unordered witness of that kind.
+Write the operands in order as \(na,b\). For
+\(A=[(t-\lfloor G\rfloor)/n,(t+\lfloor G\rfloor)/n]\cap\mathbb Z_{>0}\)
+and \(H=|A|\), the permitted partners lie in one residue class
+between \(\lceil W/(na)\rceil\) and
+\(\min(\lfloor(W+B)/(na)\rfloor,2t-na)\).
+If \(H\le\exp(O((\log\log W)^2))\), enumerate all anchors and
+sample them in proportion to their partner counts, removing singleton
+squares and rejecting other square products. On a longer list draw
+factored \(a\) and then a factored partner as in the preceding construction.
+For either law let \(m=w/n\). The valid divisors \(a'\mid m\) in \(A\)
+with \(na'+m/a'\le2t\) enumerate all permitted orientations.
+Accept with reciprocal orientation count, then deduplicate the
+unordered pairs and choose uniformly. On a short list test each
+anchor by division. On a long list use the known factors of \(m=ab\);
+when \(H<\sqrt{\max A}\), for each \(g\mid b\) list
+\(x\mid a\) in \(A/g\), retaining \(\gcd(x,b/g)=1\).
+The resulting \(g=\gcd(a',b)\) is unique. The short interval uses
+only polynomially many divisor-window tests per \(g\).
+
+Writing \(z=1+\log(P/G)\), the expected bit work is polynomial in the
+input length times \(\exp(O((\log\log W)^2+\sqrt{z\log(2z)}))\).
+The initial factored \(a\) costs the second exponential. On the long
+list, Bonferroni truncation to \(O(\log\log W)\) primes at a time
+bounds the unit density below by an inverse polynomial in \(\log W\);
+the conditional average divisor counts and reciprocal correction
+then cost polynomial expected work. This gives the quarter exponent
+at \(\log(P/G)=O(\sqrt{\log W\log\log W})\) for every supplied \(n\).
+For \(n\le P^{1-\epsilon}\) and fixed \(\epsilon>0\) the expected cost
+is polynomial under the stated width bound with its constant
+chosen sufficiently small, and the sampler returns the factors of \(w/n\).
+For a positive multiple of \(n\) admitting no such
+witness, every witness splits \(n\) by a gcd. The latter population
+can be nonempty even when the directly sampled one is empty:
+with all native primes exceeding \(10^5\), take \(t=\lfloor n/2\rfloor\),
+\(W=\lfloor.99t^2\rfloor\), \(B=\lfloor.005t^2\rfloor\). For any
+split \(n=pq\), \(p\le q\), choose a \(p\)-multiple congruent to one
+modulo four and a \(q\)-multiple congruent to three modulo four just
+below \(255t/256\). Their product lies in the box, while both operands
+of any witness are below \(n\). In fact take all \(d=pu\equiv1\bmod4\)
+and \(e=qv\equiv3\bmod4\) within \(t/4096\) below that center.
+There are \(\gg n\) pairs in the box, and any \(k=uv\) has at most
+\(\tau(k)\) presentations. On these independent progressions of
+lengths comparable to \(q,p\), respectively, both divisor-function
+means are \(O(\log n)\). Cauchy--Schwarz and
+\(\tau(uv)\le\tau(u)\tau(v)\) yield \(\gg n/\log^2 n\) distinct
+positive multiples \(nk\). Drawing \(k\) uniformly in the public
+interval through this box, a supplier returning the first positive
+cutoff \(i\) on a fixed fraction of those inputs would split \(n\)
+in expected \(O(\log^2 n)\) calls by testing \(i^2-nk\) for squareness
+and verifying the resulting operand gcd. Finite enumeration checked 712
+qualifying modulus occurrences and 1,424 orientation-corrected masses.
+\paragraph{A hidden-index distribution at shorter averaging length.}
+Let \(N=pq\) have two distinct odd primes with \(p<q\), and put
+\(\alpha=\log p/\log N\). A fresh hidden index \(J=J_0+\ell j\)
+is uniform over \(0\le j<M\). For example, at several written
+integer addresses \(a_iJ+b_i\) draw conditionally independent
+bits with success probability \(h((a_iJ+b_i)\alpha)\),
+\(h(x)=((1+\cos(2\pi x))/2)^2\). For any explicitly supplied
+finite cumulative distribution of the form
+\[
+ P_i=b_i+\sum_{v\ne0,o}c_{i,v,o}e^{2\pi\mathrm i(vJ_0+o)\alpha}
+       D_M(v\ell\alpha),\qquad
+ D_M(x)=M^{-1}\sum_{j=0}^{M-1}e^{2\pi\mathrm i jx},
+\]
+assume the public baseline boundaries \(b_i\) form a known
+distribution. A zero-slope term with nonzero offset requires
+its own paid evaluation. If the nonzero spectrum is empty,
+sample the public distribution directly.
+
+Take \(w_v\ge\max_i\sum_o|c_{i,v,o}|\), choose dyadic
+\(\sqrt{w_v}\le q_v\le2\sqrt{w_v}\) for positive weights,
+and write \(R=\sum q_v,\ D=\sum |v|\ell\) over the retained
+slopes. Large moments \(|D_M(v\ell\alpha)|>\epsilon\) can occur
+only where \(\||v|\ell\alpha\|<1/(2M\epsilon)\). In each
+smaller-factor bit band \(2^h\le p<2^{h+1}\), an individual
+inverse-log interval for \(p\) has length
+\(O(1+2^h\log N/(M\epsilon |v|\ell))\), clipped to its band.
+Outward precision of \(1/4\) at each endpoint suffices.
+The divisor-search block length \(2^{\lfloor h^2/L\rfloor}\),
+\(L=\operatorname{bitlen}(N)\), and \(h-h^2/L\le L/4\) price
+a single mode at
+\((1+|v|\ell+N^{1/4}/(M\epsilon))\operatorname{polylog}(2N)\)
+apart from written-precision costs. The complete range costs
+\(N^{1/4}\operatorname{polylog}(2N)\).
+
+Use one retained uniform \(U\) to select the output. Reveal
+bits until its dyadic cell has width at most its positive
+distance \(\delta_0\) from the known boundaries. This makes
+\(\delta_0\) comparable to the actual nearest-boundary distance.
+Search at tolerances \(\min(1,\delta_0/(2Rq_v))\), skipping
+the modes with tolerance one. On a miss the sum of all possible
+CDF corrections is at most \(\delta_0/2\), so the public answer
+is exact for this \(U\). On finding a factor evaluate the true CDF
+by binary finite-sum composition and use the same \(U\). The
+probability of \(U\) lying within \(x\) of one of \(m\) boundaries
+is at most \(2mx\); integrating the inverse-distance search work
+against the full-factor cap yields expected cost
+\[
+  \operatorname{poly}(\text{written size},L,m)
+         (1+D+R^2N^{1/4}/M).
+\]
+For the two bits at \(J,3J+s\) the constant joint term is \(9/64\)
+for all \(s\); at \(J,2J\) it is \(11/64\). At \(J,2J+s\) a
+nonzero shift contributes \(\cos(2\pi s\alpha)/32\) to the
+zero-slope component. For the public-baseline cases, fixed
+\(\ell\) and fixed spectrum, \(M\ge N^{1/4}\exp(-O(Q_N))\)
+gives the target expected cost. The existing long-index
+reference implementation uses explicit integer scans. Its independent
+replay agreed with a direct threshold calculation on all 1,620 labels,
+including 955 draws for which the scan found a factor. The shorter
+range in the theorem uses the lattice searches above.
 \paragraph{Computing a prime-power grid of quadratic sums.}
 Write \(P=p^a\) for a supplied odd prime power. For two integer
 intervals \(I,K\), define
