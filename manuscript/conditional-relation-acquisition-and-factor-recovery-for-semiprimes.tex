@@ -2859,6 +2859,34 @@ previously empty inputs. The probability of finding such a divisor
 and a useful root on fresh inputs remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/64e5a4fb1248c105c1e9c1cc0a9f0244c34cc41a/research/2026-12-12-043516-759601Z-hourly-cd886a1a7d4e/divisor-windows-for-norm-conics-and-a-two-modulus-replay.md}{Divisor choices, counts and independent replay}.
 
+\paragraph{A registered test on four new inputs.}
+A new protocol fixed four deterministic prime-pair fixtures and the
+same multiplier menu before generating the moduli. The search received
+only each modulus. An initial launch stopped at a missing Python
+dependency before testing any candidate; the recorded relaunch used
+the installed dependency. The four acquisitions yielded, in order,
+six and six rectangles at 40 bits, then two and three at 48 bits.
+With \(m=1\), no rectangle exposed a factor at either cutoff. At the
+two 40-bit inputs the full menu split five and three rectangles at
+\(\delta\le D_0\), rising to six and five at \(\delta\le2D_0\).
+All five 48-bit rectangles remained empty at both cutoffs. An independent
+post-outcome PARI/GP replay checked all 29,820 oriented disks and
+113,328 primitive directions up to sign. The eleven successful
+rectangles at the larger cutoff represent two factorizations among
+four inputs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/1be4cf53b31e7f06eddcfefbb01be9ba0d76e735/research/2026-12-12-044248-463984Z-hourly-1d124c9531c6/prospective-divisor-windows-on-four-fresh-moduli.md}{Registered protocol, four-input counts and checks}.
+
+For \(N=pq\) with distinct odd primes, the ambiguous reduced forms
+of discriminant \(-4N\) are classical. Schnorr and H.~W.~Lenstra, Jr.,
+give their classification in \emph{A Monte Carlo Factoring Algorithm
+with Linear Storage}, Math. Comp.\ \textbf{43} (1984),
+\href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1984c/artc.pdf}{Appendix~I, Theorem~III}.
+The \href{https://github.com/sashakolpakov/wimmelbilder/blob/69ab6690b3cb488ac16708b33e906eae9fc64dd4/research/2026-12-12-043254-870960Z-hourly-69db41ae1486/native-sign-kernels-and-small-denominator-class-translates.md}{native-sign criterion}
+relates those classes to the least ideal norms coprime to \(N\) that
+can supply a mixed root for a given ideal square. The divisor-window
+searches above measure how often specified multipliers capture a
+witness on these finite panels.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
