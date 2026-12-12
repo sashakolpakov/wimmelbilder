@@ -1,0 +1,99 @@
+[
+  {
+    "checks": [
+      {
+        "S": 1,
+        "divisors": 832,
+        "local_prefixes": 1854,
+        "nonempty_layers": 206,
+        "rank_thresholds": 57
+      },
+      {
+        "S": 7,
+        "divisors": 880,
+        "local_prefixes": 1908,
+        "nonempty_layers": 212,
+        "rank_thresholds": 57
+      },
+      {
+        "S": 43,
+        "divisors": 1168,
+        "local_prefixes": 2232,
+        "nonempty_layers": 248,
+        "rank_thresholds": 57
+      }
+    ],
+    "k": 3,
+    "primes": [
+      "33354363399333149",
+      "23585096541828869",
+      "19832623135436731"
+    ]
+  },
+  {
+    "checks": [
+      {
+        "S": 1,
+        "divisors": 2720,
+        "local_prefixes": 5746,
+        "nonempty_layers": 338,
+        "rank_thresholds": 58
+      },
+      {
+        "S": 7,
+        "divisors": 2816,
+        "local_prefixes": 5848,
+        "nonempty_layers": 344,
+        "rank_thresholds": 58
+      },
+      {
+        "S": 43,
+        "divisors": 3392,
+        "local_prefixes": 6460,
+        "nonempty_layers": 380,
+        "rank_thresholds": 58
+      }
+    ],
+    "k": 4,
+    "primes": [
+      "218837978263024718431",
+      "154741818410939063107",
+      "130121840391599904667",
+      "119322253748330013169"
+    ]
+  },
+  {
+    "checks": [
+      {
+        "S": 1,
+        "divisors": 22400,
+        "local_prefixes": 45370,
+        "nonempty_layers": 698,
+        "rank_thresholds": 60
+      },
+      {
+        "S": 7,
+        "divisors": 22784,
+        "local_prefixes": 45760,
+        "nonempty_layers": 704,
+        "rank_thresholds": 60
+      },
+      {
+        "S": 43,
+        "divisors": 25088,
+        "local_prefixes": 48100,
+        "nonempty_layers": 740,
+        "rank_thresholds": 60
+      }
+    ],
+    "k": 6,
+    "primes": [
+      "9420257394492489669843207521",
+      "6661127884168357195279905499",
+      "5601318559343731839153989839",
+      "5136431766195566292140875901",
+      "4918663910393243273962267301",
+      "4813267085509866788015730679"
+    ]
+  }
+]

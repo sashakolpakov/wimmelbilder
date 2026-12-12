@@ -1,0 +1,7 @@
+# Finite controls for the ranked prime pad
+
+12 December 2026. Freeze before computing outcomes. Generate the pad from the paper's successive floor square roots and uniform rejection in its 2/3-power intervals. For reproducibility use Python's integer PRNG with seed 3601212+k and FLINT's fmpz.is_prime on candidates. The mathematical expected-polynomial claim uses fresh uniform randomness and polynomial-time primality testing.
+
+For k=3,4,5 and S=1,11 compare exact cutoff ranks from the two-partial-layer algorithm with an independently sorted list of all divisors. Check 1024 deterministic sampled cutoff neighbors and the two outer endpoints per case. At k=24 and S=10007 test reciprocal rank at 128 cutoff pairs without generating the divisor list, together with the central and total ranks.
+
+For the one-modulus receiver use M521*M1279, M1279*M2203, M607^3, M521^2*M607^2, where Mj=2^j−1, and a fifth input formed from the first k=3 pad prime times M2203. Use the paper's stated rule for k. Known factors supply an independent simulated main-energy oracle. Enumerate all native divisors and binary masks, searching for the admissible 3 powers by exact bounds on the smaller operand. Check the auxiliary subtraction at every jump and preceding point. Binary-search using returned energies perturbed by alternating +1 and -1; verify every above-threshold call uses the same w, every counted auxiliary lookup uses the rank algorithm, and every resulting gcd is proper. Keep all fixtures. These tests do not supply the energy on unprovided factorizations.

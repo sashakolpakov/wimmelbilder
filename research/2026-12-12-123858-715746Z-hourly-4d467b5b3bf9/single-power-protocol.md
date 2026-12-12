@@ -1,0 +1,3 @@
+# Smaller main modulus on the same five fixtures
+
+The initial protocol and its results used n²κ. Before running the stronger nκ receiver, retain that original output and repeat its five fixtures, seeds, parameter selection, endpoint tests, exact rounding, and gcd checks. In the direct main-oracle test enumerate divisors of n once rather than n². For every j at or above threshold compute the nonrevealing count by the two ranks at j+isqrt(j²−w) and j−isqrt(j²−w)−1. Check it against the known truth at every jump and the previous point. The first four fixtures must use one main modulus per input and no auxiliary oracle. The fifth tests the gcd exit. The previous protocol's rank-only outputs need not be repeated in this supplementary JSON.

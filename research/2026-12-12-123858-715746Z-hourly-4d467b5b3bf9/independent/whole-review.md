@@ -1,0 +1,9 @@
+# Independent review of ranked divisors of the prime pad
+
+12 December 2026. Whole mathematical pass on ranked-divisors-of-a-prime-pad-for-one-modulus-factor-recovery.md, 11,394 bytes, SHA-256 647e687d7fae493fab7f2c6bdd6233fbdf97eb495b7a702643a75853bf393924.
+
+I checked the recursive square-root error, the target log slack and the prime density required for expected polynomial construction. The cited Heath-Brown short-interval theorem gives a weighted asymptotic on the actual lower windows; proper prime powers contribute negligibly at exponent 2/3. The ratio net and the strict lexicographic ordering both tolerate the total written perturbation. Each full exponent layer has the stated clipped binomial count, with at most two boundary layers. All integer cutoffs, including possible equalities and empty popcount ranges, work. Finite setup exceptions can be handled by the stated bounded-input or interleaved trial procedure.
+
+For the final w=nκ, coprimality of n and κ means a pair with neither operand giving a proper gcd has exactly one operand dividing κ. Its half-sum cutoff gives the inclusive two-sided interval j±⌊√(j²−w)⌋ on that distinguished operand. The factor witness p·3^((S+s)/2)D is valid even when p divides n/p. Thus subtraction leaves a genuinely monotone splitting count at every index, and the auxiliary modulus is never queried. Author scripts check.py and check.py --single-power each reproduced their frozen complete JSON file byte for byte in the specified Python-FLINT environment.
+
+The separate preregistered checker in this directory (abdf5083) used upper-side primes to audit ordering independently of the author's lower-side setup sampler. Its exact results f655ebd7 cover 82,080 divisor entries, 163,278 layer/prefix cases and 525 full numerical threshold ranks at k=3,4,6. All passed. This is a reduction to an energy supplier; no numerical test of that missing supplier is included.
