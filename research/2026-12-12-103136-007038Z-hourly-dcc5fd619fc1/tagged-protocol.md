@@ -1,0 +1,3 @@
+# Supplemental mixed-semiprime check
+
+Use 5 and 7 in both ordered orientations. Directly enumerate the CRT auxiliary square-times-tag-bit law on a single uniform residue and bit. Check the coincident zero replacement for the true hidden value against the product target including the globally zero proposal. For each V with V,V−1 units and each mark (1,0),(0,1),(2,1),(1,−1), compare the full S,T distribution field by field with direct weighted polynomial enumeration. Include generic determinant-zero cases, and count mixed dummy-prime correction branches. This tests exact finite laws, not expected primality-search costs.
