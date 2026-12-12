@@ -1156,6 +1156,48 @@ Then $[m]P$ gives the translation between the two scalar choices
 when $n$ is even. No efficient supplier for this count is known
 \cite{seedorders}.
 
+\subsection{A nonunit test for one fixed elliptic sequence}
+
+Fix $E:V^2=U(U-1)(U-36)$ and the rational point
+$P=(36x^2,36xyz)$ for $(x,y,z)=(24,143,17)/145$.
+Write $U([j]P)=A_j/D_j^2$ in lowest terms with $D_j>0$.
+The point has infinite order: it is a nonidentity point in the
+torsion-free formal group at the good prime $29$. The sequence
+\[
+  B_H=\prod_{j=1}^H \frac{D_{H+j}}{D_j}
+\]
+consists of positive integers. Indeed, for any prime $p$ and
+$e\ge1$, the positive indices satisfying $v_p(D_j)\ge e$, together with
+their negatives and zero, form a subgroup of $\mathbb Z$.
+This is the inverse image of a formal subgroup under $j\mapsto[j]P$.
+If its positive generator is $r$, this level contributes
+$\lfloor 2H/r\rfloor-2\lfloor H/r\rfloor\ge0$ to $v_p(B_H)$
+\cite{fixedellbin}.
+
+Suppose that a query at a binary index $H$ returns the single bit
+$\mathbf1_{\gcd(B_H,N)>1}$. After removing the fixed primes
+$2,3,5,7,11,13,17,29$, put $h_p=\ord(P\bmod p)$ at each $p\mid N$.
+The first nonunit occurs at $H_0=\lceil\min_{p\mid N}h_p/2\rceil$.
+Growth by a factor of $3/2$ with downward rounding and a minimum
+increment of one brackets this change while $H<\min h_p$.
+Binary search gives $H_0$. Test the individual division polynomials
+at indices $2H_0-1,2H_0$ by gcd with $N$. These tests either split
+$N$ or identify a common local order $h$. In the latter case,
+formal-group lifting gives $v_p(B_{hk})=v_p\binom{2k}{k}$ at every
+$p\mid N$. The same search in $k$ finds the first nonunit at
+$k=(p_*+1)/2$, where $p_*$ is the least prime divisor. For example,
+at $N=437$ both local orders are six, and $k=10$ recovers $19$.
+
+Each deterministic split uses $O(\log p_*)$ bit queries at indices
+$H=O(p_*^2)$ and polynomial additional bit work in $\log N$, also
+for repeated prime factors. Recursion gives complete factor recovery.
+The bound on queries leaves the cost of supplying each nonunit bit
+as a separate requirement \cite{fixedellbin}.
+A finite check factored 833 inputs in 1,679 recursive splits.
+Its oracle used exact rational products for $H\le48$ and the known
+test primes for larger indices, so its running time gives no
+large-index supplier bound.
+
 \section{Short conic representations from a supplied root}\label{sec:signedconic}
 
 Two distinct primes can turn a modular square-root relation into an
@@ -1745,5 +1787,9 @@ research note, 12 December 2026.
 \emph{Prepared scalar multiples and elliptic seed return counts},
 12 December 2026.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/8266334085115a2191b368a6cb9c87c03e907c4a/research/2026-12-12-012001-127235Z-hourly-f605edb469f3/prepared-scalar-multiples-and-elliptic-seed-return-counts.md}{Archived source and proof}.
+\bibitem{fixedellbin} Semiprime Research Project,
+\emph{Factoring from unit bits of fixed elliptic central binomials},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a341e3de0b6e8444423fd79764562d8b624d2da8/research/2026-12-12-012553-021228Z-hourly-f662a9b334cb/factoring-from-unit-bits-of-fixed-elliptic-central-binomials.md}{Archived source and proof}.
 \end{thebibliography}
 \end{document}
