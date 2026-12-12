@@ -3184,6 +3184,75 @@ and \(1/4\). Their union was fixed for every choice of lifts. All six
 64-bit inputs had zero dependency dimension in both banks.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/1fb96e09ed73505473576ccf45665092fd43959d/research/2026-12-12-054942-661328Z-hourly-adc0763c7b59/paired-word-banks-from-public-squares-of-uniform-ideal-classes.md}{Paired replay, public-only certificates and independent ideal arithmetic}.
 
+\paragraph{Returning to a prime endpoint.}
+A held-class construction in the two orders returns a prime partner \(t\)
+for an oriented prime \(B\) of norm \(b\), with a protected root of
+\(bt\bmod N\). Conditional on acceptance, the partner is uniform among
+the primes in its order and genus, including the starting prime.
+Suppose the same key, private half and starting orientation are used
+twice. For two public translating classes \(C,C'\) returning the same
+rational prime, the ratio of the roots modulo global sign equals the
+native sign of an explicit class of order dividing two. With the same
+terminal orientation the class is \(C'C^{-1}\). With opposite orientations
+it is \(C'C^{-1}[T]\), where \(T\) is the prime ideal returned first.
+
+Seven fixed small inputs gave 39 eligible primes in 25 occupied cells.
+All 42,240 ordered translator comparisons across both orientations
+agreed with the public sign test. Reversal, conjugation and translation
+by the ramified class over 2 each preserved the root in all 2,976
+tests. Two independent translators conditioned on the same oriented
+return gave 10,816 mixed comparisons in 21,120 ordered cases.
+Matching that orientation on a fresh raw ticket costs the reciprocal
+of its individual success probability. The experiment exhausts the
+small class groups.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4f9ee607acd7ada74e045a7a5a29504d103310cf/research/2026-12-12-061331-827450Z-hourly-1733252216da/prime-endpoint-restarts-and-their-native-sign-classes.md}{Prime endpoint restarts, exact probabilities and complete finite evidence}.
+
+\paragraph{An exact distribution of prime products.}
+For sufficiently large odd nonsquare \(N\) coprime to six, put
+\(T=\lfloor\sqrt N/8\rfloor\). The public challenge consists of two
+independently uniform primes \(b,t\in(T,2T]\) congruent to 5 modulo 24 and
+coprime to \(N\), conditioned on being distinct and on \(bt\) being a
+square modulo \(N\). There is an exact sampler using only modular
+arithmetic, continued fractions and primality tests. For any fixed
+unit square \(x\), draw a uniform unit \(v\) and set \(y=xv^2\bmod N\).
+Continued fractions recover the unique eligible fraction
+\(t/b\equiv y\pmod N\), if it exists. The success probability per
+unit is \(\Omega((\log N)^{-2})\). At \(x=1\), the sampler privately
+retains a uniform root \(bv\) of \(bt\). For general \(x\), a successful
+solver answer \(z^2=bt\bmod N\) gives a uniform root \(z/(bv)\) of
+the prescribed radicand. An independent solver finding any root on a
+fraction \(\eta_N\) of the public pairs splits \(N\) on an ordinary
+challenge with probability \(\eta_N(1-2^{1-\omega(N)})\).
+
+The ideal construction also supplies the oriented endpoint, the
+corresponding half class and an integral point on the soluble conic
+\(X^2+sNY^2=btZ^2\). Every feasible pair has a primitive point with
+denominator at most \(\sqrt{4sN/3}\). For every fixed \(\epsilon>0\),
+the proportion with a denominator at most \(N^{1/2-\epsilon}\) is
+\(O(N^{-\epsilon+o(1)})\), including repeated native prime powers.
+Four fixed small inputs gave 22 eligible ordered pairs out of 58.
+A fifth input selected for coverage gave two pairs in each field,
+each with raw ideal-sampler probability \(1/1{,}871{,}408\) after
+equalization. On these five inputs a separate continued-fraction
+replay tested every unit at \(x=1\) and at one prescribed even square
+per input. Across 18,585,936 unit trials, all 224 accepted seeds
+agreed with the ordered pairs and uniform root counts.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/9775acaea2907cfd31796031e5c2af7c9b153f2f/research/2026-12-12-062137-474173Z-hourly-f9a2dfd3aff9/uniformly-conditioned-prime-products-and-a-hidden-modular-root.md}{Uniform prime products, chosen radicands and small conic denominators}.
+
+For squarefree \(N\) there is also a precise relation between the
+two quadratic fields. Let \(L=\mathbb Q(\sqrt3,\sqrt{-2N})\).
+The kernel of the two relative class norms from \(L\) to the imaginary
+quadratic subfields has exactly \(2^{\omega(N)-1}\) elements. The
+ratio of the native reductions of the two principal norm generators
+identifies this kernel with the native sign vectors modulo global sign.
+A supplied uniform draw from the fiber of a specified quartic
+preimage therefore splits \(N\) with probability
+\(1-2^{1-\omega(N)}\). Given one reference half and one reference
+preimage, there are expected-polynomial-time conversions between an
+exact uniform draw from that fiber and an exact uniform quadratic
+half. Producing the extra randomness from the input remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/3da140f104b4f8c3df2a93526988f691b5e918fd/research/2026-12-12-061157-534797Z-hourly-66d56f2c583b/native-signs-and-the-joint-norm-kernel-in-the-fixed-biquadratic-field.md}{Joint norm kernel, native signs and exact conversions}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
