@@ -1,0 +1,135 @@
+{
+  "scope": "post-outcome; prime factorizations reused from the separately verified norm audit",
+  "pins": {
+    "design.txt": "af527be2b57dedc88efac56d84a394ee983d8c9451e110377e9053532d63a6a2",
+    "compare.py": "16bc48f01de17668ac79b9eca63f77508ed4894db0c144a0256f0c26a074e8d8",
+    "comparison.json": "8cb74e4a22dd0a4ef139faa3f25ffe006a1e0de3e3f5d82d3fa7ab30d0569edd",
+    "combining-native-square-roots-across-twelve-prime-twists.md": "f0669f14af1fd960387ebd2c0da8052496da2babb47ca00525e0b9b4fbeb77e7",
+    "scores.json": "dc8ab1541eaa0259c2eb6615b29cd64ff1a01aa75455a1804a601712ab349ff1",
+    "independent_audit.json": "14ead32ac4631f1fd2f353cd1267941d0373964725b6ae29402476e5192873c0"
+  },
+  "rows": [
+    {
+      "N": 175674564248723,
+      "dimension": 13,
+      "mixed_count": 5,
+      "factors": [
+        12986783,
+        13527181
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 209477389952009,
+      "dimension": 3,
+      "mixed_count": 1,
+      "factors": [
+        13738297,
+        15247697
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 184578607050307,
+      "dimension": 13,
+      "mixed_count": 9,
+      "factors": [
+        13107767,
+        14081621
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 197135467717351,
+      "dimension": 5,
+      "mixed_count": 1,
+      "factors": [
+        13071887,
+        15080873
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 259857296668243,
+      "dimension": 8,
+      "mixed_count": 6,
+      "factors": [
+        15788023,
+        16459141
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 194371673179553,
+      "dimension": 5,
+      "mixed_count": 3,
+      "factors": [
+        13809937,
+        14074769
+      ],
+      "reference_count": 0
+    },
+    {
+      "N": 12221923525298337127,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    },
+    {
+      "N": 16811179393341315443,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    },
+    {
+      "N": 13237336019365085533,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    },
+    {
+      "N": 12976013480875952737,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    },
+    {
+      "N": 14545589449231660627,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    },
+    {
+      "N": 14309684676357286589,
+      "dimension": 0,
+      "mixed_count": 0,
+      "factors": [],
+      "reference_count": 0
+    }
+  ],
+  "total_dimension": 47,
+  "mixed_basis_count": 25,
+  "unordered_pairs": 299520,
+  "negative_values": 297647,
+  "nonnegative_nonsquares": 1873,
+  "nonnegative_squares": 0,
+  "selected_demo": {
+    "N": 2501,
+    "D": -47519,
+    "a": 102,
+    "b": 118,
+    "r": 1502,
+    "s": 937,
+    "value": 625,
+    "root": 25,
+    "factors": [
+      41,
+      61
+    ]
+  }
+}

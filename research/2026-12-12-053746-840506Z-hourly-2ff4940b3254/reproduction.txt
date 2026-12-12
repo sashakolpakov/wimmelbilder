@@ -1,0 +1,21 @@
+Reproducing the pooled native-root comparisons
+
+Obtain the following two public evidence directories from their pinned revisions.
+
+Spread-helper evidence
+https://github.com/sashakolpakov/wimmelbilder/tree/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c
+
+Public norm and native-root evidence
+https://github.com/sashakolpakov/wimmelbilder/tree/558e33798fb03e6ce0d85d1d380c1443731454b8/research/2026-12-12-053657-404450Z-hourly-2259cd8e5814
+
+Run the primary replay from this evidence directory with Python and SymPy. Its two positional arguments identify the directories above.
+
+    python3 compare.py SPREAD_HELPER_DIRECTORY PUBLIC_NORM_DIRECTORY > comparison-replayed.json
+    cmp comparison-replayed.json comparison.json
+
+The publisher reran the primary script and matched the 30,019-byte comparison.json exactly, SHA-256 8cb74e4a22dd0a4ef139faa3f25ffe006a1e0de3e3f5d82d3fa7ab30d0569edd. Each recorded divisor was verified against its input.
+
+The independent check uses the published prime-valuation audit from the norm directory.
+
+    python3 independent_cross_check.py . PUBLIC_NORM_DIRECTORY > independent-replayed.json
+    cmp independent-replayed.json independent_cross_check.json
