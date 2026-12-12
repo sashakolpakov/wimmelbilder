@@ -1,0 +1,13 @@
+# Independent implementation review
+
+I inspected the full 8,837-byte `two_tag_sampler.py`, SHA-256 `61f0ede5c05c06f16f3a4fd49f18c6b90aef9dc4b22feef12192db939ade1f39`, the finite protocol and the documented interfaces. I reran `check.py` (SHA-256 `3b5dc43963887fd264b70843797ebdaeb7ca12566cbfd05151ce5b8dea9514d9`) with the two prescribed module paths. Stdout matched `results.json` byte for byte, SHA-256 `e5df8fd918505646cde5c4960f43d6a49b1b6a72c80a05d554b58af97848cdf4`.
+
+The sign of exactly one native tag is negative on each row, so the integrated row likelihood splits. A prime's coincidence type depends on its total number of positive rows. The first time a uniform residue ticket exposes that prime, the code draws the type using that full count and reuses it for every subsequent zero thinning. The tickets themselves are independent of these types. Conditional on the retained zero components, the CRT expression samples the correct square distribution on the complement, including the case where the complement is one.
+
+In the equal-orientation arm every posted law depends only on the two local signs, so replacing the two representative tags by their common one is exact. In the opposite arm both native positive counts equal m, and the formal four type weights are independent Bernoulli products. Subtracting the ordinary-path mass from the double-coincidence weight gives a valid residual by the displayed public bound. The generic unit parent is drawn once per prime for the entire bank. At that parent, the code samples the second evaluation from field squares on positive rows and Haar on negative rows. Its interpolation formula agrees with the monic polynomial at one, also at parent minus one. The bandwidth-two noise is drawn afresh per row.
+
+A false external relation does not invalidate the formal correction coins or their termination, but it forfeits the exact target guarantee. With a genuine private Jacobi-plus nonsquare, the fresh exponent chooses the correct orientation and the numerical tag is uniform over its designated coset. When private setup is generated internally, its single fair chance of landing in the required coset suffices for a verified adaptive client. The entire unconditioned transcript is not asserted to be exact in that mode. The code's explicit row-count override and expected-cost qualifier correctly cover the potentially large trial-division gate. No correction was necessary.
+
+These controls cover the reported exact field and residual tables, plus the separately identified finite seeded execution paths. The exact sampler claim uses independent private random bits.
+
+Independent code-law review by the connected-relations research agent, 12 December 2026.
