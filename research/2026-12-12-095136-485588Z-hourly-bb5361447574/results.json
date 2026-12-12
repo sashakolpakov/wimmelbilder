@@ -1,0 +1,40 @@
+{
+  "boundary": [
+    {
+      "bases": [
+        65537,
+        65539
+      ],
+      "count": 2,
+      "heights": [
+        68,
+        102
+      ],
+      "n": 4295229443,
+      "sum_center": 131077,
+      "sum_offset": -1
+    },
+    {
+      "bases": [
+        65537,
+        65539
+      ],
+      "count": 2,
+      "heights": [
+        100,
+        150
+      ],
+      "n": 281496452005891,
+      "sum_center": 131076,
+      "sum_offset": 0
+    }
+  ],
+  "correction": {
+    "cases": 40,
+    "max_scaled_error": 0.000231172382815539
+  },
+  "coverage": {
+    "three": 3495,
+    "three-five": 3041
+  }
+}
