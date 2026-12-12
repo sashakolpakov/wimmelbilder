@@ -6143,6 +6143,151 @@ or certified-chart arithmetic. The verified-search statement still
 requires a client that succeeds on the unlabelled coefficients.
 
 
+\paragraph{Hidden values with predetermined transverse marks.}
+In the same quadratic bank, now return the numerical values \(S_i=f_i(U)\)
+at \emph{every} row and one linear mark \(T_i=a_i A_i+b_i B_i\) on each
+of \(t\) predetermined rows. Suppose \(\gcd(a_i-b_i,n)=1\).
+After reading and reducing the supplied marks, for every odd \(n>1\)
+there is an expected polynomial-time sampler
+whose joint total-variation error is at most
+\[
+ \min\{1,L(3\,2^{-(h-t)/2}+6h2^{-h})\},\qquad
+ L=\lceil\log_2(2n)\rceil .
+\]
+Trial-divide through \(\max(8,4h)\) and generate the exact shared-parent
+posterior at each removed prime power. On the rough part use the
+all-coincident law: sample each \(S\) as a uniform unit square except
+for independently chosen field-zero components of probabilities
+\(1/(2p-1)\), with uniform higher digits there, and choose all marks
+uniformly and independently. A random gcd proposes each prime with
+probability \(1/p\); trial-factor that gcd and keep each proposal with
+probability \(p/(2p-1)\). Its expected trial count is polynomial
+because \(\mathbb E\sum_{p\mid\gcd(X,n)}p=\omega(n)\).
+
+To see why the approximation preserves the joint information, write
+\(\mu\) for the square of a uniform field element and \(\nu\) for its
+coincident analogue with mass \(1/(2p-1)\) at zero.
+At a generic field parent \(u\ne0,1\) the two reads \(S=f(u)\),
+\(W=f(u^2)\) are independent with law \(\mu\). Remove at most \(t\)
+parents where some \(a-bu=0\). Against \(\mu(S)\) and a uniform
+\(T\), the marked-row density at a remaining parent is
+\(1+\chi(D_u(T-R_u(S)))\), where
+\[
+ D_u=(u^2-u)/(a-bu),\qquad
+ R_u(s)=\frac{bu^2-a}{u(u-1)}s+bu^3-a(u^2+u).
+\]
+Averaging the product of two such densities in \(T\) gives
+\(1+\chi(D_uD_v)(\Pr(R_u(S)=R_v(S))-1/p)\).
+The slope of \(R_u\) is a nonconstant rational function of degree
+at most two. Hence for each \(u\) the total multiplicity of identical
+lines, summed over \(v\) and marked rows, is at most \(2t\).
+The other pairs have inner product at most \(1+1/p\) for any
+\(S\)-law of largest atom at most \(2/p\). If \(j\) is the number
+of identical lines, use \(2^j-1\le j(2^t-1)/t\) for \(t>0\).
+The resulting generic likelihood second moment is at most
+\(1+7\,2^t/p\). The generic parent weight is at most
+\(\min(1,2p/2^h)\). Replacing \(\mu\) by \(\nu\) costs
+at most \(h/p\), and the removed parents have conditional mass
+at most \(t/(p-2)\). These estimates and CRT prove the displayed
+bound. Higher digits are uniform at each good parent lift because
+the marked change of variables has unit determinant.
+
+For verified search one can also use
+\(\sum_s\mu(s)^2/\nu(s)=1+(p-1)/(2p^2)\). The normalized tilted
+law is uniform over the field squares including zero. Applying the
+same correlation bound to it, and squaring the generic mixture weight,
+bounds the logarithm of the global second moment by
+\(O((h+2^t)2^{-h}\min(\omega(n),L/h))\).
+A small independent set of random gcd trials covers the removed
+parents in the verified-success comparison. In particular the loss
+in the Cauchy--Schwarz bound is constant on semiprimes at \(t=h\):
+a client with success \(\xi\) succeeds with probability \(\gg\xi^2\)
+on this procedure. On a squarefree semiprime the stronger one-bank
+comparison \(\gg\xi\) follows by guessing the parent type and one
+Jacobi-minus tag \(g\) of ordered signature \((-,+)\).
+At a mixed type draw a dummy \(V\) with \(V,V-1\) units. Sample \(S\)
+with the true coincident zero thinning at \(p\) and an ordinary square
+at \(q\), using a proper gcd to identify the primes when needed.
+For each marked row let \(W=z^2g^j\), with uniform \(z\) and a fair
+bit \(j\). Its first component is uniform; the other is independently
+a square of a uniform field element. Interpolate
+\(A'=(W-S)/(V^2-V)-(V^2+V)\) and post
+\(T=b(S-V^2)+(a-bV)A'\). This gives the correct generic component
+and a uniform coincident mark when the dummy determinant is a unit.
+A proper gcd supplies the factors. A globally vanishing determinant
+specifies one \(V\) and has probability \(O(t/n)\) across the marks,
+which pays for trial division while retaining the drawn generic parent.
+
+Exact field checks covered 30 configurations and all 663 positive
+prime-square fibers in the specified lift tests. A separate tagged
+check covered 120 parent-and-mark choices at \(35\). The implemented
+all-input approximation was tested on four small moduli against
+direct posterior counts, with 4,000 seeded draws each, and on a rough
+cofactor. A bare draw at \(n=2^{255}+45\) returned 128 hidden-value
+samples and 32 marks. The variation bound certifies 35 fractional bits
+for the joint output of this example.
+
+\paragraph{Product noise, numerical windows and signed Fourier sums.}
+Fix an orientation on \(n=pq\) identified after factoring, for example
+by sorting the two primes or by a supplied sign representative. Put
+\(C=A\bmod p,\ C=B\bmod q\),
+and take independent uniform \(X,Y\bmod n\). The masked value
+\(Z=C+XY\) can be returned together with \(X\) exactly. If \(X\)
+is a unit, \(Z\) is uniform. A proper \(\gcd(X,n)\) gives the two
+primes; the remaining case \(X=0\) pays for trial division with
+probability \(1/n\). More generally, on any odd \(n\), when \(C\)
+is evaluable separately at each named prime power, factor only
+\(g=\gcd(X,n)\) and sample uniformly in the progression
+\(Z=C\bmod g\). For a fresh bank of hidden values with an exposed-part
+supplier, sample all multipliers first. On the squarefree semiprime,
+only a nonunit multiplier calls for the factored joint sampler.
+The all-unit branch appends independent uniform values, preserving
+the quality of the exposed-part law.
+
+For the semiprime the density relative to uniform is
+\[
+ g_{A,B}(z)=(1-1/p+{\bf1}_{z=A\bmod p})(1-1/q+{\bf1}_{z=B\bmod q}).
+\]
+For a cyclic interval \(I\), each congruence count differs by at most
+one from its length divided by the modulus. Expanding the product
+therefore gives \(\left|P_{A,B}(I)-|I|/n\right|\le3/n\).
+For general odd \(n\), averaging the conditional uniform progression
+gives the bound \(\mathbb E\gcd(X,n)/n\le\tau(n)/n\).
+At four centers and \(I=[0,t]\),
+\[
+ n(P_{1,0}+P_{0,1}-P_{0,0}-P_{1,1})
+ ={\bf1}_I(e)+{\bf1}_I(1-e)-{\bf1}_I(0)-{\bf1}_I(1),
+ \quad e=1\bmod p,\quad e=0\bmod q.
+\]
+The uniform and single-prime contributions cancel. Errors strictly
+below \(1/(8n)\) per reading allow integer rounding and \(O(\log n)\)
+prefix queries locate a mixed idempotent. A gcd then factors \(n\).
+
+For a contiguous frequency band \(J\), let
+\(D_J(u)=\sum_{k\in J}\exp(2\pi iku/n)\). At any public \(z\) an
+unbiased score for \(g_{A,B}(z)\) in \([0,4]\) is
+\(({\bf1}_{p\nmid T}+{\bf1}_{p\mid z-A})
+ ({\bf1}_{q\nmid T}+{\bf1}_{q\mid z-B})\), with one uniform \(T\).
+Three gcds either identify the primes, or determine the same zero
+or unit status at both. The mean against \(D_J(z-a)\) is the signed
+band sum at a written detector \(a\). On each dyadic distance shell
+from \(a\), sample \(z\) proportional to an upper bound for
+\(\min(|J|,n/(2|z-a|_n))\), giving weight \(|J|\) at distance zero.
+The normalized upper mass is \(O(\log n)\). Dividing by the proposal
+thus prices the band sum to absolute error \(\varepsilon\) using
+\(O(L^2\varepsilon^{-2}\log(2/\delta))\) samples at confidence
+\(1-\delta\), independently of band width. For the four-center
+contrast only the four signed Dirichlet kernels at the corners remain,
+each divided by \(n\). A hidden corner near \(a\) is a mixed root of
+\((z-A)(z-B)=0\bmod n\); Coppersmith's univariate algorithm detects
+it in a translated interval of radius \(\sqrt n\) in polynomial work
+\cite{eccoppersmith}. For the remaining distant corners the Dirichlet
+bound gives total error \(O(n^{-1/2})\). The interval identities and
+rounded receiver passed 31,064 interval checks and 4,160 signed-error
+cases at \(15,35,77\). The \(1/(8n)\)-precision event probabilities
+in the factoring reduction still require an additional numerical source.
+
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
