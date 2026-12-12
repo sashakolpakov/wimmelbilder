@@ -3907,6 +3907,49 @@ discriminant formula. Acquiring the coefficient pair at that last
 observation count remains the factoring step.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/2f2ecc5af8236f552e7ba42c68dbe8ff9bde03bd/research/2026-12-12-083637-159965Z-hourly-2abb012b4712/conditioning-a-monic-quadratic-on-repeated-unit-observations.md}{Repeated observations of a monic quadratic}.
 
+\paragraph{Correlated observations.}
+Let a single uniform unit \(U\bmod n\) supply all \(k\) addresses
+\(U,U^2,\ldots,U^k\) for a random monic degree-\(k\) polynomial, using the
+unit-square and zero-fill observations above. At a prime \(p\mid n\), only
+parents of order below \(k\) can give repeated field sites. Sampling the
+actual primes with these short orders gives the complete conditional law,
+including the original scramblers, in expected
+\(\exp(O(k^{2/3}(\log(2k))^{1/3}))\operatorname{poly}(k,\log n)\)
+bit operations for arbitrary prescribed unit readings. For distinct balanced
+primes in \([P,cP]\), an independent rare factoring step gives polynomial
+expected work through \(k\le(1-\eta)\log_2 P\) for any fixed \(\eta>0\).
+At \(k=\lfloor\log_2P-AQ_n\rfloor\), \(A>0\) fixed and \(Q_n=(\log n)^{1/4}(\log\log n)^{3/4}\), conditioning on
+distinct sites at all primes gives a polynomial-cost approximation. On the
+mixed targets \((b,1,\ldots,1)\) with Jacobi symbol \(-1\), improving its
+total variation by any fixed fraction in quarter-scale work would factor
+the balanced input at that cost. \href{https://github.com/sashakolpakov/wimmelbilder/blob/4e1d61b37b05b7fac57f93a9b06a7d4a3b023f9b/research/2026-12-12-085441-024442Z-hourly-4e6fa1872965/sampling-polynomial-posteriors-on-one-multiplicative-orbit.md}{Sampling polynomial
+posteriors on one multiplicative orbit}.
+
+For the parent \(U\) alone, average the error over independent uniform
+\emph{prescribed} unit readings. A supplier of quarter-scale expected
+work on every target with mean total variation \(O(n^{-\delta})\) for
+fixed \(\delta>0\) on all odd moduli and \(2\le k\le\lceil\log_2(2n)\rceil\)
+would factor arbitrary integers at that cost, by masking targets with
+squares on a fixed power of the input. Capping each short-order likelihood
+at an integer \(A\) gives an exact polynomial-in-\(A,k,\log n\) sampler
+for the capped law. Its output law agrees exactly with the true law on
+all but at most \(k\lceil\log_2(2n)\rceil/A\) of the uniform target
+tuples. Finite checks exhausted 552,146 polynomial-parent pairs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/56aa4ab9efa32e28376b855a8db71bd6bb665ffa/research/2026-12-12-085452-245057Z-hourly-1ba78bf3a0a3/factor-recovery-from-posterior-accuracy-on-uniform-unit-readings.md}{Factor recovery from posterior accuracy on uniform unit
+readings}.
+
+A different prior gives each observation a shared planting decision:
+with rational probability \(\lambda\) its address is zero at every prime,
+and otherwise its address is uniform modulo \(n\). For identical prescribed
+unit readings, knowing the number of distinct prime factors suffices for an
+exact draw of the polynomial, the planting decisions and
+all physical addresses, with expected work polynomial also in the bit
+length of \(\lambda\). Conversely, a supplier of the physical addresses
+for arbitrary rational \(\lambda\) recovers that prime count with high
+confidence. At degree \(k+1\), one bit testing the Jacobi sign of the constant
+coefficient divided by the target unit also suffices for this count. \href{https://github.com/sashakolpakov/wimmelbilder/blob/7a13e965f3edee4a94e10712d48e190ff0057651/research/2026-12-12-085528-267706Z-hourly-2f914f687ee2/sampling-a-repeated-unit-reading-at-a-sparse-shared-address.md}{Sampling a repeated unit reading at a sparse
+shared address}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
