@@ -1,0 +1,32 @@
+{
+  "arm_count": 1024,
+  "largest_ell": 26681,
+  "records": 1048576,
+  "corrupted_records": [
+    1027,
+    1049
+  ],
+  "whole_record_TV_upper": "1/512",
+  "reported_bits_per_record": 1,
+  "candidate_scores": 22005306,
+  "exact_direct_checks": 4096,
+  "incorrect_arms": [
+    [
+      0,
+      16411,
+      15867,
+      15866
+    ],
+    [
+      1,
+      16417,
+      0,
+      7809
+    ]
+  ],
+  "minimum_uncorrupted_true_margin": 0.108949,
+  "CRT_product_bits": 14723,
+  "convergents_until_verified": 21,
+  "winning_denominator": 269419387,
+  "verified_proper_factor": "996920996838686904677855295210326351"
+}

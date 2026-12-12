@@ -9151,6 +9151,36 @@ fixture with \(T=2^{24}\), the two-bit tree and one sharp query
 matched their graders after 280 and one certified LLL blocks,
 respectively.
 
+\paragraph{Corrupting the entire passive record.}
+One angular bit suffices even when the reported indices may be wrong.
+Choose a uniform public prime \(\ell\) from a dyadic interval and a
+uniform \(j\bmod\ell\), set \(h\) to the nearest integer to
+\(nj/\ell\), and retain only \((\ell,j,Y)\). Here \(Y\) is the
+half-circle bit at address \(2h\) for the post-pad carrier above.
+For the ideal continuous triangular noise, the half-circle predicted
+by \(qj/\ell\) contains the reported angle with mean probability
+\(2/3-1/(6\ell^2)\). The native floors perturb this by at most
+\(64/p\). Thus an independent fair bit with the correct indices has
+joint total variation distance approaching \(1/6\) on rough inputs
+and growing index primes.
+
+If independent records have a common law within \(1/6-\eta\) of
+the physical law, a factor can be recovered with probability at least
+\(3/4\) in time and samples polynomial in \(\log n,1/\eta\).
+Clipping each empirical cell at its maximum possible clean mass
+limits the influence of corrupted indices. A Fourier bound gives
+short lists of candidate residues on enough primes. An integer
+polynomial obtained by lattice reduction then has \(q\) as a root,
+which can be verified by division. On a 239-bit known-factor fixture,
+a separate one-bit test used 1,048,576 records with whole-record
+corruption at most \(1/512\). Selecting one residue per prime and
+applying continued fractions recovered the cofactor despite two
+incorrect residues among 1,024 primes. At the special index \(j=0\),
+the true zero-bit probability is \(1/2+2/(p-1)\). Comparing a
+retained ticket with this threshold by increasing trial division
+costs polynomial expected bit time. Acquiring the required overall
+advantage over a fair bit on unfactored inputs remains open.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

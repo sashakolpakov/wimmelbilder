@@ -1,0 +1,3 @@
+# Scope of the evidence
+
+The files protocol.md, check.py, results.json and proof-and-replay.md originated in an internal discussion after the preceding checkpoint. The pre-run protocol identified that scope. Its original SHA-256 b510ba0031ace063c75f9f7a33efb975afb470865c0527342b686bb53c665c6e is retained. After those results were reported, the parent authorized this original evidence and the separately registered new one-bit control for a subsequent research supplement. This clarification is prospective and does not change the first protocol, its run or the preceding release. The programs and witness counting in this directory were independently written for these controls.
