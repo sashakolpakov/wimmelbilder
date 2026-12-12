@@ -1,0 +1,164 @@
+{
+  "boundary": [
+    {
+      "b": 15,
+      "native_powers": [
+        3,
+        5
+      ],
+      "roots": 4,
+      "splitting": 3393,
+      "success": [
+        1,
+        2
+      ],
+      "total": 6786
+    },
+    {
+      "b": 21,
+      "native_powers": [
+        3,
+        7
+      ],
+      "roots": 4,
+      "splitting": 1737338,
+      "success": [
+        1737338,
+        3474675
+      ],
+      "total": 3474675
+    },
+    {
+      "b": 35,
+      "native_powers": [
+        5,
+        7
+      ],
+      "roots": 4,
+      "splitting": 3558067408,
+      "success": [
+        3558067408,
+        7116134815
+      ],
+      "total": 7116134815
+    },
+    {
+      "b": 45,
+      "native_powers": [
+        9,
+        5
+      ],
+      "roots": 4,
+      "splitting": 3558067408,
+      "success": [
+        3558067408,
+        7116134815
+      ],
+      "total": 7116134815
+    },
+    {
+      "b": 63,
+      "native_powers": [
+        9,
+        7
+      ],
+      "roots": 4,
+      "splitting": 3558067408,
+      "success": [
+        3558067408,
+        7116134815
+      ],
+      "total": 7116134815
+    },
+    {
+      "b": 105,
+      "native_powers": [
+        3,
+        5,
+        7
+      ],
+      "roots": 8,
+      "splitting": 87443064616653,
+      "success": [
+        3,
+        4
+      ],
+      "total": 116590752822204
+    },
+    {
+      "b": 165,
+      "native_powers": [
+        3,
+        5,
+        11
+      ],
+      "roots": 8,
+      "splitting": 2865334341358504803,
+      "success": [
+        3,
+        4
+      ],
+      "total": 3820445788478006404
+    },
+    {
+      "b": 315,
+      "native_powers": [
+        9,
+        5,
+        7
+      ],
+      "roots": 8,
+      "splitting": 375565102790541941573180,
+      "success": [
+        375565102790541941573180,
+        500753470387389255430907
+      ],
+      "total": 500753470387389255430907
+    },
+    {
+      "b": 385,
+      "native_powers": [
+        5,
+        7,
+        11
+      ],
+      "roots": 8,
+      "splitting": 375565102790541941573179,
+      "success": [
+        375565102790541941573179,
+        500753470387389255430906
+      ],
+      "total": 500753470387389255430906
+    }
+  ],
+  "coexistence": [
+    {
+      "m": 31,
+      "new": 2,
+      "old": 1,
+      "t": 1153,
+      "w": 1324785
+    },
+    {
+      "m": 35,
+      "new": 2,
+      "old": 1,
+      "t": 1441,
+      "w": 2070705
+    },
+    {
+      "m": 39,
+      "new": 2,
+      "old": 1,
+      "t": 1761,
+      "w": 3094065
+    }
+  ],
+  "differences": {
+    "already_positive_with_new_witness": 0,
+    "endpoint_differences": 21775,
+    "new_witness": 803,
+    "witness_differences": 8838
+  },
+  "protocol": "bbecbfe8e9e723ee053af2028a5023768a5f56887294bc571b7881d0d4d5ba7c"
+}

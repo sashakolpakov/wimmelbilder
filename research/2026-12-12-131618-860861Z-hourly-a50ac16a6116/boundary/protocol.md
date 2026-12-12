@@ -1,0 +1,5 @@
+# Independent boundary controls
+
+Check both finite differences without importing the sampler. For integer t from 16 through 220, enumerate all smaller positive odd divisors on each of the odd nonsquare w with t² / 1.005 ≤ w ≤ t². Check the adjacent-cutoff difference of the two witness counts against an exact integer square test, including the case where an old and new witness coexist. Check the endpoint count at fixed t against independently constructed prefix counts of distinct moduli in the unit classes modulo 1, 3, and 5. Use the source's W=w−floor(w/256).
+
+For b in 15, 21, 35, 45, 63, 105, 165, 315, and 385, use its precise t=2b·2^(bitlen(b)²), the inclusive k interval, and every odd lift modulo 2b. Compare the roots of unity with the CRT sign tuples from trial factorization. Count offsets by integer division. All counts must differ by at most one and every mixed sign must yield the predicted proper gcd. Compare the exact fraction of splitting labels to 1−2/2^ω(b), with error at most 2b/(number of admissible integers in the whole interval minus 2b). This is a factored finite check of the conditional boundary law.
