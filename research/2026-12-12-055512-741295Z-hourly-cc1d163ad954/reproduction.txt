@@ -1,0 +1,19 @@
+Finite validation of the squared ideal class native-root law
+
+This package includes the three published arithmetic modules required by the finite exhaustive check. With Python and SymPy installed, run:
+
+    python3 finite_native_sheets.py > replayed.json
+    cmp replayed.json finite_native_sheets.json
+
+The publisher replay matched the complete 4,072-byte reference result. Ten fixed values of N gave 20 quadratic orders and 5,052 reduced classes. The test checked all 44 qualifying public targets and 832 preimage half classes, including multiplicities of the native sign bins.
+
+The modules were copied byte for byte from the public sources:
+
+original_verifier.py
+https://github.com/sashakolpakov/wimmelbilder/tree/2681a1d9a75e56fb64ffd077a3da1e33d033308b/research/2026-12-12-052621-436806Z-hourly-ebf2e85fd73c
+
+public_zero_masks.py
+https://github.com/sashakolpakov/wimmelbilder/tree/1fb96e09ed73505473576ccf45665092fd43959d/research/2026-12-12-054942-661328Z-hourly-adc0763c7b59
+
+replay_parity.py
+https://github.com/sashakolpakov/wimmelbilder/tree/558e33798fb03e6ce0d85d1d380c1443731454b8/research/2026-12-12-053657-404450Z-hourly-2259cd8e5814
