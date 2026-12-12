@@ -3832,6 +3832,69 @@ fixed \(K\). This gives a subpower saving at the target work scale. Also,
 would recover the integer totient.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/ad1d5cd412420f6937ab3a7d926add041e6b8c41/research/2026-12-12-081424-110045Z-hourly-5b959337ddb8/square-root-accuracy-for-long-legendre-prefix-means.md}{Long-prefix accuracy and recovery from random classes}.
 
+\paragraph{What affine Jacobi shifts reveal.}
+On balanced \(N=pq\), \(p<q\), let \(J=(\,\cdot\,/N)\) and
+\(F(r)=(1+(r/p)/\sqrt p)(1+(r/q)/\sqrt q)\) on uniform units.
+The public predictor \(1+J(r)/\sqrt N\) has mean absolute error exactly
+\(1/\sqrt p\).
+Every linear combination of a subpower number of subpower-degree products of
+shifted Jacobi signs has error at least \((1-o(1))/\sqrt p\), provided the
+distinct shifts and their differences meet the unit conditions after treating
+the origin separately. The coefficients may be arbitrary.
+For units \(a,h\) and squarefree odd \(N\), convolution of any function \(G\)
+of the native signs satisfies
+\(\sum_{r\in U_N}G(r)J(ar+h)=\mu(N)J(h)G(h/a)\).
+On balanced inputs the public approximation \(J(h)/N\) has uniform absolute error \(O(N^{-5/4})\) for the normalized correlation with \(F\). For general odd moduli trial division through \(B\) gives an
+\(O(\log(2N)/B)\) approximation to the corresponding normalized correlation.
+A fixed power saving on all odd inputs would supply fine accuracy through
+odd powers of the modulus and recover its factors.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/70f48342fa1b4ebcdb5d0afba93a135ef56361ff/research/2026-12-12-083726-894792Z-hourly-e7d16ca01136/affine-jacobi-shifts-and-prediction-of-long-prefix-means.md}{Affine shifts and prediction of long-prefix means}.
+
+\paragraph{Cubic observations at hidden addresses.}
+At a uniform address \(t\), evaluate \(t^3+At+B\), multiply the unit
+components by a fresh unit square, and fill the other components with a fresh
+uniform unit. A saturated gcd implements this sampling step on the unfactored
+modulus. The local output density is \(1+(b/p)S_p/p\), where \(S_p\) is the
+cubic's quadratic character sum. Fine log-density values at a random collection of curves and units expose the prime denominators of these local traces. The complete posterior after two prescribed unit outputs
+is exactly sampleable, including both addresses and scramblers. Through
+four outputs a unit-leading unrestricted cubic and a change of coordinates
+give a polynomial expected-bit sampler for the same depressed cubic.
+The finite checks covered 286,820 one-output trials, 413,622 comparisons
+of two-output arithmetic, and 50,500 coordinate changes in the four-output
+construction.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4f626cdcfaff18698e870eb71c22333e1aba6d29/research/2026-12-12-083604-573373Z-hourly-798785497c24/elliptic-trace-densities-from-a-cubic-at-an-unfactored-modulus.md}{Elliptic traces},
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/4975a7047f456c08a82c8b27f2b951d8147b8f55/research/2026-12-12-083615-934715Z-hourly-5f275792b770/recovering-a-shared-cubic-after-two-prescribed-unit-observations.md}{two observations}, and
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a3146e0c76be1dadb8f5051bd076487a171290cc/research/2026-12-12-083626-667789Z-hourly-df12558d061b/four-prescribed-observations-of-a-cubic-with-two-free-coefficients.md}{four observations}.
+
+\paragraph{Sampling conditioned polynomial coefficients.}
+With \(k\) free coefficients of a monic degree-\(k\) polynomial, interpolation
+and the probabilities of local address collisions give an exact sampler for
+coefficients and all \(k\) full-ring addresses at prescribed output units in
+expected polynomial bit work. For independent fair addresses confined to
+\(\{0,1\}\), at \(k=256\lceil\log_2(N+1)\rceil\) a coefficient draw
+conditional only on a positive-Jacobi fraction in \([5/8,7/8]\) yields
+a verified split with constant probability on odd nonsquare composites.
+Suppose each address has an additional probability \(\lambda\) of visiting zero, with \(\lambda\) specified by a short dyadic fraction. Then
+a near-half sign count suffices for the receiver when
+\(k\lambda^2\) is a sufficiently large constant multiple of \(\log N\), while exact forward rejection costs
+\(\exp(O(k\lambda^2))\operatorname{poly}(k,\log N)\) with a small-factor exit. The full-ring tests covered 531,189 coefficient/address pairs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/038b55aa1d713ea62b898cce83bfae0361b48055/research/2026-12-12-083659-376984Z-hourly-67ed2cb9ecf7/conditioning-polynomial-observations-at-hidden-addresses.md}{Polynomial observations at hidden addresses}.
+
+For a monic quadratic at full-ring addresses, condition on \(k\) copies
+of one unit output \(b\). At a prime \(p\), the posterior odds that
+\(p\mid A^2-4B\) are \((2+1/(p-1))^k/(p-1)\) when \((b/p)=1\), and
+\((p+1)^{-k}/(p-1)\) when \((b/p)=-1\).
+Opening a prime interval only with its prescribed proposal probability gives the exact coefficient pair in expected
+\((1+2^{k/2})\operatorname{poly}(k,\log N)\) work. For balanced
+\(p,q\asymp P\) a rare complete factorization keeps that expectation
+polynomial whenever \(k\le(1-\eta)\log_2 P\) for fixed \(\eta>0\).
+At three times the bit length, a random target and a posterior coefficient
+pair split an input with at least two distinct prime divisors with constant
+probability. All 568 finite target-and-count comparisons agreed with the
+discriminant formula. Acquiring the coefficient pair at that last
+observation count remains the factoring step.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/2f2ecc5af8236f552e7ba42c68dbe8ff9bde03bd/research/2026-12-12-083637-159965Z-hourly-2abb012b4712/conditioning-a-monic-quadratic-on-repeated-unit-observations.md}{Repeated observations of a monic quadratic}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
