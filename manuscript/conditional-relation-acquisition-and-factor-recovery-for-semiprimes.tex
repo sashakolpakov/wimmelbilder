@@ -2724,6 +2724,24 @@ in the 56 fixed-lower-prime groups or in the three groups pooled by
 modulus. The incidence under the graph sampler remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/fbb8c995baa517fa1201d9d478de71c9c907c54c/research/2026-12-12-035514-756091Z-hourly-d350cfd52827/signed-square-dependencies-on-a-fixed-sample-of-shared-prime-rows.md}{Protocol, exact ranks and independent replay}.
 
+A comparison using all three conics tests the coefficient of
+\(\theta\) in a norm-one product, where \(\theta^2=\kappa N\).
+Write each conic with its larger coefficient first as
+\(P_ix_i^2-Q_i y_i^2=\kappa z_i^2\), \(P_i-Q_i=Nk_i^2\).
+For invertible \(z_i\), set \(g_i=k_i(y_i-x_i)/z_i\pmod N\).
+The tested gcd is \(\gcd(g_1-g_2-g_3,N)\), in left, right and crossed
+order. Among the 28 rectangles from the earlier finite census, six
+already exposed a divisor through a coordinate. For the remaining 22,
+the stored signs gave no proper gcd. Testing all 64 sign triples per
+rectangle gave a proper gcd on 14 rectangles (46 of 1,408 sign triples).
+A retrospective comparison used one uniform translated target per
+modulus, shared by all its rectangles. Exact enumeration gave a mean
+of \(5063461737132/272892386297\approx18.55\) hit rectangles.
+Simultaneous negation pairs tests at target zero and generally changes
+a translated target. This difference in symmetry limits the comparison,
+and these records give no all-input success bound.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/471ebda807aadc3d9cf07fbc9e49a860406c4e9d/research/2026-12-12-035935-058714Z-hourly-f722367e7439/first-order-comparisons-on-the-three-prime-rectangle-conics.md}{First-order identity, sign protocol and translated-target control}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
