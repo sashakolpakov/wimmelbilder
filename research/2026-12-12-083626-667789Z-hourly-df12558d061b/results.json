@@ -1,0 +1,54 @@
+{
+  "all_mod5_changes": 40000,
+  "families": [
+    {
+      "p": 5,
+      "targets": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tested_partitions": 15,
+      "unit_lead_probability": "25252/31685",
+      "weighted_total": 792125
+    },
+    {
+      "p": 5,
+      "targets": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tested_partitions": 15,
+      "unit_lead_probability": "3084/3895",
+      "weighted_total": 292125
+    },
+    {
+      "p": 7,
+      "targets": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "tested_partitions": 15,
+      "unit_lead_probability": "35670/41783",
+      "weighted_total": 10236835
+    },
+    {
+      "p": 7,
+      "targets": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tested_partitions": 15,
+      "unit_lead_probability": "97422/112819",
+      "weighted_total": 5528131
+    }
+  ],
+  "mod175_changes": 10500
+}
