@@ -2771,6 +2771,40 @@ The existence of such a small-denominator comparison on general inputs
 remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/d72496b048ebeb34b07a890f5507268c2e155075/research/2026-12-12-041036-148810Z-hourly-2c764c43f150/listing-small-denominators-on-all-native-sheets-of-a-norm-conic.md}{All-sheet listing theorem and exact coordinate lists}.
 
+\paragraph{Prospective four-modulus study.}
+A separate protocol fixed four semiprime inputs, a negative quadratic
+character, and search limits before generating the data. Acquisition
+received only the products. At each input it tested at most 250,000
+lower centers for up to eight eligible prime triples, then at most
+4,096 shifts per retained triple for up to two upper rows. Of 25
+eligible lower triples, 18 supplied the 27 rectangles. The 32- and
+48-bit inputs reached the lower-center cap; at 48 bits all six upper
+searches reached the shift cap.
+
+A rectangle counted once if any of its three vertical channels or its
+crossed channel exposed a proper divisor. With \(D_0=\lfloor N^{1/4}\rfloor\),
+the counts were
+\begin{center}
+\begin{tabular}{rrrrr}
+Input bits & Rectangles & \(D_0\) & Hits at \(D_0\) & Hits at \(2D_0\)\\
+\hline
+24 & 13 & 57 & 4 & 6\\
+32 & 3 & 229 & 0 & 1\\
+40 & 10 & 924 & 0 & 0\\
+48 & 1 & 3700 & 0 & 0\\
+\hline
+Total & 27 & & 4 & 7
+\end{tabular}
+\end{center}
+None of the 11 rectangles on the two larger inputs had a primitive
+point at either cutoff. The 32-bit split occurred in the crossed
+channel at denominator 359. A separate PARI/GP implementation
+reproduced all 885,976 candidate decisions and every listed point
+and gcd. Both cutoffs use the same rectangles, and some rectangles
+share a lower row. These counts describe four fixed inputs and
+do not establish a general success probability.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/58c72d368eac1c9b82581cdddfe1c2b66a983bc2/research/2026-12-12-041736-969885Z-hourly-e9a839331e39/all-sheet-norm-conics-on-a-prospective-four-modulus-panel.md}{Prospective protocol, complete counts and independent replay}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
