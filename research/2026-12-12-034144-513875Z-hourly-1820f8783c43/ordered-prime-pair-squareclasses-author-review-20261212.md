@@ -1,0 +1,9 @@
+# Author verification of the ordered-pair progression proof
+
+The complete 12,135-byte, 66-line manuscript has SHA-256 6ed1e5af8228ec26a3037c30570bef66bef1e407bc6881e4947914d496565e4f. The verifier has SHA-256 ad0d59da9a141594294a1c005e9b107d844125dcd4959a9ac3581c23be550a64. Its output has SHA-256 c1c31050d28d6d5eff6e255a6da47dc5fa1c9dc2cdfbc9768dbb05a25d821b25.
+
+Read all 66 lines. Checked primitive descent after a common squareclass toggle, the orientation and diagonal of the additive Legendre-symbol matrix against Das and Saikia §2 equations (2.1)–(2.3), and the upper-triangular actions on the self-annihilating pair-constant subspace. The Schur tests separately cover even and odd twists. The hypotheses require both primes in each later pair to split every earlier pair product. The example's two displayed pairs meet that condition. The common-step argument produces an ordinary rational right triangle for the corresponding twist.
+
+The four-root and five-root normalizations have, respectively, 5 and 6 geometric branch values, all of order two. Nondegeneracy of the four finite zeros was checked explicitly. In the moving second-row calculation, the sextic has three disjoint nonzero pairs of simple roots, giving genus two. In the positive example, rational elliptic doubling and the native root of 3 agree with both exact rows. All adjacent file references and the two immutable Git paths were checked. The strict fixed-specialization scope is preserved.
+
+The standard-library verifier exhausts 2, 16, 512 and 65,536 abstract symbol choices at 1 through 4 pairs, giving full rank for both matrices in each pattern. Separate rank proofs in the note cover unbounded pair counts. The same code checks the product signs, positive integer identities and native-unit tests for the two examples.

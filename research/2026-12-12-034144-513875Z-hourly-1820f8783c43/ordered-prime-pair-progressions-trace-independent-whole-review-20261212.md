@@ -1,0 +1,13 @@
+# Independent whole-file review: ordered prime-pair progressions
+
+Final source read in full: 12,135 bytes, SHA-256 `6ed1e5af8228ec26a3037c30570bef66bef1e407bc6881e4947914d496565e4f`. Mathematical verdict: WHOLE PASS. No correction requested.
+
+The common-squareclass normalization is valid even for overlapping products: common multiplication toggles each pair's three parity labels and leaves disjoint supports. At the latest nonempty pair, the other coefficients are squares, while both minus one and two are nonsquares. Primitive descent at one prime of that pair excludes every unequal-class row.
+
+I directly checked both Monsky formulas in Das--Saikia, equations (2.1)--(2.3), printed page 121 / PDF page 3, at https://www.jstage.jst.go.jp/article/kyushujm/78/1/78_119/_pdf/-char/en#page=3 . Their matrices specialize exactly as stated. Both B and its transpose preserve the pair-constant space with upper-triangular restrictions; the complementary diagonal sums are correct. The even Schur complement is invertible by self-duality of that space. For the odd complement g(L), applying the same argument to the transpose proves invertibility, although g(L) itself need not be symmetric. The empty matrices correctly recover the twists 1 and 2. Scaling an asserted square or twice-square step gives the contradicted congruent-number triangle with exactly that area.
+
+The four fixed-middle linear radicands have four distinct finite simple zeros and common order-two inertia at infinity, hence genus five. Adding the independent square-step root gives degree 32 and genus seventeen. All required nondegeneracy conditions are stated. The product-only genus-one quotient is properly distinguished from four separate roots. I recomputed the displayed rational rectangle's three vertical differences and the native square of 81933 exactly; they agree with 439967 and 3.
+
+For the final conditional construction, multiplication by D makes the cubic product a square. Odd multiplication on the elliptic curve preserves the complete two-descent labels. The original point is on the identity real component X>Dh, so a finite non-torsion-root multiple still gives positive entries. Fixed odd multiplier cost and exact rational-square extraction are polynomial in the written row size. The extra prescribed-gap square test is a squarefree sextic with six distinct roots, hence genus two. The finiteness statement does not acquire a suitable multiple or bound its search, as the manuscript explicitly says.
+
+Scope: independent static whole read and the displayed integer checks above. I did not rerun the companion exhaustive matrix verifier. No publication or Git changes were made by this reviewer.
