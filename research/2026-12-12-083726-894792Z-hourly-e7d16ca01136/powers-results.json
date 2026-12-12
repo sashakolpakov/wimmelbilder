@@ -1,0 +1,88 @@
+{
+  "correlations": [
+    {
+      "basis_equalities": 12,
+      "n": 9,
+      "unit_shifts": 6,
+      "walsh_integer_labels": [
+        3
+      ]
+    },
+    {
+      "basis_equalities": 32,
+      "n": 15,
+      "unit_shifts": 8,
+      "walsh_integer_labels": [
+        3,
+        5
+      ]
+    },
+    {
+      "basis_equalities": 40,
+      "n": 25,
+      "unit_shifts": 20,
+      "walsh_integer_labels": [
+        45
+      ]
+    },
+    {
+      "basis_equalities": 36,
+      "n": 27,
+      "unit_shifts": 18,
+      "walsh_integer_labels": [
+        3
+      ]
+    },
+    {
+      "basis_equalities": 96,
+      "n": 45,
+      "unit_shifts": 24,
+      "walsh_integer_labels": [
+        3,
+        5
+      ]
+    },
+    {
+      "basis_equalities": 144,
+      "n": 63,
+      "unit_shifts": 36,
+      "walsh_integer_labels": [
+        3,
+        7
+      ]
+    },
+    {
+      "basis_equalities": 160,
+      "n": 75,
+      "unit_shifts": 40,
+      "walsh_integer_labels": [
+        3,
+        45
+      ]
+    },
+    {
+      "basis_equalities": 384,
+      "n": 105,
+      "unit_shifts": 48,
+      "walsh_integer_labels": [
+        3,
+        5,
+        7
+      ]
+    }
+  ],
+  "powers": [
+    {
+      "base": 9,
+      "power": 729,
+      "shifted_jacobi_comparisons": 2916,
+      "unit_lifts": 486
+    },
+    {
+      "base": 15,
+      "power": 3375,
+      "shifted_jacobi_comparisons": 14400,
+      "unit_lifts": 1800
+    }
+  ]
+}

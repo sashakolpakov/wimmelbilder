@@ -1,0 +1,3 @@
+# Supplemental exponent-parity check
+
+After the squarefree shift fixtures, test every unit shift h at N=9,15,25,27,45,63,75,105. Use a separate rational radical basis for F(r) and enumerate every input unit r. Compare every basis coefficient of the mean of F(r)J_N(r+h) with the product of the signed local formulas. For each matched mask verify the magnitude labels p and p(p−2)^2 for the log-Walsh decode. Also check every unit shift over N^3 at N=9 and 15 for preservation of the residue populations and Jacobi rows under reduction, using complete unit coset multiplicity counts and direct base-word evaluations.
