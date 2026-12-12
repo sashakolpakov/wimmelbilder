@@ -1,0 +1,15 @@
+# Coherent-orbit posterior: preregistered exact checks
+
+Declared before implementation or execution, 2026-12-12. These are small finite distribution checks, not arithmetic target benchmarks or a simulation of an asymptotic factoring claim. All output probabilities will use exact integers and fractions. The hidden addresses are U^i for 1 <= i <= k, with one uniform unit U and one monic degree-k polynomial having k independent free coefficients.
+
+1. For each p in 3,5,7,11,13 and k in 2,3,4, enumerate every coefficient vector and every nonzero parent U. Compute the literal vector of zero-filled Legendre likelihoods for every prescribed sign word. Compare it against (a) the actual address-equality blocks and (b) the divisor-of-p-1 order formula. Verify every normalizer, the posterior mass of U=1, and the arithmetic mean of all sign-word normalizers, which must be one. Include k>p-1, where no generic parent exists. Larger local fields 17,19 are used only for order-formula controls, not coefficient-cube enumeration.
+
+2. Use n=35,55,77,91,175,45, with displayed factorizations (5*7),(5*11),(7*11),(7*13),(5^2*7),(3^2*5). For k=ceil(log2 p_min), compute the posterior split probability of gcd(U-1,n) under independently generated all-square target readings. Check the whole-prime-power contribution by an independent enumeration of all unit parents modulo n. The targets' higher digits do not affect their likelihood.
+
+3. At each of the four squarefree semiprimes, choose a written Jacobi-minus unit C under each of its two possible local sign orientations. For k=ceil(log2 p_pure), where p_pure is the prime at which C has plus sign, average over every bit word B. Targets C^B_i X_i^2 give a pure-plus word at one prime and a Haar sign word at the other. Compute the probability of extracting the pure prime, the total proper-gcd probability, and verify by direct parent enumeration. Both smaller-prime and larger-prime pure orientations are included. No randomness is used in this census.
+
+4. At the same six moduli and k=2,3,4 whenever every prime has an order >=k, compute the total variation between the exact posterior and its conditional all-generic posterior. For each output word it equals the true posterior mass of a short-order parent. Average over Haar-unit target sign words, compare the direct product sum to the product of local reciprocal normalizers, and also compute the average under the actual output law. The latter must equal the prior short-order probability. Record the all-plus value separately and assert the Haar mean is no greater than that prior probability. The entire reported posterior, not just U, is meant: conditioning any distribution on its generic event has that exact total variation.
+
+5. Check the all-plus order-two/order-one inequality W2 >= (1-1/p)W1/2, and consequent U=1 mass <=2p/(3p-1), for every listed local field and k=2,...,32. These are small exact weight calculations, not coefficient enumeration at growing k.
+
+The separate sparse-controls directory will contain the companion's additional fixed mixed-word and binary-discovery checks; its protocol is separately specified before implementation.
