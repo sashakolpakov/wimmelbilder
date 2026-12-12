@@ -1,0 +1,9 @@
+# Independent mathematical and numerical review of the principal-row reader
+
+Reviewed the complete final manuscript, 10532 bytes, SHA-256 `373c2f8d1f99572795dcdd5fadd68a3ee85b2c6a39775d5059799910deb38f0b`. The sign decision for the supplied saturation passes. The Smith images have explicit power-of-two annihilators. After choosing a generator of maximal order, binary cyclic membership and the first failing generator yield either a certificate of cyclicity or a second involution outside the cyclic subgroup. The native kernel has at most one nonidentity involution in the two stated orders. The final text handles incidental nonunit reduced norms by choosing a native-unit representative at one of three explicitly checked primitive vectors, so the sign decision remains exact.
+
+For the example at 161, a separate PARI/GP run gives the displayed first, second, fourth and eighth powers for both generators. The integer identity `4·900+8·30(θ−7)+17·(θ−7)²=16+2θ` verifies membership in the product-ideal square. Its norm is 900, its normalized root is 22, and its native gcds are 7 and 23.
+
+From the eight independently replayed input files I rebuilt the signed row matrices by enumerating both local prime roots, including the surplus factors. Direct determinants of the recorded full-row minors in fixture order were −1, −1, −1, 1, 1, −1, −1, −1. Projection onto an independently computed rational kernel then reproduced every listed forced pair of words, using the unit minors to pass from rational to integral membership. The per-fixture totals were 192, 96, 32, 32, 0, 192, 0, 0 in the shear arm and zero on all eight baseline arms. These identities concern the supplied relation lattice; four further actual class equalities are allowed and reported.
+
+The independent check script is `/tmp/20261212-shear-saturation-independent.py` (SHA-256 `4e25f1ec3e979b0ff8e17fef5c5d06cbf4b1ad3323dc17843dcf00849d5a76cf`).
