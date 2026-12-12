@@ -1,0 +1,38 @@
+{
+  "title": "Research archive, 12 December 2026 at 03:25 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-12T03:25:56.577048+00:00",
+  "base_commit": "6dde5a2e07cdc11c31bd6c490e91f01933ee109d",
+  "previous_snapshot": "../2026-12-12-032109-864042Z-hourly-b46dcff5074e/README.md",
+  "previous_cutoff_utc": "2026-12-12T03:21:09.864042+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1928,
+  "previously_archived_paths_with_new_current_bytes": [
+    "explicit-norm-bounds-and-large-multipliers-for-arbitrary-conductors.md"
+  ],
+  "new_source_count": 2,
+  "new_source_bytes": 16939,
+  "files": [
+    {
+      "relative_path": "explicit-norm-bounds-and-large-multipliers-for-arbitrary-conductors.md",
+      "title": "Explicit norm bounds and large multipliers for arbitrary conductors",
+      "bytes": 5263,
+      "sha256": "5a27cbc8ce169969331375f1e687b09802ee1557f20dbb4c46d9ebe5f24ad662",
+      "status": "updated",
+      "previous_sha256": "cb2ecdb037d7128d03d9c16d974635e02de2aebe0046c916eb881a983b520ef1",
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "small-radicand-lifts-of-a-public-random-square.md",
+      "title": "Small-radicand lifts of a public random square",
+      "bytes": 11676,
+      "sha256": "5d5a35156d2005e4660ec383b190553de848bec480af083aca0c8653f78b7bec",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": []
+}
