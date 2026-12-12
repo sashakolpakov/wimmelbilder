@@ -1,0 +1,3334 @@
+{
+  "fixture_sha256": "14b5875c01dd997b170d93296cb256236c0d9c9a96498b1cbc5330754644d053",
+  "protocol_sha256": "3ff69336c222123b3bf350ba821cf32dbc3c98555b911651ac9cef529c67d838",
+  "script_sha256": "ad6c73e4db78cb9428a581f853236801485a11d8446179cb06648503b2195b60",
+  "method": "Standalone independent exact implementation; regenerated PARI seeds and helper factorizations; no imported research definitions.",
+  "scope": "These six coefficient tuples come from two truth-assisted eligible rectangle inputs at one native modulus. They are a fixed finite test, not a random-input success experiment. No native factor is an input to this replay.",
+  "elapsed_seconds": 4.743351165903732,
+  "channels": [
+    {
+      "row": 0,
+      "channel": 0,
+      "N": 21353,
+      "A": 228774443,
+      "B": 229116091,
+      "eps": -1,
+      "height_cutoff": 742538128,
+      "preparation": [
+        [
+          1541,
+          7227,
+          106880116
+        ],
+        [
+          [
+            1541,
+            -27044,
+            -30027
+          ],
+          [
+            7227,
+            11884,
+            36541
+          ],
+          [
+            -106880116,
+            -273314810,
+            315686968
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            228774443,
+            1
+          ],
+          [
+            229116091,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            14535159,
+            14524318,
+            30852151
+          ],
+          "height": 30852151,
+          "coordinate_gcds": [
+            1,
+            1,
+            163
+          ],
+          "hit": true
+        },
+        {
+          "rank": 2,
+          "point": [
+            27765,
+            27826,
+            32253979
+          ],
+          "height": 32253979,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            25281159,
+            25262303,
+            36819944
+          ],
+          "height": 36819944,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            32487,
+            32966,
+            86855177
+          ],
+          "height": 86855177,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 5,
+          "point": [
+            1541,
+            7227,
+            106880116
+          ],
+          "height": 106880116,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            996707,
+            995994,
+            117789763
+          ],
+          "height": 117789763,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 7,
+          "point": [
+            2551695,
+            2549809,
+            141755236
+          ],
+          "height": 141755236,
+          "coordinate_gcds": [
+            1,
+            163,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "rank": 8,
+          "point": [
+            334017,
+            333911,
+            147970472
+          ],
+          "height": 147970472,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            5884613,
+            5880234,
+            164779877
+          ],
+          "height": 164779877,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            3959685,
+            3956749,
+            177397304
+          ],
+          "height": 177397304,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            721,
+            15942,
+            241060831
+          ],
+          "height": 241060831,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            11572181,
+            11563563,
+            264334916
+          ],
+          "height": 264334916,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 13,
+          "point": [
+            21948241,
+            21931878,
+            269715169
+          ],
+          "height": 269715169,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            102805,
+            104637,
+            301135648
+          ],
+          "height": 301135648,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            30027,
+            36541,
+            315686968
+          ],
+          "height": 315686968,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            3360683,
+            3358251,
+            338789092
+          ],
+          "height": 338789092,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            695177,
+            695049,
+            352615412
+          ],
+          "height": 352615412,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            30225,
+            41681,
+            434796124
+          ],
+          "height": 434796124,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            3296995,
+            3294666,
+            443157539
+          ],
+          "height": 443157539,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            1853767,
+            1852671,
+            493283648
+          ],
+          "height": 493283648,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            71859,
+            78898,
+            494870941
+          ],
+          "height": 494870941,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            404335,
+            405582,
+            535961297
+          ],
+          "height": 535961297,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            139136505,
+            139032734,
+            556930439
+          ],
+          "height": 556930439,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 24,
+          "point": [
+            77325313,
+            77267649,
+            582658532
+          ],
+          "height": 582658532,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 25,
+          "point": [
+            172655,
+            177159,
+            609238136
+          ],
+          "height": 609238136,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            77951,
+            89217,
+            658463116
+          ],
+          "height": 658463116,
+          "coordinate_gcds": [
+            1,
+            1,
+            131
+          ],
+          "hit": true
+        },
+        {
+          "rank": 27,
+          "point": [
+            4377697,
+            4374654,
+            667292863
+          ],
+          "height": 667292863,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            676886941,
+            676382082,
+            689521651
+          ],
+          "height": 689521651,
+          "coordinate_gcds": [
+            1,
+            131,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "rank": 29,
+          "point": [
+            357449405,
+            357182802,
+            696865933
+          ],
+          "height": 696865933,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            1266899,
+            1266837,
+            715796144
+          ],
+          "height": 715796144,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            48645,
+            68618,
+            733089253
+          ],
+          "height": 733089253,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            54487825,
+            54447207,
+            742538128
+          ],
+          "height": 742538128,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "665b5716c30b32ee5e80c8dd2f211f57fa52eff4844808bd78611736c4fd140b",
+      "point_count": 32,
+      "hit_count": 4,
+      "first_hit": {
+        "rank": 1,
+        "point": [
+          14535159,
+          14524318,
+          30852151
+        ],
+        "height": 30852151,
+        "coordinate_gcds": [
+          1,
+          1,
+          163
+        ],
+        "hit": true
+      },
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 1484,
+        "post_intersection_candidates": 288,
+        "content_frames": 8
+      },
+      "elapsed_seconds": 0.013278417056426406
+    },
+    {
+      "row": 0,
+      "channel": 1,
+      "N": 21353,
+      "A": 228775739,
+      "B": 229117387,
+      "eps": -1,
+      "height_cutoff": 655942507,
+      "preparation": [
+        [
+          2901,
+          5245,
+          -66164144
+        ],
+        [
+          [
+            2901,
+            19246,
+            -47058
+          ],
+          [
+            5245,
+            -10818,
+            49196
+          ],
+          [
+            66164144,
+            -389536806,
+            -218876386
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            228775739,
+            1
+          ],
+          [
+            229117387,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            2436767,
+            2434950,
+            22857577
+          ],
+          "height": 22857577,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 2,
+          "point": [
+            223823,
+            223665,
+            30267788
+          ],
+          "height": 30267788,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            2901,
+            5245,
+            66164144
+          ],
+          "height": 66164144,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            86427,
+            86554,
+            87094019
+          ],
+          "height": 87094019,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 5,
+          "point": [
+            27013049,
+            26992902,
+            95965153
+          ],
+          "height": 95965153,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            23529,
+            24598,
+            109438193
+          ],
+          "height": 109438193,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 7,
+          "point": [
+            802433,
+            801921,
+            178277836
+          ],
+          "height": 178277836,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 8,
+          "point": [
+            202418499,
+            202267525,
+            167211944
+          ],
+          "height": 202418499,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            63403,
+            65259,
+            236824564
+          ],
+          "height": 236824564,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            47295063,
+            47259791,
+            260402384
+          ],
+          "height": 260402384,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            1720761,
+            1719583,
+            288229432
+          ],
+          "height": 288229432,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            229813,
+            230475,
+            296409028
+          ],
+          "height": 296409028,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 13,
+          "point": [
+            263697,
+            264326,
+            315994969
+          ],
+          "height": 315994969,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            20505837,
+            20490554,
+            326099749
+          ],
+          "height": 326099749,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            38171,
+            44922,
+            359198653
+          ],
+          "height": 359198653,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            1519,
+            24270,
+            366646711
+          ],
+          "height": 366646711,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            36973,
+            45906,
+            412426901
+          ],
+          "height": 412426901,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            431155541,
+            430833963,
+            262479388
+          ],
+          "height": 431155541,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            146287,
+            149166,
+            449667191
+          ],
+          "height": 449667191,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            465594131,
+            465246867,
+            309839108
+          ],
+          "height": 465594131,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            121697,
+            126231,
+            512456816
+          ],
+          "height": 512456816,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            222700513,
+            222534414,
+            523579481
+          ],
+          "height": 523579481,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            527707893,
+            527314301,
+            185316424
+          ],
+          "height": 527707893,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 24,
+          "point": [
+            24911,
+            43623,
+            542249048
+          ],
+          "height": 542249048,
+          "coordinate_gcds": [
+            1,
+            131,
+            1
+          ],
+          "hit": true
+        },
+        {
+          "rank": 25,
+          "point": [
+            9631173,
+            9624059,
+            553354796
+          ],
+          "height": 553354796,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            945819,
+            945842,
+            561780883
+          ],
+          "height": 561780883,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 27,
+          "point": [
+            344350257,
+            344093425,
+            618844892
+          ],
+          "height": 618844892,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            1399157,
+            1398714,
+            620356979
+          ],
+          "height": 620356979,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 29,
+          "point": [
+            14893917,
+            14882866,
+            627093499
+          ],
+          "height": 627093499,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            34415553,
+            34389910,
+            639101207
+          ],
+          "height": 639101207,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            640999581,
+            640521490,
+            46662011
+          ],
+          "height": 640999581,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            678653,
+            679530,
+            655942507
+          ],
+          "height": 655942507,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "74a09f5c7c3bff0ab5d16bb7ca6d86e9a3dd05f4829d1171b98c9ae94f596ee5",
+      "point_count": 32,
+      "hit_count": 1,
+      "first_hit": {
+        "rank": 24,
+        "point": [
+          24911,
+          43623,
+          542249048
+        ],
+        "height": 542249048,
+        "coordinate_gcds": [
+          1,
+          131,
+          1
+        ],
+        "hit": true
+      },
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 1188,
+        "post_intersection_candidates": 252,
+        "content_frames": 8
+      },
+      "elapsed_seconds": 0.011559041915461421
+    },
+    {
+      "row": 0,
+      "channel": 2,
+      "N": 21353,
+      "A": 52416202592540441,
+      "B": 52416203035316249,
+      "eps": -1,
+      "height_cutoff": 25611186404624577,
+      "preparation": [
+        [
+          16516277,
+          17181181,
+          1083704419514700
+        ],
+        [
+          [
+            16516277,
+            -79387952,
+            -3078211349
+          ],
+          [
+            17181181,
+            48644744,
+            3085223325
+          ],
+          [
+            -1083704419514700,
+            -103843709385984194,
+            47595379092190372
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            228774443,
+            1
+          ],
+          [
+            228775739,
+            1
+          ],
+          [
+            229116091,
+            1
+          ],
+          [
+            229117387,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            291523411699939,
+            291523410468645,
+            732120214093708
+          ],
+          "height": 732120214093708,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 2,
+          "point": [
+            16516277,
+            17181181,
+            1083704419514700
+          ],
+          "height": 1083704419514700,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            833519157991,
+            833519154495,
+            1463044899079252
+          ],
+          "height": 1463044899079252,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            4525816,
+            10791345,
+            2242852897066027
+          ],
+          "height": 2242852897066027,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 5,
+          "point": [
+            6857303120,
+            6857315299,
+            2962417352037393
+          ],
+          "height": 2962417352037393,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            1104456797,
+            1104582691,
+            3818080496497440
+          ],
+          "height": 3818080496497440,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 7,
+          "point": [
+            86736715746760,
+            86736715380417,
+            5112476508505819
+          ],
+          "height": 5112476508505819,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 8,
+          "point": [
+            2470708062628,
+            2470708052341,
+            6200100967607775
+          ],
+          "height": 6200100967607775,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            75337037789,
+            75337042917,
+            6558412823727860
+          ],
+          "height": 6558412823727860,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            3809087866174628,
+            3809087850086359,
+            6891601358388795
+          ],
+          "height": 6891601358388795,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            180550264,
+            183475155,
+            7470566455752767
+          ],
+          "height": 7470566455752767,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            1299511194647,
+            1299511189615,
+            7887628729711116
+          ],
+          "height": 7887628729711116,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 13,
+          "point": [
+            10107596614513,
+            10107596571889,
+            8425172906005920
+          ],
+          "height": 8425172906005920,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            188208501832,
+            188208506385,
+            10272121719018421
+          ],
+          "height": 10272121719018421,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            186457391,
+            193999815,
+            12264255222133748
+          ],
+          "height": 12264255222133748,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            7077015172942448,
+            7077015143051585,
+            14626064859446331
+          ],
+          "height": 14626064859446331,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            447274355197,
+            447274358275,
+            15261163028339184
+          ],
+          "height": 15261163028339184,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            8513649159472,
+            8513649123795,
+            15856427608313441
+          ],
+          "height": 15856427608313441,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            1027608672528136,
+            1027608668187875,
+            16271323851934833
+          ],
+          "height": 16271323851934833,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            2812116711519560,
+            2812116699642153,
+            16606984283173421
+          ],
+          "height": 16606984283173421,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            12455105023,
+            12455363969,
+            18389606822721600
+          ],
+          "height": 18389606822721600,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            18498211841268899,
+            18498211763138853,
+            7790375922231100
+          ],
+          "height": 18498211841268899,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            167733574021,
+            167733593613,
+            18893421208135300
+          ],
+          "height": 18893421208135300,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 24,
+          "point": [
+            289544540,
+            301199247,
+            18996914260384621
+          ],
+          "height": 18996914260384621,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 25,
+          "point": [
+            19245145904755844,
+            19245145823471007,
+            10995771205257955
+          ],
+          "height": 19245145904755844,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            34768358480,
+            34768489363,
+            21853721269041759
+          ],
+          "height": 21853721269041759,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 27,
+          "point": [
+            4675635154671559,
+            4675635134923295,
+            22373173704908652
+          ],
+          "height": 22373173704908652,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            336355330958621,
+            336355329537987,
+            22636254890032520
+          ],
+          "height": 22636254890032520,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 29,
+          "point": [
+            22950736157261683,
+            22950736060325715,
+            13085669792878376
+          ],
+          "height": 22950736157261683,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            210279180315293,
+            210279179427171,
+            23237933819484560
+          ],
+          "height": 23237933819484560,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            99480104,
+            145322763,
+            24253584347740585
+          ],
+          "height": 24253584347740585,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            710290711780,
+            710290717589,
+            25611186404624577
+          ],
+          "height": 25611186404624577,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "3fffc913298848bb851d6baf650dd0b3f9d531b379151798785608befd079e02",
+      "point_count": 32,
+      "hit_count": 0,
+      "first_hit": null,
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 199136,
+        "post_intersection_candidates": 284,
+        "content_frames": 32
+      },
+      "elapsed_seconds": 1.9542694580741227
+    },
+    {
+      "row": 1,
+      "channel": 0,
+      "N": 21353,
+      "A": 230216579,
+      "B": 230558227,
+      "eps": 1,
+      "height_cutoff": 896147639,
+      "preparation": [
+        [
+          454,
+          -43,
+          -6857479
+        ],
+        [
+          [
+            -454,
+            2694,
+            -511834
+          ],
+          [
+            43,
+            29954,
+            -137350
+          ],
+          [
+            -6857479,
+            84365762,
+            7480727368
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            230216579,
+            1
+          ],
+          [
+            230558227,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            454,
+            43,
+            6857479
+          ],
+          "height": 6857479,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 2,
+          "point": [
+            17953534,
+            17940227,
+            15664079
+          ],
+          "height": 17953534,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            565237,
+            564805,
+            58304276
+          ],
+          "height": 58304276,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            75145402,
+            75089705,
+            25891571
+          ],
+          "height": 75145402,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 5,
+          "point": [
+            3717026,
+            3714265,
+            101198323
+          ],
+          "height": 101198323,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            471601,
+            471175,
+            128888752
+          ],
+          "height": 128888752,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 7,
+          "point": [
+            22718429,
+            22701587,
+            186975524
+          ],
+          "height": 186975524,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 8,
+          "point": [
+            915538,
+            914761,
+            203749603
+          ],
+          "height": 203749603,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            4160963,
+            4157851,
+            231440032
+          ],
+          "height": 231440032,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            56143999,
+            56102383,
+            262282276
+          ],
+          "height": 262282276,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            444391,
+            443543,
+            325780876
+          ],
+          "height": 325780876,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            10073842,
+            10066351,
+            336363227
+          ],
+          "height": 336363227,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 13,
+          "point": [
+            1097302,
+            1096259,
+            340766527
+          ],
+          "height": 340766527,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            27462139,
+            27441773,
+            379003424
+          ],
+          "height": 379003424,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            532519,
+            531497,
+            392213324
+          ],
+          "height": 392213324,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            4455098,
+            4451695,
+            455173429
+          ],
+          "height": 455173429,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            23162366,
+            23145173,
+            519613879
+          ],
+          "height": 519613879,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            599771,
+            598285,
+            536251792
+          ],
+          "height": 536251792,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            45482471,
+            45448745,
+            558268292
+          ],
+          "height": 558268292,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            1164554,
+            1163047,
+            587698589
+          ],
+          "height": 587698589,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            28094174,
+            28073323,
+            600908489
+          ],
+          "height": 600908489,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            390151177,
+            389861999,
+            607973792
+          ],
+          "height": 607973792,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            500627,
+            498635,
+            610988296
+          ],
+          "height": 610988296,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 24,
+          "point": [
+            971774,
+            969853,
+            733019569
+          ],
+          "height": 733019569,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 25,
+          "point": [
+            289874467,
+            289659611,
+            739799608
+          ],
+          "height": 739799608,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            418997,
+            415739,
+            753020588
+          ],
+          "height": 753020588,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 27,
+          "point": [
+            126173177,
+            126079649,
+            753654808
+          ],
+          "height": 753654808,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            501617,
+            498361,
+            815301008
+          ],
+          "height": 815301008,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 29,
+          "point": [
+            13963703,
+            13953241,
+            849840932
+          ],
+          "height": 849840932,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            4987163,
+            4983149,
+            854244232
+          ],
+          "height": 854244232,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            11650343,
+            11641559,
+            894010828
+          ],
+          "height": 894010828,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            371149774,
+            370874677,
+            896147639
+          ],
+          "height": 896147639,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "c365d6d218988e111312e387f8b3c7d54dee2ac09c4305e23823180c44d1211d",
+      "point_count": 32,
+      "hit_count": 0,
+      "first_hit": null,
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 412,
+        "post_intersection_candidates": 336,
+        "content_frames": 8
+      },
+      "elapsed_seconds": 0.014495084062218666
+    },
+    {
+      "row": 1,
+      "channel": 1,
+      "N": 21353,
+      "A": 230218883,
+      "B": 230560531,
+      "eps": 1,
+      "height_cutoff": 925772576,
+      "preparation": [
+        [
+          -1946,
+          -1373,
+          20908927
+        ],
+        [
+          [
+            1946,
+            9682,
+            130522
+          ],
+          [
+            1373,
+            -14658,
+            -128554
+          ],
+          [
+            20908927,
+            429372790,
+            -334265824
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            230218883,
+            1
+          ],
+          [
+            230560531,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            2222050,
+            2220403,
+            7599361
+          ],
+          "height": 7599361,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 2,
+          "point": [
+            1946,
+            1373,
+            20908927
+          ],
+          "height": 20908927,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            39500398,
+            39471121,
+            15757019
+          ],
+          "height": 39500398,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            3643285,
+            3640579,
+            97498448
+          ],
+          "height": 97498448,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 5,
+          "point": [
+            142150,
+            141839,
+            116015893
+          ],
+          "height": 116015893,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            785386,
+            784757,
+            130257607
+          ],
+          "height": 130257607,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 7,
+          "point": [
+            65261,
+            64277,
+            167132912
+          ],
+          "height": 167132912,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 8,
+          "point": [
+            429691,
+            429227,
+            169726732
+          ],
+          "height": 169726732,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            620287,
+            619721,
+            174259984
+          ],
+          "height": 174259984,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            12856322,
+            12846781,
+            268004209
+          ],
+          "height": 268004209,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            357641,
+            356903,
+            279075412
+          ],
+          "height": 279075412,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            1743913,
+            1742521,
+            282676516
+          ],
+          "height": 282676516,
+          "coordinate_gcds": [
+            1,
+            1,
+            131
+          ],
+          "hit": true
+        },
+        {
+          "rank": 13,
+          "point": [
+            78835,
+            76189,
+            304057732
+          ],
+          "height": 304057732,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            48713435,
+            48677323,
+            381259676
+          ],
+          "height": 381259676,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            3287590,
+            3285049,
+            397482787
+          ],
+          "height": 397482787,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            543398,
+            542159,
+            457408789
+          ],
+          "height": 457408789,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            9998423,
+            9990959,
+            495760264
+          ],
+          "height": 495760264,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            116574727,
+            116488319,
+            513228496
+          ],
+          "height": 513228496,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            59471,
+            46873,
+            554687848
+          ],
+          "height": 554687848,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            80717614,
+            80657777,
+            626483963
+          ],
+          "height": 626483963,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            293375,
+            290071,
+            644241848
+          ],
+          "height": 644241848,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            8384861,
+            8378533,
+            661593928
+          ],
+          "height": 661593928,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            509525,
+            507043,
+            702164584
+          ],
+          "height": 702164584,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 24,
+          "point": [
+            11755739,
+            11746933,
+            709215572
+          ],
+          "height": 709215572,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 25,
+          "point": [
+            122786,
+            112523,
+            742729687
+          ],
+          "height": 742729687,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            6783098,
+            6777851,
+            828254551
+          ],
+          "height": 828254551,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 27,
+          "point": [
+            937270,
+            934897,
+            850982389
+          ],
+          "height": 850982389,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            61465,
+            23977,
+            858607076
+          ],
+          "height": 858607076,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 29,
+          "point": [
+            100193,
+            82609,
+            858884084
+          ],
+          "height": 858884084,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            387507761,
+            387220543,
+            865930468
+          ],
+          "height": 865930468,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            251785177,
+            251598551,
+            923045876
+          ],
+          "height": 923045876,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            236893,
+            228731,
+            925772576
+          ],
+          "height": 925772576,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "054028560343a86b5f8709350dea07eb3d091159347786cbb7b16d9926eb5b31",
+      "point_count": 32,
+      "hit_count": 1,
+      "first_hit": {
+        "rank": 12,
+        "point": [
+          1743913,
+          1742521,
+          282676516
+        ],
+        "height": 282676516,
+        "coordinate_gcds": [
+          1,
+          1,
+          131
+        ],
+        "hit": true
+      },
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 860,
+        "post_intersection_candidates": 340,
+        "content_frames": 8
+      },
+      "elapsed_seconds": 0.017193750012665987
+    },
+    {
+      "row": 1,
+      "channel": 2,
+      "N": 21353,
+      "A": 53078856699243449,
+      "B": 53078857486400441,
+      "eps": 1,
+      "height_cutoff": 27987547549465645,
+      "preparation": [
+        [
+          -49642509,
+          -41632840,
+          -6229379766830863
+        ],
+        [
+          [
+            49642509,
+            -136342160,
+            1162837149
+          ],
+          [
+            41632840,
+            136625814,
+            -1162836920
+          ],
+          [
+            -6229379766830863,
+            106138355237005440,
+            164937315508543
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            230216579,
+            1
+          ],
+          [
+            230218883,
+            1
+          ],
+          [
+            230558227,
+            1
+          ],
+          [
+            230560531,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS",
+      "points": [
+        {
+          "rank": 1,
+          "point": [
+            1162837149,
+            1162836920,
+            164937315508543
+          ],
+          "height": 164937315508543,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 2,
+          "point": [
+            371691583,
+            371632961,
+            1520793070827120
+          ],
+          "height": 1520793070827120,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 3,
+          "point": [
+            15826143939153,
+            15826143821801,
+            1592591734701340
+          ],
+          "height": 1592591734701340,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 4,
+          "point": [
+            114854335,
+            114520511,
+            2016006377620608
+          ],
+          "height": 2016006377620608,
+          "coordinate_gcds": [
+            1,
+            1,
+            163
+          ],
+          "hit": true
+        },
+        {
+          "rank": 5,
+          "point": [
+            6595852765,
+            6595846339,
+            2113111865240808
+          ],
+          "height": 2113111865240808,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 6,
+          "point": [
+            81409082934263,
+            81409082330615,
+            3645508465053216
+          ],
+          "height": 3645508465053216,
+          "coordinate_gcds": [
+            1,
+            1,
+            131
+          ],
+          "hit": true
+        },
+        {
+          "rank": 7,
+          "point": [
+            1813031179127,
+            1813031165591,
+            4217466498215400
+          ],
+          "height": 4217466498215400,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 8,
+          "point": [
+            49642509,
+            41632840,
+            6229379766830863
+          ],
+          "height": 6229379766830863,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 9,
+          "point": [
+            8283653177409,
+            8283653115940,
+            6353469096918413
+          ],
+          "height": 6353469096918413,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 10,
+          "point": [
+            119689240965,
+            119689236736,
+            6515901699250967
+          ],
+          "height": 6515901699250967,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 11,
+          "point": [
+            1178089599685,
+            1178089590587,
+            6733094567036064
+          ],
+          "height": 6733094567036064,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 12,
+          "point": [
+            535834055154711,
+            535834051181513,
+            7179043022551480
+          ],
+          "height": 7179043022551480,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 13,
+          "point": [
+            234154059,
+            231391420,
+            8262353494091087
+          ],
+          "height": 8262353494091087,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 14,
+          "point": [
+            565923470854479,
+            565923466658168,
+            9762354841217765
+          ],
+          "height": 9762354841217765,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 15,
+          "point": [
+            10272288627169795,
+            10272288551001013,
+            5251013854015764
+          ],
+          "height": 10272288627169795,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 16,
+          "point": [
+            10404211092909585,
+            10404211015762601,
+            978862301918372
+          ],
+          "height": 10404211092909585,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 17,
+          "point": [
+            1556905615635,
+            1556905603301,
+            11423659661020228
+          ],
+          "height": 11423659661020228,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 18,
+          "point": [
+            119829579708159,
+            119829578819615,
+            11526938823865288
+          ],
+          "height": 11526938823865288,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 19,
+          "point": [
+            39109753783,
+            39109717736,
+            12184249143178845
+          ],
+          "height": 12184249143178845,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 20,
+          "point": [
+            4010880545915,
+            4010880515756,
+            13347459779710593
+          ],
+          "height": 13347459779710593,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 21,
+          "point": [
+            4109413985,
+            4108984633,
+            13685028837831276
+          ],
+          "height": 13685028837831276,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 22,
+          "point": [
+            11802055496191133,
+            11802055408679165,
+            14334835613317944
+          ],
+          "height": 14334835613317944,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 23,
+          "point": [
+            146241747623,
+            146241732391,
+            14820169095917520
+          ],
+          "height": 14820169095917520,
+          "coordinate_gcds": [
+            1,
+            1,
+            163
+          ],
+          "hit": true
+        },
+        {
+          "rank": 24,
+          "point": [
+            287162517154485,
+            287162515025173,
+            16185990878061656
+          ],
+          "height": 16185990878061656,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 25,
+          "point": [
+            152512227,
+            134396309,
+            16609733965017980
+          ],
+          "height": 16609733965017980,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 26,
+          "point": [
+            3973165873995,
+            3973165843868,
+            16761124161775921
+          ],
+          "height": 16761124161775921,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 27,
+          "point": [
+            320272941635,
+            320272927541,
+            19961104954226052
+          ],
+          "height": 19961104954226052,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 28,
+          "point": [
+            284647661,
+            270477512,
+            20433530910852945
+          ],
+          "height": 20433530910852945,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 29,
+          "point": [
+            786080673,
+            778463660,
+            25150516101980461
+          ],
+          "height": 25150516101980461,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 30,
+          "point": [
+            15507972317,
+            15507563920,
+            25925703553889631
+          ],
+          "height": 25925703553889631,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 31,
+          "point": [
+            74394686572403,
+            74394686020676,
+            26973261957837015
+          ],
+          "height": 26973261957837015,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        },
+        {
+          "rank": 32,
+          "point": [
+            1926438548941857,
+            1926438534657356,
+            27987547549465645
+          ],
+          "height": 27987547549465645,
+          "coordinate_gcds": [
+            1,
+            1,
+            1
+          ],
+          "hit": false
+        }
+      ],
+      "point_list_sha256": "fdff32bda2a9542257f50ba272d48d06346cc5707302b59a04fc5595f59b0eb7",
+      "point_count": 32,
+      "hit_count": 3,
+      "first_hit": {
+        "rank": 4,
+        "point": [
+          114854335,
+          114520511,
+          2016006377620608
+        ],
+        "height": 2016006377620608,
+        "coordinate_gcds": [
+          1,
+          1,
+          163
+        ],
+        "hit": true
+      },
+      "last_height_tie_count": 1,
+      "statistics": {
+        "integer_slices": 281048,
+        "post_intersection_candidates": 376,
+        "content_frames": 32
+      },
+      "elapsed_seconds": 2.6073612498585135
+    }
+  ],
+  "all_six_pass": true,
+  "summary": {
+    "points": 192,
+    "hits": 9,
+    "channels_with_hits": 4
+  }
+}

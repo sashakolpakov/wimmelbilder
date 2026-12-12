@@ -1,0 +1,75 @@
+{
+  "title": "Six fixed conics for independent true-height replay",
+  "version": 1,
+  "scope": "These six coefficient tuples come from two truth-assisted eligible rectangle inputs at one native modulus. They are a fixed finite test, not a random-input success experiment. No native factor is an input to this replay.",
+  "point_convention": "All three coordinates strictly positive, common gcd1, A*x^2-B*y^2=eps*z^2, max coordinate at most the specified cutoff; sort by max coordinate then lexicographically.",
+  "point_digest_encoding": "SHA256 of JSON list of point lists with separators comma/colon and no spaces or newline.",
+  "channels": [
+    {
+      "row": 0,
+      "channel": 0,
+      "N": 21353,
+      "A": 228774443,
+      "B": 229116091,
+      "eps": -1,
+      "height_cutoff": 742538128,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "665b5716c30b32ee5e80c8dd2f211f57fa52eff4844808bd78611736c4fd140b"
+    },
+    {
+      "row": 0,
+      "channel": 1,
+      "N": 21353,
+      "A": 228775739,
+      "B": 229117387,
+      "eps": -1,
+      "height_cutoff": 655942507,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "74a09f5c7c3bff0ab5d16bb7ca6d86e9a3dd05f4829d1171b98c9ae94f596ee5"
+    },
+    {
+      "row": 0,
+      "channel": 2,
+      "N": 21353,
+      "A": 52416202592540441,
+      "B": 52416203035316249,
+      "eps": -1,
+      "height_cutoff": 25611186404624577,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "3fffc913298848bb851d6baf650dd0b3f9d531b379151798785608befd079e02"
+    },
+    {
+      "row": 1,
+      "channel": 0,
+      "N": 21353,
+      "A": 230216579,
+      "B": 230558227,
+      "eps": 1,
+      "height_cutoff": 896147639,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "c365d6d218988e111312e387f8b3c7d54dee2ac09c4305e23823180c44d1211d"
+    },
+    {
+      "row": 1,
+      "channel": 1,
+      "N": 21353,
+      "A": 230218883,
+      "B": 230560531,
+      "eps": 1,
+      "height_cutoff": 925772576,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "054028560343a86b5f8709350dea07eb3d091159347786cbb7b16d9926eb5b31"
+    },
+    {
+      "row": 1,
+      "channel": 2,
+      "N": 21353,
+      "A": 53078856699243449,
+      "B": 53078857486400441,
+      "eps": 1,
+      "height_cutoff": 27987547549465645,
+      "expected_positive_primitive_count": 32,
+      "expected_points_sha256": "fdff32bda2a9542257f50ba272d48d06346cc5707302b59a04fc5595f59b0eb7"
+    }
+  ]
+}

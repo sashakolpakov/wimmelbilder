@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-12-12T02:59:03.069823+00:00",
+  "fixture_sha256": "14b5875c01dd997b170d93296cb256236c0d9c9a96498b1cbc5330754644d053",
+  "method": "Fresh standalone implementation using PARI qfsolve/qfparam/factor from the written coefficients; independent modular row reduction, direct CRT content lattices, binary Gauss reduction, and exact intersection of all three quadratic height inequalities. No peer script imports or private file dependencies.",
+  "selection": "All6 fixed cutoffs, no changes to the earlier32-point prefixes. qfsolve seeds and helper factors are regenerated before enumeration.",
+  "cap_seconds_per_channel": 18,
+  "max_integer_slices_per_channel": 2000000,
+  "max_post_intersection_candidates_per_channel": 3000000,
+  "max_points_per_channel": 200000,
+  "pari_timeout_seconds": 10,
+  "public_files": "Only this new fixture, protocol, standalone script, its new output and a new provenance receipt are proposed for publication. Earlier private protocols/data/method files are not dependencies."
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "conics": 1,
+    "exact_prescribed_content_divisors": 32,
+    "primitive_parameter_checks": 210,
+    "recorded_minimizers_round_tripped": 1,
+    "tangent_returns": 1
+  },
+  "conics_by_number_of_content_divisors": {
+    "32": 1
+  },
+  "fixture_sha256": "fe1b35677b829cdb6ed42ba7a391c41682ab99dc1e07467584d45258c037c75c",
+  "native_factorizations_used": false,
+  "scope": "Exact integral parametrization, each possible content divisor and the recorded rational points; input fixture supplies rational seeds and minima."
+}

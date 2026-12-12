@@ -1,0 +1,9 @@
+{
+  "ring_safe_block_cases": 300,
+  "factor_or_no_proper_leaf_cases": 48960,
+  "proper_leaf_promises": 24730,
+  "no_factor_returns_with_verified_absent_proper_leaf": 23499,
+  "verified_factors_even_without_original_proper_leaf": 731,
+  "all_checks_passed": true,
+  "scope": "Exact finite consistency check, not an asymptotic rate. Naive polynomial convolution realizes the algebra of the ring-safe fast algorithm; timing is not used as evidence."
+}
