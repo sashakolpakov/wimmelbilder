@@ -1,0 +1,11 @@
+The finite check requires PARI/GP. From this directory run:
+
+    gp -q -f conductor-fibers-native-check.gp > replayed.txt
+    cmp replayed.txt finite-results.txt
+
+The publisher replay matched the six rows printed in the manuscript.
+
+The additional finite check verifies the odd-component decomposition in four further configurations.
+
+    gp -q -f conductor-odd-components-native-check.gp > components-replayed.txt
+    cmp components-replayed.txt odd-components.txt

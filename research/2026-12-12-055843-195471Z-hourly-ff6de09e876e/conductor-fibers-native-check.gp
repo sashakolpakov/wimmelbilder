@@ -1,0 +1,4 @@
+forms(D)={my(V=List());for(a=1,sqrtint((-D)\3),for(b=-a,a,if((b*b-D)%(4*a),next);my(c=(b*b-D)/(4*a));if(a>c||(b<0&&(a==c||abs(b)==a))||gcd(a,gcd(b,c))!=1,next);listput(V,Qfb(a,b,c))));return(Vec(V));}
+down(F,D,f)={my(a=component(F,1),b=component(F,2),c=component(F,3));if(gcd(a,f)!=1,for(t=1,f,if(gcd(a+b*t+c*t^2,f)==1,a=a+b*t+c*t^2;b=b+2*c*t;break)));if(gcd(a,f)!=1,error("representative"));my(v=lift(Mod(b/2,a)/f),base=Qfb(a,2*v,(4*v^2-D)/(4*a)));return(qfbred(base));}
+test(D,f)={my(V=forms(D),X=forms(D*f^2),base=Map(),counts=Map(),n=0);for(i=1,#V,if(component(qfbred(qfbpow(V[i],2)),1)==1,mapput(base,Str(V[i]),1)));for(i=1,#X,if(component(qfbred(qfbpow(X[i],2)),1)==1,my(s=Str(down(X[i],D,f)));mapput(counts,s,1+if(mapisdefined(counts,s),mapget(counts,s),0));n++));if(Mat(counts)[,1]!=Mat(base)[,1],error("missed"));my(z=Set(Vec(Mat(counts)[,2])));if(#z!=1,error("unequal"));print([D,f,#V,#X,#base,n,z[1]]);}
+for(i=1,2,for(j=1,3,test([-280,-840][i],[11,13,35][j])));quit
