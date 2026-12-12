@@ -1,0 +1,78 @@
+{
+  "attempts": [
+    {
+      "factor": 59,
+      "lam": 2,
+      "status": "verified-factor"
+    },
+    {
+      "lam": 4,
+      "status": "matched-unit-point",
+      "x": 4242,
+      "y": 4349
+    }
+  ],
+  "first": {
+    "component": "kernel",
+    "dimension_after": 2,
+    "dimension_before": 4,
+    "idempotent_global": [
+      2331,
+      0,
+      0,
+      3228
+    ],
+    "rank": 2,
+    "status": "split"
+  },
+  "first_difference": [
+    0,
+    3528,
+    2790,
+    0
+  ],
+  "recovered_roots": [
+    2917,
+    4190
+  ],
+  "root_congruences_verified": true,
+  "scope": "Tiny exact trace; no general cheap encounter guarantee",
+  "second": {
+    "component": "kernel",
+    "dimension_after": 1,
+    "dimension_before": 2,
+    "idempotent_global": [
+      3496,
+      4210,
+      428,
+      1614
+    ],
+    "rank": 1,
+    "status": "split"
+  },
+  "second_difference": [
+    312,
+    3528,
+    0,
+    0
+  ],
+  "status": "two-public-orbit-descents",
+  "x10": [
+    4242,
+    0,
+    0,
+    0
+  ],
+  "y10Q1": [
+    0,
+    3528,
+    0,
+    0
+  ],
+  "y10Q2": [
+    0,
+    0,
+    1871,
+    0
+  ]
+}

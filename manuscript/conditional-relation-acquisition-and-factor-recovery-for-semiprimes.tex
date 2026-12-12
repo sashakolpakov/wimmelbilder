@@ -9537,6 +9537,48 @@ tests. All 32 seeded filled draws on a 239-bit composite used the
 fair branch. The test used FLINT for practical factorization and
 certified real balls for spectral comparisons.
 
+\paragraph{Three shifted labels for a modular factor search.}
+Let a client receive a uniform \(x\) in \(\mathbb Z/n\) and the six
+quadratic character labels of \(x-1,x,x+1\) at the two least distinct
+prime divisors of \(n\). It may use \(x\) in modular arithmetic, unit
+inversions, and tests of \(\gcd(h,n)\), including the equality test on
+a difference. It may use the ordinary labels and its branch history in
+arbitrary public computations. This gives the following reduction on
+all inputs, including those with repeated prime factors. If such a
+client finds a verified divisor with probability \(\eta\) by a cap
+\(T\), a computation on \(n\) alone finds one in expected work
+polynomial in \(\log n,T,1/\eta\). Primes and perfect powers are
+handled directly. The client cannot inspect the binary digits of the
+canonical representative of \(x\).
+
+For \(f(z)=z^3-z\) and a unit \(d=f(z_0)\), the point
+\((dz_0,d^2)\) lies on \(Y^2=X^3-d^2X\). The three local square
+classes distinguish cosets of the doubles on this curve. Adjoin
+formal roots of \(f(z_i)/d\) for independently sampled auxiliary
+abscissas in each candidate sign pattern. With fixed positive
+probability, the auxiliary doubles generate the full product of the tracked
+doubles groups for every choice of ordinate signs. Translating their
+span by the seed point gives the required coset. At most four prime powers need
+tracking: the two labelled sites and up to two witnessing the first
+proper gcd. This permits correlations between local group periods.
+On a ring-valued test, reduce the matrix of multiplication by \(h\).
+A nonunit pivot produces a factor. If its kernel and image both have
+positive rank, keep the smaller unital direct factor and restart the
+client with fresh samples. Each such restart leaves at most half the previous rank. The number of formal roots, the algebra rank and the inverse
+setup probability are very large absolute constants. A client with
+both \(T\) and \(1/\eta\) at the quarter scale would preserve that
+scale; constructing such a client remains open.
+
+On \(59\cdot79\), one auxiliary double spanned an index-five subgroup
+despite spanning each local group. Two reference-selected auxiliaries
+spanned the product for all sixteen choices of signs, checked over
+57,600 coefficient pairs. Separate multiplication-table controls
+covered 160 semiprime mask pairs and 1,024 masks over prime powers
+with an untracked nonsplit quadratic component. All 950 unequal
+residue-field ranks and all six prescribed intermediate valuations
+yielded verified factors. The tests exercised small algebras, including
+a rank-eight descent to one.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

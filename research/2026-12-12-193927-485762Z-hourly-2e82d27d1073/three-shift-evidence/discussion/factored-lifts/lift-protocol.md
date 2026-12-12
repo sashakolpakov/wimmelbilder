@@ -1,0 +1,3 @@
+# Finite checks of fully factored unit-address lifts
+
+Frozen before execution. At n=15,45,77,143,221 enumerate every target unit x and every candidate unit U below n. Form V=n+[x/U]_n and retain primes. Each target must reach every prime in [n,2n) once, and every output UV must have exactly one prime factor at least n. Verify its factorization, congruence to x, and equality of native characters at every prime base. The tests replace the uniform factored integer generator by complete finite enumeration to grade the exact conditional law. They do not model asymptotic smoothness or the unobserved labels of individual prime factors.

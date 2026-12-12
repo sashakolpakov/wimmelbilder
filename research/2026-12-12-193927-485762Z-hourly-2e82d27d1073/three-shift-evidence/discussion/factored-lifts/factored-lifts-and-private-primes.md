@@ -1,0 +1,19 @@
+# What a factored lift of a labelled numerical address supplies
+
+Discussion record, December 12, 2026. Let the numerical address x be a supplied unit modulo n. Its native character labels, if known, can be attached to a completely factored positive integer with fewer than twice the bit length of n plus two bits. Independently sample a uniform integer U in [1,n−1] with its factorization and reject nonunits. Set V=n+[x/U] modulo n, where the brackets mean the canonical representative and n is added afterwards. Retain the trial if V is prime and output UV with its displayed factorization. The map U→V bijects the units with the units in [n,2n). Every prime in this interval is a unit for composite n. The acceptance probability is therefore the number of those primes divided by φ(n), at least a constant times 1/log n for all sufficiently large n by the ordinary prime number theorem. Unit rejection costs at most n/φ(n) in expectation, which is logarithmically bounded. Generating U and certifying primality have polynomial expected bit cost. [Shoup, Sections 5.4 and 9.6](https://www.shoup.net/ntb/ntb-v2.pdf#page=315)
+
+Every returned integer is congruent to the original x. It contains just one prime factor at least n because U<n. Consequently the product is exactly uniform in the subset consisting of UV with U<n, prime V in [n,2n), and UV congruent to x. Every prescribed unit class has the same number of members in this subset. For a pair of labelled units x and x+1, two independent lifts preserve both sets of labels; their difference is 1 modulo n. The labels concern the lifted products. They do not assign a separate native character to each of their prime factors.
+
+## Collecting relations on the original numerical records
+
+Consider T independent uniform canonical representatives X modulo n and the integer records X and X+1 at each draw. Ignore the endpoint 0, which occurs with probability at most T/n. Put L=log n, Q=L^(1/4)(log L)^(3/4), and suppose T≤exp(CQ) for fixed C. Fix a factor base with primes at most exp(C′Q). Choose Y=exp(KQ) for K>max(C′,2C+2). Except on an event of probability tending to zero, every one of the 2T positive source integers has a prime factor exceeding Y that occurs to an odd power and divides no other source integer.
+
+Here are two counts proving this claim. For 3/4≤σ<1 the number of integers up to n whose squarefree part has all its prime factors at most Y is at most
+
+    n^σ ζ(2σ) ∏_{r prime, r≤Y}(1+r^(−σ)).
+
+Indeed each such integer is a square times a squarefree product of the allowed primes. Put u=L/log Y and 1−σ=log(u)/(2 log Y). The logarithm of the product is O(√u log log(3Y)), by the reciprocal-prime bound, whereas n^(σ−1)=exp(−u log u/2). Thus the probability of a smooth squarefree part in any given record is exp(−Ω(L^(3/4)(log L)^(1/4))). Multiplying by 2T preserves a vanishing probability. This bound allows an arbitrarily large square cofactor.
+
+Consecutive source integers in one draw are coprime. Across two independent draws the probability that a specified pair of source integers share a prime above Y is at most the sum of (1/r+1/n)² over Y<r≤n, hence O(1/Y). The union over all record pairs costs O(T²/Y). These two estimates produce a private odd-exponent prime in each record simultaneously. Any nonempty subset product then has an uncancelled prime above Y in its integer squarefree part. This conclusion also applies to arbitrary exponents once every exponent is reduced modulo two, and after adjoining any rational numbers whose prime factors are at most Y.
+
+The argument concerns the canonical source integers and multiplicative relations among their factorizations over the rationals. Replacing a number by another representative modulo n changes its integer squarefree part. A factoring algorithm using that change, a modular additive relation or independent information about a large prime is outside this count.

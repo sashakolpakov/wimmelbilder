@@ -1,0 +1,4160 @@
+{
+  "collision": {
+    "batch_misses": 71,
+    "batch_successes": 313,
+    "batch_trials": 384,
+    "cases": [
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 81,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 54,
+        "exact_hit_mass": "1/3",
+        "n": 143,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 36,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 11
+          },
+          {
+            "T": 2,
+            "gcd": 11
+          },
+          {
+            "T": 4,
+            "gcd": 11
+          },
+          {
+            "T": 8,
+            "gcd": 11
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 24,
+        "exact_hit_mass": "1/2",
+        "n": 143,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          -1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 144,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 1
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 3,
+        "cross_pairs": 108,
+        "exact_hit_mass": "1/3",
+        "n": 221,
+        "p_pattern": [
+          1,
+          -1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 64,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 13
+          },
+          {
+            "T": 2,
+            "gcd": 1
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      },
+      {
+        "batch_trials": [
+          {
+            "T": 1,
+            "gcd": 1
+          },
+          {
+            "T": 2,
+            "gcd": 13
+          },
+          {
+            "T": 4,
+            "gcd": 13
+          },
+          {
+            "T": 8,
+            "gcd": 13
+          }
+        ],
+        "class_size_p": 2,
+        "cross_pairs": 48,
+        "exact_hit_mass": "1/2",
+        "n": 221,
+        "p_pattern": [
+          1,
+          1
+        ],
+        "q_patterns": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    ],
+    "class_pairs": 96,
+    "cross_pairs": 7098
+  },
+  "occupancy": {
+    "brute_list_pairs": 5271,
+    "cases": [
+      {
+        "T": 1,
+        "c": 2,
+        "probability": "1/2"
+      },
+      {
+        "T": 2,
+        "c": 2,
+        "probability": "7/8"
+      },
+      {
+        "T": 3,
+        "c": 2,
+        "probability": "31/32"
+      },
+      {
+        "T": 1,
+        "c": 3,
+        "probability": "1/3"
+      },
+      {
+        "T": 2,
+        "c": 3,
+        "probability": "7/9"
+      },
+      {
+        "T": 3,
+        "c": 3,
+        "probability": "229/243"
+      },
+      {
+        "T": 1,
+        "c": 4,
+        "probability": "1/4"
+      },
+      {
+        "T": 2,
+        "c": 4,
+        "probability": "43/64"
+      },
+      {
+        "T": 3,
+        "c": 4,
+        "probability": "919/1024"
+      },
+      {
+        "T": 1,
+        "c": 7,
+        "probability": "1/7"
+      },
+      {
+        "T": 2,
+        "c": 7,
+        "probability": "157/343"
+      },
+      {
+        "T": 4,
+        "c": 7,
+        "probability": "740197/823543"
+      },
+      {
+        "T": 8,
+        "c": 7,
+        "probability": "4743926749957/4747561509943"
+      },
+      {
+        "T": 16,
+        "c": 7,
+        "probability": "157775380171334794703363077/157775382034845806615042743"
+      },
+      {
+        "T": 1,
+        "c": 8,
+        "probability": "1/8"
+      },
+      {
+        "T": 2,
+        "c": 8,
+        "probability": "211/512"
+      },
+      {
+        "T": 4,
+        "c": 8,
+        "probability": "1819987/2097152"
+      },
+      {
+        "T": 8,
+        "c": 8,
+        "probability": "35137656048307/35184372088832"
+      },
+      {
+        "T": 16,
+        "c": 8,
+        "probability": "9903520072825118247391607347/9903520314283042199192993792"
+      },
+      {
+        "T": 1,
+        "c": 25,
+        "probability": "1/25"
+      },
+      {
+        "T": 2,
+        "c": 25,
+        "probability": "2353/15625"
+      },
+      {
+        "T": 4,
+        "c": 25,
+        "probability": "116741497/244140625"
+      },
+      {
+        "T": 8,
+        "c": 25,
+        "probability": "34341768879614535481/37252902984619140625"
+      },
+      {
+        "T": 16,
+        "c": 25,
+        "probability": "867283619479521850544910701657122664617657/867361737988403547205962240695953369140625"
+      },
+      {
+        "T": 1,
+        "c": 26,
+        "probability": "1/26"
+      },
+      {
+        "T": 2,
+        "c": 26,
+        "probability": "2551/17576"
+      },
+      {
+        "T": 4,
+        "c": 26,
+        "probability": "3733198351/8031810176"
+      },
+      {
+        "T": 8,
+        "c": 26,
+        "probability": "1533117607869714617551/1677259342285725925376"
+      },
+      {
+        "T": 16,
+        "c": 26,
+        "probability": "73134381496463543814160529461760610797935951/73143171433403393900724146770015259539275776"
+      },
+      {
+        "T": 1,
+        "c": 125,
+        "probability": "1/125"
+      },
+      {
+        "T": 2,
+        "c": 125,
+        "probability": "61753/1953125"
+      },
+      {
+        "T": 4,
+        "c": 125,
+        "probability": "2299931075377/19073486328125"
+      },
+      {
+        "T": 8,
+        "c": 125,
+        "probability": "456660989993223559502072874961/1136868377216160297393798828125"
+      },
+      {
+        "T": 16,
+        "c": 125,
+        "probability": "3518053964608434271679909056282841028848593489198901572160311057/4038967834731580443708050254247865495926816947758197784423828125"
+      }
+    ]
+  },
+  "poles": {
+    "cases": [
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 4
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 14
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 15
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 17
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 28
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 36
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 37
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 40
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 47
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 50
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 62
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 69
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 73
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 80
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 92
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 95
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 102
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 105
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 106
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 114
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 125
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 127
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 128
+      },
+      {
+        "hit_probability": "1/6",
+        "n": 143,
+        "seed": 138
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 3
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 7
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 9
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 19
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 20
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 29
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 31
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 46
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 48
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 55
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 58
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 70
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 71
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 72
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 81
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 87
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 94
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 97
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 98
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 109
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 111
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 122
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 123
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 126
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 133
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 139
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 148
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 149
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 150
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 162
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 165
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 172
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 174
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 189
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 191
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 200
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 201
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 211
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 213
+      },
+      {
+        "hit_probability": "1/7",
+        "n": 221,
+        "seed": 217
+      }
+    ],
+    "directions": 14112,
+    "seeds": 64
+  }
+}
