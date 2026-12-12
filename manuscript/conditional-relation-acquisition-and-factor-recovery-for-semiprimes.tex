@@ -5790,6 +5790,248 @@ used products of the Mersenne primes with exponent lists \((61,89)\),
 \(1/16\) perturbations gave the correct count and prime sum. These
 tests exercise reconstruction with supplied probabilities.
 
+\paragraph{Sampling the quadratic coefficients at the canonical count.}
+In the equal-target experiment above, the \(h\) quadratics share one
+unit parent \(U\). For each \(p\mid n\) let \(b_p\) be the probability
+that \(U\) and \(U^2\) differ modulo \(p\). These events are independent
+across the distinct native primes. At \(U=1\bmod p\) a single row has
+relative likelihood \(u_p=2-1/p\); the \(p-2\) other unit parents have
+relative likelihood one. All higher digits remain uniform. Hence
+\[
+ b_p=\frac{p-2}{p-2+u_p^h}.
+\]
+At \(h=L=\lceil\log_2(2n)\rceil\) the following algorithm returns
+all \(h\) pairs of coefficients and, for every row, the product of the
+full prime powers where the two field evaluations agree. Its expected
+bit cost is polynomial in \(L\), with arbitrary multiplicities in \(n\).
+
+Handle \(p\le\max(5,h)\) by trial division. At every other prime,
+\(u_p^h\ge 2^{h-1}\), so \(b_p\le 2n/(2^h s)\) with complementary
+divisor \(s=n/p\). In a dyadic band \(S\le s<2S\) open a gate with
+probability \(\theta=\min(1,4Ln/(2^h S))\). A closed gate selects no
+primes. With the gate open, enumerate the integers in the band, test
+divisibility and primality of \(n/s\), and obtain the whole candidate
+list. The probability that the desired set is nonempty is
+\(q=1-\prod(1-b_p)\le\theta\). Accept it with probability \(q/\theta\).
+Upon acceptance choose the first success with its exact conditional
+probability and perform the subsequent independent trials. This
+restores the full independent law. The scan costs \(O(S)\) trials on
+a branch of probability \(\theta\); at \(h=L\) their product is
+\(O(L)\) per band.
+
+There is also a canonical-count implementation that queries individual
+integer addresses and performs no exhaustive band scans. For the
+noncoincident parent use the address \(s=n/p\); for zeros in the
+coincident coefficient sampler below use the prime address \(p\).
+In either use assign probability \(d=0\) to invalid addresses. All
+remaining sites of an \(S\)-integer dyadic band satisfy
+\(d\le1/S\) and \(d\le1/2\): at \(h=L\), \(u_p^h\ge2^{h-1}\ge n\)
+for the parent sites, and the coefficient probability is \(1/(2p-1)\).
+Make a Poisson number of mean two of independent uniform address
+proposals in each full band. For each draw \(J\ge0\) with
+\(\Pr(J=j)=2^{-j-1}\) and accept the address with rational probability
+\(Sd(2d)^J/(J+1)\). Its average is \(-S\log(1-d)/2\). Poisson
+splitting and thinning give independent counts of means
+\(-\log(1-d)\), so reporting each hit address once gives exactly the
+required independent Bernoulli flags. To generate a Poisson count of
+mean one, propose \(k\) with probability \(2^{-k-1}\), accept with
+probability \(2^k/(2k!)\), and repeat on rejection. The accepted
+weights are proportional to \(1/k!\). Two such independent counts
+sum to the required count. Thus the implementation needs integer
+division, primality tests and rational coins, including for the zero
+flags used to complete each coefficient row.
+
+The standalone implementation uses Python's system random source by
+default and
+\href{https://flintlib.org/doc/fmpz/fmpz_is_prime.html}{FLINT's
+proven primality test}. The running-time theorem allows a deterministic
+polynomial-time primality predicate. At five small moduli
+\(9,15,25,45,77\), 640 seeded draws per modulus were compared with
+the declared first-row probabilities; the maximum frequency discrepancy
+was \(0.033\) after rounding up. Ten seeded draws at \(10007\cdot10009\)
+were checked against its two known primes. A separate bare-modulus
+run at \(2^{95}+12345\) produced 97 coefficient pairs and their masks,
+with no supplied factors, radical or squarefree promise. These seeded
+runs test the interface and selected marginals; the Poisson and CRT
+calculations establish the exact law under independent random bits.
+
+More generally put \(\mathcal L_x=\exp(O((\log x)^{2/3}
+(\log\log x)^{1/3}))\) for \(x\ge3\). Searching complementary bands
+costs \(\mathcal L_{\max(3,n/2^h)}\operatorname{poly}(h,L)\).
+Indeed the bounded-time small-prime search through \(2S\) of
+\href{https://math.dartmouth.edu/~carlp/hyperI.pdf}{Lenstra, Pila and
+Pomerance, Corollary~1.2} returns all such primes with probability
+at least one half. Verify each prime and divide out its full power;
+include the residual only if prime. If all small primes were found
+and \(n/p<2S<p\), the residual is \(p\). This gives a one-sided list
+for each subinterval of complementary addresses. For its nonempty
+probability \(q_I\), the scaled-coin correction proved above for
+correlated observations applies with the same \(\theta\) for both
+children: \(q_I/\theta\le1/2\) when \(\theta<1\), and otherwise
+\(1-q_I\ge(1+n)^{-L}\). The rare exhaustive branch scans at most
+\(2S\) complementary integers with probability \(1/(2S)\).
+Recursive bisection names every selected prime at cost
+\(O((1+\theta\mathcal L_{2S+3})\operatorname{poly}(h,L))\) per band.
+Above \(S\asymp L\max(3,n/2^h)\) the envelope decays inversely with \(S\);
+the logarithmic derivative of \(\mathcal L_S\) tends to zero, so
+the dyadic tail satisfies the same total bound.
+
+At a named noncoincident prime, draw the field parent uniformly outside
+\(\{0,1\}\) and take a uniform lift. For each row draw the two field
+evaluations independently, zero with probability \(1/p\), otherwise
+uniform nonzero squares. Two-point interpolation gives the field
+coefficients, which lift uniformly. On the residual cofactor \(m\)
+every parent equals one in its field. For each row draw a uniform
+residue \(z\bmod m\) and trial-factor \((z,m)\). Independently retain
+each prime thus proposed with probability \(p/(2p-1)\). CRT gives
+independent zero flags of probabilities \(1/(2p-1)\), the posterior
+field probabilities for two coincident readings. The expected number
+of trial positions is \(O(1+\sum_{p\mid m}p/p)\). At retained powers
+draw uniform multiples of \(p\); on their complement take a uniform
+unit square. The combined \(Y\) has the required law of \(f(1)\).
+Choose the linear coefficient \(A\bmod m\) uniformly and set the
+constant to \(Y-1-A\). Combining all components by CRT gives the
+joint coefficients. Only named noncoincident sites can fail a
+field-equality test. The simulator therefore also returns every
+full-power support mask.
+
+If \(\rad(n)\) is supplied as an integer, the missing parent on \(m\)
+is \(1+\rad(m)j\) for uniform \(j\bmod m/\rad(m)\), independently of
+these coefficients. On a promised squarefree input it is one modulo
+\(m\). A different construction, costing
+\(\mathcal L_{\max(3,2^h)}\operatorname{poly}(h,L)\), needs no radical
+for the parent: search for the coincident primes on ordinary prime
+bands with independent incidences \(1-b_p\le3\cdot2^h/p\). On the
+remaining cofactor sample a unit until its difference from one is
+a unit, after removing primes through \(4(L+h+1)^2\) to give constant
+acceptance. The two evaluation sites then have invertible difference.
+Independently at each site, a uniform residue may be copied on the
+full powers of primes dividing it and squared on the complement.
+Interpolation gives the desired coefficients.
+
+On a nonsquarefree input the true parent carries additional information.
+For \(g=(U-1,n)\), set \(d=gn/(g^L,n)\); then \(\rad(n)\mid d\mid n\).
+At \(p^a\parallel n\), \(a\ge2,\ p>h\), the probability of seeing only
+one power in \(d\) is at least
+\((1-1/p)2^{h-1}/(2^{h-1}+p)\). The smaller primes can be supplied by
+trial division and every repeated prime satisfies \(p\le\sqrt n\).
+The gcd of \(O((1+\sqrt n/2^h)\log(L+1))\) independent corrected divisors
+therefore gives \(\rad(n)\) with high constant probability. For the
+unsaturated numerical gcd of one quadratic difference the same proof
+works: \(f(U)-f(U^2)=U(1-U)(U+U^2+A)\); at a coincident field
+the last factor is a unit with probability \(1-1/p\), independently
+of the next digit of \(U\).
+
+A single field-equality mask suffices for a different purpose at an
+intermediate count. For a squarefree semiprime \(p<q\), set
+\(h=\lceil\log_2\sqrt n\rceil\). The coincident-parent odds
+\(u_p^h/(p-2)\) are bounded below by a positive constant while the
+corresponding odds at \(q\) are bounded above. The first assertion
+uses \(u_p^h\ge2^{h-1}\) for \(p\ge h\) and \((5/3)^h\gg h\)
+otherwise. With constant probability the sites coincide at \(p\)
+and differ at \(q\). Given this event the first quadratic's values
+disagree at \(q\) with probability \(1-(2q-1)/q^2\ge4/9\), so the
+reported mask is a proper factor. For any number of distinct bases the
+same argument compares the least prime to a second at
+\(h=\lceil\log_2 p_{\min}\rceil\). Trying \(1\le h\le L\) and testing
+the returned divisor gives verified factor recovery if every such mask
+can be sampled at the target cost. The polynomial sampler above
+addresses \(h=L\). Exact enumeration on \(9,15,25,45\) compared
+63,386 unit-parent and coefficient pairs and 14,780 coefficient
+marginals at \(h=1,2,3,L,2L\). For odd moduli through 511 all
+2,303 complete complementary bands recovered their candidates; 2,303
+intentionally incomplete lists returned only certified primes.
+
+\paragraph{An unbiased estimate of the equal-target failure probability.}
+Write \(F=1-M(h)=1-\prod_{p\mid n}(1-e_p)\), where
+\(e_p=a_p/(u_p^h+p-2)\), and take \(L\le h\le C L\) with fixed \(C\).
+For one uniform unit \(V\), trial-factor \(J=(V-1,n)\) and return
+\[
+ Z=1-\prod_{p\mid J}\bigl(1-(p-1)e_p\bigr),\qquad
+ \operatorname{Var}(Z)=
+ \prod_{p\mid n}\bigl((1-e_p)^2+(p-2)e_p^2\bigr)-(1-F)^2.
+\]
+Each prime is included independently with probability \(1/(p-1)\).
+Taking first and second moments proves \(\mathbb E Z=F\) and the variance
+formula; the expected trial count is \(O(1+\sum p/(p-1))\). At
+\(p\le\sqrt n\), \(u_p^h\ge p^2\): for \(p\ge7\) use
+\(h\ge1+2\log_2 p\), \(1+2\log_2 p\le p\) and Bernoulli's inequality;
+\(p=3,5\) follow by direct substitution. At most one larger prime
+can give a negative factor inside the product, so \(Z\ge0\).
+
+For \(n=pq\) with \(p<q\le Bp\), put \(X=\sqrt n\), \(G=q-p\),
+and let \(F_0=1-(1-e(X))^2\), evaluating the same rational expression
+at \(X\) in \(\mathbb Q(\sqrt n)\). The relative variance of \(Z\) is
+asymptotic to \((p^3+q^3)/(p+q)^2\). A more accurate deterministic
+control is
+\[
+ F\asymp 2^{-h}X,\qquad F-F_0\asymp 2^{-h}G^2/X .
+\]
+For the second estimate put \(p=Xe^{-t},q=Xe^t,\ r=2^{-h}\). Expanding
+the numerator and denominator of \(r^{-1}e(x)\) at \(x\asymp X\)
+gives \(x+h/2-4-rx^2+O((h+1)^2/X)\), with the same error after one
+or two \(x\,d/dx\) derivatives. This follows by expanding
+\((1-1/(2x))^{-h}\) to first order and
+\((1+r(x-2)(1-1/(2x))^{-h})^{-1}\) to first order.
+Consequently the second \(t\)-derivative of \(r^{-1}F\) is
+\(2X\cosh t+O(1+(h+1)^2/X)\). Integrating the even function from
+zero and using \(G=2X\sinh t\) proves the estimate and its sign
+for sufficiently large balanced inputs.
+
+An all-input estimator in \([0,1]\) uses the divisor windows already
+proved in this article. In \(2^j\le p<2^{j+1}\), partition the full
+band into \(A_j=2^{j-\lfloor j^2/L\rfloor}\) blocks of width
+\(2^{\lfloor j^2/L\rfloor}\). For each rank \(1\le r\le L\) use
+independent Poisson thinning on the block addresses with parameter
+\(\pi_j=1/A_j\) if the block contains an \(r\)-th prime divisor and
+zero otherwise. List and primality-test the divisors only inside a
+proposed window; inspect the sole block directly when \(A_j=1\).
+Thus all native primes receive independent proposals of probabilities
+\(\pi_j\ge2^{-1-L/4}\), even when two primes lie in one block.
+At \(h=L\), use independent complementary-address proposals of
+probabilities \(e_p=b_p(1-1/p)^2\), treating small primes directly.
+The union has independent flags of known probabilities
+\(\rho_p=1-(1-\pi_j)(1-e_p)\). If \(\mathcal I\) is the returned set,
+\[
+ Z_{\rm win}=1-\prod_{p\in\mathcal I}(1-e_p/\rho_p),\qquad
+ \mathbb E Z_{\rm win}=F,\qquad
+ \operatorname{Var} Z_{\rm win}\le 2^{1+L/4}\sum_{p\mid n}e_p^2.
+\]
+The range follows from \(\rho_p\ge e_p\). Expose one flag at a time:
+in each martingale difference, the product of the other factors or
+their conditional means has absolute value at most one. Its variance
+contribution is bounded by \(e_p^2/\rho_p\). For \(F\le1/2\) use
+\(\sum e_p\le-\log(1-F)\le2F\); for \(F>1/2\) use the bounded range.
+This gives relative variance \(O(n^{1/4})\) and polynomial expected
+work per draw with the divisor-window routine. On balanced semiprimes
+a nonzero return occurs with probability \(\Theta(n^{-1/4})\) and
+already exposes a proper divisor. This numerical-power bound leaves
+the quarter-subexponential scalar problem open.
+
+For any public test exposing the two factors with probability \(\pi\)
+computable on a hit, return \(F_0\) on a miss and
+\(F_0+(F-F_0)/\pi\) on a hit. Its variance is exactly
+\((F-F_0)^2(\pi^{-1}-1)\). The divisor windows proved above give
+a test with \(\pi\asymp_B \sqrt X/G\) for \(G\gg\sqrt X\): at each
+dyadic distance from \(\lfloor X\rfloor\), select one uniform block
+among the full shell's consecutive blocks of width
+\(2^{\lfloor j_0^2/L\rfloor}\asymp_B\sqrt X\), where
+\(j_0=\lfloor\log_2\max(2,\lfloor\lfloor X\rfloor/B\rfloor)\rfloor\).
+Clip the chosen block to the allowed operands, then split at dyadic
+operand boundaries and use the divisor-window algorithm. Test distance
+zero separately. The inclusion probability of \(p\) is the reciprocal
+of the number of blocks in its original shell; clipping keeps this
+probability intact. The estimator has bounded relative variance through
+\(G=O(n^{9/20})\). Over this range \(F_0\) alone already has relative
+error \(O(G^2/X^2)\); the random correction gives exact unbiasedness.
+For \(h=L\) and \(G/\sqrt X\to\infty\), the all-miss error exceeds
+any fixed multiple of \(1/n\), so this empirical-mean scheme requires
+\(\Omega(1/\pi)\) independent trials at that finer tolerance. The
+finite tests enumerated every unit in 22 modulus/count cases, checked
+2,424 unit proposals for the modular-power gcd and squaring-ladder
+variant, and compared the control with exact-prime inputs on six balanced
+pairs at two counts using 90-decimal-digit arithmetic.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
