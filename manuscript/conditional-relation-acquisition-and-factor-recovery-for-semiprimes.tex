@@ -9497,6 +9497,46 @@ and 69,898 conditional field cells. Direct cyclotomic arithmetic
 checked exact independence for 12,007 blurred-address and native-residue
 pairs across eleven composite moduli.
 
+\paragraph{One native sign on a shorter progression.}
+For one observation on \(X=a+dj\), \(0\le j<m\), a Gauss sum
+reduces the expected cost further. Put \(R=\lceil n^{1/4}\rceil\),
+\(L=\lceil\log_2(2n)\rceil\), and require \(\gcd(d,n)=1\).
+For the least prime divisor \(p\), the filled sign has mean
+\(m^{-1}\sum_{j<m}\chi_p(a+dj)\). Completing the sum and pairing
+opposite frequencies bounds its contribution at frequency
+\(1\le h\le(p-1)/2\) by \(\sqrt p/(mh)\). Output a fair sign
+unless an independent public ticket opens with probability
+\(G=\min(1,2RL/m)\). On the open branch factor \(n\) and sample a
+single Fourier term by choosing a dyadic frequency interval uniformly
+and then an index inside it. Dividing that term by its proposal
+probability and by \(G\) yields a bounded sign mean when \(G<1\).
+A certified trigonometric comparison implements the corresponding
+coin exactly. At \(G=1\), sample the index directly.
+
+For a raw sign, a separate dyadic divisor search emits the exact zero
+probability before sampling a nonzero sign. Write \(F(n)\) for the
+expected cost of complete factorization. Up to polynomial factors in
+the written length, the total expected cost is
+\(1+R/m+G F(n)\). Thus \(m\ge n^{1/4+\varepsilon}\) yields polynomial
+expected bit time for every fixed \(\varepsilon>0\). The output
+keeps the index hidden. A second public periodic measurement can be
+retained through its nonnegative Fourier likelihood. For an interval
+mask of density \(\delta>0\) modulo \(P\), a dyadic proposal costs
+polynomial work in \(\log P\) and \(1/\delta\), plus the complete
+factorization cost on a branch of probability
+\(O(\min(1,RL\log(2P)/(m\delta)))\).
+For a weighted observation with Fourier envelope \(A\), the mixed
+character-sum bound on balanced semiprimes gives bias at most
+\(A n^{-1/48+o(1)}\) for \(m\ge n^{1/4-o(1)}\).
+\href{https://arxiv.org/pdf/1404.1677\#page=5}{Heath-Brown and Pierce,
+Theorem~1.4}.
+
+The finite controls checked 408 progressions, 6,540 genuine Fourier
+terms, and 69,200 terms away from the nearest frequency in the masked
+tests. All 32 seeded filled draws on a 239-bit composite used the
+fair branch. The test used FLINT for practical factorization and
+certified real balls for spectral comparisons.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
