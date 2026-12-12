@@ -9387,6 +9387,42 @@ fixture a blind decoder used 127,962 supplied directions at 121 arms
 and verified the cofactor. On an 88-bit fixture it also corrected three
 deliberately false arms by continued fractions. The known factors
 generated the directions and graded the result.
+
+\paragraph{Retaining a multiplicative mark on a common shift.}
+Let \(p\) be the least prime divisor of an odd composite \(n=pq\).
+At a prime \(\ell\equiv3\pmod 4\), \(\ell\ge7\), \(\ell\nmid n\),
+write \(\chi\) for its quadratic character. Draw \(a\) uniformly among
+units and \(t\) uniformly from \(\chi(t)=-\chi(n)\), independently.
+Conditioning on a prescribed \(u=t/a^2\) in that coset leaves \(a\)
+uniform. For written nonzero square ratios \(R_i\), consider
+\(F_i=\chi((a+p)(a+R_i t q))\), with a fresh fair sign at each zero.
+Writing \(y=a/p\) gives the public raw value
+\(B_i(y)=\chi(y(1+y)(1+nuR_i y))\). Drawing a uniform unit \(y\)
+therefore samples the whole unmarked bank on the unfactored input.
+
+At one ratio the physical mark \(J=\chi(a)\) is a fair sign independent
+of all repeated readings. The two zero sites have opposite characters,
+and the complete quadratic sum gives
+\(\sum_{y\ne0}\chi(y)B_i(y)=0\). Together these identities cancel all
+mixed sign moments, for both even and odd repetition counts. At two
+distinct ratios the public integer
+\(K=\sum_{y\ne0}\chi(y)B_1(y)B_2(y)\) has \(\ell-4\) nonzero
+summands, so \(K\) is odd. The joint moment
+\(\mathbb E[J F_1 F_2]=\chi(p)K/(\ell-1)\) recovers the local character
+with \(O(\ell^2\log(2/\alpha))\) independent samples at error
+probability \(\alpha\). Conversely, knowing \(\chi(p)\) supplies the
+mark on every ratio by setting \(J=\chi(p)\chi(y)\).
+
+One choice of Jacobi modulus makes the entire marked bank available
+on every odd composite in expected polynomial bit time.
+Take \(D=4n-1\). For every \(p\mid n\), quadratic reciprocity gives
+\((p/D)=(-D/p)=1\). Draw \(y\) among units modulo \(D\), evaluate
+the same raw formulas with Jacobi symbols, and return \(J=(y/D)\).
+At a separately prescribed prime \(\ell\), acquisition of
+\(\chi_\ell(p)\) remains conditional. Exact known-factor checks covered
+207 one-ratio conditional laws, 4,164 two-ratio laws with 556,896
+zero-fill records, and seven choices of the neutral modulus.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
