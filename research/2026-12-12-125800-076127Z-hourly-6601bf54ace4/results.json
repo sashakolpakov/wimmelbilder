@@ -1,0 +1,45 @@
+{
+  "auxiliary": {
+    "auxiliary_rank_comparisons": 177474,
+    "clipped_blocks": 69,
+    "combined_native_tables": 7,
+    "last_multiple_brackets": 45,
+    "nested_strip_checks": 6633
+  },
+  "large": [
+    {
+      "bits": 405,
+      "clipped_blocks": 17,
+      "cutoffs": 12,
+      "jumps": 4
+    },
+    {
+      "bits": 405,
+      "clipped_blocks": 22,
+      "cutoffs": 12,
+      "jumps": 4,
+      "removed_by_overlap_guard": 4
+    },
+    {
+      "bits": 410,
+      "clipped_blocks": 16,
+      "cutoffs": 14,
+      "jumps": 5
+    },
+    {
+      "bits": 398,
+      "clipped_blocks": 1,
+      "cutoffs": 6,
+      "jumps": 1
+    }
+  ],
+  "small": {
+    "clipped_blocks": 2558,
+    "jump_cutoffs": 474,
+    "known_factor_choices": 718,
+    "mean_comparisons": 14660,
+    "moduli": 190,
+    "overlapping_choices": 72,
+    "removed_by_overlap_guard": 44
+  }
+}
