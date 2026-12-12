@@ -1,0 +1,11 @@
+# Independent whole mathematical review
+
+Reviewed 2026-12-12 by arithmetic_support_structure. Source: `/Users/sasha/rumor/conditioning-polynomial-observations-at-modular-powers.md`, 9390 bytes, 49 lines, SHA-256 `7789c2b302e505b61444757aae0da9fe5165297d9c54dd7733bc436b36fec9b2`.
+
+PASS. I read the full source and independently checked the randomly selected gcd factoring lemma. Prime selection is independent with probability a_p=1/m_p for the exponent image index. The ordinary gcd separates a pair at rate at least half the larger selection probability except when both probabilities are one; the 2-primary ladder gives rate at least one half in that case. Summing pair waiting times before averaging the initial selection gives the stated O(L^2) expected round bound, including a whole-modulus initial selection. The claim is correctly unconditional over that initial draw, rather than an efficient factoring claim for an arbitrary supplied candidate.
+
+The power-image occupancy weights keep the field size p in the likelihood and use image size m_p only in occupancy. Deterministic coverage by the lcm exponent, proposal/thinning independence, and the large-image rejection bound all check. Every proposed prime is processed locally even after rejecting its coincidence flag; that condition is essential and is present. Only never-proposed primes enter the final composite no-collision rejection.
+
+The local parent sampler is exact: the representative is uniform on its fiber, independent multiplication by Z^m_p generates the full kernel uniformly, and independently lifted parent digits are consistent with the actual powered addresses. Conditional likelihood depends only on the reductions modulo p, so uniform higher coefficient digits are correct. On the remaining modulus unit Vandermonde interpolation and the reverse zero-filled evaluation sampler give the full posterior. No primitive root, factorization of p-1, or unpriced power-root operation is required.
+
+This review is proof-only. It introduces no arithmetic target runs, numerical experiments, or new publication changes. The source correctly distinguishes independent CRT parent coordinates from a shared two-point or atom choice.
