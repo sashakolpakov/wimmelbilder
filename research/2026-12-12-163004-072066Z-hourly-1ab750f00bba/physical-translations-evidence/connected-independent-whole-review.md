@@ -1,0 +1,5 @@
+# Independent whole-source and executable review
+
+I read the complete 10,486-byte translated-rank paper SHA-256 58c37c04a3904b5b74c52dcdccf63404fc50a9718f0d98443ab4dd2db9ca2dd6. The signed shifts, reciprocal-overlap correction, ordered native gate and both joint laws pass. At a prescribed first angle the step m(s−1) is a unit modulo s by the pad promise, so the single selected carry restores the original common index. The maximum extra grid atom is at most 3/p, which pays for each selected-cardinality envelope. The first-site comparison on a prescribed fine first interval and the larger shift both have the stated scope.
+
+I also inspected the unconditional executable, including the common rational mesh and thinning by the unreduced overlap count. Three separate fresh FLINT-enabled Python replays yielded original result digests c21ff2e45fc57826f8b2dd46495f6642d2b430d5979863f26b6badfecdcfca25, 3d534ea4ec100311f56137aa103abe3e215ed7f76cfe403161eca1a38fabe9a9 and b320d742107213ddbef72af695bce72a5c758dc59aa7f5c0c933e74e1d7b3f93. The final 1,024 unconditional calls and the 24 conditioning-endpoint checks agree with the appended paragraph. No correction requested.

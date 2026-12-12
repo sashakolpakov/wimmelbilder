@@ -8840,6 +8840,175 @@ lengths and number of cuts times
 On 96 conditioned draws with public row \((1,2)\), 72 were resolved
 by ticket clearance and 24 by exact repair.
 
+\paragraph{Two broad common-rank probabilities.}
+Put \(q=n/p\), where \(p\) is the least prime of the composite
+\(n\) and \((n,6)=1\). At the native input let \(x,y\) be the two
+full integer sites. For \(A=[3x-y]_n\), the single interval has
+probability
+\[
+ P_1=\Pr\{1\le A\le(n-3)/2\}
+ =\tfrac12-\tfrac2n-\frac{2}{n(p-1)}.
+\]
+Indeed, \(A=[pT+2W]_n\), with \(T\) uniform modulo \(q\)
+independently of \(W=I-J\). Reflecting \(I,J,T\) makes \([A+1]_n\)
+symmetric under negation. It avoids zero, since \(2W+1\) is odd
+of absolute value less than \(p\). The boundary mass at
+\(A=0\) is \(1/(qs)\). An unbiased estimate of \(P_1\) is
+\(1/2-2G/n\), where \(G\) counts uniform residue draws through the
+first \(u\ge q\). For positive \(u\), this last comparison uses
+trial division through \(\lfloor(n-1)/u\rfloor\), at logarithmic
+expected cost. Absolute error \(O(N^{-1-\delta})\) on every
+\(N=n^e\), with fixed \(e>1/\delta\), suffices to recover \(p\)
+by rounding the inverse of the baseline residual after scaling by
+\(N/2\).
+
+At \(m=nC\) with an odd least-prime-preserving \(C\ge5\), put
+\(A=[3x-y]_m\) and \(B=[n(x-y)]_m\). The full \(v=B/n\) is
+uniform modulo \(C\); given \(v\), the previous index becomes
+\(T=v+Cj\) with \(j\) uniform modulo \(q\). For
+\(1\le v\le(C-3)/2\) the common offset \(pv+2W\) lies strictly
+between zero and \(pC/2\), so exactly \((q+1)/2\) indices give
+\(2A<m\). Hence
+\[
+ P_2=\Pr\{2A<m,\ n\le B<n(C-1)/2\}
+   =\frac{C-3}{4C}\left(1+\frac1q\right).
+\]
+For \(C=n\), absolute error \(1/(16n)\) recovers \(p\) by rounding
+\(4n^2\widehat P_2/(n-3)-n\). The full \(B\) together with a
+written interval label of \([kA+\ell B]_m\), for \((k,n)=1\), is
+itself exactly sampleable in polynomial expected bit time, including
+when an attainable \(B\) is prescribed. Given \(v,W\), the mark
+is a translated equally spaced \(q\)-point grid. A common ticket
+near a cut has probability \(O(K/\sqrt n)\) for \(K\) cuts,
+which pays for trial division and exact triangular-weight averaging
+on the repair branch. Direct physical enumeration checked both
+masses and 5,834 conditional fibers.
+
+There is a stronger two-row report at \(C=n^2\). The difference
+between the phases of \([(1+n)A]_m\) and \(A\) equals
+\((pv+2W)/C\bmod1\). An eight-bin label on each phase determines
+this difference to within \(1/8\). Prescribing
+\(v_j=\lfloor C/2^j\rceil\) places it within
+\(3\sqrt n/(2C)\) of \(p/2^j\); the next bit of \(p\) is then
+decided by the nearer of two phases half a turn apart.
+The two marginals are covered by the preceding sampler.
+For \(v\) near \(aC/d\) with \(p\bmod d=r\) known, the joint
+labels are also accessible: compare a uniform angle and its shift
+by \(ar/d\) to their cuts, and repair only inside collars of
+width \(1/\lfloor\sqrt n\rfloor+
+(|v-aC/d|+1)\lceil\sqrt n\rceil/C\).
+The price up to polynomial bit factors is
+\(1+\min(\sqrt n,(|v-aC/d|+1)n/C)\).
+
+Even prescribing \(v\) can be dispensed with by requesting more
+rows on a single rank. Set \(C=n\) and return \(v\) and the eight-bin
+labels for \(A\) and \([(1+n2^j)A]_{n^2}\),
+\(0\le j\le L=\operatorname{bitlen}(n)\). Their midpoint differences
+approximate \(2^j[A]_n/n\) to within \(1/8\) on the circle.
+At each downward step choose the nearer preimage under doubling:
+the correct one lies within \(1/16+1/8<1/4\) of the new
+observation, and the alternatives are half a turn apart.
+The final error is at most \(2^{-L}/8\), recovering \(r=[A]_n\).
+Put \(S=\lfloor\sqrt n\rfloor\). The list of \(2\le d\le S\) with
+\([dv-r+S]_n<2S+1\) contains \(p\), since
+\(r=[pv+2W]_n\). For \(d\ne p\), admission requires
+\((d-p)v\) to be within \(2S\) of zero modulo \(n\).
+As \(v\) is uniform, this has probability at most
+\((4S+\gcd(d-p,n))/n\), so the expected list size is at most six.
+Two Euclidean floor sums count the list in an interval; bisecting
+intervals with nonzero counts gives a verified divisor in polynomial
+expected work. All 448 factor-generated joint reports in the
+decoder test succeeded, including 64 on the 239-bit input.
+
+\paragraph{A numerical residue given an odd congruence class.}
+Return to a preserving pad \(m\) coprime to \(n\) and the frame
+\(A=[3x-y]_m,\ B=[n(x-y)]_m\). The full numerical \(B\) given
+\(A\equiv a\bmod t\) is exactly sampleable for an odd period
+\(1\le t<m/2\), even when \(t\nmid m\). Write \(C\) for the
+number of admitted residues and \(m_0=tC\). Complete the ranges of
+the two independent triangular components \(I,J\) in blocks of
+length \(t\). Unless both fall in incomplete end blocks,
+\(W=I-J\) is uniform modulo \(t\), so
+\(Z=[A-2W]_{m_0}\) is uniform on the auxiliary ring. The two-end
+probability is at most \((t-1)^2/[s(s-1)]\), which a retained
+ticket can resolve in \(O(1+t)\) expected trial divisions.
+On the complete branch propose a uniform physical image
+\(b=[qZ]_m\). When its circular distance from zero exceeds
+\(2n\), the preimage lies farther than \(p+t\) from either end.
+There \(A=Z+2W\) lies inside the original class and \(B=b\).
+The remaining proposals, including the size difference
+\(|m-m_0|<t\), require explicit native reconstruction with
+probability \(O(\min(1,n/m))\). Thus the expected cost is
+\(1+t+\min(1,n/m)F(n)\) up to polynomial bit factors, for a
+least-prime routine of expected cost \(F(n)\). A certified
+\(P_0\le p\) with \(P_0>2t+3\) instead gives
+\(1+\min(1,t^2/P_0^2+n/m)F(n)\). At a 239-bit balanced input,
+32 prescribed 100-bit-period classes produced full residues
+without calling that routine.
+
+\paragraph{Localized first coordinates and a sharp second bin.}
+In the same coprime-pad frame choose \(t\mid m\) and localize
+\(A\) by setting it to a public center plus the sum of \(k\)
+independent integers uniform below
+\(tD\), where \(D=\lceil2m/(t\lfloor\sqrt n\rfloor)\rceil\).
+Add to \(B\) the sum of \(k\) independent uniform noises below
+\(nt\). One exact joint draw returns \(A\bmod t\), the full noisy
+second residue, and the bin of the original \(B\) at \(T\) prescribed
+cuts. Each block contributes a uniform integer in an interval of
+length \(qtD\ge2m\); a complete period makes the noisy output
+uniform. When this output lies near a cut, forcing the modular
+residue in one complete block restores the original sharp bin on
+the same draw. The expected cost of the least-prime calls is
+\(O(\min(1,2^{-k}+(1+T)knt/m)F(n))\), plus polynomial arithmetic.
+
+A separate sparse admission has an equally direct joint sampler.
+For \((T,n)=1\) and \(m\ge16nT\), center one first window at
+each \(\lfloor mj/T\rfloor\), with radius
+\(\lfloor m/(16nT)\rfloor\). Rounding \(TB/m\) then gives
+\(v=qj\bmod T\) throughout the admitted support. A uniform \(v\)
+and an independent offset give the full second index and the first
+index's gcd with \(T\). At \(T=4n+1\), reciprocity also gives
+the first Jacobi symbol from \(v\). Supplying the numerical unit
+\(j\) as well would return \(q=vj^{-1}\bmod T\).
+Exact checks covered 614,876 localized tuples and 50,680
+window-index cases.
+
+\paragraph{Small translations of the physical rank.}
+On an unfactored \(n\) coprime to six, take any list of pads
+\(m_i\) preserving the least prime \(p\). From a common rank
+\(U\), translate each observation to
+\(U_i=\{U+t_i/(m_i n)\}\) with signed integers \(t_i\).
+For the first and second sites, indexed by \(c=1,3\), the
+unreduced physical increment is
+\(\lfloor z+t_i-ct_i/p\rfloor\), where
+\(z=\{m_i(n-cq)U\}\). Let \(A=4\sum_i|t_i|\).
+When \(p>A\), the increment differs from \(t_i\) on an interval
+of the fine phase of length \(c|t_i|/p\). To sample all changes
+jointly, open a gate of probability \(A/p\) by testing divisors
+through \(\min(\sqrt n,A/Z)\) for one uniform ticket \(Z\).
+On opening, choose an event with weight \(c|t_i|\), draw the
+original rank conditioned on that interval, and keep its complete
+vector with probability equal to the reciprocal number of events
+it satisfies. Every point in the union then has its original mass.
+Rejection returns the reference vector. Testing through \(A\) first
+handles \(p\le A\) directly. The expected number of trial
+divisions is \(O((1+A)\log(2n))\).
+
+With the original first angle prescribed, all second-site changes
+remain jointly accessible at the same cost up to constants. Each
+fine phase is a rotated \(s\)-point grid, and
+\((3|t_i|+3)/p\) bounds its carry probability for nonzero shifts.
+On opening the gate, count the eligible consecutive grid indices,
+correct the proposal weight by their exact mass, and invert the
+known congruence to obtain the one common native index.
+At pad \(n\) a shift of \(1/n^2\) makes the first-site
+increment \(\lfloor\{nX\}+1-1/p\rfloor\). A prescribed first
+residue at pad \(n^3\) can place \(\{nX\}\) strictly between
+\(1/(b+1)\) and \(1/b\); the shifted first mark then tests
+\(p>b\). A binary search using those conditional observations
+would recover \(p\). Direct checks covered 85,342 shared-rank
+atoms, 1,024 unconditional draws and 576 conditional draws.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

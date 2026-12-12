@@ -1,0 +1,174 @@
+{
+  "recovered": [
+    [
+      25,
+      2
+    ],
+    [
+      77,
+      3
+    ],
+    [
+      899,
+      4
+    ],
+    [
+      1517,
+      5
+    ],
+    [
+      2021,
+      5
+    ],
+    [
+      103823,
+      8
+    ]
+  ],
+  "rows": [
+    {
+      "atoms": 118,
+      "n": 25,
+      "overlapping_atoms": 0,
+      "paid_repair_test": false,
+      "patterns": 27,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 120,
+      "n": 25,
+      "overlapping_atoms": 0,
+      "paid_repair_test": false,
+      "patterns": 27,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "atoms": 320,
+      "n": 77,
+      "overlapping_atoms": 0,
+      "paid_repair_test": false,
+      "patterns": 41,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 320,
+      "n": 77,
+      "overlapping_atoms": 0,
+      "paid_repair_test": false,
+      "patterns": 52,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "atoms": 5616,
+      "n": 899,
+      "overlapping_atoms": 1216,
+      "paid_repair_test": true,
+      "patterns": 50,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 5616,
+      "n": 899,
+      "overlapping_atoms": 958,
+      "paid_repair_test": true,
+      "patterns": 44,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "atoms": 8840,
+      "n": 1517,
+      "overlapping_atoms": 1495,
+      "paid_repair_test": true,
+      "patterns": 45,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 8840,
+      "n": 1517,
+      "overlapping_atoms": 1168,
+      "paid_repair_test": true,
+      "patterns": 44,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "atoms": 12640,
+      "n": 2021,
+      "overlapping_atoms": 1848,
+      "paid_repair_test": true,
+      "patterns": 46,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 12640,
+      "n": 2021,
+      "overlapping_atoms": 1436,
+      "paid_repair_test": true,
+      "patterns": 42,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    },
+    {
+      "atoms": 15136,
+      "n": 103823,
+      "overlapping_atoms": 2033,
+      "paid_repair_test": true,
+      "patterns": 45,
+      "shifts": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "atoms": 15136,
+      "n": 103823,
+      "overlapping_atoms": 1576,
+      "paid_repair_test": true,
+      "patterns": 43,
+      "shifts": [
+        -1,
+        1,
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Independent exact controls for two scalar identities
+
+December 12, 2026. Freeze this protocol before executing the new checks. Use rough odd composites `25,35,49,55,77,125,143,175,221,245,323,343,385`, including prime squares, higher prime powers, a repeated native component and more than two native primes. Known factorization is grading data, not an acquired scalar oracle.
+
+For every native `n`, obtain its least prime `p` by a separate grading trial factorization, put `q=n/p`, and compute the original common-rank law on the two divisor intervals `[q,n)` and `[3q,n)`. Enumerate every rank atom using the least common multiple of the two interval lengths and the two literal floors. Form `A=[3x-y]_n` and `Z=[A+1]_n`. Verify exact symmetry of the complete Z histogram under negation, absence of mass at zero, `Pr(A=0)=2p/(n(p-1))`, and `Pr(2<=Z<=(n-1)/2)=1/2-2p/(n(p-1))`.
+
+For the same native inputs, set `C=n`, `N=n*C`, and use the original two physical divisor intervals `[q*C,N)` and `[3q*C,N)` with one rank. Enumerate all exact rank atoms, form `D=y-x`, `W=x+((p-1)/2)D-N`, `T=[-D]_(q*C)`, `v=[T]_C`, `A=[3x-y]_N`, and `B=[n(x-y)]_N`. Check on every atom the identities `A=[pT+2W]_N` and `B=[nT]_N`. For every eligible `v` and W separately, check that the conditional fraction `2A<N` is `(q+1)/(2q)`. Also check the aggregate conditional event `1<=v<=(C-3)/2` in the original physical measure and its exact admission probability `(C-3)/(2C)`.
+
+Retain exact integer numerators and denominators. Report total physical atom counts and complete per-fixture rational results. Do not use the triangular law to generate any rank atom. The finite checks concern forward identities only: no scalar supplier, rare-event estimator, factor acquisition benchmark, manuscript revision, or Git action is claimed.
