@@ -1,0 +1,147 @@
+[
+  {
+    "N": 10805027,
+    "donor_root": 255305,
+    "donor_reference": 255305,
+    "donor_d": 9,
+    "donor_omega_roots_mod_d_squared": [
+      4,
+      78
+    ],
+    "original_donor_limitation": "this solver consumes one synchronized point and public helper labels only",
+    "rectangles": 12,
+    "target_ideal_keys_computed": 336,
+    "donor_ideal_keys_computed": 2,
+    "matching_buckets": [
+      [
+        [
+          81,
+          -7,
+          33349
+        ],
+        2,
+        1
+      ],
+      [
+        [
+          81,
+          7,
+          33349
+        ],
+        2,
+        1
+      ]
+    ],
+    "row_and_column_generators": [
+      {
+        "b": 181278273844331,
+        "v": 205,
+        "channel": "crossed",
+        "C": 1999447519822032494620983334445496455877258303505782446929,
+        "h": 5659348,
+        "t": 741341716087583809207005816534331916965337759793001941521,
+        "donor_t": 78,
+        "generator": [
+          -298635574518329494667031843144,
+          164189580021918385171481431
+        ],
+        "root": 8154786,
+        "gcds": [
+          3659,
+          2953
+        ],
+        "split": true
+      },
+      {
+        "b": 181278274112459,
+        "v": 1178,
+        "channel": "left",
+        "C": 424265296751714989135737158473,
+        "h": 2247555,
+        "t": 374543050872801621689646149484,
+        "donor_t": 78,
+        "generator": [
+          -2885769790829295,
+          -3104163966017
+        ],
+        "root": 6927416,
+        "gcds": [
+          3659,
+          2953
+        ],
+        "split": true
+      },
+      {
+        "b": 181278273844331,
+        "v": 205,
+        "channel": "crossed",
+        "C": 1999447519822032494620983334445496455877258303505782446929,
+        "h": 5659348,
+        "t": 1258105803734448685413977517911164538911920543712780505409,
+        "donor_t": 4,
+        "generator": [
+          298471384938307576281860361713,
+          164189580021918385171481431
+        ],
+        "root": 2650241,
+        "gcds": [
+          2953,
+          3659
+        ],
+        "split": true
+      },
+      {
+        "b": 181278274112459,
+        "v": 1178,
+        "channel": "left",
+        "C": 424265296751714989135737158473,
+        "h": 2247555,
+        "t": 49722245878913367446091008990,
+        "donor_t": 4,
+        "generator": [
+          -2888873954795312,
+          3104163966017
+        ],
+        "root": 6927416,
+        "gcds": [
+          3659,
+          2953
+        ],
+        "split": true
+      }
+    ],
+    "direct_comparisons": 672,
+    "direct_principal_matches": 4,
+    "direct_informative_matches": 4,
+    "informative_rectangles": [
+      [
+        181278273844331,
+        205
+      ],
+      [
+        181278274112459,
+        1178
+      ]
+    ]
+  },
+  {
+    "N": 2775475883,
+    "donor_root": 181630994,
+    "donor_reference": 181630994,
+    "donor_d": 111,
+    "donor_omega_roots_mod_d_squared": [
+      2653,
+      9669
+    ],
+    "original_donor_limitation": "this solver consumes one synchronized point and public helper labels only",
+    "rectangles": 2,
+    "target_ideal_keys_computed": 56,
+    "donor_ideal_keys_computed": 2,
+    "matching_buckets": [],
+    "row_and_column_generators": [],
+    "direct_comparisons": 112,
+    "direct_principal_matches": 0,
+    "direct_informative_matches": 0,
+    "informative_rectangles": []
+  }
+]
