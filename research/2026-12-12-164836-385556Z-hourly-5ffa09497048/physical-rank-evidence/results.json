@@ -1,0 +1,145 @@
+{
+  "carriers": [
+    0,
+    1,
+    -1,
+    1208925819614629174706179,
+    -680564733841876926926749214863536422919
+  ],
+  "cases": [
+    {
+      "C": 11,
+      "joint_atoms": 218,
+      "lift_atoms": 220,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 25,
+      "p": 5,
+      "physical_atoms": 222,
+      "rank_bins": 3
+    },
+    {
+      "C": 11,
+      "joint_atoms": 228,
+      "lift_atoms": 220,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 25,
+      "p": 5,
+      "physical_atoms": 232,
+      "rank_bins": 16
+    },
+    {
+      "C": 13,
+      "joint_atoms": 286,
+      "lift_atoms": 364,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 35,
+      "p": 5,
+      "physical_atoms": 366,
+      "rank_bins": 3
+    },
+    {
+      "C": 13,
+      "joint_atoms": 294,
+      "lift_atoms": 364,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 35,
+      "p": 5,
+      "physical_atoms": 376,
+      "rank_bins": 16
+    },
+    {
+      "C": 11,
+      "joint_atoms": 473,
+      "lift_atoms": 616,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 49,
+      "p": 7,
+      "physical_atoms": 616,
+      "rank_bins": 3
+    },
+    {
+      "C": 11,
+      "joint_atoms": 484,
+      "lift_atoms": 616,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 49,
+      "p": 7,
+      "physical_atoms": 628,
+      "rank_bins": 16
+    },
+    {
+      "C": 13,
+      "joint_atoms": 540,
+      "lift_atoms": 1144,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 77,
+      "p": 7,
+      "physical_atoms": 1144,
+      "rank_bins": 3
+    },
+    {
+      "C": 13,
+      "joint_atoms": 538,
+      "lift_atoms": 1144,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 77,
+      "p": 7,
+      "physical_atoms": 1156,
+      "rank_bins": 16
+    },
+    {
+      "C": 17,
+      "joint_atoms": 947,
+      "lift_atoms": 1700,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 125,
+      "p": 5,
+      "physical_atoms": 1702,
+      "rank_bins": 3
+    },
+    {
+      "C": 17,
+      "joint_atoms": 946,
+      "lift_atoms": 1700,
+      "max_baseline_collar": [
+        1,
+        1
+      ],
+      "n": 125,
+      "p": 5,
+      "physical_atoms": 1712,
+      "rank_bins": 16
+    }
+  ],
+  "joint_atoms": 4954,
+  "lift_atoms": 8088,
+  "physical_atoms": 8154,
+  "scope": "Exact physical and conditional-lift distributions; no factoring benchmark."
+}

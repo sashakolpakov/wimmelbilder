@@ -9009,6 +9009,28 @@ residue at pad \(n^3\) can place \(\{nX\}\) strictly between
 would recover \(p\). Direct checks covered 85,342 shared-rank
 atoms, 1,024 unconditional draws and 576 conditional draws.
 
+\paragraph{The physical rank and two bounded-rotation rows.}
+For a preserving pad \(C\) coprime to \(n\), the full residue
+\(r=[A]_C\) is uniform and independent of the triangular offset \(W\).
+All rows \((1+nh)A\) have normalized angles \(A/(nC)+hr/C\bmod1\).
+Given \(r,W\), couple \(A/(nC)\) to a uniform angle within \(1/q\).
+The conditional interval for the fine part of the production rank
+and a fair choice between two lifts half a turn apart then restore
+that same rank. For \(K\) written row boundaries and \(b\) rank bits,
+this gives an exact joint sampler. It uses full factorization with
+probability \(O(\min\{1,(K+2^b)/\sqrt n\})\).
+
+At any prescribed \(v=B/n\) and preserving \(C\ge n\), a fixed
+\(c=\operatorname{round}(C(\sqrt5-1)/4)\) gives an exact joint draw
+of the bins of \(kA\) and \((k+nc)A\) in expected polynomial bit time
+for \(\gcd(k,n)=1\). Fibonacci blocks bound the discrepancy of the
+relative rotation over \(W\), uniformly in \(v\). A continued fraction
+for \(v/C\) instead selects a carrier that keeps the rows nearly
+aligned; its exact sampler has expected polynomial cost at \(C=n^2\).
+On the native-size pad \(C=n\), joint eight-bin reports of the two
+neighboring high rows \(1+nc\) and \(1+n(c+1)\) at prescribed binary
+addresses would recover the least prime when \(n>144\).
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

@@ -1,0 +1,3 @@
+# Predeclared adaptive near-diagonal control
+
+Add an exact Euclidean-convergent reference for C=n². For n=25,35,49,77,125, check every v in [0,C) satisfies 1<=c<=ceil(sqrt(C)) and centered cv residue no larger than ceil(sqrt(C)). At prescribed cells v=0, nearest C/2, nearest C/4, C−1 and a generic v fixed by seed, run at least 100 small sampler calls and grade their retained rank and W against actual joint binning. On the published 239-bit input try 32 such calls at arbitrary random v with a counter stopping any real native search. Keep separate from the registered golden controls and report any failure. All calculations integer or rational.
