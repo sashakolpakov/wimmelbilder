@@ -1,0 +1,7 @@
+# Direct checks of linear slices
+
+Before computing the totals, freeze the following finite tests. All comparisons use exact integer or rational arithmetic, with factor lists used only for the independent reference formulas.
+
+1. On 9, 15, 25, 27, 45, and 77 use every unit coefficient a and every physical t. Enumerate all pairs lying on the slice y²−az²=1−t² by an exact binary-form histogram. Compare all local valuation formulas and, at every regular t, the factorable conditional count.
+2. On 15, 45 and 105 use the list of all one-tag panels and the two-tag panels from the first five units in each position. Fix rotations (1,0), (1,1), (1,2), omitting precisely the nonunit norms. At t=0 compare the conditional marginal times n both to the ratio of actual point counts over every mask and to the signed reciprocal kernel-divisor sum. Count the odd- and even-support rank-one cases where a rotated coordinate detects the divisor. Independently check the one- and two-axis primitive-pair ticket probabilities, and the complete set of Haar norm multiplicities.
+3. Check the free-coefficient singular joint at every point of the squarefree fixtures 15, 35, and 77. For n=m² with m=15,21,45, enumerate the singular triples on the local full powers by grouping the congruence for a into its exact linear solution count, and combine these tables by CRT. Check the depth weights and each proper-gcd success bound against the exact resulting distribution. This is a verification of the distributions rather than a timing test of Adleman–Estes–McCurley.
