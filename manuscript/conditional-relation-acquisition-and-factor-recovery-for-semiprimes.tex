@@ -589,6 +589,23 @@ modulo each prime power $\ell^a\Vert\Phi_j(p)$. As $p^j=1\bmod
 \ell^a$, the factor with $t$ equal to that order contains
 $\ell^a$. This proves $\Phi_j(p)\mid E_B$ on that arithmetic class.
 
+For independent uniform primes $p,q\in[X,2X]$, one can bound the
+frequency of obtaining such a multiple from polynomial values at $N=pq$.
+Put $Q=(\log X)^{1/4}(\log\log X)^{3/4}$. Fix in advance integer
+polynomials $H_i$ whose count, total degree and total coefficient bit
+length are at most $\exp(O(Q))$. Even given all prime factors of the
+nonzero $H_i(N)$ and all primes through $\exp(O(Q))$, the probability
+that their union contains every prime divisor of some $\Phi_j(p)$ or
+$\Phi_j(q)$ with $j\le\exp(O(Q))$ is at most
+$\exp(-\Omega(\sqrt{\log X}))$. Selection among the $H_i$ may use $N$.
+The proof fixes $p$ to count large shared prime divisors by congruences
+on $q$, and bounds the joint contribution of the small primes by
+Brun--Titchmarsh and a moment estimate. The same bound applies to the
+exceptional inputs on which any listed scalar-shift test in
+$R[X]/(X^r-1)$, with unit target, $r\le\exp(O(Q))$ and polynomial data
+in $N$ of these sizes, attains proper-resultant-gcd probability
+$\exp(-KQ)$ or greater for a fixed $K>0$.
+
 \section{Arithmetic input for norm equations}\label{sec:arithmetic}
 
 In the remaining sections all finite coordinates use their canonical
