@@ -1083,6 +1083,92 @@ give a factor with probability $1/2$ by comparing the two roots.
 The shared denominator supplies the two original edges and leaves
 the independent comparison open.
 
+\subsection{Uniform products at sampled elliptic addresses}
+
+Let $G=((\mathbb Z/N\mathbb Z)^\times)^2$ denote the subgroup of
+unit squares. After fixed small-prime trial division, an expected
+polynomial bit algorithm for odd $N$ produces 24 records with
+\[
+ x_i^2+y_i^2=1,\qquad (c_ix_i)^2+z_i^2=1,\qquad
+ P_i=(c_i^2x_i^2,c_i^2x_i y_i z_i)
+\]
+on $V^2=U(U-1)(U-c_i^2)$, with all coordinates in these two
+circle equations and $c_i^2-1$ units. The address
+$H=\prod_i(1-x_i^2)$ is exactly uniform on $G$.
+Given every $c_i,x_i$ and signed $P_i$, the retained $\prod_i y_i$
+is uniform among all native roots of $H$
+\cite{haarelliptic}.
+
+For $p\mid N$, the raw $y_i^2$ is uniform on the nonzero squares
+whose complements are nonzero squares modulo $p$, with all higher
+lifts uniform. A Jacobi-sum bound shows that its 24-fold product
+has relative pointwise error at most $p^{-4}/4$ from uniformity
+for $p\ge53$. One uniform $U\bmod N$ generates independent events
+$p\mid U$ across the native primes. Trial-divide $\gcd(U,N)$ and
+thin each event with probability $p^{-3}$. Only on the resulting
+$p^{-4}$ tickets need one compute exact local convolution counts.
+Rejecting whole banks with the resulting rational probabilities
+removes the residual bias in polynomial expected work. All these
+decisions depend on the squares. The simultaneous signs of $y_i,z_i$
+remain hidden at every native prime power.
+
+For $T=\lfloor\sqrt N/4\rfloor$, another rejection returns distinct
+primes $T/2<a<b\le T$ congruent to $3\bmod8$ with $H=a/b\bmod N$.
+They are uniform among pairs in the same native squareclass, and
+$b\prod_i y_i$ gives a uniform root of $ab$ conditional on the
+pair and public bank. Cauchy--Schwarz applied to the squareclass
+populations gives acceptance $\gg1/\log^2N$ on every sufficiently
+large residual input. An eligible primitive pair is shortest up
+to sign in $a\equiv Hb\bmod N$ and can be found by Gauss reduction.
+
+There is a joint version for the products of $x_i^2$ and $1-x_i^2$
+from the same rows. Group rows in pairs, writing $s=x_1^2$,
+$t=x_2^2$, and require $s-t$ to be a unit. The Jacobian of
+$(s,t)\mapsto(st,(1-s)(1-t))$ has determinant $s-t$,
+so every supported pair of endpoints has uniform higher lifts.
+After trial division through 4096, 52 independent paired blocks,
+a character bound and a local correction with $p^{-8}$ tickets
+give exact Haar measure on $G^2$.
+Publishing $c_i$ and the signed $P_i$ retains independent uniform
+roots of the two products. At each prime power the signs of
+$x_i,y_i$ are free and their product fixes the sign of $z_i$
+\cite{jointelliptichaar}. In an exact check modulo $53^2$, the 66
+reduced block endpoints lifted to $185{,}394$ endpoints, each with two
+ordered preimages. Taking $z_i$ from just the first row of each
+block also gives a third jointly uniform square with an independent
+private root.
+
+For fixed $d\ge2$, combine these banks and test their $d$ square
+outputs for representations $a_i/b\bmod N$. There is a fixed
+$c_d>0$ such that at height $T=\lfloor c_d N^{d/(d+1)}\rfloor$
+the filter returns distinct primes $a_1,\ldots,a_d,b$ in
+$(T/2,T]$, all $3\bmod8$, with independently uniform roots of the
+$d$ fractions. It samples uniformly from the compatible ordered
+prime tuples having a unique integer representation of the ratio
+vector in this box. This subset contains at least half of the
+compatible tuples for all sufficiently large residual $N$.
+Fixed-dimensional integer programming tests uniqueness
+\cite{jointelliptichaar}. For $d=2$, dividing the two roots fixes a
+root on the third edge. An independent third square agrees with
+that quotient address with probability exactly $1/|G|$ after the
+two-edge filter.
+
+A single elliptic point suffices for two prime ratios at the
+smaller height $T=\lfloor\sqrt N/4\rfloor$ when $\omega(N)$ is
+bounded, including every sufficiently large semiprime after
+small-prime exits. Using the circle $x^2+y^2=2$ gives a point
+on $V^2=U(U-2)(U-2c^2)$. The address $x^2$
+is uniform among unit squares with $2-x^2$ also a unit square.
+Gauss reduction finds a candidate $a/b=x^2\bmod N$. Test
+whether $a<b<\ell=2b-a$ are all primes in $(T/2,T]$ congruent
+to $3\bmod8$. A positive relative density of the prime pool has
+one native squareclass, so the relative three-term progression
+theorem gives acceptance $\gg_{\omega(N)}(\log N)^{-3}$.
+The accepted progression is uniform among eligible triples.
+The two roots $x,y$ of $a/b,\ell/b$ are independently uniform
+conditional on the triple and signed point. Their quotient fixes
+the third edge of the triangle \cite{primeprogressionroots}.
+
 \subsection{A cyclic elliptic reading at its own seed}
 
 Let $L=\lceil\log_2(2N)\rceil$. After trial division through $L^3$
@@ -1791,5 +1877,17 @@ research note, 12 December 2026.
 \emph{Factoring from unit bits of fixed elliptic central binomials},
 12 December 2026.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/a341e3de0b6e8444423fd79764562d8b624d2da8/research/2026-12-12-012553-021228Z-hourly-f662a9b334cb/factoring-from-unit-bits-of-fixed-elliptic-central-binomials.md}{Archived source and proof}.
+\bibitem{haarelliptic} Semiprime Research Project,
+\emph{Exact Haar products of elliptic complements and half-size prime pairs},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/22f6e8b64bbc865b9577cdb5a14b06af71617826/research/2026-12-12-014626-656879Z-hourly-e90c19ea99ce/exact-haar-products-of-elliptic-complements-and-half-size-prime-pairs.md}{Archived source and proof}.
+\bibitem{jointelliptichaar} Semiprime Research Project,
+\emph{Joint elliptic square products and prime stars at every odd modulus},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/b57336795bd99d68e589e77cb0d10c756cf395c2/research/2026-12-12-015237-693492Z-hourly-b16a2ed0ca34/joint-elliptic-square-products-and-prime-stars-at-every-odd-modulus.md}{Archived source and proof}.
+\bibitem{primeprogressionroots} Semiprime Research Project,
+\emph{Two independently signed square roots from three primes in arithmetic progression},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/5fe9d8930ac60f84e372b447541e9e9ecc45e89c/research/2026-12-12-015329-437524Z-hourly-6ea307bf1666/two-independent-square-roots-from-three-primes-in-arithmetic-progression.md}{Archived source and proof}.
 \end{thebibliography}
 \end{document}

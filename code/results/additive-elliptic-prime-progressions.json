@@ -1,0 +1,52 @@
+{
+  "finite_prime_checks": [
+    {
+      "prime": 53,
+      "addresses": 13,
+      "records": 624,
+      "rows_per_address": 192
+    },
+    {
+      "prime": 59,
+      "addresses": 15,
+      "records": 840,
+      "rows_per_address": 224
+    },
+    {
+      "prime": 61,
+      "addresses": 15,
+      "records": 840,
+      "rows_per_address": 224
+    }
+  ],
+  "composite_checks": [
+    {
+      "N": 100160063,
+      "T": 2501,
+      "prime_pool": 43,
+      "triples": 2,
+      "example": [
+        1427,
+        1619,
+        1811
+      ],
+      "joint_root_pairs": 16,
+      "distinct_signed_records": 1,
+      "different_fiber_pairs_splitting": 8
+    },
+    {
+      "N": 106185481,
+      "T": 2576,
+      "prime_pool": 43,
+      "triples": 5,
+      "example": [
+        1291,
+        1459,
+        1627
+      ],
+      "joint_root_pairs": 16,
+      "distinct_signed_records": 1,
+      "different_fiber_pairs_splitting": 8
+    }
+  ]
+}
