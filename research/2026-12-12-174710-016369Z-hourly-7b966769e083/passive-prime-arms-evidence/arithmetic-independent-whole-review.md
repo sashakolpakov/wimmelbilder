@@ -1,0 +1,13 @@
+# Independent whole-proof review
+
+Reviewer: arithmetic-support agent. Date: 2026-12-12. Public-clear mathematical review receipt.
+
+PASS for `one-passive-bit-for-factoring-with-a-corrupted-prime-index.md`, 11,593 bytes, SHA-256 `f0ef1a2a3dae78e4a61c03743f8fc895e5fe00644a64b2b5db866fa433b2c826`. I read the complete final source, including the last j=0 correction. No correction is requested.
+
+The physical-to-continuous coupling and the 64/p cut-error bound are sufficient. The exact clean prediction advantage on an odd prime arm is 1/6-1/(6 ell^2); the stated pretrial and minimum arm size leave the claimed margin. Clipping the empirical histogram at the true cell cap preserves deficits even when the index distribution is corrupted. The resulting subprobability advantage, fraction of useful arms, and candidate threshold all have sufficient slack.
+
+For each nonzero additive Fourier index, Parseval bounds the squared norm of the permuted normalized transform by one. The DC coefficient of the odd half-interval sign function is 1/ell, and its vector contribution is at most 1/sqrt(ell). The displayed Minkowski bound, candidate-list cap, and polynomial search over candidate residues follow. The lattice index is at most P^A, the coefficient scaling contributes n^(D0(D0+1)/2), and the determinant test safely dominates the LLL and evaluation factors. Its stated sufficient integer stopping condition has ample slack. Partial agreement therefore forces an exact integer root at q. This is a reduction from approximate generation; it does not acquire that generator.
+
+The j=0 paragraph is correct as finalized. The angle has magnitude less than one half before reduction, and bit zero occurs exactly for W<=0. Reflection sends W to -1-W and pairs W<=-1 with W>=0. Since Pr(W=0)=1/s, the exact bit-zero probability is 1/2+1/s = 1/2+2/(p-1). The comparison against a ticket above one half uses the threshold p<=1+2/D; equality is a null event for the uniform ticket. Dyadic gap probabilities pay the increasing divisor scans, including the terminal full scan. Replacing fair bits by this exact kernel on j=0 removes exactly (1/(sK)) sum(1/ell) from the full-law TV distance.
+
+I inspected the numerical protocol, release-scope clarification, one-bit replay explanation, and saved one-bit JSON. The manuscript's 1,048,576 records, 1,024 arms, 22,005,306 scored residues, 4,096 direct checks, two incorrect arms, margin 0.108949, and 21st-convergent recovery agree with those files. I did not independently rerun the numerical FFT census in this review. The manuscript correctly limits that experiment to the specified small corruption and distinguishes its one-winner continued-fraction decoder from the near-1/6 list-and-lattice theorem.
