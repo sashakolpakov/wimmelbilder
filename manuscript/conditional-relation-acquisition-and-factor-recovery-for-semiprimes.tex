@@ -3788,6 +3788,50 @@ filtered-law check on seven inputs covered all 56 prefixes. The largest
 error against the complete mean was \(10/48033\).
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/8483ba2841959c6f14bee3181d81fb7ec4fecde5/research/2026-12-12-080406-318231Z-hourly-9551260808a4/a-single-factored-jacobi-numerator-in-the-identity-class.md}{Single factored numerator, signed estimates and finite tests}.
 
+A single prime also gives the threshold with an exact square background.
+Using the effective prime-counting bound in
+\href{https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf}{Corollary~1.2 of the fixed zero-free half-plane paper},
+take \(s\) uniformly among primes \(s\equiv1\bmod 4N\) in \((Y,2Y]\),
+with \(Y=A(N+2)^{48}\) for a sufficiently large effective constant \(A\).
+Uniform progression proposals and primality testing cost expected
+polynomial bit work. On \emph{all} integers \(1\le x\le\sqrt N\),
+including even ones, the complete residue mean of \((x/s)\) is the
+indicator that the squarefree part of \(x\) divides \(N\). The prime
+progression estimate controls the total prefix error. Each ordinary
+square contributes one in every draw, so the exact subtraction is
+\(\lfloor\sqrt y\rfloor\), and the least prime supplies the first
+remaining unit jump. The normalized Fourier coefficients at nonzero
+\(k\) are \((k/s)/\sqrt s\). A constant-error estimate of the real
+one-sided low-frequency mean in the identity class remains the missing
+input. \href{https://github.com/sashakolpakov/wimmelbilder/blob/053f73c72afbb521c2352d431aa9db62c5602596/research/2026-12-12-081144-851935Z-hourly-0659ab93413d/one-prime-legendre-prefix-means-in-the-identity-class.md}{One-prime source, Fourier conventions and checks}.
+
+For a longer prefix \(T=(N+2)^K\), choose a uniform unit \(r\bmod N\)
+and prescribe \(s\equiv r\bmod N\), \(s\equiv1\bmod4\), at prime
+height \(A(N+2)^{48(K+1)}\). The conditional prefix mean \(M(r)\)
+satisfies \(M(r)=\sqrt T\,F(r)+O(1+2^{\omega(N)})\), where
+\(F(r)=\prod_{p\mid N}(1+(r/p)/\sqrt p)\). For any fixed
+\(\delta>0\), take \(K=\lceil10/\min(\delta,1/2)\rceil\).
+A procedure with mean absolute error \(O(T^{1/2-\delta})\) and mean
+work \(L_N[1/4,O(1)]\) over classes and its own randomness for each
+input would recover all prime factors at that work scale. Walsh
+coefficients of \(\log F\) on a random Boolean cube isolate the values
+\(\operatorname{atanh}(p^{-1/2})\), from which integer rounding recovers
+\(p\). For the computable subproduct \(F_B\) on known primes \(p\le B\),
+quadratic orthogonality gives the exact root mean square error
+\[
+ \bigl(\mathbb E_r|F-F_B|^2\bigr)^{1/2}=
+ \left[\prod_{\substack{p\mid N\\p\le B}}(1+p^{-1})
+ \left(\prod_{\substack{p\mid N\\p>B}}(1+p^{-1})-1\right)\right]^{1/2}.
+\]
+Trial division to \(B\ge2\lceil\log_2(N+2)\rceil\) consequently
+achieves mean absolute error \(O(\sqrt T\log N/\sqrt B+N+1)\) on the
+original prefix, at \(O(B\,\operatorname{poly}(\log N))\) work for
+fixed \(K\). This gives a subpower saving at the target work scale. Also,
+\(2\mathbb E_r\log F(r)=\log(\varphi(N)/N)\); at \(K=12\), estimating
+\(\mathbb E_r\log(M(r)/\sqrt T)\) to absolute error \(1/(100N)\)
+would recover the integer totient.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/ad1d5cd412420f6937ab3a7d926add041e6b8c41/research/2026-12-12-081424-110045Z-hourly-5b959337ddb8/square-root-accuracy-for-long-legendre-prefix-means.md}{Long-prefix accuracy and recovery from random classes}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
