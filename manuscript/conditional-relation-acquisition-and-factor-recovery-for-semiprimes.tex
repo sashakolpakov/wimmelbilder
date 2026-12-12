@@ -6947,6 +6947,155 @@ root. Test the integer roots by the exponent ladder. Work is polynomial
 in the written lists and bit lengths. Producing lists with this
 agreement remains a separate requirement.
 
+\subsection{Sieved pairs in a short product interval}
+
+Let \(X=\lfloor\sqrt n\rfloor\), let \((M,n)=1\), and fix a unit
+\(a\bmod M\). Consider integer pairs with
+\[
+ X\le u<2X,\quad n\le uv\le n+XH,\quad
+ u\equiv a,\quad v\equiv n/a\pmod M .
+\]
+Require \((u,v)=1\) and require both coordinates to have no prime
+divisor at most \(z\). An exact sampler chooses \(u\) uniformly in
+its progression and uses \(J=1+\lceil H/M\rceil\) equally likely
+positions for \(v\) starting at the first admissible lift above or
+equal to \(n/u\). Reject out-of-range products and failed gcd or
+sieve tests. Each retained pair occurs once. Sampling \(u\) from
+the entire interval and rejecting nonunits gives the pooled law.
+If there are \(T\) proposal tickets and \(C\) retained pairs, switch
+to a scan with uniform reservoir selection after \(T\) unsuccessful
+trials. Empty cells terminate, and for \(C>0\) the expected number
+of inspected tickets is at most \(T/C+T e^{-C}\le2T/C\).
+
+Put \(V=\prod_{p\le z,\,p\nmid M}(1-1/p)\). In an interval of length
+\(W\) at one unit address, the count divisible by a squarefree
+\(d\) formed from sieve primes is \(W/(Md)+O(1)\).
+The dimension-one fundamental lemma, at level \(z^s\), therefore
+gives rough count \((WV/M)(1+O(s^{-s/2}))+O(z^s+1)\).
+Apply it first in the vertical interval of length \(XH/u\), then
+use partial summation for the horizontal weight \(1/u\).
+For any surviving \(u\), each of its at most
+\(\log(2X)/\log z\) distinct prime divisors excludes at most
+\(H/(Mp)+1\) partners through coprimality. Hence each cell has
+\[
+ C_a=(\log2)\,XH V^2/M^2\,(1+O(\eta)),\qquad
+ \eta=s^{-s/2}+\frac{M(z^s+1)}{HV}
+      +\frac{\log(3X)}z+\frac{M\log(3X)}H .
+\]
+Here \(1\le H\le X/8\) and \(\eta\) is sufficiently small.
+Taking \(z\ge\log^2(3X)\), a large fixed \(s\), and
+\(H\ge Mz^{s+1}\) allows \(M,z,H\) all to fit the quarter-scale
+budget. Expected proposals are \(O(V^{-2})\) per address; the pooled
+law has the additional factor \(M/\varphi(M)\).
+The estimate \(T\mathbf1_{\rm accept}\) is unbiased for \(C_a\);
+relative precision \(\delta\) and failure \(\alpha\) cost
+\(O(V^{-2}\delta^{-2}\log(2/\alpha))\) raw proposals.
+For the sieve weights used here see
+\href{https://kurlberg.github.io/eprints/2dscar.pdf\#page=9}{Kurlberg,
+Lester and Rosenzweig, Theorem 2.2}.
+
+For balanced \(n=pq\), fixing one of the \(O(1)\) multiples of a
+native prime in either coordinate leaves \(O(HV/M)\) possible partners.
+The probability of a proper gcd in a conditional draw is therefore
+\(O(M/(XV))\), uniformly in the address. At \(M=\ell\) prime the
+pooled guess \(n+1-u-v\bmod\ell\) equals \(\varphi(n)\bmod\ell\)
+precisely if \(u\equiv p\) or \(q\). Each sum has at most two
+addresses, so resampling until \(k_\ell\) distinct guesses have
+appeared covers the true residue with probability \(O(k_\ell/\ell)\):
+until \(k_\ell\le c\ell\) the removed mass is at most one half, and
+larger sizes satisfy the bound directly. For fixed sizes at primes
+in \([Y,2Y]\) this gives \(\mathbb EG=O(B_0/Y)\) in the notation
+above. With independent lists a weighted Chernoff bound makes the
+probability of crossing \(4\sqrt{AB_0}\) at most \(e^{-c'A}\) for
+\(B_0\ge A\) and large \(n,Y\). Indeed applying it to
+\(G/\log_2(2Y)\) gives an exponent bounded below by a constant
+times \(At\log(cY/t)/\log(2Y)\), where
+\(1\le t=\sqrt{B_0/A}=O(Y/\sqrt A)\). This concerns the specified
+list generator and sufficient agreement test.
+
+Two enumeration orders agreed on 1,396 finite address tables.
+At \(n=150235091,\ M=31,\ z=13,\ H=512\), all 30 addresses were
+populated. Of 4,932 retained pairs, seven gave a proper gcd and
+one had product \(n\). A separate check of the executable enumerated
+3,198 proposal tickets for 424 conditional and pooled laws, including
+203 empty supports, and forced 337 outputs through its fallback.
+\subsection{What local totient predictions retain on balanced prime pairs}
+
+For a population comparison, draw \(p,q\) independently from the primes
+in two fixed disjoint intervals of lengths comparable to \(X\) inside
+\([cX,CX]\). Write \(n=pq,\ L=\ln X,\ Q=L^{1/4}(\ln L)^{3/4}\).
+Use natural logs in this subsection. For every chosen odd prime
+\(\ell\le Y\), a terminating rule observes \(n\bmod\ell\) and
+adaptively queries further residues of \(n\). Assume that the lcm along
+any transcript for this \(\ell\) is at most \(e^H\), with
+\(H\ge\ln(2Y)\). At each leaf the rule supplies a space \(V_\ell\) of
+score vectors on \(\mathbb F_\ell\) of dimension at most \(r\).
+Prepare \(K\) such collections before the draw, then permit selection
+of a collection and of any vectors in its spaces using the full input.
+
+For the chosen vectors write
+\[
+ \Gamma=\frac{|\sum_\ell w_\ell(\varphi(n)\bmod\ell)|^2}
+               {\sum_\ell\|w_\ell\|_2^2/\ln\ell}.
+\]
+An all-zero family has score zero. For \(w_\ell=(\ln\ell)\mathbf1_{S_\ell}\)
+this is \(G^2/B_0\). Let \(b=\ln(2Y)\) and
+\(S=\sum_\ell(\ln\ell)/(\ell-1)\) over the chosen primes.
+For \(z>0\) and integer \(t\ge1\) with \(tH\le L/2\),
+\[
+ \Pr\{\sup\Gamma\ge z\}
+ \le C_1 K L^2\,e^{C_2r S/b}\,t!\,(b/z)^t .
+\]
+To see this, let \(h_\ell(a)\) be the squared norm of the projection
+of the coordinate vector \(e_a\) onto the observed leaf space. It
+lies in \([0,1]\) and sums to at most \(r\) over that field.
+Cauchy--Schwarz bounds \(\Gamma\) by
+\(\sum_\ell(\ln\ell)h_\ell(\varphi(n)\bmod\ell)\).
+A \(t\)-th moment monomial involves a joint transcript of modulus
+\(M\le\sqrt X\) determined by the transcript. The probability of
+any pair of unit classes there is at most \(O(L^2)/\varphi(M)^2\):
+each progression has \(O(X/M)\) integers and the
+\href{https://dlmf.nist.gov/27.2.E3}{prime number theorem} gives
+\(\gg X/L\) primes per input interval.
+Compare all leaves with two independent Haar units on the common
+multiple of their moduli. Conditional on the product class, the first
+unit \(u\) stays Haar, with independent coordinates at the distinct
+auxiliaries. The residue \(n+1-u-n/u\) has at most two preimages
+per field value. Thus the moment, including repeated indices, is
+bounded by \(O(L^2)\) times the same moment for independent Bernoulli
+variables of means \(\min(1,2r/(\ell-1))\) weighted by \(\ln\ell\).
+Their exponential moment at \(1/b\) is at most \(e^{C_2 rS/b}\),
+which gives the displayed inequality after taking a union over collections.
+
+For \(H,\ln K=O(Q)\) it follows that
+\(\Pr(\sup\Gamma\ge c_0L)\le\exp(-\Omega(L/H))\) for fixed \(c_0>0\)
+and \(r=o(L/H)\), or \(r=o(Lb/H)\) in a single dyadic band.
+Use \(S=O(b)\), respectively \(O(1)\), and \(t=\lfloor cL/H\rfloor\)
+for small fixed \(c\). An elliptic rule computing \([n]P\) on a
+short Weierstrass curve defined from \(n\bmod\ell\) meets the local
+hypothesis: the additional modulus is its group order, at most
+\(2\ell+1\).
+
+A different test applies to an unrestricted integer gap guess
+\(d=d(n)\), \(|d|\le n\). List \(n+1-s\bmod\ell\) over the
+solutions of \(s^2=4n+d^2\bmod\ell\). Every correct prime divides
+\((p-q)^2-d^2\). Unless this integer is zero its absolute value
+is at most \(n^2\), so \(G^2/B_0\le G\le2\ln n\). If it is zero,
+the integer square root of \(4n+d^2\) gives the actual factor sum.
+
+For a finite comparison, 32 pairs were generated by independent
+prime rejection in \([2^{47},5\cdot2^{45})\) and
+\([7\cdot2^{45},2^{48})\), with seed 20261212. At each of 464 primes
+in \([4096,8192]\), the predictor received \(n\) alone and converted
+up to two nonzero operand candidates \(u\) into \(n+1-u-n/u\).
+The fixed operands \(1,2\) gave nine correct lists among 14,848
+addresses. Using \(x([n]P)+1,x([n]P)+2\) on
+\(y^2=x^3+(n\bmod\ell)x+1\), \(P=(0,1)\), gave seven, with the
+fixed rule at singular curves or infinity. The two candidates
+\(\lfloor\sqrt n\rfloor,\lfloor\sqrt n\rfloor+1\) gave five;
+this rule can use information outside the local hypotheses.
+Across all rules and inputs the largest ratio to the sufficient
+list-agreement threshold was \(0.00594750\).
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
