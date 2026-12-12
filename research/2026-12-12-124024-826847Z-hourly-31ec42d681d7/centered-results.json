@@ -1,0 +1,31 @@
+{
+  "centered_grid_cases": 54,
+  "maximum_floating_discrepancy": "1.05e-15",
+  "single_modulus_pads": [
+    {
+      "b": 88,
+      "complex_variance_lower_bits": 1912,
+      "grid_bits": 1923,
+      "k": 3,
+      "modulus_bits": 3843,
+      "native_bits": 1757
+    },
+    {
+      "b": 143,
+      "complex_variance_lower_bits": 3112,
+      "grid_bits": 3124,
+      "k": 4,
+      "modulus_bits": 6247,
+      "native_bits": 2855
+    },
+    {
+      "b": 291,
+      "complex_variance_lower_bits": 6346,
+      "grid_bits": 6364,
+      "k": 6,
+      "modulus_bits": 12727,
+      "native_bits": 5810
+    }
+  ],
+  "small_lattice_cases": 350
+}
