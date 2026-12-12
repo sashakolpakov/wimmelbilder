@@ -1,0 +1,37 @@
+{
+  "close_fixtures": [
+    {
+      "branch": "close",
+      "factor": 101,
+      "n": 10403
+    },
+    {
+      "branch": "close",
+      "factor": 1009,
+      "n": 1028171
+    }
+  ],
+  "complex_periodic_terms": 18,
+  "constant_odd_fixtures": 2,
+  "large_planted": {
+    "absolute_small_trace_promised": false,
+    "candidates": [
+      "618970019642690137449562111"
+    ],
+    "evaluations": 742,
+    "excluded_interval_candidates": [],
+    "n": "1427247692705959880439315947500961989719490561",
+    "n_bits": 150,
+    "u": "3273390607896141870013189693161926504542369911252385237216444865367504980951909859872718842473795585959082889131731624355095379547716692261386005991857",
+    "v": "3273390607896141870013189696827599152216642046043064789483291368096133796404674554883270092325904157150886684127560071009217256545885393053328527589376",
+    "verified_divisor": "618970019642690137449562111"
+  },
+  "rational_contractions": 2,
+  "small_counts": {
+    "ambiguous zero-containing evaluations": 48,
+    "charted integer signs": 18144,
+    "exact zero ties": 48,
+    "small spectra": 224
+  },
+  "small_evaluations": 11104
+}

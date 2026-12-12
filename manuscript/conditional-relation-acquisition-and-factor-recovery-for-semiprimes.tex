@@ -10080,6 +10080,44 @@ and \(2^{64}\) in the prescribed packet. These are counts of
 distinct labels; the multiplicity of their paths is a separate
 quantity.
 
+\subsubsection*{Small signed traces at prime indices}
+
+Let \(n=pq\) for distinct odd primes \(p<q\), and let
+\(s_k=\operatorname{tr}(A^k)\) for a supplied integer matrix \(A\).
+Frobenius on the eigenvalues gives
+\(s_n+s_1\equiv s_p+s_q\pmod n\). Suppose a supplied \(h\ge1\)
+makes every nonzero eigenvalue of \(A^h\) positive real.
+Under the promise \(\lvert s_p+s_q\rvert\le B\), a deterministic
+algorithm either gives a verified factor or proves that all positive
+indices coprime to \(h\) have the same computable trace. Its bit
+cost is polynomial in the dimension, the numerical period \(h\),
+the coefficient bit lengths, \(\log(2+B)\), and \(\log n\).
+On each unit class \(k=t+hj\), the trace is a sum of real
+exponentials with positive bases. The largest contributing base is
+at least two unless the trace is constant on unit classes.
+Normalizing by that base, successive differences give intervals of
+monotonicity. A polynomial in the forward shift bounds the length
+of any run of small values. This permits binary search for the few
+individual indices that need a gcd check, even when the search
+encounters an exact zero.
+
+For a single nonreal quadratic conjugate pair,
+\(s_k=2\rho^k\cos(k\theta)\). Outside a short interval of close
+factors, a small prime-index sum forces \(q\theta/\pi\) near a
+half-integer. After the constant and finite-order cases are
+handled, \(2q\) occurs as a continued-fraction denominator of a
+certified approximation to \(\theta/\pi\). The argument also
+applies to a unique dominant conjugate pair with nonzero real
+part and a supplied separation in modulus, with its numerical
+inverse charged to the search. The finite sign chart checked
+18,144 signs, including 48 zeros. Of 4,032 quadratic test cases,
+512 had a truthful centered lift and six of those had a phase of
+infinite order. At \(n=35\), trace \(-1\) and determinant \(2\)
+gave prime traces \(-11\) and \(13\), so the lift was \(2\).
+A separate planted 150-bit example checked recovery from a close
+angle. A construction guaranteeing small informative integer
+lifts on general inputs remains open.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

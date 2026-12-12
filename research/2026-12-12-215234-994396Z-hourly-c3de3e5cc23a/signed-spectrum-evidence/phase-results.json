@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "close": 8,
+    "constant": 504,
+    "nontorsion truthful lifts": 6,
+    "positive-power class checks": 360,
+    "quadratic pairs": 4032,
+    "small certified angles": 80,
+    "truthful centered small lifts": 512
+  },
+  "large_planted_phase": {
+    "absolute_small_trace_promised": false,
+    "method": "continued fraction",
+    "n_bits": 150,
+    "u_bits": 601,
+    "v": "10530467723362659054861705388152735194050349123894803790414015096092303584982555689854423690469569483665393440918684388708073779410167390145781856264910839",
+    "verified_divisor": "618970019642690137449562111"
+  },
+  "small_nontorsion_example": {
+    "det": 2,
+    "modular_reading": 2,
+    "n": 35,
+    "observed_integer": 2,
+    "p": 5,
+    "q": 7,
+    "trace": -1
+  },
+  "truthful_cycle": {
+    "dimension": 103,
+    "factor": 103,
+    "n": 10403,
+    "prime_traces": [
+      0,
+      206
+    ],
+    "reading": 206
+  }
+}
