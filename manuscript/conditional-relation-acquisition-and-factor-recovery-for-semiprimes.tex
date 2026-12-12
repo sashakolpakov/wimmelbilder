@@ -4069,6 +4069,48 @@ supplied words, with a separate urn for each. A growing menu of
 unrelated target words incurs the product of the corresponding costs.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/cba61fb1671040dd90da3ea40345d7290acd3662/research/2026-12-12-092500-331561Z-hourly-6809169bcf37/mixed-target-words-in-shared-difference-jacobi-panels.md}{Mixed target words in Jacobi panels of one hidden difference}.
 
+\paragraph{Reading prime sizes from collision rates.}
+Let \(p\) be the least prime divisor and \(Y_k\) the chance of a zero
+Jacobi answer for the evaluation difference at observation count \(k\).
+Use the same \(\lceil\log_2 L\rceil\) uniformly prescribed unit targets
+at the beginning of each word, followed by ones, where \(L\) is the bit
+length of the modulus. After polynomial trial division, with probability
+\(\gg1/L\) only the least prime sees all positive signs. At
+\(h=\lfloor\log_2p\rfloor\), subtracting the two reciprocal rates
+cancels a sum over divisors of \(p-1\) and gives
+\[
+             2^h(Y_h^{-1}-Y_{h+1}^{-1})=p+O(L+h^2).
+\]
+Trying the dyadic bands and verifying divisors costs
+\((1+n^{1/4}\epsilon)\operatorname{poly}(L)\) outside work for
+absolute rate error \(\epsilon\le1/48\). With fresh unit-cost
+indicators, balancing sampling and the divisor search gives the
+conditional bound \(n^{1/6}\operatorname{poly}(L)\).
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/07bc32daed0bddcbc286967306fa4cd93d36ec21/research/2026-12-12-093324-547180Z-hourly-64c58b3189f2/locating-a-prime-factor-from-two-consecutive-orbit-collision-rates.md}{Locating a prime factor from two consecutive orbit collision rates}.
+
+A separate experiment uses \(h+t\) independent monic quadratics on
+one parent. Prescribe \((1,1)\) for \(h\) of them and \((1,b)\) for
+\(t\), taking a fresh uniform \(b\) per draw and normalizing the
+posterior at that target. Let \(M(h,t)\) be the chance that every
+native prime divides the first evaluation difference. Its rise past a
+fixed threshold locates the largest prime to a relative interval of
+width \(O(\log L/(t+1))\). At binary \(t\ge n^{1/4}\), an
+absolute accuracy of \(1/20\) in the mean would suffice for
+factorization with polynomial outside work. Each adjacent ratio
+\(M(h,t)/M(h+1,t)\) already has an exact coin of polynomial expected
+cost. For \(t\ge\max(\lceil n^{1/4}\rceil,1000L)\) one can thus
+return a uniform height in \([1,\lceil10(t+1)(L+1)\rceil]\) and
+the bit that its ratio coin failed. Conditional on failure, at least
+three quarters of the height distribution lies in windows from which
+a native prime can be recovered. The unconditional failure probability
+is \(O(\omega(n)/(tL))\). Efficient sampling of the conditional
+height, or evaluating the absolute mean across a long interval of
+heights, remains open. Enumeration checked 44,186 quadratic-parent
+pairs. With supplied factors, the binary-height example at \(t=2^{64}\)
+located the largest prime in a two-integer window on each of three
+inputs.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/c10e048029a4eb6bba1647cdcb062fdb6c856238/research/2026-12-12-094049-918741Z-hourly-27c520a7ecda/a-largest-prime-threshold-for-repeated-quadratic-readings.md}{A largest-prime threshold for repeated quadratic readings}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
