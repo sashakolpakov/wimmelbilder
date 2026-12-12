@@ -1,0 +1,56 @@
+# Shared target masks and a partial totient on arbitrary moduli
+
+Two conclusions apply to the same quadratic observation experiment on an unfactored odd modulus. At low observation counts there is a procedure that returns a verified factor or an exact sample of the complete bank, even for correlated random targets. The expense depends on the cost of generating a prior target word and on the number of observations. Enumerating the possible words is unnecessary. At a higher count, an explicit family of public masks sometimes singles out a proper subset of the native primes. One unmasked aligned difference would then split the input, and a single unnormalized moment of bandwidth-two reports would suffice even with repeated prime powers. The low-count algorithm and the high-count reduction leave a quantitative gap.
+
+## A factor or an exact bank for any sampleable prior on targets
+
+Write \(L=\lceil\log_2(2n)\rceil\). Handle factors of two, primes and exact prime powers first. A bank uses a common Haar unit \(U\bmod n\) and \(h\) independent monic quadratics with uniform lower coefficients. Generate a word of unit target pairs \((a_i,b_i)\) from a supplied prior independent of \(U\), the coefficients and the masks. It may depend on public inputs, and its row pairs may be correlated arbitrarily. At \(U,U^2\), respectively, condition the two independent masked readings to take these target values. Locally at \(t^e\parallel n\) multiply a unit evaluation by a Haar unit square and replace a nonunit evaluation by a fresh Haar unit. Conditioning includes the prior randomness of the target word. Either retain the resulting word or integrate it out.
+
+Let \(C=\{t\mid n:U=1\bmod t\}\), where \(t\) ranges over distinct prime bases. Relative to a uniform unit output the local field likelihood for target \(a\) at value \(y\) is \(1+\chi_t(ay)\), with \(\chi_t(0)=0\). It depends only on the field reduction. For fixed targets, the row likelihood averaged over its coefficients is one at each \(t\notin C\), since the two evaluation sites there have invertible difference. At \(t\in C\) the averaged likelihood is \(1+\chi_t(a_ib_i)(1-1/t)\). Thus all equal targets maximize the likelihood at every fixed parent. Put \(u_t=2-1/t\).
+
+Use the existing exact sampler of the entire list of independent native primes admitted with probabilities \(u_t^h/(t-2+u_t^h)\). This is precisely the \(C\)-marginal under the all-equal reference posterior. Its expected work is \(\mathcal L_{\max(3,2^h)}\operatorname{poly}(h,L)\), writing \(\mathcal L_z=\exp(C_0(\log z)^{2/3}(\log\log z)^{1/3})\) with an absolute adjustable constant for \(z\ge3\). That result uses prime-size intervals, verified partial lists and exact thinning. It includes the cost of naming the primes. [Low-count construction, paragraph beginning “For the low-count construction”](https://github.com/sashakolpakov/wimmelbilder/blob/dc8177ce314c7547819df1d8819daf3f07d9cf20/research/2026-12-12-095938-389871Z-hourly-845733da6aca/sampling-equal-target-quadratics-by-the-complementary-divisors.md) [Lenstra, Pila and Pomerance, Corollary 1.2](https://hdl.handle.net/1887/3840)
+
+For one attempt sample the reference list \(C\), then flip an independent fair coin.
+
+1. On heads, return a listed prime if the list is nonempty. Otherwise start a fresh attempt.
+2. On tails, generate one word from its prior. For each \(t\in C\), count the rows \(j_t\) with \(\chi_t(a_i b_i)=-1\). Accept with probability \(\prod_{t\in C}(2t-1)^{-j_t}\), using rational coins. Restart on rejection. On acceptance generate the bank conditional on the accepted \(C\) and word.
+
+The acceptance ratio is the likelihood of the actual word divided by the equal-target likelihood for that list. Thus the joint law of the word and \(C\), conditional on a bank return, is exactly the desired posterior. If the list is empty step 2 accepts with certainty. Writing \(b\) for the reference probability of a nonempty list, the two modes terminate with combined probability at least \(b/2+(1-b)/2=1/2\). Every listed base is a verified proper divisor under the preprocessing. Neither the acceptance rate of the targets alone nor the probability of drawing a particular word divides the running-time bound.
+
+For completeness, on the complement of the listed full prime powers choose \(U\) with both \(U,U-1\) units. Rejection from uniform residues has acceptance \(\prod_{t}(1-2/t)\ge1/(2L+1)\), by ordering the odd primes and telescoping. Generate the two field-weighted evaluations independently there. A singleton target \(a\) has the zero-site pattern of a uniform-residue ticket \(x\). Take its full zero-site powers by saturating the gcd, copy \(x\) there, and use \(a\) times the square of a fresh uniform unit on the complementary cofactor. Interpolation at \(U,U^2\) gives the monic polynomial coefficients. At each named power lift the coincident field parent uniformly. With opposite row signs the shared field evaluation is zero; with equal signs its zero mass is \(1/(2t-1)\) and its nonzero value is uniform in the sign class of \(a_i\). Generate the linear coefficient uniformly and lift the first evaluation uniformly conditional on its field value, which determines the constant coefficient. The conditional draws across native powers combine by CRT. These steps can post \(U\), the word, every polynomial, all raw evaluations and independent reporting noise with its actual generation cost.
+
+The same construction applies to adaptive fresh banks. A factor ends an attempt by the client successfully; otherwise its conditional transcript is exact at the given history. Hence a downstream success probability for a verified split is preserved or improved. At \(h=O(L^{3/8}(\log(2L))^{5/8})\) the per-bank cost is \(L_n[1/4,O(1)]\) plus polynomial overhead and the prior-generation cost. Quarter-scale many such operations and a quarter-scale prior remain within that time class. This is a factoring reduction for successful clients; the low-count bank on its own has no promised factor bias.
+
+## A high-count family with one hidden binary relation
+
+Remove primes through \(4L\) by trial division, returning a proper divisor if found. For the remaining composite write \(s=\omega(n)\ge2\). The experiment does not need \(s\) as input. Choose an integer \(d\) uniformly from \(1,\ldots,L\) and choose \(d\) independent Haar units \(g_j\bmod n\) as public tags. At each row take targets \(1,\prod_jg_j^{b_{ij}}\) where the \(b_{ij}\) are independent fair bits, drawn fresh on every row and averaged in the likelihood. The bank is normalized **at the fixed public tags**. Define the \(d\times s\) binary matrix by \((-1)^{M_{jt}}=\chi_t(g_j)\). Its entries are jointly independent fair bits under the tag setup by CRT. This matrix is used in the proof only.
+
+With probability \(1/L\) one chose \(d=s-1\). Conditional on that choice the probability of full row rank is \(\prod_{k=2}^{s}(1-2^{-k})\ge1/2\) by the elementary product bound. Conditional on full rank its one-dimensional kernel has a uniformly random nonzero indicator vector. Denote its support by \(J\). It is proper with probability at least \(2/3\).
+
+For fixed parent collision set \(C\), expand the row likelihood after averaging the coefficients, and then average the bits. Orthogonality gives exactly
+\[
+    \sum_{\substack{T\subseteq C\\ M{\bf1}_T=0}}\prod_{t\in T}(1-1/t).
+\]
+Thus on the rank event one row has likelihood \(1+c\,{\bf1}_{J\subseteq C}\), where \(c=\prod_{t\in J}(1-1/t)\ge 1-\sum_{t\mid n}1/t\ge3/4\). Set \(E=\{J\subseteq C\}\). Its prior probability is \(1/\prod_{t\in J}(t-1)\ge1/n\). After \(h=32L\) rows its failure probability is at most \(n(7/4)^{-h}\). Conditional on \(E\), the full parent is uniform on the units congruent to one modulo all primes in \(J\). The number of such parents is the integer
+\[
+    B=\frac{\varphi(n)}{\prod_{t\in J}(t-1)}
+      =\frac{n}{\operatorname{rad}(n)}\prod_{t\notin J}(t-1).
+\]
+
+There is extra independence on \(E\). To see it before averaging the coefficients, write \(Y_t=f_i(U^2)\bmod t\). Averaging the second likelihood over its binary mask leaves \(1+\prod_{t\in J}\chi_t(Y_t)\). On \(E\) all the indicated field values equal the corresponding \(f_i(U)\bmod t\). Therefore the entire integrated row likelihood depends only on the first evaluation. For fixed \(U\) the pair consisting of that evaluation and the linear coefficient \(A_i\) was independently uniform before observation. All \(A_i\) consequently remain independently Haar on the full ring, given \(U,E\) and all first evaluations. This also accounts for the higher prime-power digits.
+
+If one actual difference \(f_i(U)-f_i(1)=(U-1)(U+1+A_i)\) is posted, its gcd with \(n\) includes every prime in \(J\) on \(E\). Fix any prime \(t\notin J\). With conditional probability \((1-1/(t-1))(1-1/t)\) that prime divides neither factor in the displayed product, since \(U\bmod t\) is a Haar unit and \(A_i\bmod t\) is Haar. Thus even one such aligned difference gives a verified split with overall probability \(\Omega(1/L)\), regardless of native multiplicities. This requires access to the high-count law.
+
+There is also a smooth scalar receiver. Let \(r=5L\), \(S_i=f_i(U)\), \(Z_i=f_i(1)+e_i\bmod n\), with independent errors of mass \((1+\cos(2\pi e/n))/n\), and put
+\[
+   X=\prod_{i=1}^{r}\bigl(1+\cos(2\pi(Z_i-S_i)/n)\bigr),\qquad A=(3/2)^r-1 .
+\]
+The primitive character of \(f_i(U)-f_i(1)\) averages to zero at every parent \(U\ne1\bmod n\) on \(E\), because \(A_i\) is Haar. At numerical \(U=1\) the difference vanishes. Independence across rows and the first noise coefficient \(1/2\) thus give \(\mathbb E[X\mid E]=1+A/B\). Since \(0\le X\le2^r\),
+\[
+     \left|\mathbb E X-(1+A/B)\right|\le 2^r n(7/4)^{-32L}<1/16 .
+\]
+The comparison here is at a fixed successful tag setup. Neighboring integer candidates \(1+A/j\) for \(1\le j\le n\) differ by at least \(A/n^2>2\). An evaluation with absolute error \(1/4\) recovers \(B\) by rational comparisons.
+
+For proper \(J\), \(B\) is divisible by \(t-1\) for at least one native prime. If some other prime \(\ell\) has \(\ell-1\nmid B\), a uniform unit \(z\) satisfies \(z^B\ne1\bmod\ell\) with probability at least \(1/2\), so \(\gcd(z^B-1,n)\) splits. If all \(t-1\mid B\), write \(B=2^v b\) with \(b\) odd and test the gcds at powers \(2^j b\), \(0\le j\le v\). At two different primes the exponents of two in the multiplicative orders are independent, each with maximum atom at most \(1/2\). Distinct exponents give a proper gcd at some stage, with probability at least \(1/2\). Neither the tags' rank nor \(J\) needs to be certified before trying this procedure. For other setups skip out-of-range estimates and verify all candidate divisors. Fresh masks give expected \(O(L)\) trials per split when the scalar operation supplies the stated accuracy at each requested setup. The resulting smaller inputs are handled recursively.
+
+The low-count construction prices the complete posterior for verified factoring purposes. The scalar and difference receivers use \(32L\) rows, including for inputs with large least prime divisor. No bound in the low-count construction makes that regime quarter-scale. The distinction is between the counted amount of likelihood amplification and the cost of supplying the resulting data.
