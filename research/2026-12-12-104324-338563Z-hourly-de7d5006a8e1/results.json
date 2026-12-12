@@ -1,0 +1,42 @@
+{
+  "pairs": [
+    {
+      "field_laws": 40,
+      "maximum_variance_error": "0",
+      "p": 5,
+      "progression_checks": 2000,
+      "q": 7,
+      "variance_checks": 160
+    },
+    {
+      "field_laws": 18,
+      "maximum_variance_error": "0",
+      "p": 7,
+      "progression_checks": 1260,
+      "q": 5,
+      "variance_checks": 54
+    },
+    {
+      "field_laws": 154,
+      "maximum_variance_error": "0",
+      "p": 11,
+      "progression_checks": 16940,
+      "q": 13,
+      "variance_checks": 1078
+    }
+  ],
+  "zero_tickets": [
+    {
+      "joint_field_masks": 4,
+      "modulus": 9
+    },
+    {
+      "joint_field_masks": 4,
+      "modulus": 25
+    },
+    {
+      "joint_field_masks": 16,
+      "modulus": 45
+    }
+  ]
+}

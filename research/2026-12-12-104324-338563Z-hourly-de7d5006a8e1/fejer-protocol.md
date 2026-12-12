@@ -1,0 +1,3 @@
+# Supplemental finite protocol
+
+On ordered (plus,minus) pairs (5,7),(7,5),(5,11), test every starting plus residue and all output residues at Fejér bandwidths 1,q−1,q,q+1,2q−1. Expand the two finite geometric sums for each noise probability and average over the progression. Compare exactly with uniform mass below the boundary, and with the stated two nonzero Fourier modes above it, by reducing integer polynomials modulo the cyclotomic polynomial. Enumerate both independent plus/minus gcd tickets and verify the rare-flag probability; also check rowwise hard-bin common and residual mass plus the two-row product, including a nonintegral average bin width and the globally open gate. Record counts only after execution.
