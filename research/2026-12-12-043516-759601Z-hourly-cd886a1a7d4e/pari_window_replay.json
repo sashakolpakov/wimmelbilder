@@ -1,0 +1,172 @@
+{
+  "input_sha256": {
+    "protocol.txt": "cc162bdd364308da0071e7067f35ff8a8a5cb47b671a462c7355811e56c68a8d",
+    "inputs.json": "d92c051c132136d4520b9b82a499a1646fac9217956a1b34714b5f8e1619950e",
+    "results.json": "bfcab68389c83d33ae363f5c9aa923b80bdc9686239af81087e552a21128be6d"
+  },
+  "math": "Independent finite-field roots, explicit Hensel lifts, proper form SL2 reductions and PARI qfminim enumeration on the resulting Gram matrices. No primary search code is imported.",
+  "panels": [
+    {
+      "N": 730838514073,
+      "rectangles": 10,
+      "residual_quartic_bound": 924,
+      "small_split_primes": [
+        7,
+        11
+      ],
+      "replayed_disks": 8120,
+      "replayed_primitive_directions_up_to_sign": 30696,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 8,
+              "points": 17
+            },
+            "mixed": {
+              "rectangles": 4,
+              "points": 4
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 9,
+              "points": 23
+            },
+            "mixed": {
+              "rectangles": 4,
+              "points": 6
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 68,
+            "mixed": 16
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 92,
+            "mixed": 24
+          }
+        }
+      }
+    },
+    {
+      "N": 187594291747441,
+      "rectangles": 1,
+      "residual_quartic_bound": 3700,
+      "small_split_primes": [
+        5,
+        7
+      ],
+      "replayed_disks": 1764,
+      "replayed_primitive_directions_up_to_sign": 6838,
+      "rooted_record_point_gcd_comparison": true,
+      "all_four_signs_verified_prior_to_absolute_values": true,
+      "protocol_involution_counts": {
+        "1": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 1,
+              "points": 1
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": {
+              "rectangles": 0,
+              "points": 0
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          },
+          "all": {
+            "nonempty": {
+              "rectangles": 1,
+              "points": 1
+            },
+            "mixed": {
+              "rectangles": 0,
+              "points": 0
+            }
+          }
+        }
+      },
+      "signed_point_counts": {
+        "1": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 4,
+            "mixed": 0
+          }
+        },
+        "2": {
+          "base": {
+            "nonempty": 0,
+            "mixed": 0
+          },
+          "all": {
+            "nonempty": 4,
+            "mixed": 0
+          }
+        }
+      }
+    }
+  ]
+}
