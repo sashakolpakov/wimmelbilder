@@ -1163,6 +1163,116 @@ lattice. Disclosing that point reveals $X=a/b$. Proposition
 $X$ remains withheld. An all-input implementation of this independent
 recovery interface at total cost $\exp(O(Q_N))$ remains open.
 
+\subsection{Primitive points and a change of lattice}
+
+A change of variables can make a finite sampling problem tractable
+while changing the information a sample contains. Keep $B(a,b)=ta^2-rb^2$
+and the public sign $e$ above. Take a ternary form $F$ with a public
+change of basis to $2ij+\lambda l^2$ whose matrix and inverse
+are integral at each $p\mid N$ and whose $\lambda$ is a unit there.
+A modular vector is primitive if its coordinates generate the unit ideal.
+For instance the example above admits $F=-c^2+287d^2+rt f^2$,
+since $136^2=287+rt$. The general auxiliary construction, including
+a negative Jacobi symbol for the coefficient of $d^2$, is given
+in \cite{quinaryprimitive}.
+
+\begin{proposition}\label{prop:quinaryprimitive}
+Suppose $r/t$ is a square modulo $N$. For each integer $k\ge2$,
+primitive zeros of $Q'=NB+eF$ modulo $N^k$ can be drawn exactly in
+expected bit time polynomial in $k$, $\log N$ and the public data
+length, without a factorization of $N$ or a modular square root of
+$r/t$ as input. On the original equation $Q=B+eNF$, a primitive
+zero drawn uniformly modulo $N^k$ independently of a withheld root
+that is uniform conditional on the public data
+would yield a proper factor with probability at least $8/17$ when
+$\omega(N)\ge2$.
+\end{proposition}
+
+\begin{proof}
+For $p^h\parallel N$, put $K=kh$ and normalize local counts by
+$p^{4K}$. On $Q'$ the sector where the ternary coordinates are
+primitive at $p$ has mass $A=1-p^{-2}$, by smooth lifting of the
+$p^2-1$ nonzero ternary zeros modulo $p$. The complementary masses
+are
+\[
+ S_1=2(1-p^{-1})/p^2,\qquad S_2=A/p,\qquad
+ S_h=(A^2+S_{h-2})/p\quad(h\ge3).
+\]
+Indeed scaling all three tail variables by $p$ costs a factor $p^{-1}$
+after dividing the equation by $p^2$ when $h\ge2$.
+The remaining head is primitive. At exponent zero the split binary
+form has $p-1$ solutions at a nonzero value and $2(p-1)$ primitive
+solutions at zero. At exponent one divide the equation only by $p$
+and lift the two unit binary slopes. These counts give the displayed
+initial values and $S_h/(A+S_h)<1/p$.
+
+For a uniform $u\bmod N$, completely trial-factor $\gcd(u,N)$.
+The prime incidences are independent with probabilities $1/p$, so
+the expected number of trial divisors is bounded by a constant times
+$1+\sum_{p\mid N}p\,\Pr(p\mid u)=1+\omega(N)$.
+Independently thin each detected prime to the required local
+probability. At the selected, known primes the recurrence gives an
+exact conditional sampler. On the remaining unfactored product the
+public ternary parametrization supplies uniform primitive zeros and
+a linear Hensel step lifts the required ternary values. The explicit
+branches, free digits, and constant fiber sizes are in
+\cite{quinaryprimitive}.
+
+For $Q$ the unit-$b$ mass is instead $2(1-1/p)$, equally divided
+between the two native slopes. The mass with both heads divisible by
+$p^h$ is $p^{-h}(1-p^{-2})$ by scaling the heads and lifting the
+primitive ternary tail. Globally let $d=\prod_{p^h\parallel N}
+(p+1)/(2p^{h+1})$. If the unit-$b$ branch has probability $\alpha$,
+the fully divisible branch has probability $\alpha d$. Every other
+branch yields a proper head gcd. On the unit branch an independent
+comparison succeeds with probability $1-2^{1-\omega(N)}$. Using
+$\alpha(1+d)\le1$ gives the bound in the statement.
+\end{proof}
+
+The rational substitution taking $Q$ to $NQ'$ multiplies both
+head coordinates by $N$. Applied to a smooth primitive tail it
+lands in the fully divisible branch of $Q$. This branch is invariant
+under integral isometries of $Q$. Indeed, at $p^h\parallel N$ the
+Gram matrix has the form $\operatorname{diag}(H,p^hD)$ with $H,D$
+unimodular over $\mathbb Z_p$. Write an isometry in blocks as
+$\left(\begin{smallmatrix} U&V\\ W&S\end{smallmatrix}\right)$.
+The head identity gives $U^{\mathsf T}HU\equiv H\pmod p$, so $U$
+is invertible over $\mathbb Z_p$. The cross identity
+$U^{\mathsf T}HV=-p^hW^{\mathsf T}DS$ then gives $p^h\mid V$
+entrywise. The isometry and its inverse therefore preserve the locus
+with both heads divisible by $p^h$. This holds at every $p\mid N$,
+so random integral isometries after the substitution keep both heads
+divisible by $N$.
+
+On squarefree inputs the original uniform marginal can also be sampled by consuming an
+already uniform $X$ to supply the local slopes. A comparison to that
+same $X$ then retains its signs. An original sample preserving the
+independence required in Proposition~\ref{prop:quinaryprimitive}
+remains an open acquisition problem.
+
+\paragraph{Recovery from a plane modulo $N^2$.}
+Two columns spanning a rank-two totally isotropic direct summand of
+$Q'$ modulo $N^2$ yield a proper gcd or a root of $r/t$ modulo $N$
+in polynomial bit time. At each $p\mid N$ their ternary tails span
+a totally isotropic subspace of a nondegenerate ternary form, so
+the tail matrix has rank at most one modulo $p$. Test its six entries
+by gcd with $N$. In the absence of a split, each entry is a unit or
+zero modulo $N$. If all vanish, the independent columns have heads
+spanning the binary space modulo each $p$. Every column combination
+has tail divisible by $N$, and dividing its equation modulo $N^2$
+by $N$ gives $B=0\bmod N$. This contradicts nonsingularity of $B$
+modulo $p$. Use a unit tail entry as pivot and subtract a multiple
+of its column from the other to clear that entry modulo $N$. The
+rank bound makes the resulting tail zero modulo every $p\mid N$.
+Any entry still nonzero modulo $N$ gives a proper gcd. Otherwise
+the new column satisfies $B(a,b)=0\bmod N$. Its head is nonzero
+at each $p$ by column independence, so the binary equation makes
+both $a$ and $b$ units. Now $a/b$ is a root. If the plane was
+constructed independently of the withheld root, the comparison of
+Proposition~\ref{prop:unmarkedconic} applies. Conversely a supplied
+root $X$ and the public primitive ternary zero $z_0$ give the plane
+spanned by $(X,1,0)$ and $(0,0,z_0)$ modulo $N^2$.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
@@ -1343,6 +1453,11 @@ Protected Square Roots}, research note, 11 December 2026.
 \emph{Short Representations of a Signed Input from Marked Prime Ratios},
 research note, 11 December 2026, Sections 1--3.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/f0a0741379a3dacb3c23c7cec8c7d683b2bf5c73/research/2026-12-11-234423-044140Z-hourly-c323c68cdc6e/short-representations-of-a-signed-input-from-marked-prime-ratios.md}{Archived statement and proof}.
+
+\bibitem{quinaryprimitive} Semiprime Research Project,
+\emph{Primitive Quinary Zeros Before and After Minimization at the Input},
+research note, 12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/a1222224a27027f1347350edf2958bb3d6afbee2/research/2026-12-12-002511-025600Z-hourly-7f689589768f/primitive-quinary-sampling-before-and-after-native-minimization.md}{Archived statement and proof}.
 
 \end{thebibliography}
 \end{document}
