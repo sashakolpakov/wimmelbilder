@@ -1,0 +1,9 @@
+# Independent finite protocol: equal-target moments
+
+Declared fixtures: 9=3^2; 45=3^2*5; 13*17*19; 101*103*107 (three close bases); 3*1009 (nonbalanced); 5^3*101^2 (two repeated powers). These factorizations are confined to the scalar emulator and the final comparison harness. They are not available to the decoder.
+
+For each n use L=ceil(log2(2n)), H=512L, and all h=H+j, 0<=j<=2L. The emulator evaluates the exact integer product-law numerator/denominator without floating-point cancellation. It outputs dyadic M readings on a grid of 800L+4 bits, in four declared error modes: nearest, all upper-end errors, all lower-end errors, and alternating upper/lower endpoint errors. The last three take the grid point just inside the endpoints M +/- 2^(-800L); every input satisfies the promised absolute accuracy. Check the actual error bounds by integer inequalities.
+
+The blind decoder receives n and the dyadic readings only. It scales their complements by 2^(H+j), performs exact rational positive-definiteness tests for K_r-2^(-20L)I, and stops at the first failure. It solves the inferred Hankel recurrence, reconstructs coefficients with denominator bound 2^(2L), and factors only that rational polynomial using SymPy's rational-polynomial routine. It converts each root beta to beta/[2(beta-1)], verifies primality/divisibility, removes full powers, and requires residual one. It never calls integer factorization on n or receives its bases/count.
+
+Record inferred native count, first failing rank, recovered rational coefficients/roots and verified prime powers for every case. Compare against the emulator fixture only after the blind result is complete. No arithmetic-target performance claim is made. Freeze deterministic output and replay byte for byte. Mathematical precision and complexity guarantees require independent proof review.

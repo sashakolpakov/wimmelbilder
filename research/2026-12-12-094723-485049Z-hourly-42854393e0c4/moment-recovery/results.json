@@ -1,0 +1,653 @@
+{
+  "cases": [
+    {
+      "L": 5,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          3,
+          2
+        ]
+      ],
+      "first_failing_rank": 2,
+      "n": 9,
+      "native_count": 1,
+      "readings": 11,
+      "recurrence_coefficients": [
+        "-6/5"
+      ],
+      "roots": [
+        "6/5"
+      ]
+    },
+    {
+      "L": 5,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          3,
+          2
+        ]
+      ],
+      "first_failing_rank": 2,
+      "n": 9,
+      "native_count": 1,
+      "readings": 11,
+      "recurrence_coefficients": [
+        "-6/5"
+      ],
+      "roots": [
+        "6/5"
+      ]
+    },
+    {
+      "L": 5,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          3,
+          2
+        ]
+      ],
+      "first_failing_rank": 2,
+      "n": 9,
+      "native_count": 1,
+      "readings": 11,
+      "recurrence_coefficients": [
+        "-6/5"
+      ],
+      "roots": [
+        "6/5"
+      ]
+    },
+    {
+      "L": 5,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          3,
+          2
+        ]
+      ],
+      "first_failing_rank": 2,
+      "n": 9,
+      "native_count": 1,
+      "readings": 11,
+      "recurrence_coefficients": [
+        "-6/5"
+      ],
+      "roots": [
+        "6/5"
+      ]
+    },
+    {
+      "L": 7,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 45,
+      "native_count": 2,
+      "readings": 15,
+      "recurrence_coefficients": [
+        "4/3",
+        "-104/45"
+      ],
+      "roots": [
+        "10/9",
+        "6/5"
+      ]
+    },
+    {
+      "L": 7,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 45,
+      "native_count": 2,
+      "readings": 15,
+      "recurrence_coefficients": [
+        "4/3",
+        "-104/45"
+      ],
+      "roots": [
+        "10/9",
+        "6/5"
+      ]
+    },
+    {
+      "L": 7,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 45,
+      "native_count": 2,
+      "readings": 15,
+      "recurrence_coefficients": [
+        "4/3",
+        "-104/45"
+      ],
+      "roots": [
+        "10/9",
+        "6/5"
+      ]
+    },
+    {
+      "L": 7,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 45,
+      "native_count": 2,
+      "readings": 15,
+      "recurrence_coefficients": [
+        "4/3",
+        "-104/45"
+      ],
+      "roots": [
+        "10/9",
+        "6/5"
+      ]
+    },
+    {
+      "L": 14,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 4199,
+      "native_count": 3,
+      "readings": 29,
+      "recurrence_coefficients": [
+        "-33592/30525",
+        "97612/30525",
+        "-94546/30525"
+      ],
+      "roots": [
+        "26/25",
+        "34/33",
+        "38/37"
+      ]
+    },
+    {
+      "L": 14,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 4199,
+      "native_count": 3,
+      "readings": 29,
+      "recurrence_coefficients": [
+        "-33592/30525",
+        "97612/30525",
+        "-94546/30525"
+      ],
+      "roots": [
+        "26/25",
+        "34/33",
+        "38/37"
+      ]
+    },
+    {
+      "L": 14,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 4199,
+      "native_count": 3,
+      "readings": 29,
+      "recurrence_coefficients": [
+        "-33592/30525",
+        "97612/30525",
+        "-94546/30525"
+      ],
+      "roots": [
+        "26/25",
+        "34/33",
+        "38/37"
+      ]
+    },
+    {
+      "L": 14,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 4199,
+      "native_count": 3,
+      "readings": 29,
+      "recurrence_coefficients": [
+        "-33592/30525",
+        "97612/30525",
+        "-94546/30525"
+      ],
+      "roots": [
+        "26/25",
+        "34/33",
+        "38/37"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 1113121,
+      "native_count": 3,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "-8904968/8776665",
+        "5317196/1755333",
+        "-2939742/975185"
+      ],
+      "roots": [
+        "202/201",
+        "206/205",
+        "214/213"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 1113121,
+      "native_count": 3,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "-8904968/8776665",
+        "5317196/1755333",
+        "-2939742/975185"
+      ],
+      "roots": [
+        "202/201",
+        "206/205",
+        "214/213"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 1113121,
+      "native_count": 3,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "-8904968/8776665",
+        "5317196/1755333",
+        "-2939742/975185"
+      ],
+      "roots": [
+        "202/201",
+        "206/205",
+        "214/213"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          101,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "first_failing_rank": 4,
+      "n": 1113121,
+      "native_count": 3,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "-8904968/8776665",
+        "5317196/1755333",
+        "-2939742/975185"
+      ],
+      "roots": [
+        "202/201",
+        "206/205",
+        "214/213"
+      ]
+    },
+    {
+      "L": 13,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          1009,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 3027,
+      "native_count": 2,
+      "readings": 27,
+      "recurrence_coefficients": [
+        "12108/10085",
+        "-22192/10085"
+      ],
+      "roots": [
+        "2018/2017",
+        "6/5"
+      ]
+    },
+    {
+      "L": 13,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          1009,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 3027,
+      "native_count": 2,
+      "readings": 27,
+      "recurrence_coefficients": [
+        "12108/10085",
+        "-22192/10085"
+      ],
+      "roots": [
+        "2018/2017",
+        "6/5"
+      ]
+    },
+    {
+      "L": 13,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          1009,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 3027,
+      "native_count": 2,
+      "readings": 27,
+      "recurrence_coefficients": [
+        "12108/10085",
+        "-22192/10085"
+      ],
+      "roots": [
+        "2018/2017",
+        "6/5"
+      ]
+    },
+    {
+      "L": 13,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          1009,
+          1
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 3027,
+      "native_count": 2,
+      "readings": 27,
+      "recurrence_coefficients": [
+        "12108/10085",
+        "-22192/10085"
+      ],
+      "roots": [
+        "2018/2017",
+        "6/5"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "nearest",
+      "factorization": [
+        [
+          5,
+          3
+        ],
+        [
+          101,
+          2
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 1275125,
+      "native_count": 2,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "2020/1809",
+        "-1276/603"
+      ],
+      "roots": [
+        "10/9",
+        "202/201"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "upper",
+      "factorization": [
+        [
+          5,
+          3
+        ],
+        [
+          101,
+          2
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 1275125,
+      "native_count": 2,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "2020/1809",
+        "-1276/603"
+      ],
+      "roots": [
+        "10/9",
+        "202/201"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "lower",
+      "factorization": [
+        [
+          5,
+          3
+        ],
+        [
+          101,
+          2
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 1275125,
+      "native_count": 2,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "2020/1809",
+        "-1276/603"
+      ],
+      "roots": [
+        "10/9",
+        "202/201"
+      ]
+    },
+    {
+      "L": 22,
+      "error_mode": "alternating",
+      "factorization": [
+        [
+          5,
+          3
+        ],
+        [
+          101,
+          2
+        ]
+      ],
+      "first_failing_rank": 3,
+      "n": 1275125,
+      "native_count": 2,
+      "readings": 45,
+      "recurrence_coefficients": [
+        "2020/1809",
+        "-1276/603"
+      ],
+      "roots": [
+        "10/9",
+        "202/201"
+      ]
+    }
+  ],
+  "sympy_version": "1.14.0"
+}

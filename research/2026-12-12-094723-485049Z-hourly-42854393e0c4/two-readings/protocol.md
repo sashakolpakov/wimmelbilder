@@ -1,0 +1,3 @@
+# Two-count prime-sum fixtures
+
+Use the named Mersenne bases with exponents 61, 89, 107. Check the three fixtures with exponent/multiplicity lists (61,89), (61,61,107), and (61,89,107). Use the bit length from the actual modulus of each fixture. Predict the half integers only from the two scaled scalar values, with each of the four combinations of signed 1/16 offsets. Test both the count and the sum against the generator inputs. Evaluate the scaled complements by the product update in 120-digit decimal arithmetic to avoid cancellation from subtracting a probability close to one. These are tests of decoding from a supplied scalar. They use the named factors to generate that scalar.
