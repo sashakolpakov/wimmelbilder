@@ -1,0 +1,2437 @@
+{
+  "plan_sha256": "16fe6b835626d6a5341f2fdc893815d1cd50992063a8fac62ffa74bbf8f729aa",
+  "source_sha256": "6f5780e62f79ea3221db16a31e02042d0be23341d52aa2eb1d83659f00ffb312",
+  "cases": [
+    {
+      "name": "one_private_pair",
+      "H": [
+        65
+      ],
+      "P": 520,
+      "units": 192,
+      "words_per_target": 96,
+      "toggles": [
+        417
+      ],
+      "coset_correction_passed": true,
+      "projections": [
+        {
+          "J": 1,
+          "gcd": 1,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 2,
+          "gcd": 2,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 4,
+          "gcd": 4,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 8,
+          "gcd": 8,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 5,
+          "gcd": 5,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 13,
+          "gcd": 13,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 65,
+          "gcd": 65,
+          "codimension": 1,
+          "predicted_TV": {
+            "numerator": "1",
+            "denominator": "2",
+            "decimal": 0.5
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "J": 25,
+          "gcd": 5,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "17",
+                "denominator": "240",
+                "decimal": 0.07083333333333333
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "17",
+                "denominator": "240",
+                "decimal": 0.07083333333333333
+              }
+            }
+          ]
+        },
+        {
+          "J": 7,
+          "gcd": 1,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "5",
+                "denominator": "168",
+                "decimal": 0.02976190476190476
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "56",
+                "decimal": 0.05357142857142857
+              }
+            }
+          ]
+        },
+        {
+          "J": 16,
+          "gcd": 8,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "24",
+                "decimal": 0.041666666666666664
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "12",
+                "decimal": 0.08333333333333333
+              }
+            }
+          ]
+        },
+        {
+          "J": 520,
+          "gcd": 520,
+          "codimension": 1,
+          "predicted_TV": {
+            "numerator": "1",
+            "denominator": "2",
+            "decimal": 0.5
+          },
+          "targets": [
+            {
+              "signs": [
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 0.0054176668636500835
+    },
+    {
+      "name": "two_private_pairs_shared_3",
+      "H": [
+        195,
+        1479
+      ],
+      "P": 769080,
+      "units": 172032,
+      "words_per_target": 43008,
+      "toggles": [
+        153817,
+        542881
+      ],
+      "coset_correction_passed": true,
+      "projections": [
+        {
+          "J": 1,
+          "gcd": 1,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 2,
+          "gcd": 2,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 4,
+          "gcd": 4,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 8,
+          "gcd": 8,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 3,
+          "gcd": 3,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 5,
+          "gcd": 5,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 13,
+          "gcd": 13,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 17,
+          "gcd": 17,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 29,
+          "gcd": 29,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 85,
+          "gcd": 85,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 65,
+          "gcd": 65,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 493,
+          "gcd": 493,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              }
+            }
+          ]
+        },
+        {
+          "J": 780,
+          "gcd": 780,
+          "codimension": 1,
+          "predicted_TV": {
+            "numerator": "1",
+            "denominator": "2",
+            "decimal": 0.5
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "J": 5916,
+          "gcd": 5916,
+          "codimension": 1,
+          "predicted_TV": {
+            "numerator": "1",
+            "denominator": "2",
+            "decimal": 0.5
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "J": 32045,
+          "gcd": 32045,
+          "codimension": 1,
+          "predicted_TV": {
+            "numerator": "1",
+            "denominator": "2",
+            "decimal": 0.5
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "periodic_lift_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "2",
+                "decimal": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "J": 25,
+          "gcd": 5,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "59",
+                "denominator": "21504",
+                "decimal": 0.002743675595238095
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "269",
+                "denominator": "107520",
+                "decimal": 0.002501860119047619
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "101",
+                "denominator": "35840",
+                "decimal": 0.002818080357142857
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "47",
+                "denominator": "21504",
+                "decimal": 0.002185639880952381
+              }
+            }
+          ]
+        },
+        {
+          "J": 7,
+          "gcd": 1,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "1792",
+                "decimal": 0.0016741071428571428
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "448",
+                "decimal": 0.002232142857142857
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "13",
+                "denominator": "7168",
+                "decimal": 0.0018136160714285715
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "53",
+                "denominator": "21504",
+                "decimal": 0.002464657738095238
+              }
+            }
+          ]
+        },
+        {
+          "J": 16,
+          "gcd": 8,
+          "codimension": 0,
+          "predicted_TV": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "384",
+                "decimal": 0.0026041666666666665
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "1",
+                "denominator": "384",
+                "decimal": 0.0026041666666666665
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "11",
+                "denominator": "5376",
+                "decimal": 0.0020461309523809525
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "periodic_lift_TV": {
+                "numerator": "0",
+                "denominator": "1",
+                "decimal": 0.0
+              },
+              "canonical_representative_TV": {
+                "numerator": "11",
+                "denominator": "5376",
+                "decimal": 0.0020461309523809525
+              }
+            }
+          ]
+        },
+        {
+          "J": 769080,
+          "gcd": 769080,
+          "codimension": 2,
+          "predicted_TV": {
+            "numerator": "3",
+            "denominator": "4",
+            "decimal": 0.75
+          },
+          "targets": [
+            {
+              "signs": [
+                -1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "periodic_lift_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              }
+            },
+            {
+              "signs": [
+                -1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "periodic_lift_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              }
+            },
+            {
+              "signs": [
+                1,
+                -1
+              ],
+              "reduced_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "periodic_lift_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              }
+            },
+            {
+              "signs": [
+                1,
+                1
+              ],
+              "reduced_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "periodic_lift_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              },
+              "canonical_representative_TV": {
+                "numerator": "3",
+                "denominator": "4",
+                "decimal": 0.75
+              }
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 4.5933546661399305
+    }
+  ],
+  "elapsed_seconds": 4.604857958154753
+}
