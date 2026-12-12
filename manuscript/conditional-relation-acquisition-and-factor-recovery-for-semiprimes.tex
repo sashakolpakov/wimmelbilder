@@ -8627,6 +8627,40 @@ pair is \((X,cX+J)\) with an independent uniform digit \(0\le J<c\).
 The two identities were checked on 117,792 rank intervals and
 56,708 scaled digit intervals, respectively.
 
+There is, however, an exact sampler of the two residues
+\((X_1\bmod m,X_3\bmod m)\) for every integer \(m\ge1\), in
+\(O((1+m)\operatorname{poly}(\log(2nm)))\) expected bit work without
+given factors. For the composites above, put \(P=p-1\) and write
+\(U=(J+(k+v)/P)/q\), with independent uniform \(J<q\), \(k<P\),
+and \(0\le v<1\). Then
+\(X_1=q+PJ+k\) and \(X_3=3q+(P-2)J+k+d\), where
+\(d=\lfloor((P-2)v-2k)/P\rfloor\in\{-2,-1,0\}\).
+The determinant-two residue count, including the parity pairing when
+\(m\) is even, gives \(|m^2\pi(c_1,c_3)-1|\le20m/p\) for
+\(m\le p\). Trial division through \(40m\) first resolves small
+\(p\); otherwise a retained uniform ticket decides
+the rejection coin \(m^2\pi/2\) by comparison with \(1/2\), except
+within distance \(10m/p\); on that branch the least prime supplies
+the exact cell mass through six clipped arithmetic-progression sums.
+A harmonic sum pays the expected trial work. With a promised
+\(p\ge P_0\ge40m\), a complete factorization need only open with
+probability \(O(m/P_0)\). The
+\href{https://doi.org/10.1090/S0894-0347-1992-1137100-0}{Lenstra--Pomerance
+bound} therefore gives polynomial expected cost on promised balanced
+semiprimes for every \(m\le n^{1/2-\epsilon}\), with fixed
+\(\epsilon>0\). For \(m\le p\) the two-residue law is within
+\(10m/p\) of uniform;
+conversely it occupies at most \(2n\) cells, so its distance from
+uniform is at least \(1-2n/m^2\). Thus the scale \(\sqrt n\) separates
+these flatness regimes on balanced inputs. Exact controls checked
+2,480 tables and 20,119 cell masses. At a 239-bit native input,
+32 promised calls modulo \(2^{100}\) used 69 public reference
+tickets with no factorization call; independent known-endpoint
+lattice counts reproduced all outputs. This prices a genuine joint
+report at every \(m\), including binary moduli. At \(m\ge n\)
+it returns the whole integer pair, but the resulting bounds do not price
+that operation or factor recovery in all-input quarter-time.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
