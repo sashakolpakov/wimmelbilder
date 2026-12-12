@@ -3866,6 +3866,12 @@ construction.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/4975a7047f456c08a82c8b27f2b951d8147b8f55/research/2026-12-12-083615-934715Z-hourly-5f275792b770/recovering-a-shared-cubic-after-two-prescribed-unit-observations.md}{two observations}, and
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/a3146e0c76be1dadb8f5051bd076487a171290cc/research/2026-12-12-083626-667789Z-hourly-df12558d061b/four-prescribed-observations-of-a-cubic-with-two-free-coefficients.md}{four observations}.
 
+For a single prescribed unit repeated two to eight times on one
+short Weierstrass cubic, a plane-cubic interpolation and exact sampling
+of its exceptional configurations give the complete coefficient, address
+and scrambler posterior in polynomial expected bit work, including on
+prime-power components. \href{https://github.com/sashakolpakov/wimmelbilder/blob/4f6f9a0df4f969809da4ccbadcb8cbbd8daf2a75/research/2026-12-12-084103-813461Z-hourly-8094b0f6368e/eight-equal-unit-observations-on-one-short-weierstrass-cubic.md}{Eight equal cubic observations}.
+
 \paragraph{Sampling conditioned polynomial coefficients.}
 With \(k\) free coefficients of a monic degree-\(k\) polynomial, interpolation
 and the probabilities of local address collisions give an exact sampler for
@@ -3879,6 +3885,12 @@ a near-half sign count suffices for the receiver when
 \(k\lambda^2\) is a sufficiently large constant multiple of \(\log N\), while exact forward rejection costs
 \(\exp(O(k\lambda^2))\operatorname{poly}(k,\log N)\) with a small-factor exit. The full-ring tests covered 531,189 coefficient/address pairs.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/038b55aa1d713ea62b898cce83bfae0361b48055/research/2026-12-12-083659-376984Z-hourly-67ed2cb9ecf7/conditioning-polynomial-observations-at-hidden-addresses.md}{Polynomial observations at hidden addresses}.
+
+For hidden addresses \(t_i=U_i^d\) and any positive binary exponent
+\(d\), the prescribed-output sampler also returns the parent units in
+expected \(\operatorname{poly}(k,\log N,\log(2d))\) bit work, using
+random exponent gcds to sample the prime components where two
+or more addresses coincide modulo the base prime. \href{https://github.com/sashakolpakov/wimmelbilder/blob/5e503d7c8a4a04808ac0f310a0d87d58ea9cc95c/research/2026-12-12-084007-064546Z-hourly-4ee529537721/conditioning-polynomial-observations-at-modular-powers.md}{Polynomial observations at modular powers}.
 
 For a monic quadratic at full-ring addresses, condition on \(k\) copies
 of one unit output \(b\). At a prime \(p\), the posterior odds that
