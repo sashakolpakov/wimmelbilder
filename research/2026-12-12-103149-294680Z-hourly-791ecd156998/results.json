@@ -1,0 +1,140 @@
+{
+  "fixtures": [
+    {
+      "calibrating_prefix_checks": 16,
+      "disjoint_rectangle_prefix_checks": 32,
+      "idempotents": [
+        10,
+        6
+      ],
+      "interval_bound": "1/5",
+      "interval_checks": 544,
+      "maximum_interval_discrepancy": "2/15",
+      "n": 15,
+      "oracle_error": "1/256",
+      "oracle_error_cases": 256,
+      "ordered_primes": [
+        3,
+        5
+      ],
+      "point_density_checks": 60,
+      "recovered_factor": 3,
+      "ticket_terms": 900
+    },
+    {
+      "calibrating_prefix_checks": 16,
+      "disjoint_rectangle_prefix_checks": 32,
+      "idempotents": [
+        6,
+        10
+      ],
+      "interval_bound": "1/5",
+      "interval_checks": 544,
+      "maximum_interval_discrepancy": "2/15",
+      "n": 15,
+      "oracle_error": "1/256",
+      "oracle_error_cases": 256,
+      "ordered_primes": [
+        5,
+        3
+      ],
+      "point_density_checks": 60,
+      "recovered_factor": 3,
+      "ticket_terms": 900
+    },
+    {
+      "calibrating_prefix_checks": 36,
+      "disjoint_rectangle_prefix_checks": 72,
+      "idempotents": [
+        21,
+        15
+      ],
+      "interval_bound": "3/35",
+      "interval_checks": 2664,
+      "maximum_interval_discrepancy": "82/1225",
+      "n": 35,
+      "oracle_error": "1/1024",
+      "oracle_error_cases": 576,
+      "ordered_primes": [
+        5,
+        7
+      ],
+      "point_density_checks": 140,
+      "recovered_factor": 5,
+      "ticket_terms": 4900
+    },
+    {
+      "calibrating_prefix_checks": 36,
+      "disjoint_rectangle_prefix_checks": 72,
+      "idempotents": [
+        15,
+        21
+      ],
+      "interval_bound": "3/35",
+      "interval_checks": 2664,
+      "maximum_interval_discrepancy": "82/1225",
+      "n": 35,
+      "oracle_error": "1/1024",
+      "oracle_error_cases": 576,
+      "ordered_primes": [
+        7,
+        5
+      ],
+      "point_density_checks": 140,
+      "recovered_factor": 5,
+      "ticket_terms": 4900
+    },
+    {
+      "calibrating_prefix_checks": 78,
+      "disjoint_rectangle_prefix_checks": 156,
+      "idempotents": [
+        22,
+        56
+      ],
+      "interval_bound": "3/77",
+      "interval_checks": 12324,
+      "maximum_interval_discrepancy": "4/121",
+      "n": 77,
+      "oracle_error": "1/2048",
+      "oracle_error_cases": 1248,
+      "ordered_primes": [
+        7,
+        11
+      ],
+      "point_density_checks": 308,
+      "recovered_factor": 11,
+      "ticket_terms": 23716
+    },
+    {
+      "calibrating_prefix_checks": 78,
+      "disjoint_rectangle_prefix_checks": 156,
+      "idempotents": [
+        56,
+        22
+      ],
+      "interval_bound": "3/77",
+      "interval_checks": 12324,
+      "maximum_interval_discrepancy": "4/121",
+      "n": 77,
+      "oracle_error": "1/2048",
+      "oracle_error_cases": 1248,
+      "ordered_primes": [
+        11,
+        7
+      ],
+      "point_density_checks": 308,
+      "recovered_factor": 11,
+      "ticket_terms": 23716
+    }
+  ],
+  "literal_product_pairs": 7379,
+  "status": "PASS",
+  "totals": {
+    "calibrating_prefix_checks": 260,
+    "disjoint_rectangle_prefix_checks": 520,
+    "interval_checks": 31064,
+    "oracle_error_cases": 4160,
+    "point_density_checks": 1016,
+    "ticket_terms": 59032
+  }
+}
