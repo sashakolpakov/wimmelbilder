@@ -1,0 +1,121 @@
+{
+  "public_input": {
+    "N": 799,
+    "E": 3932410841615990893506397109,
+    "polys": [
+      [
+        469,
+        650,
+        1
+      ],
+      [
+        246,
+        594,
+        591,
+        1
+      ],
+      [
+        198,
+        285,
+        515,
+        328,
+        280,
+        1
+      ]
+    ],
+    "z": [
+      783,
+      5,
+      563,
+      48,
+      317,
+      673,
+      277,
+      613,
+      583,
+      149,
+      35,
+      131,
+      400,
+      724,
+      269,
+      206,
+      37,
+      405,
+      426,
+      394,
+      138,
+      681,
+      613,
+      613,
+      396,
+      241,
+      537,
+      161,
+      524,
+      688
+    ]
+  },
+  "validation": {
+    "conditioned_test_primes": [
+      17,
+      47
+    ],
+    "phi30_target": 7384587841,
+    "multiplier": 532515954347896949,
+    "native_subgroup_order": 1109535955456280360407727328,
+    "prime_field_ladder_covers": [
+      false,
+      false
+    ],
+    "split_roots": [
+      [
+        12,
+        43
+      ],
+      [
+        8,
+        20,
+        39
+      ],
+      [
+        2,
+        8,
+        9,
+        12,
+        18
+      ]
+    ],
+    "target_embedding_checks": 30,
+    "coordinates_checked": 900,
+    "composite_nonzero_coordinates": 232,
+    "nonzero_residual_evaluations_at_split_prime": 240,
+    "cube_witness": {
+      "corners": [
+        12,
+        43,
+        8,
+        20,
+        2,
+        8
+      ],
+      "entries": [
+        40,
+        21,
+        3,
+        32,
+        15,
+        30,
+        43,
+        37
+      ],
+      "even": 43,
+      "odd": 44
+    },
+    "coefficient_vector_sha256": "aeffbba598c0b4789c617bf9fe050856b6dfbd2640eeebdc4c08799eddf9798a",
+    "extracted_gcd": 17,
+    "repeated_factor_modulus": 13583,
+    "extracted_gcd_repeated": 17
+  },
+  "z_vectors_considered_in_conditioned_fixture": 17
+}
