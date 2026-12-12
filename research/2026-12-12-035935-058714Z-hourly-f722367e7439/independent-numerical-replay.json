@@ -1,0 +1,40 @@
+{
+  "input_sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43",
+  "public_source_commit": "fbb8c995baa517fa1201d9d478de71c9c907c54c",
+  "source_path": "research/2026-12-12-035514-756091Z-hourly-d350cfd52827/source_census.json",
+  "byte_identical": [
+    {
+      "script": "primary/replay_cycle.py",
+      "arguments": [
+        "source_census.json"
+      ],
+      "output": "primary/cycle_results.json",
+      "sha256": "8cc337e252d2b5d77da64ec1a7e4fb0d051d0ec08e33483064bdde725fd07a90"
+    },
+    {
+      "script": "primary/translation_control.py",
+      "arguments": [
+        "source_census.json"
+      ],
+      "output": "primary/control_results.json",
+      "sha256": "aa58c56c36c3a304c705ed77260cb24b8cc3c7394e3faec0d7de8c99135c5aa1"
+    },
+    {
+      "script": "independent/replay_cycle_derivative.py",
+      "arguments": [
+        "source_census.json",
+        "independent/protocol.txt"
+      ],
+      "output": "independent/results.json",
+      "sha256": "86456c67a7b5122b146e5b2666d00f5e262fadea112431c323aaa62fb0786d2c"
+    },
+    {
+      "script": "independent/translated_target.py",
+      "arguments": [
+        "independent/results.json"
+      ],
+      "output": "independent/translated_target.json",
+      "sha256": "47db6734467c84caa157bbb9451a6b978fa7d728daa77654db9449236608a9ed"
+    }
+  ]
+}

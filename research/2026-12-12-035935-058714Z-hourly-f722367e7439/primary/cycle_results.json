@@ -1,0 +1,368 @@
+{
+  "source_sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43",
+  "panels": [
+    {
+      "N": 4087,
+      "records": [
+        {
+          "b": 271926619,
+          "s": 1,
+          "v": 2,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 269484779,
+          "s": 1,
+          "v": 3,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 3189,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "61": 2
+          }
+        },
+        {
+          "b": 270603251,
+          "s": 2,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 3037,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 270031459,
+          "s": 2,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 949,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "61": 2
+          }
+        },
+        {
+          "b": 274408139,
+          "s": 2,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 1982,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 58,
+            "61": 2,
+            "67": 4
+          }
+        },
+        {
+          "b": 267849139,
+          "s": 2,
+          "v": 3,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 2709,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 273230899,
+          "s": 2,
+          "v": 3,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 273551899,
+          "s": 2,
+          "v": 3,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 3842,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 274449611,
+          "s": 3,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 292,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 60,
+            "61": 4
+          }
+        },
+        {
+          "b": 271320659,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 4027,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 269050451,
+          "s": 4,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 1713,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "67": 2
+          }
+        },
+        {
+          "b": 270586931,
+          "s": 4,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 714,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 58,
+            "61": 4,
+            "67": 2
+          }
+        },
+        {
+          "b": 271029131,
+          "s": 4,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 2908,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "61": 2
+          }
+        },
+        {
+          "b": 271880891,
+          "s": 4,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 3295,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 60,
+            "61": 4
+          }
+        }
+      ],
+      "total": 14,
+      "unit_records": 12,
+      "canonical": {
+        "unit": 12
+      },
+      "signed": {
+        "unit": 740,
+        "proper": 28
+      },
+      "signed_hit_records": 8
+    },
+    {
+      "N": 21353,
+      "records": [
+        {
+          "b": 1404737491,
+          "s": 1,
+          "v": 3,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 1404952099,
+          "s": 2,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 10144,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 1402652491,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 658,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "131": 2
+          }
+        },
+        {
+          "b": 1399856971,
+          "s": 3,
+          "v": 3,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 1400174411,
+          "s": 4,
+          "v": 3,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 4314,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        }
+      ],
+      "total": 5,
+      "unit_records": 3,
+      "canonical": {
+        "unit": 3
+      },
+      "signed": {
+        "unit": 190,
+        "proper": 2
+      },
+      "signed_hit_records": 1
+    },
+    {
+      "N": 3127,
+      "records": [
+        {
+          "b": 206322491,
+          "s": 1,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 822,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 209733451,
+          "s": 1,
+          "v": 1,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 2461,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 64
+          }
+        },
+        {
+          "b": 212293579,
+          "s": 1,
+          "v": 3,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 206294899,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 64,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 60,
+            "53": 2,
+            "59": 2
+          }
+        },
+        {
+          "b": 207599779,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 949,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "53": 2
+          }
+        },
+        {
+          "b": 208825339,
+          "s": 3,
+          "v": 2,
+          "cohort": "nonunit"
+        },
+        {
+          "b": 211086539,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 308,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 60,
+            "53": 2,
+            "59": 2
+          }
+        },
+        {
+          "b": 211575779,
+          "s": 3,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 2647,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 62,
+            "53": 2
+          }
+        },
+        {
+          "b": 212538899,
+          "s": 4,
+          "v": 2,
+          "cohort": "unit",
+          "canonical": "unit",
+          "canonical_value": 2558,
+          "canonical_gcd": 1,
+          "variants": {
+            "1": 60,
+            "59": 4
+          }
+        }
+      ],
+      "total": 9,
+      "unit_records": 7,
+      "canonical": {
+        "unit": 7
+      },
+      "signed": {
+        "unit": 432,
+        "proper": 16
+      },
+      "signed_hit_records": 5
+    }
+  ]
+}
