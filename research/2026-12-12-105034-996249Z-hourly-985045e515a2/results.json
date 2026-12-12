@@ -1,0 +1,62 @@
+[
+  {
+    "plus": 3,
+    "minus": 5,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 6,
+      "remaining_parent": 1
+    },
+    "coefficient_parent_states": 1800
+  },
+  {
+    "plus": 5,
+    "minus": 3,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 4,
+      "remaining_parent": 3
+    },
+    "coefficient_parent_states": 1800
+  },
+  {
+    "plus": 5,
+    "minus": 7,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 20,
+      "remaining_parent": 3
+    },
+    "coefficient_parent_states": 29400
+  },
+  {
+    "plus": 7,
+    "minus": 5,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 18,
+      "remaining_parent": 5
+    },
+    "coefficient_parent_states": 29400
+  },
+  {
+    "plus": 3,
+    "minus": 11,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 18,
+      "remaining_parent": 1
+    },
+    "coefficient_parent_states": 21780
+  },
+  {
+    "plus": 11,
+    "minus": 3,
+    "parent_checks": {
+      "both_coincident_character_one": 1,
+      "generic_minus_character_zero": 10,
+      "remaining_parent": 9
+    },
+    "coefficient_parent_states": 21780
+  }
+]
