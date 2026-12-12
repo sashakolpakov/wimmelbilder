@@ -1,0 +1,153 @@
+[
+  {
+    "N": 9,
+    "gcd_proposal_pairs": 81,
+    "one_output_targets": 6,
+    "shared_curve_tests": [
+      {
+        "curve_address_configurations": 6561,
+        "equal_address_proper_gcd": "2/15",
+        "posterior_collision": [
+          "5/11"
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      {
+        "curve_address_configurations": 6561,
+        "equal_address_proper_gcd": "2/3",
+        "posterior_collision": [
+          "1/7"
+        ],
+        "target": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "N": 15,
+    "gcd_proposal_pairs": 225,
+    "one_output_targets": 8,
+    "shared_curve_tests": [
+      {
+        "curve_address_configurations": 50625,
+        "equal_address_proper_gcd": "4/15",
+        "posterior_collision": [
+          "5/11",
+          "9/29"
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      {
+        "curve_address_configurations": 50625,
+        "equal_address_proper_gcd": "8/9",
+        "posterior_collision": [
+          "1/7",
+          "9/29"
+        ],
+        "target": [
+          1,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "N": 25,
+    "gcd_proposal_pairs": 625,
+    "one_output_targets": 20,
+    "shared_curve_tests": [
+      {
+        "curve_address_configurations": 15625,
+        "equal_address_proper_gcd": "4/45",
+        "posterior_collision": [
+          "9/29"
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      {
+        "curve_address_configurations": 15625,
+        "equal_address_proper_gcd": "4/5",
+        "posterior_collision": [
+          "1/21"
+        ],
+        "target": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "N": 35,
+    "gcd_proposal_pairs": 1225,
+    "one_output_targets": 24,
+    "shared_curve_tests": [
+      {
+        "curve_address_configurations": 42875,
+        "equal_address_proper_gcd": "20/117",
+        "posterior_collision": [
+          "9/29",
+          "13/55"
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      {
+        "curve_address_configurations": 42875,
+        "equal_address_proper_gcd": "12/13",
+        "posterior_collision": [
+          "1/21",
+          "13/55"
+        ],
+        "target": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "N": 45,
+    "gcd_proposal_pairs": 2025,
+    "one_output_targets": 24,
+    "shared_curve_tests": [
+      {
+        "curve_address_configurations": 91125,
+        "equal_address_proper_gcd": "38/135",
+        "posterior_collision": [
+          "5/11",
+          "9/29"
+        ],
+        "target": [
+          1,
+          1
+        ]
+      },
+      {
+        "curve_address_configurations": 91125,
+        "equal_address_proper_gcd": "26/27",
+        "posterior_collision": [
+          "1/7",
+          "9/29"
+        ],
+        "target": [
+          1,
+          11
+        ]
+      }
+    ]
+  }
+]
