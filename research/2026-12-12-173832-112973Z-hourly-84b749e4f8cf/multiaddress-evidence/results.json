@@ -1,0 +1,46 @@
+{
+  "small_compared": 168,
+  "small_paths": {
+    "gcd_repair": 42
+  },
+  "medium_repair": {
+    "proposals": 42,
+    "unit_sums": 8,
+    "protected_terms": 1,
+    "divisions": 198,
+    "gcds": 243,
+    "branch": "gcd_repair",
+    "height": 16
+  },
+  "native_bits": 239,
+  "large": {
+    "units": {
+      "proposals": 335,
+      "unit_sums": 8,
+      "protected_terms": 1,
+      "divisions": 32767,
+      "gcds": 524272,
+      "branch": "public",
+      "height": 16384
+    },
+    "opposite": {
+      "proposals": 667,
+      "unit_sums": 6,
+      "protected_terms": 3,
+      "divisions": 8191,
+      "gcds": 98292,
+      "branch": "public",
+      "height": 4096
+    },
+    "repeat": {
+      "proposals": 427,
+      "unit_sums": 4,
+      "protected_terms": 3,
+      "divisions": 32767,
+      "gcds": 262136,
+      "branch": "public",
+      "height": 16384
+    }
+  },
+  "excluded": 2
+}

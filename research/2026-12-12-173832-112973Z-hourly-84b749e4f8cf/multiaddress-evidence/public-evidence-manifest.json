@@ -1,0 +1,143 @@
+{
+  "source": {
+    "path": "common-noise-harmonic-reports-at-several-prescribed-addresses.md",
+    "sha256": "1a9c5e487a439a69c140fe9c9064b6b7621987b3ac9f53fd3e4bbec5d947c207"
+  },
+  "files": [
+    {
+      "path": "protocol.md",
+      "bytes": 1523,
+      "sha256": "d1fc5fb7c9cf99376a533aa8f342747d121920568df3f2130aec7b90cf526041"
+    },
+    {
+      "path": "sampler.py",
+      "bytes": 6002,
+      "sha256": "681fc6244209b76f6a20c319392f78fd4f7b7c6d025c38ea21e9b0010030f07f"
+    },
+    {
+      "path": "check.py",
+      "bytes": 3707,
+      "sha256": "bdfe654cdc6339a7143272286c65b020637bb08743f8f443c72d353d16b074cd"
+    },
+    {
+      "path": "results.json",
+      "bytes": 883,
+      "sha256": "419e1ea064b3fd26ff09a9112962caae9c98c8d6064552b62e4f7eb82303c23d"
+    },
+    {
+      "path": "precision_check.py",
+      "bytes": 983,
+      "sha256": "836af5108f5a504c3cffbdd3ad16d8ebfa10c921b3b3a155afb641d60e32b5a4"
+    },
+    {
+      "path": "precision-results.json",
+      "bytes": 152,
+      "sha256": "caa8e020b1342cd070ed93fdc54b551d68a9834c87bbf9f353eb330ce732490c"
+    },
+    {
+      "path": "arithmetic-independent-whole-review.md",
+      "bytes": 6066,
+      "sha256": "c14e9b671202bb515ffb0168043cc33ba1c34b789327d61181afffe7041d4f09"
+    },
+    {
+      "path": "conductor-independent-whole-review.md",
+      "bytes": 4867,
+      "sha256": "f6a44e16bd897b5097ff7f5043f18d80e9f25b476de19c21eff1b9434d435998"
+    },
+    {
+      "path": "connected-independent-whole-review.md",
+      "bytes": 3490,
+      "sha256": "5481dcacb9a331c066202a4609fdeb580d543d59c98a047e151aba4fbe96a6f8"
+    },
+    {
+      "path": "independent/check.py",
+      "bytes": 3804,
+      "sha256": "e69c38486cda8a2f3669d7d5c4f230992675bda963f34f99f20f8fc6d3fed5fa"
+    },
+    {
+      "path": "independent/protocol.md",
+      "bytes": 1042,
+      "sha256": "7f7116f446c603557ae57c37b911638d43cae7c06bea5a0b0be8bde9fa3b5d5f"
+    },
+    {
+      "path": "independent/results.json",
+      "bytes": 2573,
+      "sha256": "aac9aa22da5d763fbafb6daee423af6c0d034a19371099ca4ae19a580cfbef47"
+    },
+    {
+      "path": "tiny-address/check.py",
+      "bytes": 3369,
+      "sha256": "9d566d078d9c276cf6baad752788d75a2d5df02d3369fe17b2cf2390d068b788"
+    },
+    {
+      "path": "tiny-address/protocol.md",
+      "bytes": 1304,
+      "sha256": "f3f1b1200f68616668b72a103387757f0303bf2a901981e6a63059f8b69da80f"
+    },
+    {
+      "path": "tiny-address/results.json",
+      "bytes": 1596,
+      "sha256": "e9fb0c90b0754f0db5aa5aacd49445b35815bf6c6d4acbcda98f9210abc1895b"
+    },
+    {
+      "path": "two-records/two-call-scope.md",
+      "bytes": 993,
+      "sha256": "ac10ee29150bcfc96eee83363df7621097b67edd0cd23523bd27eb6189417fef"
+    },
+    {
+      "path": "two-records/two-results.json",
+      "bytes": 173,
+      "sha256": "8d9e9497ff248e81ef6ba6fd15eed5a875da3f00c105bbe0e76e3b6d2a2716dd"
+    },
+    {
+      "path": "two-records/two_calls.py",
+      "bytes": 1930,
+      "sha256": "b456adb943540c7edebe7774df69f72365ee1720f2b57818d47291da9724298d"
+    },
+    {
+      "path": "tuned/README.md",
+      "bytes": 3379,
+      "sha256": "c4b7f30d6a6c815ebea52e59d60ebcfc6c3054e4cd907b9ccc97be35ad3d8eb1"
+    },
+    {
+      "path": "tuned/arithmetic-evidence-receipt.md",
+      "bytes": 1254,
+      "sha256": "eb762eae292f1b821ff497f0edb8df66f9a0fec6e22d440e9ce6fbda3aff0159"
+    },
+    {
+      "path": "tuned/check.py",
+      "bytes": 6973,
+      "sha256": "688cb2ecf48a7f4e43e1deaa5857cbac1e798d13570c0285b8ca7f7c20675c96"
+    },
+    {
+      "path": "tuned/manifest.json",
+      "bytes": 859,
+      "sha256": "648343a39af7b357b5c80c7d47d578bf4e26054adb3b8e1676e786dcf37adccd"
+    },
+    {
+      "path": "tuned/protocol.md",
+      "bytes": 2052,
+      "sha256": "b7509a083bb2fe61dc977e796e569bf3a47f268c5def6308da557c7d3bef9c40"
+    },
+    {
+      "path": "tuned/results.json",
+      "bytes": 14115,
+      "sha256": "92abe6203f2aca79ad1c2a4dded68a3ce2a62860fb3b9696d76efc3d11e14c0b"
+    },
+    {
+      "path": "passive/check.py",
+      "bytes": 2028,
+      "sha256": "18e1627316707343d2775be647ed3aaf12e4273150def3b9cad3255a9090df84"
+    },
+    {
+      "path": "passive/protocol.md",
+      "bytes": 946,
+      "sha256": "a5550c8e1183f51903a36255308c10500e2e3e7d999ebf0b4c9426e1738c760c"
+    },
+    {
+      "path": "passive/results.json",
+      "bytes": 625,
+      "sha256": "9b439acd5bfa83af800dcbf2d2d798ec6c31f16f7a9cbe0ae63dbbbeaab40c3c"
+    }
+  ]
+}

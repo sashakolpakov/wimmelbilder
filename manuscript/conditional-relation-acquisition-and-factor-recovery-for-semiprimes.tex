@@ -9082,6 +9082,75 @@ fixtures, a decoder omitting the initial trial division returned
 639 verified divisors from 640 supplied pairs. Acquiring these entire
 fine labels has a different cost from one periodic interval query.
 
+\paragraph{Common noise across prescribed addresses.}
+Take a fresh prime \(C\) of order \(n^3\) and preserve one triangular
+integer \(W\) as the requested residue \(r\) varies. The addresses
+are \(v_r=[(r-2W)p^{-1}]_C\). A physical rank translation by
+\(j[n^{-1}]_C/(2C)\) preserves \(W\) and advances \(r\) by \(j\).
+For sine and cosine bits at these addresses, a path of depth \(d\)
+expands into signed frequency sums \(A\) and weighted address sums
+\(B\). Unit sums of magnitude at most \(n^5\) allow any \(B\).
+For \(n\mid A\), a sufficient condition is a public multiple \(z\)
+of \(n\) with \(\lvert z-2A/C\rvert\le D\) and
+\(\operatorname{dist}([n^{-1}B]_C/C,\tfrac12\mathbb Z)\le D/n\).
+These conditions give an exact joint draw in
+\(\exp(O(d))\operatorname{poly}(D,\text{written bits})\) expected
+work when every sum is either a unit or a multiple of \(n\).
+An intermediate gcd gives a verified divisor. Three 239-bit calls
+matched direct native grading on the original tickets, including the
+neighboring frequencies \(1,n+1\) at \(r_1=[(n+1)r_2]_C\).
+
+The same two frequency measurements at one freely chosen residue
+have a different dependence. Two independent records give a measurable
+cofactor frequency. Choose a uniform unit \(b\bmod n\) before the pad and measure
+\(b+n\) and \(b\) separately. A product of bounded complex scores
+has mean \(e^{2\pi iqr/C}\) times
+\((p\Pr[W=W']-1)/(p-1)+O(n/C)\), where \(W'\) is independent and
+\(\Pr[W=W']=(2s-1)/(3s(s-1))\), \(s=(p-1)/2\).
+The coefficient is asymptotic to \(1/(3p)\). After discarding each
+\(b\) with \(\gcd(n,2b+Cj)>1\) for some \(\lvert j\rvert\le J\),
+the unnormalized absolute contribution is \(O(1/(p(1+J)^3))\).
+A shared \(W\) at the same residue would instead retain amplitude
+\(1+O(n/C)\) in the difference mode. The aligned-address algorithm
+above covers only the residues satisfying its stated rotation test.
+
+The commitment before pad disclosure is essential for arbitrary
+addresses. At the single post-pad unit \(b=[-C/2]_n\), put
+\(k=(C+2b)/n\). A query at \(r=[2k^{-1}t]_C\) has mean phase
+\(e^{2\pi iqt/C}\) times a fixed triangular characteristic whose
+magnitude is at least \(4/\pi^2\). Constant-accuracy sine and cosine
+means at dyadic choices of \(t\) would recover the cofactor on every
+input in the family. Hard semicircle reports have a uniform success
+bound because
+\(\Pr(\lvert W\rvert\le\lfloor s/2\rfloor)>3/4\), and every offset in
+this range gives the correct new bit. After trial division through 19,
+a passive receiver only needs the index \(j\), uniform from zero to
+\(\lceil\log_2 n\rceil\), and one of 256 fixed sectors at \(r=2^{j+1}\).
+The conditional mean phase estimates \(2^j/p\) to within \(1/16\)
+turn. With \(O(\log n\log\log n)\) independent records, lifting these
+phases recovers \(p\) with constant probability even when the pad
+itself is hidden. On a 239-bit input the decoder recovered the least
+prime from 491,520 known-factor-generated records across 240 indices.
+Producing those records from the unfactored input remains open.
+
+For balanced semiprimes \(n=pq\) with \(5\le p<q\le2p\), one can
+also prescribe \(qW\equiv R\pmod T\) for \(\gcd(n,T)=1\).
+A small-root search centered at \(kT\) locates nearby multiples of
+either native prime at cost \(O(1+X/n^{1/4})\) times polynomial
+bit work for a search radius \(X\). On the conditional progression,
+the characteristic function at frequency \(k\) is
+\(O(\min(1,T^2/\lvert\rho\rvert^2))\) for a nonzero centered
+remainder \(\rho\) of \(kT\bmod p\). Comparison with a public
+triangle then gives exact adaptive sine or cosine bits of \(kW/p\)
+in \(\exp(O(d))(1+T/n^{1/4})\) times polynomial expected bit work.
+One half-open interval partition of an arbitrary signed frequency
+has the same bound without the depth factor. Empty prescribed
+classes are detected. Both costs include the occasional native
+factorization used to complete an undecided ticket. On a 239-bit
+fixture with \(T=2^{24}\), the two-bit tree and one sharp query
+matched their graders after 280 and one certified LLL blocks,
+respectively.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

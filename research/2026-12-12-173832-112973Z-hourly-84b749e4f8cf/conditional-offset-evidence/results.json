@@ -1,0 +1,97 @@
+{
+  "small": {
+    "path_cdfs": 128,
+    "verified_hard_cuts": 640,
+    "exhaustive_gcd_windows": 48,
+    "sampler_branches": {
+      "direct": 28,
+      "proper": 2,
+      "shared-repair": 2
+    }
+  },
+  "large": {
+    "bits": 239,
+    "T": 16777216,
+    "R": 17,
+    "planted": {
+      "known_factor_only_for_plant_and_grading": true,
+      "interval_width": 33554433,
+      "genuine_nondivisor_multiple": "23384026197296440533252634697270329987001567188105",
+      "LLL_blocks": 1,
+      "short_vector_dimensions": {
+        "4": 1
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [
+        [
+          664613997892457936451903530140184963,
+          -38025
+        ]
+      ],
+      "shared_roots": 0
+    },
+    "soft": {
+      "labels": [
+        1,
+        1
+      ],
+      "branch": "public",
+      "height": 524288,
+      "LLL_blocks": 280,
+      "short_vector_dimensions": {
+        "4": 280
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    },
+    "hard": {
+      "label": 3,
+      "branch": "shared-public",
+      "height": 1,
+      "residual": 11541907,
+      "subgroup": 1,
+      "LLL_blocks": 1,
+      "short_vector_dimensions": {
+        "4": 1
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 1
+    },
+    "eight_additional_graded_certificates": {
+      "LLL_blocks": 8,
+      "short_vector_dimensions": {
+        "4": 8
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 1
+    }
+  },
+  "direct_range": {
+    "positive": 8,
+    "empty": 143,
+    "empty_zero_depth_or_cuts": 286
+  },
+  "terminal": {
+    "soft": {
+      "branch": "terminal",
+      "height": 4,
+      "LLL_blocks": 0,
+      "short_vector_dimensions": {},
+      "scalar_gcd_sites": 28,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    },
+    "hard": {
+      "branch": "terminal",
+      "height": 4,
+      "LLL_blocks": 0,
+      "short_vector_dimensions": {},
+      "scalar_gcd_sites": 19,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    }
+  }
+}

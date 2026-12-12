@@ -1,0 +1,518 @@
+{
+  "certified_characteristic_checks": 81,
+  "deterministic_hard_counterexamples": [
+    {
+      "C": 117659,
+      "W": -2,
+      "j": 2,
+      "n": 49,
+      "p": 7,
+      "true_bit": 1
+    },
+    {
+      "C": 117659,
+      "W": -2,
+      "j": 3,
+      "n": 49,
+      "p": 7,
+      "true_bit": 1
+    },
+    {
+      "C": 117659,
+      "W": -2,
+      "j": 4,
+      "n": 49,
+      "p": 7,
+      "true_bit": 0
+    },
+    {
+      "C": 117659,
+      "W": -2,
+      "j": 5,
+      "n": 49,
+      "p": 7,
+      "true_bit": 0
+    },
+    {
+      "C": 117659,
+      "W": -2,
+      "j": 6,
+      "n": 49,
+      "p": 7,
+      "true_bit": 0
+    },
+    {
+      "C": 456539,
+      "W": -2,
+      "j": 2,
+      "n": 77,
+      "p": 7,
+      "true_bit": 1
+    },
+    {
+      "C": 456539,
+      "W": -2,
+      "j": 3,
+      "n": 77,
+      "p": 7,
+      "true_bit": 0
+    },
+    {
+      "C": 456539,
+      "W": -2,
+      "j": 4,
+      "n": 77,
+      "p": 7,
+      "true_bit": 1
+    }
+  ],
+  "exact_exponent_checks": 280,
+  "hard_probability_checks": 41,
+  "large": {
+    "C": "290864474812018861456397776563815684827320471042090447339297156715697748597971323495726883855477041195385987281567189022474679256136365749751769741474255078346309378838137115559083223313825463751715456085717960022669",
+    "b": "662567649291894123593736562778652219327064249535459777947332706732859777",
+    "central_guard": "145432237406009430728198888281907841757193905287919384529990303047173933373846335683653124200158545847882094128329592564009668242663467092693394068564904644176580047790777259098816931105283550269076343785831913948431/581728949624037722912795553127631369654640942084180894678594313431395497195942646991453767710954082390771974563134378044949358512272731499503539482948510156692618757676274231118166446627650927503430912171435920045338",
+    "certified_soft_recovered": "996920996838686904677855295210326351",
+    "certified_soft_steps": 238,
+    "characteristic_amplitude_lower_bound": "4/pi^2",
+    "fresh_majority_recovered": "996920996838686904677855295210326351",
+    "fresh_majority_success": true,
+    "k": "438995889888186407538037110439740572619472015118480420983006374020568440676195062176321567124245431038484751229356973512201157006054154654360171",
+    "k_bits": 478,
+    "native_bits": 239,
+    "pad_bits": 716,
+    "phase_certified": true,
+    "shared_paths": [
+      {
+        "W": "-105593692795202161633415152194895829",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1000,
+        "success": true
+      },
+      {
+        "W": "118451675105721797067965160434089090",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1001,
+        "success": true
+      },
+      {
+        "W": "23537188263550853140659099668169184",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1002,
+        "success": true
+      },
+      {
+        "W": "54078161516323758967314026873333413",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1003,
+        "success": true
+      },
+      {
+        "W": "-116426169475205158534282327427837249",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1004,
+        "success": true
+      },
+      {
+        "W": "65601782755603026618436037893076372",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1005,
+        "success": true
+      },
+      {
+        "W": "25186011570562956872515852000005302",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1006,
+        "success": true
+      },
+      {
+        "W": "89031465322732039262661113499573412",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1007,
+        "success": true
+      },
+      {
+        "W": "201659452449007643837802256257149303",
+        "central": false,
+        "recovered": "647843923752074254180542416939070123466998425693080522655777569017620269",
+        "seed": 1008,
+        "success": false
+      },
+      {
+        "W": "206707990997538558098595997163671007",
+        "central": false,
+        "recovered": "647843923752074254180542416939070123466998425693080522655777569017620269",
+        "seed": 1009,
+        "success": false
+      },
+      {
+        "W": "178243235273453262723915849313238971",
+        "central": false,
+        "recovered": "769433399177683498366919879355787096599212371284520967085651544160338189",
+        "seed": 1010,
+        "success": false
+      },
+      {
+        "W": "10372835357990146430326893321343956",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1011,
+        "success": true
+      },
+      {
+        "W": "39251383843224130859675144892688978",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1012,
+        "success": true
+      },
+      {
+        "W": "47519472696401237095628946497912192",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1013,
+        "success": true
+      },
+      {
+        "W": "53573973944078342854751772557168078",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1014,
+        "success": true
+      },
+      {
+        "W": "116315188214491810225169991698667523",
+        "central": true,
+        "recovered": "996920996838686904677855295210326351",
+        "seed": 1015,
+        "success": true
+      }
+    ]
+  },
+  "scope": "Known-prime forward grading and receiver tests; no unfactored supplier",
+  "small": [
+    {
+      "C": 15629,
+      "b": 23,
+      "central_guard": "6275/31258",
+      "central_mass": "1",
+      "k": 627,
+      "n": 25,
+      "p": 5,
+      "trials": [
+        {
+          "fresh_majority_recovered": 5,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 5,
+          "shared_success": true,
+          "soft_recovered": 5,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 5,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 5,
+          "shared_success": true,
+          "soft_recovered": 5,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 5,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 5,
+          "shared_success": true,
+          "soft_recovered": 5,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "1"
+    },
+    {
+      "C": 42899,
+      "b": 23,
+      "central_guard": "17185/85798",
+      "central_mass": "1",
+      "k": 1227,
+      "n": 35,
+      "p": 5,
+      "trials": [
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "1"
+    },
+    {
+      "C": 117659,
+      "b": 44,
+      "central_guard": "33649/235318",
+      "central_mass": "5/6",
+      "k": 2403,
+      "n": 49,
+      "p": 7,
+      "trials": [
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": 0,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 7,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 7,
+          "shared_success": true,
+          "soft_recovered": 7,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "5/6"
+    },
+    {
+      "C": 456539,
+      "b": 74,
+      "central_guard": "130493/913078",
+      "central_mass": "5/6",
+      "k": 5931,
+      "n": 77,
+      "p": 7,
+      "trials": [
+        {
+          "fresh_majority_recovered": 11,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": 0,
+          "shared_central": true,
+          "shared_recovered": 11,
+          "shared_success": true,
+          "soft_recovered": 11,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 11,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 11,
+          "shared_success": true,
+          "soft_recovered": 11,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 11,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 11,
+          "shared_success": true,
+          "soft_recovered": 11,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "5/6"
+    },
+    {
+      "C": 1953151,
+      "b": 112,
+      "central_guard": "781375/3906302",
+      "central_mass": "1",
+      "k": 15627,
+      "n": 125,
+      "p": 5,
+      "trials": [
+        {
+          "fresh_majority_recovered": 25,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 25,
+          "shared_success": true,
+          "soft_recovered": 25,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 25,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 25,
+          "shared_success": true,
+          "soft_recovered": 25,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 25,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 25,
+          "shared_success": true,
+          "soft_recovered": 25,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "1"
+    },
+    {
+      "C": 2924209,
+      "b": 142,
+      "central_guard": "1063465/5848418",
+      "central_mass": "4/5",
+      "k": 20451,
+      "n": 143,
+      "p": 11,
+      "trials": [
+        {
+          "fresh_majority_recovered": 13,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": 1,
+          "shared_central": true,
+          "shared_recovered": 13,
+          "shared_success": true,
+          "soft_recovered": 13,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 13,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -2,
+          "shared_central": true,
+          "shared_recovered": 13,
+          "shared_success": true,
+          "soft_recovered": 13,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 13,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -2,
+          "shared_central": true,
+          "shared_recovered": 13,
+          "shared_success": true,
+          "soft_recovered": 13,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "4/5"
+    },
+    {
+      "C": 57066643,
+      "b": 376,
+      "central_guard": "22827035/114133286",
+      "central_mass": "1",
+      "k": 148227,
+      "n": 385,
+      "p": 5,
+      "trials": [
+        {
+          "fresh_majority_recovered": 77,
+          "fresh_majority_success": true,
+          "seed": 17,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 77,
+          "shared_success": true,
+          "soft_recovered": 77,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 77,
+          "fresh_majority_success": true,
+          "seed": 29,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 77,
+          "shared_success": true,
+          "soft_recovered": 77,
+          "soft_success": true
+        },
+        {
+          "fresh_majority_recovered": 77,
+          "fresh_majority_success": true,
+          "seed": 43,
+          "shared_W": -1,
+          "shared_central": true,
+          "shared_recovered": 77,
+          "shared_success": true,
+          "soft_recovered": 77,
+          "soft_success": true
+        }
+      ],
+      "worst_correct_prefix_hard_success": "1"
+    }
+  ]
+}
