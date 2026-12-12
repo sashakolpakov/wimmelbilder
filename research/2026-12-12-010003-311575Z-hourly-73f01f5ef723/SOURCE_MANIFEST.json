@@ -1,0 +1,53 @@
+{
+  "title": "Research archive, 12 December 2026 at 01:00 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-12T01:00:03.311575+00:00",
+  "base_commit": "11fcec02bb5bc76e0dc5e51d1751595e9c1851ae",
+  "previous_snapshot": "../2026-12-12-005414-595659Z-hourly-35516061b3ef/README.md",
+  "previous_cutoff_utc": "2026-12-12T00:54:14.595659+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 1901,
+  "previously_archived_paths_with_new_current_bytes": [],
+  "new_source_count": 2,
+  "new_source_bytes": 20009,
+  "files": [
+    {
+      "relative_path": "common-denominators-for-independently-marked-complementary-fractions.md",
+      "title": "A common denominator for independently marked complementary fractions",
+      "bytes": 12956,
+      "sha256": "12f10c0256e8b90627bd9f5562c99acc014e5ab2c9813bdec7945809e52f0c03",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "rational-witt-chart-for-a-prescribed-native-root.md",
+      "title": "A rational Witt chart for a prescribed native root",
+      "bytes": 7053,
+      "sha256": "25c55eb1f9a32d6c16270ec7613c7323f797deb7bb6d9c61822df32731905e43",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": [
+    {
+      "source_path": "rational-witt-chart-for-a-prescribed-native-root.md",
+      "source_link": "finite-isometry-components-and-uniform-planes-on-a-minimized-quinary-form.md",
+      "target_source_path": "finite-isometry-components-and-uniform-planes-on-a-minimized-quinary-form.md",
+      "archived_target_path": "research/2026-12-12-004640-544616Z-hourly-2cb97c312f48/finite-isometry-components-and-uniform-planes-on-a-minimized-quinary-form.md",
+      "target_bytes": 25166,
+      "target_sha256": "73e5ade84ff2820f01b4bac65fd7c96148809c1934b73cc98c3731c90e314b39"
+    },
+    {
+      "source_path": "rational-witt-chart-for-a-prescribed-native-root.md",
+      "source_link": "short-representations-of-a-signed-input-from-marked-prime-ratios.md",
+      "target_source_path": "short-representations-of-a-signed-input-from-marked-prime-ratios.md",
+      "archived_target_path": "research/2026-12-11-234423-044140Z-hourly-c323c68cdc6e/short-representations-of-a-signed-input-from-marked-prime-ratios.md",
+      "target_bytes": 11592,
+      "target_sha256": "8a0f7faf6057e2bfce9116d464b88a944836e64d939d2af130e76955fdcddf4d"
+    }
+  ]
+}
