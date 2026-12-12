@@ -1,0 +1,3 @@
+# Lifted cone specialization
+
+This additional control was specified after the general manuscript and before running its finite experiment. It tests the exact denominator step over (Z/n^beta)[z]/z^(s+1) when its constant is nonzero nilpotent. Use n=9,15,25,35, beta=2,3, s=1,2,3, e=−2,−1,1,2, length N=1,2,7,25, and starting monomial d=0,3. Use eta=(1+n)(1+z). For each case compute the two signed one-dimensional cone Laurent constants separately by a truncated inverse. Compare their difference with the direct finite translated geometric sum. Count cases and how often the uncorrected ordinary simple-pole substitution would give a different answer. Binary multidimensional Barvinok generation is outside this control.

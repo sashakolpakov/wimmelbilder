@@ -9899,6 +9899,98 @@ coordinate of the succinct cyclic system at the target cost remains open.
 The real calculation was checked against 48 full spectral means and
 five exact rational inversions at numerical sizes.
 
+\subsubsection*{A factor threshold in the constant cyclic coefficient}
+
+For odd \(n\), choose unit strides \(a_i\) and positive multiplicities
+\(e_i\) of odd total \(E\). Adding the indices of the signed two-point
+factors in the tensor product gives the cyclic polynomial
+\(A(S)=\prod_i(1-S^{a_i})^{e_i}\), where \(S^n=1\).
+Set \(T_j=n[S^j]n/(n-A)\). For every native prime power
+\(r^v\parallel n\), all its coefficients have the same residue:
+\[
+ T_j\equiv\begin{cases}
+ 1& E<v(r-1),\\
+ 0& E>v(r-1)
+ \end{cases}\pmod r .
+\]
+Indeed, a character of exact order \(r^i\) has
+\(v_r(A)=E/\varphi(r^i)\); characters whose order has a nontrivial
+prime-to-\(r\) part have valuation zero. The Fourier sum for \(T_j\)
+reduces to the size of the subgroup consisting of the identity
+and all shells with \(E>v\varphi(r^i)\). Its size is one until the
+first shell enters, then is divisible by \(r\). Odd \(E\) precludes
+equality. Thus the full tensor family reduces to testing one
+constant coefficient.
+
+On \(n=pq\), \(p<q\) odd primes, take one stride 1 and the largest
+odd \(E\le\sqrt n\). Then \(T_0\) is zero modulo \(p\) and one modulo
+\(q\). For example, \(n=35\), \(E=5\) gives \(T_0=15\bmod35\).
+On a general odd composite, doubling and bisection with the unit bit
+alone recover \(t=\min_{r^v\parallel n}v(r-1)\); testing
+\(1+t/v\) for each \(v\mid t\) through \(\log_2 n\) gives a verified
+divisor, including when several primes attain the minimum.
+After perfect powers are removed the largest needed order is
+\(O(\sqrt n)\). At squarefree inputs the square-root-of-order
+factorial algorithm computes \(g=\gcd(E!,n)\) and the two CRT values
+of \(T_0\) in \(\widetilde O(\sqrt E)\) ring operations. At the
+semiprime separating order this is numerical \(n^{1/4}\) up to
+logarithmic factors. An \(L_n[1/4,O(1)]\) evaluator of the unit bit
+at those orders remains open. Exact controls compared 270 single-stride
+and 135 mixed-stride cases and checked seven semiprime readings and
+seven searches using only a unit bit.
+
+\subsubsection*{Computing a short difference coefficient}
+
+For the shorter operator \(K_d=n/(n-(S-1)^d)\), remove primes through
+\(d+1\) by trial division. In \(t=X-1\) with \(t^d=n\), write
+\[
+ X^n-1=ntU,\qquad nU=\sum_{j=0}^{n-1}(1+t)^j .
+\]
+The resultant with \(t^d-n\) has \(r\)-valuation
+\((d+1)v_r(n)\). One can instead compute \(U\) at a cost of just
+one extra digit: in each reduced coefficient
+\(n^{\lfloor(k-1)/d\rfloor}\) cancels the native denominator in
+\(\binom{n-1}{k-1}/k\). The constant coefficient of \(U\) is one
+modulo each native prime, so the nilpotence of \(t\) modulo \(n^B\)
+gives its full inverse by a binary geometric sum. For an integer
+mark \(V(1)=0\), reduce \(H=(V/t)U^{-1}\) in this algebra and use
+\[
+ [S^0]K_d V=\frac{-H(X=0)-nV(X=0)}{(-1)^d-n}.
+\]
+The calculation is polynomial in \(d,B,\log n\) and the cost of
+writing and reducing the mark. With the preceding quadratic mark
+set its entry at zero to \(1-a^{(n-1)/2}\) as an exact integer.
+At \(d=1\) a native zero for a unit address with \(a-1\) a unit
+requires \(2a^{(n+1)/2}=a+1\bmod r\).
+Each nontrivial ratio of two roots occurs at most once, giving
+\(O(\sqrt r)\) zero addresses. For fixed \(d\) the corresponding
+bound at sufficiently large native primes is \(O(d+\sqrt{dr})\).
+The direct calculations agreed with dense inversions in 360
+individual and 7,122 marked comparisons. At a fixed 239-bit
+semiprime all 32 marked gcds were one, including eight addresses
+with different high-order sign bits at the two primes.
+
+\subsubsection*{Laurent constants of deformed binomial inverses}
+
+A written sum of terms with a fixed maximum number of binary
+geometric factors or factors \((1-u(1+z)S^a)^{-1}\) also admits a
+polynomial-bit algorithm for one cyclic coefficient. Integer twists
+are units modulo odd \(n\); inverse factors use the same deformation
+\(z\). The output is its rational Laurent constant reduced modulo
+\(n\), a certificate of nonintegrality at a native prime, or a
+proper factor. Clear all scalar denominators across the sum
+before reduction, keeping cancellation between summands. Their
+leading terms have computable parts supported on primes of \(n\).
+Fixed-dimensional lattice generating functions compute the required
+coefficients at the lifted precision. In the resulting truncated
+polynomial ring a vanishing denominator constant modulo \(n\) can
+lift to a nonzero nilpotent: its finite geometric correction is
+essential. Finite checks obtained 1,448 integral answers and 200
+nonintegral ones, including 206 checks of genuine cancellation;
+the lifted correction passed all 768 one-dimensional cone tests.
+This calculation requires the stated short binomial description.
+Producing one for the large-order constant coefficient is open.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

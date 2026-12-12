@@ -1,0 +1,31 @@
+{
+  "binary_modulus_bits": 127,
+  "counts": {
+    "Vandermonde exponent checks": 23172,
+    "binary one-inverse checks": 15,
+    "cross-summand cancellations": 206,
+    "hidden-period numerator certificates": 2200,
+    "integral": 1448,
+    "nonintegral": 200,
+    "scalar classifications": 307,
+    "scalar proper exits": 101
+  },
+  "denominator_total_guard": {
+    "guard_factor": 3,
+    "n": 21,
+    "u": 4
+  },
+  "single_primitive": {
+    "at_one": 1,
+    "degree": 3,
+    "n": 155,
+    "p": 5,
+    "powered_coordinates": [
+      96,
+      10,
+      100
+    ],
+    "proper_gcd": 5,
+    "q": 31
+  }
+}

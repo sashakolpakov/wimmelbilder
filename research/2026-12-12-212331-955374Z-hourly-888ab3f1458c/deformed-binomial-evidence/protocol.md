@@ -1,0 +1,9 @@
+# Deformed binomial cyclic coefficients
+
+Recorded before running these controls on 2026-12-12. All software is standard-library Python. Record assertions and counts, with no tuning by the outcomes.
+
+1. On odd inputs 9, 15, 21, 25, 33, 35, 45, 49, 55, 63, 65, 77, 81, 105 and 143 and all integer twists from −7 through 9 except zero, test the public scalar denominator classification for unit twists. Add 1+n and 1+n² on every input. Where the guard reports a proper gcd, verify the divisor. Otherwise compare its bounded native part and unit residue with the full integer denominator or the singular slope −n.
+2. For n=9,15,25,35,45,77, use all n cyclic coordinates and compare the lifted fraction-free answer with native-denominator reduction of a rational Laurent series. Include a regular inverse, genuine cross-summand cancellation between deformed inverses, a single singular pole, repeated confluent factors and a mixed singular/nonunit scalar denominator. Include prescribed nonintegral examples and retain their counts. The finite backend may enumerate the bounded geometric indices. Check the one-inverse binary coefficient evaluator separately at a 127-bit odd modulus; compare against its independent endpoint formulas.
+3. Use one ordinary monic polynomial X³+X−1 and n=155 to distinguish one primitive 31st root over characteristic five from the full nonidentity spectrum. Test its powers and a factor-blind low-rank polynomial remainder over Z/155Z. On p=5 q=11 and p=7 q=19 check geometric-progression Vandermonde ranks with nonzero steps and short, distinct exponent support. Test the sufficient spectral collision certificate on all hidden-period telescopes for the smaller pair, and an all-n denominator guard example.
+
+The finite geometric backend and grading do not invoke general Barvinok software. The 127-bit test covers the binary one-binomial subcase. No fixture provides a compact representation of the native projector.
