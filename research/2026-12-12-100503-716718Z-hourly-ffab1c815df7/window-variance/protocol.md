@@ -1,0 +1,3 @@
+# Arithmetic checks for independent divisor-window flags
+
+Use the native prime/multiplicity lists (3), (3,3,5), (3,5,7,11), (101,103), (17,17,1009), (1009,1013), and (1009,1013,1019). For every subset of each support, compute its exact proposed probability from the independent block/rank window flags augmented by local failure flags. Enumerate the bounded estimator and its two moments over every pattern. Require exact total probability, exact unbiasedness, range in [0,1], and the martingale variance and O(n^1/4) bounds with the displayed bit-length constants. Record how many distinct prime pairs occupy the same block so that any sharing of block addresses is visible. Factor lists supply reference laws. This check does not run the lattice-window algorithm.

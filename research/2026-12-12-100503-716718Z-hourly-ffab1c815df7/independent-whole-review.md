@@ -1,0 +1,20 @@
+# Independent source, code and replay review
+
+PASS for `sparse-address-sampling-for-the-canonical-quadratic-collision-law.md`, 10,523 bytes / 61 lines, SHA-256 `f642b0c0962d8787491e3fa8ef810ea6b120ff5f9186f94a9117d3878f2cf615`, and for `canonical_quadratic_sampler.py`, 9,158 bytes / 258 lines, SHA-256 `371c4b330ec5ab4dd5e289ffc1aa5e8dd558669c6692814f75d513b99383a9b4`. No required correction was found.
+
+The rational Poisson proof and its implementation agree. Both geometric variables are supported on zero and above. The Poisson(1) rejection has accepted masses 1/(4k!), and two independent copies give the needed intensity two. Each occurrence is thinned with fresh randomness before duplicate addresses are collapsed. Consequently the occupancies are independent Bernoulli variables, including on incomplete final bands. At the canonical count, u_p^h>=2^(h-1)>=n for the unhandled primes, so the complementary parameters fit both envelope bounds. The prime-address zero parameters fit as well. The code evaluates only the proposed addresses; it contains no scan of a long complement band and no input or random-gcd factorization.
+
+I checked every coefficient and parent branch. The coincident component's zero-support marking, full-power extraction, uniform multiples and complementary unit-square draw give the required value law. Uniform linear coefficients then give the correct coefficient lifts. Noncoincident interpolation uses two distinct field sites and independent uniform higher digits. Higher parent digits can be drawn afterwards because they do not enter the likelihood. CRT assembly, absent-parent mode, full-prime-power agreement masks, and the first-collision property are consistent. Radical and squarefree inputs remain explicit promises; the structural guards do not certify them.
+
+The polynomial expected-time and capped-error arguments apply with a proven polynomial-time primality predicate. The default practical FLINT backend is separately identified. Its documented fmpz_is_prime interface returns a proven primality decision; no unconditional polynomial runtime for FLINT's backend is inferred. [FLINT API](https://flintlib.org/doc/fmpz/fmpz_is_prime.html)
+
+The final mathematical extension also passes. The addressed low-bit divisor windows have the width guaranteed by the previously proved lattice receiver. Each prime has a unique block and rank; separate rank processes and Poisson splitting give independent inclusion even for two primes in the same block. The minimum proposal probability is at least 2^(-1-L/4). Union with an independent e_p flag keeps every inverse-probability product factor in [0,1]. The martingale increments are bounded by the corresponding scalar flag variances, giving Var(Z)<=sum e_p^2/rho_p. The two cases F<=1/2 and F>1/2 give O(n^(1/4)) relative variance on every odd input. The manuscript correctly separates this numerical power from the quarter-subexponential goal, and explicitly states that the code does not implement the lattice-window extension.
+
+I read the frozen protocol and checker and replayed `$HOME/.venvs/global/bin/python3 -B check.py` from this directory. The output matches `results.json` byte for byte. The 1,875 exact field interpolation controls, rational series controls, forced zero-support controls and invalid-input guards pass. The five sets of 640 seeded draws agree with their independently enumerated posterior events within the predeclared broad tolerance. The ten disclosed draws at 10007*10009 pass their address and mask checks. These empirical frequency checks are not substitutes for the exact law proof, and the 28-bit fixture is not a factoring-performance benchmark.
+
+Evidence SHA-256:
+- protocol.md: 3c1421056f2321141932a379bf6931a7c3287b8fdf3296760acdbda760918260
+- check.py: ba32ff825f5409481e4fc62a2178971388e681a4ba7e12d03a6dbb522ea67036
+- results.json and independent-replay.json: db9b3cbc88dc319a12ed2df1db28c8c806b67f9b47e9e6604b83222cc545e79e
+
+This receipt and replay are public-clear. No manuscript, source-code, Git, or publication queue changes were made by this reviewer.
