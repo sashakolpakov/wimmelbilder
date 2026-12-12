@@ -1,0 +1,8174 @@
+{
+  "protocol_sha256": "a62fd416b59bc7f02e548f2ec80a406b8e8d1037d16e78a3cabfceb3aec7d719",
+  "solver_sha256": "8423859262c5bba3006fcc2a076a9326c4b8c685475c76e256410ad4310b0cde",
+  "scope": "Exhaustive fixed small-panel implementation verification, not a source-success census.",
+  "case_count": 360,
+  "solver_calls": 1032,
+  "all_passed": true,
+  "errors": [],
+  "elapsed_seconds": 21.27838791697286,
+  "planar_ties": [
+    {
+      "radius_squared": 1,
+      "primitive_count": 6,
+      "candidate_tests": 6,
+      "passed": true
+    },
+    {
+      "radius_squared": 2,
+      "primitive_count": 6,
+      "candidate_tests": 6,
+      "passed": true
+    },
+    {
+      "radius_squared": 4,
+      "primitive_count": 12,
+      "candidate_tests": 16,
+      "passed": true
+    },
+    {
+      "radius_squared": 9,
+      "primitive_count": 24,
+      "candidate_tests": 32,
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 12,
+      "accepted_before_dedup": 6,
+      "points": [
+        [
+          -1,
+          -1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          1,
+          -1,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 10,
+      "candidate_tests": 78,
+      "accepted_before_dedup": 10,
+      "points": [
+        [
+          -1,
+          -4,
+          7
+        ],
+        [
+          -1,
+          -1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          2
+        ],
+        [
+          -1,
+          4,
+          7
+        ],
+        [
+          1,
+          -4,
+          7
+        ],
+        [
+          1,
+          -1,
+          2
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 136,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 184,
+      "accepted_before_dedup": 24,
+      "points": [
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 244,
+      "accepted_before_dedup": 56,
+      "points": [
+        [
+          -26,
+          -15,
+          1
+        ],
+        [
+          -26,
+          15,
+          1
+        ],
+        [
+          -7,
+          -4,
+          1
+        ],
+        [
+          -7,
+          4,
+          1
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          7,
+          -4,
+          1
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          26,
+          -15,
+          1
+        ],
+        [
+          26,
+          15,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 1400,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 1860,
+      "accepted_before_dedup": 60,
+      "points": [
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 2564,
+      "accepted_before_dedup": 120,
+      "points": [
+        [
+          -26,
+          -15,
+          1
+        ],
+        [
+          -26,
+          15,
+          1
+        ],
+        [
+          -7,
+          -4,
+          1
+        ],
+        [
+          -7,
+          4,
+          1
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          7,
+          -4,
+          1
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          26,
+          -15,
+          1
+        ],
+        [
+          26,
+          15,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 8128,
+      "accepted_before_dedup": 24,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 10828,
+      "accepted_before_dedup": 88,
+      "points": [
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 14916,
+      "accepted_before_dedup": 184,
+      "points": [
+        [
+          -26,
+          -15,
+          1
+        ],
+        [
+          -26,
+          15,
+          1
+        ],
+        [
+          -7,
+          -4,
+          1
+        ],
+        [
+          -7,
+          4,
+          1
+        ],
+        [
+          -2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          7,
+          -4,
+          1
+        ],
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          26,
+          -15,
+          1
+        ],
+        [
+          26,
+          15,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        6,
+        7
+      ],
+      "point_count": 4,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 4,
+      "points": [
+        [
+          -1,
+          -2,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          1,
+          -2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        6,
+        7
+      ],
+      "point_count": 12,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 12,
+      "points": [
+        [
+          -7,
+          -1,
+          2
+        ],
+        [
+          -7,
+          1,
+          2
+        ],
+        [
+          -5,
+          -3,
+          2
+        ],
+        [
+          -5,
+          3,
+          2
+        ],
+        [
+          -1,
+          -2,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          1,
+          -2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          -3,
+          2
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          7,
+          -1,
+          2
+        ],
+        [
+          7,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        6,
+        7
+      ],
+      "point_count": 20,
+      "candidate_tests": 156,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -25,
+          -2,
+          7
+        ],
+        [
+          -25,
+          2,
+          7
+        ],
+        [
+          -23,
+          -6,
+          7
+        ],
+        [
+          -23,
+          6,
+          7
+        ],
+        [
+          -7,
+          -1,
+          2
+        ],
+        [
+          -7,
+          1,
+          2
+        ],
+        [
+          -5,
+          -3,
+          2
+        ],
+        [
+          -5,
+          3,
+          2
+        ],
+        [
+          -1,
+          -2,
+          1
+        ],
+        [
+          -1,
+          2,
+          1
+        ],
+        [
+          1,
+          -2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          -3,
+          2
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          7,
+          -1,
+          2
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          23,
+          -6,
+          7
+        ],
+        [
+          23,
+          6,
+          7
+        ],
+        [
+          25,
+          -2,
+          7
+        ],
+        [
+          25,
+          2,
+          7
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 280,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 4,
+      "candidate_tests": 356,
+      "accepted_before_dedup": 28,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 16,
+      "candidate_tests": 480,
+      "accepted_before_dedup": 96,
+      "points": [
+        [
+          -16,
+          -9,
+          1
+        ],
+        [
+          -16,
+          9,
+          1
+        ],
+        [
+          -11,
+          -6,
+          1
+        ],
+        [
+          -11,
+          6,
+          1
+        ],
+        [
+          -5,
+          -2,
+          1
+        ],
+        [
+          -5,
+          2,
+          1
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          -2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          11,
+          -6,
+          1
+        ],
+        [
+          11,
+          6,
+          1
+        ],
+        [
+          16,
+          -9,
+          1
+        ],
+        [
+          16,
+          9,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 2800,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 4,
+      "candidate_tests": 3740,
+      "accepted_before_dedup": 52,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 16,
+      "candidate_tests": 5128,
+      "accepted_before_dedup": 196,
+      "points": [
+        [
+          -16,
+          -9,
+          1
+        ],
+        [
+          -16,
+          9,
+          1
+        ],
+        [
+          -11,
+          -6,
+          1
+        ],
+        [
+          -11,
+          6,
+          1
+        ],
+        [
+          -5,
+          -2,
+          1
+        ],
+        [
+          -5,
+          2,
+          1
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          -2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          11,
+          -6,
+          1
+        ],
+        [
+          11,
+          6,
+          1
+        ],
+        [
+          16,
+          -9,
+          1
+        ],
+        [
+          16,
+          9,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 16288,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 4,
+      "candidate_tests": 21692,
+      "accepted_before_dedup": 60,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        4,
+        9
+      ],
+      "point_count": 16,
+      "candidate_tests": 29852,
+      "accepted_before_dedup": 264,
+      "points": [
+        [
+          -16,
+          -9,
+          1
+        ],
+        [
+          -16,
+          9,
+          1
+        ],
+        [
+          -11,
+          -6,
+          1
+        ],
+        [
+          -11,
+          6,
+          1
+        ],
+        [
+          -5,
+          -2,
+          1
+        ],
+        [
+          -5,
+          2,
+          1
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          -2,
+          1
+        ],
+        [
+          5,
+          2,
+          1
+        ],
+        [
+          11,
+          -6,
+          1
+        ],
+        [
+          11,
+          6,
+          1
+        ],
+        [
+          16,
+          -9,
+          1
+        ],
+        [
+          16,
+          9,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 3,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 12,
+      "accepted_before_dedup": 6,
+      "points": [
+        [
+          -2,
+          -1,
+          3
+        ],
+        [
+          -2,
+          1,
+          3
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          3
+        ],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 10,
+      "candidate_tests": 60,
+      "accepted_before_dedup": 10,
+      "points": [
+        [
+          -2,
+          -3,
+          7
+        ],
+        [
+          -2,
+          -1,
+          3
+        ],
+        [
+          -2,
+          1,
+          3
+        ],
+        [
+          -2,
+          3,
+          7
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -3,
+          7
+        ],
+        [
+          2,
+          -1,
+          3
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 124,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 164,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 220,
+      "accepted_before_dedup": 24,
+      "points": [
+        [
+          -9,
+          -4,
+          1
+        ],
+        [
+          -9,
+          4,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          -4,
+          1
+        ],
+        [
+          9,
+          4,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 1224,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 1568,
+      "accepted_before_dedup": 56,
+      "points": [
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -3,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          -1,
+          2
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 2100,
+      "accepted_before_dedup": 112,
+      "points": [
+        [
+          -9,
+          -4,
+          1
+        ],
+        [
+          -9,
+          4,
+          1
+        ],
+        [
+          -7,
+          -3,
+          2
+        ],
+        [
+          -7,
+          3,
+          2
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -3,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          -1,
+          2
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          7,
+          -3,
+          2
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          9,
+          -4,
+          1
+        ],
+        [
+          9,
+          4,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 7268,
+      "accepted_before_dedup": 28,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 9340,
+      "accepted_before_dedup": 84,
+      "points": [
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -3,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          -1,
+          2
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 12452,
+      "accepted_before_dedup": 180,
+      "points": [
+        [
+          -9,
+          -4,
+          1
+        ],
+        [
+          -9,
+          4,
+          1
+        ],
+        [
+          -7,
+          -3,
+          2
+        ],
+        [
+          -7,
+          3,
+          2
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -3,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          -1,
+          2
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          7,
+          -3,
+          2
+        ],
+        [
+          7,
+          3,
+          2
+        ],
+        [
+          9,
+          -4,
+          1
+        ],
+        [
+          9,
+          4,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        13,
+        16
+      ],
+      "point_count": 4,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 4,
+      "points": [
+        [
+          -3,
+          -2,
+          1
+        ],
+        [
+          -3,
+          2,
+          1
+        ],
+        [
+          3,
+          -2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        13,
+        16
+      ],
+      "point_count": 12,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 12,
+      "points": [
+        [
+          -16,
+          -1,
+          3
+        ],
+        [
+          -16,
+          1,
+          3
+        ],
+        [
+          -4,
+          -7,
+          3
+        ],
+        [
+          -4,
+          7,
+          3
+        ],
+        [
+          -3,
+          -2,
+          1
+        ],
+        [
+          -3,
+          2,
+          1
+        ],
+        [
+          3,
+          -2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          -7,
+          3
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          16,
+          -1,
+          3
+        ],
+        [
+          16,
+          1,
+          3
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        13,
+        16
+      ],
+      "point_count": 20,
+      "candidate_tests": 120,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -36,
+          -5,
+          7
+        ],
+        [
+          -36,
+          5,
+          7
+        ],
+        [
+          -24,
+          -13,
+          7
+        ],
+        [
+          -24,
+          13,
+          7
+        ],
+        [
+          -16,
+          -1,
+          3
+        ],
+        [
+          -16,
+          1,
+          3
+        ],
+        [
+          -4,
+          -7,
+          3
+        ],
+        [
+          -4,
+          7,
+          3
+        ],
+        [
+          -3,
+          -2,
+          1
+        ],
+        [
+          -3,
+          2,
+          1
+        ],
+        [
+          3,
+          -2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          -7,
+          3
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          16,
+          -1,
+          3
+        ],
+        [
+          16,
+          1,
+          3
+        ],
+        [
+          24,
+          -13,
+          7
+        ],
+        [
+          24,
+          13,
+          7
+        ],
+        [
+          36,
+          -5,
+          7
+        ],
+        [
+          36,
+          5,
+          7
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 232,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 304,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 8,
+      "candidate_tests": 408,
+      "accepted_before_dedup": 48,
+      "points": [
+        [
+          -23,
+          -10,
+          1
+        ],
+        [
+          -23,
+          10,
+          1
+        ],
+        [
+          -7,
+          -2,
+          1
+        ],
+        [
+          -7,
+          2,
+          1
+        ],
+        [
+          7,
+          -2,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          23,
+          -10,
+          1
+        ],
+        [
+          23,
+          10,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 2492,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 3192,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 20,
+      "candidate_tests": 4220,
+      "accepted_before_dedup": 220,
+      "points": [
+        [
+          -31,
+          -13,
+          2
+        ],
+        [
+          -31,
+          13,
+          2
+        ],
+        [
+          -23,
+          -10,
+          1
+        ],
+        [
+          -23,
+          10,
+          1
+        ],
+        [
+          -19,
+          -7,
+          2
+        ],
+        [
+          -19,
+          7,
+          2
+        ],
+        [
+          -11,
+          -1,
+          2
+        ],
+        [
+          -11,
+          1,
+          2
+        ],
+        [
+          -7,
+          -2,
+          1
+        ],
+        [
+          -7,
+          2,
+          1
+        ],
+        [
+          7,
+          -2,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          11,
+          -1,
+          2
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          19,
+          -7,
+          2
+        ],
+        [
+          19,
+          7,
+          2
+        ],
+        [
+          23,
+          -10,
+          1
+        ],
+        [
+          23,
+          10,
+          1
+        ],
+        [
+          31,
+          -13,
+          2
+        ],
+        [
+          31,
+          13,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 14480,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 0,
+      "candidate_tests": 18600,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 5,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        11,
+        18
+      ],
+      "point_count": 20,
+      "candidate_tests": 24816,
+      "accepted_before_dedup": 312,
+      "points": [
+        [
+          -31,
+          -13,
+          2
+        ],
+        [
+          -31,
+          13,
+          2
+        ],
+        [
+          -23,
+          -10,
+          1
+        ],
+        [
+          -23,
+          10,
+          1
+        ],
+        [
+          -19,
+          -7,
+          2
+        ],
+        [
+          -19,
+          7,
+          2
+        ],
+        [
+          -11,
+          -1,
+          2
+        ],
+        [
+          -11,
+          1,
+          2
+        ],
+        [
+          -7,
+          -2,
+          1
+        ],
+        [
+          -7,
+          2,
+          1
+        ],
+        [
+          7,
+          -2,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          11,
+          -1,
+          2
+        ],
+        [
+          11,
+          1,
+          2
+        ],
+        [
+          19,
+          -7,
+          2
+        ],
+        [
+          19,
+          7,
+          2
+        ],
+        [
+          23,
+          -10,
+          1
+        ],
+        [
+          23,
+          10,
+          1
+        ],
+        [
+          31,
+          -13,
+          2
+        ],
+        [
+          31,
+          13,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 6,
+      "points": [
+        [
+          -1,
+          -1,
+          4
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          4
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 56,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 68,
+      "accepted_before_dedup": 24,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 10,
+      "candidate_tests": 88,
+      "accepted_before_dedup": 40,
+      "points": [
+        [
+          -31,
+          -8,
+          1
+        ],
+        [
+          -31,
+          8,
+          1
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          31,
+          -8,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 772,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 964,
+      "accepted_before_dedup": 56,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 10,
+      "candidate_tests": 1260,
+      "accepted_before_dedup": 84,
+      "points": [
+        [
+          -31,
+          -8,
+          1
+        ],
+        [
+          -31,
+          8,
+          1
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          31,
+          -8,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 4652,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 5808,
+      "accepted_before_dedup": 88,
+      "points": [
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 18,
+      "candidate_tests": 7544,
+      "accepted_before_dedup": 196,
+      "points": [
+        [
+          -31,
+          -8,
+          1
+        ],
+        [
+          -31,
+          8,
+          1
+        ],
+        [
+          -17,
+          -4,
+          7
+        ],
+        [
+          -17,
+          4,
+          7
+        ],
+        [
+          -8,
+          -1,
+          7
+        ],
+        [
+          -8,
+          1,
+          7
+        ],
+        [
+          -4,
+          -1,
+          1
+        ],
+        [
+          -4,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          -1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          8,
+          -1,
+          7
+        ],
+        [
+          8,
+          1,
+          7
+        ],
+        [
+          17,
+          -4,
+          7
+        ],
+        [
+          17,
+          4,
+          7
+        ],
+        [
+          31,
+          -8,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        6,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        6,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 16,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        6,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 72,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 192,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 240,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 312,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 1644,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 2056,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 2668,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 9456,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 11820,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        7,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 15368,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 15,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 6,
+      "points": [
+        [
+          -2,
+          -1,
+          5
+        ],
+        [
+          -2,
+          1,
+          5
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          -1,
+          5
+        ],
+        [
+          2,
+          1,
+          5
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 72,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 92,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 112,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 700,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 856,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 10,
+      "candidate_tests": 1136,
+      "accepted_before_dedup": 68,
+      "points": [
+        [
+          -23,
+          -5,
+          2
+        ],
+        [
+          -23,
+          5,
+          2
+        ],
+        [
+          -5,
+          -1,
+          2
+        ],
+        [
+          -5,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          5,
+          -1,
+          2
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          23,
+          -5,
+          2
+        ],
+        [
+          23,
+          5,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 4460,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 5400,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 14,
+      "candidate_tests": 6924,
+      "accepted_before_dedup": 144,
+      "points": [
+        [
+          -23,
+          -5,
+          2
+        ],
+        [
+          -23,
+          5,
+          2
+        ],
+        [
+          -19,
+          -4,
+          5
+        ],
+        [
+          -19,
+          4,
+          5
+        ],
+        [
+          -5,
+          -1,
+          2
+        ],
+        [
+          -5,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          5,
+          -1,
+          2
+        ],
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          19,
+          -4,
+          5
+        ],
+        [
+          19,
+          4,
+          5
+        ],
+        [
+          23,
+          -5,
+          2
+        ],
+        [
+          23,
+          5,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        2,
+        3
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        2,
+        3
+      ],
+      "point_count": 0,
+      "candidate_tests": 12,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        2,
+        3
+      ],
+      "point_count": 0,
+      "candidate_tests": 60,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 172,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 200,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 252,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 1460,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 1792,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 2268,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 8832,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 10812,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        1,
+        4
+      ],
+      "point_count": 0,
+      "candidate_tests": 13756,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        8,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        8,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 12,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        8,
+        9
+      ],
+      "point_count": 0,
+      "candidate_tests": 60,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 132,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 164,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 220,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 1488,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 1792,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 2292,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 8928,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 10896,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        2,
+        15
+      ],
+      "point_count": 0,
+      "candidate_tests": 13788,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 21,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 16,
+      "accepted_before_dedup": 6,
+      "points": [
+        [
+          -1,
+          -1,
+          6
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          6
+        ],
+        [
+          1,
+          -1,
+          6
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 44,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 52,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 68,
+      "accepted_before_dedup": 24,
+      "points": [
+        [
+          -6,
+          -1,
+          1
+        ],
+        [
+          -6,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          6,
+          -1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 556,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 680,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 856,
+      "accepted_before_dedup": 56,
+      "points": [
+        [
+          -6,
+          -1,
+          1
+        ],
+        [
+          -6,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          6,
+          -1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 3640,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 4360,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 5432,
+      "accepted_before_dedup": 84,
+      "points": [
+        [
+          -6,
+          -1,
+          1
+        ],
+        [
+          -6,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          6,
+          -1,
+          1
+        ],
+        [
+          6,
+          1,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        2,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        2,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        2,
+        11
+      ],
+      "point_count": 0,
+      "candidate_tests": 40,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 124,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 148,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 180,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 1260,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 1512,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 1904,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 7532,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 9080,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        3,
+        10
+      ],
+      "point_count": 0,
+      "candidate_tests": 11348,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        4,
+        13
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        4,
+        13
+      ],
+      "point_count": 0,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        4,
+        13
+      ],
+      "point_count": 0,
+      "candidate_tests": 40,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 116,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 144,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 180,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 1260,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 1496,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 1876,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 7544,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 9048,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        1,
+        16
+      ],
+      "point_count": 0,
+      "candidate_tests": 11316,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        9,
+        20
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        9,
+        20
+      ],
+      "point_count": 8,
+      "candidate_tests": 8,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -11,
+          -2,
+          3
+        ],
+        [
+          -11,
+          2,
+          3
+        ],
+        [
+          -9,
+          -1,
+          2
+        ],
+        [
+          -9,
+          1,
+          2
+        ],
+        [
+          9,
+          -1,
+          2
+        ],
+        [
+          9,
+          1,
+          2
+        ],
+        [
+          11,
+          -2,
+          3
+        ],
+        [
+          11,
+          2,
+          3
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        9,
+        20
+      ],
+      "point_count": 12,
+      "candidate_tests": 44,
+      "accepted_before_dedup": 12,
+      "points": [
+        [
+          -13,
+          -5,
+          6
+        ],
+        [
+          -13,
+          5,
+          6
+        ],
+        [
+          -11,
+          -2,
+          3
+        ],
+        [
+          -11,
+          2,
+          3
+        ],
+        [
+          -9,
+          -1,
+          2
+        ],
+        [
+          -9,
+          1,
+          2
+        ],
+        [
+          9,
+          -1,
+          2
+        ],
+        [
+          9,
+          1,
+          2
+        ],
+        [
+          11,
+          -2,
+          3
+        ],
+        [
+          11,
+          2,
+          3
+        ],
+        [
+          13,
+          -5,
+          6
+        ],
+        [
+          13,
+          5,
+          6
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 88,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 104,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 8,
+      "candidate_tests": 132,
+      "accepted_before_dedup": 52,
+      "points": [
+        [
+          -13,
+          -2,
+          1
+        ],
+        [
+          -13,
+          2,
+          1
+        ],
+        [
+          -8,
+          -1,
+          1
+        ],
+        [
+          -8,
+          1,
+          1
+        ],
+        [
+          8,
+          -1,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          13,
+          -2,
+          1
+        ],
+        [
+          13,
+          2,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 1148,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 1388,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 8,
+      "candidate_tests": 1732,
+      "accepted_before_dedup": 100,
+      "points": [
+        [
+          -13,
+          -2,
+          1
+        ],
+        [
+          -13,
+          2,
+          1
+        ],
+        [
+          -8,
+          -1,
+          1
+        ],
+        [
+          -8,
+          1,
+          1
+        ],
+        [
+          8,
+          -1,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          13,
+          -2,
+          1
+        ],
+        [
+          13,
+          2,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 7276,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 0,
+      "candidate_tests": 8684,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 35,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        8,
+        21
+      ],
+      "point_count": 8,
+      "candidate_tests": 10876,
+      "accepted_before_dedup": 140,
+      "points": [
+        [
+          -13,
+          -2,
+          1
+        ],
+        [
+          -13,
+          2,
+          1
+        ],
+        [
+          -8,
+          -1,
+          1
+        ],
+        [
+          -8,
+          1,
+          1
+        ],
+        [
+          8,
+          -1,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          13,
+          -2,
+          1
+        ],
+        [
+          13,
+          2,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2,
+      "accepted_before_dedup": 2,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 44,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 48,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 56,
+      "accepted_before_dedup": 8,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 400,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 460,
+      "accepted_before_dedup": 20,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 592,
+      "accepted_before_dedup": 44,
+      "points": [
+        [
+          -9,
+          -1,
+          2
+        ],
+        [
+          -9,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          -1,
+          2
+        ],
+        [
+          9,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 2664,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        0
+      ],
+      "point_count": 2,
+      "candidate_tests": 3092,
+      "accepted_before_dedup": 32,
+      "points": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 1,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        0
+      ],
+      "point_count": 6,
+      "candidate_tests": 3820,
+      "accepted_before_dedup": 76,
+      "points": [
+        [
+          -9,
+          -1,
+          2
+        ],
+        [
+          -9,
+          1,
+          2
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          -1,
+          2
+        ],
+        [
+          9,
+          1,
+          2
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 5,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        1,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        1,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        1,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 88,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 100,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 124,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 764,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 928,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 1156,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 5380,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 6328,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 13,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        5,
+        8
+      ],
+      "point_count": 0,
+      "candidate_tests": 7772,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [
+        5,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [
+        5,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 4,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [
+        5,
+        12
+      ],
+      "point_count": 0,
+      "candidate_tests": 24,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 68,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 84,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 108,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 808,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 960,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 1192,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 5372,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 6332,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 17,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [
+        3,
+        14
+      ],
+      "point_count": 0,
+      "candidate_tests": 7860,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 29,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": -1,
+      "D": 1,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": -1,
+      "D": 3,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": -1,
+      "D": 7,
+      "B": null,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 1,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 3,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 0,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 2,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    },
+    {
+      "N": 77,
+      "C": 65,
+      "kappa": 1,
+      "D": 7,
+      "B": 5,
+      "roots": [],
+      "point_count": 0,
+      "candidate_tests": 0,
+      "accepted_before_dedup": 0,
+      "points": [],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "N": 4087,
+    "C": 74584192510754473,
+    "kappa": 1,
+    "roots": [
+      9396830011307888,
+      29880143087668286,
+      44704049423086187,
+      65187362499446585
+    ],
+    "D": 7,
+    "B": 28
+  },
+  "complete": true,
+  "coverage": "all native sheets for the supplied auxiliary roots",
+  "points": [],
+  "stats": {
+    "candidate_tests": 3480,
+    "metric_disks": 352,
+    "accepted_before_dedup": 0
+  },
+  "independent_empty_reason": "a^2 <= 2^(2B) < C, while a^2-N*b^2=C*d^2 >= C",
+  "fixture_sha256": "b828b628ceed60b56129e8e0994a81c6b8eba217a7bbb3a7cf03cfac69d92677",
+  "solver_sha256": "8423859262c5bba3006fcc2a076a9326c4b8c685475c76e256410ad4310b0cde",
+  "elapsed_seconds": 0.4943742088507861
+}

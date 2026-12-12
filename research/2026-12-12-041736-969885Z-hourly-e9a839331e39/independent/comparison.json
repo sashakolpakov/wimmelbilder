@@ -1,0 +1,149 @@
+{
+  "protocol_sha256": "2df226383ff0e547bf922b74d36ff78a3ff444bd0cd3fb02658df514d5db8538",
+  "primary_sha256": "e8889d254a12f478dae2def47cb1cb8558b808162594a7fa3469121e102578e8",
+  "independent_sha256": "5ed3125bee53e1ecf71b99a4942d73bf736e7d35a14cf0f47d00f9fd6cfeae08",
+  "tools": "Separate PARI/GP exact acquisition, square roots, LLL and qfminim(flag=2) at 256 decimals; Python exact verification and post-check of fixed-hash fixture construction.",
+  "all_attempt_statuses_equal": true,
+  "all_root_sets_equal": true,
+  "all_point_coordinates_and_gcds_equal": true,
+  "all_primary_summaries_equal": true,
+  "panels": [
+    {
+      "bits": 24,
+      "N": 10805027,
+      "lower_attempts": 108915,
+      "lower_rows": 8,
+      "upper_attempts": 23412,
+      "uppers_per_lower": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "rooted_lattices": 364,
+      "D0": {
+        "rectangles": 13,
+        "no_points": 8,
+        "points_without_hit": 1,
+        "hit_rectangles": 4,
+        "empty_channels": 45,
+        "listed_points": 28,
+        "hit_points": 20
+      },
+      "2D0": {
+        "rectangles": 13,
+        "no_points": 5,
+        "points_without_hit": 2,
+        "hit_rectangles": 6,
+        "empty_channels": 41,
+        "listed_points": 60,
+        "hit_points": 28
+      }
+    },
+    {
+      "bits": 32,
+      "N": 2775475883,
+      "lower_attempts": 250000,
+      "lower_rows": 3,
+      "upper_attempts": 8727,
+      "uppers_per_lower": [
+        1,
+        2,
+        0
+      ],
+      "rooted_lattices": 84,
+      "D0": {
+        "rectangles": 3,
+        "no_points": 2,
+        "points_without_hit": 1,
+        "hit_rectangles": 0,
+        "empty_channels": 11,
+        "listed_points": 4,
+        "hit_points": 0
+      },
+      "2D0": {
+        "rectangles": 3,
+        "no_points": 1,
+        "points_without_hit": 1,
+        "hit_rectangles": 1,
+        "empty_channels": 10,
+        "listed_points": 8,
+        "hit_points": 4
+      }
+    },
+    {
+      "bits": 40,
+      "N": 730838514073,
+      "lower_attempts": 195827,
+      "lower_rows": 8,
+      "upper_attempts": 24519,
+      "uppers_per_lower": [
+        1,
+        2,
+        1,
+        0,
+        2,
+        1,
+        1,
+        2
+      ],
+      "rooted_lattices": 280,
+      "D0": {
+        "rectangles": 10,
+        "no_points": 10,
+        "points_without_hit": 0,
+        "hit_rectangles": 0,
+        "empty_channels": 40,
+        "listed_points": 0,
+        "hit_points": 0
+      },
+      "2D0": {
+        "rectangles": 10,
+        "no_points": 10,
+        "points_without_hit": 0,
+        "hit_rectangles": 0,
+        "empty_channels": 40,
+        "listed_points": 0,
+        "hit_points": 0
+      }
+    },
+    {
+      "bits": 48,
+      "N": 187594291747441,
+      "lower_attempts": 250000,
+      "lower_rows": 6,
+      "upper_attempts": 24576,
+      "uppers_per_lower": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "rooted_lattices": 28,
+      "D0": {
+        "rectangles": 1,
+        "no_points": 1,
+        "points_without_hit": 0,
+        "hit_rectangles": 0,
+        "empty_channels": 4,
+        "listed_points": 0,
+        "hit_points": 0
+      },
+      "2D0": {
+        "rectangles": 1,
+        "no_points": 1,
+        "points_without_hit": 0,
+        "hit_rectangles": 0,
+        "empty_channels": 4,
+        "listed_points": 0,
+        "hit_points": 0
+      }
+    }
+  ]
+}

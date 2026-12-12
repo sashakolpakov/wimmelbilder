@@ -1,0 +1,7 @@
+# Independent review and rerun of the two-sign implementation
+
+I read the complete original 5,327-byte solver, checked the two editorial/API changes at the final 5,493-byte SHA-256 8423859262c5bba3006fcc2a076a9326c4b8c685475c76e256410ad4310b0cde, and reran both frozen check programs in a fresh directory. All substantive JSON fields matched. The independently elapsed wall times differed as expected.
+
+Exact rational scalar products give the claimed reduced basis and line spacing. For a noncentral line the loop endpoints are the ceiling and floor obtained by integer square rooting the allowed quadratic interval. On the central line only the two signed reduced vectors can be ambient primitive. The real metric is the sum of the squares of the two rational scaled embeddings, and its dyadic width margins accommodate the stated approximation to the square root of N throughout the requested bit-height box. Final integer tests verify the original equation, sign, denominator bound and real height. A candidate cap raises an exception, and the returned coverage names the supplied auxiliary roots. The CLI's omitted-root error for C>1 also passed a direct check.
+
+The 360 small cases, including 66 nonempty real cases and 1,032 solver calls, reproduced. The historical real fixture has a complete empty list under its separately prespecified height B=28. These fixed implementation checks are separate from the newly acquired four-modulus study.

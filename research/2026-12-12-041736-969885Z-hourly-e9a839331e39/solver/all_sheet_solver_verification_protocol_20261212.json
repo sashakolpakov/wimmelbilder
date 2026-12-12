@@ -1,0 +1,22 @@
+{
+  "scope": "Implementation check only; no new prime rectangles or asymptotic success inference.",
+  "implementation": "Exact Fraction Gauss metrics and integer endpoints, both signs, all supplied auxiliary roots.",
+  "small_panel": {
+    "N": [3,5,15,21,35,77],
+    "C": [1,5,13,17,29,65],
+    "kappa": [-1,1],
+    "D": [1,3,7],
+    "real_B": [0,2,5],
+    "exclude": "Only pairs with gcd(N,C)>1; empty auxiliary-root sets are retained as empty-output cases.",
+    "oracle": "Direct enumeration of every integer pair in the implied imaginary box or explicit real height square, followed by exact equation, primitivity and auxiliary-root tests.",
+    "variants": "Check all roots together and each root separately; duplicate input roots must not duplicate points. Both coordinate signs, d endpoints and real height endpoints remain included."
+  },
+  "planar_ties": "Compare the primitive disk enumerator on Z^2 with metric [[1,1/2],[1/2,1]] at squared radii 1,2,4,9 against a [-10,10]^2 brute list.",
+  "old_real_fixture": {
+    "source": "/tmp/20261212-actual-prime-rectangle-quinary/exhaustive_results.json",
+    "sha256": "3a67de54c85af7eefcf15f8a39bf6fe50ada2026e9d910b46deb074f77abdc43",
+    "selection": "First stored rectangle with common color +1, in stored panel/row order. Use its left vertical product and the four supplied-prime auxiliary roots.",
+    "limits": "If such a row exists: D=floor(N^(1/4)); B=min(40, 2*bit_length(N)+4); at most 200000 candidate tests and 30 seconds. A cap or absent positive-color row is reported explicitly, never replaced by another row."
+  },
+  "budgets": "Small panel capped at 60 seconds; no benchmark tuning after outcomes."
+}

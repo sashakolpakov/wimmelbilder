@@ -1,0 +1,247 @@
+{
+  "protocol_sha256": "2df226383ff0e547bf922b74d36ff78a3ff444bd0cd3fb02658df514d5db8538",
+  "panels": [
+    {
+      "bits": 24,
+      "N": 10805027,
+      "verification_factors": [
+        2953,
+        3659
+      ],
+      "D0": 57,
+      "search": {
+        "lower_attempts": 108915,
+        "retained_lower": 8,
+        "upper_attempts": 23412,
+        "lowers_without_upper": 0,
+        "rectangles": 13
+      },
+      "bounds": {
+        "D0": {
+          "empty_channels": 45,
+          "rectangles": 13,
+          "listed_points": 28,
+          "hit_points": 20,
+          "no_points": 8,
+          "points_without_hit": 1,
+          "hit_rectangles": 4
+        },
+        "2D0": {
+          "empty_channels": 41,
+          "rectangles": 13,
+          "listed_points": 60,
+          "hit_points": 28,
+          "no_points": 5,
+          "points_without_hit": 2,
+          "hit_rectangles": 6
+        }
+      },
+      "hit_records": [
+        {
+          "b": 181278273844331,
+          "v": 205,
+          "channel": "left",
+          "denominators": [
+            38
+          ]
+        },
+        {
+          "b": 181278273844331,
+          "v": 205,
+          "channel": "crossed",
+          "denominators": [
+            18
+          ]
+        },
+        {
+          "b": 181278273844331,
+          "v": 3425,
+          "channel": "crossed",
+          "denominators": [
+            114
+          ]
+        },
+        {
+          "b": 181278274112459,
+          "v": 1178,
+          "channel": "left",
+          "denominators": [
+            18
+          ]
+        },
+        {
+          "b": 181278274153859,
+          "v": 2755,
+          "channel": "right",
+          "denominators": [
+            74
+          ]
+        },
+        {
+          "b": 181278274345211,
+          "v": 3895,
+          "channel": "crossed",
+          "denominators": [
+            6
+          ]
+        },
+        {
+          "b": 181278274478771,
+          "v": 3164,
+          "channel": "left",
+          "denominators": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "bits": 32,
+      "N": 2775475883,
+      "verification_factors": [
+        48091,
+        57713
+      ],
+      "D0": 229,
+      "search": {
+        "lower_attempts": 250000,
+        "retained_lower": 3,
+        "upper_attempts": 8727,
+        "lowers_without_upper": 1,
+        "rectangles": 3
+      },
+      "bounds": {
+        "D0": {
+          "empty_channels": 11,
+          "rectangles": 3,
+          "listed_points": 4,
+          "hit_points": 0,
+          "no_points": 2,
+          "points_without_hit": 1,
+          "hit_rectangles": 0
+        },
+        "2D0": {
+          "empty_channels": 10,
+          "rectangles": 3,
+          "listed_points": 8,
+          "hit_points": 4,
+          "no_points": 1,
+          "points_without_hit": 1,
+          "hit_rectangles": 1
+        }
+      },
+      "hit_records": [
+        {
+          "b": 46564758397525691,
+          "v": 535,
+          "channel": "crossed",
+          "denominators": [
+            359
+          ]
+        }
+      ]
+    },
+    {
+      "bits": 40,
+      "N": 730838514073,
+      "verification_factors": [
+        770669,
+        948317
+      ],
+      "D0": 924,
+      "search": {
+        "lower_attempts": 195827,
+        "retained_lower": 8,
+        "upper_attempts": 24519,
+        "lowers_without_upper": 1,
+        "rectangles": 10
+      },
+      "bounds": {
+        "D0": {
+          "empty_channels": 40,
+          "rectangles": 10,
+          "listed_points": 0,
+          "hit_points": 0,
+          "no_points": 10,
+          "points_without_hit": 0,
+          "hit_rectangles": 0
+        },
+        "2D0": {
+          "empty_channels": 40,
+          "rectangles": 10,
+          "listed_points": 0,
+          "hit_points": 0,
+          "no_points": 10,
+          "points_without_hit": 0,
+          "hit_rectangles": 0
+        }
+      },
+      "hit_records": []
+    },
+    {
+      "bits": 48,
+      "N": 187594291747441,
+      "verification_factors": [
+        12647903,
+        14832047
+      ],
+      "D0": 3700,
+      "search": {
+        "lower_attempts": 250000,
+        "retained_lower": 6,
+        "upper_attempts": 24576,
+        "lowers_without_upper": 5,
+        "rectangles": 1
+      },
+      "bounds": {
+        "D0": {
+          "empty_channels": 4,
+          "rectangles": 1,
+          "listed_points": 0,
+          "hit_points": 0,
+          "no_points": 1,
+          "points_without_hit": 0,
+          "hit_rectangles": 0
+        },
+        "2D0": {
+          "empty_channels": 4,
+          "rectangles": 1,
+          "listed_points": 0,
+          "hit_points": 0,
+          "no_points": 1,
+          "points_without_hit": 0,
+          "hit_rectangles": 0
+        }
+      },
+      "hit_records": []
+    }
+  ],
+  "search_totals": {
+    "lower_attempts": 804742,
+    "retained_lower": 25,
+    "upper_attempts": 81234,
+    "lowers_without_upper": 7,
+    "rectangles": 27
+  },
+  "bound_totals": {
+    "D0": {
+      "empty_channels": 100,
+      "rectangles": 27,
+      "listed_points": 32,
+      "hit_points": 20,
+      "no_points": 21,
+      "points_without_hit": 2,
+      "hit_rectangles": 4
+    },
+    "2D0": {
+      "empty_channels": 95,
+      "rectangles": 27,
+      "listed_points": 68,
+      "hit_points": 32,
+      "no_points": 17,
+      "points_without_hit": 3,
+      "hit_rectangles": 7
+    }
+  },
+  "key_used_only_in_postrun_checks": true
+}
