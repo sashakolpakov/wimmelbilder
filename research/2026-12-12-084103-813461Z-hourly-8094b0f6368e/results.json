@@ -1,0 +1,66 @@
+{
+  "exhaustive": {
+    "11": {
+      "extra_failed_V": 88000,
+      "extra_failed_W": 18000,
+      "extra_zero_ordinate": 18000,
+      "first_invalid": 4851,
+      "first_valid": 11000,
+      "first_valid_singular": 720,
+      "point_roundtrips": 180000
+    },
+    "5": {
+      "extra_failed_V": 2560,
+      "extra_failed_W": 384,
+      "extra_zero_ordinate": 384,
+      "first_invalid": 405,
+      "first_valid": 320,
+      "first_valid_singular": 24,
+      "plane_valid_count": 8000,
+      "point_roundtrips": 1536
+    },
+    "7": {
+      "extra_failed_V": 12096,
+      "extra_failed_W": 2160,
+      "extra_zero_ordinate": 2160,
+      "first_invalid": 1183,
+      "first_valid": 1512,
+      "first_valid_singular": 120,
+      "plane_valid_count": 74088,
+      "point_roundtrips": 12960
+    }
+  },
+  "ring_arity": {
+    "25": 3,
+    "35": 3,
+    "49": 3,
+    "77": 3
+  },
+  "seeded": {
+    "101": {
+      "V": 53,
+      "W": 19,
+      "degenerate_controls": 2,
+      "good": 172,
+      "rank": 26,
+      "same_abscissa": 8,
+      "zero": 22
+    },
+    "17": {
+      "V": 127,
+      "W": 19,
+      "good": 6,
+      "rank": 20,
+      "same_abscissa": 22,
+      "zero": 106
+    },
+    "29": {
+      "V": 104,
+      "W": 26,
+      "good": 29,
+      "rank": 38,
+      "same_abscissa": 26,
+      "zero": 77
+    }
+  }
+}
