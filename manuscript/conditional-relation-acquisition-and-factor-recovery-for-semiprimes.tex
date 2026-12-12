@@ -6288,6 +6288,129 @@ cases at \(15,35,77\). The \(1/(8n)\)-precision event probabilities
 in the factoring reduction still require an additional numerical source.
 
 
+\paragraph{Aligned raw and smoothed values.}
+Continue to post every \(S_i=f_i(U)\) from the common-parent quadratic
+bank. The aligned evaluation is \(Y_i=f_i(1)\). For equal targets the
+\(S\)-bank itself has an exact expected-polynomial-time sampler on all
+odd moduli. Draw one independent uniform residue per row, and trial-factor
+only its gcd with the modulus. A prime \(p\) on such a ticket has proposal
+probability \(1/p\). At the first proposal for \(p\) draw its common
+parent type, coincident with probability
+\(\alpha_p=(2-1/p)^h/[(2-1/p)^h+p-2]\). Retain every proposal at a
+generic prime and independently thin at a coincident prime by \(p/(2p-1)\).
+The retained sites have exactly the posterior field zeros. On each row
+combine a uniform multiple of \(p\) on each retained full power with a
+uniform unit square on the complementary cofactor. All other conditional
+digits and signs have this same law in either type.
+The expected sum of the distinct prime bases encountered per ticket is
+\(\sum_{p\mid n}p/p=\omega(n)\), covering trial division.
+
+There is an exact joint smoothing on \(n=pq\), with \(p,q\) distinct odd
+primes, when the second target is \(g^{B_i}\) for a public unit of Jacobi
+sign minus and independent fair bits. Average the target likelihood over the
+unposted bits before conditioning. Name \(p\) the plus prime and \(q\)
+the minus prime. At \(p\) the bits have no effect; at \(q\) the second
+evaluation is uniform before interpolation, and the parent is a uniform
+unit independent of \(S\). Whenever this parent differs from one,
+\(Y_i\) is uniform on a whole progression of length \(q\), conditional
+on \(S\), the parent and the plus coordinates. For independent errors
+with mass
+\[
+ \Pr(E=e)=\frac1{nD}\left|\sum_{j=0}^{D-1}\exp(2\pi i j e/n)\right|^2,
+ \qquad 1\le D\le q,
+\]
+the Fourier support \(|k|<D\) meets the progression harmonics \(q\mid k\)
+only at zero. The reports \(Y_i+E_i\) are then independent uniform
+residues and independent of \(S\). On the exceptional parent, whose
+probability is \(1/(q-1)\), the factors can actually be acquired. Propose
+the event that \(q\) divides one of two independent uniform-residue
+tickets. Proper gcds identify the factors, while a globally zero ticket
+can afford trial division at probability at most \(2/n\). Thin the true
+proposal by \(q^2/[(2q-1)(q-1)]\), then sample the residual state given
+\(S\) with its known local odds. The error law is sampled by rejection
+using its constant central bound \(D/n\) and dyadic tail envelopes from
+\(n/(4D\min(e,n-e)^2)\). Thus the full joint has polynomial expected
+bit cost even at \(D\asymp\sqrt n\) under an appropriate supplied
+factor-size bound. With \(q<D<2q\) the first surviving terms in a
+mixed parent give the density
+\(n^{-1}[1+2(1-q/D)\cos(2\pi (z-S_i)/p)]\).
+
+For canonical hard bins of width \(W=n/J\) (integer endpoints rounded
+down), each generic-minus progression mass differs from the bin's uniform
+mass by at most \(1/q\). Independent blind reports alongside exact \(S\)
+have total variation \(O(1/(q-1)+\min(1,\sqrt h\,p/W))\) in the
+bit-averaged model. Reserving a common fraction at least
+\(1-\min(1,2P_+/W)\) of every bin mass, where \(P_+\ge p\) is supplied,
+gives an exact correction with probability at most \(2hP_+/W\) of
+requiring full factorization on this branch. On balanced inputs the
+\href{https://math.dartmouth.edu/~carlp/hyperI.pdf}{Lenstra--Pila--Pomerance
+small-factor algorithm} therefore gives exact expected polynomial cost
+at \(W\ge h\sqrt n\,L_n[2/3,C]\) for sufficiently large \(C\).
+On the conditional mixed-parent bank, by contrast, \(S_i-Y_i=p k_i\)
+modulo \(n\), with independent uniform \(k_i\bmod q\) in the
+bit-averaged model. For equal targets at a fixed generic minus-side
+parent the one-row correction has total variation at most \(1/q\).
+Consequently on balanced inputs the simultaneous denominator decoder
+using \href{https://doi.org/10.1145/1374376.1374408}{Gama--Nguyen slide reduction} and \href{https://cseweb.ucsd.edu/~pvoulgar/files/voronoi_full.pdf}{Micciancio--Voulgaris exact shortest-vector subroutines} applies
+to \(\Theta(L^{5/8}(\log L)^{-1/8})\) such rows with one value exact and
+the other rounded to \(\log_2 q+O(L^{3/8}(\log L)^{1/8})\) leading bits:
+the scaled differences lie within \(O(q)\) of multiples of the common
+bin count after multiplication by \(q\). The time and space are
+\(\exp(O(L^{1/4}(\log L)^{3/4}))\). These prescribed hard readings are
+finer than the exact smoothed reports above.
+
+\paragraph{A complete Fourier trace of centered readings.}
+For arbitrary odd \(n\), after primality, integer-power and trial checks
+through \(8L\), choose a Haar unit \(g\) of Jacobi sign minus. This time
+hold \((1,g)\) fixed on every row. Set \(b=L=\lceil\log_2(2n)\rceil\),
+\(m=8L\), \(h=bm\), \(D_i=f_i(U)-f_i(1)\) and
+\[
+ X=\sum_{j=0}^{m-1}\prod_{i=1}^bD_{jb+i}\bmod n,\qquad
+ M=\prod_{p^a\parallel n,\ (g/p)=-1}p^a .
+\]
+Write \(\Phi(k)=\mathbb E\exp(2\pi i kX/n)\) under this posterior.
+At \(p\), the coincident parent's one-row likelihood relative to a
+generic parent is \(1+(g/p)(1-1/p)\). With joint exception probability
+at most \(2Ln(5/3)^{-h}\), every plus parent is coincident and every
+minus parent is generic. On the former, each product vanishes modulo
+\(p^a\). At a generic field parent \(u\), interpolation gives
+\(D_i=(gy^2-x^2)/u+(u-1)(1-u^2)\) in the field for independent Haar
+\(x,y\). The quadratic Gauss sums give characteristic magnitude \(1/p\)
+at every nonzero field frequency. Uniform higher coefficient digits give
+zero at higher primitive conductors. At a minus prime every field point
+has mass at most \((p+1)/p^2\). The product of the first \(b-1\) row
+differences is a unit with probability at least \(3/4\), so the
+nontrivial character of a whole block has mean of modulus less than
+\(1/2\). Multiplying the block means at fixed parent and then averaging
+gives \(|\Phi(k)-\mathbf1_{M\mid k}|\le2^{-5L}\).
+
+Every real prefix through \(K\le n\) is consequently within \(1/16\) of
+\(\lfloor K/M\rfloor\). In particular \(n\Pr(X=0)\) is the full-period
+sum, and one reading with absolute error \(1/4\) recovers \(n/M\) by
+rounding. The independent native signs conditioned on Jacobi minus give
+a proper split with probability at least one half on any remaining
+composite with two or more native primes. In contrast each individual
+frequency is priced: a nontrivial gcd with \(n\) splits, a unit frequency
+returns zero to the indicated error, and a multiple of \(n\) returns one.
+On balanced semiprimes \(M\gg\sqrt n\), so the linear unknown-divisor
+small-root theorem applied to \(A+x\) covers an arbitrary interval of
+\(O(n^{1/4})\) consecutive frequencies in polynomial bit work:
+it finds a proper gcd or certifies that the only multiples of \(M\) there
+are the known multiples of \(n\).
+\href{https://digital.ub.uni-paderborn.de/hsmig/download/pdf/3235#page=38}{May,
+Theorem~7}. The constant-error full trace, equivalent to a zero probability
+at absolute error \(1/(4n)\), remains an additional acquisition.
+
+The aligned-value controls exhaust 212 field laws, 1,292 translated
+variances and 20,200 progression masses; exact cyclotomic calculations
+verify 3,475 Fej\'er identities. A separate integer-convolution test
+enumerates 255,512 full prime-power parent/coefficient states on five
+small inputs, holds each parent fixed through all block operations,
+and checks the rounded full trace on all 22 prescribed sign patterns.
+The largest simultaneous prefix-error certificate is below
+\(3.54\times10^{-9}\). These finite fixtures retain their small primes
+to test the higher digits directly.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
