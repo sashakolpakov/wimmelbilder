@@ -1,0 +1,12 @@
+# POST-HOC extension plan: prefixes and all-denominator Kronecker readings
+
+This extension is explicitly post-hoc: the original interval experiment found larger controlled variances in eight of its nine windows. Original files remain frozen. No fixture is selected or changed in response to a new result.
+
+- Reuse exactly the three prime pairs and three window rules from the original fixtures. For each upper endpoint U, additionally use the prefix [1,U].
+- For the original odd-denominator law H=1+N*k, compute exact full-period moments only for these nine prefixes. Assert Var(S([1,U])-2*S([1,U]/4)) <= Var(S([1,U])). Verify the exact native-prime mean.
+- For the odd-numerator law H=1+2*N*k, use the Kronecker symbol on ALL positive nonsquare denominators. Compute exact moments for all nine original windows and nine repeated prefixes. Compare against this all-denominator raw baseline, never against the earlier odd-only baseline. The 2-adic symbol is fair and independent of odd external residue variables; it has no zero at odd H.
+- Compute each pair moment using equality of external odd-exponent cores, now including the parity of v2(r), and the phi/radical factor only at odd external primes. This is an exact full-period calculation, not a numerical sample.
+- Independently verify the literal identity S(I)-2*S(I/4)=sum_{r in I, nonsquare} (1-2*[4 divides r])*(H/r): the map r=4*t must give exactly the child set, and every individual mapped symbol must agree for odd H. Also compute exact moments from the two separate coefficient representations and require equality.
+- For the fixed tiny N=17*19 and original I=[9,17], exhaust a common full period for each law on the interval/prefix domains. Use an independent Euclidean Jacobi implementation with the explicit Kronecker factor at 2. Assert exact population means, second moments, cross moments and literal identities. For the odd law the interval is a diagnostic only; the variance assertion concerns the prefix.
+- During the same tiny exhaustive pass, record exact finite-K population moments for the PREDECLARED K list. Do not assert a variance inequality for these short initial ranges. Report any increase and mean drift without adding K values or tuning the example. Record the exact imbalance of the 2-adic character as well.
+- Preserve source, exact fractions, outputs, timings and SHA-256 hashes. Create outputs exclusively. No manuscript, original experiment, or Git changes. No performance extrapolation or inference of an asymptotic theorem from finite cases.

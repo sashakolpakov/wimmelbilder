@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "status": "EXPLICITLY POST-HOC extension after the original finite results",
+  "original_fixtures_sha256": "aeadd288ded9b45af5a3e4f65042e52b9eacd117aef582096d0d212f95ffda63",
+  "original_results_sha256": "77f257acc86806d71a488b3f645ad5c5ebaa763bf554f9eeb6007e17182278bb",
+  "semiprimes": [
+    {
+      "name": "near_100",
+      "p": 101,
+      "q": 131
+    },
+    {
+      "name": "near_1000",
+      "p": 1009,
+      "q": 1301
+    },
+    {
+      "name": "near_4000",
+      "p": 4001,
+      "q": 5003
+    }
+  ],
+  "window_rules": [
+    {
+      "name": "wide",
+      "lo": "ceil(X/2)",
+      "hi": "X"
+    },
+    {
+      "name": "lower",
+      "lo": "ceil(X/2)",
+      "hi": "floor(3X/4)"
+    },
+    {
+      "name": "upper_narrow",
+      "lo": "floor(7X/8)",
+      "hi": "min(X,lo+max(8,floor(X/32))-1)"
+    }
+  ],
+  "tiny_exhaustive": {
+    "name": "tiny_323",
+    "p": 17,
+    "q": 19,
+    "windows": [
+      {
+        "name": "wide",
+        "lo": 9,
+        "hi": 17
+      }
+    ]
+  },
+  "finite_K": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    16,
+    31,
+    64,
+    128,
+    256
+  ],
+  "laws": {
+    "odd_prefix": "H=1+N*k; positive odd nonsquare denominators; I=[1,U] for each original window upper endpoint U.",
+    "kronecker": "H=1+2*N*k; all positive nonsquare denominators; original windows and repeated prefixes [1,U]."
+  },
+  "outputs": [
+    "results.json",
+    "receipt.md",
+    "hashes.json"
+  ]
+}

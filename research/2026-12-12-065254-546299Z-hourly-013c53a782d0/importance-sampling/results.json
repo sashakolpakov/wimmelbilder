@@ -1,0 +1,1503 @@
+{
+  "source_sha256": "f5c77e040c0431b493b54d41aa3f92f4f7102655b454c3d2d260b8b6148637b7",
+  "plan_sha256": "1fd14e8cfcd560b26aa236edffe40fa135a106f854925d718f92e7dd585a9b0f",
+  "cases_sha256": "70fc73f73d7f0d3b4e168a2ed358ff5a47e6b03d045b0a656c96b0b03a7ffc96",
+  "reference_sha256": "77f257acc86806d71a488b3f645ad5c5ebaa763bf554f9eeb6007e17182278bb",
+  "external_reference_present_and_checked": true,
+  "revision_sha256": "e86d1265429b9b7e7806c7ba6260b8d8865cf630e66ed45ac10d6fb9783576d2",
+  "python": "3.14.6",
+  "flint": "0.9.0",
+  "validation": {
+    "checks_passed": 3072,
+    "strata": {
+      "1": {
+        "draws": 256,
+        "distinct_outputs": 2,
+        "min": 2,
+        "max": 3
+      },
+      "2": {
+        "draws": 256,
+        "distinct_outputs": 4,
+        "min": 4,
+        "max": 7
+      },
+      "3": {
+        "draws": 256,
+        "distinct_outputs": 8,
+        "min": 8,
+        "max": 15
+      },
+      "4": {
+        "draws": 256,
+        "distinct_outputs": 16,
+        "min": 16,
+        "max": 31
+      },
+      "5": {
+        "draws": 256,
+        "distinct_outputs": 32,
+        "min": 32,
+        "max": 63
+      },
+      "6": {
+        "draws": 256,
+        "distinct_outputs": 63,
+        "min": 64,
+        "max": 127
+      },
+      "7": {
+        "draws": 256,
+        "distinct_outputs": 111,
+        "min": 128,
+        "max": 255
+      },
+      "8": {
+        "draws": 256,
+        "distinct_outputs": 176,
+        "min": 258,
+        "max": 510
+      },
+      "9": {
+        "draws": 256,
+        "distinct_outputs": 203,
+        "min": 512,
+        "max": 1023
+      },
+      "10": {
+        "draws": 256,
+        "distinct_outputs": 230,
+        "min": 1027,
+        "max": 2046
+      },
+      "11": {
+        "draws": 256,
+        "distinct_outputs": 239,
+        "min": 2059,
+        "max": 4094
+      },
+      "12": {
+        "draws": 256,
+        "distinct_outputs": 250,
+        "min": 4102,
+        "max": 8184
+      }
+    },
+    "counters": {
+      "kalai_attempts": 56229,
+      "chain_draws": 350567,
+      "primality_requests": 316263,
+      "acceptance_coins": 34304,
+      "accepted_up_to": 5900,
+      "accepted_stratum": 3072,
+      "acceptance_rejections": 28404,
+      "product_overflow_rejections": 21925,
+      "below_stratum_rejections": 2828
+    }
+  },
+  "cases": [
+    {
+      "N": 323,
+      "A": 8,
+      "U": 17,
+      "W": 9,
+      "draws": 32768,
+      "seed": 20261212001,
+      "mode": "macroscopic_all_pairs",
+      "core_cap": 17,
+      "strata": 4,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "2341",
+            "denominator": "1024",
+            "decimal": 2.2861328125
+          },
+          "mean_over_W": 0.2540147569444444,
+          "empirical_se_over_W": 0.005059055775071826,
+          "maximum_sample_over_W": 3.5555555555555554
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "2709",
+            "denominator": "4096",
+            "decimal": 0.661376953125
+          },
+          "mean_over_W": 0.073486328125,
+          "empirical_se_over_W": 0.001352293525569832,
+          "maximum_sample_over_W": 0.8888888888888888
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        }
+      },
+      "lambda_hat": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal": 0.0
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "2341",
+        "denominator": "1024",
+        "decimal": 2.2861328125
+      },
+      "per_draw_ranges": [
+        64,
+        16,
+        16
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 11130,
+        "gcd_coins": 7075,
+        "kalai_attempts": 286340,
+        "chain_draws": 895090,
+        "primality_requests": 719007,
+        "acceptance_coins": 176083,
+        "accepted_up_to": 58306,
+        "accepted_stratum": 32768,
+        "product_overflow_rejections": 110257,
+        "below_stratum_rejections": 25538,
+        "acceptance_rejections": 117777
+      },
+      "elapsed_seconds": 0.7984508748631924,
+      "name": "tiny_323/wide",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "5074",
+              "denominator": "2145",
+              "decimal": 2.3655011655011653
+            },
+            "error_over_W": -0.00881870588901839,
+            "error_in_empirical_SE": -1.7431525330224662
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "2",
+              "denominator": "3",
+              "decimal": 0.6666666666666666
+            },
+            "error_over_W": -0.0005877459490740741,
+            "error_in_empirical_SE": -0.43462897511574533
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          }
+        },
+        "lambda_exact": {
+          "numerator": "0",
+          "denominator": "1",
+          "decimal": 0.0
+        },
+        "optimal_variance_exact": {
+          "numerator": "5074",
+          "denominator": "2145",
+          "decimal": 2.3655011655011653
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "3598",
+          "denominator": "715",
+          "decimal": 5.032167832167832
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "5074",
+          "denominator": "2145",
+          "decimal": 2.3655011655011653
+        },
+        "excess_variance_from_lambda_hat_over_W": 0.0
+      },
+      "conservative_certificate_not_run": {
+        "draws": 70796,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          64,
+          16,
+          16
+        ],
+        "max_range_over_W": 7.111111111111111,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 13231,
+      "A": 57,
+      "U": 115,
+      "W": 58,
+      "draws": 32768,
+      "seed": 20261212002,
+      "mode": "macroscopic_all_pairs",
+      "core_cap": 115,
+      "strata": 6,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "181929",
+            "denominator": "8192",
+            "decimal": 22.2081298828125
+          },
+          "mean_over_W": 0.38289879108297414,
+          "empirical_se_over_W": 0.00800657551145999,
+          "maximum_sample_over_W": 6.620689655172414
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "37101",
+            "denominator": "8192",
+            "decimal": 4.5289306640625
+          },
+          "mean_over_W": 0.07808501144935345,
+          "empirical_se_over_W": 0.0017425432288384226,
+          "maximum_sample_over_W": 1.6551724137931034
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "4539",
+            "denominator": "8192",
+            "decimal": 0.5540771484375
+          },
+          "mean_over_W": 0.009553054283405173,
+          "empirical_se_over_W": 0.0002398635144310904,
+          "maximum_sample_over_W": 0.20689655172413793
+        }
+      },
+      "lambda_hat": {
+        "numerator": "1513",
+        "denominator": "12367",
+        "decimal": 0.12234171585671545
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "560762109",
+        "denominator": "25327616",
+        "decimal": 22.14034313375566
+      },
+      "per_draw_ranges": [
+        384,
+        96,
+        96
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 13651,
+        "gcd_coins": 14597,
+        "kalai_attempts": 366186,
+        "chain_draws": 1443994,
+        "primality_requests": 1217425,
+        "product_overflow_rejections": 139617,
+        "acceptance_coins": 226569,
+        "acceptance_rejections": 166526,
+        "accepted_up_to": 60043,
+        "accepted_stratum": 32768,
+        "below_stratum_rejections": 27275
+      },
+      "elapsed_seconds": 1.173209625063464,
+      "name": "near_100/wide",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "789928934552351260528563840669414303038",
+              "denominator": "35632626636143857054279685230717141515",
+              "decimal": 22.168697879574474
+            },
+            "error_over_W": 0.0006798621247935448,
+            "error_in_empirical_SE": 0.08491297232136796
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "1200358",
+              "denominator": "260015",
+              "decimal": 4.616495202199873
+            },
+            "error_over_W": -0.0015097334161616048,
+            "error_in_empirical_SE": -0.8663965353490779
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "8",
+              "denominator": "15",
+              "decimal": 0.5333333333333333
+            },
+            "error_over_W": 0.0003576519845545977,
+            "error_in_empirical_SE": 1.4910645556198017
+          }
+        },
+        "lambda_exact": {
+          "numerator": "208012",
+          "denominator": "1800537",
+          "decimal": 0.1155277564415505
+        },
+        "optimal_variance_exact": {
+          "numerator": "4650305573557727382672389655243078216811022",
+          "denominator": "210353648083811645734234693791015573219651",
+          "decimal": 22.10708307613898
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "457301354675131480304314762554876452146",
+          "denominator": "11877542212047952351426561743572380505",
+          "decimal": 38.501345355040634
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "1451557087135628686357460405899560805409501156",
+          "denominator": "65659635347769470948351253219993554478284745",
+          "decimal": 22.10729742020932
+        },
+        "excess_variance_from_lambda_hat_over_W": 3.6955874196369675e-06
+      },
+      "conservative_certificate_not_run": {
+        "draws": 61367,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          384,
+          96,
+          96
+        ],
+        "max_range_over_W": 6.620689655172414,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 13231,
+      "A": 57,
+      "U": 86,
+      "W": 29,
+      "draws": 32768,
+      "seed": 20261212003,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 79,
+      "strata": 6,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "178983",
+            "denominator": "16384",
+            "decimal": 10.92425537109375
+          },
+          "mean_over_W": 0.3766984610721983,
+          "empirical_se_over_W": 0.001104217741319616,
+          "maximum_sample_over_W": 0.4827586206896552
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "24425",
+            "denominator": "8192",
+            "decimal": 2.9815673828125
+          },
+          "mean_over_W": 0.10281266837284483,
+          "empirical_se_over_W": 0.00033194958183029396,
+          "maximum_sample_over_W": 0.13793103448275862
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        }
+      },
+      "lambda_hat": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal": 0.0
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "178983",
+        "denominator": "16384",
+        "decimal": 10.92425537109375
+      },
+      "per_draw_ranges": [
+        14,
+        4,
+        96
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 12454,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 63178,
+        "kalai_attempts": 365786,
+        "chain_draws": 1440829,
+        "primality_requests": 1214748,
+        "acceptance_coins": 226081,
+        "acceptance_rejections": 165796,
+        "product_overflow_rejections": 139705,
+        "accepted_up_to": 60285,
+        "accepted_stratum": 32768,
+        "below_stratum_rejections": 27517
+      },
+      "elapsed_seconds": 1.2636160410474986,
+      "name": "near_100/lower",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "525003008754598092106",
+              "denominator": "48111083291688311895",
+              "decimal": 10.912309032237022
+            },
+            "error_over_W": 0.000411942719197481,
+            "error_in_empirical_SE": 0.3730629420110396
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "101518",
+              "denominator": "33915",
+              "decimal": 2.9933067964027718
+            },
+            "error_over_W": -0.0004048073651817805,
+            "error_in_empirical_SE": -1.219484486016718
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          }
+        },
+        "lambda_exact": {
+          "numerator": "0",
+          "denominator": "1",
+          "decimal": 0.0
+        },
+        "optimal_variance_exact": {
+          "numerator": "525003008754598092106",
+          "denominator": "48111083291688311895",
+          "decimal": 10.912309032237022
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "996186230661188488238",
+          "denominator": "43529075359146567905",
+          "decimal": 22.88553621784811
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "525003008754598092106",
+          "denominator": "48111083291688311895",
+          "decimal": 10.912309032237022
+        },
+        "excess_variance_from_lambda_hat_over_W": 0.0
+      },
+      "conservative_certificate_not_run": {
+        "draws": 15342,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          14,
+          4,
+          96
+        ],
+        "max_range_over_W": 3.310344827586207,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 13231,
+      "A": 99,
+      "U": 107,
+      "W": 8,
+      "draws": 32768,
+      "seed": 20261212004,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 5,
+      "strata": 2,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "20099",
+            "denominator": "8192",
+            "decimal": 2.4534912109375
+          },
+          "mean_over_W": 0.3066864013671875,
+          "empirical_se_over_W": 0.0013451171873898053,
+          "maximum_sample_over_W": 0.5
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        }
+      },
+      "lambda_hat": {
+        "numerator": "2",
+        "denominator": "1",
+        "decimal": 2.0
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "20099",
+        "denominator": "8192",
+        "decimal": 2.4534912109375
+      },
+      "per_draw_ranges": [
+        4,
+        1,
+        8
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 24685,
+        "valid_cores": 12344,
+        "kalai_attempts": 197422,
+        "chain_draws": 428324,
+        "primality_requests": 309951,
+        "acceptance_coins": 118373,
+        "acceptance_rejections": 65441,
+        "product_overflow_rejections": 79049,
+        "accepted_up_to": 52932,
+        "accepted_stratum": 32768,
+        "below_stratum_rejections": 20164
+      },
+      "elapsed_seconds": 0.5803883750922978,
+      "name": "near_100/upper_narrow",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "940456",
+              "denominator": "385735",
+              "decimal": 2.438088324886256
+            },
+            "error_over_W": 0.0019253607564054865,
+            "error_in_empirical_SE": 1.4313702735013307
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          }
+        },
+        "lambda_exact": {
+          "numerator": "2",
+          "denominator": "1",
+          "decimal": 2.0
+        },
+        "optimal_variance_exact": {
+          "numerator": "940456",
+          "denominator": "385735",
+          "decimal": 2.438088324886256
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "940456",
+          "denominator": "385735",
+          "decimal": 2.438088324886256
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "940456",
+          "denominator": "385735",
+          "decimal": 2.438088324886256
+        },
+        "excess_variance_from_lambda_hat_over_W": 0.0
+      },
+      "conservative_certificate_not_run": {
+        "draws": 1400,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          4,
+          1,
+          8
+        ],
+        "max_range_over_W": 1.0,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 1312709,
+      "A": 572,
+      "U": 1145,
+      "W": 573,
+      "draws": 32768,
+      "seed": 20261212005,
+      "mode": "macroscopic_all_pairs",
+      "core_cap": 1145,
+      "strata": 10,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "942915",
+            "denominator": "4096",
+            "decimal": 230.203857421875
+          },
+          "mean_over_W": 0.40175193267342935,
+          "empirical_se_over_W": 0.010331877950950037,
+          "maximum_sample_over_W": 17.87085514834206
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "120115",
+            "denominator": "2048",
+            "decimal": 58.64990234375
+          },
+          "mean_over_W": 0.10235585051265271,
+          "empirical_se_over_W": 0.002663704818557567,
+          "maximum_sample_over_W": 4.467713787085515
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "2465",
+            "denominator": "256",
+            "decimal": 9.62890625
+          },
+          "mean_over_W": 0.016804373909249562,
+          "empirical_se_over_W": 0.0003497185913994834,
+          "maximum_sample_over_W": 0.5584642233856894
+        }
+      },
+      "lambda_hat": {
+        "numerator": "3944",
+        "denominator": "24023",
+        "decimal": 0.16417599800191482
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "22496095685",
+        "denominator": "98398208",
+        "decimal": 228.62302212861437
+      },
+      "per_draw_ranges": [
+        10240,
+        2560,
+        2560
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 12425,
+        "gcd_coins": 19677,
+        "kalai_attempts": 527898,
+        "chain_draws": 2905513,
+        "primality_requests": 2582734,
+        "product_overflow_rejections": 205119,
+        "acceptance_coins": 322779,
+        "accepted_up_to": 62092,
+        "below_stratum_rejections": 29324,
+        "acceptance_rejections": 260687,
+        "accepted_stratum": 32768
+      },
+      "elapsed_seconds": 5.275138458935544,
+      "name": "near_1000/wide",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "296760299661684148198975410598395925357993227034902251212048856445188901824659076405763127088621194245473653230084726062906291886873131788431541809237850264663780023367981298361761693806253366910527054048286588706252816575273479855551750260825554004605573140341393619235493528287466304342001782791854746988277786895161129819972764775240229798803817929974129125675076372061695400188064019187866786",
+              "denominator": "1256073860801674392292848347793392238188546963089528894721565686744553334541204003956753598013806696560293247409148185689505732603017716719202974130889562990886362156622837889836701089805832915734124848894768668005176557061674912379228726573611708009994941923945767311821621615005102535516815792563987394992481434076754260376823137031836496914314510745401427127815425184225687592091457008293499",
+              "decimal": 236.26023032776143
+            },
+            "error_over_W": -0.010569586223187497,
+            "error_in_empirical_SE": -1.0230072667685357
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "473038390726402433792191735507691704967267246507533384960253994876640866116599541613902227122002966",
+              "denominator": "8277649660985162368136267982105434826117448986651821565931864306094958830356375213794909936632115",
+              "decimal": 57.14646187020482
+            },
+            "error_over_W": 0.0026238053639531943,
+            "error_in_empirical_SE": 0.9850210675273025
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "52192086832",
+              "denominator": "5277907635",
+              "decimal": 9.8887836698567
+            },
+            "error_over_W": -0.0004535382545492159,
+            "error_in_empirical_SE": -1.2968662967967273
+          }
+        },
+        "lambda_exact": {
+          "numerator": "40927943396172464183468687069063143677374975409328310471663462035874517356102338522939735345740184",
+          "denominator": "236519195363201216896095867753845852483633623253766692480126997438320433058299770806951113561001483",
+          "decimal": 0.17304279821061927
+        },
+        "optimal_variance_exact": {
+          "numerator": "1941117459168077994645644710664398168032019161182797205134758519271630033758045889565814855795848875730766952740879502439969954035718120536020449127020342422684840373545209128711707424566764334254093323343879120020074456855882643095409139685694522267551656658393295891626747239960570683915112741032747281904580592377563441561240181183997981145466802900712122831080881455650592685128735113767176012014593730529435736440756181794767123239348007731739554184922846468876451065541476675220452378699918",
+          "denominator": "8275955411477788450142001763019902681337731975545461052834823392626940156278866217344853805302506922403259661085223304510861587747043297044586912179790869592685083475836829874304996257416092410964483328840919121719050719774694933227986900760472890406700735128806332243631439810825806753529220628371543349120734739355283163961005341596644726454317982387121834806265902248705581722767104396621053582845476456310807125980890845484576088371892712302629836783635587968952976289787412795390208644045",
+          "decimal": 234.54904753062996
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "4960399199787772843094623288004895811168123963624474456945037713494837616657684146072401599646091285096772419337098754705999911860030420026341476053388161158385168402002875443123081220833939651793305767788678530843338180737329857068430276310382026592389802534350848952152345969333282071112628782329280035442732521115750564107512845928412412549314623726900085131939349610263914756321407632589745334",
+          "denominator": "11663542993158405071290734658081499354607936085831339736700252805485138106454037179598426267271062182345580154513518867116838945599450226678313331215403084915373362882926351834197938691054162788959730739737137631476639458429838472092838175326394431521381603579496410752629343567904523544084718073808454382073041887855575274927643415295624614204349028350156109044000376710667099069420672219868205",
+          "decimal": 425.2909431291539
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "372525715804524719414879656437215465056058994299501242338767140139235111659689691213970400774507836469082024696725218120735010323952115478439635474193829137691519685030884152504113704542714032751687436273393282516991906815422193950940997113423868007826867489922485236921994191086512704085564583353210718844048740794860114172726539486216310402910989775395611639863860602788831633248582617072589152845423542",
+          "denominator": "1588233181980860260699185031294810048334282647460581761077921928082011394516036951913409013510208804241768777037614630660018151472467126519648946517249551597414657734378013289395784691264106423888208628977295172236534082835497834052219746161169931158413071449698986448048545499528416978814009675974644060113137376719678813149263218062323478804105153605731620855196854283439036125498218676747403625400105",
+          "decimal": 234.5535403938022
+        },
+        "excess_variance_from_lambda_hat_over_W": 7.840947944593235e-06
+      },
+      "conservative_certificate_not_run": {
+        "draws": 447115,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          10240,
+          2560,
+          2560
+        ],
+        "max_range_over_W": 17.87085514834206,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 1312709,
+      "A": 572,
+      "U": 858,
+      "W": 286,
+      "draws": 32768,
+      "seed": 20261212006,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 763,
+      "strata": 9,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "1884763",
+            "denominator": "16384",
+            "decimal": 115.03680419921875
+          },
+          "mean_over_W": 0.40222658810915646,
+          "empirical_se_over_W": 0.0011314566031446146,
+          "maximum_sample_over_W": 0.7517482517482518
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "448805",
+            "denominator": "16384",
+            "decimal": 27.39288330078125
+          },
+          "mean_over_W": 0.09577931224049388,
+          "empirical_se_over_W": 0.00027883323622311353,
+          "maximum_sample_over_W": 0.12237762237762238
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "34623",
+            "denominator": "16384",
+            "decimal": 2.11322021484375
+          },
+          "mean_over_W": 0.007388881870083042,
+          "empirical_se_over_W": 0.0002545318948622127,
+          "maximum_sample_over_W": 0.5034965034965035
+        }
+      },
+      "lambda_hat": {
+        "numerator": "34623",
+        "denominator": "448805",
+        "decimal": 0.07714486246810975
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "422346153043",
+        "denominator": "3676610560",
+        "decimal": 114.8737801163798
+      },
+      "per_draw_ranges": [
+        287,
+        71,
+        1152
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 12980,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 68125,
+        "kalai_attempts": 482434,
+        "chain_draws": 2458952,
+        "primality_requests": 2163198,
+        "acceptance_coins": 295754,
+        "acceptance_rejections": 234486,
+        "accepted_up_to": 61268,
+        "below_stratum_rejections": 28500,
+        "accepted_stratum": 32768,
+        "product_overflow_rejections": 186680
+      },
+      "elapsed_seconds": 3.106122375000268,
+      "name": "near_1000/lower",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "23731535142771017448968985198065914343728569738028205843693318638492578673399223067185753893704214513594701050182917998098552577423670615398663181445617634767655414412298918517876698621907511052603569765350417195483938122855708377915924",
+              "denominator": "206893666025382409298643500688379633918993159966092311122977758866756212269786313116780218021702858535207686180637532287021869458475271482445082974138552577755846210478976002813890048043605297619269800876411376349234732301468051300335",
+              "decimal": 114.70401969608655
+            },
+            "error_over_W": 0.0011635821787839011,
+            "error_in_empirical_SE": 1.0283931133991362
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "21415283179148111696922000278768099825922522893090674",
+              "denominator": "782223616740237728854805702422760925465153990554145",
+              "decimal": 27.37744389308018
+            },
+            "error_over_W": 5.39839430107386e-05,
+            "error_in_empirical_SE": 0.1936065576039951
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "961232",
+              "denominator": "451605",
+              "decimal": 2.1284795341061327
+            },
+            "error_over_W": -5.335426315518382e-05,
+            "error_in_empirical_SE": -0.20961720017079355
+          }
+        },
+        "lambda_exact": {
+          "numerator": "832473479663037602088730854343104405295247949699784",
+          "denominator": "10707641589574055848461000139384049912961261446545337",
+          "decimal": 0.07774573632289021
+        },
+        "optimal_variance_exact": {
+          "numerator": "124566606391977394509321404473370460170940396764804674265344462418551840934527280086653501751990071418213475132462994679802988823650844955656679197811732822559088187495979064728640851465537361251588777998506265065948242709674871653534884166906466492854931514098664694020752270774490276",
+          "denominator": "1087551901302321813660571019452645134930327209732776438801614963591153971348255196442684716572863981157395010179442744546689577149431816065559676391153791991089159662625096092865096300879917116151452387394216536422823647850443927188199250862127813054084957697086328151874268569651835",
+          "decimal": 114.53853948745927
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "83378398109659690597831454726123513575989095644998486042074595362916917218129462009680300173961481240218821173910951339290459352043458048154282489248536978875351441702548774189172075857801536383383322952042837568509961030209450993521130483084",
+          "denominator": "386548194733750363147982628244295478122024158141755496112230219615885990729961189750002425025843702689006510550000081894043109301743091830478238695762296313080372472527447809374643231438568290166347651398969809181540701295833522391920928015",
+          "decimal": 215.69987713198273
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "2432199924397783872226251216909439366114375422332769146446201403816092730918091445208884137693446934880681478434374761038987763786533963498410763706356528060324431635414977317019113302345407062611760578755776039731232190134572940004672065014908783115666",
+          "denominator": "21234771504718386732480862172914307207192672794137943720104614055976198558739721768443824420044832478927815732582014452545536275580030551478238693325832591727431810461319543351283856671581401897480197447586368184549727670315251085553806551229253487375",
+          "decimal": 114.53854937206867
+        },
+        "excess_variance_from_lambda_hat_over_W": 3.4561571327969914e-08
+      },
+      "conservative_certificate_not_run": {
+        "draws": 22715,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          287,
+          71,
+          1152
+        ],
+        "max_range_over_W": 4.027972027972028,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 1312709,
+      "A": 1000,
+      "U": 1035,
+      "W": 35,
+      "draws": 32768,
+      "seed": 20261212007,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 10,
+      "strata": 3,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "110061",
+            "denominator": "8192",
+            "decimal": 13.4351806640625
+          },
+          "mean_over_W": 0.3838623046875,
+          "empirical_se_over_W": 0.0012360816733461575,
+          "maximum_sample_over_W": 0.5142857142857142
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "13749",
+            "denominator": "4096",
+            "decimal": 3.356689453125
+          },
+          "mean_over_W": 0.09590541294642857,
+          "empirical_se_over_W": 0.00023194207219035193,
+          "maximum_sample_over_W": 0.11428571428571428
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        }
+      },
+      "lambda_hat": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal": 0.0
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "110061",
+        "denominator": "8192",
+        "decimal": 13.4351806640625
+      },
+      "per_draw_ranges": [
+        18,
+        4,
+        24
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 10874,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 63699,
+        "kalai_attempts": 238372,
+        "chain_draws": 636980,
+        "primality_requests": 490116,
+        "acceptance_coins": 146864,
+        "acceptance_rejections": 90851,
+        "product_overflow_rejections": 91508,
+        "accepted_up_to": 56013,
+        "accepted_stratum": 32768,
+        "below_stratum_rejections": 23245
+      },
+      "elapsed_seconds": 0.7125263339839876,
+      "name": "near_1000/upper_narrow",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "13033093807801161307322054439003273797476",
+              "denominator": "969581826113550264357004808098597049005",
+              "decimal": 13.441974113771003
+            },
+            "error_over_W": -0.00019409856310010807,
+            "error_in_empirical_SE": -0.15702729624222161
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "1272581998",
+              "denominator": "378333555",
+              "decimal": 3.363650887376352
+            },
+            "error_over_W": -0.00019889812146720942,
+            "error_in_empirical_SE": -0.8575336056495013
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          }
+        },
+        "lambda_exact": {
+          "numerator": "0",
+          "denominator": "1",
+          "decimal": 0.0
+        },
+        "optimal_variance_exact": {
+          "numerator": "13033093807801161307322054439003273797476",
+          "denominator": "969581826113550264357004808098597049005",
+          "decimal": 13.441974113771003
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "5046724410718251443316144164580315133972476908",
+          "denominator": "187634444571320360708631927468048599520496605",
+          "decimal": 26.896577663276414
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "13033093807801161307322054439003273797476",
+          "denominator": "969581826113550264357004808098597049005",
+          "decimal": 13.441974113771003
+        },
+        "excess_variance_from_lambda_hat_over_W": 0.0
+      },
+      "conservative_certificate_not_run": {
+        "draws": 659,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          18,
+          4,
+          24
+        ],
+        "max_range_over_W": 0.6857142857142857,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 20017003,
+      "A": 2236,
+      "U": 4474,
+      "W": 2238,
+      "draws": 32768,
+      "seed": 20261212008,
+      "mode": "macroscopic_all_pairs",
+      "core_cap": 4474,
+      "strata": 12,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "1953933",
+            "denominator": "2048",
+            "decimal": 954.06884765625
+          },
+          "mean_over_W": 0.42630422147285524,
+          "empirical_se_over_W": 0.011361940459713128,
+          "maximum_sample_over_W": 21.962466487935657
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "472161",
+            "denominator": "2048",
+            "decimal": 230.54736328125
+          },
+          "mean_over_W": 0.10301490763237266,
+          "empirical_se_over_W": 0.0028638451039881066,
+          "maximum_sample_over_W": 5.490616621983914
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "12345",
+            "denominator": "256",
+            "decimal": 48.22265625
+          },
+          "mean_over_W": 0.02154721012064343,
+          "empirical_se_over_W": 0.0003726677194864361,
+          "maximum_sample_over_W": 0.6863270777479893
+        }
+      },
+      "lambda_hat": {
+        "numerator": "32920",
+        "denominator": "157387",
+        "decimal": 0.20916594127850457
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "304272473871",
+        "denominator": "322328576",
+        "decimal": 943.982310370769
+      },
+      "per_draw_ranges": [
+        49152,
+        12288,
+        12288
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 12562,
+        "gcd_coins": 23068,
+        "kalai_attempts": 605491,
+        "chain_draws": 3782587,
+        "primality_requests": 3413737,
+        "acceptance_coins": 368850,
+        "acceptance_rejections": 306103,
+        "accepted_up_to": 62747,
+        "accepted_stratum": 32768,
+        "product_overflow_rejections": 236641,
+        "below_stratum_rejections": 29979
+      },
+      "elapsed_seconds": 2.8828623748850077,
+      "name": "near_4000/wide",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "14517408359397286861958016248816936741529650890207045428164389511884627523186614855091741589015693628149517715732418766032137147379690434147066592311057481472877507037311901317029803231550658474079400885816402127203277713803663844257030965975536520178629937183171691515352477481378937015960773490464742494550114084247957550058176777468043906920518119458819726153162143660256467015457997607009522308507719067069419256793954471752124934187373519711425349608884741963977115557268889667352598440405353688657449852856244980163053664510745553189218020140061430117199739634324127445985025344958965467102493241150496759125582062770521087932572005492113915780757671881429615921377587245377206870772118897476704951895695522145762613201421763814750990155715910280305895272583481152753953747049580265563549395963314445781885994969023222203537229496532340518819539705690829141941994140197748124761568203427600323492273846042635383579840367750266970948895890473881089482284121336908215278884934100452319370154697663151639656625614330815644724699807454447742048091124769295953077941033387962011049762709314190380495490217804714835209802344723892825749445731685722168134126106464791605456516025446849265485169187186116101540560733342110480483880076616522675168899370605791498210846701078441718678977893653451579351686175800167159532385415541169130133097992534158813744397971252814122651242070631973226145264378788302582662610316292008407209989778363081596570338737907662457202399779782067048862005518384636621700742625710431164529708154822978184291557045557623263980995466025861617633267635481608190419757542884",
+              "denominator": "15299995363151098974641116253973474063650592058526475294351967056023651257969930623565100651708437495809032935973897584998347659958185488295914014548062795348295627633356427691511753357826257323469812043447526729444228799857228228422739209419752881763017385253566597719454959711573013087682831954556222470046027769179012023719023582514908752564525174491168948395050554447712768418510791138060249804029943769856025126656055710631740361880175874983422311864721965885443911364800892548463493027951246319976604420239806365411229606433813468966389759015347670436997237572894888634247273621888657504595081096566928103670596708624972716981739855702233711912107926274421682277515585943621934680704456891567257953642448263604749216431118584592185335042363191616264745714279601975722213448042310149577293113701097981769036454524189555222194462859993376734324353762425031685756745585117781132930120336593962960611093140058577377213743624414168315497471541337180921415940713241157283401821793085381733943065453285327655177035820964214030477580414388374750994278468147798444583845907979130170418019010426163619113126485074871530670573423199154164390946385539543897904035798750553853561270635812820314235145538265176199508818718099912090215902057506183433251392565006074984101090538646814862398646053427910220896461724672261151936892443271397385007096524309876125137263166218907962820081898285016457310067651983924605391404821028798232280773352616628332498989254286465549789059541760286852867460102838931135865263382646678598408472840713002087217518707957618537537019883225081971141774480467532597337029815",
+              "decimal": 948.8505071290011
+            },
+            "error_over_W": 0.0023316981801826714,
+            "error_in_empirical_SE": 0.20522006680552024
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "1748873026703557369367059114508794103789853312366160776142038933465638382087137956929830872118678362844226150715216308289464152344027847130159866046905014807479302487629038441018940844810369339553640101345397608448222289534683496854411192849995836421247742341692797799387499353004336436042914025638978982894945575302985096638576376478238040288528989989701947516851609108840722536725543666991648024",
+              "denominator": "7642968069030881565039922528074230418685596203507245030442589599667938782090581414174161556836459908276605082819650123742926385137456437257557154849359473275037354395939798764354704658902782307040887779141526418947698901638499449205610689214247051532933501774449289361747155010835297877644721440370806964301524107306585263639328143270824511229884469292359531595358392554181592113077908561057245",
+              "decimal": 228.8211871236186
+            },
+            "error_over_W": 0.0007713030194957047,
+            "error_in_empirical_SE": 0.2693242795923602
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "86127261256562184008197935646637565851372",
+              "denominator": "1762948707060762328051181881421835612555",
+              "decimal": 48.854093662291504
+            },
+            "error_over_W": -0.00028214361585857936,
+            "error_in_empirical_SE": -0.7570916425157357
+          }
+        },
+        "lambda_exact": {
+          "numerator": "3080469792694287665961916125061314344630257162771732955817880364853480343286189027525056013599878981299863703343985829317672080089141459421629228870906670026622168685588018678558306291280666990780797058955774505753946921169889437371222386069319456888655140361376092132922828071884329482463398195608617129346350713020198293044673620992315974286057388385710934246328529408052069410892034614731971021",
+          "denominator": "14428202470304348297278237694697551356266289827020826403171821201091516652218888144671104694979096493464865743400534543388079256838229738823818894886966372161704245522939567138406261969685547051317530836099530269697833888661138849048892341012465650475293874318965581844946869662285775597354040711521576608883300996249627047268255105945463832380364167415041067014025775147935960927985735252681096198",
+          "decimal": 0.21350336599686684
+        },
+        "optimal_variance_exact": {
+          "numerator": "2244741323075845996643036083421356437589527138578471034407213610327871552737694561974436492330207962190015449410860140555224579557841260586630169081486371416593951410201435265036863079621947170686784887721438306890687518974002097802652871917213559736599906654019015150443001901481078933930256853612283554118050101287062065822379866277113000650867054026309035328120513292845538055507614388568546320018390274961821371470269886230766894568317641926232761764157977268317535019713289399322277512236779079667995733679119931599527434414798983053299558338016263761450874019166700753417626738490963055662927683536673772842802233244710769918952506279742732442971277400800547328426480125610423486932031283279459035736973103374223698672924930904706272411135182595458552709491784991513051891221564347936516862247400624204684869636371669407641131429068000448593122568504050151328607723428702327457023878918243620193995057934778991202148743701204761618609111885868506096757914962439403789952299026995900075196972719910452107451240042201133353823418286537938165609911500570404017132714817548447304391180121161981873939896171298383664938051447904632363956037204289289102077621547172508309319706759571980893377472934799694242176739723283363032164276082735182212470074200747146637027439737634704961244689235784259350096109232944577663469005531753521512784279176696589061098702572839269893788453679946019268612763174731322603059933003108539548170552906613361004352687613723432912037842273143819060065659290928366669247413346666652052911258091721666397910942429921160203399265785571753092805814839721168689400575778389696943473311769728201653442081141561876831527680403730740829624821988174473594510029129760086237795923491378027430765661971457296163767985271500675863016281284533722172455729787048962501624055143299629798213056784349018685022219695841631525200858325430014174736731424185864864262640678256013968298206055221937646839513566876503021637017492545828045304731227128328746370879773180793494638027262",
+          "denominator": "2392043368823269853287770478407613897995308226361590728106846418556210761563821618426552198611830392683196881773457911492320037596080929010518431742471876985666284023454716030178710389024658733360188989606282214110982474633749595095491587979098866453926234734142105207630645695099137335271059562146326158770787404433851104813627478973979798001839248410707035558000232210351386414979128891098236829914770790114361737908582234897741211040955811294541618221891981013832113556580807163829886300187170472242400628348380588911931135106788663206141820666496352257342167256802077682143036789795793517910060873783293645156614693439820144464507792724340823324973188513179674904503134057644163360506080713415450302504148354986607456983497309184589462467930500526333525148183558202475497968702628077861157968086675416369420649866692553176449050381365400391492060120138005612487633805614833428899091130171061871003727355532211794505791525058091790681532495424554719509437210272607659168618914447388378525498067849290162921830036016056610342886224320509017119764393774039772538830898024471142953517733870056658989772365626606787689087149438609868539508055461177267139616706147943362561966350214886015896485137057203068275306581057106865287773732094284454626685874748220312395268773392029593200824496243002661559501821292034328935788624303487905786593739967363182047242883503440179354187145545035089454617486731994185032755271976231759257917551972277294168610245742291476047303776012347574169828299219592815462382876565518440500768864370013742256202550071049419924593323765083116571597812560110560840208963714830392245628793546781578265474247454010259335096599052704351942812407213124515434102156309333080325196114623739188158686483170649489002636275056940373192074642832579532140297611403328783375710393908056102517123398498932580513803803011655952840005017390129053111912345247420364726253369865401284321049976294588036670657689593256771692719359434105746253621961741046328508416289213243003376569665",
+          "decimal": 938.4199936893757
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "16144349665021454760292712402622170314183007848532353675860084147289931811778098261659849743237762148623930650430797342334678930632427906412802780796593389363509060613055990443131422041123126687786199337595798243486278075500994773083294756726373663947217858495129920702915387615751515040068634831748082276865280744636201921454629453223225237298349714575089633684803015464947871001833014634761162267989998841521304609372419415302427740153359122434908722841117715619576349440972404018480880158638146757203290487736248444682717641581745585567146535611046246642438564663520298321670368982618889711375420065793930614603677450007683251359360965083542562440168365740150770960952308478417255234690209183405410032429283764286734110862727603918558620998017405554457347890036893049297357440099845402048820044906612707020049049928150097475909312287649637729898528589952992432141098291055166556778448883214519238230304608528051498404243812810610028293652337610463594204994967119405874898377098744022898142528572972061794293654930874599091044278278011800907528089572742864731219182918758160115130185258412599781348335776475498667356626783737870959260917302948775375816717853853311354202528471021550186607929945217879489286581834553905045499253149937961974315830649806135529833277725051918457515724556462401610851721714273754807401191279870508478904405874500180836418776140875792200191278360779095470062754494609941020379158666923774199160695767738469028716034052762897526969056904561860882200676349367425883728299878427301009721403103127929712545805209039025328405829129942866270198745635284512089657615238724668",
+          "denominator": "9674697067965878251631399177929226766248391045008241211128560501758955478789652797634331978763635309849911826514161239580621836980225957099116295199225040925238935206825714443599265373265470047540744482139986068585234011109720649772645426756423738901481326608671945291268686190951335275778110739264384675225771559377528602998329245343593967871634752003249165035136967262437040563304990262966764626081601110472293221755512561022803822162231211614517375202459189761562366619675764388145082091341171422998539528398304225061700854468314716876413790950704843606327919891927201246389026020240927762072289613395820870887707318753857748038120168755712450499089578714192643760149022178350270029765451574434362779353241452019403087856610651657125193525120991498684740873329468315981679636978754117916041678896994290471954051410795862085500965348469145221671099695773428369293515458322810269722812759506249245426414562230373761524823885171225764832901171305544069308679844339491788871085313827656383096665054960755520623612317456371338605323348698248967545382084692124549791851895812136644427660687592810795152533647395677097894025927936265149949875097789504924774651970076600220068576798712306712034690362029679750156076369411844411713188734363076657625963898605508081613256250604335931323410521117581896346862630567759801741428321628613613119487368871945003128462742105756135156565120348892073172399445271168325475831648497210082212209016637914648916860871793808382649948650239754719963190605028484121578801545626916433726957659610854986483877662998534121902575572825993499751982063148969779049448519685",
+          "decimal": 1668.7188809743097
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "141116190931022679018451513944501833816992782423386515110838169000209226436082460008749881583902777488521237263780727671529037037836463140832183547710714107471410996462225858277902570063029396433995172319413662639693984724660452940512512311920028706348006859269935105721144699149564720601561989635172394418469327906143487298761197598136856810372369119467603000510487557414972952758760123407554132892812000759301357179346716112530582463867037191232784414424441706182757346950291377034220177897248313817193400791762062889624240241650744949094698778856950009266735570736781201788373506883111901294005344854944801459399661317032555772419766634771564666743277063402468379755004505471232395026397155473709886183104944796788253526971631354518458325787311813655054108416104412667711153828463682673242940251788974767775209358739982657518811499583016554097077385097101838764334632247567247853354544394767057610671812506437728036129595616643764170384091312251380852755967114806901958742610746620497210534707246807589817811187385934673146764339853350517414909650447595703494974978846530526039186542647449703462008483965016717483853581518538800396560337059364862804474545517383607528969822414938894424813467005374402113321581164899196647904497624768419073044782874800149937220225268282102892439145086806218134046086043561403311397081770700076764591812059571144134497860691589698355381334702531585528302531423846343355812297260389365004927192122064842064077391956510137252510142029404767935406070460135390141127516739058699705486675171587940685799882807736115060057316532690892001192253600513570911640690044175218003892",
+          "denominator": "150375678834742428027272937430519510743652656624154278754160065511161070666530526470442225430374214791237945477008734640879813688096834598945151695382221180730718697522441167267388887973410206977987293698813772676352193818229331869012971292880524402581088661397694351257661929815419548314095110281202085072724881215663972475946231540566402278130552905743898102245573537419822651164947412522733531170145693405829727301185805015730315192414132124659408490954634407884075116027628490792635467886954948096867049841143067137832500768938324402266645125168204353075582135355642179800233387037158099308066114813581257489518286194705036622300012286684355092371767114389943641694052928452286469411477353238593332673862327986537411439649960737869841541801256245100476751710792201965652018016017514222822998784886691450724109612882474402593529314730627803200227150943033194499407516835921417577321736824465632631937664416150699071800615335167688202783132429295495583748348420071231760152151775327323565935794282559088266848020338235473905596905554542688019523482357293393353061699276980907293755324019801474519723986608386598710772854526739903682975103357283128709422029581699724032012760266197952253988748563453375617182447381275368242668887421774544471908624974322344540736148167736421768886050519098167583595772227949400894078788076923027492984849182546895195985034226561229462348924113392118957409210114644640475740149301756941478692202116747946331707489870905750168083519247018790858141284074283213317707778816089547251899252025946629593952595104566094792507119242765665820775945357985970519633063733812586195",
+          "decimal": 938.4242985603038
+        },
+        "excess_variance_from_lambda_hat_over_W": 1.92353482038061e-06
+      },
+      "conservative_certificate_not_run": {
+        "draws": 675290,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          49152,
+          12288,
+          12288
+        ],
+        "max_range_over_W": 21.962466487935657,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 20017003,
+      "A": 2236,
+      "U": 3355,
+      "W": 1119,
+      "draws": 32768,
+      "seed": 20261212009,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 2986,
+      "strata": 11,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "471531",
+            "denominator": "1024",
+            "decimal": 460.4794921875
+          },
+          "mean_over_W": 0.4115098232238606,
+          "empirical_se_over_W": 0.001108565130746682,
+          "maximum_sample_over_W": 0.8150134048257373
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "1813255",
+            "denominator": "16384",
+            "decimal": 110.67230224609375
+          },
+          "mean_over_W": 0.0989028617033903,
+          "empirical_se_over_W": 0.0002764245969988739,
+          "maximum_sample_over_W": 0.12421805183199285
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "163163",
+            "denominator": "16384",
+            "decimal": 9.95867919921875
+          },
+          "mean_over_W": 0.00889962394925715,
+          "empirical_se_over_W": 0.0002425270278602533,
+          "maximum_sample_over_W": 0.6291331546023236
+        }
+      },
+      "lambda_hat": {
+        "numerator": "163163",
+        "denominator": "1813255",
+        "decimal": 0.0899834827423611
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "13653472929911",
+        "denominator": "29708369920",
+        "decimal": 459.5833755496404
+      },
+      "per_draw_ranges": [
+        1264,
+        315,
+        5632
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 73007,
+        "valid_cores": 13136,
+        "kalai_attempts": 570428,
+        "chain_draws": 3347564,
+        "primality_requests": 3000251,
+        "acceptance_coins": 347313,
+        "accepted_up_to": 62707,
+        "accepted_stratum": 32768,
+        "product_overflow_rejections": 223115,
+        "acceptance_rejections": 284606,
+        "below_stratum_rejections": 29939
+      },
+      "elapsed_seconds": 2.7950343328993767,
+      "name": "near_4000/lower",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "5083521104766172323071695827311611303576114143392537833611542933071130653809428986582753327004208114728445184816320442920075306683333539636301102043719470978376374141710041279363844146171746098096622406328071561598125737403184648094880937090008322086649970327877515320868498579022567825081866252548523045928590722909100379984908625999842508651864489820711315423415392384730935446449112207072233311732415053393598351387459774727911122136326419374838553739359172457537146273686720059097806374298546357804516535812252177773788497987180448872683021699957722912953303328071491893957855494777370684768087256463407722489543801585511216771457734201489686010748825095150155819507618986079372827741224966701293050836100574354422391333582907294456474541871493623262609792634913842053961046238925753409903876401443342459726066052365408891778946912336880145037689013155315896922460602698888578916372672883851247709668703388091196150548954914",
+              "denominator": "11073715373461207486349345074392697406741228078399602144160192921349792490360192785225184958739740506948140309471434484116814602286737471101279532823051725743188413693624865225527980999590006513082574497527369193403549658144872567145848359821612277128921631283879731214233483197786667638434459230998206028536373036970369663974927980514833074736323763960596735445264557478068384255421907329942945111259641075690768202957090426398846757306241357982246399325583635909230335932616622632488534232972616995139136704123475751264552768469373428823916786475113197468574070738248139715126248543444745055013835857540451774848175348140609203976093800053679192966945821844750001991815916281375313375241613202129222524361796093871303144122856349643564281149568665184596224400210916059035528039959409691115831576101318849483895294838535158599370912955655377462998422424098665384731887648495001170530130033563296276115445046140533765547226811",
+              "decimal": 459.0619257696583
+            },
+            "error_over_W": 0.0012668153868112069,
+            "error_in_empirical_SE": 1.142752330625747
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "17227406154965070366790279606379776762579010909114432074295133494336146962136084541025668597665877812687437175709907799887496270138655040131726071722022273773813944966306391020044632001483169070727457375525356522434544529974778546",
+              "denominator": "155184875061739951234228282879155899301538758609927113041156838191836467340547824965095991165013731689334100297068931700166832926176142593407958452501304915590225689373989043890326208792594932284963460959906532121567975700241467",
+              "decimal": 111.01214695124887
+            },
+            "error_over_W": -0.0003037039366891086,
+            "error_in_empirical_SE": -1.0986863686748753
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "65674743623452",
+              "denominator": "6718776419355",
+              "decimal": 9.774807126229206
+            },
+            "error_over_W": 0.0001643182064249726,
+            "error_in_empirical_SE": 0.6775253375869288
+          }
+        },
+        "lambda_exact": {
+          "numerator": "3792255556591211547836006104830187494237280179172177609391496939371203241107765406337441883155651021734799701421128537890787776302724367679544136597940926819506027265461715895434660869825390956190362654065867854935208102955703302",
+          "denominator": "43068515387412675916975699015949441906447527272786080185737833735840367405340211352564171494164694531718592939274769499718740675346637600329315179305055684434534862415765977550111580003707922676818643438813391306086361324936946365",
+          "decimal": 0.08805168978960316
+        },
+        "optimal_variance_exact": {
+          "numerator": "3277938302498939375730802736869078635229498453109762737508253110254449146646912723254331956053295287864107205153686704360830201784765271380884172022990632423356485271200871843567992132675849130518273210385182069467902940626538408382326423837746823132399670357016280058108669196444123426569137239720251433851410448359842850984659828938960382332340031102686643502156892065268060130219743356977710662331939746484009949255556258487558155797037835865877972561033436296362904732612663511152095032793494000922450270718387434272164893953654044356885505553410034013619234505218179332277798272031186429912497826615497204636563511304921871567357224154201235173390658552061402399584567040027352715228677209088613050567012133325686254209880647550659458677392383300296767281841634451830606813967770867920059621724308270641166098696915705753111495772747699094615707085203597365806169636625627988066990112714572357702578895627924330188586849754254319814491664932456147028588294060444768332824455861555967701418650492207356638130748111693909589715726522765917454212018487595160917929070835565310692607504934379821665203397439848718981147710887185993723679762435857481419254958",
+          "denominator": "7153927214366134825792610398148101922070339836946643492899955682462964673498165612075735654589308259381017145026288632698924614056041317925870940406392643190377536738057377010703448583768365114659993896837511906721167628896223862221113168591748948951703620167038175287912229370284946221538397932022811343756746333090309831076417687095848508280680710346653452367163190912313927949287613560418022908175596508179712378143580275114536787331141758454735324992911634746949289692640282419448050469408908966189735160614547817338656107787272157789561542130306374705635107245917954577273518044519431685852395664751529134414975884810793025362171387859117328124490029371562090357738974823554476917801345772353317148425029759867985801696573570305476927328887786760807625328374788405385764131905354343517575879268031076135846873558498954521940995779388015438913993545963491195291774396632158499736054951498253060566324654600264860690680734671756640816640422532074026567993395477381442159240424091656949526084635511710163381636100027917279322032182891581852675393338749412718282703439572242040218294375170695742153066164269740854062260650694713132494730732412405954880225",
+          "decimal": 458.2012374848263
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "56610428237221590536129529738130141326413944277802215521664599428355558576615480275950213079175642590994336682705970412648607036473140352659204769164428224554416097850948669573961096534716715892578172039591831576143778024658144437528859787724620814000962932271519621339935110845278678893942436461188568811710156682140015938035975770377640253612375798023315937928656668577182785198232551110622598688824827536538829151933498375870262005517456546274901585664236331771618896950281076871537844966069345636928385596952903205066535495325559934762520532017217027708617451436176693407901277063343281593831378631102868741093730487592101982539128451425747197634672537092330145743985567879369213955349339049329110528565584093494728285594438764328697178696197123436438246500880304752826422736627941160698166125045492265856310613088863490492548688483500021743850292209851157083998199821152002908687468529753975483051042077366111349038159990180832954755423543721059131250238",
+          "denominator": "65520473187630178576570801890803662817957986089706890875340415764722474852338098060752011621243071139448722271712860175346400065918290644578571049188292708668992729022261594101596059151037111323833520813949572689263037278293206843380776557160646703909322578004315042817971198039231046496673335425480417697865946886903588564303508083927830195356703978039469751526852287744386436434950758438336808240397241937153619906196998509273201740825491345651971820276535850758579734048731059571449637225288784820724701158050223936606794842197812316980409831648102470429766697126814806216719243439282159442029576262004818566898232808278146110607919643711405976394538992516180708677484346823421376955288355876726386467537534383679349227734447737250009264904666984505210975780387138457179797380707690191087553189192096115965788693300936341982992966379811899661110732895675645412709729387157391732383683005568518340636771928064947395958580001546358266157516150965033537545",
+          "decimal": 864.0112850697369
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "28753515875711549876404334662657424459342405341866605285731605068097534935752054141734879454989612280044293850386899635118406572849653933509231849852980007728124800869147684602891381107691976307949593806363771417916466115128633523582019873361593293644044715427278550500474811322970321770803554720349560701563426348364680045182446167057273946867681586479923485958377160832034189788147140571045599036402926178338175527368415520083060025204903388768625101575404780770221789799179139307141449728860387442801885443417036826122018373531752861337305260178024061255381329127957051429813182111247546570443545495849685470774148624075668569179467184993087263341839443481163718709645004106089665361195841856749817932755508162583492718288404214832077669650654214343807754380971531442203659594927465075819368895097126900063309462437479007680065721980595689276712112370779948934498449853466661721789429542976533607151510353307305127792552121193828333450958630100805604478438127522668",
+          "denominator": "62752972987115565064056993571841357128056138741037713616362156667297349771290371167150443081208766839323249271256161742842254499336387148264794359005803726740701367817974432106462626773009667730425511963843713547766908422239228062846407359968716281531087539244860978980060372634870595739934880942384159149527337235338211975880164418291654998733619007511918198177807268276367031362827875923330605353142300790567591866682536192566577170996469996920959767283674953430320655408949316526949511290374244397718493336723377520363625987435518002086858542068379279779102676668984139520039848380950161140466086620880689278853221320075032705982469912785296219376749190822136573932242310645891807029694625001760900756913678522269622846394797670000597663317054843004787860390793318208544270958465015851044051636511789223023479490729107842406448843523848241356587878032118474467735098226104502325800522742748064314885452443896043149800377764807822089343544278101621416777396170595",
+          "decimal": 458.20165176262196
+        },
+        "excess_variance_from_lambda_hat_over_W": 3.702214438359713e-07
+      },
+      "conservative_certificate_not_run": {
+        "draws": 35465,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          1264,
+          315,
+          5632
+        ],
+        "max_range_over_W": 5.033065236818588,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    },
+    {
+      "N": 20017003,
+      "A": 3913,
+      "U": 4052,
+      "W": 139,
+      "draws": 32768,
+      "seed": 20261212010,
+      "mode": "narrow_diagonal_split",
+      "core_cap": 39,
+      "strata": 5,
+      "entries": {
+        "var_raw": {
+          "mean": {
+            "numerator": "445809",
+            "denominator": "8192",
+            "decimal": 54.4200439453125
+          },
+          "mean_over_W": 0.3915111075202338,
+          "empirical_se_over_W": 0.0011195008063786466,
+          "maximum_sample_over_W": 0.49640287769784175
+        },
+        "var_child": {
+          "mean": {
+            "numerator": "30051",
+            "denominator": "2048",
+            "decimal": 14.67333984375
+          },
+          "mean_over_W": 0.10556359599820143,
+          "empirical_se_over_W": 0.00027767422319696584,
+          "maximum_sample_over_W": 0.12949640287769784
+        },
+        "cov_raw_child": {
+          "mean": {
+            "numerator": "0",
+            "denominator": "1",
+            "decimal": 0.0
+          },
+          "mean_over_W": 0.0,
+          "empirical_se_over_W": 0.0,
+          "maximum_sample_over_W": 0.0
+        }
+      },
+      "lambda_hat": {
+        "numerator": "0",
+        "denominator": "1",
+        "decimal": 0.0
+      },
+      "estimated_variance_at_lambda_hat": {
+        "numerator": "445809",
+        "denominator": "8192",
+        "decimal": 54.4200439453125
+      },
+      "per_draw_ranges": [
+        69,
+        18,
+        160
+      ],
+      "counters": {
+        "core_proposals": 32768,
+        "valid_cores": 12229,
+        "diagonal_candidates": 65536,
+        "gcd_coins": 64608,
+        "kalai_attempts": 322886,
+        "chain_draws": 1142889,
+        "primality_requests": 943426,
+        "acceptance_coins": 199463,
+        "acceptance_rejections": 140449,
+        "product_overflow_rejections": 123423,
+        "accepted_up_to": 59014,
+        "accepted_stratum": 32768,
+        "below_stratum_rejections": 26246
+      },
+      "elapsed_seconds": 1.1445983748417348,
+      "name": "near_4000/upper_narrow",
+      "comparison": {
+        "entries": {
+          "var_raw": {
+            "exact": {
+              "numerator": "37775195594466383714410640599923031407166529091783252381986134712480244237077466839171853241323727083672163459034204810856735645165187546471624720291738579219353885879662723718499562",
+              "denominator": "692867773730144236194632450035044411330955494160894270926145316896751368887488451788188586421721712251337753341830946110060965725517474605431121761374139929900101218751228231535937",
+              "decimal": 54.52006432785679
+            },
+            "error_over_W": -0.0007195710974409045,
+            "error_in_empirical_SE": -0.6427606780995255
+          },
+          "var_child": {
+            "exact": {
+              "numerator": "361034237617188334096026679041868292313755165372",
+              "denominator": "24531370161164620207815629908958494904604221345",
+              "decimal": 14.717247151108511
+            },
+            "error_over_W": -0.0003158799090540339,
+            "error_in_empirical_SE": -1.137591762811801
+          },
+          "cov_raw_child": {
+            "exact": {
+              "numerator": "0",
+              "denominator": "1",
+              "decimal": 0.0
+            },
+            "error_over_W": 0.0,
+            "error_in_empirical_SE": null
+          }
+        },
+        "lambda_exact": {
+          "numerator": "0",
+          "denominator": "1",
+          "decimal": 0.0
+        },
+        "optimal_variance_exact": {
+          "numerator": "37775195594466383714410640599923031407166529091783252381986134712480244237077466839171853241323727083672163459034204810856735645165187546471624720291738579219353885879662723718499562",
+          "denominator": "692867773730144236194632450035044411330955494160894270926145316896751368887488451788188586421721712251337753341830946110060965725517474605431121761374139929900101218751228231535937",
+          "decimal": 54.52006432785679
+        },
+        "variance_fixed_lambda_2_exact": {
+          "numerator": "243609148537820585561074944533759395036821715953539180380026954281458800088896000805409168470880262622291603782006205326163130534776249962036202438345992598771113417041071601684674317244115566678112434618574",
+          "denominator": "2148436222351106698272968414764208293890612832531919210527799310855950079575165779854394399039292478522430583660133809535485181116205374775847344313092907323779887942500835483084633432108823860530300952035",
+          "decimal": 113.38905293229082
+        },
+        "variance_at_lambda_hat_exact": {
+          "numerator": "37775195594466383714410640599923031407166529091783252381986134712480244237077466839171853241323727083672163459034204810856735645165187546471624720291738579219353885879662723718499562",
+          "denominator": "692867773730144236194632450035044411330955494160894270926145316896751368887488451788188586421721712251337753341830946110060965725517474605431121761374139929900101218751228231535937",
+          "decimal": 54.52006432785679
+        },
+        "excess_variance_from_lambda_hat_over_W": 0.0
+      },
+      "conservative_certificate_not_run": {
+        "draws": 1855,
+        "epsilon": "1/20",
+        "failure": "1/20",
+        "log_upper": 7,
+        "per_entry_range": [
+          69,
+          18,
+          160
+        ],
+        "max_range_over_W": 1.1510791366906474,
+        "guarantee": "Each covariance entry has additive error <=epsilon*W simultaneously."
+      }
+    }
+  ],
+  "elapsed_seconds": 19.97832329198718,
+  "primality_cache": {
+    "hits": 16370430,
+    "misses": 8190,
+    "maxsize": 100000,
+    "currsize": 8190
+  }
+}
