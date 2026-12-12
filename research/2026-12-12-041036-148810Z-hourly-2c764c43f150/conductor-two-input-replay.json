@@ -1,0 +1,23 @@
+{
+  "published_fixture_commit": "c598111da8297f3ecdbad4751aaf3c02c32748dc",
+  "fixture_directory": "research/2026-12-12-040810-878007Z-hourly-50747901c7c3/",
+  "independent_reruns": [
+    {
+      "program": "check_all_sheets_bounded_denominators.py",
+      "arguments": [
+        "check_rectangle_short_norm_orientations.json"
+      ],
+      "output": "check_all_sheets_bounded_denominators.json",
+      "sha256": "5fca598db253a7ae738826dea4a49beb93bcf6a716172aae1d160e9ff3089cf7"
+    },
+    {
+      "program": "independent_binary_forms.py",
+      "arguments": [
+        "exhaustive_results.json"
+      ],
+      "output": "independent_results.json",
+      "sha256": "5fca598db253a7ae738826dea4a49beb93bcf6a716172aae1d160e9ff3089cf7"
+    }
+  ],
+  "SHA256_equal": true
+}
