@@ -1,0 +1,75 @@
+{
+  "first_branch_fixtures": {
+    "full_discarded": [
+      25,
+      2,
+      20,
+      8,
+      2
+    ],
+    "full_extracted": [
+      25,
+      2,
+      20,
+      8,
+      7
+    ],
+    "full_matches": [
+      25,
+      2,
+      20,
+      8,
+      2
+    ],
+    "local_order_split": [
+      15,
+      2,
+      14,
+      2,
+      2
+    ],
+    "product_proper": [
+      25,
+      5,
+      10,
+      8,
+      2
+    ],
+    "product_saturated": [
+      25,
+      2,
+      20,
+      8,
+      2
+    ]
+  },
+  "reference_branches": {
+    "base_gcd": 408,
+    "certified_empty": 143,
+    "full_discarded": 173,
+    "full_extracted": 664,
+    "full_matches": 837,
+    "local_order_split": 7840,
+    "product_proper": 346,
+    "product_saturated": 15
+  },
+  "summary": {
+    "base_sweeps_short": 18,
+    "base_sweeps_split": 10934,
+    "complete_alias_lists": 920,
+    "local_tangent_bounds": 3232,
+    "named_divisor_and_prime_ranges": 90,
+    "small_divisor_ranges": 46616
+  },
+  "sweep_branches": {
+    "full_discarded": 517,
+    "full_extracted": 218,
+    "full_matches": 735,
+    "local_order_split": 10538,
+    "product_proper": 118,
+    "product_saturated": 60
+  },
+  "synthetic": {
+    "product_saturated": 2
+  }
+}
