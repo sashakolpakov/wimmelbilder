@@ -2835,6 +2835,30 @@ recover a target's factor-revealing root from its public coefficients.
 The frequency of such matches on fresh inputs remains open.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/7efb3b03c64f3769786e20663fba37215319d457/research/2026-12-12-043105-381553Z-hourly-769fff6ffc96/reproduction.md}{Comparison plan, inputs and reproduction commands}.
 
+\paragraph{Searching prescribed divisors of the denominator.}
+Write \(d=m\delta\) in \(a^2+Nb^2=Cd^2\). For a prescribed \(m\)
+coprime to \(CN\), combine roots of \(-N\) modulo \(C\) and \(m^2\)
+to obtain a root modulo \(Cm^2\). The preceding definite-lattice
+search with index \(Cm^2\) bounds the residual denominator \(\delta\).
+For example, on the 40-bit input a crossed channel had a point with
+\(d=521017=7^5\cdot31\). Prescribing \(m=7^5\) brought this point
+within the residual cutoff \(D_0=924\).
+
+A follow-up took all rectangles from the two inputs that had yielded
+no points in the prospective study. Before running it, we fixed the
+odd trial divisors up to 63 and the powers up to \(\sqrt N\) of the two
+least odd primes at which \(-N\) is a nonzero square. At 40 bits,
+four of ten rectangles yielded the factors 770669 and 948317 at
+\(\delta\le D_0\). Doubling that cutoff increased the number of
+distinct factor-revealing points from four to six on the same four
+rectangles. At 48 bits, the single retained rectangle supplied one
+point with a root agreeing up to sign with its reference at both cutoffs.
+The tests covered 8,120 and 1,764 oriented lattice disks, respectively.
+These counts measure the effect of the prescribed divisors on the two
+previously empty inputs. The probability of finding such a divisor
+and a useful root on fresh inputs remains open.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/64e5a4fb1248c105c1e9c1cc0a9f0244c34cc41a/research/2026-12-12-043516-759601Z-hourly-cd886a1a7d4e/divisor-windows-for-norm-conics-and-a-two-modulus-replay.md}{Divisor choices, counts and independent replay}.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
