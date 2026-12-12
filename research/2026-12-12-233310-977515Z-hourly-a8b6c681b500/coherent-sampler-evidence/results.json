@@ -1,0 +1,37 @@
+{
+  "binary_geometric_intervals": 12,
+  "panels": {
+    "double_difference": {
+      "base_sites": 10,
+      "total_mass": "81727745686697526269737932152542170066531965848829030714652560989957753389019201/159996967578042526745038340911201662039547470043975245957229358589765927115000319436359444"
+    },
+    "empty": {
+      "base_sites": 3,
+      "total_mass": "0"
+    },
+    "fixed": {
+      "base_sites": 1,
+      "total_mass": "1/4"
+    },
+    "nearby": {
+      "base_sites": 35,
+      "total_mass": "3502394152011650200905829733416774239297/10253637790609502490745209766601703662656"
+    },
+    "parity": {
+      "base_sites": 48,
+      "total_mass": "4755995/16777216"
+    },
+    "three_axes": {
+      "base_sites": 60,
+      "total_mass": "1/8"
+    }
+  },
+  "totals": {
+    "joint_words": 308,
+    "maximum_height": 36,
+    "positive_cdf_atoms": 252,
+    "positive_prefixes": 68,
+    "prefix_cutoffs": 294,
+    "zero_prefixes": 24
+  }
+}

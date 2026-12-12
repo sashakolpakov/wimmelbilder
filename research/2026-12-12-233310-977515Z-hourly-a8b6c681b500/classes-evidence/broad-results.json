@@ -1,0 +1,38 @@
+{
+  "binomial_trials": 70368744177664,
+  "modulus": 65536,
+  "rows": [
+    {
+      "class_mass_reference": "1/65536",
+      "excluded_classes": 0,
+      "frequencies": 1,
+      "included_classes": 65536,
+      "relative_error_less_than_two_to_minus": 98,
+      "universal_bound": "65/8192"
+    },
+    {
+      "class_mass_reference": "1/32768",
+      "excluded_classes": 32768,
+      "frequencies": 2,
+      "included_classes": 32768,
+      "relative_error_less_than_two_to_minus": 98,
+      "universal_bound": "65/2048"
+    },
+    {
+      "class_mass_reference": "1/16384",
+      "excluded_classes": 49152,
+      "frequencies": 4,
+      "included_classes": 16384,
+      "relative_error_less_than_two_to_minus": 98,
+      "universal_bound": "65/512"
+    },
+    {
+      "class_mass_reference": "1/8192",
+      "excluded_classes": 57344,
+      "frequencies": 8,
+      "included_classes": 8192,
+      "relative_error_less_than_two_to_minus": 98,
+      "universal_bound": "65/128"
+    }
+  ]
+}

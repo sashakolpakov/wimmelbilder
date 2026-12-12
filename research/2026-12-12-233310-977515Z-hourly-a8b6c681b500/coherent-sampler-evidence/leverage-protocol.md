@@ -1,0 +1,3 @@
+# Registered addition for coefficient-blind leverage
+
+Before execution, verify the coefficient-uniform guarantee on the same four finite feature banks, using the actual span when singular. Certify a rational positive lower bound on its smallest nonzero Gram eigenvalue from the last nonzero characteristic coefficient and the trace, choose a dyadic δ below it, and test the matrix domination on every subset of the finite arm. For each event T, certify positive semidefiniteness of 2 E[ell·1_T] G − E[aa*·1_T] by exact principal minors. This checks every complex coefficient vector at once, including its null directions, rather than checking a finite list of directions.

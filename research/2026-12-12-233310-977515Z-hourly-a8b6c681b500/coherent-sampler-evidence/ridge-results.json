@@ -1,0 +1,48 @@
+{
+  "banks": {
+    "complex": {
+      "Z": "168241/3110400",
+      "all_coefficient_delta": "1/512",
+      "delta": "1/32",
+      "dimension": 3,
+      "pass": "12217493179/29995041504",
+      "rank": 3
+    },
+    "constant": {
+      "Z": "1",
+      "all_coefficient_delta": "1",
+      "delta": "1",
+      "dimension": 1,
+      "pass": "1",
+      "rank": 1
+    },
+    "near_singular": {
+      "Z": "1/3940649673949184",
+      "all_coefficient_delta": "1/4503599627370496",
+      "delta": "1/4503599627370496",
+      "dimension": 2,
+      "pass": "290482179723493649/676525111926325570",
+      "rank": 2
+    },
+    "null": {
+      "Z": "0",
+      "null": true
+    },
+    "singular": {
+      "Z": "1/24",
+      "all_coefficient_delta": "1/4",
+      "delta": "1/32",
+      "dimension": 2,
+      "pass": "9/10",
+      "rank": 1
+    }
+  },
+  "totals": {
+    "all_coefficient_events": 34,
+    "event_checks": 37,
+    "null_banks": 1,
+    "psd_principal_minors": 162,
+    "ridge_cells": 29,
+    "zero_product_cells": 5
+  }
+}
