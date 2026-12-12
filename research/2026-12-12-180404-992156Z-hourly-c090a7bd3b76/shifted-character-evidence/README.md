@@ -1,0 +1,7 @@
+# Reproduce the anonymous-shift control
+
+Run python3 -B check.py in this directory and compare stdout with results.json; no third-party Python package is needed. The original pre-run choices are in protocol.md. quotient.py implements the exact factor-free filled-sign public sampler for a supplied coprime prime congruent to three modulo four. draw generates the quotient coordinate uniformly on its attainable support or accepts a prescribed coordinate; an empty fiber returns None. zero_without_coordinate is the separate coordinate-free Bernoulli marginal.
+
+The test in check.py computes the complete small native law from the fixture decomposition. For the two 239-bit receiver checks only the generating functions receive the factors, to generate the labelled ternary zero or the same-record orientation. The CRT decode accepts n and the collected local traces. These two graded sources are stronger than the actual public draw interface.
+
+The separately preregistered unfilled prescribed-coordinate implementation is shell.py. It takes a balanced semiprime promise, public ell,c and randomness only. The shell test requires python-flint. Run python3 -B shell_check.py and compare stdout to shell-results.json. roots.py is the unchanged certified search helper from the earlier public harmonic-window evidence (SHA-256 8d7e6e30c4865882dae1cf7f7735698b62abafcf6f3274faf37be4fb3911e2aa). Its finite dimension and block caps throw on an uncertified interval. The manuscript's general work bound uses the unrestricted small-root theorem.

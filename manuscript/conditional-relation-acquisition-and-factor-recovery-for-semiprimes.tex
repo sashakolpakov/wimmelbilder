@@ -9181,6 +9181,63 @@ retained ticket with this threshold by increasing trial division
 costs polynomial expected bit time. Acquiring the required overall
 advantage over a fair bit on unfactored inputs remains open.
 
+\paragraph{Testing the arithmetic of a signed prediction.}
+Consider a factor \(q\mid n\) and the half-circle sign of \(qj\bmod\ell\)
+at a uniform address \(j\) on a prime arm. A proposed predictor may draw
+another independent field element \(x\), evaluate rational functions
+of \((x,j)\), and combine interval signs and quadratic characters.
+The part of each interval function used across primes is its coefficient
+of \(j\) at infinity, followed by the constant coefficient at
+\(x=\infty\). Suppose each resulting field element satisfies a supplied
+monic integer polynomial. If the mean absolute correlation exceeds the
+errors from interval smoothing, complete character sums and accidental
+prime divisibility, a random integer linear combination of roots of
+these polynomials yields a polynomial having \(q\) as an integer root.
+Testing its roots by division uses only the public polynomials and \(n\).
+The expected work has order \(L_n[1/4,O(1)]\) in the stated degree,
+height, arity and correlation ranges on primes of size \(2^{4L}\),
+where \(L=\lceil\log_2 n\rceil\). Providing features with enough
+correlation on arbitrary inputs remains open.
+
+An exhaustive check scored 3,607,264 native address records across two
+prime ranges and sixteen synthetic products. On eight products
+\(n=p(2p+1)\), the two individually coprime integers
+\(d=\lfloor\sqrt n\rfloor\) and
+\(e=\lceil\sqrt{2n}\rceil-d\) satisfy \(d+e=2p+1\).
+At the larger range the product of their two shifted half-circle signs
+had mean signed correlation \(0.501615\), compared with \(0.000624\)
+on the other eight products. Randomly translating the two arguments in opposite directions cancels
+the translation from their sum. The resulting predictor has success
+\(3/4+O(1/\ell)\) on this family. In a separate 239-bit test, roots
+of public quadratic feature polynomials gave a verified divisor on 62
+of 4,096 frequency draws for the structured input and on zero draws for
+the comparison input. The extraction used no prime arms or labels.
+
+\paragraph{Sampling an anonymous shifted character.}
+For a prescribed decomposition \(n=pq\), choose \(\epsilon\in\{-1,1\}\)
+so that \(d=\epsilon n\) is a nonsquare at an odd prime \(\ell\).
+For a uniform nonzero shift \(a\), the coordinate \(c=a+d/a\)
+identifies a reciprocal pair with opposite Legendre symbols.
+The sign of \((a+p)(a+\epsilon q)\), with an independent fair fill
+at zero, is therefore exactly fair conditional on every attainable \(c\).
+This law has a polynomial-time sampler on the unfactored input.
+If the same record also reports the orientation \(\chi(a)\), its product
+with the filled sign has conditional mean \(\chi(c+p+\epsilon q)\).
+Scores against all candidate shifts recover \(p+\epsilon q\bmod\ell\);
+its square minus \(2\epsilon n\) always gives \(p^2+q^2\bmod\ell\).
+The corresponding CRT receiver verified a divisor using 16,960 marked
+records generated with known factors on a 239-bit fixture. For balanced primes \(p\le q\le2p\), the raw ternary sign at any
+prescribed attainable coordinate can also be sampled from \(n\).
+The exceptional zero requires \(p\) to lie in one of two progressions
+modulo \(\ell\). A monic linear small-root search covers both in
+\(O(1+n^{1/4}/\ell)\) blocks of polynomial bit cost. On small arms,
+the fair-filled distribution is at exact TV distance
+\(w=\mathbb E_\ell[2/(\ell-1)]\) from the clean ternary distribution.
+Independent records within \((1-\eta)w\) suffice to recover a factor
+in polynomial time by listing candidate zero coordinates and decoding
+their common integer by CRT. The large-arm search and this small-arm
+receiver use different prime ranges.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).

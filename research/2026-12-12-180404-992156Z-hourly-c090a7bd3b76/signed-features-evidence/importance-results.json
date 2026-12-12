@@ -1,0 +1,473 @@
+{
+  "exhaustive_small_probabilities": {
+    "1": "1/16",
+    "2": "5/288",
+    "3": "7/1024"
+  },
+  "trials": {
+    "4": {
+      "H": 15,
+      "equality_count": 55,
+      "equality_probability": "17/5120",
+      "results": {
+        "ordinary": [
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 281845775981251
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282214732150913
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282583950369197
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282954724652063
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283324249432423
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283694978986117
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284064944663957
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284436014759311
+          }
+        ],
+        "structured": [
+          {
+            "factor_counts_and_first_ticket": {
+              "16908383": [
+                55,
+                12
+              ]
+            },
+            "n": 142946699383153
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17039927": [
+                55,
+                12
+              ]
+            },
+            "n": 145179547562701
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17171747": [
+                55,
+                12
+              ]
+            },
+            "n": 147434438930131
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17301587": [
+                55,
+                12
+              ]
+            },
+            "n": 149672447708491
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17432879": [
+                55,
+                12
+              ]
+            },
+            "n": 151952626397881
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17564243": [
+                55,
+                12
+              ]
+            },
+            "n": 154251307299403
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17694779": [
+                55,
+                12
+              ]
+            },
+            "n": 156552593082031
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17825999": [
+                55,
+                12
+              ]
+            },
+            "n": 158883111261001
+          }
+        ]
+      },
+      "tickets": 16384
+    },
+    "6": {
+      "H": 63,
+      "equality_count": 21,
+      "equality_probability": "65/57344",
+      "results": {
+        "ordinary": [
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 281845775981251
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282214732150913
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282583950369197
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282954724652063
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283324249432423
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283694978986117
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284064944663957
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284436014759311
+          }
+        ],
+        "structured": [
+          {
+            "factor_counts_and_first_ticket": {
+              "16908383": [
+                21,
+                1227
+              ]
+            },
+            "n": 142946699383153
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17039927": [
+                21,
+                1227
+              ]
+            },
+            "n": 145179547562701
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17171747": [
+                21,
+                1227
+              ]
+            },
+            "n": 147434438930131
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17301587": [
+                21,
+                1227
+              ]
+            },
+            "n": 149672447708491
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17432879": [
+                21,
+                1227
+              ]
+            },
+            "n": 151952626397881
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17564243": [
+                21,
+                1227
+              ]
+            },
+            "n": 154251307299403
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17694779": [
+                21,
+                1227
+              ]
+            },
+            "n": 156552593082031
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17825999": [
+                21,
+                1227
+              ]
+            },
+            "n": 158883111261001
+          }
+        ]
+      },
+      "tickets": 16384
+    },
+    "8": {
+      "H": 255,
+      "equality_count": 12,
+      "equality_probability": "21845/42467328",
+      "results": {
+        "ordinary": [
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 281845775981251
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282214732150913
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282583950369197
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282954724652063
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283324249432423
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283694978986117
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284064944663957
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284436014759311
+          }
+        ],
+        "structured": [
+          {
+            "factor_counts_and_first_ticket": {
+              "16908383": [
+                12,
+                122
+              ]
+            },
+            "n": 142946699383153
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17039927": [
+                12,
+                122
+              ]
+            },
+            "n": 145179547562701
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17171747": [
+                12,
+                122
+              ]
+            },
+            "n": 147434438930131
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17301587": [
+                12,
+                122
+              ]
+            },
+            "n": 149672447708491
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17432879": [
+                12,
+                122
+              ]
+            },
+            "n": 151952626397881
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17564243": [
+                12,
+                122
+              ]
+            },
+            "n": 154251307299403
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17694779": [
+                12,
+                122
+              ]
+            },
+            "n": 156552593082031
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17825999": [
+                12,
+                122
+              ]
+            },
+            "n": 158883111261001
+          }
+        ]
+      },
+      "tickets": 16384
+    },
+    "10": {
+      "H": 1023,
+      "equality_count": 1,
+      "equality_probability": "6355/23068672",
+      "results": {
+        "ordinary": [
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 281845775981251
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282214732150913
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282583950369197
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 282954724652063
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283324249432423
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 283694978986117
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284064944663957
+          },
+          {
+            "factor_counts_and_first_ticket": {},
+            "n": 284436014759311
+          }
+        ],
+        "structured": [
+          {
+            "factor_counts_and_first_ticket": {
+              "16908383": [
+                1,
+                16332
+              ]
+            },
+            "n": 142946699383153
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17039927": [
+                1,
+                16332
+              ]
+            },
+            "n": 145179547562701
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17171747": [
+                1,
+                16332
+              ]
+            },
+            "n": 147434438930131
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17301587": [
+                1,
+                16332
+              ]
+            },
+            "n": 149672447708491
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17432879": [
+                1,
+                16332
+              ]
+            },
+            "n": 151952626397881
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17564243": [
+                1,
+                16332
+              ]
+            },
+            "n": 154251307299403
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17694779": [
+                1,
+                16332
+              ]
+            },
+            "n": 156552593082031
+          },
+          {
+            "factor_counts_and_first_ticket": {
+              "17825999": [
+                1,
+                16332
+              ]
+            },
+            "n": 158883111261001
+          }
+        ]
+      },
+      "tickets": 16384
+    }
+  }
+}

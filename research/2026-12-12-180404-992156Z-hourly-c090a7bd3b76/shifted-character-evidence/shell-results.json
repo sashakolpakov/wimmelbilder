@@ -1,0 +1,65 @@
+{
+  "input_bits": 239,
+  "ell": 4722366482869645213711,
+  "epsilon": 1,
+  "cases": {
+    "public_regular": {
+      "c": 4538848668314854482557,
+      "value": -1,
+      "branch": "clear",
+      "progressions": [
+        {
+          "residue": 183517814554790731155,
+          "index_count": 172367517075722
+        },
+        {
+          "residue": 4722366482869645213710,
+          "index_count": 172367517075721
+        }
+      ],
+      "verified_factor": null,
+      "LLL_blocks": 2,
+      "short_vector_dimensions": {
+        "8": 2
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    },
+    "empty": {
+      "c": 2,
+      "value": null,
+      "branch": "empty",
+      "progressions": [],
+      "verified_factor": null,
+      "LLL_blocks": 0,
+      "short_vector_dimensions": {},
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    },
+    "planted_exception": {
+      "c": 5277655813244206,
+      "value": 0,
+      "branch": "verified-gcd",
+      "progressions": [
+        {
+          "residue": 4722363316276157286750,
+          "index_count": 172367517075721
+        },
+        {
+          "residue": 4722364371807319896466,
+          "index_count": 172367517075721
+        }
+      ],
+      "verified_factor": 664613997892457936451903530140184963,
+      "LLL_blocks": 2,
+      "short_vector_dimensions": {
+        "8": 2
+      },
+      "scalar_gcd_sites": 0,
+      "proper_root_tests": [],
+      "shared_roots": 0
+    }
+  }
+}

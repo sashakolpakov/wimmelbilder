@@ -1,0 +1,30 @@
+{
+  "small": {
+    "native_fill_atoms": 10052,
+    "prescribed_nonempty": 2513,
+    "empty_conditions": 2598,
+    "wrong_trace_Weil_checks": 5026,
+    "arms": 85,
+    "epsilon_1": 34,
+    "arms_with_repeated_native_base": 30,
+    "epsilon_-1": 51
+  },
+  "large": {
+    "n_bits": 239,
+    "arm_count": 53,
+    "arm_range": [
+      263,
+      919
+    ],
+    "signs": {
+      "1": 36,
+      "-1": 17
+    },
+    "CRT_product_bits": 484,
+    "bare_source_queries": 106,
+    "labelled_zero_records": 14017,
+    "marked_records": 16960,
+    "minimum_score_gap": "119/160",
+    "receivers_verified_factor": "664613997892457936451903530140184963"
+  }
+}
