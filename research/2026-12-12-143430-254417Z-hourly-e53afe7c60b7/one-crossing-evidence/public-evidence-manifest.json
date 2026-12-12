@@ -1,0 +1,123 @@
+{
+  "source": {
+    "path": "factor-recovery-from-one-cutoff-crossing-on-four-heights.md",
+    "sha256": "b82ddec5b1255d57f18dadc5975cd7a15ace207adcac059955e488bef9f848c2"
+  },
+  "files": [
+    {
+      "path": "square-modulus/protocol.md",
+      "bytes": 1868,
+      "sha256": "011af2608946e31ccf448bb02e8901853dcedcc3dbcf66161a846743836d9ab0"
+    },
+    {
+      "path": "square-modulus/check.py",
+      "bytes": 6675,
+      "sha256": "14b0218748fb51d2874890c704866fb93cc9dc0d43c942facb387b96e9191477"
+    },
+    {
+      "path": "square-modulus/lattice.py",
+      "bytes": 1963,
+      "sha256": "b30ff724e82b111c8c0f8a7a9e459296125ab404562bf1095067da35854c7d25"
+    },
+    {
+      "path": "square-modulus/results.json",
+      "bytes": 6304,
+      "sha256": "bd0b3efb8220d44275900d88edae7277998aefeb60889c9ab95d58ff242bda39"
+    },
+    {
+      "path": "square-modulus/full-width-protocol.md",
+      "bytes": 1745,
+      "sha256": "fcfaddb6a13405faae04fc90cf174d3b96178553ee3d62340b066d94f58c6d17"
+    },
+    {
+      "path": "square-modulus/full_width.py",
+      "bytes": 3449,
+      "sha256": "87e4c7009b39664f66f911de72ead54ce49959f704cdda8e788d6403947ea0ae"
+    },
+    {
+      "path": "square-modulus/full-width-results.json",
+      "bytes": 812,
+      "sha256": "d096c20fd5fd4c91812bdca73efb28f932db1c3ec5512542162cfbd58a3bfc30"
+    },
+    {
+      "path": "square-modulus/three-power-protocol.md",
+      "bytes": 918,
+      "sha256": "3baa36c9c50700d5c1377bcfaa5909322c6c63680fb1ea228704475ca50c3e48"
+    },
+    {
+      "path": "square-modulus/three_power.py",
+      "bytes": 1968,
+      "sha256": "0083800ead06ac7ac3be1a2aaf80e4865c051c0fe4e41849be7134fbd773825e"
+    },
+    {
+      "path": "square-modulus/three-power-results.json",
+      "bytes": 1209,
+      "sha256": "4400a380a9d9eb644b06c41652f917afabaf5bf7f02d8733b2578cea5e8a7402"
+    },
+    {
+      "path": "square-modulus/conductor-independent-controls.md",
+      "bytes": 2956,
+      "sha256": "5dd1be125671cbc0b9ea14b099f242e17d7ddeec7472f73401a96b26f3949bae"
+    },
+    {
+      "path": "square-modulus/final-proof-and-replay-review.md",
+      "bytes": 3123,
+      "sha256": "a7d886b067a4a6b1452d4cfb0cf826f93a913f1b0cccaeef2b455435a552a93a"
+    },
+    {
+      "path": "synchronized/protocol.md",
+      "bytes": 1550,
+      "sha256": "0eb8cc671a363f2a95f52d93dc6352ef01d2b74144640a6cd4b69fb86e9498ef"
+    },
+    {
+      "path": "synchronized/check.py",
+      "bytes": 5009,
+      "sha256": "b871bb1e74b4ee2fd04a01eb8aa9ed99927c54c2c42aaba3cc4aadc471fe47a9"
+    },
+    {
+      "path": "synchronized/results.json",
+      "bytes": 4785,
+      "sha256": "eedd06c532dcb13c107a2805ca470f61012c85beb405ee379e48f102f8771db2"
+    },
+    {
+      "path": "synchronized/input.json",
+      "bytes": 84,
+      "sha256": "3d92085cbb8b8a36e3151c38af2cbb2f10ed5d6098df78c68a5e3b926013c0c9"
+    },
+    {
+      "path": "synchronized/grading-input.json",
+      "bytes": 93,
+      "sha256": "1cba5a8817f7e6c714e73a47b6cd6e13c6f7efb8d5324b2291863af5fa50be62"
+    },
+    {
+      "path": "synchronized/public-switches.md",
+      "bytes": 5080,
+      "sha256": "54c9dc11984f528183eac5d44dd7851db86cdcca450070821a6d420f34efdd2c"
+    },
+    {
+      "path": "synchronized/switch-protocol.md",
+      "bytes": 1586,
+      "sha256": "5fa3232e7e075f713abb688374993b745129fe8d036a093153911a2293aa5e42"
+    },
+    {
+      "path": "synchronized/switch_check.py",
+      "bytes": 4387,
+      "sha256": "0f5590a079ee4c60cadd7978df69193352de1017b8e1c33743ba26aebd6434b9"
+    },
+    {
+      "path": "synchronized/switch-results.json",
+      "bytes": 2145,
+      "sha256": "5a88a6d63bdc7cd3bddb1b067d3e01aacf9142f2e6bee680c7c23dcb6d585692"
+    },
+    {
+      "path": "synchronized/connected-whole-review.md",
+      "bytes": 2742,
+      "sha256": "0f464394e606173268b1d948b7597ce4f587ee13a32e763cbadb215abae627bf"
+    },
+    {
+      "path": "arithmetic-first-version-review.md",
+      "bytes": 3286,
+      "sha256": "94140323aa6bc37276dbf137544fc1c9356ca44199ca717d25843f7074d8f37a"
+    }
+  ]
+}

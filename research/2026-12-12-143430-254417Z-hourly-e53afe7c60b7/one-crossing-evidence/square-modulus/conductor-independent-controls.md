@@ -1,0 +1,14 @@
+# Exact four-height and squared-modulus checks
+
+Two separately frozen protocols and mutually byte-identical fresh replays check the numerical claims. The program uses exact rational and integer arithmetic. Native factorizations enter the fixture generator and grading of the true minima. The auxiliary integer tags have deterministic Proth witnesses. The public divisor enumeration and literal LLL backend take no native factors. The FLINT block solver is an unchanged copy of the published lattice.py. Run this suite with Python and python-flint 0.9.0:
+
+    python3 -B check.py | cmp - results.json
+    python3 -B full_width.py | cmp - full-width-results.json
+
+In the five-distinct-prime fixture there were 63 secants, 1,953 exact pairwise crossing identities, and 104 pairs sharing a native divisor. The initial test checked two relative-error endpoints on each of those pairs, and two on each of the high-multiplicity fixtures. It checks correct-label recovery rather than timing an unrestricted enumeration of all front-label guesses. The independently registered full-width supplement uses the literal 63 fixed bands, G=L^5 in that run, and G=ceil(n^(1/1000)) in the two high-multiplicity runs. Every constructed prime pair obeyed the exact same-cell and separation conditions, and every secant had a common minimizing allocation at its endpoints. The construction picks deterministic representatives rather than sampling the prime-packet distribution.
+
+The normalized sign comparison was allowed to err up to floor(n^(3/4)); each of the two adversarial rules biased the inside-margin choices in opposite directions. The 406-bit five-prime fixture checked 416 returned brackets and 8,749 erroneous but permitted near-margin answers. The 955-bit distinct seven-prime and 878-bit repeated two-base inputs each yielded four more correct intervals, two of which isolated a unique native product of divisors for direct gcd recovery. The former product divides n² and does not divide n. A separate test placed another such product at the left endpoint, interior, and right endpoint of a 256-site LLL block at the public squared modulus. All three exact FLINT root lists agreed with an exhaustive block scan and gave the proper factor.
+
+The low-multiplicity fixture used the genuine wide stop. Both higher-multiplicity fixtures used D between n^.143 and n^.144, below the universal A n^(1/7) stop at these finite sizes. Their actuators cover the respective actual minimum prime and exhibit the stated good lines. These controls verify finite algebra, bisection under noise, public window verification and the repeated-modulus backend. They do not establish packet probabilities, or evaluate a supplied crossing on an unfactored input. The unrelated 239-bit comparator data are excluded.
+
+Initial results: bd0b3efb8220d44275900d88edae7277998aefeb60889c9ab95d58ff242bda39. Full-width results: d096c20fd5fd4c91812bdca73efb28f932db1c3ec5512542162cfbd58a3bfc30.

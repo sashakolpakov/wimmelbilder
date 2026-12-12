@@ -1,0 +1,42 @@
+[
+  {
+    "G": 11031388199776,
+    "Omega": 5,
+    "counts": {
+      "all_crossings": 1953,
+      "margin_decisions": 8858,
+      "nonphysical_permitted": 8749,
+      "strict_decisions": 25590,
+      "useful_pairs": 104,
+      "verified_brackets": 416
+    },
+    "input_bits": 406,
+    "prime_pairs": 63
+  },
+  {
+    "G": 2,
+    "Omega": 7,
+    "counts": {
+      "all_crossings": 1,
+      "singleton_verified_gcds": 2,
+      "strict_decisions": 670,
+      "useful_pairs": 1,
+      "verified_brackets": 4
+    },
+    "input_bits": 955,
+    "prime_pairs": 2
+  },
+  {
+    "G": 2,
+    "Omega": 7,
+    "counts": {
+      "all_crossings": 1,
+      "singleton_verified_gcds": 2,
+      "strict_decisions": 632,
+      "useful_pairs": 1,
+      "verified_brackets": 4
+    },
+    "input_bits": 878,
+    "prime_pairs": 2
+  }
+]
