@@ -1,0 +1,68 @@
+{
+  "source": {
+    "path": "conditional-half-bits-in-one-affine-frame-of-a-padded-divisor-gap.md",
+    "sha256": "d826bff0931da576f3266a3a0374bf4e001db99a90720fe50848617644a2e4cd"
+  },
+  "files": [
+    {
+      "path": "protocol.md",
+      "bytes": 1443,
+      "sha256": "e1513ffc02ce5ad29b670366057665c20d84a4c84921063006b516455773cd02"
+    },
+    {
+      "path": "implementation-protocol.md",
+      "bytes": 723,
+      "sha256": "0982b985b1649496ca6e0dd8506a491274ea7a5c931f80b9387aeea84d16c5db"
+    },
+    {
+      "path": "affine_sites.py",
+      "bytes": 3502,
+      "sha256": "8af52ce2c87def1b5bfbc01bd9f9363c9c26d0758d2157e073df1ef205caa681"
+    },
+    {
+      "path": "check.py",
+      "bytes": 5380,
+      "sha256": "ab1173f5abdd0cee95b23524c3698e363f876a2282c4d1c8ae477c3d9d5a8ce8"
+    },
+    {
+      "path": "results.json",
+      "bytes": 374,
+      "sha256": "bd10995ac2c0ff480c1ed2b68f3aad9f5524e16d1569884ca1df433c90527089"
+    },
+    {
+      "path": "conductor-independent-whole-review.md",
+      "bytes": 2935,
+      "sha256": "5cdfe6168d9365dce570585cadcd1efb61bf36297c9f510f8233d7befcf6566d"
+    },
+    {
+      "path": "independent/protocol.md",
+      "bytes": 1540,
+      "sha256": "1660607312a8d471cd6ca11fc8ae45ebb56e3418dcf53cf2d9af4f84b6897484"
+    },
+    {
+      "path": "independent/check.py",
+      "bytes": 2266,
+      "sha256": "16bbace5f2a71d71da3b4733c8f09424ef47c8b381c28e24a5c1b1054cf0e3de"
+    },
+    {
+      "path": "independent/results.json",
+      "bytes": 1994,
+      "sha256": "8b32fd52b5e76b45bacda339945e3fca1b9067fb201bf1f1f2dec8c6e54bf206"
+    },
+    {
+      "path": "large-native/protocol.md",
+      "bytes": 495,
+      "sha256": "26f277d04a40aa2e1975148c14057232ecd2108619598d2d0ec79b56543d271b"
+    },
+    {
+      "path": "large-native/check.py",
+      "bytes": 1198,
+      "sha256": "a7c7a01bb16830022b95f7e9b347e83db772796cb34eb0bb73e5a49d786e15f3"
+    },
+    {
+      "path": "large-native/results.json",
+      "bytes": 287,
+      "sha256": "895c02503691219d850c675612465086bb3daa381a9d88a14a04104cbadedc50"
+    }
+  ]
+}

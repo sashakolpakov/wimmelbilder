@@ -1,0 +1,3 @@
+# Supplemental elementary-sampler controls
+
+The final finite sampler will use Euclidean floor sums per triangular offset. Before implementing it, add n=101·103, m=2^127−1, with a Lucas–Lehmer primality check. Use 96 seeded calls (seed 202612125), cuts at one third and two thirds, public frame (1,2) and an aligned binary-width interval around 1/16, no factors as sampler inputs. Compare retained tickets with known-prime conditional CDFs, recording actual public returns and exact repairs. Separately exhaust a small range of floor sums over signed offsets and modular affine intervals against direct enumeration. These extra controls distinguish the earlier arithmetic support tests from an operational sampler run.

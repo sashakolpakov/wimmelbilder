@@ -1,0 +1,7 @@
+# Registered independent check of the physical affine window
+
+Before examining a numerical result, fix native integers 25, 35, 49, 77, 121, 125, 143, 175, 245, 343, 385, 1001, 1225 and 1729; these include prime squares and repeated and distinct prime factors. For each integer n choose the least prime m greater than 256 n². Use the native least prime only for forward grading.
+
+For every j from 2 through the bit length of n enumerate every integer address A in the half-open fractional window of radius 2^{-j}/(8n) about 2^{-j}. At each address enumerate every possible integer triangular offset W of the common-rank law, including its two endpoints. Compare the B half in the stated physical frame with the digit obtained from the reference cofactor n/p, and reconstruct the cofactor from these bits and its public odd unit bit. Record exact cardinalities and verify positive window mass and the integer bound on the window's length rounding.
+
+As a separate small-prime forward check, on (n,m)=(25,17),(35,23),(77,31),(121,37) enumerate the common rank at every site in the exact common grid partition for the two original half-open gaps after quotienting by the whole periods. Compare its full transformed histogram with the model in (A,W), including the uniform A marginal and all W multiplicities. These small m only check the exact affine identity; the window guarantee is tested on the m>256n² inputs above. Use only standard Python integer arithmetic. The checks exercise the factor receiver given the requested conditional bit.

@@ -8801,6 +8801,45 @@ had a listed exponent covering the smaller predecessor. This
 estimate leaves other ways of constructing exponents on a supplied
 input open.
 
+\paragraph{Conditioning in a physical affine frame.}
+There is a different conditional report that determines the native
+cofactor \(q=n/p\). For composite \(n\) coprime to six, choose a
+prime \(m>256n^2\). Let \(x_m,y_m\) be the two integer residues at the
+same physical rank on \(nm,3nm\), and set
+\[
+       A=[3x_m-y_m]_m,\qquad B=[n(x_m-y_m)]_m .
+\]
+The determinant is \(-2n\), so the frame is invertible. From the
+triangular representation, \(A\) is uniform modulo \(m\) and
+\(B=[qA-2qW]_m\), where \(|2qW|<n\). At level
+\(2\le j\le\operatorname{bitlen}(n)\), condition on \(A/m\)
+within \(2^{-j}/(8n)\) of \(2^{-j}\).
+Since \(q\) is odd, \(q/2^j\) has circular distance at least
+\(2^{-j}\) from either boundary of a semicircle. The window and
+integer offset together move \(B/m\) by at most
+\(q2^{-j}/(8n)+n/m<2^{-j}\) from \(q/2^j\) modulo one.
+The upper-half bit of \(B\) therefore gives bit \(j-1\) of \(q\)
+throughout the window. Its low bit is already known. The window
+has probability \(2^{-j}/(4n)+O(1/m)\). Access to these prescribed
+conditional bits would recover a verified divisor in logarithmically
+many queries. The earlier rectangle sampler provides their
+unconditional joint law. With known factors for grading, a 239-bit
+input at a 521-bit prime gave the correct bit at all 238 positions
+for both singleton and interval conditioning.
+
+For a row \(ax_m+by_m\) with \(\gcd(a+3b,n)=1\), the continuous
+conditional mark is uniform on a translated \(p\)-point grid.
+With \(Q\) admitted first residues the finite conditional CDF differs
+from a uniform prefix by at most
+\(5/p+4(|a|+|b|)/m+24/Q\). A ticket outside this error interval
+is resolved against the uniform prefix. Near a cut, ordered trial
+division and modular floor sums over the triangular offsets give
+an exact repair. The expected work is polynomial in the written
+lengths and number of cuts times
+\(1+\sqrt n(4(|a|+|b|)/m+24/Q)\).
+On 96 conditioned draws with public row \((1,2)\), 72 were resolved
+by ticket clearance and 24 by exact repair.
+
 The terminal-gap mismatch also gives a factor receiver if a supplier
 with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
 upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
