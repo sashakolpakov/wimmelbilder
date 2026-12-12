@@ -1,0 +1,849 @@
+[
+  {
+    "N": 1022117,
+    "T": 126,
+    "pool": [
+      149,
+      173,
+      197
+    ],
+    "orders": {
+      "2": {
+        "classes": 1000,
+        "f": 4,
+        "raw_denominator": 1900800,
+        "coin": "1",
+        "h": [
+          10,
+          -8,
+          204425
+        ]
+      },
+      "6": {
+        "classes": 1216,
+        "f": 8,
+        "raw_denominator": 3568032,
+        "coin": "12389/13200",
+        "h": [
+          82,
+          -36,
+          74793
+        ]
+      }
+    },
+    "records": [
+      {
+        "b": 149,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 149,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 149,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          464112,
+          478294,
+          543823,
+          558005
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/712800"
+      },
+      {
+        "b": 197,
+        "t": 149,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 173,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          464112,
+          478294,
+          543823,
+          558005
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/712800"
+      }
+    ],
+    "success_probability": "1/356400"
+  },
+  {
+    "N": 1827299,
+    "T": 168,
+    "pool": [
+      173,
+      197,
+      269,
+      293,
+      317
+    ],
+    "orders": {
+      "2": {
+        "classes": 924,
+        "f": 4,
+        "raw_denominator": 2754336,
+        "coin": "1",
+        "h": [
+          7,
+          -4,
+          522086
+        ]
+      },
+      "6": {
+        "classes": 3072,
+        "f": 8,
+        "raw_denominator": 4771104,
+        "coin": "3823/4414",
+        "h": [
+          3,
+          0,
+          3654598
+        ]
+      }
+    },
+    "records": [
+      {
+        "b": 173,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          523443,
+          619298,
+          1208001,
+          1303856
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 197,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          558007,
+          686150,
+          1141149,
+          1269292
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 269,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          523443,
+          619298,
+          1208001,
+          1303856
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 269,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          56920,
+          346680,
+          1480619,
+          1770379
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 293,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          558007,
+          686150,
+          1141149,
+          1269292
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 317,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [
+          56920,
+          346680,
+          1480619,
+          1770379
+        ],
+        "tags_checked": 64,
+        "histogram_multiplicity": 2,
+        "pair_mass": "1/1721460"
+      },
+      {
+        "b": 317,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      }
+    ],
+    "success_probability": "1/286910"
+  },
+  {
+    "N": 1865641,
+    "T": 170,
+    "pool": [
+      173,
+      197,
+      269,
+      293,
+      317
+    ],
+    "orders": {
+      "2": {
+        "classes": 1232,
+        "f": 4,
+        "raw_denominator": 2783040,
+        "coin": "1",
+        "h": [
+          6,
+          -4,
+          621881
+        ]
+      },
+      "6": {
+        "classes": 3360,
+        "f": 8,
+        "raw_denominator": 4821024,
+        "coin": "3863/4460",
+        "h": [
+          6,
+          0,
+          1865641
+        ]
+      }
+    },
+    "records": [
+      {
+        "b": 173,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          21161,
+          476220,
+          1389421,
+          1844480
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 173,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          447308,
+          752393,
+          1113248,
+          1418333
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 173,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 173,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          231895,
+          544685,
+          1320956,
+          1633746
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 197,
+        "t": 173,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          21161,
+          476220,
+          1389421,
+          1844480
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 197,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          166257,
+          646997,
+          1218644,
+          1699384
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 197,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          279523,
+          412651,
+          1452990,
+          1586118
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 269,
+        "t": 173,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          447308,
+          752393,
+          1113248,
+          1418333
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 269,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          166257,
+          646997,
+          1218644,
+          1699384
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 269,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          165892,
+          892549,
+          973092,
+          1699749
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 293,
+        "t": 173,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 173,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          231895,
+          544685,
+          1320956,
+          1633746
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 317,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          279523,
+          412651,
+          1452990,
+          1586118
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 317,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          165892,
+          892549,
+          973092,
+          1699749
+        ],
+        "tags_checked": 256,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/1739400"
+      },
+      {
+        "b": 317,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      }
+    ],
+    "success_probability": "1/144950"
+  },
+  {
+    "N": 1951039,
+    "T": 174,
+    "pool": [
+      197,
+      269,
+      293,
+      317
+    ],
+    "orders": {
+      "2": {
+        "classes": 1600,
+        "f": 8,
+        "raw_denominator": 2845440,
+        "coin": "1",
+        "h": [
+          9,
+          -8,
+          433566
+        ]
+      },
+      "6": {
+        "classes": 2160,
+        "f": 16,
+        "raw_denominator": 4929600,
+        "coin": "395/456",
+        "h": [
+          25,
+          -8,
+          468250
+        ]
+      }
+    },
+    "records": [
+      {
+        "b": 197,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 197,
+        "t": 317,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          363846,
+          590711,
+          627135,
+          854000,
+          1097039,
+          1323904,
+          1360328,
+          1587193
+        ],
+        "tags_checked": 1024,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/711360"
+      },
+      {
+        "b": 269,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 293,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 269,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 197,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 269,
+        "s_b": 2,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 293,
+        "t": 317,
+        "s_b": 2,
+        "s_t": 6,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 197,
+        "s_b": 6,
+        "s_t": 6,
+        "native_roots": [
+          363846,
+          590711,
+          627135,
+          854000,
+          1097039,
+          1323904,
+          1360328,
+          1587193
+        ],
+        "tags_checked": 1024,
+        "histogram_multiplicity": 4,
+        "pair_mass": "1/711360"
+      },
+      {
+        "b": 317,
+        "t": 269,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      },
+      {
+        "b": 317,
+        "t": 293,
+        "s_b": 6,
+        "s_t": 2,
+        "native_roots": [],
+        "tags_checked": 0,
+        "histogram_multiplicity": null,
+        "pair_mass": "0"
+      }
+    ],
+    "success_probability": "1/355680"
+  }
+]
