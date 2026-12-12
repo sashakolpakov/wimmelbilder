@@ -8607,6 +8607,50 @@ the client adaptively chooses dictionary entries or reads further
 marks on a retained site. Trying a list with verification does not
 select the truthful gap law.
 
+\paragraph{Robust and directly accessible upper-address reports.}
+The terminal-gap mismatch also gives a factor receiver if a supplier
+with a uniform work cap can fail on at most \(C_0M^{1-\gamma}\)
+upper addresses per modulus \(M\), for fixed \(0<\gamma\le1\).
+At each good address require fresh reports within total variation
+\(1/64\) of the physical pair, conditionally on past calls.
+For a native composite \(n\) stripped through 17, take the known power
+\(r=n^a\), \(a=\lceil3/\gamma\rceil\), and set \(M=nr\).
+Its last proper divisor is the multiple \(r(n/p)\), for \(p\) the
+least native prime. Bisect the upper-address bracket \([r,M-r]\).
+Query a random integer within \(\lfloor r/64\rfloor\) of its midpoint;
+update at the address actually queried. Each good classification
+uses \(O(\log L)\) repeated mismatch bits, with threshold \(1/4\).
+The \(O(L)\) query windows each contain \(\gg r\) addresses, so the
+probability of encountering an exception is \(O(LM^{1-\gamma}/r)\).
+A final interval of width \(r/4\) contains at most one multiple of
+\(r\), whose quotient is verified by division. Even a pooled inventory
+\(O(X^{2-\gamma})\) of bad modulus--address pairs in each dyadic
+modulus band suffices. Draw \(r\) uniformly among primes in
+\([R,2R]\), \(R=n^{\lceil4/\gamma\rceil}\). Unioning the rounds at
+fixed \(r\), then averaging over primes, gives bad-query probability
+\(O_\gamma(L(nR)^{2-\gamma}\log R/R^2)=o(1)\).
+A direct trial scan through \(B\) already classifies the terminal
+regime with fewer than \(M/B\) potential exceptions; taking \(B\)
+at the quarter budget does not supply the required fixed-power saving.
+
+There is also a direct simulation near the upper end even for adaptive,
+unfactored pads \(r\). If \(M/t\le B<p\), retain the divisors \(M/u\)
+with \(u\mid r\) and a lower sentinel zero. Any missing reciprocal
+divisor contains a prime of \(n\) and is at least \(p\), even when
+\(n,r\) share prime powers. The true upper endpoint \(e\) is retained;
+a changed lower endpoint \(d\) is at most \(M/p\). The variation
+distance between uniform sites on the nested intervals is at most
+\(d/e\le B/p\). To sample the reference, scan cofactors through
+\(2\lceil M/t\rceil\) and apply the preceding reciprocal rejection
+rule with divisibility tests on \(r\). This costs
+\(O((1+M/t)\operatorname{poly}(\log M))\) expected bit work.
+Coupling until the first difference gives distance at most
+\(\min(1,TB/p)\) over \(T\) adaptive calls. Exact controls checked
+8,783 addresses, including 4,086 sharing a prime between pad and
+native modulus, and 3,336,586 proposal-site decisions. Separate robust-recovery controls checked
+42 exact classifier paths and 558 final brackets. The coarse
+measurement supplier remains conditional.
+
 \paragraph{Exact signed fibers near the largest attained product.}
 In a bounded positive rational lattice polygon, let \(K\) count distinct
 products \(uv\ge n\). Its cap \(uv\ge n\) is convex. Two sites in the same
