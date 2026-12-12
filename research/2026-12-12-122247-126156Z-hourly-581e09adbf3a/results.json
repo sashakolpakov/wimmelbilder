@@ -1,0 +1,230 @@
+{
+  "counts": {
+    "all_power_three_pair_gap_checks": 160,
+    "exact_factor_pair_formulas": 1996,
+    "padded_receiver_fixtures": 13,
+    "physical_shift_histograms": 18092,
+    "subthreshold_variance_bounds": 1029
+  },
+  "literal_estimator_variances": [
+    {
+      "j": 5,
+      "m": 35,
+      "mean": 21,
+      "variance": 424
+    },
+    {
+      "j": 8,
+      "m": 35,
+      "mean": 25,
+      "variance": 528
+    },
+    {
+      "j": 7,
+      "m": 55,
+      "mean": 29,
+      "variance": 664
+    },
+    {
+      "j": 10,
+      "m": 55,
+      "mean": 33,
+      "variance": 1024
+    },
+    {
+      "j": 8,
+      "m": 77,
+      "mean": 33,
+      "variance": 1088
+    },
+    {
+      "j": 12,
+      "m": 77,
+      "mean": 41,
+      "variance": 1392
+    },
+    {
+      "j": 9,
+      "m": 91,
+      "mean": 37,
+      "variance": 1352
+    },
+    {
+      "j": 13,
+      "m": 91,
+      "mean": 45,
+      "variance": 2104
+    },
+    {
+      "j": 11,
+      "m": 143,
+      "mean": 45,
+      "variance": 2488
+    },
+    {
+      "j": 16,
+      "m": 143,
+      "mean": 57,
+      "variance": 3280
+    }
+  ],
+  "receiver_results": [
+    {
+      "factor": 5,
+      "first_index": 6,
+      "modulus": 35,
+      "n": 35,
+      "pair": [
+        5,
+        7
+      ],
+      "readings": 2,
+      "s": 0
+    },
+    {
+      "factor": 5,
+      "first_index": 8,
+      "modulus": 55,
+      "n": 55,
+      "pair": [
+        5,
+        11
+      ],
+      "readings": 2,
+      "s": 0
+    },
+    {
+      "factor": 7,
+      "first_index": 9,
+      "modulus": 77,
+      "n": 77,
+      "pair": [
+        7,
+        11
+      ],
+      "readings": 3,
+      "s": 0
+    },
+    {
+      "factor": 7,
+      "first_index": 10,
+      "modulus": 91,
+      "n": 91,
+      "pair": [
+        7,
+        13
+      ],
+      "readings": 3,
+      "s": 0
+    },
+    {
+      "factor": 5,
+      "first_index": 15,
+      "modulus": 125,
+      "n": 125,
+      "pair": [
+        5,
+        25
+      ],
+      "readings": 3,
+      "s": 0
+    },
+    {
+      "factor": 11,
+      "first_index": 12,
+      "modulus": 143,
+      "n": 143,
+      "pair": [
+        11,
+        13
+      ],
+      "readings": 3,
+      "s": 0
+    },
+    {
+      "factor": 13,
+      "first_index": 15,
+      "modulus": 221,
+      "n": 221,
+      "pair": [
+        13,
+        17
+      ],
+      "readings": 3,
+      "s": 0
+    },
+    {
+      "factor": 7,
+      "first_index": 21,
+      "modulus": 245,
+      "n": 245,
+      "pair": [
+        7,
+        35
+      ],
+      "readings": 4,
+      "s": 0
+    },
+    {
+      "factor": 5,
+      "first_index": 73,
+      "modulus": 4545,
+      "n": 505,
+      "pair": [
+        45,
+        101
+      ],
+      "readings": 8,
+      "s": 2
+    },
+    {
+      "factor": 11,
+      "first_index": 30,
+      "modulus": 539,
+      "n": 539,
+      "pair": [
+        11,
+        49
+      ],
+      "readings": 4,
+      "s": 0
+    },
+    {
+      "factor": 19,
+      "first_index": 27,
+      "modulus": 665,
+      "n": 665,
+      "pair": [
+        19,
+        35
+      ],
+      "readings": 4,
+      "s": 0
+    },
+    {
+      "factor": 13,
+      "first_index": 58,
+      "modulus": 3003,
+      "n": 1001,
+      "pair": [
+        39,
+        77
+      ],
+      "readings": 7,
+      "s": 1
+    },
+    {
+      "factor": 7,
+      "first_index": 137,
+      "modulus": 13293,
+      "n": 1477,
+      "pair": [
+        63,
+        211
+      ],
+      "readings": 8,
+      "s": 2
+    }
+  ],
+  "status": "PASS"
+}
