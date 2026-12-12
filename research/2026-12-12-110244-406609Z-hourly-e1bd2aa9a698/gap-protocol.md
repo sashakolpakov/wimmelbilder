@@ -1,0 +1,3 @@
+# Supplement for the certified-gap upper-row coin
+
+Before running this supplement, take all pairs of distinct odd primes below 200 with difference at most floor(sqrt(n)/2). For every pair test each oriented negative prime q, and the integer gap bounds equal to the true difference, that difference plus one when admissible, and the largest allowed integer bound. Verify domination of each of the two Bernoulli atoms by the closed-gate proposal and exact equality of the mixed coin in Q(sqrt n). Check that the Fermat search and each dyadic integer divisor-window cover reach a divisor. The window check enumerates small integers as a reference, not a timing test of the polynomial-lattice algorithm.
