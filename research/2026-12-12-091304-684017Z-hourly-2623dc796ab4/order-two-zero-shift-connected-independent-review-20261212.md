@@ -1,0 +1,9 @@
+# Independent review of the normalized zero-displacement mass
+
+The complete manuscript `zero-displacement-masses-for-two-polynomial-observations.md`, 13,023 bytes, SHA-256 `1a6c94237a073f22ea3b0ab5b292bc4e1c7272419e06ec25d9a4c4d8de80d3c5`, passes the mathematical and finite review.
+
+I verified the independence from the free quadratic intercept, the prior probability of a vanishing displacement at one field prime, the Legendre product sum for a unit displacement, and the weights of the intermediate and final valuations of the parent difference at each prime power. These give the normalized CRT mass and the conductor-one and higher-conductor harmonics in (1)–(3). At equal readings the harmonic at unit frequency on the squared modulus is positive and at least its reciprocal modulus, sufficient for the stated rounding precision in (4).
+
+I checked the sensitivity of the semiprime sum formula, the unit-shift tail of the prime product, and the random-gcd charge for uniformly drawn general shifts. For (5) the independent multiplicative shift makes each scalar query Haar even though the complete hash table has correlated rows. The largest possible Walsh error is bounded by their mean absolute error. Clipping gives the claimed logarithmic conversion under mean relative error. The derivative bound controls the width of each isolated prime window, and raising the input to a fixed power leaves each nonconstant magnitude invariant. Verification recovers prime bases without hypotheses on multiplicities.
+
+The prespecified exact checker was run independently and reproduced the published JSON SHA-256 `2c407a4dc06df4cae7c18319aa9dd272c96e10933881f62c5a1618b633db9bbe`. The recoverability statements require acquiring the scalars at their stated accuracy. No numerical check here measures the asymptotic cost of that acquisition.
