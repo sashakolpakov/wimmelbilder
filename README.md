@@ -108,7 +108,7 @@ all-input quarter-scale target. Reported numerical results were not rerun
 during integration.
 
 <!-- scheduled-research-snapshot -->
-[Latest scheduled research snapshot](research/2026-12-12-074437-978727Z-hourly-44de91e31bd0/README.md) — Research archive, 12 December 2026 at 07:44 UTC.
+[Latest scheduled research snapshot](research/2026-12-12-075839-762950Z-hourly-d1961cb49170/README.md) — Research archive, 12 December 2026 at 07:58 UTC.
 <!-- /scheduled-research-snapshot -->
 
 ## Proofs and working notes
