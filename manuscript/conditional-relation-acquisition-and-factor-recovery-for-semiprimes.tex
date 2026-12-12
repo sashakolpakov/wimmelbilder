@@ -1041,6 +1041,48 @@ cancel. This excludes the square-relation strategy for this source
 and size of bank. It does not exclude other uses of the affine
 identities or the transported modular roots.
 
+\subsection{Independent roots with a common reduced denominator}
+
+Fix $d\ge2$ and let $N=pq$ be a sufficiently large product of two
+distinct primes of comparable size. An expected polynomial bit
+algorithm returns a proper factor or a tuple satisfying
+\[
+ 0<a_i<b\le C_d N^{d/(d+1)},\qquad
+ \gcd(a_i,b)=1,\qquad \gcd\bigl(a_i(b-a_i)b,N\bigr)=1
+ \quad(1\le i\le d).
+\]
+On the tuple branch it supplies roots modulo $N$ of $a_i/b$ and $(b-a_i)/b$ for every
+$i$. Conditional on the numerical tuple, all $2d$ roots are
+independently uniform on their respective four-element fibers.
+In particular, $b$ is the reduced denominator of each of these
+$2d$ fractions. For $d=2$ the shared operand has size $O(N^{2/3})$
+\cite{commonreduced}.
+
+To obtain the addresses $s_i$, draw $d$ independent unit-coordinate
+solutions to $x_i^2+y_i^2=1\bmod N$ and put $s_i=x_i^2$. The circle
+sampler uses $z/\bar z$ for a uniform unit in
+$(\mathbb Z/N\mathbb Z)[\sqrt{-1}]$. Each supported address has
+sixteen root pairs. Reconstruct physical tuples in the lattice
+$a_i=s_i b\bmod N$, of determinant $N^d$. At box scale
+$T\asymp_d N^{d/(d+1)}$, a short-vector bound in the dual gives
+a positive probability that a reduced basis certifies a fundamental
+cell small compared with the box. On such addresses enumerate the
+box and keep the unit tuples with $\gcd(a_i,b)=1$ for all $i$.
+A small-prime sieve and a count of pairs sharing a larger prime give
+positive overall acceptance when each list is padded to the same
+public length \cite{commonreduced}. This samples the eligible tuples
+uniformly on the certified addresses. Each returned tuple determines
+its addresses, and no reconstruction or acceptance step reads a root
+sign. For these independent addresses any reconstruction with
+$b\le T$ succeeds with probability at most $O_d(T^{d+1}/N^d)$,
+by counting possible tuples.
+
+Dividing two supplied roots gives a root of $a_1/a_2$, fixed by those
+two marks. An independently obtained root on that third edge would
+give a factor with probability $1/2$ by comparing the two roots.
+The shared denominator supplies the two original edges and leaves
+the independent comparison open.
+
 \section{Short conic representations from a supplied root}\label{sec:signedconic}
 
 Two distinct primes can turn a modular square-root relation into an
@@ -1386,6 +1428,42 @@ native prime \cite{quinarycomponents}. For $N=3$, $k=2$ and
 $t=r=e=\lambda=1$, enumeration modulo nine gives $972$ planes
 per root, of which $324$ lift.
 
+\paragraph{Rational realization with one extra digit.}
+The liftable part of the finite law has a rational construction.
+For the minimized form $Q'$, supply an isometry $g$ modulo $N^{k+1}$
+whose determinant modulo $N$ is one global sign $\sigma\in\{1,-1\}$.
+A deterministic polynomial bit algorithm produces an exact rational
+isometry $G$ with $G=g\bmod N^k$ and with $G,G^{-1}$ integral
+at every prime dividing $N$ \cite{rationalnativelift}. The common
+sign is necessary because $\det G=\pm1$ over $\mathbb Q$.
+
+In a diagonal basis integral and invertible at $N$, write the Gram
+entries as $q_i=N^{w_i}d_i$ with $w_i\in\{0,1\}$ and $d_i$
+native units. Gcd tests partition the prime powers of $N$ according
+to diagonal sign masks on which the Cayley denominator is invertible.
+Pairs of rational reflections realize the selected local signs by
+one rational isometry $S$. For $g_0=S^{-1}g$ the finite Cayley
+parameter $(I-g_0)(I+g_0)^{-1}$ is skew-adjoint modulo $N^{k+1}$.
+When $w_i\ge w_j$, lift its $(i,j)$ entry and set the opposite entry
+to $-(q_i/q_j)$ times that lift. Dividing the skew equation loses
+at most one base-$N$ digit. The resulting rational skew-adjoint $A$
+therefore gives the required $G=S(I-A)(I+A)^{-1}$.
+
+For the signed-conic auxiliary data of \cite{quinaryprimitive},
+with $\lambda=srt$, a supplied root $X$ also gives a rational
+isotropic seed plane with kernel line $(X,1)$. Applying the above
+lift to a uniform isometry from the $(1,1)$ component at level
+$N^{k+1}$ gives a rational plane whose reduction modulo $N^k$
+is exactly uniform among the liftable planes with that kernel.
+A specified liftable plane can itself be realized: in the chart
+with first column $e_i$, normalize its second column to
+$(a,1,0,0,Nd)$. The lift condition is
+$ta^2-r+e\lambda N d^2=0\bmod N^k$. A rational point on this
+conic with first coordinate $-X\bmod N$ gives a secant of
+native-unit denominator through the prescribed residue. Its second
+intersection has the required reduction \cite{rationalnativelift}.
+These rational outputs retain the supplied binary direction.
+
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
 A per-trial cost and a per-trial success probability can be compared
@@ -1576,6 +1654,15 @@ research note, 12 December 2026.
 \emph{Finite Isometry Groups and Uniform Planes on a Minimized Quinary Form},
 research note, 12 December 2026.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/684b9f04e3d6be9a236457c76ecbf444732817ab/research/2026-12-12-004640-544616Z-hourly-2cb97c312f48/finite-isometry-components-and-uniform-planes-on-a-minimized-quinary-form.md}{Archived statement and proof}.
+
+\bibitem{rationalnativelift} Semiprime Research Project,
+\emph{Rational Realization of Liftable Finite Isometries and Isotropic Planes},
+research note, 12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/11fcec02bb5bc76e0dc5e51d1751595e9c1851ae/research/2026-12-12-005414-595659Z-hourly-35516061b3ef/rational-realization-of-liftable-native-isometries-and-isotropic-planes.md}{Archived statement and proof}.
+\bibitem{commonreduced} Semiprime Research Project,
+\emph{A Common Denominator for Independently Marked Complementary Fractions},
+research note, 12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/413cda510bad32d545e938bb128f2ed148c8c835/research/2026-12-12-010003-311575Z-hourly-73f01f5ef723/common-denominators-for-independently-marked-complementary-fractions.md}{Archived statement and proof}.
 
 \end{thebibliography}
 \end{document}
