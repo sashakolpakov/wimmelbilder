@@ -342,6 +342,21 @@ require the stated terminal procedures and a fresh private root for each genuine
 adds no fresh private signs. The outstanding quantitative question
 is the growth of $m-r_V$ per unit of work on genuine new rows.
 
+A 12 December 2026 replay checked local nonsquare witnesses for
+two written algebraic elements in constructed degree-13 number
+fields. A degree-one reduction at a good prime gives a pair of
+Legendre signs; two independent rows exclude all three nonempty
+square relations on the pair. On \(n=11{,}413\), 100 seeds produced
+97 certified fields and three direct factor exits after 1,323
+irreducibility proposals. A run on five inputs at 20 seeds each
+gave 97 fields and three exits after 1,421 proposals. The runs
+shared 20 input/seed pairs, leaving 180 distinct pairs and 175
+field certificates. A separate integer-polynomial check verified
+irreducibility by Frobenius and both local sign rows from square
+tables. This measures certificates on the specified inputs and
+chosen algebraic elements. Estimating their frequency for the
+relation source requires sampling that source itself.
+
 \subsection{A supplied cyclotomic multiple at one hidden prime}
 \label{sec:cyclotomic-split}
 
@@ -604,6 +619,83 @@ exceptional inputs on which any listed scalar-shift test in
 $R[X]/(X^r-1)$, with unit target, $r\le\exp(O(Q))$ and polynomial data
 in $N$ of these sizes, attains proper-resultant-gcd probability
 $\exp(-KQ)$ or greater for a fixed $K>0$.
+
+\subsection{Partial polynomial congruences at the same divisor}
+
+Let \(x\) be a proper divisor of \(n\) in an integer interval \(I\).
+The public data consist of moduli \(M_i\ge2\) and monic integer
+polynomials \(G_i\) of degrees \(k_i\), \(1\le i\le r\). Include the
+divisor condition as row \(M_0=n,\ G_0(X)=X\). Write
+\(a_i=\log_2 M_i\) and \(g_i=\gcd(M_i,G_i(x))\). Assign each prime
+in the union of the supports of the \(g_i\) to one of its rows.
+Write \(t_i\) for the binary logarithm of its row's assigned product,
+using the full prime powers in \(g_i\). A block of integer width
+\(W\ge2\) is sufficient if
+\[
+ \max_{\rm assignments}\sum_{i=0}^r \frac{t_i^2}{k_i a_i}
+                     \ \ge\ \log_2 W+8 .
+\]
+The algorithm reads only the polynomials, moduli, interval and width.
+The maximum is a guarantee at the unknown divisor. In particular,
+shared primes between a supplied modulus and \(n\) count once.
+For pairwise coprime \(g_i\) each row contributes
+\((\log_2 g_i)^2/(k_i a_i)\).
+
+To see the width bound, translate a block to \(0\le z<W\) and
+intersect the degree-below-\(m\) coefficient lattices defined by
+\((M_i,G_i(c+Z))^{v_i}\), where \(c\) is the block start.
+In the monic \(G_i\)-expansion the \(j\)-th digit is divisible by
+\(M_i^{(v_i-j)_+}\). Its row index is
+\(M_i^{k_i v_i(v_i+1)/2}\) for \(k_i v_i\le m\); their product
+bounds the intersection index. At \(z=x-c\) the value of every
+intersection polynomial is divisible by \(\operatorname{lcm}_i
+g_i^{v_i}\). For a fixed prime assignment the logarithm of that
+divisor is at least \(\sum_i t_i v_i\). The optimal continuous
+weights \(v_i/m=t_i/(k_i a_i)\) maximize
+\(2\sum_i t_i v_i/m-\sum_i k_i a_i(v_i/m)^2\). Try
+\(v_i=\lfloor m j_i/(k_i B_i)\rfloor\) for \(0\le j_i\le B_i\),
+where \(B_i=\lceil\sqrt{(r+1)\operatorname{bitlen}(M_i)/k_i}\rceil\).
+With \(m=16(10+\sum_i k_i\operatorname{bitlen}(M_i))^2\), rounding
+loses at most three bits in this objective. LLL on coefficients
+scaled by \(1,W,\dots,W^{m-1}\) then gives a nonzero polynomial
+whose absolute value at the root is smaller than the divisor
+forced by the assignment. Its integer zeros yield verified candidates.
+The block and profile count is
+\(O(1+|I|/W)\prod_i(1+B_i)\), with polynomial bit cost for each.
+For the degree dependence at full coprime congruences see
+\href{https://www.cits.ruhr-uni-bochum.de/imperia/md/content/may/paper/pkc2008.pdf\#page=7}{May and Ritzenhofen, Theorem 3}.
+
+For example, put \(n=pq\) with \(1/2\le q/p\le2\), and
+\(Q=(\ln n)^{1/4}(\ln(2+\ln n))^{3/4}\). Two public moduli of size
+at most \(n^4\) suffice if the first contains all but a cofactor
+of size \(\exp(O(Q))\) of \(p^2-p+1\), and the second does the same
+for \(p^2+p+1\). The two odd values are coprime to one another and
+to \(p\). The native score is \((\log_2 n)/4+O(1)\); each quadratic
+contributes at least \((\log_2 n)/8-O(Q)\). Covering the balanced
+interval therefore takes \(\exp(O(Q))\) bit work. Acquisition of
+moduli with this property remains a separate hypothesis.
+
+A direct search is available for a single modulus
+\(\lvert an^2+bn+c\rvert\), \(a\ne0\), and a quadratic
+\(G(P)=P^2+jP+1,\ j\in\{-1,0,1\}\). If the missing cofactor in
+\(G(p)\) is at most \(D\), try \(1\le u\le D\) and
+\(\lvert v\rvert\le8u(\lvert a\rvert+\lvert b\rvert+\lvert c\rvert)\).
+The identities \(p^{-1}\equiv-p-j\) and
+\(p^{-2}\equiv jp+j^2-1\bmod G(p)\) ensure that some such pair gives
+\[
+ u\{a n^2-bnP(P+j)+cP^2(jP+j^2-1)\}-v P^2G(P)=0
+ \qquad(P=p).
+\]
+Every trial has degree at most four and nonzero constant \(ua n^2\).
+Three examples selected for a small missing cofactor returned
+\(191,2861,1297\) at budgets \(13,41,43\), respectively; all 1,404
+small ordered congruence checks passed. A separate census used known
+factors to grade 5,108 row pairs and selected \(n=3713\). On this
+same input a second run generated all 48 rows
+\(M=n+s,\ 0<|s|\le8,\ G(X)=X^2+jX+1\) from \(n\) alone.
+A fixed search order returned \(47\) on pair 14, after 756
+block/profile calls at degree below eight. The selection of the
+modulus precludes an inference about the success rate on fresh inputs.
 
 \section{Arithmetic input for norm equations}\label{sec:arithmetic}
 
