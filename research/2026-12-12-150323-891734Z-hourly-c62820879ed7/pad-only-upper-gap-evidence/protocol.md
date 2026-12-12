@@ -1,0 +1,9 @@
+# Registered finite controls for the padded upper divisor gap
+
+December 12, 2026. This protocol precedes the checker and its first run. All checks use integer arithmetic and exact rational comparisons.
+
+For native moduli 9, 25, 35, 49, 55, 77 and 105, take every pad in 1, 2, 3, 4, 5, 7, 10 and every integer address below the padded modulus with reciprocal cutoff strictly smaller than the least native prime. Obtain true endpoints by direct divisor enumeration. Separately enumerate only native-multiple divisors of the form M/u for u dividing the pad, with lower sentinel zero. Check common upper endpoint, the direction of any lower-end change, the exact total variation bound at the actual rational cutoff, and the dichotomy for a changed lower endpoint. Exercise the factor-free reciprocal scan before and after its two-radius guard. Compare every candidate site's eligibility with the enumerated reference gap, including zero. Report proposal counts, missing lower endpoints, scan bounds and cases with a shared prime factor.
+
+On the same native list, take every prime pad in 2,3,5,7 strictly below the least native prime at address n-1 when the required strict reciprocal promise holds. Verify TV equals r/p. With a fixed random seed, draw 12 reference integers at the initial and terminal eligible addresses for each of the above (n,r) pairs. Preserve the seeded output digest and verify membership; distributional identities use the exhaustive checks.
+
+Finally on n=25,35,49,77, at t=n-1 and pad 2, return one bit testing 5X<n. Select the next (r,t) as (1,n-1) after a one, (3,n-2) otherwise. Return the second full integer. Compute the two-stage laws and their total variation distance exactly; compare with the sum of the two worst-case per-stage bounds. Factorizations are permitted only for direct grading. The reciprocal implementation accepts the public modulus, pad and address.

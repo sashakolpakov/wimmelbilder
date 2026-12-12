@@ -1,0 +1,9 @@
+# Author verification and final binding
+
+Public-clear, 2026-12-12. Final source `robust-terminal-gap-tests-from-padded-angular-reports.md`, 12,073 bytes, SHA-256 `8137f8967fce774def703d13eb74230a3139a70d182cb47988c2ecda58aa94ac`.
+
+The threshold is the largest proper divisor, including on repeated-prime inputs. At each random nearby query the update uses the queried integer, not the center. The bracket contraction and work cap apply even to incorrect answers; on all-correct paths the final interval isolates a unique multiple of the known multiplier. The per-input promise allows the deterministic multiplier n^a without knowing its factorization. In the pooled version the auxiliary prime is sampled once, then the proof conditions on it, unions all adaptive-round bounds, and only afterward averages over the initial prime law. No uniform-posterior claim is used. Weighted raw-call errors incur the explicitly charged amplification factor.
+
+The standard-library controls were registered before their respective executions. They use exact rational comparisons and known factors solely for grading. The frozen output is `results.json`, 1,596 bytes, SHA-256 `a5fcac135ea6232af2de64d5fddf13c01034e424830614a1de8899f94d4547be`. It includes 1,054 directly enumerated mismatch identities, 42 padded exact-classifier paths, 558 final-multiple bracket checks and 55,364 strict reciprocal tests. The pooled addition checks finite inventory inequalities, not a density theorem for a concrete supplier. No supplier or large-input factorization experiment is implemented.
+
+The parent and conductor independently whole-read the proof, and conductor replayed the final checker byte-for-byte. Conductor's final receipt is recorded separately in this directory. The final manuscript explicitly distinguishes the fixed-power exceptional-set contract from the weaker N/B failures of the public positive classifier.
