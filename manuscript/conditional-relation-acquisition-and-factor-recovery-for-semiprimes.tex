@@ -1083,6 +1083,79 @@ give a factor with probability $1/2$ by comparing the two roots.
 The shared denominator supplies the two original edges and leaves
 the independent comparison open.
 
+\subsection{A cyclic elliptic reading at its own seed}
+
+Let $L=\lceil\log_2(2N)\rceil$. After trial division through $L^3$
+and a fixed constant, and the usual primality and perfect-power tests,
+consider a residual $N$ with at least two distinct prime divisors.
+Draw two independent uniform unit-coordinate circle points $(x,y),(x',z)$
+modulo $N$. Set $c=x'/x$ and
+\[
+ E_c:\ V^2=U(U-1)(U-c^2),\qquad P=(c^2x^2,c^2xyz).
+\]
+Test that $c^2-1$ is a unit and that $[3]P,[4]P$ reduce to nonidentity
+points at every prime of $N$. A proper gcd splits $N$.
+
+Take $Q=[k]P$ with $k$ uniform modulo $n=\operatorname{ord}(P)$.
+The tangent at $Q$ and the chord through $P,[2]Q$ supply the three
+signed roots at address $U(P+[2]Q)/c^2$ on the chart where the
+denominators and roots are units \cite{cyclicseed}. Condition on this
+chart and on the address being the original $x^2$. The requested
+output is just the signed root of $1-x^2$ in the $y$ coordinate.
+At each prime power, the ordinate of $P+[2]Q$ now equals one of the
+two signs of $V(P)$. Equality of the points would force $[2]Q=O$,
+outside the chart. The condition is therefore exactly
+$[2](Q+P)=O$. One possible output, $-y$, is public.
+For even $n$ the two equiprobable scalar choices differ by $n/2$.
+Unconditioned uniform scalar draws hit this chart and address with
+probability $\gcd(2,n)/n$.
+
+With absolute positive probability over the public seeds, the two
+$y$ outputs agree modulo one prime and are negatives modulo another.
+The local proof counts a positive proportion of parameters $c$ for
+which the two-primary subgroup is $C_4\times C_2$ and the seed has two
+possible two-primary components with comparable probabilities.
+Distinct local components can give different sign changes under
+translation by $[n/2]P$. If another prime has larger two-adic order
+in $P$, that translation vanishes at the two selected primes and
+is nonzero at a prime of maximal depth. Swapping the two circles
+interchanges the $y,z$ sign changes, giving the bound for the fixed
+$y$ coordinate. The reduction kernels at odd prime powers have odd
+order \cite{cyclicseed}.
+
+A conditional sampler within total variation $1/2-\eta$ on every
+admitted seed therefore yields a verified split in $O(1/\eta)$
+expected calls. Alternatively, if the conditional mean of the
+canonical representative is known within $\Delta$, twice this estimate
+minus the known representative locates the other root within
+$2\Delta$. Monic quadratic small-root recovery costs
+$(1+\Delta/\sqrt N)\operatorname{poly}(L)$ by subdividing the interval.
+The conditional means of its $O(L)$ individual bits also suffice at
+any fixed additive error below $1/4$. Given the factorization, point
+counting and repeated doubling give the exact law in polynomial bit
+work. Acquiring any of these conditioned readings on unfactored inputs
+remains open at the target cost \cite{cyclicseed}.
+
+At a sufficiently large prime $p\mid N$, write $\ell=\log p$ and
+$q_p=\ell^{1/4}(\log\ell)^{3/4}$. Fix $B,D>0$. Prepare a bank of
+nonzero integer scalars with total binary length at most $\exp(Dq_p)$
+before the fresh circle draw. With probability at least
+$1-\exp(-Bq_p)$, every scalar $t$ in the bank simultaneously satisfies
+\[
+  \operatorname{ord}_{E_c(\mathbb F_p)}([t]P)
+       \ge p\exp\bigl(-C_{B,D}\sqrt{\ell\log\ell}\bigr).
+\]
+The bank may depend on $p$ and earlier independent trials. The bound
+charges its full list even if the current draw determines which entry
+to use \cite{seedorders}. For a different reading, let
+$m=\operatorname{ord}([2]P)\le N^3$. The raw number of accepted
+seed returns for $0\le k<K$ is $C(K)=\lfloor K/m\rfloor$.
+A single estimate $\widetilde C$ within one of $C(K)$ at the first
+dyadic $K\ge16N^6$ determines $m$ by rounding $K/\widetilde C$.
+Then $[m]P$ gives the translation between the two scalar choices
+when $n$ is even. No efficient supplier for this count is known
+\cite{seedorders}.
+
 \section{Short conic representations from a supplied root}\label{sec:signedconic}
 
 Two distinct primes can turn a modular square-root relation into an
@@ -1664,5 +1737,13 @@ research note, 12 December 2026.
 research note, 12 December 2026.
 \href{https://github.com/sashakolpakov/wimmelbilder/blob/413cda510bad32d545e938bb128f2ed148c8c835/research/2026-12-12-010003-311575Z-hourly-73f01f5ef723/common-denominators-for-independently-marked-complementary-fractions.md}{Archived statement and proof}.
 
+\bibitem{cyclicseed} Semiprime Research Project,
+\emph{Factoring from a cyclic elliptic reading at its own seed},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/728a6706514ec476a3fcddcf2b05dc41466dcd21/research/2026-12-12-011702-281323Z-hourly-bfff26a60ec5/factoring-from-a-cyclic-elliptic-reading-at-its-own-seed.md}{Archived source and proof}.
+\bibitem{seedorders} Semiprime Research Project,
+\emph{Prepared scalar multiples and elliptic seed return counts},
+12 December 2026.
+\href{https://github.com/sashakolpakov/wimmelbilder/blob/8266334085115a2191b368a6cb9c87c03e907c4a/research/2026-12-12-012001-127235Z-hourly-f605edb469f3/prepared-scalar-multiples-and-elliptic-seed-return-counts.md}{Archived source and proof}.
 \end{thebibliography}
 \end{document}
