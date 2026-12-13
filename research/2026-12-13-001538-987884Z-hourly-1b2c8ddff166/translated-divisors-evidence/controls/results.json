@@ -1,0 +1,342 @@
+{
+  "counts": {
+    "exact_fourier_modes": 346,
+    "integer_and_orthogonal_projection_cases": 72,
+    "public_factor": 12956,
+    "public_gcd_calls": 13474,
+    "public_no_relation": 48,
+    "public_vector_calls": 13016,
+    "public_zero": 12,
+    "short_vectors_checked": 133284,
+    "signed_minimal_rectangles": 12596,
+    "smith_form_checks": 18
+  },
+  "fixtures": [
+    {
+      "axis_count": 7,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 8,
+      "minimal_vectors": 60,
+      "n": 15,
+      "opposite_zero_one_mixed_sites": [
+        6,
+        10
+      ],
+      "reference_primes": [
+        3,
+        5
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 32,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 60,
+        "opposite_zero_one_factor": 1
+      }
+    },
+    {
+      "axis_count": 9,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 12,
+      "minimal_vectors": 126,
+      "n": 21,
+      "opposite_zero_one_mixed_sites": [
+        15,
+        7
+      ],
+      "reference_primes": [
+        3,
+        7
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 31,
+        "arbitrary_zero_total_no_relation": 1,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 126,
+        "opposite_zero_one_factor": 1
+      }
+    },
+    {
+      "axis_count": 11,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 24,
+      "minimal_vectors": 420,
+      "n": 35,
+      "opposite_zero_one_mixed_sites": [
+        15,
+        21
+      ],
+      "reference_primes": [
+        5,
+        7
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 30,
+        "arbitrary_zero_total_no_relation": 2,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 420,
+        "opposite_zero_one_factor": 1
+      }
+    },
+    {
+      "axis_count": 15,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 40,
+      "minimal_vectors": 1100,
+      "n": 55,
+      "opposite_zero_one_mixed_sites": [
+        45,
+        11
+      ],
+      "reference_primes": [
+        5,
+        11
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 24,
+        "arbitrary_zero_total_no_relation": 8,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 1100,
+        "opposite_zero_one_factor": 1
+      }
+    },
+    {
+      "axis_count": 17,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 60,
+      "minimal_vectors": 2310,
+      "n": 77,
+      "opposite_zero_one_mixed_sites": [
+        56,
+        22
+      ],
+      "reference_primes": [
+        7,
+        11
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 23,
+        "arbitrary_zero_total_no_relation": 9,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 2310,
+        "opposite_zero_one_factor": 1
+      }
+    },
+    {
+      "axis_count": 23,
+      "divisor_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "kernel_rank": 120,
+      "minimal_vectors": 8580,
+      "n": 143,
+      "opposite_zero_one_mixed_sites": [
+        66,
+        78
+      ],
+      "reference_primes": [
+        11,
+        13
+      ],
+      "row_column_smith": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "vector_outcomes": {
+        "arbitrary_zero_total_factor": 22,
+        "arbitrary_zero_total_no_relation": 10,
+        "explicit_certificate_no_relation": 3,
+        "explicit_certificate_zero": 2,
+        "long_relation_factor": 32,
+        "minimal_factor": 8580,
+        "opposite_zero_one_factor": 1
+      }
+    }
+  ],
+  "scope": "integer lattice/reference grading and public supplied-vector gcd only"
+}

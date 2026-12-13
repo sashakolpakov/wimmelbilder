@@ -1,0 +1,142 @@
+{
+  "exhaustive_n15": {
+    "nonzero_relations": 60,
+    "tested": 25960
+  },
+  "squarefree_cases": [
+    {
+      "completions": [
+        [
+          15,
+          91
+        ],
+        [
+          21,
+          85
+        ],
+        [
+          36,
+          70
+        ]
+      ],
+      "n": 105,
+      "tested_pairs": 5253
+    },
+    {
+      "completions": [
+        [
+          210,
+          946
+        ],
+        [
+          231,
+          925
+        ],
+        [
+          330,
+          826
+        ],
+        [
+          385,
+          771
+        ],
+        [
+          441,
+          715
+        ],
+        [
+          540,
+          616
+        ],
+        [
+          561,
+          595
+        ]
+      ],
+      "n": 1155,
+      "tested_pairs": 664128
+    }
+  ],
+  "two_prime_cases": [
+    {
+      "anchor_support": [
+        0,
+        1,
+        6,
+        10
+      ],
+      "fourier_residual_below_1e-10": true,
+      "log_factorization_error_below_1e-10": true,
+      "n": 15,
+      "proper_gcds_for_every_word": [
+        3,
+        5
+      ],
+      "signed_rectangles": 60
+    },
+    {
+      "anchor_support": [
+        0,
+        1,
+        7,
+        15
+      ],
+      "fourier_residual_below_1e-10": true,
+      "log_factorization_error_below_1e-10": true,
+      "n": 21,
+      "proper_gcds_for_every_word": [
+        3,
+        7
+      ],
+      "signed_rectangles": 126
+    },
+    {
+      "anchor_support": [
+        0,
+        1,
+        15,
+        21
+      ],
+      "fourier_residual_below_1e-10": true,
+      "log_factorization_error_below_1e-10": true,
+      "n": 35,
+      "proper_gcds_for_every_word": [
+        5,
+        7
+      ],
+      "signed_rectangles": 420
+    },
+    {
+      "anchor_support": [
+        0,
+        1,
+        11,
+        45
+      ],
+      "fourier_residual_below_1e-10": true,
+      "log_factorization_error_below_1e-10": true,
+      "n": 55,
+      "proper_gcds_for_every_word": [
+        5,
+        11
+      ],
+      "signed_rectangles": 1100
+    },
+    {
+      "anchor_support": [
+        0,
+        1,
+        22,
+        56
+      ],
+      "fourier_residual_below_1e-10": true,
+      "log_factorization_error_below_1e-10": true,
+      "n": 77,
+      "proper_gcds_for_every_word": [
+        7,
+        11
+      ],
+      "signed_rectangles": 2310
+    }
+  ]
+}
