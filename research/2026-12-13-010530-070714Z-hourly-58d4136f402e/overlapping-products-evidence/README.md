@@ -1,0 +1,13 @@
+# Exact shared-label product: evidence and scope
+
+Run `python3 -B check.py` in this directory, using the Python standard library. Two final executions agreed byte-for-byte. Expected output SHA-256: `5f0e2b1ac4ccae69cc2959f8ebb9fa06926e6c6e5f9119edb631fefad0b3f4f9`.
+
+The source is `exact-shared-label-products-of-overlapping-projected-intervals.md`. It proves an actual shared-site law proportional to `(Pi 1_I)^2 (Pi 1_J)^2`, not an independent pair of physical outputs. Its hypothesis is the public quantitative condition `W/max(V_I,V_J)>=c`, where `W=E[(1_I-alpha)^2(1_J-beta)^2]`. The algorithm's expected work is polynomial in the binary input and numerical `1/c`. Equal-length one-step shifts with length at least two and at most half the modulus have `c>=1/16`. Arbitrary starts, unit strides and unequal lengths use the computed value of c. Disjoint singleton controls deliberately have c of order n^-2 and do not support a polynomial-in-log-n conclusion.
+
+The public `sample(n,I,J,rng,...)` interface has no prime-factor argument. It computes the overlap by Euclidean floor sums, draws its unprojected product proposal by exact rational rejection, and tests fresh trial candidates. It retains one site and one binary ticket across cleared stages. A factor discovered by that actual trial search enables the direct or residual law. Reference factors occur separately in `check.py`; the operational cache is populated only after an actual search succeeds, and is never consulted on a clear branch.
+
+The executable's known-factor terminal is a deliberately finite enumerative reference. It lists the circle after discovery of a divisor. It is not an implementation of the theorem's at-most-five-dimensional exact prefix terminal. All numerical law comparisons and acceptance decisions are integer or Fraction arithmetic. There are no floating-point acceptance tolerances.
+
+Registered results: 320 public intersection counts, 145,144 independently graded native sites, 1,139,436 cutoff-site pointwise/minorization/monotonicity checks and 44 full lower/residual mass grades. The 640 seeded operational draws returned 401 clear sites, 111 residual sites and 128 initial-factor/direct sites. Every returned sign agreed with the independent native table; no zero-state fixture occurred. The draw transcript digest is `68eb5d6c30bac371c89b20064772bbdb23ae0f69bc06de0bc68f9934cbe469a6`.
+
+All files listed in `manifest.json` are public-clear. The duplicate `replay.json` is excluded from the publication inventory. The protocol was written before execution; there were no failed assertions or changes to its fixture menu. The regression supplies exact finite forward checks, not a factoring benchmark or a conditional sampler after deleting the overlap.

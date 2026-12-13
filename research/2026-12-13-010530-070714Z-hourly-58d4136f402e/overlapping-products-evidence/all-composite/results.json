@@ -1,0 +1,786 @@
+{
+  "cases": [
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        107,
+        378
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 1
+      },
+      "n": 9,
+      "reference_factors": {
+        "3": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        67,
+        270
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 1
+      },
+      "n": 9,
+      "reference_factors": {
+        "3": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        11377,
+        28750
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 1
+      },
+      "n": 25,
+      "reference_factors": {
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        321,
+        1250
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 1
+      },
+      "n": 25,
+      "reference_factors": {
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        25439,
+        58050
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 45,
+      "reference_factors": {
+        "3": 2,
+        "5": 1
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        823,
+        2700
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 45,
+      "reference_factors": {
+        "3": 2,
+        "5": 1
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        126409,
+        273750
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 75,
+      "reference_factors": {
+        "3": 1,
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        1479,
+        4375
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 75,
+      "reference_factors": {
+        "3": 1,
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        119193,
+        252350
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 5
+      },
+      "n": 105,
+      "reference_factors": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        13019,
+        36750
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 5
+      },
+      "n": 105,
+      "reference_factors": {
+        "3": 1,
+        "5": 1,
+        "7": 1
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        3664259,
+        7526250
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 225,
+      "reference_factors": {
+        "3": 2,
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        140227,
+        371250
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 16,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 3
+      },
+      "n": 225,
+      "reference_factors": {
+        "3": 2,
+        "5": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        364060622263927,
+        728182427473690
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 64,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 7
+      },
+      "n": 71407,
+      "reference_factors": {
+        "7": 1,
+        "101": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        364009642521051,
+        910189792144745
+      ],
+      "completion": "prime-power-remainder",
+      "draws": {
+        "clear": 0,
+        "direct": 64,
+        "residual": 0,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 0,
+        "residual_attempts": 1,
+        "ticket_bits": 0,
+        "trial": 7
+      },
+      "n": 71407,
+      "reference_factors": {
+        "7": 1,
+        "101": 2
+      },
+      "stages": []
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        3376647494169,
+        6754593435326
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 42,
+        "direct": 0,
+        "residual": 22,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 8,
+        "residual_attempts": 11,
+        "ticket_bits": 8,
+        "trial": 101
+      },
+      "n": 31209,
+      "reference_factors": {
+        "3": 1,
+        "101": 1,
+        "103": 1
+      },
+      "stages": [
+        {
+          "R": 32,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            59910786802298561365535,
+            107074644746513959436544
+          ],
+          "unresolved": 10403
+        },
+        {
+          "R": 64,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            457319890104302570469215,
+            1329570872181202816041984
+          ],
+          "unresolved": 10403
+        }
+      ]
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        10126697245667,
+        25327290378270
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 44,
+        "direct": 0,
+        "residual": 20,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 9,
+        "residual_attempts": 12,
+        "ticket_bits": 9,
+        "trial": 101
+      },
+      "n": 31209,
+      "reference_factors": {
+        "3": 1,
+        "101": 1,
+        "103": 1
+      },
+      "stages": [
+        {
+          "R": 32,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            59892747659663569396415,
+            107040342223833168939264
+          ],
+          "unresolved": 10403
+        },
+        {
+          "R": 64,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            457183035825911283831455,
+            1329144929745375131771904
+          ],
+          "unresolved": 10403
+        }
+      ]
+    },
+    {
+      "I": [
+        0,
+        1,
+        2
+      ],
+      "J": [
+        1,
+        1,
+        2
+      ],
+      "c": [
+        2779022037278791,
+        5558208537789906
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 60,
+        "direct": 0,
+        "residual": 4,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 8,
+        "residual_attempts": 44,
+        "ticket_bits": 12,
+        "trial": 257
+      },
+      "n": 202773,
+      "reference_factors": {
+        "3": 1,
+        "257": 1,
+        "263": 1
+      },
+      "stages": [
+        {
+          "R": 32,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            106786081815503719716798863,
+            190854290138283524169494784
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 64,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            815134333178832933512788175,
+            2369882296592382263837082624
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 128,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            6363123512626593300112589135,
+            32967157382253709154502119424
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 256,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            50270551286493040908732545615,
+            489944168817211393601334165504
+          ],
+          "unresolved": 67591
+        }
+      ]
+    },
+    {
+      "I": [
+        0,
+        1,
+        5
+      ],
+      "J": [
+        2,
+        2,
+        4
+      ],
+      "c": [
+        185258999353849,
+        463177192000904
+      ],
+      "completion": "prime-remainder",
+      "draws": {
+        "clear": 55,
+        "direct": 0,
+        "residual": 9,
+        "zero": 0
+      },
+      "maxima": {
+        "q_attempts": 10,
+        "residual_attempts": 45,
+        "ticket_bits": 7,
+        "trial": 257
+      },
+      "n": 202773,
+      "reference_factors": {
+        "3": 1,
+        "257": 1,
+        "263": 1
+      },
+      "stages": [
+        {
+          "R": 32,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            106781131815347983313122991,
+            190844878193352671214608640
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 64,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            815096774911844436785321231,
+            2369765426273921150955095040
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 128,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            12028036370588500508255711,
+            62316694920278423253749760
+          ],
+          "unresolved": 67591
+        },
+        {
+          "R": 256,
+          "known_primes": [
+            3
+          ],
+          "rho": [
+            139247219062941289679955959,
+            1357119133819396773081661440
+          ],
+          "unresolved": 67591
+        }
+      ]
+    }
+  ],
+  "draw_digest": "a857195b666177832ff897ebc86af7f21e8d23908b95899116ff658f78011012",
+  "protocol": "registered all-composite supplement",
+  "scope": "Prime-base projection at repeated powers; <2^64 primality and enumerative finite terminal.",
+  "totals": {
+    "clear": 201,
+    "clear_after_small_factor": 201,
+    "cutoff_sites": 1747020,
+    "direct": 320,
+    "draws": 576,
+    "incomplete_stages": 12,
+    "native_sites": 611746,
+    "residual": 55,
+    "zero": 0
+  }
+}

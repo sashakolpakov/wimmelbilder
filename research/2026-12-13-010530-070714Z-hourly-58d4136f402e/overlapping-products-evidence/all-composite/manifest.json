@@ -1,0 +1,40 @@
+{
+  "dependency": {
+    "bytes": 7146,
+    "path": "/tmp/20261213-overlapping-projected-products/sampler.py",
+    "sha256": "2e3e73ab0b0336054b819aa164c6dfa911f2b0343b2285228ea6cd211fcd7ba1"
+  },
+  "excluded": [
+    "replay.json"
+  ],
+  "files": [
+    {
+      "bytes": 2299,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/protocol.md",
+      "sha256": "822449bcc8cd075fa8d1e314b744bcf68d6a90ee69a8f5c851cde98b08326866"
+    },
+    {
+      "bytes": 4673,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/sampler_all.py",
+      "sha256": "9a4c7f696b53bb27bfca7ed49ab82b8a9d0d9c23ec34a4902ffc9b03f705a07d"
+    },
+    {
+      "bytes": 4214,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/check_all.py",
+      "sha256": "e1dfe8be12e2d0c9d4de54af0acb7f53d36155c6ce8c0aae85b41bd5c38863e7"
+    },
+    {
+      "bytes": 13558,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/results.json",
+      "sha256": "db20d8fec17f3badfa1ad20ca22602a8e132cce5d631ed8b61451afdf9eac6bb"
+    },
+    {
+      "bytes": 2621,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/README.md",
+      "sha256": "7cab1b85d3194f10b10197f2d64150e8c6f2553b125ad6b3081821cef7aac869"
+    }
+  ],
+  "public_clear": true,
+  "replay": "python3 -B check_all.py",
+  "scope": "all odd composites in the proof; finite executable primality below2^64; native factors used only for grading or after actual discovery"
+}

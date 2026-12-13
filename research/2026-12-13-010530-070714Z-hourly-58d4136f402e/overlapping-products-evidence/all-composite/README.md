@@ -1,0 +1,13 @@
+# All-odd-composite supplement
+
+Run `python3 -B check_all.py` in this subdirectory. It imports the unchanged public proposal and ticket implementation from `../sampler.py`; preserve that relative layout. The Python standard library suffices. Two final replays matched byte-for-byte, SHA-256 `db20d8fec17f3badfa1ad20ca22602a8e132cce5d631ed8b61451afdf9eac6bb`.
+
+The operational interface receives the modulus and two public arithmetic intervals, with no reference factorization. It strips discovered primes fully, then tests the remaining cofactor for primality or a prime power with prime root. While incomplete, it keeps the original site and ticket and the current global cutoff. Thus a previously found small factor does not trigger or restart the residual law. The stopping stage is completion of the whole factorization.
+
+The 18 profiles include pure powers, nonsquarefree mixed inputs, three prime bases, forced completion after stripping to a prime-power remainder, unequal interval lengths and different strides. Exact results: 611,746 native physical sites, 1,747,020 cutoff-site inequalities, and 12 independent incomplete-stage guards. Among 576 seeded draws, 201 cleared after finding a small factor but before full factorization, 55 used the residual law and 320 used the initial direct law. All returned signs matched the separate reference. There were no zero-state fixtures or failed assertions. The maximum observed trial candidate was 257, public proposal rejections 10, residual proposals 45 and ticket bits 12. The draw digest is `a857195b666177832ff897ebc86af7f21e8d23908b95899116ff658f78011012`.
+
+These finite controls use deterministic Miller-Rabin for the explicitly restricted input range below 2^64, with the standard seven-base set written in the code, and exact integer-root power tests. The theorem substitutes deterministic polynomial-time primality for arbitrary bit lengths. Once actual factors are found the finite reference terminal enumerates the physical circle. It does not implement the at-most-five-dimensional prefix counter used by the proof. Native row grading uses distinct prime bases, including at repeated powers.
+
+The earlier semiprime code, protocol, results and manifest were preserved. Its frozen manuscript bytes are now also stored as `../base-source.md` (SHA-256 `8b69f5ce3305dfa0bec4819a51759a9ad6fbb99335bf8aa0d35a9fb368f962dd`). The old manifest's workspace source path is historical; the final release manifest binds the new all-composite workspace source separately.
+
+All listed evidence is public-clear. The duplicate `replay.json` is not needed for the archive.

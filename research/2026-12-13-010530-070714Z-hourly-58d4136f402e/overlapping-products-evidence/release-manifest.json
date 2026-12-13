@@ -1,0 +1,85 @@
+{
+  "excluded": [
+    "replay.json",
+    "all-composite/replay.json"
+  ],
+  "files": [
+    {
+      "bytes": 2974,
+      "path": "/tmp/20261213-overlapping-projected-products/protocol.md",
+      "sha256": "ea8ad649915b044454075772c0ebc4f57379efbcffd07d0182413ef8aba4b9ab"
+    },
+    {
+      "bytes": 7146,
+      "path": "/tmp/20261213-overlapping-projected-products/sampler.py",
+      "sha256": "2e3e73ab0b0336054b819aa164c6dfa911f2b0343b2285228ea6cd211fcd7ba1"
+    },
+    {
+      "bytes": 5701,
+      "path": "/tmp/20261213-overlapping-projected-products/check.py",
+      "sha256": "ead20abd970f244eaa1743a2574027f1be3303c61d4ac8aea1a13b3a48ce8130"
+    },
+    {
+      "bytes": 14601,
+      "path": "/tmp/20261213-overlapping-projected-products/results.json",
+      "sha256": "5f0e2b1ac4ccae69cc2959f8ebb9fa06926e6c6e5f9119edb631fefad0b3f4f9"
+    },
+    {
+      "bytes": 2752,
+      "path": "/tmp/20261213-overlapping-projected-products/README.md",
+      "sha256": "764c18a5b41a7c4856e1e5628e70c4c7930d1ddf5fa7069342519b7eabb696ce"
+    },
+    {
+      "bytes": 1455,
+      "path": "/tmp/20261213-overlapping-projected-products/manifest.json",
+      "sha256": "312db9de68f991cc296347aa335873c6fb170d931f97ec7c85f500ffb0025433"
+    },
+    {
+      "bytes": 11335,
+      "path": "/tmp/20261213-overlapping-projected-products/base-source.md",
+      "sha256": "8b69f5ce3305dfa0bec4819a51759a9ad6fbb99335bf8aa0d35a9fb368f962dd"
+    },
+    {
+      "bytes": 2299,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/protocol.md",
+      "sha256": "822449bcc8cd075fa8d1e314b744bcf68d6a90ee69a8f5c851cde98b08326866"
+    },
+    {
+      "bytes": 4673,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/sampler_all.py",
+      "sha256": "9a4c7f696b53bb27bfca7ed49ab82b8a9d0d9c23ec34a4902ffc9b03f705a07d"
+    },
+    {
+      "bytes": 4214,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/check_all.py",
+      "sha256": "e1dfe8be12e2d0c9d4de54af0acb7f53d36155c6ce8c0aae85b41bd5c38863e7"
+    },
+    {
+      "bytes": 13558,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/results.json",
+      "sha256": "db20d8fec17f3badfa1ad20ca22602a8e132cce5d631ed8b61451afdf9eac6bb"
+    },
+    {
+      "bytes": 2621,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/README.md",
+      "sha256": "7cab1b85d3194f10b10197f2d64150e8c6f2553b125ad6b3081821cef7aac869"
+    },
+    {
+      "bytes": 1494,
+      "path": "/tmp/20261213-overlapping-projected-products/all-composite/manifest.json",
+      "sha256": "1085175c2fe4f922c93b5f72114db245cca50933451af3730498b24d31e42923"
+    }
+  ],
+  "historical_source": "Original semiprime source preserved as base-source.md; old manifest workspace pointer is historical.",
+  "public_clear": true,
+  "replays": [
+    "python3 -B check.py",
+    "cd all-composite && python3 -B check_all.py"
+  ],
+  "scope": "Exact shared-label product sampler at all odd composites, quantitative public overlap; finite post-factor terminal enumerates. Preserve all-composite subdirectory for imports.",
+  "source": {
+    "bytes": 15375,
+    "path": "/Users/sasha/rumor/exact-shared-label-products-of-overlapping-projected-intervals.md",
+    "sha256": "e71cc18f4b47f6691f8e4af3262a9570a083bb00a890736b714c1012c3f4613d"
+  }
+}
