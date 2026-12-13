@@ -1,0 +1,38 @@
+{
+  "title": "Research archive, 13 December 2026 at 00:09 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-13T00:09:39.099768+00:00",
+  "base_commit": "f076574cbbd42eb29fbbc38d0c4a7358eaa0a0ee",
+  "previous_snapshot": "../2026-12-13-000310-444674Z-hourly-c3ad690a3864/README.md",
+  "previous_cutoff_utc": "2026-12-13T00:03:10.444674+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 2126,
+  "previously_archived_paths_with_new_current_bytes": [
+    "direct-fourier-band-sums-for-idempotent-harmonics.md"
+  ],
+  "new_source_count": 2,
+  "new_source_bytes": 29022,
+  "files": [
+    {
+      "relative_path": "direct-fourier-band-sums-for-idempotent-harmonics.md",
+      "title": "Fourier bands and algebraic masks for the idempotents of a composite",
+      "bytes": 21844,
+      "sha256": "36ec63dd4de60359a5c6a16a364e99b77b465c0d7ac72ca773ce37a6d4e97fd9",
+      "status": "updated",
+      "previous_sha256": "a30334e48a2cd9da5432b95ce843a52059a8b0cb54e4fdfa47b69d4e2d7009d7",
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "jacobi-selected-frequencies-in-the-smooth-idempotent-spectrum.md",
+      "title": "Jacobi-selected frequencies in the smooth idempotent spectrum",
+      "bytes": 7178,
+      "sha256": "33b02bfcb505b845319feb37bd89e36456bb7f70add5ecb5e3c5883e786356b9",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": []
+}
