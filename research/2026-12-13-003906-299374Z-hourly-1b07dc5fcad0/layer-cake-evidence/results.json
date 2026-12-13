@@ -1,0 +1,1230 @@
+{
+  "counts": {
+    "large_height_complex_profiles": 96,
+    "monotone_profile_checks": 288,
+    "prefix_gram_checks": 49920,
+    "whole_space_gram_inequalities": 96
+  },
+  "entangled": {
+    "actual_retention": [
+      16803597297786110,
+      17029801330697247
+    ],
+    "coefficient_tensor": [
+      1,
+      2,
+      3,
+      -1
+    ],
+    "dimensions": [
+      2,
+      2
+    ],
+    "guaranteed_retention": [
+      69419,
+      224939
+    ]
+  },
+  "scope": "exact known-native-field theorem regression, no projection acquisition",
+  "sharpness": [
+    {
+      "centered_loss_fraction": [
+        1,
+        1
+      ],
+      "centered_sign_pieces": 14,
+      "n": 35,
+      "p": 5,
+      "q": 7,
+      "singleton_pieces": 7,
+      "uncentered_row_ratio": [
+        28,
+        5
+      ]
+    },
+    {
+      "centered_loss_fraction": [
+        1,
+        1
+      ],
+      "centered_sign_pieces": 26,
+      "n": 143,
+      "p": 11,
+      "q": 13,
+      "singleton_pieces": 13,
+      "uncentered_row_ratio": [
+        130,
+        11
+      ]
+    },
+    {
+      "centered_loss_fraction": [
+        1,
+        1
+      ],
+      "centered_sign_pieces": 38,
+      "n": 323,
+      "p": 17,
+      "q": 19,
+      "singleton_pieces": 19,
+      "uncentered_row_ratio": [
+        304,
+        17
+      ]
+    }
+  ],
+  "spaces": [
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        12,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        24,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        48,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        72,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        24,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        48,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        96,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        144,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        36,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        72,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        144,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        216,
+        35
+      ],
+      "n": 35,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        8,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        32,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        16,
+        15
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        32,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        64,
+        45
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        32,
+        15
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        8,
+        15
+      ],
+      "n": 45,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        16,
+        15
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        32,
+        15
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        16,
+        5
+      ],
+      "n": 45,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        8,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        32,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        16,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        32,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        64,
+        75
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        32,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        8,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        16,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        32,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        48,
+        25
+      ],
+      "n": 75,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        1,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        2,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        4,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        6,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        2,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        4,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        8,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": false,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        12,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        3,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        6,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        12,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        18,
+        7
+      ],
+      "n": 105,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        24,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        48,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        96,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        144,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        48,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        96,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        192,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        288,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        72,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        144,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        288,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        432,
+        143
+      ],
+      "n": 143,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        8,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        32,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        16,
+        75
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        16,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        32,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        64,
+        225
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        32,
+        75
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        8,
+        75
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        16,
+        75
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        32,
+        75
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        16,
+        25
+      ],
+      "n": 225,
+      "nontrivial_bound": true,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        23,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        46,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        92,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        138,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        46,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        92,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        184,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        276,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        69,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        138,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        276,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        414,
+        385
+      ],
+      "n": 385,
+      "nontrivial_bound": false,
+      "piece_bound": 18
+    },
+    {
+      "K": 1,
+      "degree": 0,
+      "dimension": 1,
+      "loss_bound": [
+        24,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 1
+    },
+    {
+      "K": 1,
+      "degree": 1,
+      "dimension": 2,
+      "loss_bound": [
+        48,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 1,
+      "degree": 2,
+      "dimension": 3,
+      "loss_bound": [
+        96,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 1,
+      "degree": 3,
+      "dimension": 4,
+      "loss_bound": [
+        144,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 2,
+      "degree": 0,
+      "dimension": 2,
+      "loss_bound": [
+        48,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 2
+    },
+    {
+      "K": 2,
+      "degree": 1,
+      "dimension": 4,
+      "loss_bound": [
+        96,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 4
+    },
+    {
+      "K": 2,
+      "degree": 2,
+      "dimension": 6,
+      "loss_bound": [
+        192,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 8
+    },
+    {
+      "K": 2,
+      "degree": 3,
+      "dimension": 8,
+      "loss_bound": [
+        288,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 0,
+      "dimension": 3,
+      "loss_bound": [
+        72,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 3
+    },
+    {
+      "K": 3,
+      "degree": 1,
+      "dimension": 6,
+      "loss_bound": [
+        144,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 6
+    },
+    {
+      "K": 3,
+      "degree": 2,
+      "dimension": 9,
+      "loss_bound": [
+        288,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 12
+    },
+    {
+      "K": 3,
+      "degree": 3,
+      "dimension": 12,
+      "loss_bound": [
+        432,
+        1573
+      ],
+      "n": 1573,
+      "nontrivial_bound": true,
+      "piece_bound": 18
+    }
+  ]
+}

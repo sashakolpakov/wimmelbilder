@@ -1,0 +1,48 @@
+{
+  "evidence": [
+    {
+      "bytes": 2531,
+      "path": "/tmp/20261213-projected-monotone-relations/protocol.md",
+      "sha256": "03a361541d1ba9ef9d4990da30df627b31c52601c6ab8738975cd630a2ae8378"
+    },
+    {
+      "bytes": 6554,
+      "path": "/tmp/20261213-projected-monotone-relations/check.py",
+      "sha256": "dd91c32ec9ab13cb25c715db0eba893e2db9235933236fdf443a78c0b5f6ec7d"
+    },
+    {
+      "bytes": 19936,
+      "path": "/tmp/20261213-projected-monotone-relations/results.json",
+      "sha256": "c6181d96ed44fa33e65f13e9af5e322dff204a73b916f5f265972dcfe848573b"
+    },
+    {
+      "bytes": 3505,
+      "path": "/tmp/20261213-projected-monotone-relations/README.md",
+      "sha256": "c97c418fc9fe0f2c60daf715c04a05ea59013f4f1f941a6e6b3cad20dfd1d01c"
+    },
+    {
+      "bytes": 717,
+      "path": "/tmp/20261213-projected-monotone-relations/manifest.json",
+      "sha256": "16a21745ff2c68b58c9f2879be5b977b7094bfd15a77f1d356def17e19c12b25"
+    },
+    {
+      "bytes": 1159,
+      "path": "/tmp/20261213-projected-monotone-relations/conductor-independent-code-review.md",
+      "sha256": "2153776f7c7e8375a1b646fa92b4324c9c5dcc4a3867b94ee1ef2e475ffeee8d"
+    }
+  ],
+  "excluded": [
+    "replay.json",
+    "final-author-replay.json"
+  ],
+  "expected_results_sha256": "c6181d96ed44fa33e65f13e9af5e322dff204a73b916f5f265972dcfe848573b",
+  "public_clear": true,
+  "queue": "Final manuscript enqueued by cadence, exact source digest above.",
+  "replay": "python3 -B check.py",
+  "scope": "Independent exact angle, polynomial-space, and entangled-tensor controls; known factors used only for grading. No numerical acquisition of a hidden projector claimed.",
+  "source": {
+    "bytes": 10865,
+    "path": "/Users/sasha/rumor/layer-cake-angles-for-projected-polynomial-tensors.md",
+    "sha256": "dba4731a75c0e9449812c36c7a7b374ee07d10929ccb68452521929944d57429"
+  }
+}
