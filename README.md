@@ -16,6 +16,10 @@ Each PDF and its standalone LaTeX source are in the [manuscript directory](manus
 | Conditional Relation Acquisition and Factor Recovery for Semiprimes · Technical results and their acquisition hypotheses | [PDF](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) | [Source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex) |
 | Deterministic Listing of Bounded Points on Plane Curves · Algorithms for a supplied curve and search box | [PDF](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf) | [Source](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.tex) |
 
+For exact sampling and its arithmetic consequences, see the articles on
+[coherent binomial counts and gcd tests](manuscript/arithmetic-progressions-under-finite-coherent-binomial-powers.pdf)
+and [projected polynomial profiles and tensor norm bounds](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.pdf).
+
 ## Complete factorization bound
 
 Under the arithmetic estimates used in the multilevel descent and bounded
