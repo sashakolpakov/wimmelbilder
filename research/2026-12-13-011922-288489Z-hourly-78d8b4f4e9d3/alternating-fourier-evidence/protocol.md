@@ -1,0 +1,3 @@
+# Native Fourier and sampler controls
+
+Run `python3 -B check.py` with Python 3. Compare stdout byte-for-byte with results.json. The deterministic fixtures use exact integer input projections on both sides of pointwise multiplication, binary64 arithmetic for the Fourier transform and interval queries, rational arithmetic for the physical sampler, and the seed 20261213. The two interval runs perturb every query by the two extreme permitted errors. The tested Fourier amplitudes come from a complete native grid. Only the physical-site sampler takes operational draws without preloading the factors. No timing extrapolations are made.

@@ -1,0 +1,1268 @@
+{
+  "adaptive": {
+    "hybrid_bound": [
+      10,
+      77
+    ],
+    "tv": [
+      4,
+      77
+    ]
+  },
+  "cases": [
+    {
+      "H": 35,
+      "n": 35,
+      "native_tvs": [
+        [
+          6,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          29,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 9,
+        "period_shortcut": true,
+        "root_listings": 8
+      },
+      "window": null
+    },
+    {
+      "H": 35,
+      "n": 35,
+      "native_tvs": [
+        [
+          6,
+          [
+            4,
+            35
+          ]
+        ],
+        [
+          29,
+          [
+            1,
+            35
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 70,
+      "n": 35,
+      "native_tvs": [
+        [
+          6,
+          [
+            4,
+            35
+          ]
+        ],
+        [
+          29,
+          [
+            3,
+            35
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        11,
+        46
+      ]
+    },
+    {
+      "H": 1,
+      "n": 35,
+      "native_tvs": [
+        [
+          6,
+          [
+            18,
+            35
+          ]
+        ],
+        [
+          29,
+          [
+            18,
+            35
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 17,
+        "alias": -6,
+        "factor": 5,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 12
+      },
+      "window": null
+    },
+    {
+      "H": 45,
+      "n": 45,
+      "native_tvs": [
+        [
+          19,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          26,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 0,
+        "factor": 3,
+        "frequency": [
+          -1,
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": true,
+        "reason": "frequency nonunit",
+        "root_listings": 0
+      },
+      "window": null
+    },
+    {
+      "H": 45,
+      "n": 45,
+      "native_tvs": [
+        [
+          19,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          26,
+          [
+            2,
+            15
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 90,
+      "n": 45,
+      "native_tvs": [
+        [
+          19,
+          [
+            1,
+            15
+          ]
+        ],
+        [
+          26,
+          [
+            1,
+            9
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        15,
+        60
+      ]
+    },
+    {
+      "H": 1,
+      "n": 45,
+      "native_tvs": [
+        [
+          19,
+          [
+            23,
+            45
+          ]
+        ],
+        [
+          26,
+          [
+            23,
+            45
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 22,
+        "alias": -19,
+        "factor": 9,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 4
+      },
+      "window": null
+    },
+    {
+      "H": 63,
+      "n": 63,
+      "native_tvs": [
+        [
+          8,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          55,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 0,
+        "factor": 3,
+        "frequency": [
+          -1,
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": true,
+        "reason": "frequency nonunit",
+        "root_listings": 0
+      },
+      "window": null
+    },
+    {
+      "H": 63,
+      "n": 63,
+      "native_tvs": [
+        [
+          8,
+          [
+            1,
+            21
+          ]
+        ],
+        [
+          55,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 126,
+      "n": 63,
+      "native_tvs": [
+        [
+          8,
+          [
+            5,
+            63
+          ]
+        ],
+        [
+          55,
+          [
+            4,
+            63
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        21,
+        84
+      ]
+    },
+    {
+      "H": 1,
+      "n": 63,
+      "native_tvs": [
+        [
+          8,
+          [
+            32,
+            63
+          ]
+        ],
+        [
+          55,
+          [
+            32,
+            63
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 31,
+        "alias": -8,
+        "factor": 7,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 24
+      },
+      "window": null
+    },
+    {
+      "H": 75,
+      "n": 75,
+      "native_tvs": [
+        [
+          26,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          49,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 0,
+        "factor": 3,
+        "frequency": [
+          -1,
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": true,
+        "reason": "frequency nonunit",
+        "root_listings": 0
+      },
+      "window": null
+    },
+    {
+      "H": 75,
+      "n": 75,
+      "native_tvs": [
+        [
+          26,
+          [
+            1,
+            75
+          ]
+        ],
+        [
+          49,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 150,
+      "n": 75,
+      "native_tvs": [
+        [
+          26,
+          [
+            2,
+            75
+          ]
+        ],
+        [
+          49,
+          [
+            13,
+            75
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        25,
+        100
+      ]
+    },
+    {
+      "H": 1,
+      "n": 75,
+      "native_tvs": [
+        [
+          26,
+          [
+            38,
+            75
+          ]
+        ],
+        [
+          49,
+          [
+            38,
+            75
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 37,
+        "alias": -26,
+        "factor": 25,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 12
+      },
+      "window": null
+    },
+    {
+      "H": 77,
+      "n": 77,
+      "native_tvs": [
+        [
+          34,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          43,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 9,
+        "period_shortcut": true,
+        "root_listings": 8
+      },
+      "window": null
+    },
+    {
+      "H": 77,
+      "n": 77,
+      "native_tvs": [
+        [
+          34,
+          [
+            4,
+            77
+          ]
+        ],
+        [
+          43,
+          [
+            3,
+            77
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 154,
+      "n": 77,
+      "native_tvs": [
+        [
+          34,
+          [
+            4,
+            77
+          ]
+        ],
+        [
+          43,
+          [
+            6,
+            77
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        25,
+        102
+      ]
+    },
+    {
+      "H": 1,
+      "n": 77,
+      "native_tvs": [
+        [
+          34,
+          [
+            39,
+            77
+          ]
+        ],
+        [
+          43,
+          [
+            39,
+            77
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 38,
+        "alias": -34,
+        "factor": 11,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 5
+      },
+      "window": null
+    },
+    {
+      "H": 105,
+      "n": 105,
+      "native_tvs": [
+        [
+          29,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          41,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          64,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          71,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          76,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 0,
+        "factor": 3,
+        "frequency": [
+          -1,
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": true,
+        "reason": "frequency nonunit",
+        "root_listings": 0
+      },
+      "window": null
+    },
+    {
+      "H": 105,
+      "n": 105,
+      "native_tvs": [
+        [
+          29,
+          [
+            1,
+            21
+          ]
+        ],
+        [
+          34,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          41,
+          [
+            2,
+            15
+          ]
+        ],
+        [
+          64,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          71,
+          [
+            2,
+            105
+          ]
+        ],
+        [
+          76,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 210,
+      "n": 105,
+      "native_tvs": [
+        [
+          29,
+          [
+            8,
+            105
+          ]
+        ],
+        [
+          34,
+          [
+            6,
+            35
+          ]
+        ],
+        [
+          41,
+          [
+            11,
+            105
+          ]
+        ],
+        [
+          64,
+          [
+            1,
+            35
+          ]
+        ],
+        [
+          71,
+          [
+            2,
+            105
+          ]
+        ],
+        [
+          76,
+          [
+            4,
+            105
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        35,
+        140
+      ]
+    },
+    {
+      "H": 1,
+      "n": 105,
+      "native_tvs": [
+        [
+          29,
+          [
+            53,
+            105
+          ]
+        ],
+        [
+          34,
+          [
+            53,
+            105
+          ]
+        ],
+        [
+          41,
+          [
+            53,
+            105
+          ]
+        ],
+        [
+          64,
+          [
+            53,
+            105
+          ]
+        ],
+        [
+          71,
+          [
+            53,
+            105
+          ]
+        ],
+        [
+          76,
+          [
+            53,
+            105
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 52,
+        "alias": -41,
+        "factor": 5,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 12
+      },
+      "window": null
+    },
+    {
+      "H": 225,
+      "n": 225,
+      "native_tvs": [
+        [
+          26,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          199,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 0,
+        "factor": 3,
+        "frequency": [
+          -1,
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": true,
+        "reason": "frequency nonunit",
+        "root_listings": 0
+      },
+      "window": null
+    },
+    {
+      "H": 225,
+      "n": 225,
+      "native_tvs": [
+        [
+          26,
+          [
+            1,
+            75
+          ]
+        ],
+        [
+          199,
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 0,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": true,
+        "root_listings": 2
+      },
+      "window": null
+    },
+    {
+      "H": 450,
+      "n": 225,
+      "native_tvs": [
+        [
+          26,
+          [
+            1,
+            45
+          ]
+        ],
+        [
+          199,
+          [
+            13,
+            225
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 1,
+        "Y": 1,
+        "clear": true,
+        "max_dimension": 0,
+        "modes": 3,
+        "period_shortcut": false,
+        "root_listings": 6
+      },
+      "window": [
+        75,
+        300
+      ]
+    },
+    {
+      "H": 1,
+      "n": 225,
+      "native_tvs": [
+        [
+          26,
+          [
+            113,
+            225
+          ]
+        ],
+        [
+          199,
+          [
+            113,
+            225
+          ]
+        ]
+      ],
+      "result": {
+        "C_zero": 0,
+        "Y": 112,
+        "alias": -26,
+        "factor": 25,
+        "frequency": [
+          -1
+        ],
+        "max_dimension": 0,
+        "modes": 1,
+        "period_shortcut": false,
+        "reason": "mixed short alias",
+        "root_listings": 87
+      },
+      "window": null
+    }
+  ],
+  "cleared_native_frequency_grades": 104,
+  "large_clear": {
+    "certificate": {
+      "C_zero": 1,
+      "Y": 0,
+      "clear": true,
+      "max_dimension": 0,
+      "modes": 2001,
+      "period_shortcut": true,
+      "root_listings": 2000
+    },
+    "draw_digest": "89e7f2f2d222784486ff11a4a59fbd45ae08cb50a17ac3ede814b3d518f8eff4",
+    "grades": [
+      {
+        "actual": [
+          5005,
+          10009
+        ],
+        "baseline": [
+          50080032,
+          100160063
+        ],
+        "image_size": 10009,
+        "w_reference": 100150055
+      },
+      {
+        "actual": [
+          5004,
+          10007
+        ],
+        "baseline": [
+          50080032,
+          100160063
+        ],
+        "image_size": 10007,
+        "w_reference": 10008
+      }
+    ],
+    "n": 100160063,
+    "tv_bound": [
+      2362873018949547113426818316334329,
+      5940340224357307328775435220000000
+    ]
+  },
+  "limitations": [
+    "The large clear run uses explicit lower-cutoff certificate parameters, not the conservative epsilon wrapper.",
+    "No output exposes numerical j,t,z or a native root.",
+    "Finite exact tests do not replace the stated Fejer boundary proof."
+  ],
+  "parity_identity_checks": 625,
+  "production_parameter_checks": [
+    {
+      "D": 262144,
+      "bound": [
+        28740734507866804138281678992333,
+        864972065379151966527506060651520
+      ],
+      "epsilon": [
+        1,
+        2
+      ],
+      "r": 1
+    },
+    {
+      "D": 1048576,
+      "bound": [
+        9808895171516482656631135354091503,
+        590625783044403756169038759509084160
+      ],
+      "epsilon": [
+        1,
+        4
+      ],
+      "r": 1
+    },
+    {
+      "D": 4194304,
+      "bound": [
+        30131026888474164665619435464448790477,
+        3629238600530892078860456931830966169600
+      ],
+      "epsilon": [
+        1,
+        8
+      ],
+      "r": 1
+    },
+    {
+      "D": 1048576,
+      "bound": [
+        30621940429467546955612711014221759911481,
+        348365261858402203341701033545204123434000
+      ],
+      "epsilon": [
+        1,
+        2
+      ],
+      "r": 2
+    },
+    {
+      "D": 4194304,
+      "bound": [
+        125434477778292825244943074675618898396589209,
+        2854149371092720659336690107600630067865581600
+      ],
+      "epsilon": [
+        1,
+        4
+      ],
+      "r": 2
+    },
+    {
+      "D": 16777216,
+      "bound": [
+        513794290622937824009186488100246728073833109849,
+        23382603936450851987224715465079129961304929857600
+      ],
+      "epsilon": [
+        1,
+        8
+      ],
+      "r": 2
+    },
+    {
+      "D": 2359296,
+      "bound": [
+        12498707662880144930740666799434210224779946199847,
+        142195447147502210023213374840231921358549552398000
+      ],
+      "epsilon": [
+        1,
+        2
+      ],
+      "r": 3
+    },
+    {
+      "D": 9437184,
+      "bound": [
+        204786558282343712688854526739133346794092201830979159,
+        4659833991113441366450423713525338116227491310967979360
+      ],
+      "epsilon": [
+        1,
+        4
+      ],
+      "r": 3
+    },
+    {
+      "D": 37748736,
+      "bound": [
+        3355287256250587047293265618479419379115749080026191375543,
+        152699607382683484716320883455565536038206117537171027000000
+      ],
+      "epsilon": [
+        1,
+        8
+      ],
+      "r": 3
+    },
+    {
+      "D": 4194304,
+      "bound": [
+        35306669922399823091109624099724754617071601417088274279601,
+        401685861763210430573799834133346134146254341788117580381200
+      ],
+      "epsilon": [
+        1,
+        2
+      ],
+      "r": 4
+    },
+    {
+      "D": 16777216,
+      "bound": [
+        2313923828407233116307573083592977153836148619459979569228437873,
+        52652944756755974199215203016004315897133496288148858199543380000
+      ],
+      "epsilon": [
+        1,
+        4
+      ],
+      "r": 4
+    },
+    {
+      "D": 67108864,
+      "bound": [
+        50549165811154000607914425722377966694261468332782820103592574554363,
+        2300512047201445033436487150502106305029560020057127953338785494727360
+      ],
+      "epsilon": [
+        1,
+        8
+      ],
+      "r": 4
+    }
+  ],
+  "protocol": "registered dithered mixed-root intervals",
+  "root_audit": {
+    "lists": 2820,
+    "lll_lists": 574,
+    "max_dimension": 6,
+    "roots": 2180
+  },
+  "small_wrapper_exits": [
+    {
+      "factor": 5,
+      "reason": "public small-input branch"
+    },
+    {
+      "factor": 3,
+      "reason": "public small-input branch"
+    },
+    {
+      "factor": 7,
+      "reason": "public small-input branch"
+    },
+    {
+      "factor": 3,
+      "reason": "public small-input branch"
+    }
+  ]
+}

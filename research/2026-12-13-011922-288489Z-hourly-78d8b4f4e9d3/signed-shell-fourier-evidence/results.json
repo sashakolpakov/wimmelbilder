@@ -1,0 +1,130 @@
+{
+  "bridge": [
+    {
+      "n": 35,
+      "phase_cancellation_cells": 210,
+      "trials": 6
+    },
+    {
+      "n": 77,
+      "phase_cancellation_cells": 462,
+      "trials": 6
+    },
+    {
+      "n": 143,
+      "phase_cancellation_cells": 858,
+      "trials": 6
+    },
+    {
+      "n": 221,
+      "phase_cancellation_cells": 1326,
+      "trials": 6
+    },
+    {
+      "n": 437,
+      "phase_cancellation_cells": 2622,
+      "trials": 6
+    }
+  ],
+  "large": [
+    {
+      "factors": [],
+      "n": 1427247692705959880439315947500961989719490561,
+      "planted": false,
+      "stats": {
+        "certified_tiles": 11,
+        "max_dimension": 4,
+        "quadratic_tests": 11
+      },
+      "u": 1
+    },
+    {
+      "factors": [
+        2305843009213693951,
+        618970019642690137449562111
+      ],
+      "n": 1427247692705959880439315947500961989719490561,
+      "planted": true,
+      "stats": {
+        "certified_tiles": 11,
+        "max_dimension": 4,
+        "quadratic_tests": 11
+      },
+      "u": 621453427517849853592719340356291477164033058
+    }
+  ],
+  "marks": [
+    {
+      "n": 35,
+      "positive_QR_tests": 12,
+      "site_unit_pairs": 192,
+      "witness_bank_letters": 24
+    },
+    {
+      "n": 77,
+      "positive_QR_tests": 30,
+      "site_unit_pairs": 480,
+      "witness_bank_letters": 24
+    },
+    {
+      "n": 143,
+      "positive_QR_tests": 60,
+      "site_unit_pairs": 960,
+      "witness_bank_letters": 24
+    },
+    {
+      "n": 221,
+      "positive_QR_tests": 96,
+      "site_unit_pairs": 1536,
+      "witness_bank_letters": 24
+    },
+    {
+      "n": 437,
+      "positive_QR_tests": 198,
+      "site_unit_pairs": 3168,
+      "witness_bank_letters": 24
+    }
+  ],
+  "native": [
+    {
+      "frequencies": 35,
+      "n": 35,
+      "proper": 6,
+      "sites": 8,
+      "unit_frequencies": 24,
+      "window_checks": 6
+    },
+    {
+      "frequencies": 77,
+      "n": 77,
+      "proper": 0,
+      "sites": 8,
+      "unit_frequencies": 60,
+      "window_checks": 6
+    },
+    {
+      "frequencies": 143,
+      "n": 143,
+      "proper": 0,
+      "sites": 8,
+      "unit_frequencies": 120,
+      "window_checks": 6
+    },
+    {
+      "frequencies": 221,
+      "n": 221,
+      "proper": 0,
+      "sites": 8,
+      "unit_frequencies": 192,
+      "window_checks": 6
+    },
+    {
+      "frequencies": 437,
+      "n": 437,
+      "proper": 0,
+      "sites": 8,
+      "unit_frequencies": 396,
+      "window_checks": 6
+    }
+  ]
+}

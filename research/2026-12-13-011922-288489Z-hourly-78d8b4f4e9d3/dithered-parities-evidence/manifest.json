@@ -1,0 +1,40 @@
+{
+  "excluded": [
+    "replay.json"
+  ],
+  "files": [
+    {
+      "bytes": 3465,
+      "path": "/tmp/20261213-dithered-root-intervals/protocol.md",
+      "sha256": "83288d84721dec6410d7fa014b14ec91252080ad54abda996e4309647e33b20f"
+    },
+    {
+      "bytes": 5424,
+      "path": "/tmp/20261213-dithered-root-intervals/contractor.py",
+      "sha256": "9b12be853dbcc29667f742c1a0b75fe5e509acf624439f5a9f0e35954b2f7d93"
+    },
+    {
+      "bytes": 7249,
+      "path": "/tmp/20261213-dithered-root-intervals/check.py",
+      "sha256": "b9f678d7a436f3097eff4e9ac140750ba8b73f6f88f69ffe9c1dd15e9ca26541"
+    },
+    {
+      "bytes": 20743,
+      "path": "/tmp/20261213-dithered-root-intervals/results.json",
+      "sha256": "d934114df78cfac0ce3b055065ee3ee715745aeedc322e51c7ea674f096a9064"
+    },
+    {
+      "bytes": 3288,
+      "path": "/tmp/20261213-dithered-root-intervals/README.md",
+      "sha256": "eca533a3455ecb570c814a94636b6c4c9cfd73c35953d9f0ce5eda7681a0082e"
+    }
+  ],
+  "public_clear": true,
+  "replay": "python3 -B check.py (python-flint required)",
+  "scope": "Public factor-or-TV certificate and interval-bit sampler under fresh hidden AP dither; no numerical j,t,z or root output.",
+  "source": {
+    "bytes": 12753,
+    "path": "/Users/sasha/rumor/dithered-parity-reports-of-a-persistent-mixed-square-root.md",
+    "sha256": "139ba7ed3ca78e7ab7bb766869bb679f416327fa4f28de52065f6c9d84f1fe22"
+  }
+}

@@ -1,0 +1,3 @@
+# Supplement to the registered Jacobi bank
+
+Before implementing the circuit control, append the following independent test. On all five previously fixed moduli and all eight true sites, repeat an adaptive depth-three circuit word, with exposed endpoint tags and one shared hidden component. The fixed written bank is H(x)=1+x, 1+x², 3−x, x(x−1), 4x+7, 2x²−5x+11, and x+13. Compare raw zero, partial-gcd, and unit routes with actual Jacobi(H(x),n). Grade the QR orientation table on every unit, including tests relative to the first negative ratio selected by the adaptive branch. Enumerate exact branch laws with rational weights, never by random Monte Carlo.
