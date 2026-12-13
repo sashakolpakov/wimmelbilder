@@ -1,0 +1,39 @@
+{
+  "title": "Research archive, 13 December 2026 at 00:48 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-13T00:48:35.144924+00:00",
+  "base_commit": "00427335612d651b51d0dec36fa0a4b3affcc7b1",
+  "previous_snapshot": "../2026-12-13-004216-087027Z-hourly-039889e50836/README.md",
+  "previous_cutoff_utc": "2026-12-13T00:42:16.087027+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 2131,
+  "previously_archived_paths_with_new_current_bytes": [
+    "the-divisor-relation-lattice-of-translated-quadratics.md",
+    "two-shifted-copies-on-the-idempotent-shell.md"
+  ],
+  "new_source_count": 2,
+  "new_source_bytes": 23857,
+  "files": [
+    {
+      "relative_path": "the-divisor-relation-lattice-of-translated-quadratics.md",
+      "title": "The divisor relation lattice of translated quadratics",
+      "bytes": 12780,
+      "sha256": "584205fd40cde11091c21fd23d83d8d88d82c649dddec1fec164b06bc4ead95b",
+      "status": "updated",
+      "previous_sha256": "a428e2e78d6b7c42a1c7924e3a6173bc3bfd8ab1c2205fe78118d18db207d3a5",
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "two-shifted-copies-on-the-idempotent-shell.md",
+      "title": "Two shifted copies on the idempotent shell",
+      "bytes": 11077,
+      "sha256": "11a0778d3489460f20e9858ddc0168842815eb8ef3a75ef7e7651d54a1d60835",
+      "status": "updated",
+      "previous_sha256": "907566a85898f472c2ef75798bf1fdd4dc6ba56280139fc8d4462dbbf68175a9",
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": []
+}
