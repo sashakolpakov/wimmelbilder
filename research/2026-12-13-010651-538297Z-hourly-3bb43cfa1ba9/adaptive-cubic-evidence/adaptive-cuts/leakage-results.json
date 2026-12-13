@@ -1,0 +1,32 @@
+[
+  {
+    "H": 128,
+    "adaptive_tv": 0.0004155653,
+    "bound": 0.3096103986,
+    "joint_tv": 0.0004155653,
+    "n": 1022117,
+    "stats": {
+      "evaluated_keys": 765,
+      "identical_keys": 381
+    },
+    "strides": [
+      1,
+      2
+    ]
+  },
+  {
+    "H": 256,
+    "adaptive_tv": 0.0002359723,
+    "bound": 0.1714027908,
+    "joint_tv": 0.0004393382,
+    "n": 1022117,
+    "stats": {
+      "evaluated_keys": 1533,
+      "identical_keys": 765
+    },
+    "strides": [
+      2,
+      1
+    ]
+  }
+]

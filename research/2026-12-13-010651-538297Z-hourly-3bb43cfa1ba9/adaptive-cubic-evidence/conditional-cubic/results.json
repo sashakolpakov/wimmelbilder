@@ -1,0 +1,111 @@
+{
+  "cubic": [
+    {
+      "a": 1,
+      "baseline_partition_checks": 216,
+      "exact_dft_cells": 1225,
+      "n": 35,
+      "nonunit_addresses": 11,
+      "root_addresses": 35,
+      "unit_addresses": 24
+    },
+    {
+      "a": 2,
+      "baseline_partition_checks": 216,
+      "exact_dft_cells": 1225,
+      "n": 35,
+      "nonunit_addresses": 11,
+      "root_addresses": 35,
+      "unit_addresses": 24
+    },
+    {
+      "a": 1,
+      "baseline_partition_checks": 360,
+      "exact_dft_cells": 3025,
+      "n": 55,
+      "nonunit_addresses": 15,
+      "root_addresses": 55,
+      "unit_addresses": 40
+    },
+    {
+      "a": 2,
+      "baseline_partition_checks": 360,
+      "exact_dft_cells": 3025,
+      "n": 55,
+      "nonunit_addresses": 15,
+      "root_addresses": 55,
+      "unit_addresses": 40
+    },
+    {
+      "a": 1,
+      "baseline_partition_checks": 540,
+      "exact_dft_cells": 5929,
+      "n": 77,
+      "nonunit_addresses": 17,
+      "root_addresses": 77,
+      "unit_addresses": 60
+    },
+    {
+      "a": 2,
+      "baseline_partition_checks": 540,
+      "exact_dft_cells": 5929,
+      "n": 77,
+      "nonunit_addresses": 17,
+      "root_addresses": 77,
+      "unit_addresses": 60
+    },
+    {
+      "a": 1,
+      "baseline_partition_checks": 1080,
+      "exact_dft_cells": 20449,
+      "n": 143,
+      "nonunit_addresses": 23,
+      "root_addresses": 143,
+      "unit_addresses": 120
+    },
+    {
+      "a": 2,
+      "baseline_partition_checks": 1080,
+      "exact_dft_cells": 20449,
+      "n": 143,
+      "nonunit_addresses": 23,
+      "root_addresses": 143,
+      "unit_addresses": 120
+    }
+  ],
+  "large": [
+    {
+      "design": "fixed",
+      "factors": [],
+      "r": 1,
+      "roots": [
+        -2,
+        0,
+        2
+      ],
+      "stats": {
+        "certified_tiles": 3,
+        "max_dimension": 4,
+        "scanned": 0
+      }
+    },
+    {
+      "design": "planted",
+      "factors": [
+        2305843009213693951,
+        618970019642690137449562111
+      ],
+      "r": 159702110599701059123700508886639978120326508,
+      "roots": [
+        -8388609,
+        0,
+        8388609
+      ],
+      "stats": {
+        "certified_tiles": 3,
+        "max_dimension": 4,
+        "scanned": 0
+      }
+    }
+  ]
+}

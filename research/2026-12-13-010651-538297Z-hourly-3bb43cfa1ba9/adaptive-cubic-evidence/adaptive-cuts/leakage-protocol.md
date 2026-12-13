@@ -1,0 +1,3 @@
+# Additional absolute-leakage check
+
+The first suite's fifteen numerical clearance checks all have their simple density-times-leakage bound larger than one; those cases validate frequency cancellation but do not certify nontrivial numerical total variation. This follow-up predeclares a more informative scale using n=1009*1013, r=1, the distinct small strides (1,2) and (2,1), a seven-by-four partition, and equal Fejer bandwidths 128 and 256, respectively, for both axes. Compute the exact Haar movement probability with the original kernel formula. Require clearance and a total-variation upper bound strictly below one for both. Reuse only the existing checker functions and report the measured distances.

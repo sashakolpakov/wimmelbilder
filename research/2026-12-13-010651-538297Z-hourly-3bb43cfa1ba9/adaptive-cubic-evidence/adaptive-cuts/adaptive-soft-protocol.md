@@ -1,0 +1,3 @@
+# Adaptive soft phase check
+
+Use n=1009*1013, supplied root r=1, offsets fixed at first coordinate zero and 11i for bin i. For K=4,32,128 return 16 joint (first bin, secondary sign) labels each. Select the secondary carrier k_i=(i²+107i+31) modulo n after proposing i. Test the known 0 and ±k_i shifts jointly by direct finite root screening, with one binary ticket against outward-rounded Arb integration. Compare every accept/reject decision with the independent known four-root formula on the identical ticket. Initial radius 2K, doubled to need. Seed 500173. Also check the pointwise canonical carry identity at all j for n=35,77,143 with strides 1,2 and offsets 5,11. The direct small screening is a finite implementation distinct from the stated monic LLL complexity.
