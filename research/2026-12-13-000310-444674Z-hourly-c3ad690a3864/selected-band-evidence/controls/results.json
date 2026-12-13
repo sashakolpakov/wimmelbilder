@@ -1,0 +1,8372 @@
+{
+  "cases": [
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 34,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 11
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1909,
+          1800
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "triangular": [
+          40397,
+          125000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 75,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 75,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 37,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 12
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          3809,
+          3600
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "triangular": [
+          102913,
+          281250
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          3609,
+          6400
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          3609,
+          6400
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 38,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 12
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          201,
+          200
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "triangular": [
+          68421,
+          250000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 75,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 11,
+        "listing_calls": 74,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 24
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          400
+        ],
+        "sites": [
+          [
+            119,
+            24
+          ]
+        ],
+        "triangular": [
+          169,
+          250000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 19,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 6
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            7
+          ]
+        ],
+        "triangular": [
+          761,
+          22500
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          9,
+          16
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 6,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 75,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          169,
+          625
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          169,
+          625
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 11,
+        "listing_calls": 58,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 19
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          109,
+          3600
+        ],
+        "sites": [
+          [
+            2,
+            22
+          ],
+          [
+            130,
+            19
+          ]
+        ],
+        "triangular": [
+          153,
+          10000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 54,
+        "maximum_dimension": 0,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 17
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          109,
+          3600
+        ],
+        "sites": [
+          [
+            13,
+            17
+          ],
+          [
+            141,
+            14
+          ]
+        ],
+        "triangular": [
+          44761,
+          2250000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 17,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          200
+        ],
+        "sites": [
+          [
+            24,
+            5
+          ],
+          [
+            119,
+            24
+          ]
+        ],
+        "triangular": [
+          493,
+          250000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          3600
+        ],
+        "sites": [
+          [
+            35,
+            0
+          ]
+        ],
+        "triangular": [
+          1,
+          6400
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 91,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 9
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          20422501,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            24,
+            24
+          ]
+        ],
+        "triangular": [
+          4890335333,
+          8100000000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          809,
+          1440000
+        ],
+        "sites": [
+          [
+            35,
+            0
+          ],
+          [
+            37,
+            2
+          ],
+          [
+            48,
+            13
+          ]
+        ],
+        "triangular": [
+          5087,
+          28125000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 11,
+        "listing_calls": 244,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 24
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          160000
+        ],
+        "sites": [
+          [
+            95,
+            24
+          ]
+        ],
+        "triangular": [
+          169,
+          100000000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 101,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 10
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          6702967,
+          4320000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            22,
+            23
+          ]
+        ],
+        "triangular": [
+          146943349,
+          225000000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "triangular": [
+          1037681,
+          1440000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          1037681,
+          1440000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1800
+        ],
+        "sites": [
+          [
+            35,
+            0
+          ],
+          [
+            37,
+            1
+          ]
+        ],
+        "triangular": [
+          1,
+          3200
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 112,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 11
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          8472253,
+          6480000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            48,
+            24
+          ]
+        ],
+        "triangular": [
+          504404831,
+          1350000000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1800
+        ],
+        "sites": [
+          [
+            35,
+            0
+          ],
+          [
+            37,
+            1
+          ]
+        ],
+        "triangular": [
+          73,
+          450000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 11,
+        "listing_calls": 124,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 12
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          65521,
+          2592000
+        ],
+        "sites": [
+          [
+            95,
+            12
+          ],
+          [
+            117,
+            23
+          ],
+          [
+            119,
+            24
+          ]
+        ],
+        "triangular": [
+          55778129,
+          8100000000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 51,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          27,
+          100
+        ],
+        "sites": [
+          [
+            9,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            35,
+            18
+          ],
+          [
+            37,
+            19
+          ]
+        ],
+        "triangular": [
+          20543,
+          125000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          1018081,
+          1440000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          3600
+        ],
+        "sites": [
+          [
+            35,
+            0
+          ]
+        ],
+        "triangular": [
+          1,
+          6400
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "listing_calls": 20,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          160000
+        ],
+        "triangular": [
+          9,
+          2560000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 2,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          160000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "triangular": [
+          9,
+          2560000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 40,
+        "maximum_dimension": 0,
+        "pair": [
+          2,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 3
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16296577,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            35,
+            7
+          ],
+          [
+            95,
+            19
+          ]
+        ],
+        "triangular": [
+          688819717,
+          2025000000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 3,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 0
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 35,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          2059681,
+          12960000
+        ],
+        "sites": [
+          [
+            2,
+            22
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            95,
+            12
+          ],
+          [
+            130,
+            19
+          ]
+        ],
+        "triangular": [
+          565117,
+          7200000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 11,
+        "listing_calls": 73,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 7
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 71,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          414721,
+          2592000
+        ],
+        "sites": [
+          [
+            13,
+            17
+          ],
+          [
+            48,
+            24
+          ],
+          [
+            106,
+            7
+          ],
+          [
+            121,
+            10
+          ],
+          [
+            141,
+            14
+          ]
+        ],
+        "triangular": [
+          174334777,
+          1620000000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 21,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 2
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 25,
+      "n": 143,
+      "offset": 142,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          630881,
+          12960000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            119,
+            24
+          ]
+        ],
+        "triangular": [
+          38857669,
+          2025000000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          401,
+          900
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          401,
+          900
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          1,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "triangular": [
+          1,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 47,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 15
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          201,
+          200
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "triangular": [
+          20737,
+          76880
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 22,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 7
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            117,
+            7
+          ],
+          [
+            119,
+            9
+          ]
+        ],
+        "triangular": [
+          577,
+          17298
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 16
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          201,
+          200
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            15,
+            16
+          ]
+        ],
+        "triangular": [
+          116861,
+          384400
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          1609,
+          3600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          1609,
+          3600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          102689,
+          384400
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          102689,
+          384400
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 26,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 8
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          400
+        ],
+        "sites": [
+          [
+            15,
+            8
+          ]
+        ],
+        "triangular": [
+          36,
+          24025
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          4,
+          9
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          4,
+          9
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 11,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 3
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            15,
+            3
+          ]
+        ],
+        "triangular": [
+          102761,
+          384400
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 93,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 66,
+        "maximum_dimension": 0,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 21
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            104,
+            21
+          ],
+          [
+            119,
+            24
+          ]
+        ],
+        "triangular": [
+          1109,
+          34596
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "triangular": [
+          1037681,
+          1822500
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          1037681,
+          1822500
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          810000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ]
+        ],
+        "triangular": [
+          1018081,
+          810000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 132,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 13
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          8472253,
+          6480000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            30,
+            30
+          ]
+        ],
+        "triangular": [
+          114912727,
+          311364000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 310,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 51,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          27,
+          100
+        ],
+        "sites": [
+          [
+            115,
+            5
+          ],
+          [
+            117,
+            7
+          ],
+          [
+            119,
+            9
+          ],
+          [
+            121,
+            11
+          ],
+          [
+            132,
+            22
+          ],
+          [
+            134,
+            24
+          ]
+        ],
+        "triangular": [
+          93461,
+          576600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 142,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 14
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          677777,
+          518400
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ]
+        ],
+        "triangular": [
+          1708846627,
+          4151520000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          16994977,
+          29160000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "triangular": [
+          16994977,
+          29160000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 154,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 15
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          8301529,
+          6480000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            30,
+            15
+          ]
+        ],
+        "triangular": [
+          4260794261,
+          12454560000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 163,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 16
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1200
+        ],
+        "sites": [
+          [
+            87,
+            16
+          ],
+          [
+            89,
+            17
+          ],
+          [
+            115,
+            30
+          ]
+        ],
+        "triangular": [
+          1997,
+          3459600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 113,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 11
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1800
+        ],
+        "sites": [
+          [
+            132,
+            11
+          ],
+          [
+            134,
+            12
+          ]
+        ],
+        "triangular": [
+          1513,
+          3459600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 72,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 7
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          14227,
+          540000
+        ],
+        "sites": [
+          [
+            13,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            17,
+            9
+          ]
+        ],
+        "triangular": [
+          24587737,
+          1556820000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          1822500
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          1018081,
+          1822500
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 11,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 1
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          3600
+        ],
+        "sites": [
+          [
+            115,
+            1
+          ]
+        ],
+        "triangular": [
+          1,
+          3600
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "listing_calls": 30,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          160000
+        ],
+        "triangular": [
+          1,
+          160000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 3,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          160000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "triangular": [
+          1,
+          160000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 36,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 3
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16610177,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            100,
+            20
+          ],
+          [
+            115,
+            23
+          ]
+        ],
+        "triangular": [
+          6915559,
+          20088000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 91,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 9
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 55,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1800
+        ],
+        "sites": [
+          [
+            100,
+            9
+          ],
+          [
+            115,
+            12
+          ]
+        ],
+        "triangular": [
+          1409,
+          3459600
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 17,
+        "listing_calls": 11,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 1
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 110,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          409,
+          1440000
+        ],
+        "sites": [
+          [
+            4,
+            23
+          ],
+          [
+            115,
+            1
+          ]
+        ],
+        "triangular": [
+          120361,
+          1383840000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 13,
+        "listing_calls": 187,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 18
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 31,
+      "n": 221,
+      "offset": 220,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          388009,
+          1440000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ],
+          [
+            89,
+            18
+          ],
+          [
+            104,
+            21
+          ],
+          [
+            119,
+            24
+          ],
+          [
+            134,
+            27
+          ]
+        ],
+        "triangular": [
+          215163001,
+          1383840000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          29,
+          80
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          29,
+          80
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          401,
+          625
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "triangular": [
+          401,
+          625
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 65,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 21
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          201,
+          200
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "triangular": [
+          7841,
+          29584
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 129,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 31,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 10
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            228,
+            10
+          ],
+          [
+            230,
+            12
+          ]
+        ],
+        "triangular": [
+          545,
+          16641
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 68,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 22
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          201,
+          200
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            21,
+            22
+          ]
+        ],
+        "triangular": [
+          213989,
+          739600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          226,
+          625
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          226,
+          625
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 129,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          194129,
+          739600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          194129,
+          739600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 129,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 16,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            228,
+            5
+          ],
+          [
+            230,
+            6
+          ]
+        ],
+        "triangular": [
+          1513,
+          66564
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 35,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 11
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          400
+        ],
+        "sites": [
+          [
+            21,
+            11
+          ]
+        ],
+        "triangular": [
+          1089,
+          739600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          9,
+          25
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          9,
+          25
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 7,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 2
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            228,
+            2
+          ]
+        ],
+        "triangular": [
+          1,
+          36
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 15,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 129,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          484,
+          1849
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          484,
+          1849
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 19,
+        "listing_calls": 63,
+        "maximum_dimension": 0,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 20
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            209,
+            20
+          ]
+        ],
+        "triangular": [
+          49,
+          1849
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 7,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 2
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            228,
+            2
+          ]
+        ],
+        "triangular": [
+          16,
+          1849
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 19,
+        "listing_calls": 129,
+        "maximum_dimension": 0,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 42
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            209,
+            42
+          ]
+        ],
+        "triangular": [
+          121,
+          16641
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          154444393,
+          324000000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "triangular": [
+          154444393,
+          324000000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "triangular": [
+          1037681,
+          1265625
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1037681,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "triangular": [
+          1037681,
+          1265625
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 192,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 19
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          8472253,
+          6480000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            42,
+            42
+          ]
+        ],
+        "triangular": [
+          543212857,
+          1497690000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 430,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 81,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 8
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          27,
+          100
+        ],
+        "sites": [
+          [
+            226,
+            8
+          ],
+          [
+            228,
+            10
+          ],
+          [
+            230,
+            12
+          ],
+          [
+            232,
+            14
+          ],
+          [
+            249,
+            31
+          ],
+          [
+            251,
+            33
+          ]
+        ],
+        "triangular": [
+          176561,
+          1109400
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 202,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 20
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          677777,
+          518400
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            23,
+            24
+          ]
+        ],
+        "triangular": [
+          116211449,
+          295840000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          151623289,
+          324000000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "triangular": [
+          151623289,
+          324000000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 41,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 4
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          3600
+        ],
+        "sites": [
+          [
+            226,
+            4
+          ]
+        ],
+        "triangular": [
+          1,
+          10000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 214,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 21
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          8301529,
+          6480000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            42,
+            21
+          ]
+        ],
+        "triangular": [
+          8050110089,
+          23963040000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 430,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 41,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 4
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          97,
+          360
+        ],
+        "sites": [
+          [
+            226,
+            4
+          ],
+          [
+            228,
+            5
+          ],
+          [
+            230,
+            6
+          ],
+          [
+            232,
+            7
+          ]
+        ],
+        "triangular": [
+          244603,
+          2218800
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 102,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 10
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          14227,
+          540000
+        ],
+        "sites": [
+          [
+            19,
+            10
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            23,
+            12
+          ]
+        ],
+        "triangular": [
+          4648309,
+          299538000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "triangular": [
+          1018081,
+          2250000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1018081,
+          810000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          1018081,
+          2250000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 50,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 25,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 2
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          121,
+          900
+        ],
+        "sites": [
+          [
+            228,
+            2
+          ]
+        ],
+        "triangular": [
+          121,
+          900
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 42,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 4
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 5,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          2801,
+          2592000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ],
+          [
+            19,
+            4
+          ]
+        ],
+        "triangular": [
+          3517,
+          9000000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 19,
+        "listing_calls": 411,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 41
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          509153,
+          405000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            205,
+            41
+          ]
+        ],
+        "triangular": [
+          492870229,
+          1497690000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 19,
+        "listing_calls": 208,
+        "maximum_dimension": 0,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 20
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 109,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          97,
+          720
+        ],
+        "sites": [
+          [
+            209,
+            20
+          ],
+          [
+            249,
+            28
+          ]
+        ],
+        "triangular": [
+          5938,
+          46225
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 25,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 2
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 218,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          439081,
+          3240000
+        ],
+        "sites": [
+          [
+            228,
+            2
+          ],
+          [
+            418,
+            40
+          ]
+        ],
+        "triangular": [
+          439081,
+          10400625
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 42,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 4
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 43,
+      "n": 437,
+      "offset": 436,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          351281,
+          2592000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            209,
+            42
+          ]
+        ],
+        "triangular": [
+          852777073,
+          23963040000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          19721,
+          57600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          19721,
+          57600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          32521,
+          57600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "triangular": [
+          32521,
+          57600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          292441,
+          1123600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          292441,
+          1123600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 119,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 39
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          400
+        ],
+        "sites": [
+          [
+            205,
+            39
+          ]
+        ],
+        "triangular": [
+          4,
+          2809
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          3145,
+          11236
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "triangular": [
+          3145,
+          11236
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          19681,
+          57600
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          19681,
+          57600
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          18274,
+          70225
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "triangular": [
+          18274,
+          70225
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 97,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 32
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            230,
+            32
+          ],
+          [
+            232,
+            33
+          ]
+        ],
+        "triangular": [
+          4325,
+          101124
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 154,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 51
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            435,
+            51
+          ],
+          [
+            437,
+            52
+          ]
+        ],
+        "triangular": [
+          1513,
+          101124
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          49,
+          144
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          49,
+          144
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 18,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 125,
+        "maximum_dimension": 0,
+        "pair": [
+          -2,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 41
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          3709,
+          3600
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            205,
+            41
+          ],
+          [
+            230,
+            46
+          ]
+        ],
+        "triangular": [
+          38143,
+          140450
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 159,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          167225533,
+          373248000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "triangular": [
+          167225533,
+          373248000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          271476509,
+          373248000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "triangular": [
+          271476509,
+          373248000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 253,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 25
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16610177,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            27,
+            27
+          ]
+        ],
+        "triangular": [
+          486327241,
+          1456185600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 372,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 37
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          14227,
+          540000
+        ],
+        "sites": [
+          [
+            203,
+            37
+          ],
+          [
+            205,
+            39
+          ],
+          [
+            207,
+            41
+          ]
+        ],
+        "triangular": [
+          17075881,
+          1137645000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 530,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 263,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 26
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16610177,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            27,
+            28
+          ]
+        ],
+        "triangular": [
+          408518969,
+          1137645000
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          164717381,
+          373248000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "triangular": [
+          164717381,
+          373248000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "listing_calls": 530,
+        "maximum_dimension": 0,
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "triangular": [
+          2424165461,
+          7280928000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          16602977,
+          12960000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "triangular": [
+          2424165461,
+          7280928000
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 311,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 31
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          97,
+          360
+        ],
+        "sites": [
+          [
+            228,
+            31
+          ],
+          [
+            230,
+            32
+          ],
+          [
+            232,
+            33
+          ],
+          [
+            234,
+            34
+          ]
+        ],
+        "triangular": [
+          2097629,
+          10112400
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 501,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 50
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          323,
+          1200
+        ],
+        "sites": [
+          [
+            433,
+            50
+          ],
+          [
+            435,
+            51
+          ],
+          [
+            437,
+            52
+          ]
+        ],
+        "triangular": [
+          733133,
+          10112400
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 133,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 13
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          1800
+        ],
+        "sites": [
+          [
+            25,
+            13
+          ],
+          [
+            27,
+            14
+          ]
+        ],
+        "triangular": [
+          3281,
+          10112400
+        ]
+      },
+      "step": 2
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 53,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          509153,
+          405000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            25,
+            5
+          ]
+        ],
+        "triangular": [
+          24948497,
+          58320000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "listing_calls": 60,
+        "maximum_dimension": 0,
+        "sharp": [
+          1,
+          160000
+        ],
+        "triangular": [
+          9,
+          2560000
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 6,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          160000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ]
+        ],
+        "triangular": [
+          9,
+          2560000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 53,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 5
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 0,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          573403,
+          405000
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            205,
+            41
+          ],
+          [
+            230,
+            46
+          ]
+        ],
+        "triangular": [
+          889305949,
+          2275290000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 530,
+        "maximum_dimension": 0,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 166,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 23,
+        "listing_calls": 201,
+        "maximum_dimension": 0,
+        "pair": [
+          -4,
+          -2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 20
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 333,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          1,
+          3600
+        ],
+        "sites": [
+          [
+            433,
+            20
+          ]
+        ],
+        "triangular": [
+          2209,
+          10112400
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 29,
+        "listing_calls": 480,
+        "maximum_dimension": 0,
+        "pair": [
+          2,
+          4
+        ],
+        "reason": "certified mixed root",
+        "root_index": 47
+      },
+      "cohort": "small",
+      "label": "public offset",
+      "length": 53,
+      "n": 667,
+      "offset": 666,
+      "polynomial_power": 2,
+      "reference": {
+        "sharp": [
+          409,
+          1440000
+        ],
+        "sites": [
+          [
+            4,
+            1
+          ],
+          [
+            234,
+            47
+          ]
+        ],
+        "triangular": [
+          26041,
+          252810000
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          102689,
+          396900
+        ]
+      },
+      "cohort": "intermediate",
+      "label": "public zero",
+      "length": 63,
+      "n": 1022117,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          102689,
+          396900
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "intermediate",
+      "label": "public seventh",
+      "length": 63,
+      "n": 1022117,
+      "offset": 146016,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 1013,
+        "listing_calls": 1,
+        "maximum_dimension": 6,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 29
+      },
+      "cohort": "intermediate",
+      "label": "known-factor planted mixed mode",
+      "length": 63,
+      "n": 1022117,
+      "offset": 511534,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            511563,
+            29
+          ],
+          [
+            511565,
+            31
+          ]
+        ],
+        "triangular": [
+          3845,
+          71442
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          1024,
+          3969
+        ]
+      },
+      "cohort": "intermediate",
+      "label": "public zero",
+      "length": 63,
+      "n": 1022117,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          1024,
+          3969
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "intermediate",
+      "label": "public seventh",
+      "length": 63,
+      "n": 1022117,
+      "offset": 146016,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 1013,
+        "listing_calls": 6,
+        "maximum_dimension": 6,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 31
+      },
+      "cohort": "intermediate",
+      "label": "known-factor planted mixed mode",
+      "length": 63,
+      "n": 1022117,
+      "offset": 511410,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            511565,
+            31
+          ]
+        ],
+        "triangular": [
+          1,
+          36
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          401,
+          400
+        ],
+        "triangular": [
+          259462526724657757383875353197499558572114226127925066452550390985924601,
+          1035261952018584568115213379341644082873405007442028515078474674589923600
+        ]
+      },
+      "cohort": "239-bit",
+      "label": "public zero",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          401,
+          400
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "triangular": [
+          259462526724657757383875353197499558572114226127925066452550390985924601,
+          1035261952018584568115213379341644082873405007442028515078474674589923600
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "239-bit",
+      "label": "public seventh",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 94652521327413446227676651825521745618152035647922825421047529533265716,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "factor": 996920996838686904677855295210326351,
+        "listing_calls": 1,
+        "maximum_dimension": 34,
+        "pair": [
+          -2,
+          0
+        ],
+        "reason": "certified mixed root",
+        "root_index": 25436955792932757209533352285597096
+      },
+      "cohort": "239-bit",
+      "label": "known-factor planted mixed mode",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 313499160406879984603700140696623182605500120227002923434135857548313891,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          18
+        ],
+        "sites": [
+          [
+            313499160406879984603700140696623182630937076019935680643669209833910987,
+            25436955792932757209533352285597096
+          ],
+          [
+            313499160406879984603700140696623182630937076019935680643669209833910989,
+            25436955792932757209533352285597098
+          ]
+        ],
+        "triangular": [
+          2588154880046461420288033448354110105435689346874042449562777544086417,
+          46586787840836305565184602070373983729303225334891283178531360356546562
+        ]
+      },
+      "step": 1
+    },
+    {
+      "actual": {
+        "diagonal_sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          1,
+          1
+        ],
+        "triangular": [
+          647038720011615355072008362088527577232833922584025031457398957215801,
+          2588154880046461420288033448354110207183512518605071287696186686474809
+        ]
+      },
+      "cohort": "239-bit",
+      "label": "public zero",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 0,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          1
+        ],
+        "sites": [
+          [
+            0,
+            0
+          ]
+        ],
+        "triangular": [
+          647038720011615355072008362088527577232833922584025031457398957215801,
+          2588154880046461420288033448354110207183512518605071287696186686474809
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "diagonal_sites": [],
+        "listing_calls": 9,
+        "maximum_dimension": 6,
+        "sharp": [
+          0,
+          1
+        ],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "cohort": "239-bit",
+      "label": "public seventh",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 94652521327413446227676651825521745618152035647922825421047529533265716,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          0,
+          1
+        ],
+        "sites": [],
+        "triangular": [
+          0,
+          1
+        ]
+      },
+      "step": 5
+    },
+    {
+      "actual": {
+        "factor": 996920996838686904677855295210326351,
+        "listing_calls": 6,
+        "maximum_dimension": 34,
+        "pair": [
+          0,
+          2
+        ],
+        "reason": "certified mixed root",
+        "root_index": 25436955792932757209533352285597098
+      },
+      "cohort": "239-bit",
+      "label": "known-factor planted mixed mode",
+      "length": 50873911585865514419066704571194197,
+      "n": 662567649291894123593736562778652219327064249535459777947332706732860013,
+      "offset": 313499160406879984603700140696623182503752297055271894596002448405925499,
+      "polynomial_power": 1,
+      "reference": {
+        "sharp": [
+          1,
+          36
+        ],
+        "sites": [
+          [
+            313499160406879984603700140696623182630937076019935680643669209833910989,
+            25436955792932757209533352285597098
+          ]
+        ],
+        "triangular": [
+          1,
+          36
+        ]
+      },
+      "step": 5
+    }
+  ],
+  "counts": {
+    "brute_block_grades": 15340,
+    "cases": 204,
+    "certified_nontrivial_lattices": 62,
+    "cleared_exact_bands": 123,
+    "cohort_239-bit": 6,
+    "cohort_intermediate": 6,
+    "cohort_small": 192,
+    "crt_block_grades": 86,
+    "empty_bands": 77,
+    "factor_exits": 81,
+    "nonempty_cleared_bands": 46,
+    "root_listings": 15426,
+    "verified_roots": 517
+  },
+  "lattice_dimensions": {
+    "0": 15364,
+    "6": 55,
+    "34": 7
+  },
+  "scope": "exact rational finite approximants; certified public factor-or-band operation"
+}

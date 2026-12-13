@@ -1,0 +1,699 @@
+{
+  "counts": {
+    "blind_verified_thresholds": 14,
+    "constant_polynomial_factor_exits": 10,
+    "constant_polynomial_unit_controls": 4,
+    "exact_mask_energies": 112,
+    "mixed_status_entries": 1666,
+    "threshold_classifications": 4980
+  },
+  "fixtures": [
+    {
+      "binary_calls": 8,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 143,
+      "power": 1,
+      "recovered_threshold": 11,
+      "reference_components": [
+        11,
+        13
+      ]
+    },
+    {
+      "binary_calls": 8,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 143,
+      "power": 2,
+      "recovered_threshold": 11,
+      "reference_components": [
+        11,
+        13
+      ]
+    },
+    {
+      "binary_calls": 8,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": null,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 221,
+      "power": 1,
+      "recovered_threshold": 13,
+      "reference_components": [
+        13,
+        17
+      ]
+    },
+    {
+      "binary_calls": 8,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": null,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 221,
+      "power": 2,
+      "recovered_threshold": 13,
+      "reference_components": [
+        13,
+        17
+      ]
+    },
+    {
+      "binary_calls": 9,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": null,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 437,
+      "power": 1,
+      "recovered_threshold": 19,
+      "reference_components": [
+        19,
+        23
+      ]
+    },
+    {
+      "binary_calls": 9,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": null,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 437,
+      "power": 2,
+      "recovered_threshold": 19,
+      "reference_components": [
+        19,
+        23
+      ]
+    },
+    {
+      "binary_calls": 10,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 1573,
+      "power": 1,
+      "recovered_threshold": 13,
+      "reference_components": [
+        121,
+        13
+      ]
+    },
+    {
+      "binary_calls": 10,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 1573,
+      "power": 2,
+      "recovered_threshold": 13,
+      "reference_components": [
+        121,
+        13
+      ]
+    },
+    {
+      "binary_calls": 11,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 1859,
+      "power": 1,
+      "recovered_threshold": 11,
+      "reference_components": [
+        11,
+        169
+      ]
+    },
+    {
+      "binary_calls": 11,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 1859,
+      "power": 2,
+      "recovered_threshold": 11,
+      "reference_components": [
+        11,
+        169
+      ]
+    },
+    {
+      "binary_calls": 15,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 20449,
+      "power": 1,
+      "recovered_threshold": 121,
+      "reference_components": [
+        121,
+        169
+      ]
+    },
+    {
+      "binary_calls": 15,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 20449,
+      "power": 2,
+      "recovered_threshold": 121,
+      "reference_components": [
+        121,
+        169
+      ]
+    },
+    {
+      "binary_calls": 18,
+      "component_stratum_energy": [
+        1,
+        18
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          209,
+          1800
+        ],
+        "ordered_formula": [
+          1,
+          400
+        ],
+        "proper_fraction": [
+          409,
+          6300
+        ],
+        "proper_h": [
+          1,
+          9
+        ],
+        "unit_h": [
+          1,
+          100
+        ],
+        "xor_first_two": [
+          109,
+          1800
+        ],
+        "zero_h": [
+          1,
+          1
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 224939,
+      "power": 1,
+      "recovered_threshold": 169,
+      "reference_components": [
+        1331,
+        169
+      ]
+    },
+    {
+      "binary_calls": 18,
+      "component_stratum_energy": [
+        439081,
+        1620000
+      ],
+      "constant_11_factor": 11,
+      "mask_energies": {
+        "any_proper": [
+          160027,
+          270000
+        ],
+        "ordered_formula": [
+          23081,
+          810000
+        ],
+        "proper_fraction": [
+          1836643,
+          5670000
+        ],
+        "proper_h": [
+          439081,
+          810000
+        ],
+        "unit_h": [
+          320881,
+          3240000
+        ],
+        "xor_first_two": [
+          87127,
+          270000
+        ],
+        "zero_h": [
+          1018081,
+          810000
+        ],
+        "zero_quadratic_and_proper_h": [
+          0,
+          1
+        ]
+      },
+      "n": 224939,
+      "power": 2,
+      "recovered_threshold": 169,
+      "reference_components": [
+        1331,
+        169
+      ]
+    }
+  ],
+  "scope": "exact algebraic masks; size oracle only simulated from references"
+}

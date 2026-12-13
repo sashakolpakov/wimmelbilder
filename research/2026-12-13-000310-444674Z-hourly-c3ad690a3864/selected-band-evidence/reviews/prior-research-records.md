@@ -1,0 +1,5 @@
+# Earlier research records
+
+The selected-band algorithm applies the previously published quadratic small-root search to Fourier coefficients of two log profiles of the modular idempotents. The earlier article lists short windows in powers of square-modulus Kloosterman sums and describes the pure local frequency axes of a log-cosine sum. [Archived quadratic window algorithm](https://github.com/sashakolpakov/wimmelbilder/blob/665b3918b8330426ce5910a159740578dc9a072a/research/2026-12-09-103006-448166Z-hourly-11ae732d1259/short-frequency-windows-in-square-modulus-kloosterman-powers.md)
+
+The earlier eight-page idempotent article constructs the dyadic phase shell and proves a receiver from primitive magnitudes with fixed absolute error. Its numerical protocols are archived with that edition. [Archived idempotent-shell article](https://github.com/sashakolpakov/wimmelbilder/blob/ee903bdaaaa9d3ceb4c7021d362dbf49dc2d3bef/research/2026-12-12-234613-006945Z-hourly-bb10a65ffafe/twisted-tensor-powers-on-the-idempotents-of-a-composite.md)
