@@ -10325,15 +10325,15 @@ The incidence obtainable from a public bank for every input remains open.
 
 For a single switch, two interfering characters admit a direct
 centered-square binomial proposal whose precision is polynomial in the
-input even at exponential cancellation. On a planted input modulo $77$,
-32 rare-letter draws all yielded the count giving the factor $7$.
+input even at exponential cancellation.
 More generally any $k$ unit-frequency terms, even arbitrarily close ones,
 put at most $512k^2(D^{-1}+V^{-1/2})$ on an integer class modulo $D$,
 where $V$ is the original variance. A one-sided circle-polynomial
 inequality gives the class bound and the exponential-sum recurrence
 gives a short interval for narrow switches. For translated quadratic
-exponent modes, this yields a factor or an upper bound $\eta$ at each
-native prime in expected $\widetilde O(1+k^{5/4}/\sqrt\eta)$ list work,
+exponent modes, this yields a factor or bounds the probability of a nonzero
+native mode by $\eta$ at every prime divisor in expected
+$\widetilde O(1+k^{5/4}/\sqrt\eta)$ list work,
 times polynomial bit costs. In several dimensions one broad nonzero
 direction suffices by conditioning on all other counts.
 
@@ -10343,12 +10343,10 @@ tilt a uniform residue $U$ by
 $|\sum_j c_j\exp(2\pi i a_jU/n)|^2$.
 Orthogonality on units bounds the gain in
 $\Pr(1<\gcd(U,n)<n)$ over the original Haar probability by $2/n$,
-including nonsquarefree inputs. A binomial of variance
-$O(n^2\log(k/\eta))$ approximates the Haar prediction to accuracy
-$\eta$ with a sufficiently large absolute constant. A powering gcd
-can have a different period: at $n=35$ the parity-even filter raises
-$\Pr(1<\gcd(2^U-1,35)<35)$ from $5/12$ to $1/2$ for Haar exponents
-on the twelve-site orbit.
+including nonsquarefree inputs. For $0<\eta\le1$, a binomial of variance
+$V\ge Cn^2\log(2k/\eta)$ gives the tilted Haar probability to within
+$\eta$ for a sufficiently large absolute constant $C$. For a unit
+$a\bmod n$, the period of $a^U\bmod n$ is the multiplicative order of $a$.
 
 \paragraph{Divisor windows for Laurent bands.}
 On a dyadic interval, a band of halfwidth \(W\) for a polynomial in
