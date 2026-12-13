@@ -1,0 +1,83 @@
+{
+  "source": {
+    "path": "exact-sampling-of-projected-arithmetic-intervals-and-cartesian-boxes.md",
+    "sha256": "f1ae6d92300610fadd2132ea876d3c6906150c7383c501d55ba0d08797969962"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1975,
+      "sha256": "dafa88e3288d68feb20ca7526698aa67aa0f10cf9743f05eb073cbe1f70303d8"
+    },
+    {
+      "path": "interval-section.md",
+      "bytes": 6862,
+      "sha256": "255ea06293a6bdd12712b8ba91e6867bb1f2b36af9f7f8cb6249e26aa6373618"
+    },
+    {
+      "path": "sampler.py",
+      "bytes": 4110,
+      "sha256": "7c5fe99b1bb3c8504ab10a11a6450a22cc87acccd5712d98dc10a421eec16b65"
+    },
+    {
+      "path": "check.py",
+      "bytes": 4682,
+      "sha256": "9fe7ba8566ff29874746363985e3c0e1eb2e3036fbd07502c879b60096cf7509"
+    },
+    {
+      "path": "protocol.md",
+      "bytes": 2009,
+      "sha256": "d02faaa26aeb275221792c135f98629ed0b00be3c9b2bd85aba4df49f0a9ba6f"
+    },
+    {
+      "path": "results.json",
+      "bytes": 1234,
+      "sha256": "3b74ef806422d341b1a05fac4dd91810d7b052103eda9c2ae6c9122518ec114d"
+    },
+    {
+      "path": "connected-independent-proof-review.md",
+      "bytes": 1633,
+      "sha256": "d9778d30c2a49dcceb30e0d58dc6703414554ea3fc577057c5ecabd02d137557"
+    },
+    {
+      "path": "arithmetic-independent-code-review.md",
+      "bytes": 2917,
+      "sha256": "cf703d16f8f05f14555cd0b2c5f27d4699922aec87b523a93afc84486b436a44"
+    },
+    {
+      "path": "boxes/box-section.md",
+      "bytes": 4366,
+      "sha256": "920a43e24b06da7ca0deb986034119724360dbc1c98bdfd84aca8bed8f3348bd"
+    },
+    {
+      "path": "boxes/box.py",
+      "bytes": 6934,
+      "sha256": "04a14054350ae50b7e6a9658f984dbb997b92a31ce0658b041a5bceb2f134158"
+    },
+    {
+      "path": "boxes/check.py",
+      "bytes": 3547,
+      "sha256": "f9393667c8ce91b3cb6daf2c588708b92c595f849789e31973f11c4d149d5aff"
+    },
+    {
+      "path": "boxes/protocol.md",
+      "bytes": 2043,
+      "sha256": "b7699b6218d7f2969154919c2df4611b7545bf5e896bdafbe689923b6840a20d"
+    },
+    {
+      "path": "boxes/results.json",
+      "bytes": 3812,
+      "sha256": "5ad97606b4a24ee07cb4fa60721ddf3d51e72c68e51e9c4ef3dc62722c3aa22c"
+    },
+    {
+      "path": "boxes/arithmetic-independent-proof-review.md",
+      "bytes": 2506,
+      "sha256": "9280ad605a4aa9c4c959b5a3fc12b564d05e70c8aa95023131f60fc0b0577f7b"
+    },
+    {
+      "path": "author-replay-receipt.md",
+      "bytes": 1278,
+      "sha256": "5763bd8fb61d755b7085002fd17371397a1eb86799dd732fd3dd97196ca46d51"
+    }
+  ]
+}

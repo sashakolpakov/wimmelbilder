@@ -1,0 +1,225 @@
+{
+  "single_prime_comparisons": 826,
+  "three_axis_draws": [
+    {
+      "clear": 7,
+      "clear_after_discovery": 7,
+      "n": 31209,
+      "repair_proposals": 4,
+      "repairs": 1,
+      "sides": [
+        2,
+        31207,
+        31206
+      ]
+    },
+    {
+      "clear": 6,
+      "clear_after_discovery": 6,
+      "n": 31209,
+      "repair_proposals": 63,
+      "repairs": 2,
+      "sides": [
+        31208,
+        31207,
+        31206
+      ]
+    },
+    {
+      "clear": 6,
+      "clear_after_discovery": 6,
+      "n": 31209,
+      "repair_proposals": 34,
+      "repairs": 2,
+      "sides": [
+        15604,
+        10403,
+        6241
+      ]
+    },
+    {
+      "clear": 0,
+      "clear_after_discovery": 0,
+      "n": 71407,
+      "repair_proposals": 42,
+      "repairs": 8,
+      "sides": [
+        2,
+        71405,
+        71404
+      ]
+    },
+    {
+      "clear": 0,
+      "clear_after_discovery": 0,
+      "n": 71407,
+      "repair_proposals": 19,
+      "repairs": 8,
+      "sides": [
+        71406,
+        71405,
+        71404
+      ]
+    },
+    {
+      "clear": 0,
+      "clear_after_discovery": 0,
+      "n": 71407,
+      "repair_proposals": 29,
+      "repairs": 8,
+      "sides": [
+        35703,
+        23802,
+        14281
+      ]
+    },
+    {
+      "clear": 7,
+      "clear_after_discovery": 7,
+      "n": 3066351,
+      "repair_proposals": 110,
+      "repairs": 1,
+      "sides": [
+        2,
+        3066349,
+        3066348
+      ]
+    },
+    {
+      "clear": 8,
+      "clear_after_discovery": 8,
+      "n": 3066351,
+      "repair_proposals": 0,
+      "repairs": 0,
+      "sides": [
+        3066350,
+        3066349,
+        3066348
+      ]
+    },
+    {
+      "clear": 8,
+      "clear_after_discovery": 8,
+      "n": 3066351,
+      "repair_proposals": 0,
+      "repairs": 0,
+      "sides": [
+        1533175,
+        1022117,
+        613270
+      ]
+    }
+  ],
+  "two_axis_forward": [
+    {
+      "clear_grid": 0,
+      "n": 9,
+      "positive_row_squares": 1,
+      "sides": [
+        1,
+        8
+      ],
+      "sites": 81,
+      "slack_ratio": "225/292"
+    },
+    {
+      "clear_grid": 225,
+      "n": 15,
+      "positive_row_squares": 2,
+      "sides": [
+        2,
+        3
+      ],
+      "sites": 225,
+      "slack_ratio": "197/219"
+    },
+    {
+      "clear_grid": 225,
+      "n": 15,
+      "positive_row_squares": 2,
+      "sides": [
+        14,
+        14
+      ],
+      "sites": 225,
+      "slack_ratio": "828/1421"
+    },
+    {
+      "clear_grid": 441,
+      "n": 21,
+      "positive_row_squares": 2,
+      "sides": [
+        18,
+        19
+      ],
+      "sites": 441,
+      "slack_ratio": "4253/5643"
+    },
+    {
+      "clear_grid": 0,
+      "n": 25,
+      "positive_row_squares": 1,
+      "sides": [
+        24,
+        24
+      ],
+      "sites": 625,
+      "slack_ratio": "1475/1764"
+    },
+    {
+      "clear_grid": 2450,
+      "n": 35,
+      "positive_row_squares": 2,
+      "sides": [
+        2,
+        33
+      ],
+      "sites": 1225,
+      "slack_ratio": "29435/38247"
+    },
+    {
+      "clear_grid": 2025,
+      "n": 45,
+      "positive_row_squares": 2,
+      "sides": [
+        41,
+        44
+      ],
+      "sites": 2025,
+      "slack_ratio": "188481/199342"
+    },
+    {
+      "clear_grid": 3969,
+      "n": 63,
+      "positive_row_squares": 2,
+      "sides": [
+        3,
+        62
+      ],
+      "sites": 3969,
+      "slack_ratio": "109561/117273"
+    },
+    {
+      "clear_grid": 5625,
+      "n": 75,
+      "positive_row_squares": 2,
+      "sides": [
+        73,
+        74
+      ],
+      "sites": 5625,
+      "slack_ratio": "564418/602323"
+    },
+    {
+      "clear_grid": 22050,
+      "n": 105,
+      "positive_row_squares": 3,
+      "sides": [
+        1,
+        104
+      ],
+      "sites": 11025,
+      "slack_ratio": "251481/283946"
+    }
+  ]
+}
