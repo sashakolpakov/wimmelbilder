@@ -1,0 +1,475 @@
+{
+  "conditional_prefix_decodes": [
+    {
+      "address": 10009,
+      "factor": 10009,
+      "n": 100160063,
+      "oracle_calls_excluding_endpoints": 26
+    },
+    {
+      "address": 62760431606546735309,
+      "factor": 100140049,
+      "n": 100410670545621165721,
+      "oracle_calls_excluding_endpoints": 67
+    },
+    {
+      "address": 37650238939074430414,
+      "factor": 100180081,
+      "n": 100390606469180837783,
+      "oracle_calls_excluding_endpoints": 67
+    }
+  ],
+  "counts": {
+    "directed_singleton_grades": 12,
+    "paired_native_indices": 3036,
+    "planted_splits": 24,
+    "public_clearances": 60,
+    "square_input_checked_tags": 256
+  },
+  "rows": [
+    {
+      "CM_floor_nano": 95449550,
+      "M": 30,
+      "abs_error_bound": "19807040628566084398385987584/1314125906531702308943127429231",
+      "bits": 4,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100160063,
+      "singleton_floor_nano": 44402737
+    },
+    {
+      "CM_floor_nano": 95792414,
+      "M": 70,
+      "abs_error_bound": "26328072917139296674479506920917608079723773850137277813577744384/444870911234635896927191917798277053586675305723557234515031461606871",
+      "bits": 12,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100160063,
+      "singleton_floor_nano": 44539148
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 135,
+      "abs_error_bound": "165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576064/11302843013783612610575851880386512066013507784757936644379658303488188472588662785887053943757462244063810342019831692731645511433",
+      "bits": 24,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100160063,
+      "singleton_floor_nano": 44539618
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 271,
+      "abs_error_bound": "54624374234151766213262145869588543874209860176411919649966143993970993052202041929903572589539772749766081827581405105732721063150545838738336612780694159737611530891378807262929537318189580490579681412185183043434010607923007170897214483464192/67634608338125480546632568852974959342257495066283561311601913989381598666847304316852049427353226861057158916160542000030712496610713278637617493873066368141651994443874885865053424629531882502110983971163904879719988806669091976288537306608094885206188436553",
+      "bits": 48,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 10007,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100160063,
+      "singleton_floor_nano": 44539618
+    },
+    {
+      "CM_floor_nano": 95449550,
+      "M": 30,
+      "abs_error_bound": "19807040628566084398385987584/1314125906531702308943127429231",
+      "bits": 4,
+      "delta": 7,
+      "masks": {
+        "after_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": -1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100410670545621165721,
+      "singleton_floor_nano": 44402737
+    },
+    {
+      "CM_floor_nano": 95792414,
+      "M": 70,
+      "abs_error_bound": "26328072917139296674479506920917608079723773850137277813577744384/444870911234635896927191917798277053586675305723557234515031461606871",
+      "bits": 12,
+      "delta": 7,
+      "masks": {
+        "after_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": -1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100410670545621165721,
+      "singleton_floor_nano": 44539148
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 135,
+      "abs_error_bound": "165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576064/11302843013783612610575851880386512066013507784757936644379658303488188472588662785887053943757462244063810342019831692731645511433",
+      "bits": 24,
+      "delta": 7,
+      "masks": {
+        "after_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": -1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100410670545621165721,
+      "singleton_floor_nano": 44539618
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 271,
+      "abs_error_bound": "54624374234151766213262145869588543874209860176411919649966143993970993052202041929903572589539772749766081827581405105732721063150545838738336612780694159737611530891378807262929537318189580490579681412185183043434010607923007170897214483464192/67634608338125480546632568852974959342257495066283561311601913989381598666847304316852049427353226861057158916160542000030712496610713278637617493873066368141651994443874885865053424629531882502110983971163904879719988806669091976288537306608094885206188436553",
+      "bits": 48,
+      "delta": 7,
+      "masks": {
+        "after_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002702430729,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": -1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100410670545621165721,
+      "singleton_floor_nano": 44539618
+    },
+    {
+      "CM_floor_nano": 95449550,
+      "M": 30,
+      "abs_error_bound": "19807040628566084398385987584/1314125906531702308943127429231",
+      "bits": 4,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100390606469180837783,
+      "singleton_floor_nano": 44402737
+    },
+    {
+      "CM_floor_nano": 95792414,
+      "M": 70,
+      "abs_error_bound": "26328072917139296674479506920917608079723773850137277813577744384/444870911234635896927191917798277053586675305723557234515031461606871",
+      "bits": 12,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100390606469180837783,
+      "singleton_floor_nano": 44539148
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 135,
+      "abs_error_bound": "165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576064/11302843013783612610575851880386512066013507784757936644379658303488188472588662785887053943757462244063810342019831692731645511433",
+      "bits": 24,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100390606469180837783,
+      "singleton_floor_nano": 44539618
+    },
+    {
+      "CM_floor_nano": 95793619,
+      "M": 271,
+      "abs_error_bound": "54624374234151766213262145869588543874209860176411919649966143993970993052202041929903572589539772749766081827581405105732721063150545838738336612780694159737611530891378807262929537318189580490579681412185183043434010607923007170897214483464192/67634608338125480546632568852974959342257495066283561311601913989381598666847304316852049427353226861057158916160542000030712496610713278637617493873066368141651994443874885865053424629531882502110983971163904879719988806669091976288537306608094885206188436553",
+      "bits": 48,
+      "delta": 5,
+      "masks": {
+        "after_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": false
+        },
+        "at_selected": {
+          "factor": 1002101470343,
+          "stage": "boundary",
+          "strict_proxy_asymmetry": true
+        },
+        "empty": {
+          "strict_proxy_asymmetry": false
+        },
+        "full": {
+          "strict_proxy_asymmetry": false
+        },
+        "half": {
+          "directed_j1_contrast": 1,
+          "strict_proxy_asymmetry": false
+        },
+        "three": {
+          "strict_proxy_asymmetry": false
+        },
+        "two": {
+          "strict_proxy_asymmetry": false
+        }
+      },
+      "n": 100390606469180837783,
+      "singleton_floor_nano": 44539618
+    }
+  ]
+}

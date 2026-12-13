@@ -1,0 +1,3 @@
+# Registered small-component grading addition
+
+The original 12 configurations and their results were recorded before this addition. For the fully affirmative global directed operation, also handle a small prime found during public trial division: strip its full power, orient the two components, and sum all polynomial aliases of the singleton. For n=35 and n=675 at B=12,24 compare the predicted smooth energy to the actual selected coefficient computed by literal summation over all physical sites using 192-bit FLINT balls. Report the observed absolute difference and compare it to the same Taylor/Parseval bound. This separately exercises the promised operation after a small-prime hit.

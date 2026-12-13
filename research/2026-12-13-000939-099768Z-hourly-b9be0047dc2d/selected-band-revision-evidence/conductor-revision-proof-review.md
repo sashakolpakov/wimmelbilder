@@ -1,0 +1,9 @@
+# Independent review of the revised article
+
+The 21,844-byte research source has SHA-256 `36ec63dd4de60359a5c6a16a364e99b77b465c0d7ac72ca773ce37a6d4e97fd9`. I compared it with the previously reviewed 18,798-byte edition and read the new theorem and abstract. The previous theorems and numerical protocols are unchanged.
+
+On an odd nonsquare with exactly two prime-power components, a unit with negative Jacobi symbol partitions the two mixed roots of h(h−2)=0 by the Jacobi sign of their proper gcd. Exactly one root meets the positive condition. The component symmetry of the softened-log polynomial makes the two corresponding squared Fourier coefficients equal at every cleared truncation degree. The uniform Parseval estimate bounds the error on the directed singleton, and the previously proved first-harmonic lower bound gives a constant gap for conditional prefix readings. The concrete n=77 example selects 35, whose gcd is 7. The numerical address remains absent from the public global energy calculation.
+
+For the full two tagged axes, the positive j and negative j on opposite components differ by 2j modulo n. The approximant weights of each paired pair coincide. A membership disagreement in a canonical circular interval therefore exhibits a boundary within 2M steps of a proper nonunit. The stated scan handles wraparound, either endpoint and unions of intervals. On clearance the signed approximant contrast vanishes. The signed mask has norm at most one, so a single global Parseval estimate covers the true contrast. The proof uses both directed signs on each component in this cancellation.
+
+I rebuilt the frozen TeX (`3493039747ed968461ed26c6384f4ba4f6ac8a2bede0ab10cb214964ea830c0f`) independently, compared the extracted text of all six pages with the supplied PDF (`9493c59632a02fb28315c446e0e2536ae1b6188cf181046097307acbd31d9dcf`), and validated that PDF through Ghostscript.
