@@ -1,0 +1,39 @@
+{
+  "title": "Research archive, 13 December 2026 at 12:46 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-13T12:46:58.909176+00:00",
+  "base_commit": "17cafef41e8cd5f7a0ce5c823a9f000c94307dd1",
+  "previous_snapshot": "../2026-12-13-084241-346900Z-hourly-f33fdb4b4ece/README.md",
+  "previous_cutoff_utc": "2026-12-13T08:42:41.346900+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 2138,
+  "previously_archived_paths_with_new_current_bytes": [
+    "direct-fourier-band-sums-for-idempotent-harmonics.md",
+    "the-divisor-relation-lattice-of-translated-quadratics.md"
+  ],
+  "new_source_count": 2,
+  "new_source_bytes": 73198,
+  "files": [
+    {
+      "relative_path": "direct-fourier-band-sums-for-idempotent-harmonics.md",
+      "title": "Fourier bands and algebraic masks for the idempotents of a composite",
+      "bytes": 42685,
+      "sha256": "a199b3644c42c667cd1b54afdfaa9cbe5e0398c96d15a44439b418deb3c07dd4",
+      "status": "updated",
+      "previous_sha256": "5746e01f1720b17faaf4fe8a42132e189a7ffde0236e06eec527b27ecbad1bbf",
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "the-divisor-relation-lattice-of-translated-quadratics.md",
+      "title": "The divisor relation lattice of translated quadratics",
+      "bytes": 30513,
+      "sha256": "e2403374f5da59418d354c547a5f8b3c259d40dae678b33e154b68d1a8711153",
+      "status": "updated",
+      "previous_sha256": "92f2cb841da40b2722205d7de657dd481760f8e1b4cbe874f3effa1d6fb183a6",
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": []
+}
