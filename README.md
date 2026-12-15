@@ -10,15 +10,21 @@ each fixed semiprime; expectation is over the algorithm's randomness.
 
 Each PDF and its standalone LaTeX source are in the [manuscript directory](manuscript/).
 
-| Manuscript | PDF | LaTeX |
-|---|---|---|
-| Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization · A survey of five approaches | [PDF](manuscript/algebraic-routes-to-semiprime-factoring.pdf) | [Source](manuscript/algebraic-routes-to-semiprime-factoring.tex) |
-| Conditional Relation Acquisition and Factor Recovery for Semiprimes · Technical results and their acquisition hypotheses | [PDF](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) | [Source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex) |
-| Deterministic Listing of Bounded Points on Plane Curves · Algorithms for a supplied curve and search box | [PDF](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf) | [Source](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.tex) |
-
-For exact sampling and its arithmetic consequences, see the articles on
-[coherent binomial counts and gcd tests](manuscript/arithmetic-progressions-under-finite-coherent-binomial-powers.pdf)
-and [projected polynomial profiles and tensor norm bounds](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.pdf).
+| Manuscript | Result | PDF | LaTeX |
+|---|---|---|---|
+| Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization: Reductions, Algorithms, and Obstructions | Surveys five approaches to factoring and identifies their computational costs and open steps. | [PDF](manuscript/algebraic-routes-to-semiprime-factoring.pdf) | [Source](manuscript/algebraic-routes-to-semiprime-factoring.tex) |
+| Deterministic listing of bounded points on plane curves | Lists all rational or integer points within prescribed height bounds on a supplied rationally irreducible curve. | [PDF](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.pdf) | [Source](manuscript/deterministic-listing-of-bounded-points-on-plane-curves.tex) |
+| Exact sampling of projected arithmetic intervals and Cartesian boxes | Samples a site and its amplitude sign from a projected box on any odd composite. | [PDF](manuscript/exact-sampling-of-projected-arithmetic-intervals-and-cartesian-boxes.pdf) | [Source](manuscript/exact-sampling-of-projected-arithmetic-intervals-and-cartesian-boxes.tex) |
+| Sampling projected polynomial profiles on arithmetic intervals | Samples squared projected piecewise-polynomial values exactly on products of two distinct odd primes. | [PDF](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.pdf) | [Source](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.tex) |
+| Conditional Relation Acquisition and Factor Recovery for Semiprimes | Gives factor-recovery algorithms and states the cost and success probability required of their relation sources. | [PDF](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) | [Source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex) |
+| Exponent lattices of shifted quadratic units and divisor windows | Identifies short local exponent relations and searches for divisors in prescribed polynomial bands. | [PDF](manuscript/exponent-lattices-of-shifted-quadratic-units-and-divisor-windows.pdf) | [Source](manuscript/exponent-lattices-of-shifted-quadratic-units-and-divisor-windows.tex) |
+| Hidden prime orders from coincident curve values | Tests when shifted polynomial values can agree on a curve and bounds how often a proposed construction succeeds. | [PDF](manuscript/hidden-prime-orders-from-coincident-curve-values.pdf) | [Source](manuscript/hidden-prime-orders-from-coincident-curve-values.tex) |
+| The divisor relation lattice of translated quadratics | Classifies shortest relations among translates of $X(X-1)$ and samples designated signed tags after a binary number of common-site stride hits. | [PDF](manuscript/the-divisor-relation-lattice-of-translated-quadratics.pdf) | [Source](manuscript/the-divisor-relation-lattice-of-translated-quadratics.tex) |
+| Fourier bands and algebraic masks for the idempotents of a composite | Computes smooth Fourier band energies and evaluates polynomial masks for inputs with two prime-power components. | [PDF](manuscript/direct-fourier-band-sums-for-idempotent-harmonics.pdf) | [Source](manuscript/direct-fourier-band-sums-for-idempotent-harmonics.tex) |
+| Twisted tensor powers on the idempotents of a composite | Bounds the Fourier bandwidth needed on balanced semiprimes and recovers factors from specified harmonic readings. | [PDF](manuscript/twisted-tensor-powers-on-the-idempotents-of-a-composite.pdf) | [Source](manuscript/twisted-tensor-powers-on-the-idempotents-of-a-composite.tex) |
+| Two shifted copies on the idempotent shell | Samples individual shifted gcd amplitudes exactly and identifies measurements of their shared residue that recover a factor. | [PDF](manuscript/two-shifted-copies-on-the-idempotent-shell.pdf) | [Source](manuscript/two-shifted-copies-on-the-idempotent-shell.tex) |
+| Arithmetic progressions under finite coherent binomial powers | Bounds progression probabilities and tails and samples the full binomial count for two interfering characters. | [PDF](manuscript/arithmetic-progressions-under-finite-coherent-binomial-powers.pdf) | [Source](manuscript/arithmetic-progressions-under-finite-coherent-binomial-powers.tex) |
+| Searching for elliptic relations with a bank of tensor modes | Tests the span of supplied modes for elliptic relations that distinguish the two primes. | [PDF](manuscript/sampling-coherent-binomial-tensors-and-testing-native-relations.pdf) | [Source](manuscript/sampling-coherent-binomial-tensors-and-testing-native-relations.tex) |
 
 ## Complete factorization bound
 
