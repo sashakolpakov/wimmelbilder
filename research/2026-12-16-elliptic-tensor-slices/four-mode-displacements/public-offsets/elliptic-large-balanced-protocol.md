@@ -1,0 +1,3 @@
+# Size-matched balanced semiprime holdout
+
+Before any three- or four-curve results on this holdout, take the exact bit length L of each of the corrected 28 challenge moduli. With S the integer square root of 2^(L−1), uniformly sample odd candidates in [0.90S,1.04S] and [1.26S,1.60S] using the versioned SHAKE seed, independent per role and row, until each passes primality. Use integer endpoints rounded downward. This gives q/p between 1.2 and 1.8 and precisely L product bits without filtering on any curve or group order. Solvers receive the 28 labeled products only. Use PARI isprime on all 56 prime sides for the independent grade. The modulus source, caps and diagnostics are identical to those applied to the 28 official challenges. Score the holdout separately.

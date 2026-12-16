@@ -1,6 +1,6 @@
 # Elliptic and tensor slice benchmarks, 16 December 2026
 
-Four modulus-only searches were run on the same 28 historical RSA controls with supplied splits and the same 28 challenge inputs with no supplied splits. Each returned zero proper divisors on both panels under the budgets below. The qualification target on the hard panel is 12 of 28. The per-input table records the complete decimal input and the result for each search. It includes a row for every miss. [Challenge outcomes](challenge-outcomes.tsv) · [Build and verify the table](grade_challenges.py)
+The first five modulus-only searches were run on the same 28 historical RSA controls with supplied splits and the same 28 challenge inputs with no supplied splits. Each returned zero proper divisors on both panels under the budgets below. The qualification target on the hard panel is 12 of 28. The per-input table records the complete decimal input and the result for each search. It includes a row for every miss. [Challenge outcomes](challenge-outcomes.tsv) · [Build and verify the table](grade_challenges.py)
 
 | Search | Budget per modulus | Historical controls split | Hard challenges split |
 |---|---|---:|---:|
@@ -18,6 +18,17 @@ Four modulus-only searches were run on the same 28 historical RSA controls with 
 - On 56 generated balanced controls the Hessian search, including guards and self comparisons, split 12 through depth 64 and 21 through depth 2,048. The two-control historical comparison in the original protocol was extended to every other historical input using the same two starts and four scalar preparations. The sealed files retain each stage and both self comparisons so a guard or self hit can be attributed separately. [Hessian results](four-mode-displacements/public-offsets/elliptic-hessian-orbit-results.md) · [Historical extension](four-mode-displacements/public-offsets/elliptic-hessian-historical.jsonl)
 - On \(2627=37\cdot71\) the transported jet gave 71 after two doublings. The seed jet and all 256 ordinary group-operation guards were units. A sweep of 64 ordinary generated inputs found two splits on the point-operation guards, and none on the jet. The independent 16-input generated holdout yielded zero splits at either stage. [Jet proof and controls](cubic-reproducibility-audit/cm-class-two/zeta-transport.md) · [Direct grades](cubic-reproducibility-audit/cm-class-two/zeta-transport-grade.json)
 
+## Larger tensors and size-matched balanced controls
+
+The follow-up tested the same 28 hard challenges, the 28 historical controls with supplied factors and 28 new balanced semiprimes whose bit lengths exactly match the hard panel. The generator used only a seed, the target bit length, a fixed size band and independent primality checks. Both native primes in each new modulus were certified separately. The per-input table records the result of each full tensor and its controls. [84-input table](larger-tensor-outcomes.tsv) · [Table verification](grade_larger_tensors.py) · [Holdout protocol](four-mode-displacements/public-offsets/elliptic-large-balanced-protocol.md)
+
+- Four independently moved Hessian sections split 3/8 controls in the 26-bit-prime band on the four-way test alone. The six cross-pairs found zero at six times the number of joint candidate equalities. A within-section return split a different input. The four-way search split 0/28 in each large panel. [Receipts, costs and proper divisors](four-mode-displacements/public-offsets/elliptic-hessian-four-results.md) · [Replay](four-mode-displacements/public-offsets/elliptic-hessian-four-replay.md)
+- Four distinct CM two-torsion cubics gave five fourth-order-only splits on the 128-input small repeat and zero four-way hits on the independent 96-input size ladder. Every one of the 256 tested gcds was a unit on the three large panels. A forced rank-two family gave three skew positives. Four cubics with rational two-torsion gave balanced constructed positives at comparable prime sizes. The matched scalar exponent recovered the same divisors on these constructions. [Four-cubic comparisons and prime grades](four-mode-displacements/public-offsets/elliptic-four-curve-results.md) · [Rank-collapse proof](four-mode-displacements/public-offsets/elliptic-four-curve-family.md) · [Balanced-prime incidence bound for all moving small-height rational sections](four-mode-displacements/public-offsets/elliptic-four-rational-incidence.md)
+- For four quadratic two-torsion axes, the chosen determinant had local ranks three and four on balanced constructed inputs of 940 and 2,170 bits. The solver found both factors. The 14 lower subsets, the two alternative full partitions, ordinary scalar controls and the capped ECM and Pollard tests missed both. One gcd with the product of the 1,728 written integer determinants recovered both divisors directly. This same product gave a unit on all 84 large benchmark inputs. [Rank and comparator grades](four-mode-displacements/public-offsets/four-elliptic-flattening-results.md)
+- One quadratic, one cubic and one quintic elliptic torsion axis give a degree-30 joint ring with six matched proper subsets. The full test split 13 of 96 inputs on the ordinary size ladder (seven missed by all lower subsets) and two of two skew constructed inputs. It split zero of 28 in each of the three large panels. Native grading found a nonunit Euclidean pivot on every one of the 13 ordinary hits. The two skew constructed hits had a common-sheet zero at just one prime. [Protocol](four-mode-displacements/public-offsets/elliptic-thirty-protocol.md) · [Full and lower-dimensional grades](four-mode-displacements/public-offsets/elliptic-thirty-grade.json) · [Native order calculations](four-mode-displacements/public-offsets/elliptic-thirty-theory.md)
+- A moving section gave an elliptic cubic resolvent with provably different rational two-torsion ranks at the two factors on all 84 high-size inputs. A single-point multiplier produced zero factors there. On the 96-input size ladder the tensor selected curves split 27 inputs and the matched hash selected curves split 29. [Moving-section protocol, arithmetic certificates and costs](four-mode-displacements/public-offsets/elliptic-four-pencil-results.md)
+- In a separate diagnostic on the supplied factors, varying both the scalar center and relative scale inverted all 396 admissible local pairs on the degree-six axis. Of these, 264 at 20 historical prime factors had order outside the written seventh roots. The experiment measures exactly what a second parameter made accessible locally. [Inverse and numeric grade](four-mode-displacements/public-offsets/elliptic-sixth-cross-inverse.md)
+
 ## Replay
 
 The solvers use the public modulus, curve specifications and declared seeds. The tensor, Hessian and jet solvers are callable without the known-factor grading key. The complete historical grading key and generated-control keys are included for the independent graders. Python with python-flint is required for the arithmetic replays. The Hessian and structured tensor grading scripts use PARI/GP. Regenerating the structured tensor inputs also uses SymPy. Work in a scratch copy when rerunning scripts that overwrite receipts.
@@ -27,6 +38,7 @@ From this directory, check the archived file digests and reproduce the cross-met
 ```sh
 shasum -a 256 -c SHA256SUMS
 python3 grade_challenges.py
+python3 grade_larger_tensors.py
 ```
 
 For a Hessian replay, or to rerun the rank solver without overwriting its original rows, use the following commands from the package root. Choose unused output paths for the rank drivers. Regenerate the jet grade in a scratch copy.
@@ -40,6 +52,10 @@ python3 elliptic-sixth-cross.py user-rsa-28-decimals.tsv cross-rerun.jsonl
 python3 elliptic-sixth-cross-grade.py
 python3 elliptic-sixth-cross-centers.py
 python3 elliptic-hessian-historical.py
+python3 elliptic-four-curve.py user-rsa-28-decimals.tsv four-cubic-rerun.jsonl
+python3 elliptic-four-balanced-power.py elliptic-large-balanced.tsv rational-four-rerun.jsonl
+python3 elliptic-thirty-run.py elliptic-large-balanced.tsv degree-thirty-rerun.jsonl
+python3 elliptic-hessian-four.py --selftest
 cd ../../cubic-reproducibility-audit/cm-class-two
 python3 zeta-transport-panel.py small hard historical ordinary holdout
 python3 zeta-transport-grade.py

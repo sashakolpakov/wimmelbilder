@@ -1,0 +1,12 @@
+# A four-axis elliptic rank drop on balanced constructed inputs
+
+For the abscissa pairs \(x_i=\pm\sqrt{d_i}\) of nonzero two-torsion on \(y_i^2=x_i(x_i^2-d_i)\), use \(d_i=2,3,5,7\). Expand \((C+\sum x_i)^m\) in the squarefree products. The 16 coefficients form a four-by-four matrix for the cut \(\{2,3\}\mid\{5,7\}\). A rank drop at a single native prime gives a proper gcd with the determinant. Changing to the value matrix on geometric points multiplies the coefficient matrix on the two sides by invertible two-coordinate evaluation matrices on all unramified odd primes, so it gives the same rank. All 1,728 integer settings were fixed before constructing the inputs. [Protocol](four-elliptic-flattening-protocol.md)
+
+| Product bits | First proper gcd \((m,C)\) | Factor sizes | Rank at the two primes | Ratio \(q/p\) | Bounded scan CPU |
+|---:|---:|---:|---:|---:|---:|
+| 940 | (50,6) | 470 and 470 bits | 3 and 4 | 1.50556 | 1.25 s |
+| 2,170 | (79,12) | 1,085 and 1,085 bits | 3 and 4 | 1.62655 | 2.12 s |
+
+The generator stripped small primes from successive integer determinants until a residual met its prime and size criterion. It then generated a new comparable prime with primality as the only selection within the ratio band, and proved both primes in PARI. On these two products the 14 lower subsets, the two alternative full partitions, the base-two powers, Pollard \(p-1\) at 4,096 and four ordinary ECM curves at \((2,000,50,000)\) all missed. For \(1\le b\le65536\) the least \(|bq-ap|\) over all integers \(a\) had respectively 452 and 1,065 bits. [Modulus-only solver](four-elliptic-flattening.py) · [Solver receipts](four-elliptic-flattening-constructed.jsonl) · [Fixture generation](four-elliptic-flattening-generate.py)
+
+The exact same list of full determinants split 0/28 canonical RSA challenges, 0/28 independently generated balanced controls with the same bit lengths, and 0/28 known RSA controls. On the 2/2 constructed positives, a single gcd with the 1,493,434-bit product of those integer determinants gave the same prime. This is a specific precomputed polynomial library. If a horizontal move chooses \(C\) uniformly modulo a native prime \(p\), its rate for a fixed \(m\) is at most \((4m-8)/p\) whenever any previously tested determinant is a unit there. Indeed the coefficient on a subset \(S\) has degree at most \(m-|S|\) in \(C\). Summing over a determinant permutation uses each row and column index once and subtracts eight in total. [Matched-panel and baseline grade](four-elliptic-flattening-grade.json)

@@ -1,0 +1,13 @@
+# Moving a section between two four-curve tensors
+
+Use the abscissas \(x_i^2=d_i\) on the four curves \(y_i^2=x_i(x_i^2-d_i)\), for \(d_i=2,3,5,7\). Given only the input integer \(n\), set \(C=\lfloor\sqrt n\rfloor\). At each \(m=11,19,31\) form the squarefree coefficient tensors
+\[
+A=(C+x_1+x_2+x_3+x_4)^m,\qquad B=(C+1+x_1+2x_2+3x_3+5x_4)^{m+3}.
+\]
+For the three partitions into two axes on each side, compute the quartic determinant of the coefficient matrix of \(A+tB\). Compare the four scalar addresses \(t=0,1,-1,\infty\), the discriminant of each quartic, and pairwise resultants. At a native prime with invertible leading terms, these last two tests range over the entire algebraic closure for a repeated root or common root, respectively. Grade common-root degrees and gcds against derivatives at each supplied prime only after solving. Record all global zero results, guards, integer gcds, first hits, and timings.
+
+The hard and historical 28, the separately generated 28 matched balanced moduli, and the existing 96-input balanced ladder are the primary repeat. The earlier two balanced determinant fixtures are a separate cross-check. Freeze this schedule before executing it. Count every proper division even if its local explanation is a leading-coefficient loss. Do not credit a new pencil-only success for a factor obtained from one of the four scalar addresses on any scheduled partition.
+
+## Second experiment, prescribed after the first all-parameter exclusion
+
+Visit the nine determinant quartics in the displayed power and partition order. For the first quartic with unit leading term and Jacobi symbol of discriminant equal to minus one, take its monic cubic resolvent \(R\). On \(y^2=R(x)\) the three finite two-torsion coordinates are the three pair partitions of the four roots. An odd permutation fixes precisely one partition; an even permutation fixes zero or three. The Jacobi test therefore certifies different rational two-torsion ranks at the two prime factors of a squarefree semiprime. Use one twist through the written abscissa 2, then multiply the indicated point by \(\operatorname{lcm}(1,\ldots,256)\) using affine arithmetic with gcds at every inversion. Count a factor only after division. For an equal allowance, use the first negative discriminant among nine public monic hash-derived quartics as a comparator, with the identical twist, point and multiplication. If the nine choices are exhausted, record a blank. Grade native root counts on the historical and generated controls after sealing solver outputs. This comparison measures the part attributable to the tensor.
