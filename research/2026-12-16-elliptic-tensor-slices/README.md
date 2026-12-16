@@ -200,3 +200,7 @@ The 48-bit control split at 9 of 64 fresh shifts under one or both eight-curve s
 | Eight moving right curves against eight left curves, input split | 0/1 | 0/1 | 0/1 |
 
 The cross-center experiment tested every one of 16,386 parameter values on all three inputs. Its doubled section had 63 eligible scalar addresses on the small active prime and 77 on the matched active prime. The earlier single-scalar experiment had 70 on each. [Cross-center benchmark](four-mode-displacements/public-offsets/cm-horizontal-cross-center-results.md) · [Native preimage counts](four-mode-displacements/public-offsets/cm-horizontal-cross-preimage-grade.md)
+
+## Supplied historical controls on the eight-curve sections
+
+RSA-100, RSA-250 and RSA-896 each completed the original windows and the first frozen SHA-256 translation. The eight-curve original and doubled sections and all four unary comparisons yielded **0/3 historical input splits**. All 72 policy/window records cleared with no whole-modulus gcd. [Exact decimals, timings and per-input results](four-mode-displacements/public-offsets/cm-horizontal-historical-three-results.md)
