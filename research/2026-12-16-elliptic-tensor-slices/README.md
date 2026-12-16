@@ -189,3 +189,14 @@ The class-number-17 pilot compiled 17 distinct CM curve positions from each deci
 For both coordinate systems, each input gave 1,190 distinct values over each native algebraic closure. The 70 subsets centered on the fixed vertex of an inert reflection have rational values. A separate isolated process reconstructed the complete three-input search from the decimals, with all six policies clear throughout. [Horizontal compiler and single-scalar comparison](four-mode-displacements/public-offsets/cm-horizontal-orbit-section-results.md) · [Eight-curve window results](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-window-results.md) · [Sealed per-input window receipt](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-window.json)
 
 Post-run grading on the two known controls found 70 doubled targets on one native prime and zero on the other. The original-coordinate targets and doubled-coordinate targets were disjoint. On the 928-bit matched control a common uniform translation of both windows had log-base-two success probability about −443.4 for the doubled coordinate, or −442.4 for either coordinate. The challenge row retains only its public squarefreeness result. [Retrospective counts and public projection](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-local-grade.md)
+
+## Prospective common translations and a moving right-hand section
+
+The 48-bit control split at 9 of 64 fresh shifts under one or both eight-curve sections. All four unary comparisons missed those nine shifts. The exact prior either-section probability of 20.69% predicts 13.24 hits, with an exact two-sided binomial p-value of .219 for the observed nine. All six methods cleared both shifts on each of the two 928-bit inputs. [Per-shift probabilities, exact divisor and timings](four-mode-displacements/public-offsets/cm-horizontal-translation-repeat-results.md)
+
+| Modulus-only search | Ordinary 48-bit control | Independent 928-bit control | 928-bit challenge |
+|---|---:|---:|---:|
+| Eight-curve sums on fresh common translations, input split | 1/1 | 0/1 | 0/1 |
+| Eight moving right curves against eight left curves, input split | 0/1 | 0/1 | 0/1 |
+
+The cross-center experiment tested every one of 16,386 parameter values on all three inputs. Its doubled section had 63 eligible scalar addresses on the small active prime and 77 on the matched active prime. The earlier single-scalar experiment had 70 on each. [Cross-center benchmark](four-mode-displacements/public-offsets/cm-horizontal-cross-center-results.md) · [Native preimage counts](four-mode-displacements/public-offsets/cm-horizontal-cross-preimage-grade.md)
