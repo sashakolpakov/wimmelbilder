@@ -1,0 +1,92 @@
+[
+ {
+  "ell": 7,
+  "pairs": 100,
+  "collision_pairs": 100,
+  "rate": "1",
+  "probability": 1.0,
+  "ell_times_probability": 7.0,
+  "union_bound": "1"
+ },
+ {
+  "ell": 11,
+  "pairs": 1296,
+  "collision_pairs": 1278,
+  "rate": "71/72",
+  "probability": 0.9861111111111112,
+  "ell_times_probability": 10.847222222222221,
+  "union_bound": "1"
+ },
+ {
+  "ell": 13,
+  "pairs": 3025,
+  "collision_pairs": 2773,
+  "rate": "2773/3025",
+  "probability": 0.9166942148760331,
+  "ell_times_probability": 11.91702479338843,
+  "union_bound": "1"
+ },
+ {
+  "ell": 17,
+  "pairs": 11025,
+  "collision_pairs": 8721,
+  "rate": "969/1225",
+  "probability": 0.7910204081632654,
+  "ell_times_probability": 13.44734693877551,
+  "union_bound": "1"
+ },
+ {
+  "ell": 19,
+  "pairs": 18496,
+  "collision_pairs": 13672,
+  "rate": "1709/2312",
+  "probability": 0.7391868512110726,
+  "ell_times_probability": 14.04455017301038,
+  "union_bound": "1"
+ },
+ {
+  "ell": 67,
+  "pairs": 4326400,
+  "collision_pairs": 1093960,
+  "rate": "27349/108160",
+  "probability": 0.2528568786982249,
+  "ell_times_probability": 16.941410872781066,
+  "union_bound": "18/65"
+ },
+ {
+  "ell": 127,
+  "pairs": 60062500,
+  "collision_pairs": 8252020,
+  "rate": "412601/3003125",
+  "probability": 0.13739055150884497,
+  "ell_times_probability": 17.44860004162331,
+  "union_bound": "18/125"
+ },
+ {
+  "ell": 257,
+  "pairs": 1048788225,
+  "collision_pairs": 72350721,
+  "rate": "8038969/116532025",
+  "probability": 0.06898506226078197,
+  "ell_times_probability": 17.729161001020962,
+  "union_bound": "6/85"
+ },
+ {
+  "ell": 509,
+  "pairs": 16453449441,
+  "collision_pairs": 577449441,
+  "rate": "64161049/1828161049",
+  "probability": 0.03509595012709408,
+  "ell_times_probability": 17.863838614690888,
+  "union_bound": "6/169"
+ },
+ {
+  "ell": 1009,
+  "pairs": 256563523441,
+  "collision_pairs": 4559529421,
+  "rate": "86028857/4840821197",
+  "probability": 0.0177715419551779,
+  "ell_times_probability": 17.931485832774502,
+  "union_bound": "18/1007"
+ }
+]
