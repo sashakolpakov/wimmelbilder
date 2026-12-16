@@ -1,0 +1,34 @@
+{
+  "raw_sha256": "b993191a30e738668baa7bb658acd5b2dc416c774872cc5d2afe2fbbcbd62219",
+  "summary": {
+    "known": {
+      "rows": 28,
+      "coefficients": 7168,
+      "determinants": 197,
+      "proper_divisions": 0,
+      "splits": 0
+    },
+    "matched": {
+      "rows": 28,
+      "coefficients": 7168,
+      "determinants": 207,
+      "proper_divisions": 0,
+      "splits": 0
+    },
+    "hard": {
+      "rows": 28,
+      "coefficients": 7168,
+      "determinants": 193,
+      "proper_divisions": 0,
+      "splits": 0
+    },
+    "holdout16": {
+      "rows": 16,
+      "coefficients": 4096,
+      "determinants": 113,
+      "proper_divisions": 333,
+      "splits": 16
+    }
+  },
+  "replay_cpu": 1.2754489999999998
+}

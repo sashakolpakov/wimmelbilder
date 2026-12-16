@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "known": {
+      "rows": 28,
+      "tests": 114997,
+      "splits": 0,
+      "cpu": 13.834038000000001,
+      "found_by_det": 0,
+      "found_by_coeff": 0
+    },
+    "matched": {
+      "rows": 28,
+      "tests": 115007,
+      "splits": 0,
+      "cpu": 75.381868,
+      "found_by_det": 0,
+      "found_by_coeff": 0
+    },
+    "hard": {
+      "rows": 28,
+      "tests": 114993,
+      "splits": 0,
+      "cpu": 45.768649999999994,
+      "found_by_det": 0,
+      "found_by_coeff": 0
+    },
+    "holdout16": {
+      "rows": 16,
+      "tests": 65713,
+      "splits": 16,
+      "cpu": 0.19823999999999842,
+      "found_by_det": 1,
+      "found_by_coeff": 16
+    }
+  },
+  "bit_upper_bounds": {
+    "coefficient_bits": 114725862,
+    "dyadic_determinants_bits": 862777,
+    "all_rank_witnesses_bits": 114820163
+  }
+}
