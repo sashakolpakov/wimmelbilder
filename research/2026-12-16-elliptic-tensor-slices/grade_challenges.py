@@ -66,12 +66,20 @@ def main():
             jet[int(row['n'])]=[z for d in row['data'] for z in ([d['guard'][-1]] if d['guard'] else [])+[g for _,g in d['jet_hits']]]
         ranks={int(r['n']):rank_hits(r) for r in jsonl(obs/f'tensor-power-rank-{prefix}.jsonl')}
         sweeps={int(r['n']):rank_hits(r) for r in jsonl(obs/f'tensor-rank-span-{prefix}.jsonl')}
+        cross={int(r['n']):r for r in jsonl(obs/f'elliptic-sixth-cross-{prefix}.jsonl')}
         ns={int(s.split()[1]) for s in inputs.read_text().splitlines()}
-        assert len(ns)==28 and set(ranks)==set(sweeps)==set(jet)==ns and ns<=set(short) and ns<=set(deep)
+        assert len(ns)==28 and set(ranks)==set(sweeps)==set(jet)==set(cross)==ns and ns<=set(short) and ns<=set(deep)
         for s in inputs.read_text().splitlines():
             label,raw=s.split();n=int(raw)
             output={'cohort':cohort,'input_id':label,'known_name':authentic[n] if cohort=='known' else '', 'n':n}
-            for key,hits in [('rank_prefix',ranks[n]),('rank_sweep',sweeps[n]),('hessian_64',short[n]),('hessian_2048',deep[n]),('jet_256',jet[n])]:
+            row=cross[n]
+            scores=row.get('tests',{})
+            extra=[('cross_guard',row.get('guards',[])),
+                   ('cross_ratio',[z for pair in scores.get('cross',[]) for z in pair]),
+                   ('cross_full_order',scores.get('full_order',[])),
+                   ('cross_single_curves',[z for mode in ('quadratic','cubic') for pair in scores.get(mode,[]) for z in pair]),
+                   ('cross_scalar',scores.get('scalar',[]))]
+            for key,hits in [('rank_prefix',ranks[n]),('rank_sweep',sweeps[n]),('hessian_64',short[n]),('hessian_2048',deep[n]),('jet_256',jet[n])]+extra:
                 g={int(v) for v in hits}-{1,n}
                 assert all(1<v<n and n%v==0 for v in g)
                 output[key]=','.join(map(str,sorted(g))) if g else 'no split'

@@ -1,15 +1,18 @@
 # Elliptic and tensor slice benchmarks, 16 December 2026
 
-Three modulus-only searches were run on the same 28 historical RSA controls with supplied splits and the same 28 challenge inputs with no supplied splits. Each returned zero proper divisors on both panels under the budgets below. The qualification target on the hard panel is 12 of 28. The per-input table records the complete decimal input and the result for each search. It includes a row for every miss. [Challenge outcomes](challenge-outcomes.tsv) · [Build and verify the table](grade_challenges.py)
+Four modulus-only searches were run on the same 28 historical RSA controls with supplied splits and the same 28 challenge inputs with no supplied splits. Each returned zero proper divisors on both panels under the budgets below. The qualification target on the hard panel is 12 of 28. The per-input table records the complete decimal input and the result for each search. It includes a row for every miss. [Challenge outcomes](challenge-outcomes.tsv) · [Build and verify the table](grade_challenges.py)
 
 | Search | Budget per modulus | Historical controls split | Hard challenges split |
 |---|---|---:|---:|
 | Two-curve tensor power | Up to 64 binary prefix exponents, with a determinant, nine minors, nine coefficients and two matched single curves | 0/28 | 0/28 |
 | Contiguous tensor powers | 512 consecutive powers from each of two public centers | 0/28 | 0/28 |
 | Hessian orbit comparison | Two starts, four scalar preparations, both self and cross comparisons through depths 64 and 2,048 | 0/28 | 0/28 |
+| Quadratic–cubic torsion cross-ratio | Six conjugates of the jointly normalized term, both single-curve axes, one full-order test and three scalar checks | 0/28 | 0/28 |
 | Divided elliptic jet | Two public starts, 256 doublings per start, with all group denominators checked | 0/28 | 0/28 |
 
 ## Controls that split
+
+- On three skew inputs generated to satisfy the prescribed degree-six congruence, the cross-ratio method found a proper divisor on all three at 446, 893 and 1,344 bits. The quadratic and cubic axes and all three scalar checks missed all three. The full-order test on the same jointly constructed element obtained every one of those factors. On the independently generated 96-case panel, the cross-ratio split zero, the full-order test split two, and the scalar checks split one. A separate grade with the known prime factors excludes every regular scalar center for the full coefficient test on all 28 historical inputs. Partial-sheet resultants on reducible local algebras remain a separate test. [All-center grade](four-mode-displacements/public-offsets/elliptic-sixth-cross-centers.json) · [Protocol](four-mode-displacements/public-offsets/elliptic-sixth-cross-protocol.md) · [Results and proof](four-mode-displacements/public-offsets/elliptic-sixth-cross-results.md) · [Cross-ratio grades](four-mode-displacements/public-offsets/elliptic-sixth-cross-grade.json)
 
 - On a generated 96-input size ladder, the prefix search returned nine divisors, two on inputs missed by the two single-curve channels. On a separately seeded 96-input ladder the contiguous search split 19 inputs from the modulus center and 21 from the matched hash center. On three skew planted controls of 573, 1,005 and 1,421 bits the tensor split all three. The scalar comparator using base 2 and exponent \(N-1\) also split all three. [Protocol](four-mode-displacements/public-offsets/tensor-power-rank-protocol.md) · [Cohort and stage counts](four-mode-displacements/public-offsets/tensor-power-rank-summary.json) · [Planted-control grades](four-mode-displacements/public-offsets/tensor-power-rank-structured-grade.json)
 - On 56 generated balanced controls the Hessian search, including guards and self comparisons, split 12 through depth 64 and 21 through depth 2,048. The two-control historical comparison in the original protocol was extended to every other historical input using the same two starts and four scalar preparations. The sealed files retain each stage and both self comparisons so a guard or self hit can be attributed separately. [Hessian results](four-mode-displacements/public-offsets/elliptic-hessian-orbit-results.md) · [Historical extension](four-mode-displacements/public-offsets/elliptic-hessian-historical.jsonl)
@@ -33,6 +36,9 @@ cd four-mode-displacements/public-offsets
 python3 replay.py --id 018-03
 python3 tensor-power-rank-slices.py user-rsa-28-decimals.tsv rank-prefix-rerun.jsonl
 python3 tensor-power-rank-sweep.py user-rsa-28-decimals.tsv rank-sweep-rerun.jsonl
+python3 elliptic-sixth-cross.py user-rsa-28-decimals.tsv cross-rerun.jsonl
+python3 elliptic-sixth-cross-grade.py
+python3 elliptic-sixth-cross-centers.py
 python3 elliptic-hessian-historical.py
 cd ../../cubic-reproducibility-audit/cm-class-two
 python3 zeta-transport-panel.py small hard historical ordinary holdout
