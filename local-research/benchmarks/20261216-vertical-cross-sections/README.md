@@ -12,6 +12,8 @@ The decision threshold for the 28 hard challenges is 12 verified proper divisors
 
 Each large-input campaign returned zero factors on the 28 hard challenges, 28 historical controls and 28 size-matched controls. The initial quartic at scales 1 and 3 split 30/48 and 29/48 ordinary small products respectively. At width 1024, both scales split 9/12 fresh small products, eight in common. The planted 986-bit case split under both the original quartic and the cheaper raw integer comparator.
 
+[Following cycle including cubic rank, paired Shanks fibres and marked-point sections](CYCLE-2035.md)
+
 ## Replaying the measurements
 
 The primary quartic solver accepts one decimal integer. From this directory, with Python and python-flint installed, run

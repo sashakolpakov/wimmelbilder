@@ -1,0 +1,63 @@
+{
+  "sealed_utc": "2026-12-16T20:10:40.534257+00:00",
+  "raw_sha256": "73b922462a3928d695f12f2786c6b4c1bdf09f858f266884a5907c8515d34027",
+  "freeze_sha256": "5c8c8f8bf73ffaeeb390b4360eaf217c49e4052c7009d7621db40c8d43e234bf",
+  "inputs": 351,
+  "wall_seconds": 55.37257695198059,
+  "scores": {
+    "prime_sanity": {
+      "inputs": 8,
+      "setup_cpu": 0.0011299999999999921,
+      "prop_cpu": 0.003618000000000038,
+      "viable_inputs": 8
+    },
+    "exhaustive": {
+      "inputs": 210,
+      "setup_cpu": 0.0191439999999998,
+      "prop_cpu": 0.0721869999999995,
+      "viable_inputs": 181,
+      "setup": 69,
+      "one_v-2": 18,
+      "rotate-2": 25,
+      "linked-0": 41,
+      "linked-2": 26,
+      "one_u-2": 20,
+      "swap-0": 10,
+      "swap-2": 14,
+      "one_v-0": 1,
+      "linked_standalone": 19,
+      "rotate-0": 14
+    },
+    "sanity": {
+      "inputs": 1,
+      "setup_cpu": 0.00010599999999999499,
+      "prop_cpu": 0.00042199999999997795,
+      "viable_inputs": 1
+    },
+    "small": {
+      "inputs": 48,
+      "setup_cpu": 0.005793000000000215,
+      "prop_cpu": 0.02898699999999993,
+      "viable_inputs": 48,
+      "setup": 1
+    },
+    "solved": {
+      "inputs": 28,
+      "setup_cpu": 0.027178999999998787,
+      "prop_cpu": 1.039000000000003,
+      "viable_inputs": 28
+    },
+    "hard": {
+      "inputs": 28,
+      "setup_cpu": 0.09370699999999926,
+      "prop_cpu": 5.395885999999997,
+      "viable_inputs": 28
+    },
+    "matched": {
+      "inputs": 28,
+      "setup_cpu": 0.09560499999999839,
+      "prop_cpu": 5.343986000000001,
+      "viable_inputs": 28
+    }
+  }
+}

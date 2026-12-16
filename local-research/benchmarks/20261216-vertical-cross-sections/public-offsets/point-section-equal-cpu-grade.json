@@ -1,0 +1,19 @@
+{
+  "sha256": "33375c526fb5b18eeeb0482603d339b657c79d0b14643f8262c81e3b0e9892d0",
+  "ordered_arms": [
+    3,
+    5
+  ],
+  "cells": {
+    "(True, True)": 48,
+    "(True, False)": 9,
+    "(False, False)": 30,
+    "(False, True)": 9
+  },
+  "cpu_seconds": {
+    "3": 4.886864999999999,
+    "5": 4.861808999999999
+  },
+  "replayed_positive_runs": 114,
+  "two_sided_exact_paired_p": 1.0
+}
