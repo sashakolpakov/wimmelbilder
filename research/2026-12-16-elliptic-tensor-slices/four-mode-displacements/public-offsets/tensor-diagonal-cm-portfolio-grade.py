@@ -85,6 +85,13 @@ def grade(panel):
 
 if __name__=='__main__':
     grades={panel:grade(panel) for panel in ('mixed','repeat')}
+    cases={k:{r['n'] for r in v['rows'].values()} for k,v in grades.items()}
+    distinct=len(cases['mixed']|cases['repeat'])
+    overlapping=sorted(cases['mixed']&cases['repeat'])
+    assert distinct==92 and overlapping==[9797,10403,10807]
+    for record in grades.values():
+        record['distinct_moduli_across_panels']=distinct
+        record['cross_panel_overlap']=overlapping
     (HERE/'tensor-diagonal-cm-portfolio-grade.json').write_text(json.dumps(grades,indent=1)+'\n')
     for panel,g in grades.items():
         print(panel,g['totals'],g['native_checks'],g['cpu_seconds'],g['completed_per_input'])
