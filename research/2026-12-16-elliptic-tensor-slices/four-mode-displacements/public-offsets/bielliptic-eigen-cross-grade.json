@@ -1,0 +1,4293 @@
+{
+ "panels": {
+  "holdout": {
+   "totals": {
+    "guards": 2,
+    "ordinate_guards": 2,
+    "global_boundaries": 0,
+    "affine_points": 1309503,
+    "scalar_additions": 1334679,
+    "charged_pairs_per_test": 1339680769,
+    "short_registered": 52,
+    "registered_equal_indices": 0,
+    "short_unscaled": 41,
+    "unscaled_equal_indices": 0,
+    "N_registered": 60,
+    "N_unscaled": 42,
+    "cpu_s": 15.324593999999998,
+    "registered_either": 74,
+    "registered_both": 38,
+    "unscaled_either": 63,
+    "unscaled_both": 20,
+    "n": 160
+   },
+   "by_size": {
+    "23": {
+     "registered": 32,
+     "unscaled": 32,
+     "total": 32
+    },
+    "25": {
+     "registered": 21,
+     "unscaled": 15,
+     "total": 32
+    },
+    "26": {
+     "registered": 16,
+     "unscaled": 13,
+     "total": 32
+    },
+    "28": {
+     "registered": 5,
+     "unscaled": 3,
+     "total": 32
+    },
+    "32": {
+     "registered": 0,
+     "unscaled": 0,
+     "total": 32
+    }
+   },
+   "paired": {
+    "(True, True)": 51,
+    "(True, False)": 23,
+    "(False, False)": 74,
+    "(False, True)": 12
+   }
+  },
+  "known": {
+   "totals": {
+    "guards": 0,
+    "ordinate_guards": 0,
+    "global_boundaries": 0,
+    "affine_points": 28672,
+    "scalar_additions": 79158,
+    "charged_pairs_per_test": 3670016,
+    "short_registered": 0,
+    "short_unscaled": 0,
+    "N_registered": 0,
+    "N_unscaled": 0,
+    "cpu_s": 2.8450659999999997,
+    "registered_either": 0,
+    "registered_both": 0,
+    "unscaled_either": 0,
+    "unscaled_both": 0,
+    "n": 28
+   },
+   "by_size": {},
+   "paired": {
+    "(False, False)": 28
+   }
+  },
+  "matched": {
+   "totals": {
+    "guards": 0,
+    "ordinate_guards": 0,
+    "global_boundaries": 0,
+    "affine_points": 28672,
+    "scalar_additions": 141124,
+    "charged_pairs_per_test": 3670016,
+    "short_registered": 0,
+    "short_unscaled": 0,
+    "N_registered": 0,
+    "N_unscaled": 0,
+    "cpu_s": 9.166927,
+    "registered_either": 0,
+    "registered_both": 0,
+    "unscaled_either": 0,
+    "unscaled_both": 0,
+    "n": 28
+   },
+   "by_size": {},
+   "paired": {
+    "(False, False)": 28
+   }
+  },
+  "hard": {
+   "totals": {
+    "guards": 0,
+    "ordinate_guards": 0,
+    "global_boundaries": 0,
+    "affine_points": 28672,
+    "scalar_additions": 140676,
+    "charged_pairs_per_test": 3670016,
+    "short_registered": 0,
+    "short_unscaled": 0,
+    "N_registered": 0,
+    "N_unscaled": 0,
+    "cpu_s": 9.140084,
+    "registered_either": 0,
+    "registered_both": 0,
+    "unscaled_either": 0,
+    "unscaled_both": 0,
+    "n": 28
+   },
+   "by_size": {},
+   "paired": {
+    "(False, False)": 28
+   }
+  }
+ },
+ "native_pair_census": {
+  "arity-23-00": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-01": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-02": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-03": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-04": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 5,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-05": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-06": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 11,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-07": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-08": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 4,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-09": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 8,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-10": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-11": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-12": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-13": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-14": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-15": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 5,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-16": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-17": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-18": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 22,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-19": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-20": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-21": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 5,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-22": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-23": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-24": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-25": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-26": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-27": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-28": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-29": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 3,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-30": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-23-31": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 91,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 50,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-00": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-01": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-02": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-03": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-04": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-05": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-06": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 6,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 4,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-07": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-08": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 2,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-09": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-10": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-11": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-12": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-13": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-14": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-15": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-16": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-17": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-18": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-19": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 3,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-20": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-21": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-22": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-23": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-24": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-25": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-26": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-27": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-28": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-29": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-30": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-25-31": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-00": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-01": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-02": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-03": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-04": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-05": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-06": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-07": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-08": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-09": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-10": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-11": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-12": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-13": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-14": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-15": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-16": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-17": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-18": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-19": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-20": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-21": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-22": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-23": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-24": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-25": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-26": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-27": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-28": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-29": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-30": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-26-31": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-00": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-01": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-02": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-03": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-04": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-05": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-06": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-07": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-08": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-09": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-10": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-11": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-12": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-13": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-14": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-15": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-16": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-17": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-18": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-19": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-20": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-21": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-22": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 1,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-23": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-24": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-25": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-26": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-27": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-28": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 1,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-29": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-30": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 2,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-28-31": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-00": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-01": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-02": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-03": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-04": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-05": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-06": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-07": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-08": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-09": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-10": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-11": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-12": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-13": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-14": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-15": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-16": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-17": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-18": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-19": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-20": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-21": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-22": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-23": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-24": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-25": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-26": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-27": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-28": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-29": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-30": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  },
+  "arity-32-31": {
+   "short": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   },
+   "N": {
+    "registered": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    },
+    "unscaled": {
+     "square_side_pairs": 0,
+     "inert_side_pairs": 0,
+     "both_primes": 0
+    }
+   }
+  }
+ }
+}

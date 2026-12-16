@@ -2,6 +2,7 @@
 import csv
 import hashlib
 from grade_moving_sections import make_table
+from grade_prescribed_sections import make_prescribed_table
 import json
 from pathlib import Path
 
@@ -71,6 +72,7 @@ def main():
             ("balanced", P / "elliptic-large-balanced.tsv", "balanced-holdout", "random", ["holdout0", "holdout1"])]:
         inputs = [(s.split()[0], int(s.split()[1])) for s in src.read_text().splitlines()]
         moving = make_table(group, inputs)
+        prescribed = make_prescribed_table(group, inputs)
         ns = {n for _, n in inputs}
         def pencil_rows(stem):
             data = json.loads((P / (stem + "-" + group + ".json")).read_text())
@@ -150,6 +152,7 @@ def main():
                 r["normalized_scalar_" + model] = divisors(
                     n, drawguards + native_guards + section_values(z["synthetic"][actual]))
             r.update(moving[n])
+            r.update(prescribed[n])
             output.append(r)
     with (ROOT / "larger-tensor-outcomes.tsv").open("w") as f:
         writer = csv.DictWriter(f, list(output[0]), delimiter="\t", lineterminator="\n")

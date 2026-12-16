@@ -44,6 +44,16 @@ Normalizing each of twenty moved coordinates by its own initial value increased 
 - Comparing squared ordinates on the two quotients split 53/160 with the original paired origins, 56/160 with crossed origins, and 80/160 with one quotient curve. All three high-size panels gave zero. The independent grade checks 648 native affine grids and all 606 registered horizontal incidences used to grade the selectors. [Horizontal-ordinate pairings and discriminant selectors](four-mode-displacements/public-offsets/bielliptic-horizontal-results.md) · [Replay](four-mode-displacements/public-offsets/bielliptic-horizontal-replay.md)
 - Moving to a second nonbacktracking Richelot isogeny increased the section hits from nine to twelve on the 96-input ladder. The historical, hard and matched balanced panels all gave zero. For the registered pencil, fifteen linear and fifteen degree-twelve integer conditions describe the whole menu. On the 56 known historical primes, 19 to 44 local parameters were eligible. [Isogenies, prime-field census and all registered receipts](four-mode-displacements/public-offsets/genus-two-richelot-sections.md)
 
+## Conjugate point sections at a Jacobi-selected prime
+
+The modulus-only Jacobi pilot gives four actual points on the selected elliptic row at one hidden prime and zero at its partner. Directly checking 2,048 successive multiples on each of two elliptic trajectories split 0 of 160 ordinary controls. Grading over disclosed fields found an accessible target on 113 and 97 of those inputs respectively. The earliest accessible indices were 17,311 and 97,188. All three 28-input high-size panels had zero splits. [Curve definitions, subgroup tests and timing](four-mode-displacements/public-offsets/bielliptic-prescribed-row-results.md)
+
+Comparing two elliptic coordinates after dividing the twist coordinate by D split 74/160 ordinary inputs across starts 1 and N. The same tables without that rescaling split 63/160. Exact replay of every native search found 397 regular pairs in the registered coordinates, all at the prime selected by the Jacobi construction. There were zero hits on the 28 hard, 28 historical and 28 random challenge-sized controls. [Same-parity comparison, per-size scores and receipt](four-mode-displacements/public-offsets/bielliptic-eigen-cross-results.md)
+
+On the same curve two opposite-parity sections split 1/160 and 2/160. Comparing the abscissa sums of two and four moving curves to a polynomial of quadratic conjugate targets split 18 and 19 of the 160 ordinary controls, with 20 splits at matched hash locations. All three high panels had zero hits across these searches, despite modulus-only certification of 256 distinct local abscissas at the selected prime and zero at its partner on every high input. [Conjugate target counts and curve comparators](four-mode-displacements/public-offsets/bielliptic-conjugate-multisection-results.md) · [Opposite-parity point verification](four-mode-displacements/public-offsets/bielliptic-conjugate-opposite-independent-grade.md)
+
+The baby-step giant-step search covers both signs of the target on the same prescribed row. Across two elliptic origins it split 19 of the 160 small controls. Two scalar intervals split 10 at the same numerical cap, and a scalar portfolio given the elliptic per-input CPU allowance split 25. All three 28-input large panels returned zero. The small panel was reused after its direct search was graded. [Window coverage, split counts and matched costs](four-mode-displacements/public-offsets/bielliptic-prescribed-bsgs-results.md)
+
 ## Replay
 
 The solvers use the public modulus, curve specifications and declared seeds. The tensor, Hessian and jet solvers are callable without the known-factor grading key. The complete historical grading key and generated-control keys are included for the independent graders. Python with python-flint is required for the arithmetic replays. The Hessian and structured tensor grading scripts use PARI/GP. Regenerating the structured tensor inputs also uses SymPy. Work in a scratch copy when rerunning scripts that overwrite receipts.
@@ -74,6 +84,27 @@ python3 elliptic-hessian-four.py --selftest
 cd ../../cubic-reproducibility-audit/cm-class-two
 python3 zeta-transport-panel.py small hard historical ordinary holdout
 python3 zeta-transport-grade.py
+```
+
+To replay the conjugate section runs from the package root, use a scratch copy and a Python environment with python-flint. The native graders additionally use PARI/GP.
+
+```sh
+cd four-mode-displacements/public-offsets
+for group in holdout known matched hard; do
+  python3 bielliptic-prescribed-row.py "$group"
+  python3 bielliptic-eigen-cross.py "$group" > "bielliptic-eigen-cross-$group.jsonl"
+  python3 bielliptic-conjugate-opposite.py "$group"
+  python3 bielliptic-conjugate-opposite-grade.py "$group"
+  python3 bielliptic-conjugate-multisection.py "$group"
+  python3 bielliptic-prescribed-bsgs.py "$group"
+  python3 bielliptic-prescribed-cpu.py "$group"
+done
+python3 bielliptic-prescribed-row-grade.py
+python3 bielliptic-eigen-cross-grade.py
+python3 bielliptic-conjugate-opposite-grade.py toy
+python3 bielliptic-conjugate-opposite-inertia.py
+python3 bielliptic-conjugate-multisection-grade.py
+python3 bielliptic-prescribed-bsgs-grade.py
 ```
 
 The stage timings in the sealed files belong to the original runs. The public Hessian helper contains the same four arithmetic functions exercised by the original solver. All 108 available previously recorded hard and historical jet seeds are included for direct comparison.
