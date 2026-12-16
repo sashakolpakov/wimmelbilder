@@ -1,0 +1,27 @@
+{
+ "holdout": {
+  "inputs": 160,
+  "paired": {
+   "(1, 1)": 103,
+   "(1, 0)": 10,
+   "(0, 0)": 38,
+   "(0, 1)": 9
+  },
+  "cpu_seconds": [
+   33.8586,
+   30.5996
+  ],
+  "restart_witnesses": 353
+ },
+ "hard": {
+  "inputs": 28,
+  "paired": {
+   "(0, 0)": 28
+  },
+  "cpu_seconds": [
+   44.9429,
+   25.7803
+  ],
+  "restart_witnesses": 0
+ }
+}

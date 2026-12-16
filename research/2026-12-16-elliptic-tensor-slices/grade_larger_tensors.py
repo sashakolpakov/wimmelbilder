@@ -82,6 +82,14 @@ def main():
         hess = read_rows(*["elliptic-hessian-four-" + f for f in hessianfiles])
         conj = read_rows("elliptic-thirty-" + group)
         rational = read_rows("elliptic-four-balanced-power-" + rationaltag)
+        high_tag = "matched" if group == "balanced" else group
+        high = read_rows("elliptic-higher-arity-" + high_tag + "-0")
+        folded = read_rows("elliptic-hessian-folded-" + high_tag + "-0of1")
+        selector = read_rows("elliptic-hessian-selector-" + high_tag + "-0of1")
+        assert high.keys() == folded.keys() == selector.keys() == ns
+        restarts = read_rows("elliptic-higher-arity-restarts-hard-0") if group == "hard" else {}
+        if restarts:
+            assert restarts.keys() == ns
         local = library[group]
         assert local["source_sha256"] == hashlib.sha256(src.read_bytes()).hexdigest()
         flattened = {r["id"]: r["gcd"] for r in local["rows"]}
@@ -108,6 +116,22 @@ def main():
             for mode in ("tensor", "hash"):
                 w = resolvent[n][mode]["proper"]
                 r["resolvent_" + mode] = divisors(n, [w] if w else [])
+            guards = lambda lane: [event[2] for entries in lane["guards"] for event in entries]
+            def witness(record):
+                return [record["witness"]["divisor"]] if record["witness"] else []
+            for arity, scan in high[n]["scans"].items():
+                r["arity_" + arity] = divisors(n, guards(scan) + witness(scan))
+            f = folded[n]
+            r["folded_any_orientation"] = divisors(
+                n, guards(f) + [g for record in f["results"].values() for g in witness(record)])
+            s = selector[n]
+            r["jacobi_selected_orientation"] = divisors(
+                n, guards(s) + s["guard_from_symbol"] + witness(s["sections"][s["selected"]]))
+            if restarts:
+                factors = [g for scan in restarts[n]["runs"].values() for g in guards(scan) + witness(scan)]
+                r["five_four_curve_restarts"] = divisors(n, factors)
+            else:
+                r["five_four_curve_restarts"] = "not run"
             output.append(r)
     with (ROOT / "larger-tensor-outcomes.tsv").open("w") as f:
         writer = csv.DictWriter(f, list(output[0]), delimiter="\t", lineterminator="\n")
