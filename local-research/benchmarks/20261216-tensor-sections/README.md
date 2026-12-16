@@ -28,3 +28,26 @@ python3 miller-relative-native-grade.py > miller-relative-native-grade.json
 ```
 
 The original signed-torsion protocol and solver hashes can be checked inside `signed-torsion-26/` with `shasum -a 256 -c freeze.sha256`. The directory-wide `SHA256SUMS` lists the digests of the archived inputs, receipts, scripts and reports.
+
+## Rational cyclic kernels and quotient curves
+
+The [kernel theorem and numerical protocols](cm-rational-kernel-section.md) give the conditions under which a single shared cyclic kernel distinguishes the two primes. The [base-field affine audit](cm-line-affine-grade.md) checks the order and the section separately. The [nine-field census](cm-velu-role-census.md) counts lines using the known divisors after the modulus-only run. The [quadratic-algebra protocol](cm-five-quadratic-protocol.md) records the settings fixed before that repeat. The [quadratic results](cm-five-quadratic-results.md) include the independent native grade and the 512-start control. The three large cohorts keep the same moduli as above.
+
+To check the saved base-field stream with PARI/GP and the supplied historical and generated grading keys, use the following commands from the benchmark directory.
+
+```sh
+python3 cm-line-affine-grade.py > affine-replay.json
+python3 cm-five-kernel-local-grade.py > kernel-replay.json
+python3 cm-velu-role-census.py --grade > census-replay.json
+python3 cm-five-velu-replay.py > quotient-replay.json
+python3 cm-five-quadratic-native-grade.py > quadratic-native-replay.json
+```
+
+For a new base-field search, run `cm-line-small-generator.py`, `cm-line-section-blind.py` and `cm-velu-line-blind.py` in a separate copy. The stored wall and CPU timings are specific to each run. The quadratic repeat uses the archived base-field stream as its input manifest and checks its post-run digest. To rerun it on those original labels, use a fresh copy with the archived stream intact.
+
+```sh
+for cohort in hard solved matched small sanity; do
+    python3 cm-five-quadratic-section.py "$cohort" > "cm-five-quadratic-$cohort.jsonl"
+done
+python3 cm-five-quadratic-seal.py > renewed-quadratic-seal.json
+```

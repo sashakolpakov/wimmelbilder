@@ -1,0 +1,97 @@
+{
+  "n": 3269183,
+  "native_primes": [
+    1693,
+    1931
+  ],
+  "local": [
+    {
+      "base_prime": 1693,
+      "extension_degree": 1,
+      "curve_group": [
+        884,
+        2
+      ],
+      "twist_group": [
+        90,
+        18
+      ],
+      "positive_abscissae": [
+        0,
+        648
+      ],
+      "total_abscissae": 1693,
+      "rate": "648/1693",
+      "decimal": 0.38275251033668045
+    },
+    {
+      "base_prime": 1693,
+      "extension_degree": 2,
+      "curve_group": [
+        79560,
+        36
+      ],
+      "twist_group": [
+        1434170,
+        2
+      ],
+      "positive_abscissae": [
+        1145664,
+        1384
+      ],
+      "total_abscissae": 2866249,
+      "rate": "1147048/2866249",
+      "decimal": 0.40019133020194686
+    },
+    {
+      "base_prime": 1931,
+      "extension_degree": 1,
+      "curve_group": [
+        966,
+        2
+      ],
+      "twist_group": [
+        966,
+        2
+      ],
+      "positive_abscissae": [
+        0,
+        0
+      ],
+      "total_abscissae": 1931,
+      "rate": "0",
+      "decimal": 0.0
+    },
+    {
+      "base_prime": 1931,
+      "extension_degree": 2,
+      "curve_group": [
+        1932,
+        1932
+      ],
+      "twist_group": [
+        1930,
+        1930
+      ],
+      "positive_abscissae": [
+        0,
+        1787952
+      ],
+      "total_abscissae": 3728761,
+      "rate": "1787952/3728761",
+      "decimal": 0.47950297699423483
+    }
+  ],
+  "joint": {
+    "minus_5": {
+      "all_order_five_rate": "2050866765696/10687557487489",
+      "decimal": 0.19189293419911635,
+      "base_stable_both_prime_rate": "683622255232/10687557487489"
+    },
+    "minus_1": {
+      "all_order_five_rate": "750768196608/10687557487489",
+      "decimal": 0.07024693878716998,
+      "base_stable_both_prime_rate": "250256065536/10687557487489"
+    }
+  }
+}

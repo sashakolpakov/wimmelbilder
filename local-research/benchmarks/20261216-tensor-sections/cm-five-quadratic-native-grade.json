@@ -1,0 +1,1364 @@
+{
+  "small": {
+    "1": {
+      "summary": {
+        "written_starts": 44,
+        "field_components": 132,
+        "prepared_infinity": 28,
+        "raw_scalar_verified": 132,
+        "prepared_finite": 77,
+        "order_five": 27,
+        "all_components_order_five": 2
+      },
+      "positive_component_rows": [
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            },
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": false
+            }
+          ],
+          "all": true,
+          "section_gcd": "1693"
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            }
+          ],
+          "all": true,
+          "section_gcd": "1693"
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-12",
+          "n": "344283083",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "18899",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-12",
+          "n": "344283083",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "18899",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-12",
+          "n": "344283083",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "18217",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "18899",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-23",
+          "n": "428720867",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19183",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "22349",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "22349",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-28",
+          "n": "115006312567",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "383417",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "383417",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "299951",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-28",
+          "n": "115006312567",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "383417",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "383417",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "299951",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        }
+      ]
+    },
+    "5": {
+      "summary": {
+        "written_starts": 44,
+        "field_components": 128,
+        "order_five": 20,
+        "raw_scalar_verified": 124,
+        "prepared_finite": 72,
+        "prepared_infinity": 32,
+        "raw_guard": 4
+      },
+      "positive_component_rows": [
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": false
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-3",
+          "n": "1986287",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1279",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": false
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1553",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-4",
+          "n": "3269183",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "1693",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "1931",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": false
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-10",
+          "n": "1999583",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "1229",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "1627",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-21",
+          "n": "546718703",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "22859",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "23917",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-21",
+          "n": "546718703",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "22859",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "23917",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-21",
+          "n": "546718703",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "22859",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            },
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "23917",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-23",
+          "n": "428720867",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "19183",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "19183",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "22349",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "22349",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "small-46",
+          "n": "55558093146827",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "7393681",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            },
+            {
+              "component": "split_plus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "inert",
+              "prime": "7514267",
+              "status": "prepared_finite",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        }
+      ]
+    }
+  },
+  "sanity": {
+    "1": {
+      "summary": {
+        "written_starts": 4,
+        "field_components": 12,
+        "prepared_infinity": 3,
+        "raw_scalar_verified": 6,
+        "order_five": 3,
+        "raw_guard": 6
+      },
+      "positive_component_rows": [
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": false
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "split_plus",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "split_minus",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        }
+      ]
+    },
+    "5": {
+      "summary": {
+        "written_starts": 4,
+        "field_components": 8,
+        "order_five": 5,
+        "raw_scalar_verified": 8,
+        "prepared_infinity": 3,
+        "all_components_order_five": 1
+      },
+      "positive_component_rows": [
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 0,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 1,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        },
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 2,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": false,
+              "base_defined": true
+            }
+          ],
+          "all": true,
+          "section_gcd": "13"
+        },
+        {
+          "label": "247",
+          "n": "247",
+          "seed": 3,
+          "cells": [
+            {
+              "component": "inert",
+              "axis": "ordinary",
+              "prime": "13",
+              "status": "order_five",
+              "raw_scalar_verified": true,
+              "horizontal": true,
+              "base_defined": true
+            },
+            {
+              "component": "inert",
+              "axis": "inert",
+              "prime": "19",
+              "status": "prepared_infinity",
+              "raw_scalar_verified": true
+            }
+          ],
+          "all": false,
+          "section_gcd": null
+        }
+      ]
+    }
+  },
+  "solved": {
+    "1": {
+      "summary": {
+        "written_starts": 20,
+        "field_components": 60,
+        "prepared_finite": 60,
+        "raw_scalar_verified": 0
+      },
+      "positive_component_rows": []
+    },
+    "5": {
+      "summary": {
+        "written_starts": 20,
+        "field_components": 56,
+        "prepared_finite": 56,
+        "raw_scalar_verified": 0
+      },
+      "positive_component_rows": []
+    }
+  },
+  "matched": {
+    "1": {
+      "summary": {
+        "written_starts": 36,
+        "field_components": 108,
+        "prepared_finite": 108,
+        "raw_scalar_verified": 0
+      },
+      "positive_component_rows": []
+    },
+    "5": {
+      "summary": {
+        "written_starts": 36,
+        "field_components": 112,
+        "prepared_finite": 112,
+        "raw_scalar_verified": 0
+      },
+      "positive_component_rows": []
+    }
+  }
+}
