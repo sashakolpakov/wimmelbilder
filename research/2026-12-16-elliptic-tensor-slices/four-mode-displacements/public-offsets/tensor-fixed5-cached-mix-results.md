@@ -1,0 +1,14 @@
+# Retrospective cost comparison for the four fixed-degree misses
+
+On the original sixteen-input holdout, the adaptive rule split 16 and the four-chart fixed degree-five rule split 12. On the four misses only, 256 new pairs of row and column changes on the single cached degree-five \(c=1\) matrix recovered **all four** within each input's recorded adaptive CPU budget. A same-seed identity-matrix control also split all four. This comparison changes the allocation of work within the fixed method and uses the four known misses; it supplies neither a new blind sixteen-case cohort nor evidence of an advantage on challenge-size inputs.
+
+| ID | \(N\) | First trial and verified divisor | Build, ms | Through first divisor, ms | All 256, ms | Original adaptive, ms | First identity trial |
+|---|---:|---|---:|---:|---:|---:|---:|
+| 02 | 19549 | 37, \(113\cdot173=N\) | 5.775 | 13.031 | 17.603 | 70.526 | 12 |
+| 03 | 30929 | 13, \(197\cdot157=N\) | 6.799 | 7.244 | 12.809 | 145.719 | 3 |
+| 06 | 27331 | 25, \(181\cdot151=N\) | 7.704 | 8.267 | 13.577 | 134.895 | 25 |
+| 11 | 17819 | 71, \(173\cdot103=N\) | 6.251 | 7.745 | 11.348 | 143.646 | 31 |
+
+The [protocol](tensor-fixed5-cached-mix-protocol.md) specifies the unchanged cohort, the one matrix build per input, the 256 seeds and the identity-matrix diagnostic. It preceded the [solver run](tensor-fixed5-cached-mix.py), which reads only IDs and \(N\) from the original holdout TSV. It completes all 256 trials on every input. Each trial checks the first entry and full determinant of \(LMR\). Time through a hit includes the matrix build, sampling the earlier mixers and computing their gcds. CPU denotes process CPU; the original adaptive column includes degree selection and its four charts. The sealed [raw report](tensor-fixed5-cached-mix.jsonl) has SHA-256 606f17c447c41542dd4c6fb7f7a88af940819cd30912f588c7df72d3c8b3a0e4. The [independent grader](tensor-fixed5-cached-mix-grade.py) checks every projected entry and determinant with integer arithmetic, divides \(N\) by each reported proper divisor and reuses the same random \(L,R\) with the identity. [Audit results](tensor-fixed5-cached-mix-grade.json)
+
+Using the verified divisors afterwards, \(M\) has rank one at both primes on 02, 03 and 11. Each first hit there came from the first projected entry with both mixers invertible mod \(N\). Over a native prime \(r\), the first projected entry of a rank-one matrix vanishes with probability \(2/r-1/r^2\) for two independent uniform mixer vectors, since the entry is a product of two independent uniform linear forms. On 06, \(M\) has rank two at both primes. Its first splitting determinant came from the mixers and was exactly reproduced at the same trial on the identity. Thus no case in this follow-up required an unequal native matrix rank.
