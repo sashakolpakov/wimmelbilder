@@ -1,0 +1,524 @@
+{
+ "prefix hard all": {
+  "groups": {
+   "inputs": 28,
+   "tests": 44800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 28,
+   "tests": 44100,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 28,
+   "tests": 700,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 9.303
+ },
+ "prefix known all": {
+  "groups": {
+   "inputs": 28,
+   "tests": 44775,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 28,
+   "tests": 44075,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 28,
+   "tests": 700,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 1.75
+ },
+ "prefix ladder all": {
+  "groups": {
+   "inputs": 96,
+   "tests": 108325,
+   "global_zeros": 0,
+   "hits": 9,
+   "single": 7,
+   "tensor": 4,
+   "tensor_only": [
+    "b12-06",
+    "b12-12"
+   ]
+  },
+  "early": {
+   "inputs": 96,
+   "tests": 105925,
+   "global_zeros": 0,
+   "hits": 9,
+   "single": 7,
+   "tensor": 4,
+   "tensor_only": [
+    "b12-06",
+    "b12-12"
+   ]
+  },
+  "final": {
+   "inputs": 96,
+   "tests": 2400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 3.571
+ },
+ "prefix ladder b12": {
+  "groups": {
+   "inputs": 16,
+   "tests": 6675,
+   "global_zeros": 0,
+   "hits": 8,
+   "single": 6,
+   "tensor": 4,
+   "tensor_only": [
+    "b12-06",
+    "b12-12"
+   ]
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 6275,
+   "global_zeros": 0,
+   "hits": 8,
+   "single": 6,
+   "tensor": 4,
+   "tensor_only": [
+    "b12-06",
+    "b12-12"
+   ]
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.017
+ },
+ "prefix ladder b16": {
+  "groups": {
+   "inputs": 16,
+   "tests": 9875,
+   "global_zeros": 0,
+   "hits": 1,
+   "single": 1,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 9475,
+   "global_zeros": 0,
+   "hits": 1,
+   "single": 1,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.027
+ },
+ "prefix ladder b24": {
+  "groups": {
+   "inputs": 16,
+   "tests": 16175,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 15775,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.047
+ },
+ "prefix ladder b64": {
+  "groups": {
+   "inputs": 16,
+   "tests": 24400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 24000,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.098
+ },
+ "prefix ladder b256": {
+  "groups": {
+   "inputs": 16,
+   "tests": 25600,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 25200,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.635
+ },
+ "prefix ladder b512": {
+  "groups": {
+   "inputs": 16,
+   "tests": 25600,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "early": {
+   "inputs": 16,
+   "tests": 25200,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 16,
+   "tests": 400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 2.747
+ },
+ "prefix structured all": {
+  "groups": {
+   "inputs": 3,
+   "tests": 4800,
+   "global_zeros": 0,
+   "hits": 3,
+   "single": 1,
+   "tensor": 3,
+   "tensor_only": [
+    "c142",
+    "c80"
+   ]
+  },
+  "early": {
+   "inputs": 3,
+   "tests": 4725,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "final": {
+   "inputs": 3,
+   "tests": 75,
+   "global_zeros": 0,
+   "hits": 3,
+   "single": 1,
+   "tensor": 3,
+   "tensor_only": [
+    "c142",
+    "c80"
+   ]
+  },
+  "cpu_s": 0.526
+ },
+ "sweep hard all": {
+  "native": {
+   "inputs": 28,
+   "tests": 358400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 28,
+   "tests": 358400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 27.77
+ },
+ "sweep known all": {
+  "native": {
+   "inputs": 28,
+   "tests": 358400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 28,
+   "tests": 358400,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 7.784
+ },
+ "sweep repeat all": {
+  "native": {
+   "inputs": 96,
+   "tests": 1228800,
+   "global_zeros": 0,
+   "hits": 19,
+   "single": 17,
+   "tensor": 17,
+   "tensor_only": [
+    "b12-13",
+    "b16-00"
+   ]
+  },
+  "control": {
+   "inputs": 96,
+   "tests": 1228800,
+   "global_zeros": 0,
+   "hits": 21,
+   "single": 18,
+   "tensor": 20,
+   "tensor_only": [
+    "b16-07",
+    "b16-11",
+    "b16-13"
+   ]
+  },
+  "cpu_s": 16.52
+ },
+ "sweep repeat b12": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 16,
+   "single": 15,
+   "tensor": 16,
+   "tensor_only": [
+    "b12-13"
+   ]
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 16,
+   "single": 16,
+   "tensor": 16,
+   "tensor_only": []
+  },
+  "cpu_s": 0.581
+ },
+ "sweep repeat b16": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 3,
+   "single": 2,
+   "tensor": 1,
+   "tensor_only": [
+    "b16-00"
+   ]
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 5,
+   "single": 2,
+   "tensor": 4,
+   "tensor_only": [
+    "b16-07",
+    "b16-11",
+    "b16-13"
+   ]
+  },
+  "cpu_s": 0.687
+ },
+ "sweep repeat b24": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.717
+ },
+ "sweep repeat b64": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 0.926
+ },
+ "sweep repeat b256": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 3.616
+ },
+ "sweep repeat b512": {
+  "native": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "control": {
+   "inputs": 16,
+   "tests": 204800,
+   "global_zeros": 0,
+   "hits": 0,
+   "single": 0,
+   "tensor": 0,
+   "tensor_only": []
+  },
+  "cpu_s": 9.994
+ }
+}
