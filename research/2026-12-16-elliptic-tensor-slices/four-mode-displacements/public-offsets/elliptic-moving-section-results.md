@@ -1,0 +1,20 @@
+# Moving the power and moving the center give different tests
+
+The rational four-curve experiment used the same 15 subsets and 32 invariants in each cohort. Moving the exponent to \(N\pm\lfloor\sqrt N\rfloor\), at center 1 and with eight offsets at both powers, produced three distinct splits across the two signs on the 96-input ordinary ladder. All came from lower subsets. It produced zero on each of the three 28-input high-size panels, in 1.05 CPU seconds on the historical inputs, 4.30 on the hard challenges and 4.20 on the matched random holdout. The [incidence proof](elliptic-moving-exponent-lag.md) also covers nonsplit cubics. [Frozen lag protocol](elliptic-moving-exponent-protocol.md) · [Exact grades and witnesses](elliptic-moving-section-grade.json)
+
+For a separate experiment, keep the power \(N\) and its seven successors. Move the center **inside** the powered tensor to nine adjacent or nearby positions: offsets \(0,\pm1,\pm2,\pm4,\pm8\) about \(\lfloor\sqrt N\rfloor\). Repeat on an equal-size neighborhood about a modulus-derived hash center in the same size band. Each arm uses 2,304 gcd tests, plus 37 elementary gcd guards on its eigenvalue grid. Raising the 37 integer eigenvalues once per arm serves every center and all fourteen proper subsets. [Frozen center protocol](elliptic-moving-section-protocol.md) · [Operation and retained tests](elliptic-moving-section.py)
+
+| Panel | Inputs | All probes, square-root center | All probes, hash center | Full four-way, square-root / hash | Four-way only, square-root / hash | Combined CPU s |
+|---|---:|---:|---:|---:|---:|---:|
+| Ordinary balanced ladder | 96 | 14 | 13 | 3 / 4 | 0 / 1 | 20.71 |
+| Historical RSA with supplied splits | 28 | 0 | 0 | 0 / 0 | 0 / 0 | 9.75 |
+| Hard RSA | 28 | 0 | 0 | 0 / 0 | 0 / 0 | 33.27 |
+| Independently generated matched-size balanced | 28 | 0 | 0 | 0 / 0 | 0 / 0 | 33.25 |
+
+The union of the two center portfolios split 16 of the 96 ordinary inputs. On b16-00 the hash-centered four-way flattening for the 02|13 partition gave 55,243 at center offset +1 and exponent \(N+6\). All proper subsets on that hash neighborhood cleared. All 387,072 invariant gcds on the 84 high-size inputs were units. This experiment changes the eigenvalues themselves through an input-dependent center. The fixed small-height spectrum used in the lag proof is a different hypothesis.
+
+## Why high-size planted successes survived or disappeared
+
+At center 1 all six previously constructed balanced examples split on the full four-way probes at their prescribed exponents, with every proper subset clearing. The exponent is \(N\) in the first family and \(BN\) with the size-derived multiplier in the second. An independent dense product-grid interpolation now replayed **each original multiplier** on both nine-center neighborhoods. Only the 1,041-bit modulus retained a factor. It gave the same 521-bit proper prime on each of the four full tests, at offsets 0 and 1, at every one of the 18 centers. Each neighborhood recorded 72 proper gcds. All 14 proper subsets missed. The other five moduli gave unit tensor gcds throughout both neighborhoods. The matched scalar comparison at \(BN-5\) still split all six. [Dense independent replay](elliptic-moving-section-planted.py) · [All six original factors and translated witnesses](elliptic-moving-section-planted.json)
+
+The difference has an exact local explanation. All six satisfy \(Bq\equiv5\pmod{(p-1)/2}\); only the 1,041-bit input also satisfies it modulo \(p-1\). On that input every translated scalar sheet value satisfies \(u^{BN}=u^5\) at \(p\), including zero. At any center the fifth power has fully mixed entries only on Hamming layers zero and one, so all three four-way flattening determinants and the hyperdeterminant vanish there. For the other five control inputs the unit values become \(u^5\chi_p(u)\). The original small numerical grid had all positive quadratic characters. The moved grids no longer have that calibration; the observed unit gcds certify the loss on those inputs. This diagnosis tests the same powers, curves and subfamilies throughout.

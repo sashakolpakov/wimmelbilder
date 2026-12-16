@@ -43,3 +43,12 @@ On a remaining prime, for each fixed chart and \(\nu\), all ratios of distinct b
 Restricting the cofactor to primes costs a factor \(O(\log P)\). The maximum possible \(t\) is fixed independently of \(P\). The union over the entire chart menu costs \(P^{o(1)}\); a second union over the two native prime roles accounts for every proper divisor. The diagonal and the exceptional prime proportion fit the same final power bound.
 
 The four fixed CM models selected on each input use bounded initial heights. Their native spectra may live in extension fields and are covered by this reduction. The separate [rational-grid certificate](elliptic-four-rational-incidence.md) uses an auxiliary prime to check that every registered rational-grid probe is formally nonzero in both parities. The general bound handles identically zero parity or torsion classes by their globally identical value.
+
+## A bounded number of simultaneous slices
+
+One fixed-degree polynomial may also compare a bounded number of different slices with powers \(B_i N+j_i\) from the same subpower-height menus. Take their common splitting field, still of bounded degree. A typical monomial before reduction is now
+\[
+  w\prod_i z_i^{B_iN+j_i}
+  = \left(w\prod_i z_i^{j_i}\right)\left(\prod_i z_i^{B_i}\right)^N .
+\]
+Delete zero eigenvalues first; at the stated positive original exponents their contribution is zero. Group the remaining new bases modulo roots of unity using the actual residue of \(N\), and drop each identically zero group at both primes. The number of terms remains bounded. The logarithms of the heights of the new nonzero bases and coefficients are at most \(P^{o(1)}\) for subpower \(B_i,|j_i|\). This time a nonzero grouped coefficient can have numerator norm greater than \(P\). Count the primes dividing all its nonzero cleared numerator and denominator norms: even over the entire parameter menu they occupy proportion \(P^{-1+o(1)}\) in the dyad. For remaining primes apply the norm and differencing argument to the new bases with outer multiplier 1. The resulting proper-divisor probability is power-small as before. This covers, for example, differences or bounded-size determinants built from several exponent settings instead of one.

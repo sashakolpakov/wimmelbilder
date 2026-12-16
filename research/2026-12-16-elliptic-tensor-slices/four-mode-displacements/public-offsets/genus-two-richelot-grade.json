@@ -1,0 +1,571 @@
+{
+ "known_census": {
+  "RSA-59": {
+   "p": {
+    "first": 15,
+    "second": 22,
+    "both": 15,
+    "all": 22,
+    "second_only": 7
+   },
+   "q": {
+    "first": 15,
+    "second": 33,
+    "both": 15,
+    "all": 33,
+    "second_only": 18
+   }
+  },
+  "RSA-79": {
+   "p": {
+    "first": 15,
+    "second": 35,
+    "both": 15,
+    "all": 35,
+    "second_only": 20
+   },
+   "q": {
+    "first": 15,
+    "second": 22,
+    "both": 15,
+    "all": 22,
+    "second_only": 7
+   }
+  },
+  "RSA-100": {
+   "p": {
+    "first": 15,
+    "second": 40,
+    "both": 15,
+    "all": 40,
+    "second_only": 25
+   },
+   "q": {
+    "first": 15,
+    "second": 29,
+    "both": 15,
+    "all": 29,
+    "second_only": 14
+   }
+  },
+  "RSA-110": {
+   "p": {
+    "first": 15,
+    "second": 29,
+    "both": 15,
+    "all": 29,
+    "second_only": 14
+   },
+   "q": {
+    "first": 15,
+    "second": 26,
+    "both": 15,
+    "all": 26,
+    "second_only": 11
+   }
+  },
+  "RSA-120": {
+   "p": {
+    "first": 15,
+    "second": 27,
+    "both": 15,
+    "all": 27,
+    "second_only": 12
+   },
+   "q": {
+    "first": 15,
+    "second": 25,
+    "both": 15,
+    "all": 25,
+    "second_only": 10
+   }
+  },
+  "RSA-129": {
+   "p": {
+    "first": 15,
+    "second": 36,
+    "both": 15,
+    "all": 36,
+    "second_only": 21
+   },
+   "q": {
+    "first": 15,
+    "second": 21,
+    "both": 15,
+    "all": 21,
+    "second_only": 6
+   }
+  },
+  "RSA-130": {
+   "p": {
+    "first": 15,
+    "second": 24,
+    "both": 15,
+    "all": 24,
+    "second_only": 9
+   },
+   "q": {
+    "first": 15,
+    "second": 38,
+    "both": 15,
+    "all": 38,
+    "second_only": 23
+   }
+  },
+  "RSA-140": {
+   "p": {
+    "first": 15,
+    "second": 30,
+    "both": 15,
+    "all": 30,
+    "second_only": 15
+   },
+   "q": {
+    "first": 15,
+    "second": 24,
+    "both": 15,
+    "all": 24,
+    "second_only": 9
+   }
+  },
+  "RSA-150": {
+   "p": {
+    "first": 15,
+    "second": 20,
+    "both": 15,
+    "all": 20,
+    "second_only": 5
+   },
+   "q": {
+    "first": 15,
+    "second": 38,
+    "both": 15,
+    "all": 38,
+    "second_only": 23
+   }
+  },
+  "RSA-155": {
+   "p": {
+    "first": 15,
+    "second": 33,
+    "both": 15,
+    "all": 33,
+    "second_only": 18
+   },
+   "q": {
+    "first": 15,
+    "second": 23,
+    "both": 15,
+    "all": 23,
+    "second_only": 8
+   }
+  },
+  "RSA-160": {
+   "p": {
+    "first": 15,
+    "second": 34,
+    "both": 15,
+    "all": 34,
+    "second_only": 19
+   },
+   "q": {
+    "first": 15,
+    "second": 24,
+    "both": 15,
+    "all": 24,
+    "second_only": 9
+   }
+  },
+  "RSA-170": {
+   "p": {
+    "first": 15,
+    "second": 25,
+    "both": 15,
+    "all": 25,
+    "second_only": 10
+   },
+   "q": {
+    "first": 15,
+    "second": 27,
+    "both": 15,
+    "all": 27,
+    "second_only": 12
+   }
+  },
+  "RSA-576": {
+   "p": {
+    "first": 15,
+    "second": 22,
+    "both": 15,
+    "all": 22,
+    "second_only": 7
+   },
+   "q": {
+    "first": 15,
+    "second": 25,
+    "both": 15,
+    "all": 25,
+    "second_only": 10
+   }
+  },
+  "RSA-180": {
+   "p": {
+    "first": 15,
+    "second": 32,
+    "both": 15,
+    "all": 32,
+    "second_only": 17
+   },
+   "q": {
+    "first": 15,
+    "second": 30,
+    "both": 15,
+    "all": 30,
+    "second_only": 15
+   }
+  },
+  "RSA-190": {
+   "p": {
+    "first": 15,
+    "second": 34,
+    "both": 15,
+    "all": 34,
+    "second_only": 19
+   },
+   "q": {
+    "first": 15,
+    "second": 23,
+    "both": 15,
+    "all": 23,
+    "second_only": 8
+   }
+  },
+  "RSA-640": {
+   "p": {
+    "first": 15,
+    "second": 26,
+    "both": 15,
+    "all": 26,
+    "second_only": 11
+   },
+   "q": {
+    "first": 15,
+    "second": 32,
+    "both": 15,
+    "all": 32,
+    "second_only": 17
+   }
+  },
+  "RSA-200": {
+   "p": {
+    "first": 15,
+    "second": 27,
+    "both": 15,
+    "all": 27,
+    "second_only": 12
+   },
+   "q": {
+    "first": 15,
+    "second": 23,
+    "both": 15,
+    "all": 23,
+    "second_only": 8
+   }
+  },
+  "RSA-210": {
+   "p": {
+    "first": 15,
+    "second": 33,
+    "both": 15,
+    "all": 33,
+    "second_only": 18
+   },
+   "q": {
+    "first": 15,
+    "second": 24,
+    "both": 15,
+    "all": 24,
+    "second_only": 9
+   }
+  },
+  "RSA-704": {
+   "p": {
+    "first": 15,
+    "second": 31,
+    "both": 15,
+    "all": 31,
+    "second_only": 16
+   },
+   "q": {
+    "first": 15,
+    "second": 31,
+    "both": 15,
+    "all": 31,
+    "second_only": 16
+   }
+  },
+  "RSA-220": {
+   "p": {
+    "first": 15,
+    "second": 19,
+    "both": 15,
+    "all": 19,
+    "second_only": 4
+   },
+   "q": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   }
+  },
+  "RSA-230": {
+   "p": {
+    "first": 15,
+    "second": 35,
+    "both": 15,
+    "all": 35,
+    "second_only": 20
+   },
+   "q": {
+    "first": 15,
+    "second": 44,
+    "both": 15,
+    "all": 44,
+    "second_only": 29
+   }
+  },
+  "RSA-232": {
+   "p": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   },
+   "q": {
+    "first": 15,
+    "second": 22,
+    "both": 15,
+    "all": 22,
+    "second_only": 7
+   }
+  },
+  "RSA-768": {
+   "p": {
+    "first": 15,
+    "second": 25,
+    "both": 15,
+    "all": 25,
+    "second_only": 10
+   },
+   "q": {
+    "first": 15,
+    "second": 22,
+    "both": 15,
+    "all": 22,
+    "second_only": 7
+   }
+  },
+  "RSA-240": {
+   "p": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   },
+   "q": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   }
+  },
+  "RSA-250": {
+   "p": {
+    "first": 15,
+    "second": 29,
+    "both": 15,
+    "all": 29,
+    "second_only": 14
+   },
+   "q": {
+    "first": 15,
+    "second": 30,
+    "both": 15,
+    "all": 30,
+    "second_only": 15
+   }
+  },
+  "RSA-260": {
+   "p": {
+    "first": 15,
+    "second": 31,
+    "both": 15,
+    "all": 31,
+    "second_only": 16
+   },
+   "q": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   }
+  },
+  "RSA-270": {
+   "p": {
+    "first": 15,
+    "second": 20,
+    "both": 15,
+    "all": 20,
+    "second_only": 5
+   },
+   "q": {
+    "first": 15,
+    "second": 28,
+    "both": 15,
+    "all": 28,
+    "second_only": 13
+   }
+  },
+  "RSA-896": {
+   "p": {
+    "first": 15,
+    "second": 35,
+    "both": 15,
+    "all": 35,
+    "second_only": 20
+   },
+   "q": {
+    "first": 15,
+    "second": 30,
+    "both": 15,
+    "all": 30,
+    "second_only": 15
+   }
+  }
+ },
+ "small_fields": {
+  "17": {
+   "partition_determinants": 1974,
+   "zero_determinants": 66,
+   "orbit_norm_comparisons": 564
+  },
+  "23": {
+   "partition_determinants": 3206,
+   "zero_determinants": 91,
+   "orbit_norm_comparisons": 916
+  },
+  "31": {
+   "partition_determinants": 4886,
+   "zero_determinants": 99,
+   "orbit_norm_comparisons": 1396
+  },
+  "41": {
+   "partition_determinants": 6972,
+   "zero_determinants": 101,
+   "orbit_norm_comparisons": 1992
+  },
+  "59": {
+   "partition_determinants": 10752,
+   "zero_determinants": 104,
+   "orbit_norm_comparisons": 3072
+  },
+  "101": {
+   "partition_determinants": 19572,
+   "zero_determinants": 104,
+   "orbit_norm_comparisons": 5592
+  }
+ },
+ "absolute_simplicity": {
+  "prime": 17,
+  "branch_points": [
+   0,
+   1,
+   2,
+   4,
+   7,
+   13
+  ],
+  "points_f1": 22,
+  "points_f2": 286,
+  "frobenius": "y**4 + 4*y**3 + 6*y**2 + 68*y + 289",
+  "quotient_factors": [
+   [
+    "289*x**4 - 68*x**3 + 70*x**2 - 68*x + 289",
+    1
+   ],
+   [
+    "17*x**4 + 28*x**3 + 38*x**2 + 28*x + 17",
+    2
+   ]
+  ]
+ },
+ "second_step_witnesses": {
+  "b12-03": [
+   {
+    "n": 9341021,
+    "z": 18518,
+    "first": 8,
+    "degenerations": {
+     "2437": [
+      12
+     ],
+     "3833": []
+    }
+   },
+   {
+    "n": 9341021,
+    "z": 5001070,
+    "first": 6,
+    "degenerations": {
+     "2437": [
+      13
+     ],
+     "3833": []
+    }
+   }
+  ],
+  "b12-08": [
+   {
+    "n": 7001333,
+    "z": 4320578,
+    "first": 5,
+    "degenerations": {
+     "2333": [
+      10
+     ],
+     "3001": []
+    }
+   },
+   {
+    "n": 7001333,
+    "z": 4368134,
+    "first": 9,
+    "degenerations": {
+     "3001": [
+      9
+     ],
+     "2333": []
+    }
+   }
+  ],
+  "b12-12": [
+   {
+    "n": 8859569,
+    "z": 2476269,
+    "first": 1,
+    "degenerations": {
+     "2221": [
+      7
+     ],
+     "3989": []
+    }
+   }
+  ]
+ }
+}

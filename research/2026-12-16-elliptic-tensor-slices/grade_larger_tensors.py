@@ -1,6 +1,7 @@
 """Rebuild the 84-input table directly from the independent solver receipts."""
 import csv
 import hashlib
+from grade_moving_sections import make_table
 import json
 from pathlib import Path
 
@@ -69,6 +70,7 @@ def main():
             ("known", KNOWN / "N.tsv", "known", "known", ["known"]),
             ("balanced", P / "elliptic-large-balanced.tsv", "balanced-holdout", "random", ["holdout0", "holdout1"])]:
         inputs = [(s.split()[0], int(s.split()[1])) for s in src.read_text().splitlines()]
+        moving = make_table(group, inputs)
         ns = {n for _, n in inputs}
         def pencil_rows(stem):
             data = json.loads((P / (stem + "-" + group + ".json")).read_text())
@@ -147,6 +149,7 @@ def main():
                 native_guards = [e[2] for lane in z["model_guards"][actual] for e in lane]
                 r["normalized_scalar_" + model] = divisors(
                     n, drawguards + native_guards + section_values(z["synthetic"][actual]))
+            r.update(moving[n])
             output.append(r)
     with (ROOT / "larger-tensor-outcomes.tsv").open("w") as f:
         writer = csv.DictWriter(f, list(output[0]), delimiter="\t", lineterminator="\n")

@@ -1,0 +1,141 @@
+{
+ "hard": {
+  "inputs": 28,
+  "hits": {
+   "small-window coupled": 0,
+   "small-window crossed": 0
+  },
+  "proper_guards": {},
+  "full_completions": {
+   "N": 28,
+   "N-isqrt": 28,
+   "N2-1": 28
+  },
+  "cpu_s": 22.3911,
+  "witnesses": []
+ },
+ "known": {
+  "inputs": 28,
+  "hits": {
+   "small-window coupled": 0,
+   "small-window crossed": 0
+  },
+  "proper_guards": {},
+  "full_completions": {
+   "N": 28,
+   "N-isqrt": 28,
+   "N2-1": 28
+  },
+  "cpu_s": 4.8041,
+  "witnesses": []
+ },
+ "matched": {
+  "inputs": 28,
+  "hits": {
+   "small-window coupled": 0,
+   "small-window crossed": 0
+  },
+  "proper_guards": {},
+  "full_completions": {
+   "N": 28,
+   "N-isqrt": 28,
+   "N2-1": 28
+  },
+  "cpu_s": 22.4412,
+  "witnesses": []
+ },
+ "holdout": {
+  "inputs": 160,
+  "hits": {
+   "small-window coupled": 2,
+   "small-window crossed": 2,
+   "N2-1 crossed": 2,
+   "N crossed": 2,
+   "N-isqrt coupled": 1
+  },
+  "proper_guards": {},
+  "full_completions": {
+   "N": 160,
+   "N-isqrt": 160,
+   "N2-1": 160
+  },
+  "cpu_s": 2.5707,
+  "witnesses": [
+   {
+    "id": "arity-23-00",
+    "factor": "4918637",
+    "cofactor": "4616371",
+    "height": "N2-1",
+    "offsets": [
+     59,
+     118
+    ],
+    "arm": "crossed",
+    "genus_two_point": [
+     "2097938",
+     "2099995"
+    ]
+   },
+   {
+    "id": "arity-23-02",
+    "factor": "7540997",
+    "cofactor": "6153509",
+    "height": "N",
+    "offsets": [
+     176,
+     163
+    ],
+    "arm": "crossed",
+    "genus_two_point": [
+     "3828360",
+     "1810289"
+    ]
+   },
+   {
+    "id": "arity-23-16",
+    "factor": "6502241",
+    "cofactor": "8267891",
+    "height": "N-isqrt",
+    "offsets": [
+     102,
+     226
+    ],
+    "arm": "coupled",
+    "genus_two_point": [
+     "6191165",
+     "3768516"
+    ]
+   },
+   {
+    "id": "arity-26-30",
+    "factor": "36826591",
+    "cofactor": "35085107",
+    "height": "N",
+    "offsets": [
+     73,
+     140
+    ],
+    "arm": "crossed",
+    "genus_two_point": [
+     "2715714",
+     "10891862"
+    ]
+   },
+   {
+    "id": "arity-23-01",
+    "factor": "6273073",
+    "cofactor": "4421141",
+    "height": "N2-1",
+    "offsets": [
+     101,
+     173
+    ],
+    "arm": "crossed",
+    "genus_two_point": [
+     "3488243",
+     "1757853"
+    ]
+   }
+  ]
+ }
+}

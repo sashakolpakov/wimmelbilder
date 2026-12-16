@@ -1,0 +1,3 @@
+# Enumerated isqrt exponent lags on the four rational cubics
+
+Use the same 15 subsets of the four rational cubics with two-torsion abscissas −d, 0 and d, for d=1,2,3,4, and all 32 previously registered scalar, determinant or hyperdeterminant probes. Test both written exponents N−isqrt(N) and N+isqrt(N) and all eight following offsets at each exponent. Compare both with the matching base-2 fifth-power-shift gcd. Run the full historical, corrected hard and independent size-matched 28-input panels, and the 96-input 12-to-512-bit-prime ladder. Validate interpolation against the independently implemented fixed-exponent solver at exponent N. All factor results require proper integer division.
