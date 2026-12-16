@@ -1,0 +1,2065 @@
+{
+ "pair_panel": "tensor-diagonal-cartier-small",
+ "checks": {
+  "native_matrices": 1280,
+  "native_entries": 2240,
+  "integer_determinants": 640
+ },
+ "measured": {
+  "plus_proper_arcs": 29,
+  "minus_proper_arcs": 92,
+  "diagonal_proper_arcs": 78,
+  "quartic_proper_arcs": 61,
+  "diagonal_arcs_all_sources_miss": 7,
+  "diagonal_arcs_all_scalar_miss": 5,
+  "plus_inputs": 10,
+  "minus_inputs": 25,
+  "diagonal_inputs": 29,
+  "quartic_inputs": 21,
+  "diagonal_inputs_all_sources_miss": 3,
+  "diagonal_inputs_all_scalars_miss": 3,
+  "every_source_ordinary_at_both_primes_on_tensor_only_wins": 3
+ },
+ "rows": {
+  "mixed-00": {
+   "n": 3569,
+   "primes": [
+    43,
+    83
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     83,
+     3569,
+     83,
+     83
+    ],
+    "diagonal": [
+     3569,
+     83,
+     83,
+     83
+    ],
+    "quartic": [
+     3569,
+     3569,
+     3569,
+     3569
+    ]
+   }
+  },
+  "mixed-01": {
+   "n": 1961,
+   "primes": [
+    37,
+    53
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "diagonal": [
+     1961,
+     53,
+     53,
+     53
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-02": {
+   "n": 3599,
+   "primes": [
+    59,
+    61
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     0,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "minus": [
+     59,
+     3599,
+     59,
+     59
+    ],
+    "diagonal": [
+     3599,
+     59,
+     59,
+     59
+    ],
+    "quartic": [
+     3599,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  "mixed-03": {
+   "n": 2537,
+   "primes": [
+    43,
+    59
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     0
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "minus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "diagonal": [
+     2537,
+     59,
+     59,
+     59
+    ],
+    "quartic": [
+     2537,
+     2537,
+     2537,
+     2537
+    ]
+   }
+  },
+  "mixed-04": {
+   "n": 1517,
+   "primes": [
+    37,
+    41
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     41,
+     41,
+     41,
+     41
+    ],
+    "diagonal": [
+     1517,
+     41,
+     41,
+     41
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-05": {
+   "n": 4757,
+   "primes": [
+    67,
+    71
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     71,
+     71,
+     71,
+     71
+    ],
+    "diagonal": [
+     4757,
+     71,
+     71,
+     71
+    ],
+    "quartic": [
+     4757,
+     4757,
+     4757,
+     4757
+    ]
+   }
+  },
+  "mixed-06": {
+   "n": 3869,
+   "primes": [
+    53,
+    73
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "diagonal": [
+     3869,
+     53,
+     53,
+     53
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-07": {
+   "n": 6497,
+   "primes": [
+    73,
+    89
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     89,
+     89,
+     89,
+     89
+    ],
+    "diagonal": [
+     6497,
+     89,
+     89,
+     89
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-08": {
+   "n": 3431,
+   "primes": [
+    47,
+    73
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     47,
+     47,
+     47,
+     47
+    ],
+    "diagonal": [
+     3431,
+     47,
+     47,
+     47
+    ],
+    "quartic": [
+     3431,
+     47,
+     47,
+     47
+    ]
+   }
+  },
+  "mixed-09": {
+   "n": 1247,
+   "primes": [
+    29,
+    43
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     29,
+     29,
+     29,
+     29
+    ],
+    "diagonal": [
+     1247,
+     29,
+     29,
+     29
+    ],
+    "quartic": [
+     1247,
+     43,
+     43,
+     43
+    ]
+   }
+  },
+  "mixed-10": {
+   "n": 5063,
+   "primes": [
+    61,
+    83
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     83,
+     83,
+     83,
+     83
+    ],
+    "diagonal": [
+     5063,
+     83,
+     83,
+     83
+    ],
+    "quartic": [
+     5063,
+     83,
+     83,
+     83
+    ]
+   }
+  },
+  "mixed-11": {
+   "n": 2183,
+   "primes": [
+    37,
+    59
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     0
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "minus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "diagonal": [
+     2183,
+     59,
+     59,
+     59
+    ],
+    "quartic": [
+     2183,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  "mixed-12": {
+   "n": 5963,
+   "primes": [
+    67,
+    89
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     89,
+     89,
+     89,
+     89
+    ],
+    "diagonal": [
+     5963,
+     89,
+     89,
+     89
+    ],
+    "quartic": [
+     5963,
+     67,
+     67,
+     67
+    ]
+   }
+  },
+  "mixed-13": {
+   "n": 551,
+   "primes": [
+    19,
+    29
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     551,
+     29,
+     29,
+     29
+    ],
+    "diagonal": [
+     551,
+     29,
+     29,
+     29
+    ],
+    "quartic": [
+     551,
+     19,
+     19,
+     19
+    ]
+   }
+  },
+  "mixed-14": {
+   "n": 4187,
+   "primes": [
+    53,
+    79
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "diagonal": [
+     4187,
+     53,
+     53,
+     53
+    ],
+    "quartic": [
+     4187,
+     79,
+     79,
+     79
+    ]
+   }
+  },
+  "mixed-15": {
+   "n": 1457,
+   "primes": [
+    31,
+    47
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     31,
+     1,
+     1
+    ],
+    "minus": [
+     1457,
+     47,
+     47,
+     47
+    ],
+    "diagonal": [
+     1457,
+     47,
+     47,
+     47
+    ],
+    "quartic": [
+     1457,
+     1457,
+     1457,
+     1457
+    ]
+   }
+  },
+  "mixed-16": {
+   "n": 4307,
+   "primes": [
+    59,
+    73
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     0,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "minus": [
+     59,
+     59,
+     59,
+     59
+    ],
+    "diagonal": [
+     4307,
+     59,
+     59,
+     59
+    ],
+    "quartic": [
+     4307,
+     59,
+     59,
+     59
+    ]
+   }
+  },
+  "mixed-17": {
+   "n": 2627,
+   "primes": [
+    37,
+    71
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     71,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     71,
+     71,
+     71,
+     71
+    ],
+    "diagonal": [
+     2627,
+     71,
+     71,
+     71
+    ],
+    "quartic": [
+     2627,
+     71,
+     71,
+     71
+    ]
+   }
+  },
+  "mixed-18": {
+   "n": 437,
+   "primes": [
+    19,
+    23
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     23,
+     437,
+     23,
+     23
+    ],
+    "diagonal": [
+     437,
+     23,
+     23,
+     23
+    ],
+    "quartic": [
+     437,
+     437,
+     437,
+     437
+    ]
+   }
+  },
+  "mixed-19": {
+   "n": 3713,
+   "primes": [
+    47,
+    79
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     47,
+     47,
+     47,
+     47
+    ],
+    "diagonal": [
+     3713,
+     47,
+     47,
+     47
+    ],
+    "quartic": [
+     3713,
+     3713,
+     3713,
+     3713
+    ]
+   }
+  },
+  "mixed-20": {
+   "n": 1643,
+   "primes": [
+    31,
+    53
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     53,
+     53,
+     53,
+     53
+    ],
+    "diagonal": [
+     1643,
+     53,
+     53,
+     53
+    ],
+    "quartic": [
+     1643,
+     31,
+     31,
+     31
+    ]
+   }
+  },
+  "mixed-21": {
+   "n": 221,
+   "primes": [
+    13,
+    17
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     0
+    ],
+    "minus": [
+     1,
+     0
+    ],
+    "diagonal": [
+     2,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     17,
+     17,
+     17,
+     17
+    ],
+    "minus": [
+     17,
+     17,
+     17,
+     17
+    ],
+    "diagonal": [
+     221,
+     17,
+     17,
+     17
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-22": {
+   "n": 2747,
+   "primes": [
+    41,
+    67
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     41,
+     41,
+     41,
+     41
+    ],
+    "diagonal": [
+     2747,
+     41,
+     41,
+     41
+    ],
+    "quartic": [
+     2747,
+     67,
+     67,
+     67
+    ]
+   }
+  },
+  "mixed-23": {
+   "n": 989,
+   "primes": [
+    23,
+    43
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     23,
+     23,
+     23,
+     23
+    ],
+    "diagonal": [
+     989,
+     23,
+     23,
+     23
+    ],
+    "quartic": [
+     989,
+     989,
+     989,
+     989
+    ]
+   }
+  },
+  "both1-00": {
+   "n": 589,
+   "primes": [
+    19,
+    31
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     19,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     589,
+     589,
+     589,
+     589
+    ]
+   }
+  },
+  "both1-01": {
+   "n": 3397,
+   "primes": [
+    43,
+    79
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     43,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     3397,
+     3397,
+     3397,
+     3397
+    ]
+   }
+  },
+  "both1-02": {
+   "n": 1591,
+   "primes": [
+    37,
+    43
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     1591,
+     43,
+     43,
+     43
+    ]
+   }
+  },
+  "both1-03": {
+   "n": 4087,
+   "primes": [
+    61,
+    67
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     4087,
+     67,
+     67,
+     67
+    ]
+   }
+  },
+  "both1-04": {
+   "n": 247,
+   "primes": [
+    13,
+    19
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     13,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     19,
+     13,
+     1
+    ],
+    "quartic": [
+     247,
+     19,
+     19,
+     19
+    ]
+   }
+  },
+  "both1-05": {
+   "n": 5767,
+   "primes": [
+    73,
+    79
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     5767,
+     79,
+     79,
+     79
+    ]
+   }
+  },
+  "both1-06": {
+   "n": 4453,
+   "primes": [
+    61,
+    73
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     73,
+     1,
+     1
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both1-07": {
+   "n": 2701,
+   "primes": [
+    37,
+    73
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     73,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     37,
+     1,
+     1,
+     1
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-00": {
+   "n": 4717,
+   "primes": [
+    53,
+    89
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     4717,
+     4717,
+     4717,
+     4717
+    ],
+    "diagonal": [
+     4717,
+     4717,
+     4717,
+     4717
+    ],
+    "quartic": [
+     1,
+     89,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-01": {
+   "n": 1189,
+   "primes": [
+    29,
+    41
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1189,
+     1189,
+     1189,
+     1189
+    ],
+    "diagonal": [
+     1189,
+     1189,
+     1189,
+     1189
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-02": {
+   "n": 3763,
+   "primes": [
+    53,
+    71
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     3763,
+     3763,
+     3763,
+     3763
+    ],
+    "diagonal": [
+     3763,
+     3763,
+     3763,
+     3763
+    ],
+    "quartic": [
+     3763,
+     71,
+     71,
+     71
+    ]
+   }
+  },
+  "both5-03": {
+   "n": 7387,
+   "primes": [
+    83,
+    89
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     7387,
+     7387,
+     7387,
+     7387
+    ],
+    "diagonal": [
+     7387,
+     7387,
+     7387,
+     7387
+    ],
+    "quartic": [
+     7387,
+     83,
+     83,
+     83
+    ]
+   }
+  },
+  "both5-04": {
+   "n": 187,
+   "primes": [
+    11,
+    17
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     0
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     17,
+     17,
+     17,
+     17
+    ],
+    "minus": [
+     187,
+     187,
+     187,
+     187
+    ],
+    "diagonal": [
+     187,
+     187,
+     187,
+     187
+    ],
+    "quartic": [
+     187,
+     11,
+     11,
+     11
+    ]
+   }
+  },
+  "both5-05": {
+   "n": 4399,
+   "primes": [
+    53,
+    83
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     4399,
+     4399,
+     4399,
+     4399
+    ],
+    "diagonal": [
+     4399,
+     4399,
+     4399,
+     4399
+    ],
+    "quartic": [
+     4399,
+     83,
+     83,
+     83
+    ]
+   }
+  },
+  "both5-06": {
+   "n": 1537,
+   "primes": [
+    29,
+    53
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     1,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "minus": [
+     1537,
+     1537,
+     1537,
+     1537
+    ],
+    "diagonal": [
+     1537,
+     1537,
+     1537,
+     1537
+    ],
+    "quartic": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-07": {
+   "n": 4189,
+   "primes": [
+    59,
+    71
+   ],
+   "ranks_at_zero": {
+    "plus": [
+     0,
+     1
+    ],
+    "minus": [
+     0,
+     0
+    ],
+    "diagonal": [
+     0,
+     0
+    ],
+    "quartic": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "plus": [
+     4189,
+     4189,
+     59,
+     59
+    ],
+    "minus": [
+     4189,
+     4189,
+     4189,
+     4189
+    ],
+    "diagonal": [
+     4189,
+     4189,
+     4189,
+     4189
+    ],
+    "quartic": [
+     4189,
+     4189,
+     4189,
+     4189
+    ]
+   }
+  }
+ }
+}

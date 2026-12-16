@@ -54,6 +54,16 @@ On the same curve two opposite-parity sections split 1/160 and 2/160. Comparing 
 
 The baby-step giant-step search covers both signs of the target on the same prescribed row. Across two elliptic origins it split 19 of the 160 small controls. Two scalar intervals split 10 at the same numerical cap, and a scalar portfolio given the elliptic per-input CPU allowance split 25. All three 28-input large panels returned zero. The small panel was reused after its direct search was graded. [Window coverage, split counts and matched costs](four-mode-displacements/public-offsets/bielliptic-prescribed-bsgs-results.md)
 
+## Formal coefficients on sections of elliptic products
+
+On the common abscissa of three elliptic curves, multiplying their ordinates and canceling the repeated branch factor gives the genus-two curve Y²=1−x⁵. Its Jacobian is absolutely simple. A numerical coefficient determinant split all 40 inputs chosen for the predicted rank difference. The entire panel had 55 inputs, including all seven eligible cases with both primes 1 mod 5 and eight cases with neither prime 1. The determinant split 46/55; 31 split only at the genus-two determinant relative to the three constituent curves, and each source curve was ordinary over both primes on those 31. [Construction, exact finite arithmetic, arity and hypotheses](four-mode-displacements/public-offsets/tensor-three-cyclotomic-results.md) · [Independent native verification](four-mode-displacements/public-offsets/tensor-diagonal-native-audit.md)
+
+On a second 40-input panel selected modulo 6, the determinant split 16 inputs and the first-row gcd split 22; their union split 32. A fixed portfolio of elliptic scalar coefficients at j=0 and j=1728 split 35 on that panel, and 43 on the first panel where the matching genus-two union split 52. Thirteen of the 16 repeat determinant successes were missed by all three constituent elliptic curves. The two-model scalar portfolio beat the genus-two union on the repeat by eight exclusive inputs to five. The fixed-arc and matched-CPU scalar portfolios agreed on every split across both panels. The same 40 inputs applied to a different pair of non-CM elliptic source curves gave 25 determinant splits. In that experiment, a simpler elliptic quotient returned the identical numerical gcd on every arc. [Matched-cost portfolio](four-mode-displacements/public-offsets/tensor-diagonal-cm-portfolio-results.md) · [Two-curve and genus-one formal controls](four-mode-displacements/public-offsets/cm-formal-section-results.md)
+
+Two independent random quadratic charts and the unshifted first-row gcd imply an asymptotic split-probability lower bound of 13/32 on prime pairs sampled independently in a common growing dyadic interval, conditional on actually computing the specified matrix entries. The required series precision grows in proportion to N. On the large 28+28+28 benchmark panels the degree-32 formal chart was certified zero. The deep coefficient was unevaluated. The residue of N mod 5 forces the unshifted determinant to zero on 19 of the hard challenges and the first row to zero on 15. Disclosed-factor grading classified 11/28 historical and 15/28 matched balanced inputs as candidates for one of the proved conditions. All counts of verified hard challenge splits remain zero. [Large-input status and conditional classifications](four-mode-displacements/public-offsets/tensor-three-cyclotomic-size-grade.json) · [Odd-degree unshifted criteria](four-mode-displacements/public-offsets/tensor-cyclotomic-zero-chart.md)
+
+The CM-guided construction also formed two actual source quartics at the 84 large moduli. Prime-field grading and the Jacobi selector supply the geometric distinction; the formal series certificate remains subject to the same degree cost. At small inputs the second column's bottom register gave a proper divisor in all 104 charts across the 26 constructed inputs; fourteen other inputs gave a setup factor. [CM construction and local checks](four-mode-displacements/public-offsets/cm-two-quartics-results.md)
+
 ## Replay
 
 The solvers use the public modulus, curve specifications and declared seeds. The tensor, Hessian and jet solvers are callable without the known-factor grading key. The complete historical grading key and generated-control keys are included for the independent graders. Python with python-flint is required for the arithmetic replays. The Hessian and structured tensor grading scripts use PARI/GP. Regenerating the structured tensor inputs also uses SymPy. Work in a scratch copy when rerunning scripts that overwrite receipts.
@@ -105,6 +115,33 @@ python3 bielliptic-conjugate-opposite-grade.py toy
 python3 bielliptic-conjugate-opposite-inertia.py
 python3 bielliptic-conjugate-multisection-grade.py
 python3 bielliptic-prescribed-bsgs-grade.py
+```
+
+For the numerical coefficient panels the following commands use a scratch copy of the package and the same Python environment. The two holdout repeats have complete receipts from the optimized evaluator. The two-curve experiment also includes the completed unoptimized run; its numerical outputs agreed on all 160 arcs. The three-curve holdout is reported at this checkpoint using its complete optimized run. Both implementations are included for replay.
+
+```sh
+cd four-mode-displacements/public-offsets
+python3 cm-formal-section.py
+python3 cm-formal-section-independent-grade.py
+python3 tensor-diagonal-cartier.py
+python3 tensor-three-cyclotomic.py
+python3 cm-two-quartics.py
+python3 cm-two-quartics-grade.py
+python3 cm-two-quartics-pari-grade.py
+python3 tensor-diagonal-fast.py timings
+python3 tensor-diagonal-fast.py synthesis
+python3 tensor-diagonal-fast.py middle
+python3 tensor-diagonal-fast-repeat.py
+python3 tensor-diagonal-cartier-native-grade.py first
+python3 tensor-diagonal-cartier-native-grade.py differential
+python3 tensor-diagonal-cartier-native-grade.py three-mixed
+python3 tensor-diagonal-cartier-native-grade.py repeat --fast
+python3 tensor-diagonal-cartier-native-grade.py three-repeat --fast
+python3 tensor-diagonal-fast-native-grade.py
+python3 tensor-diagonal-cm-portfolio.py mixed
+python3 tensor-diagonal-cm-portfolio.py repeat
+python3 tensor-diagonal-cm-portfolio-grade.py
+python3 tensor-three-cyclotomic-size-grade.py
 ```
 
 The stage timings in the sealed files belong to the original runs. The public Hessian helper contains the same four arithmetic functions exercised by the original solver. All 108 available previously recorded hard and historical jet seeds are included for direct comparison.
