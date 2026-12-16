@@ -1,0 +1,530 @@
+{
+  "aliases": {
+    "659": [
+      [
+        1,
+        11,
+        1
+      ]
+    ],
+    "1318": []
+  },
+  "unimodular_blocks": [
+    {
+      "offset": 1,
+      "order": 659,
+      "check": {
+        "659": [
+          [
+            1,
+            11,
+            1
+          ]
+        ],
+        "1318": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "offset": 2,
+      "order": 1341,
+      "check": {
+        "1341": [
+          [
+            2,
+            11,
+            1
+          ]
+        ],
+        "2682": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "offset": 3,
+      "order": 2023,
+      "check": {
+        "2023": [
+          [
+            3,
+            11,
+            1
+          ]
+        ],
+        "4046": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "offset": 4,
+      "order": 2705,
+      "check": {
+        "2705": [
+          [
+            4,
+            11,
+            1
+          ]
+        ],
+        "5410": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "offset": 5,
+      "order": 3387,
+      "check": {
+        "3387": [
+          [
+            5,
+            11,
+            1
+          ]
+        ],
+        "6774": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "offset": 6,
+      "order": 4069,
+      "check": {
+        "4069": [
+          [
+            6,
+            11,
+            1
+          ]
+        ],
+        "8138": []
+      },
+      "valuations": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ]
+      ]
+    }
+  ],
+  "support": {
+    "address_magnitudes": 177,
+    "orders": 467,
+    "largest_order": 24738,
+    "J2_total": 5277617664
+  },
+  "fixtures": [
+    {
+      "prime": 18451,
+      "P": [
+        777,
+        8403
+      ],
+      "order": 1318,
+      "kernel_point": [
+        18450,
+        0
+      ],
+      "pole_slot": [
+        18450,
+        1
+      ],
+      "other_23_nonzero_values": [
+        1724,
+        614,
+        2480,
+        7314,
+        17312,
+        12911,
+        15889,
+        9442,
+        468,
+        112,
+        14394,
+        6760,
+        10095,
+        11777,
+        2215,
+        1279,
+        14443,
+        16780,
+        11638,
+        285,
+        15624,
+        9288,
+        3241
+      ],
+      "nonzero_vertical_derivative": 12186
+    },
+    {
+      "prime": 34267,
+      "P": [
+        19506,
+        6728
+      ],
+      "order": 1318,
+      "kernel_point": [
+        34266,
+        0
+      ],
+      "pole_slot": [
+        34266,
+        1
+      ],
+      "other_23_nonzero_values": [
+        11852,
+        7093,
+        5474,
+        27757,
+        24130,
+        8808,
+        20916,
+        10615,
+        200,
+        17416,
+        32395,
+        27633,
+        20622,
+        25592,
+        23661,
+        11143,
+        25224,
+        22949,
+        22253,
+        8019,
+        7842,
+        21109,
+        26982
+      ],
+      "nonzero_vertical_derivative": 16899
+    },
+    {
+      "prime": 57991,
+      "P": [
+        52945,
+        42373
+      ],
+      "order": 1318,
+      "kernel_point": [
+        1,
+        0
+      ],
+      "pole_slot": [
+        1,
+        1
+      ],
+      "other_23_nonzero_values": [
+        33438,
+        90,
+        27169,
+        5563,
+        32000,
+        41912,
+        14965,
+        3442,
+        21185,
+        54805,
+        1992,
+        24965,
+        30231,
+        20047,
+        39915,
+        20792,
+        55125,
+        44551,
+        8538,
+        33108,
+        44444,
+        28271,
+        38860
+      ],
+      "nonzero_vertical_derivative": 4536
+    }
+  ],
+  "solved_conditional_grade": [
+    {
+      "label": "row01",
+      "digits": 59,
+      "section_union_upper": "1"
+    },
+    {
+      "label": "row02",
+      "digits": 79,
+      "section_union_upper": "0.00199756264874561370"
+    },
+    {
+      "label": "row03",
+      "digits": 100,
+      "section_union_upper": "1.41759128640170411E-8"
+    },
+    {
+      "label": "row04",
+      "digits": 110,
+      "section_union_upper": "3.62020721394760819E-11"
+    },
+    {
+      "label": "row05",
+      "digits": 120,
+      "section_union_upper": "1.30539544172179576E-13"
+    },
+    {
+      "label": "row06",
+      "digits": 129,
+      "section_union_upper": "9.93911199159212640E-16"
+    },
+    {
+      "label": "row07",
+      "digits": 130,
+      "section_union_upper": "4.29704383941974041E-16"
+    },
+    {
+      "label": "row08",
+      "digits": 140,
+      "section_union_upper": "1.31876412312042490E-18"
+    },
+    {
+      "label": "row09",
+      "digits": 150,
+      "section_union_upper": "4.47034941122637174E-21"
+    },
+    {
+      "label": "row10",
+      "digits": 155,
+      "section_union_upper": "2.73782523960732922E-22"
+    },
+    {
+      "label": "row11",
+      "digits": 160,
+      "section_union_upper": "1.29997227363197234E-23"
+    },
+    {
+      "label": "row12",
+      "digits": 170,
+      "section_union_upper": "3.98003359166299414E-26"
+    },
+    {
+      "label": "row13",
+      "digits": 174,
+      "section_union_upper": "4.25505184269554193E-27"
+    },
+    {
+      "label": "row14",
+      "digits": 180,
+      "section_union_upper": "1.34037426777441754E-28"
+    },
+    {
+      "label": "row15",
+      "digits": 190,
+      "section_union_upper": "4.29118438453996076E-31"
+    },
+    {
+      "label": "row16",
+      "digits": 193,
+      "section_union_upper": "6.67369849046772325E-32"
+    },
+    {
+      "label": "row17",
+      "digits": 200,
+      "section_union_upper": "1.24216859251532106E-33"
+    },
+    {
+      "label": "row18",
+      "digits": 210,
+      "section_union_upper": "3.98692841763476768E-36"
+    },
+    {
+      "label": "row19",
+      "digits": 212,
+      "section_union_upper": "9.54902697140062259E-37"
+    },
+    {
+      "label": "row20",
+      "digits": 220,
+      "section_union_upper": "1.30588361885819885E-38"
+    },
+    {
+      "label": "row21",
+      "digits": 230,
+      "section_union_upper": "4.30289357970944326E-41"
+    },
+    {
+      "label": "row22",
+      "digits": 232,
+      "section_union_upper": "1.57161550989960852E-41"
+    },
+    {
+      "label": "row23",
+      "digits": 232,
+      "section_union_upper": "1.49548750768805544E-41"
+    },
+    {
+      "label": "row24",
+      "digits": 240,
+      "section_union_upper": "1.51538671901560534E-43"
+    },
+    {
+      "label": "row25",
+      "digits": 250,
+      "section_union_upper": "4.17161616780986752E-46"
+    },
+    {
+      "label": "row26",
+      "digits": 260,
+      "section_union_upper": "1.29193600813117805E-48"
+    },
+    {
+      "label": "row27",
+      "digits": 270,
+      "section_union_upper": "4.07367004837178447E-51"
+    },
+    {
+      "label": "row28",
+      "digits": 270,
+      "section_union_upper": "3.49487018997778225E-51"
+    }
+  ]
+}
