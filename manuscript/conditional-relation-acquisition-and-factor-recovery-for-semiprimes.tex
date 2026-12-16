@@ -3295,6 +3295,79 @@ residual ideal of norm $d^2$ as above therefore cannot change the
 conclusion for $d$ a power of three. The prime number theorem modulo
 24 gives the fraction $\varphi(24)^{-2}=1/64$.
 
+\paragraph{A signed relation among the prime forms at 2, 3 and 5.}
+Let \(N=pq>3600\) with distinct primes \(5<p<q\), and suppose
+\(D=-N\equiv1\bmod8\) is a nonzero square modulo both 3 and 5.
+Choose either prime ideal \(P_i\) above each \(i=2,3,5\) in the maximal
+order of discriminant \(D\), and write \(F_i=[P_i]\). For an odd
+exponent \(E\) set \(Z_i=F_i^{E2^J}\), where \(2^J>|D|\).
+A nonzero relation among the \(Z_i\) gives either a proper factor or a
+numerical square root modulo \(N\) of a specified product of \(2,3,5\).
+
+Indeed, divide the exponent vector by its common power of two to
+obtain \(v\). This preserves the relation on the odd-order subgroup.
+Put \(f=\prod F_i^{v_i}\), \(W=\prod_{v_i\ {\rm odd}}P_i\),
+\(U=\Nm W\), and \(V=\prod F_i^{\lfloor v_i/2\rfloor}\).
+Then \(f=[W]V^2\) and \(f^E\) has 2-power order. If \(f^E\ne1\),
+successive doublings find a nonidentity ambiguous class. Its reduced
+form \([A,B,C]\) has \(|B|=A\) or \(A=C\), giving respectively
+\(N=A(4C-A)\) or \(N=(2A-B)(2A+B)\). If \(f^E=1\), the class
+\(f^{(E+1)/2}/V\) has square \([W]\). For its integral reduced
+representative \(I\) of norm \(a\le\sqrt{N/3}\), the principal ideal
+\(W\overline I^2\) gives \(x^2+Ny^2=4Ua^2\). Here \(U>1\) is
+squarefree, so \(1\le |y|\le 2\sqrt{U/3}\le 2\sqrt{10}\).
+Testing at most six integer squares recovers \(x/(2a)\bmod N\):
+a prime dividing both \(a\) and \(N\) would divide \(x\) and then \(y\).
+The root certifies the indicated product. Two roots of that product
+with distinct signs up to global negation give a factor by a gcd.
+For the reduction and ambiguous-form method see
+\href{https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1984c/artc.pdf}{Schnorr and Lenstra, Appendix I}.
+
+An explicit family forces a relation using all three coordinates. Suppose
+\(4\cdot30^e=pu^2+qv^2\) for an odd prime \(e\) and coprime positive
+odd \(u,v\) prime to \(30N\). This identity gives \(D=1\bmod8\) and
+\(D=(pu/v)^2\bmod 15\). The element
+\(\alpha=(pu+v\sqrt{-N})/2\) has norm \(p30^e\) and trace prime to 30.
+Thus \((\alpha)=P_p I_0^e\), where \(P_p\) is ramified above \(p\)
+and \(I_0\) takes exactly one prime above each \(i=2,3,5\).
+The class of \(P_p\) has order two: every nonrational element has norm
+at least \(N/4>p\), and no rational integer has norm \(p\).
+Also \(I_0^2\) cannot be principal. Its norm is 900, forcing a
+generator \(\pm30\), whose valuations at conjugate split primes are
+equal. Consequently this signed product has exact order \(2e\).
+
+For the finite search take \(E\) to be the odd part of
+\(\operatorname{lcm}(1,\ldots,4096)\) and \(J=\lfloor\log_2(2|D|)\rfloor\).
+Tabulate \(Z_2^aZ_3^b\) for \(|a|,|b|\le32\) and compare with
+\(Z_5^r\) for \(0\le r\le4096\). Three independently generated
+inputs used \((e,\operatorname{bits}u,\operatorname{bits}v)\) equal
+to \((131,64,64),(257,112,112),(479,144,144)\). Draw \(u,v\) from
+the upper quarter of their bit range subject to the stated coprimality,
+then take the first prime pair along the progression with increasing
+\(p\), starting uniformly in the middle half of the interval
+\(5/4\le q/p\le3/2\). All six primes had independently verified ECPP
+certificates. The resulting \(1032\)-, \(2077\)- and \(4128\)-bit inputs
+each gave 32 nonzero matches: exactly the first 32 multiples of one
+signed vector with entries of absolute value one. Its primitive vector
+split each modulus. Independent baby-step/giant-step tests excluded
+every order through \(2^{20}\) for all nine individual \(Z_i\).
+
+A direct norm comparison also split all three using only \(N\).
+For each odd prime \(e\le4096\), put \(H=2\cdot30^e\). Test the eight
+unit root orbits of \(-N\bmod H^2\) up to sign by bounded rational
+reconstruction, with \(|X|\le H\), \(1\le Y\le H/\sqrt N\), and
+check \(X^2+NY^2=H^2\). The planted solution has
+\(X=|pu^2-qv^2|/2,\ Y=uv\); the gcds of \(H\pm X\) with \(N\)
+give the primes. This uses the root-of-\(-N\) step of
+\href{https://doi.org/10.3792/pjaa.80.40}{Basilla's account of Cornacchia's algorithm}.
+Each complete 563-exponent scan produced one bounded fraction.
+Total solver CPU was 6.76 seconds for class composition and 7.10 seconds
+for direct reconstruction. On the 28 RSA Challenge inputs from 928 to
+2048 bits, the same class box found zero nonzero matches in 25.54 CPU
+seconds. For that panel use the first \(k\) in \(1\), then the primes
+\(7\le k\le10^4\) coprime to \(N\) with \((k/N)=-1\), for which
+\(D=-kN\) satisfies the three splitting conditions.
+
 \paragraph{Recovering a factor from three odd-order relations.}
 For \(N=pq\) with distinct primes above three, run the uniform
 reduced-ideal samplers for discriminants \(-8N\) and \(-24N\) until
@@ -9578,6 +9651,56 @@ with an untracked nonsplit quadratic component. All 950 unequal
 residue-field ranks and all six prescribed intermediate valuations
 yielded verified factors. The tests exercised small algebras, including
 a rank-eight descent to one.
+
+\paragraph{A fixed ordering anchor and an odd torsion certificate.}
+Let \(n=pq\) for distinct primes \(p,q>3\) congruent to \(3\) modulo \(4\). Fix a unit \(h\) of Jacobi symbol \(-1\) before drawing the canonical numerical origin \(x\). Write \(\theta_h\) for the two local quadratic characters, putting the prime at which \(h\) is a square first. Condition \(x\) uniformly on \(D=x(x-1)(x+1)\) being a unit. We use a chart returning this \(x\) and the actual character pairs of \((x-1)/(x+1)\) and \(x/(x+1)\). To construct it, name the classes by \(1,-1,h,-h\), put \(t=(x+1)^{-1}\), and label \(1-2t,1-t\). For uniform candidate representatives \(b,c\), sample the smooth projective conic \(2c v^2-bu^2=1\) uniformly by a line pencil through a point on it. Such a point is available by the binary quadratic congruence algorithm of Adleman, Estes and McCurley. Reject infinity and nonunits \(u,v,t\), restarting the classes too. Each eligible \(x\) has sixteen lifts over \(n\), all using its true pair of classes. A proper gcd supplies a factor. \href{https://doi.org/10.1090/S0025-5718-1987-0866095-8}{Adleman, Estes and McCurley}
+
+On \(Y^2=Z(Z-D)(Z+D)\) use \(P=(Dx,D^2)\). For a written positive odd scalar \(e\), multiplication by \(e\) preserves the three descent classes of \(Z,Z-D,Z+D\). At a root of the defining cubic use the product of the other two differences for its vanishing coordinate. Thus a common nonzero two-torsion endpoint gives an absolute anchor on the same row. At \((0,0)\), the two regular coordinates give \(\theta_h(x+1)=(+,+)\) and \(\theta_h(x-1)=(-,-)\). At \((D,0)\) the coordinate \(Z\) gives \(\theta_h(x)=(+,+)\), and at \((-D,0)\) it gives \(\theta_h(x)=(-,-)\). Each anchor completes both columns of the relative chart. \href{https://arxiv.org/abs/1702.02255}{Bekker and Zarhin, The divisibility by 2 of rational points on elliptic curves}
+
+Include the point at infinity among the four marked endpoints. At a prime \(r\mid n\) every one of them has exactly \(g_r-1\) eligible numerical origins, where \(g_r=\gcd(e,(r+1)/2)\). Indeed, for each of the two square classes choose a twist representative \(\delta\). The eligible \(x\) of that class correspond two-to-one from the points outside two-torsion on \(Y^2=Z^3-\delta^2Z\), by \(x=Z/\delta\). The isomorphism from the \(D\)-twist to this twist transports all three finite endpoints by name. Pairing \(Z\) with \(-Z\) gives point count \(r+1\) on either twist. Its odd subgroup is cyclic, since full rational odd-prime torsion would require that prime to divide both \(r+1\) and \(r-1\) by the Weil pairing. Each fiber over two-torsion contains \(g_r\) points including its one ineligible endpoint. Divide by two for the opposite ordinates and sum over the two twists. \href{https://math.mit.edu/classes/18.783/2023/LectureNotes23.pdf}{Weil pairing and rational torsion}
+
+If both primes are \(3\bmod8\) and \(e\) kills the odd parts of their successors, the four local probabilities are each \(1/4\). Among eligible CRT origins, distinct endpoints give a factor on \(12/16\), matching finite endpoints give the six labels on \(3/16\), and both endpoints are infinity on \(1/16\). The prescribed \((0,0)\) match alone has mass \(1/16\). These are endpoint probabilities before any earlier gcd stop. For example \(n=19\cdot59,\ e=15\) has 56 such matches in 896 eligible origins. To reproduce this count, enumerate residues, remove \(0,\pm1\) at each prime, multiply \(P\) locally and compare the two resulting endpoints in their own twists.
+
+There is an exact comparison with a normalized \(p+1\) test even across a sequence of odd exponents at one fresh hidden origin. In the norm-one torus over \(\mathbb F_{r^2}\) put \(z=(x+i)/(x-i)\), \(i^2=-1\). The eligible origins map bijectively onto the torus with \(1,-1,i,-i\) removed. At exponent \(e\) record a fourth root when \(z^e\) is one, normalizing it by the power \(e^{-1}\bmod4\). Otherwise record a blank. Fix any bijection between the four torus labels and the four elliptic endpoints. In both experiments each target and each odd \(d>1\) dividing \(r+1\) describe exactly \(\varphi(d)\) eligible origins that show this target precisely when \(d\mid e\). On the elliptic side this follows by counting points with that two-primary component and odd order \(d\), then taking the two twist contributions as above. On the torus side it follows from cyclicity. All remaining origins stay blank. CRT therefore identifies the entire endpoint transcript laws when later odd exponents use only prior endpoint reports and independent coins. The comparison concerns the distribution after forgetting the numerical origin. For a bare torus implementation write \((x+i)^e=A+iB\bmod n\); gcds of \(B,A,A-B,A+B\) distinguish the four endpoints.
+
+For arbitrary offsets there is also a construction when the experiment supplies a fresh common unit stride. With known labelled unit pivot \(V\), set the other operands to \(V+aC,V+bC\), where \(a,b,a-b\) are units and \(C\) is an independent uniform unit before the eligibility condition. Draw \(t=C/V\) with the two genuine class pairs of \(1+at,1+bt\) by the same conic procedure, excluding the three zeros. Return \(C=Vt\) and multiply the two pairs by \(\theta_h(V)\). The earlier \(h,V\) remain the actual ordering anchor and pivot. One may also generate a fresh labelled Haar unit \(V\) as a uniform representative from \(1,-1,h,-h\) times an independent uniform unit square.
+
+\paragraph{Selecting the origin before scalar multiplication.}
+In the \(3\bmod8\) family one inexpensive public selection guarantees different endpoints under the same odd annihilator. Require \(\operatorname{Jac}_n(x^2+1)=-1\), first checking for a proper gcd. At each prime \(r\), the quadratic character of \(z\) in the norm-one group is \(\chi_r(x^2+1)\). Indeed, if \(w=x+i\), then \(z=w^{1-r}\), and raising to \((r+1)/2\) gives the quadratic character of the norm of \(w\). Each quadratic class supplies precisely half of the eligible origins. The cyclic group has order \(4m_r\), \(m_r=(r+1)/4\) odd, and two of the four deleted roots are in each class. Hence the Jacobi selection accepts exactly half of eligible CRT origins. Write
+\[
+ t=2(x^2-1)/(x^2+1),\qquad V_0=2,\quad V_1=t,\quad V_{j+1}=tV_j-V_{j-1}.
+\]
+A binary Lucas ladder gives \(V_e=z^e+z^{-e}\). If \(m_p,m_q\mid e\), one local power is in \(\{i,-i\}\) and the other in \(\{1,-1\}\). Therefore \(\gcd(n,V_e)\) is a proper divisor at every accepted origin. For a partial exponent put \(a_r=(\gcd(e,m_r)-1)/(m_r-1)\). The additional gcd with \(V_e^2-4\) also detects a real fourth root when the imaginary side misses. The probability of a split from these two gcds, conditional on selection, is exactly \(a_p+a_q-a_pa_q\). This follows because the odd order is independent of the quadratic class after the four deletions. The unfiltered four-endpoint probability is \(a_p+a_q-5a_pa_q/4\).
+
+The original elliptic ladder also admits a selection on the actual numerical \(x\). Write the three local symbols in order \(x-1,x,x+1\). For an odd annihilator, the two sign words at the infinity endpoint are \(+++\) and \(---\). At \((0,0)\) the side symbols are \(-,+\); at \((D,0)\) the last two symbols are \(+,-\); and at \((-D,0)\) the first two are \(+,-\). These latter statements use \(\chi_r(2)=-1\). The two twists supply each endpoint equally, so the eight local sign words on the eligible origins have equal mass. If exactly two of the three public Jacobi symbols are negative, the local words differ in two positions. No endpoint contains such a pair. This selection has probability \(3/8\) and guarantees an endpoint split on the same arithmetic family. Both selections require the stated input conditions for their deterministic splitting conclusion.
+
+Apply the bound to a modulus-dependent exponent as well. Put \(g=\gcd(m_p,m_q)\). Then \(g\mid n-1\), and \(\gcd(m_p,n-1)=g\), since \(p\equiv-1\bmod m_p\) and \(q+1=4m_q\) with \(m_p\) odd. For a public odd \(e_B\) use \(e'=\operatorname{oddpart}(n-1)e_B\). If \(m_r/g\mid e_B\) at either prime, the two gcds split every Jacobi-selected eligible origin. This costs at most \(\lceil\log_2 n\rceil\) additional scalar bits and requires no factorization of \(n-1\). In particular \(e_B=\operatorname{oddpart}(\operatorname{lcm}(1,\ldots,B))\) costs \(B\operatorname{poly}(\log n)\) bit operations for \(B\le n\), including construction by sieving. The guarantee therefore fits the quarter-exponent budget on this enlarged successor family.
+
+There is a quantitative incidence test for this modification. Choose \(p,q\) independently and uniformly among primes \(3\bmod8\) in \([Y,2Y]\), conditioning on distinct primes. Let \(S_B(m)\) be the largest \(B\)-smooth divisor of \(m\), and \(\Psi(X,B)\) the number of \(B\)-smooth integers through \(X\). For each prime draw the expected \(S_B(m_r)/m_r\) is at most \(C\log Y\,\Psi(2Y,B)/Y\). Indeed \(S_B(m)=\sum_{d\mid m,\ d\ B\text{-smooth}}\varphi(d)\), and summing over all integers \(m\le 2Y\) costs at most \(2Y\Psi(2Y,B)\). The prime number theorem in the fixed progression supplies the denominator. For \(d\le Y\) the fraction satisfying \(d\mid m_r\) is at most \(C\log Y/d\). Summing its square over \(d>Z\) gives \(\Pr(g>Z)\le C\log^2Y/Z\). On \(g\le Z\) the largest endpoint fraction at \(r\), even allowing every \(B\)-smooth scalar multiplied by \(\operatorname{oddpart}(n-1)\), is at most \(C Z S_B(m_r)/m_r\).
+
+For \(\log B=C_0(\log Y)^{1/4}(\log\log Y)^{3/4}\) with fixed \(C_0>0\), these estimates give an average first-endpoint probability at most \(\exp[-c(\log Y)^{3/4}(\log\log Y)^{1/4}]\) per fresh eligible origin, also with the Jacobi selection. To see it, take \(\sigma=1-\log\log Y/(3\log B)\) in \(\Psi(2Y,B)\le(2Y)^\sigma\prod_{\ell\le B,\ \ell\ {\rm prime}}(1-\ell^{-\sigma})^{-1}\). The log of the product is \(O((\log Y)^{1/3}\log B)\) by the harmonic sum, of lower order than \((1-\sigma)\log Y\). Balance the two bounds by taking \(\log Z=(1-\sigma)\log Y/2\). This estimate also covers repeated tests of these exponents on a held origin, since the odd order must divide the product of the allowed prime powers and the common divisor. It bounds endpoint tests on Haar or Jacobi-selected origins.
+
+The torus argument extends to distinct primes \(r>5\) in either class \(3,5\bmod8\). Put \(s_r=\chi_r(-1)\), \(m_r=(r-s_r)/4\) and now require \(x(x^2-1)(x^2+1)\) to be a unit, checking proper gcds first. For \(s_r=+1\) the Cayley transform gives the split group \(\mathbb F_r^\times\); the two poles or zeros \(x=\pm i\) are excluded, and \(z=(x+i)^2/(x^2+1)\) has quadratic character \(\chi_r(x^2+1)\). In either case the remaining origins correspond bijectively to a cyclic group of order \(4m_r\) with its fourth roots removed. The preceding one-gcd rate \((a_p+a_q)/2\) and two-gcd rate \(a_p+a_q-a_pa_q\) thus hold without change, with \(a_r=(\gcd(e,m_r)-1)/(m_r-1)\). The public common multiplier is now the odd part of \(n-\operatorname{Jac}_n(-1)\), since \(\gcd(m_p,n-s_ps_q)=\gcd(m_p,m_q)\). In particular a mixed pair uses \(n+1\). The same smooth-divisor averaging proof applies to independent primes in either fixed progression.
+
+For a separate norm-one experiment the same public exponent gives a uniform success bound across all congruence classes of distinct odd primes. Draw \(a,b\bmod n\) independently, keep a unit norm \(a^2+b^2\) with Jacobi symbol \(-1\), and check exceptional gcds. In each quadratic algebra the map \(a+bi\mapsto z=(a+bi)/(a-bi)\) from the units onto the cyclic norm-one group has fibers of equal size. In a field this follows by raising a generator to \(1-r\); in the split algebra it is the ratio of the two unit coordinates. Consequently \(z\) is locally Haar before the Jacobi selection, with its quadratic class given by the norm character. The selection has mass \(1/2\) among unit norms. It makes the two classes opposite with either orientation equally likely. Set \(t=2(a^2-b^2)/(a^2+b^2)\), write \(2^{k_r}m_r=r-\chi_r(-1)\) with \(m_r\) odd, and put \(A_r=\gcd(e,m_r)/m_r\). After the initial Lucas ladder, double the exponent repeatedly by \(V_{2j}=V_j^2-2\), testing \(\gcd(n,V_{2^j e}-2)\) for \(0\le j\le\lceil\log_2(n+1)\rceil\). If the odd component vanishes at just one prime, the trace reaches 2 there alone. If both odd components vanish, a split occurs precisely when their remaining two-power orders differ. A nonsquare element has two-power order \(2^{k_r}\); a square is uniform on a cyclic two-group of size \(2^{k_r-1}\). Thus the exact split probability is
+\[
+ A_p+A_q-(1+\phi)A_pA_q,\qquad
+ \phi=\begin{cases}0&k_p=k_q,\\ 2^{-1-|k_p-k_q|}&k_p\ne k_q.\end{cases}
+\]
+Odd components are independent of the selection. For unequal depths only the orientation assigning the nonsquare to the smaller depth can tie, and the square then has the required exact order with probability \(2^{-|k_p-k_q|}\). In particular the probability is at least \(3/4\) if either \(m_r/\gcd(m_p,m_q)\) divides \(e_B\) and the exponent is \(e=e_B\operatorname{oddpart}(n-\operatorname{Jac}_n(-1))\). This uses a fresh torus origin. The elliptic six-label certificate uses its original numerical origin. The underlying Lucas factorization method appears in \href{https://doi.org/10.1090/S0025-5718-1982-0658227-7}{Williams, \textit{A \(p+1\) method of factoring}}.
+
+Two independent cohorts each contained a 1,024-bit and a 3,072-bit product with both primes \(3\bmod8\) and both \(m_r\) squarefree with prime factors at most 8,192. The public exponent was the 11,784-bit odd part of the least common multiple through 8,192. A modulus-only solver used a fresh SHAKE-256 origin stream, tested the Jacobi symbol and ran one Lucas ladder at its first accepted origin. All four resulting origins also passed the triple-unit check. Each of the four first accepted origins split its input. The two 3,072-bit runs took 0.117 and 0.143 process CPU seconds for the ladder. Grading verified the integer products and independently certified all eight factors by full-order Lucas witnesses using the complete factorizations of their successors. On six separate eligible origins per modulus the elliptic endpoint computation split 20 of 24 and the Gaussian implementation split 19 of 24. On the 28 public RSA inputs, the same six-origin comparison at this bound took 34.57 process CPU seconds for the elliptic ladder and 8.74 for the Gaussian one. In a separate ordinary cohort, the additional gcd with \(V_e^2-4\) recovered \(251139471430541\) on \(54713885565058311912714857783\). This prime is \(5\bmod8\), and its split torus has smooth order \(p-1=4\cdot5\cdot7\cdot11^2\cdot1699\cdot2213\cdot3943\).
+
+A second ordinary 96-bit product distinguishes the elliptic and torus mechanisms. The modulus and origin were
+\[
+\begin{aligned}
+ n&=36420213774559312655913409943,\\
+ x&=28885724115164741286352695126.
+\end{aligned}
+\]
+The elliptic ladder recovered \(p=228370676313853\) at \(B=1024\). The corresponding point order at \(p\) is \(2\cdot3\cdot97\cdot173\cdot229\cdot293\cdot313\). At \(q=159478503818531\) its order is \(2\cdot67\cdot105373\cdot1882421\). The odd scalar consequently lands at \((-D,0)\) only at \(p\). The largest prime factors of \(p-1\) and \(p+1\) are 686029 and 343221521, respectively. An independent point-order computation with the recovered factors checks why this split occurs at the smaller bound.
+
+A second blind comparison fixed \(B=1024\) and used two new cohorts, each again containing one 1,024-bit and one 3,072-bit balanced product. Each native odd successor part contained the same large prime within that product, of 256 or 768 bits respectively, times an independently generated squarefree product of primes through 1,024. The two exponents used exactly the same first Jacobi-selected origin and the same two terminal gcds. The unmodified exponent gave trivial gcds on all four inputs. With the additional public odd part of \(n-1\), the two gcds returned the two distinct primes on each of the four inputs. The two 3,072-bit modified ladders took 0.045 and 0.060 process CPU seconds. The solver received the decimal modulus, and the shared prime and the native factors were used only in generating and grading the controls. The scalar projective formula was also checked across all ten unordered pairs of odd residue classes modulo 8, on 91 small semiprimes and 1,227 exponent cases. At \(7\cdot17,\ e=1\), exactly 48 of the 64 selected projective pairs split, attaining the \(3/4\) bound.
 
 \paragraph{Divisor relations and collisions of elliptic sums.}
 For rational functions \(f_i\) on a smooth projective curve over

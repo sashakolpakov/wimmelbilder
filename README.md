@@ -18,7 +18,7 @@ Each PDF and its standalone LaTeX source are in the [manuscript directory](manus
 | Sampling projected polynomial profiles on arithmetic intervals | Samples squared projected piecewise-polynomial values exactly on products of two distinct odd primes. | [PDF](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.pdf) | [Source](manuscript/sampling-projected-polynomial-profiles-on-arithmetic-intervals.tex) |
 | Conditional Relation Acquisition and Factor Recovery for Semiprimes | Gives factor-recovery algorithms and states the cost and success probability required of their relation sources. | [PDF](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.pdf) | [Source](manuscript/conditional-relation-acquisition-and-factor-recovery-for-semiprimes.tex) |
 | Exponent lattices of shifted quadratic units and divisor windows | Identifies short local exponent relations and searches for divisors in prescribed polynomial bands. | [PDF](manuscript/exponent-lattices-of-shifted-quadratic-units-and-divisor-windows.pdf) | [Source](manuscript/exponent-lattices-of-shifted-quadratic-units-and-divisor-windows.tex) |
-| Hidden prime orders from coincident curve values | Tests when shifted polynomial values can agree on a curve and bounds how often a proposed construction succeeds. | [PDF](manuscript/hidden-prime-orders-from-coincident-curve-values.pdf) | [Source](manuscript/hidden-prime-orders-from-coincident-curve-values.tex) |
+| Hidden prime orders from coincident curve values | Tests for local agreement of curve values, gives explicit elliptic tensor slices that recover factors, and bounds the prime support of a fixed three-point search. | [PDF](manuscript/hidden-prime-orders-from-coincident-curve-values.pdf) | [Source](manuscript/hidden-prime-orders-from-coincident-curve-values.tex) |
 | The divisor relation lattice of translated quadratics | Classifies shortest relations among translates of $X(X-1)$ and samples designated signed tags after a binary number of common-site stride hits. | [PDF](manuscript/the-divisor-relation-lattice-of-translated-quadratics.pdf) | [Source](manuscript/the-divisor-relation-lattice-of-translated-quadratics.tex) |
 | Fourier bands and algebraic masks for the idempotents of a composite | Computes smooth Fourier band energies and evaluates polynomial masks for inputs with two prime-power components. | [PDF](manuscript/direct-fourier-band-sums-for-idempotent-harmonics.pdf) | [Source](manuscript/direct-fourier-band-sums-for-idempotent-harmonics.tex) |
 | Twisted tensor powers on the idempotents of a composite | Bounds the Fourier bandwidth needed on balanced semiprimes and recovers factors from specified harmonic readings. | [PDF](manuscript/twisted-tensor-powers-on-the-idempotents-of-a-composite.pdf) | [Source](manuscript/twisted-tensor-powers-on-the-idempotents-of-a-composite.tex) |
@@ -148,6 +148,10 @@ bit-cost arguments also use ordinary mathematical proofs.
 
 The [code guide](code/README.md) gives experiment commands and dependencies.
 Saved numerical runs are documented separately from kernel-checked proofs.
+
+## Benchmark results
+
+The [16 December 2026 benchmark tables](research/2026-12-16-semiprime-benchmarks/README.md) record modulus-only results on the corrected 28 RSA challenges, historical RSA controls and independently generated products. They include exact verified divisors, run budgets and factor-aware comparisons.
 
 ## History
 

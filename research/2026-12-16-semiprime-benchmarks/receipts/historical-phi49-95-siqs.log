@@ -1,0 +1,27 @@
+# psiqs 2 workers, asynchronous family collection
+# siqs trying 115982221300007446199472453011533769277051744328250119248009641486437350845692500001 (276 bits)
+# siqs 2-LP, policy [270-299], q 11, FB 18391, M 55296
+# siqs mult 1, d 2, LP 54144499, R 35741481355192, pmin 421, pmax 439583
+# siqs block sieve 55296 bytes (max 81920)
+#
+# siqs 1m of est 6m 53s. 731/18488 LP-free, 32061 orig, 146432 polys. 12.1 LP-free/s, 531.4 orig/s, 2427.0 polys/s
+# siqs 2m 1s of est 7m 17s. 1565/18488 LP-free, 60597 orig, 276480 polys. 13.8 LP-free/s, 472.7 orig/s, 2154.2 polys/s
+# siqs 3m 1s of est 7m 17s. 2845/18488 LP-free, 90834 orig, 413696 polys. 21.2 LP-free/s, 500.3 orig/s, 2270.4 polys/s
+# siqs 4m 1s of est 7m 11s. 4791/18488 LP-free, 122745 orig, 559104 polys. 32.4 LP-free/s, 530.8 orig/s, 2418.6 polys/s
+# siqs 5m 2s of est 7m 21s. 7277/18488 LP-free, 150005 orig, 683008 polys. 41.2 LP-free/s, 451.5 orig/s, 2052.0 polys/s
+# siqs 6m 2s of est 7m 18s. 11386/18488 LP-free, 181210 orig, 826368 polys. 68.3 LP-free/s, 518.5 orig/s, 2381.9 polys/s
+# siqs 7m 2s of est 7m 7s. 17930/18488 LP-free, 217186 orig, 989184 polys. 108.3 LP-free/s, 595.5 orig/s, 2695.0 polys/s
+# siqs collection 7m 06.5s (target reached), 515.6 rels/s
+# siqs relations 18531/18488 LP-free, 219919 originals
+#
+# siqs building matrix from 18531 LP-free relations
+# siqs matrix: 18148 rows x 18212 columns, 1129431 nonzeros
+# siqs Lanczos using 2 threads
+# siqs solve: matrix 0.044s, Lanczos 1.558s, dependencies 0.160s, 288 iterations
+# siqs 2/64 dependencies tested, split found
+# siqs used 979 families, 1002016 polynomials, 18653979 candidates, 18531 LP-free relations
+# siqs accepted 4277 smooth, 67346 one-LP, 148296 two-LP
+# siqs cofactor splits: 149927 tried, 148296 usable via ECM, 0 unsplit, 1631 rejected splits
+# siqs LP combination rank 201388 across 221715 labels
+# siqs wall time 7m 08.3s
+115982221300007446199472453011533769277051744328250119248009641486437350845692500001: 266802089568643172667458962133414677626851 434712567234850671535150158627619280420651

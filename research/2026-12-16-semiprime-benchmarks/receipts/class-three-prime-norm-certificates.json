@@ -1,0 +1,81 @@
+{
+  "factors": {
+    "three-norm-01-p": {
+      "path": "class-three-prime-norm-certs/three-norm-01-p.gp",
+      "sha256": "bed0a27a2781dcceee0137300d3e0d4dcb6dc6f1d30941cdc9eb2188f5584b10",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 210,
+      "independent_check_gp_milliseconds": 18,
+      "wall_seconds": 0.994
+    },
+    "three-norm-01-q": {
+      "path": "class-three-prime-norm-certs/three-norm-01-q.gp",
+      "sha256": "946cf71e7298fbe2c82329183fe85555e0bd0a04e80f1e09abbcc84587f98307",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 280,
+      "independent_check_gp_milliseconds": 17,
+      "wall_seconds": 1.341
+    },
+    "three-norm-02-p": {
+      "path": "class-three-prime-norm-certs/three-norm-02-p.gp",
+      "sha256": "ccf4ec6791d0785723df013a18d72812fb914395f56f63aff088779113bca9e0",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 1276,
+      "independent_check_gp_milliseconds": 132,
+      "wall_seconds": 6.975
+    },
+    "three-norm-02-q": {
+      "path": "class-three-prime-norm-certs/three-norm-02-q.gp",
+      "sha256": "7b56a57785ab6fb51e4e8d2c5899647938a40937e16c8ca20f863edb96b3c5ba",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 1804,
+      "independent_check_gp_milliseconds": 183,
+      "wall_seconds": 10.249
+    },
+    "three-norm-03-p": {
+      "path": "class-three-prime-norm-certs/three-norm-03-p.gp",
+      "sha256": "339b63d023534badc17295a3bce5dccde0deced78edc2ed4b867205ab51969b4",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 20758,
+      "independent_check_gp_milliseconds": 1558,
+      "wall_seconds": 101.923
+    },
+    "three-norm-03-q": {
+      "path": "class-three-prime-norm-certs/three-norm-03-q.gp",
+      "sha256": "d4b941650dae4f530a08e519b6490bfb3aaee1ae8147fcf9e2c16872e043da17",
+      "checked_prime_equal_to_named_factor": true,
+      "ecpp_valid": true,
+      "generation_gp_milliseconds": 19895,
+      "independent_check_gp_milliseconds": 1528,
+      "wall_seconds": 97.677
+    }
+  },
+  "representations": {
+    "three-norm-01": {
+      "identity_verified": true,
+      "all_three_split_from_n": true,
+      "balance_verified": true,
+      "coefficient_bits": 64,
+      "n_bits": 1032
+    },
+    "three-norm-02": {
+      "identity_verified": true,
+      "all_three_split_from_n": true,
+      "balance_verified": true,
+      "coefficient_bits": 112,
+      "n_bits": 2077
+    },
+    "three-norm-03": {
+      "identity_verified": true,
+      "all_three_split_from_n": true,
+      "balance_verified": true,
+      "coefficient_bits": 144,
+      "n_bits": 4128
+    }
+  }
+}

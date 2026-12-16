@@ -1,0 +1,129 @@
+{
+ "prime_range": [
+  101,
+  257
+ ],
+ "n_mod_8": 7,
+ "cases": 112,
+ "counts": {
+  "clock_rows": 224,
+  "any_proper": 178,
+  "inspected": 113,
+  "terminal_unit": 40,
+  "clear": 54,
+  "terminal_proper": 19
+ },
+ "examples": {
+  "terminal_unit_equal_rank": {
+   "p": 101,
+   "q": 139,
+   "row": {
+    "n": "14039",
+    "label": "small",
+    "cohort": "small",
+    "x": "7289",
+    "clock": "dyadic",
+    "scalar_bits": 15,
+    "guard_gcd": 1,
+    "endpoints": [
+     {
+      "setup": {
+       "x": 1,
+       "f": 1
+      },
+      "prefix_nonunit_count": 0,
+      "end_den_gcd": 1,
+      "delta": "8910",
+      "delta_gcd": 1
+     },
+     {
+      "setup": {
+       "x": 1,
+       "f": 1
+      },
+      "prefix_nonunit_count": 0,
+      "end_den_gcd": 1,
+      "delta": "9728",
+      "delta_gcd": 1
+     }
+    ],
+    "s": "12351",
+    "inspection": {
+     "kind": "pivot",
+     "g": "101",
+     "degree": 28,
+     "final_gcd": "1",
+     "unit_checks": 9,
+     "degrees_at_g_and_complement": [
+      0,
+      0
+     ]
+    },
+    "proper_divisors": {
+     "pivot": [
+      "101"
+     ]
+    },
+    "cpu": 0.008702999999999989,
+    "wall": 0.012217791751027107
+   }
+  },
+  "terminal_proper_rank_difference": {
+   "p": 107,
+   "q": 229,
+   "row": {
+    "n": "24503",
+    "label": "small",
+    "cohort": "small",
+    "x": "11858",
+    "clock": "n",
+    "scalar_bits": 15,
+    "guard_gcd": 1,
+    "endpoints": [
+     {
+      "setup": {
+       "x": 1,
+       "f": 1
+      },
+      "prefix_nonunit_count": 0,
+      "end_den_gcd": 1,
+      "delta": "490",
+      "delta_gcd": 1
+     },
+     {
+      "setup": {
+       "x": 1,
+       "f": 1
+      },
+      "prefix_nonunit_count": 0,
+      "end_den_gcd": 1,
+      "delta": "3440",
+      "delta_gcd": 1
+     }
+    ],
+    "s": "8008",
+    "inspection": {
+     "kind": "pivot",
+     "g": "229",
+     "degree": 2,
+     "final_gcd": "229",
+     "unit_checks": 35,
+     "degrees_at_g_and_complement": [
+      3,
+      0
+     ]
+    },
+    "proper_divisors": {
+     "pivot": [
+      "229"
+     ],
+     "resultant": [
+      "229"
+     ]
+    },
+    "cpu": 0.0064770000000000105,
+    "wall": 0.06618095794692636
+   }
+  }
+ }
+}
