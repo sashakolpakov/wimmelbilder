@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-16T20:25:05.800748+00:00",
+  "d": 531670544130,
+  "clock": "lcm(1..1021)*(n\u00b2\u22121)",
+  "width": 16,
+  "rows": 120,
+  "comparator": "five-point-n-clock-rows.jsonl, identical clock and width, interpolated curve",
+  "prediction": "Compare all five-way and earlier proper gcds, including setup, on unchanged inputs. Rational independence excludes a universal signed linear relation among these five origins.",
+  "files": {
+    "five-point-fixed-rank-basis.py": "82c1667f04b108c499a520c9a7888062d2811b2cb5f2f6875cf7e9e6cd70874d",
+    "five-point-fixed-rank-basis.json": "ca9fc8c10419336753560c33a8646f7502c5e1e35d96d11f268e0292fd2954be",
+    "five-point-fixed-rank-panel.py": "8364e992f512b66d41ff66a6cdb76d84734295789cd3d5274cee83e0e7e47670",
+    "five-point-section.py": "8b2dc1db6eb850099b76437fe8faa468a351a3163c802048d75d2548282c339d",
+    "five-point-n-clock.py": "3cb6aa1d1a63dfdda76ab25d3962d04563796353d1cffa8bc57f48e9304d717f",
+    "three-point-section.py": "e2b9faf2b2723f82508aa69676269886a58890f72ea81feeaa5107a69675e887",
+    "three-point-section-manifest.json": "79f1ded880c6c3b1b1cc36ce144936f6ccd27f7e723d41d26b372d18d66dae2c"
+  }
+}
