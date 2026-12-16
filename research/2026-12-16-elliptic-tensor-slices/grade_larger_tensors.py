@@ -86,7 +86,8 @@ def main():
         high = read_rows("elliptic-higher-arity-" + high_tag + "-0")
         folded = read_rows("elliptic-hessian-folded-" + high_tag + "-0of1")
         selector = read_rows("elliptic-hessian-selector-" + high_tag + "-0of1")
-        assert high.keys() == folded.keys() == selector.keys() == ns
+        norm = read_rows("elliptic-twenty-normalized-" + high_tag + "-0of1")
+        assert high.keys() == folded.keys() == selector.keys() == norm.keys() == ns
         restarts = read_rows("elliptic-higher-arity-restarts-hard-0") if group == "hard" else {}
         if restarts:
             assert restarts.keys() == ns
@@ -132,6 +133,20 @@ def main():
                 r["five_four_curve_restarts"] = divisors(n, factors)
             else:
                 r["five_four_curve_restarts"] = "not run"
+            z = norm[n]
+            zguards = [e[2] for lane in z["true_guards"] for e in lane]
+            drawguards = [e[2] for lane in z["independent_draw_guards"] for e in lane]
+            def section_values(item):
+                factors = [item["section"]["divisor"]] if item.get("section") else []
+                if item.get("extra_root"):
+                    factors.extend(g for _, g in item["extra_root"]["gcds"])
+                return factors
+            r["normalized_20"] = divisors(n, zguards + section_values(z["normalized"]))
+            for model in ("recurrence", "powers"):
+                actual = "recurrence" if model == "powers" and z["powers_alias_recurrence"] else model
+                native_guards = [e[2] for lane in z["model_guards"][actual] for e in lane]
+                r["normalized_scalar_" + model] = divisors(
+                    n, drawguards + native_guards + section_values(z["synthetic"][actual]))
             output.append(r)
     with (ROOT / "larger-tensor-outcomes.tsv").open("w") as f:
         writer = csv.DictWriter(f, list(output[0]), delimiter="\t", lineterminator="\n")
