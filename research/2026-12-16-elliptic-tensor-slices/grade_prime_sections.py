@@ -36,7 +36,7 @@ def main():
         assert not low['hits'] and not moving['proper']
         five_indices = five[key]
         assert int(five_indices['n'])==n and 0<=len(five_indices['tests'])<=5 and not five_indices['deep_coefficient_evaluated']
-        predicted_five = int(five_indices['grade_has_proper_divisor']) if key[0]!='hard' else ''
+        predicted_five = int(five_indices['grade_has_proper_divisor']) if key[0]!='hard' else 'ungraded'
         ranks = ','.join(map(str,f.get('true_ranks_known_factor_grade', [])))
         large.append([*key, n, n.bit_length(), d, r['guard'], 1, int(f['rank_difference_forced']),
                       ranks, 0, 0, t['gcd_tests'], 0, low['coefficient_limit'], len(low['determinant_gcds']), 0,
