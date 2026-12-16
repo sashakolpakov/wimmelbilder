@@ -1,0 +1,112 @@
+{
+  "freeze_sha256": "9208e2b0cc2e38745c68f030f479159e21b21bddaec22afe0b16217e7b91606c",
+  "rows_sha256": "7558f54f3389330c9e59d818e923c30929a7a9e816cc3073425cf3efa572a2fb",
+  "groups": {
+    "solved": {
+      "inputs": 28,
+      "proper_inputs": 0,
+      "proper_k1": 0,
+      "proper_low": 0,
+      "proper_high": 0,
+      "setup_proper": 0,
+      "coincidences_mod_n": 0,
+      "nonunit_batches": 0,
+      "checked": [
+        784,
+        41552,
+        399840
+      ],
+      "cpu_seconds": 1.507669,
+      "proper_records": []
+    },
+    "hard": {
+      "inputs": 28,
+      "proper_inputs": 0,
+      "proper_k1": 0,
+      "proper_low": 0,
+      "proper_high": 0,
+      "setup_proper": 0,
+      "coincidences_mod_n": 0,
+      "nonunit_batches": 0,
+      "checked": [
+        784,
+        41552,
+        399840
+      ],
+      "cpu_seconds": 4.766723999999999,
+      "proper_records": []
+    },
+    "matched": {
+      "inputs": 28,
+      "proper_inputs": 0,
+      "proper_k1": 0,
+      "proper_low": 0,
+      "proper_high": 0,
+      "setup_proper": 0,
+      "coincidences_mod_n": 0,
+      "nonunit_batches": 0,
+      "checked": [
+        784,
+        41552,
+        399840
+      ],
+      "cpu_seconds": 4.790725,
+      "proper_records": []
+    },
+    "structured": {
+      "inputs": 4,
+      "proper_inputs": 0,
+      "proper_k1": 0,
+      "proper_low": 0,
+      "proper_high": 0,
+      "setup_proper": 0,
+      "coincidences_mod_n": 0,
+      "nonunit_batches": 0,
+      "checked": [
+        112,
+        5936,
+        57120
+      ],
+      "cpu_seconds": 1.422016,
+      "proper_records": []
+    },
+    "diagnostic": {
+      "inputs": 1,
+      "proper_inputs": 1,
+      "proper_k1": 0,
+      "proper_low": 1,
+      "proper_high": 0,
+      "setup_proper": 0,
+      "coincidences_mod_n": 0,
+      "nonunit_batches": 1,
+      "checked": [
+        28,
+        1484,
+        14280
+      ],
+      "cpu_seconds": 0.102076,
+      "proper_records": [
+        {
+          "label": "planted-cross-986",
+          "n": "348616283605705894656333111731885908467222953613489921789526230680861430896520476124550255766819340815262135867844548448188839349223226896920827221698899623276998976224182118349304510349882768919555357957761976267050609614049698526047818947111887862125065247708235950957927506120658136719561110363",
+          "setup": [],
+          "pairs": [
+            {
+              "k": 23,
+              "c": 3,
+              "d": 7,
+              "v": "23193249374461066675089968264135756145793044866521869744669541006381986419065251830726707707137878502821810798404547747473029048945428179342108269041"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "exact_raw_residue_checks": 356,
+  "independent_raw_bit_counts": {
+    "(3, 1, 2)": 89,
+    "(23, 3, 7)": 927,
+    "(257, 2, 5)": 8360,
+    "(4093, 7, 8)": 196832
+  }
+}
