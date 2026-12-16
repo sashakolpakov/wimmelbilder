@@ -175,3 +175,17 @@ The fixed conductor yielded a whole-modulus degree-eight block on each structure
 The CM family used the five roots of a Hilbert class polynomial and the ten unordered pairs of their j-values. The unary polynomial and signed-difference comparator also returned zero splits on all four tested cohorts. The public class-group action explains why each eligible unary root supplies two eligible unordered pairs. The separate period census enumerates a necessary subgroup condition on all 84 large inputs and compares it with actual orders on the 56 known controls. The retrospective grade publishes per-input counts and products. Regenerating it requires the separate historical and generated factor fixtures at the paths documented in its source. [CM results and proof](four-mode-displacements/public-offsets/cm-class-five-j-pair-section-results.md) · [Period census and retrospective grade](four-mode-displacements/public-offsets/small-degree-period-incidence.md)
 
 The three arithmetic replays use Python with python-flint. The CM replay also calls PARI/GP. Run the scripts in a scratch copy to preserve the sealed JSON receipts, which include timings and isolation metadata. [Fixed-conductor solver](four-mode-displacements/public-offsets/conductor-313-scalar-acquisition.py) · [Adaptive solver](four-mode-displacements/public-offsets/adaptive-period-arm-acquisition.py) · [CM solver](four-mode-displacements/public-offsets/cm-class-five-j-pair-section.py) · [Modulus-only census](four-mode-displacements/public-offsets/small-degree-period-arm-census.py)
+
+## Eight-curve sums along a horizontal two-isogeny cycle
+
+The class-number-17 pilot compiled 17 distinct CM curve positions from each decimal modulus. It summed doubled-point abscissas from four reflected pairs, giving 70 choices of eight curves. Each input received 1,147,020 subset/address comparisons over the same two scalar windows, alongside the original j-coordinate section and four unary comparisons.
+
+| Input | Bits | Verified tensor splits | Whole-modulus zeros |
+|---|---:|---:|---:|
+| One ordinary small control | 48 | 0/1 | 0 |
+| One independent size-matched control | 928 | 0/1 | 0 |
+| One corrected challenge | 928 | 0/1 | 0 |
+
+For both coordinate systems, each input gave 1,190 distinct values over each native algebraic closure. The 70 subsets centered on the fixed vertex of an inert reflection have rational values. A separate isolated process reconstructed the complete three-input search from the decimals, with all six policies clear throughout. [Horizontal compiler and single-scalar comparison](four-mode-displacements/public-offsets/cm-horizontal-orbit-section-results.md) · [Eight-curve window results](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-window-results.md) · [Sealed per-input window receipt](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-window.json)
+
+Post-run grading on the two known controls found 70 doubled targets on one native prime and zero on the other. The original-coordinate targets and doubled-coordinate targets were disjoint. On the 928-bit matched control a common uniform translation of both windows had log-base-two success probability about −443.4 for the doubled coordinate, or −442.4 for either coordinate. The challenge row retains only its public squarefreeness result. [Retrospective counts and public projection](four-mode-displacements/public-offsets/cm-horizontal-eight-curve-local-grade.md)

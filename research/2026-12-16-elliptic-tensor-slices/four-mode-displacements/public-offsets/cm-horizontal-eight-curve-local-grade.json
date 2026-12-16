@@ -1,0 +1,158 @@
+{
+  "blind_seal": "60fb82345d50315891a323cb137ce7799231a60ad69659679073db738e1f16f2",
+  "window_width": 8193,
+  "known_control_grades": [
+    {
+      "label": "fresh-24-00",
+      "n": "164099891589967",
+      "D": -383,
+      "native": [
+        {
+          "prime_bits": 24,
+          "D_symbol": -1,
+          "fixed_j": 1,
+          "shared_targets": 0,
+          "original": {
+            "rational_targets": 70,
+            "one_window_translates": 559054,
+            "two_window_translates": 1116416
+          },
+          "doubled": {
+            "rational_targets": 70,
+            "one_window_translates": 573510,
+            "two_window_translates": 1141430
+          },
+          "either": {
+            "rational_targets": 140,
+            "one_window_translates": 1110877,
+            "two_window_translates": 2104496
+          }
+        },
+        {
+          "prime_bits": 24,
+          "D_symbol": 1,
+          "fixed_j": 0,
+          "shared_targets": 0,
+          "original": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          },
+          "doubled": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          },
+          "either": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          }
+        }
+      ],
+      "log2_odds_rounded": {
+        "original": {
+          "proper_single_scalar": -17.1,
+          "two_window_any_nonunit": -3.2,
+          "two_window_proper_lower": -3.2,
+          "simple_union_upper": -3.1
+        },
+        "doubled": {
+          "proper_single_scalar": -17.1,
+          "two_window_any_nonunit": -3.2,
+          "two_window_proper_lower": -3.2,
+          "simple_union_upper": -3.1
+        },
+        "either": {
+          "proper_single_scalar": -16.1,
+          "two_window_any_nonunit": -2.3,
+          "two_window_proper_lower": -2.3,
+          "simple_union_upper": -2.1
+        }
+      }
+    },
+    {
+      "label": "matched-hard-0",
+      "n": "1566110404608268648486936427811993150293650221391322810430197133382412665322081998749387550302187644485233125627207189626823589743156667904436529161007017666675219201047328273227710525416215761091057109395412060060772539949081432978904286316795564310838100410983556191463597371413",
+      "D": -383,
+      "native": [
+        {
+          "prime_bits": 464,
+          "D_symbol": -1,
+          "fixed_j": 1,
+          "shared_targets": 0,
+          "original": {
+            "rational_targets": 70,
+            "one_window_translates": 573510,
+            "two_window_translates": 1147020
+          },
+          "doubled": {
+            "rational_targets": 70,
+            "one_window_translates": 573510,
+            "two_window_translates": 1147020
+          },
+          "either": {
+            "rational_targets": 140,
+            "one_window_translates": 1147020,
+            "two_window_translates": 2294040
+          }
+        },
+        {
+          "prime_bits": 464,
+          "D_symbol": 1,
+          "fixed_j": 0,
+          "shared_targets": 0,
+          "original": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          },
+          "doubled": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          },
+          "either": {
+            "rational_targets": 0,
+            "one_window_translates": 0,
+            "two_window_translates": 0
+          }
+        }
+      ],
+      "log2_odds_rounded": {
+        "original": {
+          "proper_single_scalar": -457.4,
+          "two_window_any_nonunit": -443.4,
+          "two_window_proper_lower": -443.4,
+          "simple_union_upper": -443.4
+        },
+        "doubled": {
+          "proper_single_scalar": -457.4,
+          "two_window_any_nonunit": -443.4,
+          "two_window_proper_lower": -443.4,
+          "simple_union_upper": -443.4
+        },
+        "either": {
+          "proper_single_scalar": -456.4,
+          "two_window_any_nonunit": -442.4,
+          "two_window_proper_lower": -442.4,
+          "simple_union_upper": -442.4
+        }
+      }
+    }
+  ],
+  "unknown_public_only": {
+    "label": "hard-0",
+    "n": "1790707753365795418841729699379193276395981524363782327873718589639655966058578374254964039644910359346857311359948708984278578450069871685344678652553655035251602806563637363071753327728754995053415389279785107516999221971781597724733184279534477239566789173532366357270583106789",
+    "degrees": [
+      1190,
+      1190
+    ],
+    "squarefree": {
+      "original": true,
+      "doubled": true
+    },
+    "source": "blind derivative grade only"
+  },
+  "grader_sha256": "e2db1e3f742622dec470f49e6ba23291d6afdb973065fd955079a9bcaac9d157"
+}
