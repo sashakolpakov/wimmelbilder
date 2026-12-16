@@ -159,3 +159,19 @@ python3 tensor-three-cyclotomic-size-grade.py
 ```
 
 The stage timings in the sealed files belong to the original runs. The public Hessian helper contains the same four arithmetic functions exercised by the original solver. All 108 available previously recorded hard and historical jet seeds are included for direct comparison.
+
+## Gaussian period and five-curve CM scalar searches
+
+All three searches took a decimal modulus as their sole arithmetic input. Each selected polynomial was tested at all 8,193 integer addresses centered on zero and all 8,193 centered on the integer square root of the modulus. The table counts inputs with verified proper divisors. A dash indicates an untested cohort.
+
+| Search | Structured period controls | Ordinary small controls | Historical RSA controls | Independent size-matched controls | Corrected challenges |
+|---|---:|---:|---:|---:|---:|
+| Fixed conductor 313 | 3/3 | — | 0/28 | 0/28 | 0/28 |
+| One input-selected conductor | 2/3 | — | 0/28 | 0/28 | 0/28 |
+| Squared differences of five CM j-values | — | 0/96 | 0/28 | 0/28 | 0/28 |
+
+The fixed conductor yielded a whole-modulus degree-eight block on each structured control. Its capped progression comparator split all three as well. All 84 large inputs failed its necessary subgroup test. The adaptive search chose an eligible arm on all 84, with zero whole-modulus zeros or proper scalar gcds. On the structured input 13,839,949,801 it found the divisor 114,553 at conductor 73 and address 1,708; the capped progression missed. [Fixed protocol](four-mode-displacements/public-offsets/conductor-313-scalar-acquisition-protocol.md) · [Fixed per-input receipt](four-mode-displacements/public-offsets/conductor-313-scalar-acquisition.json) · [Adaptive protocol](four-mode-displacements/public-offsets/adaptive-period-arm-acquisition-protocol.md) · [Adaptive per-input receipt](four-mode-displacements/public-offsets/adaptive-period-arm-acquisition.json)
+
+The CM family used the five roots of a Hilbert class polynomial and the ten unordered pairs of their j-values. The unary polynomial and signed-difference comparator also returned zero splits on all four tested cohorts. The public class-group action explains why each eligible unary root supplies two eligible unordered pairs. The separate period census enumerates a necessary subgroup condition on all 84 large inputs and compares it with actual orders on the 56 known controls. The retrospective grade publishes per-input counts and products. Regenerating it requires the separate historical and generated factor fixtures at the paths documented in its source. [CM results and proof](four-mode-displacements/public-offsets/cm-class-five-j-pair-section-results.md) · [Period census and retrospective grade](four-mode-displacements/public-offsets/small-degree-period-incidence.md)
+
+The three arithmetic replays use Python with python-flint. The CM replay also calls PARI/GP. Run the scripts in a scratch copy to preserve the sealed JSON receipts, which include timings and isolation metadata. [Fixed-conductor solver](four-mode-displacements/public-offsets/conductor-313-scalar-acquisition.py) · [Adaptive solver](four-mode-displacements/public-offsets/adaptive-period-arm-acquisition.py) · [CM solver](four-mode-displacements/public-offsets/cm-class-five-j-pair-section.py) · [Modulus-only census](four-mode-displacements/public-offsets/small-degree-period-arm-census.py)
