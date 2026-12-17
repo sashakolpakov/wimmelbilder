@@ -1,0 +1,70 @@
+{
+  "artifact_sha256": {
+    "notes/quarter-sixth-path-audit.md": "78a741b0c5a75a2d77fe28507cca5ba0d2cea25ffbfa3672a745f93da62f60ff",
+    "research/2026-12-17-square-target-benchmark/README.md": "197890ee630ead42a90a06312e9df0103e5ef5d7788a8e8ebfc5f35e166cffa6",
+    "research/2026-12-17-square-target-benchmark/audit-records.py": "79a09bca735feedd42fee2e6e1a7247b657f7802f25e6034019da464c7793a31",
+    "research/2026-12-17-square-target-benchmark/bench_sampler.py": "768f452c542585bac8a7282e3b57f25da58d05cb84e555e7b056e9c8ff1779b0",
+    "research/2026-12-17-square-target-benchmark/results.json": "9da71256d7d1c6c0e89a5e5d12d7561d34a2a09c6f483ed1012307814c8f7879",
+    "research/2026-12-17-square-target-benchmark/square_target_core.py": "c36927ec2ac71b2d27f3b9222f06eb53c9fb7137bd10d58010fca1a5eb365c8d"
+  },
+  "attempts_reported": 22,
+  "certificate_flags_reported_true": 40,
+  "checked_utc": "2026-12-17T18:07:32.883652+00:00",
+  "cubic_counterexample": {
+    "common_coordinate_factor": 2,
+    "correct_normalization_verified": true,
+    "ell": 3,
+    "form": "X^3-2Y^3",
+    "irreducibility_check": "Monic cubic rational-root candidates \u00b11, \u00b12 all fail",
+    "point": [
+      4,
+      2,
+      4
+    ],
+    "primitive_pair": [
+      2,
+      1
+    ],
+    "primitive_value": 6,
+    "primitive_value_over_ell": "2",
+    "primitive_value_over_ell_is_rational_square": false,
+    "raw_value": 48
+  },
+  "display_input": "ARSE-100",
+  "factor_search_performed": false,
+  "fields_reported_ok": 20,
+  "independent_certificate_verification": "not_possible_from_compact_record_alone",
+  "maximum_attempts": 2,
+  "mean_attempts": "1.1",
+  "new_benchmark_draws": 0,
+  "omitted_certificate_data": [
+    "F",
+    "I1s",
+    "I2s",
+    "J1s",
+    "J2s"
+  ],
+  "point_records": 40,
+  "probability_claim": null,
+  "recorded_loop_seconds": {
+    "clock_adjustments_not_measured": true,
+    "imports_and_final_serialization_excluded": true,
+    "includes_attempt_loop_and_certificate_work": true,
+    "maximum": "0.0422",
+    "mean": "0.03574",
+    "minimum": "0.0312",
+    "setup_excluded": true,
+    "source_clock": "time.time",
+    "sum": "0.7148"
+  },
+  "recoverable_cofactors": {
+    "h1": "delta*z1",
+    "h2": "delta*z2",
+    "scope": "Source-defined values recoverable from retained fields; no certificate verification"
+  },
+  "sampler_executed": false,
+  "schema": "square-target-saved-record-audit-v1",
+  "scope": "JSON accounting, source AST inspection and fixed small polynomial identities only",
+  "source_binding_scope": "Current bytes at audit time; no pre-run source commitment supplied",
+  "state": "verified_record_accounting_only"
+}

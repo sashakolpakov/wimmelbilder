@@ -166,60 +166,92 @@ Then $Q(A,B)=H^2$ identically. Modulo $N$, $c_0\equiv1/4$ and
 $H\equiv L^2/4\pmod N$, while $A+B/2\equiv-H\pmod N$; equivalently
 $A+B/2+H\equiv0\pmod N$. Thus every raw atom lies on one component of
 the split conic and has the same global scalar sign $-H$ at both
-primes. If $g=\gcd(A,B)$, then $g\mid H$ (use
-$4Av^2+2Bv^2+B^2=-Dv^4$ and $H=A-t(2t+v)$ with $t=u-w$). If
+primes. If $g=\gcd(A,B)>0$, then $g\mid H$, since the integral
+quadratic form gives $g^2\mid Q(A,B)=H^2$. If
 $\gcd(L,N)=1$, then $\gcd(H,N)=1$, hence $\gcd(g,N)=1$; the primitive
 atom $x/g$ has norm $(H/g)^2$ and retains the global sign, so it yields
-no factor. If $\gcd(L,N)>1$, then $\gcd(H,N)>1$ already exposes a
-factor of $N$. The parametrization therefore factors only when the
-parameter $L$ itself reveals a divisor; it does not provide an
+no factor. For squarefree odd $N$, the displayed congruence gives
+$\gcd(H,N)=\gcd(L,N)$. A proper value of this gcd exposes a proper
+divisor; a value equal to $N$ does not. The parametrization therefore
+reports a proper divisor through this guard only when the parameter
+$L$ already does so; it does not provide an
 independent square-target source. The same component-confinement issue
 must be checked for any proposed parametrization of $Q(A,B)=\ell H^2$.
 If $\ell$ is not a square modulo $N$, then no solution has $H$
 invertible modulo $N$, since $Q(A,B)\equiv(A+B/2)^2$ would make $\ell$
 a square modulo $N$.
 
-**S2. Exceed the squareclass rank in one fixed-degree field.** The
-square-cofactor note observes that varying the multiplier controls at
-most $d+1$ evaluations in degree $d$; more than $d$ compatible atoms
-would force additional dependencies. The target is a source that
-acquires $m>d$ atoms in one odd-degree field at $L[1/6]$ cost, with a
-common square-target prime and controlled class-group $2$-rank. Then
-either a norm-square relation or a unit relation is forced in $H_S$.
-This is the most structural route: it replaces a probability estimate
-by a dimension count. The immediate obstacle is that the
-incremental-field-records compiler forces final degree at least $m+2$,
-so the unit rank and $|S|$ grow with $m$; a fixed-small-degree
-multi-point acquisition or a class-group-control argument is needed.
+**S2. The squareclass dimension is not the polynomial degree.** The
+[square-cofactor note, Section 4](planted-square-cofactor-ideals.md#4-what-two-targets-supply-and-the-resulting-rank-bound)
+separates the at most $d+1$ coefficient parameters from the dimension
+of $H_S$. The latter can be much larger than $d$. For $m$ supplied
+points, ratios to one reference point give at most $m-1$ classes.
+A dependence is forced when their number exceeds the dimension of
+the group in which they lie; the inequality $m>d$ alone is
+insufficient. Nor does existence of a squareclass dependence alone
+establish an algorithm to find it, a nontrivial unit, or a successful
+factor readout. The current two-point construction supplies one ratio
+per field. Its coefficient count is not a relation-surplus theorem.
 
-**Fixed-degree curve and surface obstruction.** A fixed irreducible
-degree-$d$ form $F$ with $d\ge3$ cannot supply many primitive
-square-target atoms by a fixed-degree parametrization. The level curve
-$F(X,Y)=\ell$ has a smooth projective model of genus
-$(d-1)(d-2)/2$, so it has finitely many integral points (Siegel for
-$d=3$, Faltings for $d\ge4$). The square-target locus is the surface
-$S:\ F(X,Y)=\ell Z^2W$ in $\mathbb P^3$. For $d=3$, $S$ is a cubic
-surface with a double point at $[0:0:0:1]$ and is rational via lines
-through that point. A line with direction $(u,v)$ gives
+**Fixed-level geometry and primitive normalization: corrected scope.**
+Let $F\in\mathbb Q[X,Y]$ be an irreducible binary form of degree
+$d\ge3$ and let $\ell\ne0$. In characteristic zero the binary form
+is squarefree. The projective level curve
+$F(X,Y)=\ell T^d$ is smooth: away from $T=0$ its $T$-derivative is
+nonzero, and at $T=0$ squarefreeness excludes a common zero of both
+binary derivatives. Its genus is $(d-1)(d-2)/2$
+([Stacks Project, Lemma 53.9.3](https://stacks.math.columbia.edu/tag/0BYA)).
+Thus the usual fixed-level finiteness statements apply to integral
+solutions of $F(X,Y)=\ell$; for example, see
+[Siegel's theorem as recalled by Baker](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/integer-points-on-curves-of-genus-1/2E2195CEC3D50EA56836A7C0945603B3).
+This does not bound the union of levels $\ell h^2$ as $h$ varies.
+
+The standard homogeneous closure of $F(x,y)=\ell z^2$ is
 $$
-x=\frac{\ell t^2u}{F(u,v)},\qquad
-y=\frac{\ell t^2v}{F(u,v)},\qquad
-z=\frac{\ell t^3}{F(u,v)}.
+ S_d:\quad F(X,Y)=\ell Z^2W^{d-2}\quad\text{in }\mathbb P^3.
 $$
-For primitive $(u,v)$, the primitive $(x,y)$-part is exactly
-$(u,v)$; writing $(x,y)=g(u,v)$ gives
-$g^3F(u,v)=\ell z^2$, so the squareclass of $F(u,v)$ is that of
-$\ell$, hence $F(u,v)=\ell h^2$. Thus the parametrization produces
-no new primitive atoms: primitive square-target points on $S$ are
-exactly the primitive solutions of the original square-target
-condition. For $d\ge4$ the analogous projection involves a
-$(d-2)$-th root and is not rational; the same primitive-reduction
-condition persists. No rational line not through the singular point
-exists for irreducible $F$: substituting a line forces the leading
-$t^3$ term to vanish, i.e. $F(u,v)=0$. Consequently S2 must vary the
-form or degree, or use a genuinely different multi-atom mechanism;
-a fixed-degree surface parametrization cannot force the rank
-excess.
+The previously written equation with a single $W$ applies only to
+$d=3$. For a nonzero integral pair $(x,y)=g(u,v)$ with
+$g=\gcd(|x|,|y|)>0$ and primitive $(u,v)$, homogeneity gives
+$$
+ g^dF(u,v)=\ell z^2,\qquad
+ [F(u,v)]=[\ell][g]^{-d}
+ \quad\text{in }\mathbb Q^\times/\mathbb Q^{\times2},
+$$
+provided $z\ne0$. In odd degree this is $[\ell g]$, which need not
+equal $[\ell]$. In particular the cubic identity is
+$F(u,v)=\ell g(z/g^2)^2$.
+
+For an explicit counterexample to the old normalization claim, take
+$F(X,Y)=X^3-2Y^3$ and $\ell=3$. The form is irreducible over
+$\mathbb Q$, but
+$$
+ F(4,2)=48=3\cdot4^2,\qquad
+ g=2,\qquad F(2,1)=6.
+$$
+The last value is not $3$ times a rational square. Removing the
+common coordinate factor therefore does not preserve the required
+square class in this example.
+
+One geometric statement does survive: for $d=3$ the surface has no
+$\mathbb Q$-lines. Restrict its coordinates to linear forms
+$L_X,L_Y,L_Z,L_W$ on a putative line. If $L_X,L_Y$ are independent,
+$F(L_X,L_Y)$ is irreducible, whereas $\ell L_Z^2L_W$ is zero or a
+product of linear forms.
+If they are dependent and not both zero, write them as $uL,vL$.
+Irreducibility implies $F(u,v)\ne0$, and unique factorization forces
+$L_Z,L_W$ to be proportional to $L$, describing a point. If both
+are zero, the equation $Z^2W=0$ again leaves only points. This also
+covers the chart at infinity. Absence of lines on the surface does
+not prohibit rational parametrization; the cubic projection through
+its double point is a separate construction.
+
+The appearance of a root when inverting one chosen projection in
+higher degree does not prove that every parametrization is
+nonrational. The claimed general obstruction to primitive
+square-target acquisition is withdrawn: neither fixed-level
+finiteness nor the incorrect normalization established it. These
+corrections also establish no acquisition rate or factoring bound.
 
 **S3. Pool over a supplied common base.** The odd-field norm-pooling
 theorem already handles separate odd-degree extensions $K_i/F$ over a
@@ -263,14 +295,12 @@ For $L[1/4]$, the quarter-support route is already a complete reduction
 with one missing joint estimate; Q1 or Q3 is the shortest path to a
 theorem, because the worker and helper reader are already assembled.
 
-For $L[1/6]$, S2 is the most promising structural target: force a
-squareclass relation in one field by exceeding the relevant rank,
-rather than proving a new probability lower bound. The concrete next
-lemma is a fixed-small-degree acquisition of more than $d$ compatible
-square-target atoms, or a common-base version of the one-point source.
-The fixed-degree surface obstruction above rules out the cheapest
-parametric version of that lemma, so any successful version must vary
-the form or degree.
+For $L[1/6]$, the supplied-field statements leave acquisition,
+the actual squareclass dimension, relation detection and the final
+readout as separate unresolved requirements. The inequality $m>d$
+does not close them, and the withdrawn surface obstruction does not
+rule out all fixed-degree constructions. No ranking of these
+unresolved possibilities follows from the arguments in this note.
 
 ## 5. ARSE-100 square-target benchmark
 
@@ -285,21 +315,30 @@ indices after rejection while keeping the points fixed, and verifies
 the exact certificate $I_i^\circ=\mathfrak p(J_i^\circ)^2$ after
 saturation by $T_0$.
 
-All 20 fields were accepted (average 1.1 attempts, maximum 2), with
-average accepted-field time about 0.036 seconds including the
-certificate check (local SymPy HNF/SNF; no remote host was used).
+The saved record reports 20 accepted fields (22 attempts in total,
+average 1.1, maximum 2), with two point records and two successful
+certificate flags per field. The mean recorded loop time is
+0.03574 seconds, including attempts and certificate computation but
+excluding field setup, imports and final serialization. These are
+local SymPy HNF/SNF timings; no remote host was used.
 Across the run $\ell$ ranged from 11 to 7013, $\delta$ from 1 to 219,
 $H$ had 237--246 bits, the form coefficients had 347--356 bits,
 $\mathrm{disc}(F)$ had 1364--1414 bits and $T_0$ had 1709--1768 bits.
-Every field passed the index identities, the prime-ideal index check,
-the saturation certificate and the coprimality checks. This confirms
-that the algebraic field/ideal-square atom pipeline is practical at
-330 bits.
+Every field records successful index, prime-ideal, saturation and
+coprimality flags. The compact JSON omits the polynomial and ideal
+matrices, so these flags cannot be independently rechecked from that
+file alone. The target cofactors are recoverable as $h_i=\delta z_i$
+from the retained fields, although they are not stored by name.
+The flags are reported outcomes of the existing run, not a new
+independent certificate verification.
 
 The run does not collect a squareclass dependence or factor $N$, and
 it does not test the global relation stage. The exact asymptotic
 degree-flexible source guards fail at 330 bits
 ($e_0=\lfloor(n-5)/(9008d)\rfloor-1=-1$ for $d=3$), so the benchmark
-uses custom parameters satisfying the finite two-point guards. The
-remaining bottleneck for the sixth route is therefore the multi-atom
-or global squareclass step, not the single-field certificate.
+uses custom parameters intended to satisfy the finite two-point
+guards. These observations establish no full setup-cost measurement,
+ordinary-draw acceptance law, or complete factoring bound. The
+[record audit](../research/2026-12-17-square-target-benchmark/audit-records.json)
+binds the saved results and current source bytes and states which
+checks can be made without rerunning the sampler.

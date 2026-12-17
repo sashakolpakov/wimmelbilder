@@ -53,14 +53,18 @@ no remote host was used.
 
 ## Results
 
-All 20 fields were accepted.  The average number of attempts per
-accepted field was 1.1 (maximum 2), and the average accepted-field
-time including the certificate check was about 0.036 s (range
-0.031--0.042 s).  Across the run, `ell` ranged from 11 to 7013,
+The saved record reports 20 accepted fields and 22 attempts, an
+average of 1.1 attempts per field (maximum 2). Each field has two
+point records and two successful certificate flags. The mean recorded
+loop time was 0.03574 s (range 0.0312--0.0422 s). The timer starts
+after `setup` and includes attempted draws and certificate computation;
+it excludes setup, imports and final serialization. Across the run,
+`ell` ranged from 11 to 7013,
 `delta` from 1 to 219, `H` had 237--246 bits, `F` coefficients had
 347--356 bits, `disc(F)` had 1364--1414 bits, and `T_0` had
-1709--1768 bits.  Every field passed all index, certificate and
-coprimality checks.
+1709--1768 bits. Every field records successful index, certificate and
+coprimality flags. These are archived program reports, not an
+independent arithmetic grade.
 
 | seed | att | time (s) | ell | delta | H bits | F bits | disc bits | T0 bits | cert | sat indices |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|:---|
@@ -96,12 +100,35 @@ factors appear on both sides as the square `(J_i^circ)^2` or the prime
 
 This is a benchmark of the algebraic field/ideal-square pipeline and
 the exact two-point coefficient construction at 330 bits.  It is not a
-complete factoring run: it produces one accepted square-target atom per
-field and does not collect a squareclass dependence, find a factor, or
-test the global relation stage.
+complete factoring run: it records a pair of square-target evaluations
+and two certificate flags per field. The two-point theorem supplies
+one ratio per field; this run does not collect a squareclass dependence,
+find a factor, or test the global relation stage.
 
 The exact asymptotic degree-flexible source guards fail at 330 bits
 (`e_0 = floor((n-5)/(9008*d))-1 = -1` for `d=3`), so this run uses
-custom parameters satisfying the explicit finite guards of the
+custom parameters intended to satisfy the explicit finite guards of the
 two-point and padded-coefficient lemmas.  The reported timings are
-local SymPy timings, not optimized implementation timings.
+local SymPy loop timings, not full setup or process costs.
+
+## Read-only record audit
+
+`audit-records.py` reads the compact JSON and inspects the source's
+syntax tree without importing or executing either sampler module.
+It binds their current bytes, verifies the 20-record schema and
+reported aggregates, and checks where the recorded timer starts.
+Run `python3 -B audit-records.py` to regenerate `audit-records.json`.
+
+The record does not retain `F` or the ideal matrices, so it does not
+contain enough evidence to replay the reported ideal certificates.
+The cofactors `h1` and `h2` are recoverable as `delta*z1` and
+`delta*z2` from saved fields, although omitted as named fields.
+Current source hashes are audit-time commitments; there
+is no pre-run source commitment in `results.json`. The successful rows
+also omit rejection reasons and setup time. The observed 20/20 fields
+and 22 attempts do not establish an ordinary-draw probability law.
+
+The audit separately checks the small cubic normalization
+counterexample documented in
+[the research note](../../notes/quarter-sixth-path-audit.md).
+It makes no new benchmark draws and performs no factor search.
