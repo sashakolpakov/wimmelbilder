@@ -50,3 +50,5 @@ The guest exposed two A6000 PCI devices and lacked a working CUDA driver. The me
 The three CPU audit files preserve terminal counts and digests of their original reports, freezes and ledgers. The follow-on snapshot records the hash of the full workspace report. The archive contains aggregate results for the historical runs. Operational configurations, executable remote search programs, credentials, and live databases are outside this checkpoint.
 
 The first-block coordinate check and the shortened, isolated handoff exercise have separate counts. [Production coordinate receipts and rolling handoff](rolling-handoff-status.md)
+
+The subsequent historical campaign has reached its verified stopping condition. [Terminal results](follow-on-terminal-report.md) · [Verified aggregate audit](follow-on-terminal-audit.json)

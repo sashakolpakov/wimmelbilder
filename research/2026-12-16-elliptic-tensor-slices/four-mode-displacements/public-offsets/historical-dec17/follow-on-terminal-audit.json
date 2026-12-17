@@ -1,0 +1,4404 @@
+{
+  "state": "deadline",
+  "start_utc": "2026-12-17T01:47:22.786060+00:00",
+  "finish_utc": "2026-12-17T11:47:23.308955+00:00",
+  "deadline_utc": "2026-12-17T11:47:22.786060+00:00",
+  "worker_allocation": {
+    "tensor": 22,
+    "ecm": 6
+  },
+  "integrity": "ok",
+  "inputs": {
+    "RSA-280": {
+      "tensor": {
+        "clear": 47945,
+        "interrupted": 7,
+        "attempts": 47958,
+        "worker_wall_s": 240966.67823902518,
+        "geometry_cpu_s": 87537.22491505781
+      },
+      "ecm": {
+        "clear": 5430,
+        "interrupted": 1,
+        "attempts": 5433,
+        "worker_wall_s": 69985.62690807605,
+        "global_returns": 0
+      },
+      "by_setting": {
+        "tensor/255": {
+          "completed": 15983,
+          "proper_witnesses": 0
+        },
+        "tensor/2047": {
+          "completed": 15982,
+          "proper_witnesses": 0
+        },
+        "tensor/8191": {
+          "completed": 15980,
+          "proper_witnesses": 0
+        },
+        "ecm/250000": {
+          "completed": 1811,
+          "proper_witnesses": 0
+        },
+        "ecm/1000000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/3000000": {
+          "completed": 1809,
+          "proper_witnesses": 0
+        }
+      },
+      "sections": {
+        "self1/norm": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 23.70130499999999,
+          "proper": 0
+        },
+        "self2/norm": {
+          "cells": 21143745,
+          "distinct_value_pairs": 21143745,
+          "global_pairs": 0,
+          "cpu_s": 45.989377999999924,
+          "proper": 0
+        },
+        "self3/norm": {
+          "cells": 150355520,
+          "distinct_value_pairs": 150355520,
+          "global_pairs": 0,
+          "cpu_s": 125.28058400000033,
+          "proper": 0
+        },
+        "external1/norm": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 21.614927999999953,
+          "proper": 0
+        },
+        "external1/native": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 21.089298000000642,
+          "proper": 0
+        },
+        "external2/norm": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 76.2787370000001,
+          "proper": 0
+        },
+        "external2/native": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 75.8141369999989,
+          "proper": 0
+        },
+        "external2/lower_norm": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 75.81260499999867,
+          "proper": 0
+        },
+        "external3/norm": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 931.9240910000119,
+          "proper": 0
+        },
+        "external3/native": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 710.1521230000116,
+          "proper": 0
+        },
+        "external3/lower_norm": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 709.0322610000035,
+          "proper": 0
+        },
+        "external4/norm": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7881.640906000123,
+          "proper": 0
+        },
+        "external4/native": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7858.5439750000505,
+          "proper": 0
+        },
+        "external4/lower_norm": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7856.405948999997,
+          "proper": 0
+        },
+        "external6/norm": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3583.694759000004,
+          "proper": 0
+        },
+        "external6/native": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3575.167068999998,
+          "proper": 0
+        },
+        "external6/lower_norm": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3580.907662999982,
+          "proper": 0
+        },
+        "external8/norm": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 888.6771439999935,
+          "proper": 0
+        },
+        "external8/native": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 882.1196069999966,
+          "proper": 0
+        },
+        "external8/lower_norm": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 888.591763999997,
+          "proper": 0
+        }
+      },
+      "by_tensor_backend": {
+        "original": {
+          "255": {
+            "totals": {
+              "completed": 446,
+              "worker_wall_s": 659.4254256079967,
+              "geometry_cpu_s": 156.5316696480014,
+              "comparison_cpu_s": 361.5429460000002
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.22121000000000016,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196686,
+                "distinct_value_pairs": 196686,
+                "global_pairs": 0,
+                "cpu_s": 0.41138199999999975,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1398656,
+                "distinct_value_pairs": 1398656,
+                "global_pairs": 0,
+                "cpu_s": 1.155971,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.1907479999999997,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.18589600000000006,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.6795829999999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.6745819999999989,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.675812,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 8.468051000000004,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 6.382022,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 6.398581999999999,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.75050499999998,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.82056699999998,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.76535700000008,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 33.110836,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 33.070903,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 33.139680999999996,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.187587,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.069716,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.183955000000001,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 445,
+              "worker_wall_s": 2051.032973205997,
+              "geometry_cpu_s": 1527.0187138679958,
+              "comparison_cpu_s": 378.0654309999996
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.2220110000000001,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196245,
+                "distinct_value_pairs": 196245,
+                "global_pairs": 0,
+                "cpu_s": 0.4089440000000001,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1395520,
+                "distinct_value_pairs": 1395520,
+                "global_pairs": 0,
+                "cpu_s": 1.175468000000002,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.18998199999999982,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.18474199999999988,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6755560000000007,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6714549999999995,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6721710000000004,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 26.493445,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 6.387215000000006,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 6.4198430000000055,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 70.66249500000005,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 70.41409499999997,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 70.37793600000003,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 32.99085300000001,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 32.859423000000035,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 32.88293900000003,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.141944999999994,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.052405,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.182508,
+                "proper": 0
+              }
+            }
+          },
+          "8191": {
+            "totals": {
+              "completed": 441,
+              "worker_wall_s": 12379.394059962,
+              "geometry_cpu_s": 11633.958228599002,
+              "comparison_cpu_s": 544.5970489999994
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.22157100000000007,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 194481,
+                "distinct_value_pairs": 194481,
+                "global_pairs": 0,
+                "cpu_s": 0.40753499999999987,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1382976,
+                "distinct_value_pairs": 1382976,
+                "global_pairs": 0,
+                "cpu_s": 1.1407409999999996,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.1903059999999998,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.1839359999999999,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6669950000000008,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6635900000000001,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6640729999999998,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 195.10905400000001,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 6.328019999999993,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 6.337124000000008,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 70.33414899999997,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 69.88102899999997,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 69.93872899999997,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 32.78515000000002,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 32.70223099999999,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 32.733086,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.118636000000006,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.009798999999997,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.181295,
+                "proper": 0
+              }
+            }
+          }
+        },
+        "gmp": {
+          "8191": {
+            "totals": {
+              "completed": 15539,
+              "worker_wall_s": 131662.42382393556,
+              "geometry_cpu_s": 57179.404811098924,
+              "comparison_cpu_s": 12817.645240000302,
+              "whole_cpu_reported_rows": 15539,
+              "whole_cpu_s": 75258.02574865491
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 7.634459000000023,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6852699,
+                "distinct_value_pairs": 6852699,
+                "global_pairs": 0,
+                "cpu_s": 14.818498000000135,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48730304,
+                "distinct_value_pairs": 48730304,
+                "global_pairs": 0,
+                "cpu_s": 40.29923500000003,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 6.942060000000014,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 6.8244949999999855,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 24.568883000000113,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 24.40570299999999,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 24.471543000000118,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 232.47092200000003,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 229.1685109999997,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 229.1394179999997,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2550.1292890000054,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2542.269971000008,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2540.893996000012,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1159.5386410000026,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1158.5692309999974,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1161.8266659999958,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 288.48436699999996,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 286.54171199999803,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 288.64764000000093,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 58450.88445194388,
+              "geometry_cpu_s": 14710.722913344916,
+              "comparison_cpu_s": 12850.078516000467,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 32578.25973866403
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.660066000000035,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 14.861598000000152,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 40.47902999999978,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.995028000000017,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.808793999999999,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.613697999999992,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.544453000000058,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.50833300000008,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 233.22011000000043,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 229.83924199999976,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 229.5456379999987,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2554.8683339999884,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2550.966777000003,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2554.202172000001,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1163.2879940000016,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1160.0227260000004,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1161.643535999996,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 288.2454169999986,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 285.96344199999925,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.80212800000055,
+                "proper": 0
+              }
+            }
+          },
+          "255": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 35763.51750437199,
+              "geometry_cpu_s": 2329.5885784981106,
+              "comparison_cpu_s": 12860.509101000278,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 20193.18619568798
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.741988000000059,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 15.081421000000194,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 41.030138999999984,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.106804000000031,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.9014349999999585,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 25.074022,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.854354000000054,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.820672999999964,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 236.1625090000009,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 232.0471129999989,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 231.1916559999998,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2564.896134,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2554.1915359999944,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2550.227759000001,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1161.9812849999944,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1157.9425549999987,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1158.681755,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.4991920000001,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 285.48253300000056,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.59423800000087,
+                "proper": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "RSA-250": {
+      "tensor": {
+        "clear": 47945,
+        "interrupted": 6,
+        "attempts": 47957,
+        "worker_wall_s": 202997.37748373652,
+        "geometry_cpu_s": 72265.1217679687
+      },
+      "ecm": {
+        "clear": 5429,
+        "interrupted": 2,
+        "attempts": 5432,
+        "worker_wall_s": 55221.99681627791,
+        "global_returns": 0
+      },
+      "by_setting": {
+        "tensor/255": {
+          "completed": 15983,
+          "proper_witnesses": 0
+        },
+        "tensor/2047": {
+          "completed": 15982,
+          "proper_witnesses": 0
+        },
+        "tensor/8191": {
+          "completed": 15980,
+          "proper_witnesses": 0
+        },
+        "ecm/250000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/1000000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/3000000": {
+          "completed": 1809,
+          "proper_witnesses": 0
+        }
+      },
+      "sections": {
+        "self1/norm": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 18.53705700000031,
+          "proper": 0
+        },
+        "self2/norm": {
+          "cells": 21143745,
+          "distinct_value_pairs": 21143745,
+          "global_pairs": 0,
+          "cpu_s": 38.41682799999985,
+          "proper": 0
+        },
+        "self3/norm": {
+          "cells": 150355520,
+          "distinct_value_pairs": 150355520,
+          "global_pairs": 0,
+          "cpu_s": 108.89166100000097,
+          "proper": 0
+        },
+        "external1/norm": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 16.497980000000833,
+          "proper": 0
+        },
+        "external1/native": {
+          "cells": 1726020,
+          "distinct_value_pairs": 1726020,
+          "global_pairs": 0,
+          "cpu_s": 15.953004000000826,
+          "proper": 0
+        },
+        "external2/norm": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 65.25061800000003,
+          "proper": 0
+        },
+        "external2/native": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 64.5752180000008,
+          "proper": 0
+        },
+        "external2/lower_norm": {
+          "cells": 62136720,
+          "distinct_value_pairs": 62136720,
+          "global_pairs": 0,
+          "cpu_s": 64.57957899999992,
+          "proper": 0
+        },
+        "external3/norm": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 854.8892730000024,
+          "proper": 0
+        },
+        "external3/native": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 634.1931490000063,
+          "proper": 0
+        },
+        "external3/lower_norm": {
+          "cells": 2236921920,
+          "distinct_value_pairs": 2236921920,
+          "global_pairs": 0,
+          "cpu_s": 633.2699880000014,
+          "proper": 0
+        },
+        "external4/norm": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7189.085123000015,
+          "proper": 0
+        },
+        "external4/native": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7167.701796000045,
+          "proper": 0
+        },
+        "external4/lower_norm": {
+          "cells": 80529189120,
+          "distinct_value_pairs": 80529189120,
+          "global_pairs": 0,
+          "cpu_s": 7165.371395000034,
+          "proper": 0
+        },
+        "external6/norm": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3230.4899569999925,
+          "proper": 0
+        },
+        "external6/native": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3220.5262090000197,
+          "proper": 0
+        },
+        "external6/lower_norm": {
+          "cells": 25479938745,
+          "distinct_value_pairs": 25479938745,
+          "global_pairs": 0,
+          "cpu_s": 3223.726508999981,
+          "proper": 0
+        },
+        "external8/norm": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 792.5450470000056,
+          "proper": 0
+        },
+        "external8/native": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 785.6723259999991,
+          "proper": 0
+        },
+        "external8/lower_norm": {
+          "cells": 3142123520,
+          "distinct_value_pairs": 3142123520,
+          "global_pairs": 0,
+          "cpu_s": 792.1519280000033,
+          "proper": 0
+        }
+      },
+      "by_tensor_backend": {
+        "original": {
+          "255": {
+            "totals": {
+              "completed": 446,
+              "worker_wall_s": 592.6112139820012,
+              "geometry_cpu_s": 145.82121732300004,
+              "comparison_cpu_s": 330.1471510000001
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.17656999999999987,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196686,
+                "distinct_value_pairs": 196686,
+                "global_pairs": 0,
+                "cpu_s": 0.35435300000000025,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1398656,
+                "distinct_value_pairs": 1398656,
+                "global_pairs": 0,
+                "cpu_s": 1.0074689999999995,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.1455579999999999,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.14141000000000012,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.586836,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.5813779999999998,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.5825629999999999,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 7.890286,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 5.762462999999994,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 5.783998000000001,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 65.090446,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 64.99251100000006,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 64.86275400000002,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 30.09653900000002,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 30.01055399999999,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 30.04350100000001,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 7.393422999999995,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 7.250441999999994,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 7.394096999999998,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 445,
+              "worker_wall_s": 1928.0919989679937,
+              "geometry_cpu_s": 1457.8191968150015,
+              "comparison_cpu_s": 347.0738100000017
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.17698499999999975,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196245,
+                "distinct_value_pairs": 196245,
+                "global_pairs": 0,
+                "cpu_s": 0.34943700000000016,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1395520,
+                "distinct_value_pairs": 1395520,
+                "global_pairs": 0,
+                "cpu_s": 1.0375860000000001,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.14367300000000002,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.14064599999999997,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.5846550000000004,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.5775279999999999,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.5767760000000001,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 25.834270999999998,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 5.750818000000002,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 5.768888000000004,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 64.86400700000009,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 64.59233299999994,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 64.57855400000005,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 30.030501000000033,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 29.989113,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 30.012009999999982,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 7.382530999999997,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 7.262691000000001,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 7.4208070000000035,
+                "proper": 0
+              }
+            }
+          },
+          "8191": {
+            "totals": {
+              "completed": 441,
+              "worker_wall_s": 12039.399756962994,
+              "geometry_cpu_s": 11350.733774436003,
+              "comparison_cpu_s": 510.6075099999984
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.17527699999999985,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 194481,
+                "distinct_value_pairs": 194481,
+                "global_pairs": 0,
+                "cpu_s": 0.33923500000000006,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1382976,
+                "distinct_value_pairs": 1382976,
+                "global_pairs": 0,
+                "cpu_s": 1.000337,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.144593,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.14396499999999995,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.5692980000000004,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.5645610000000003,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.5660239999999999,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 192.79236799999998,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 5.698966,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 5.694531999999997,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 64.230706,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 63.89049600000003,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 63.88510999999997,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 29.70551500000003,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 29.594903000000002,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 29.805888000000014,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 7.309041999999999,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 7.16635,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 7.330344,
+                "proper": 0
+              }
+            }
+          }
+        },
+        "gmp": {
+          "8191": {
+            "totals": {
+              "completed": 15539,
+              "worker_wall_s": 107559.2998879416,
+              "geometry_cpu_s": 45585.0203776781,
+              "comparison_cpu_s": 11611.785593999553,
+              "whole_cpu_reported_rows": 15539,
+              "whole_cpu_s": 61577.17066700927
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 5.975127999999974,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6852699,
+                "distinct_value_pairs": 6852699,
+                "global_pairs": 0,
+                "cpu_s": 12.36373400000008,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48730304,
+                "distinct_value_pairs": 48730304,
+                "global_pairs": 0,
+                "cpu_s": 34.879296999999895,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 5.317259000000006,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559404,
+                "distinct_value_pairs": 559404,
+                "global_pairs": 0,
+                "cpu_s": 5.115967000000017,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 20.9872989999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 20.690042999999914,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20138544,
+                "distinct_value_pairs": 20138544,
+                "global_pairs": 0,
+                "cpu_s": 20.753854999999856,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 207.70532400000073,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 204.3395989999994,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724987584,
+                "distinct_value_pairs": 724987584,
+                "global_pairs": 0,
+                "cpu_s": 204.29141299999918,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2327.880097999975,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2321.744680999989,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26099553024,
+                "distinct_value_pairs": 26099553024,
+                "global_pairs": 0,
+                "cpu_s": 2321.339284999989,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1045.6100980000012,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1042.0566820000015,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8258061699,
+                "distinct_value_pairs": 8258061699,
+                "global_pairs": 0,
+                "cpu_s": 1043.0919629999987,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 256.68569300000013,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 254.42674599999907,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018363904,
+                "distinct_value_pairs": 1018363904,
+                "global_pairs": 0,
+                "cpu_s": 256.53143000000046,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 49533.23963469894,
+              "geometry_cpu_s": 11806.890636816208,
+              "comparison_cpu_s": 11628.578922999832,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 27571.60514039806
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 5.936777000000031,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 12.364981000000144,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 35.016626999999794,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 5.321554000000016,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 5.13853600000006,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 20.99235000000004,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 20.817188000000005,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 20.818047000000004,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 208.28798299999906,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 204.80112399999945,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 204.47125000000048,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2323.6107549999956,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2322.9884830000083,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2325.2795009999904,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1049.6819300000009,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1046.5018080000013,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1046.7933379999997,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 257.42562199999884,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 255.20807999999866,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 257.12298900000064,
+                "proper": 0
+              }
+            }
+          },
+          "255": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 31344.734991185167,
+              "geometry_cpu_s": 1918.836564900927,
+              "comparison_cpu_s": 11654.131656999452,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 17697.039358062073
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.096320000000056,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 12.645087999999996,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 35.95034500000003,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 5.42534300000002,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 5.272479999999999,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 21.53018000000004,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 21.344519999999928,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 21.282313999999914,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 212.37904099999977,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 207.8401789999999,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 207.25990699999906,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2343.4091109999954,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2329.4932920000106,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2325.42619099999,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1045.3653739999986,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1042.373148999998,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1043.9798090000006,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 256.3487359999995,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 254.35801699999996,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 256.3522610000001,
+                "proper": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "RSA-100": {
+      "tensor": {
+        "clear": 47949,
+        "interrupted": 2,
+        "attempts": 47956,
+        "worker_wall_s": 97653.66819793743,
+        "geometry_cpu_s": 36315.82367033291
+      },
+      "ecm": {
+        "clear": 5431,
+        "attempts": 5432,
+        "worker_wall_s": 19749.89056761093,
+        "global_returns": 0
+      },
+      "by_setting": {
+        "tensor/255": {
+          "completed": 15984,
+          "proper_witnesses": 0
+        },
+        "tensor/2047": {
+          "completed": 15983,
+          "proper_witnesses": 0
+        },
+        "tensor/8191": {
+          "completed": 15982,
+          "proper_witnesses": 0
+        },
+        "ecm/250000": {
+          "completed": 1811,
+          "proper_witnesses": 0
+        },
+        "ecm/1000000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/3000000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        }
+      },
+      "sections": {
+        "self1/norm": {
+          "cells": 1726164,
+          "distinct_value_pairs": 1726164,
+          "global_pairs": 0,
+          "cpu_s": 7.794427999999906,
+          "proper": 0
+        },
+        "self2/norm": {
+          "cells": 21145509,
+          "distinct_value_pairs": 21145509,
+          "global_pairs": 0,
+          "cpu_s": 18.391196000000363,
+          "proper": 0
+        },
+        "self3/norm": {
+          "cells": 150368064,
+          "distinct_value_pairs": 150368064,
+          "global_pairs": 0,
+          "cpu_s": 58.794679000000066,
+          "proper": 0
+        },
+        "external1/norm": {
+          "cells": 1726164,
+          "distinct_value_pairs": 1726164,
+          "global_pairs": 0,
+          "cpu_s": 5.855150999999576,
+          "proper": 0
+        },
+        "external1/native": {
+          "cells": 1726164,
+          "distinct_value_pairs": 1726164,
+          "global_pairs": 0,
+          "cpu_s": 5.236908000000226,
+          "proper": 0
+        },
+        "external2/norm": {
+          "cells": 62141904,
+          "distinct_value_pairs": 62141904,
+          "global_pairs": 0,
+          "cpu_s": 33.15831300000031,
+          "proper": 0
+        },
+        "external2/native": {
+          "cells": 62141904,
+          "distinct_value_pairs": 62141904,
+          "global_pairs": 0,
+          "cpu_s": 32.78023900000008,
+          "proper": 0
+        },
+        "external2/lower_norm": {
+          "cells": 62141904,
+          "distinct_value_pairs": 62141904,
+          "global_pairs": 0,
+          "cpu_s": 33.04479800000031,
+          "proper": 0
+        },
+        "external3/norm": {
+          "cells": 2237108544,
+          "distinct_value_pairs": 2237108544,
+          "global_pairs": 0,
+          "cpu_s": 557.1144699999951,
+          "proper": 0
+        },
+        "external3/native": {
+          "cells": 2237108544,
+          "distinct_value_pairs": 2237108544,
+          "global_pairs": 0,
+          "cpu_s": 335.8815659999982,
+          "proper": 0
+        },
+        "external3/lower_norm": {
+          "cells": 2237108544,
+          "distinct_value_pairs": 2237108544,
+          "global_pairs": 0,
+          "cpu_s": 335.6532289999994,
+          "proper": 0
+        },
+        "external4/norm": {
+          "cells": 80535907584,
+          "distinct_value_pairs": 80535907584,
+          "global_pairs": 0,
+          "cpu_s": 4144.648326000013,
+          "proper": 0
+        },
+        "external4/native": {
+          "cells": 80535907584,
+          "distinct_value_pairs": 80535907584,
+          "global_pairs": 0,
+          "cpu_s": 4106.699084000013,
+          "proper": 0
+        },
+        "external4/lower_norm": {
+          "cells": 80535907584,
+          "distinct_value_pairs": 80535907584,
+          "global_pairs": 0,
+          "cpu_s": 4099.304411999969,
+          "proper": 0
+        },
+        "external6/norm": {
+          "cells": 25482064509,
+          "distinct_value_pairs": 25482064509,
+          "global_pairs": 0,
+          "cpu_s": 1848.9631799999922,
+          "proper": 0
+        },
+        "external6/native": {
+          "cells": 25482064509,
+          "distinct_value_pairs": 25482064509,
+          "global_pairs": 0,
+          "cpu_s": 1838.0483620000052,
+          "proper": 0
+        },
+        "external6/lower_norm": {
+          "cells": 25482064509,
+          "distinct_value_pairs": 25482064509,
+          "global_pairs": 0,
+          "cpu_s": 1842.2819059999858,
+          "proper": 0
+        },
+        "external8/norm": {
+          "cells": 3142385664,
+          "distinct_value_pairs": 3142385664,
+          "global_pairs": 0,
+          "cpu_s": 435.2464049999967,
+          "proper": 0
+        },
+        "external8/native": {
+          "cells": 3142385664,
+          "distinct_value_pairs": 3142385664,
+          "global_pairs": 0,
+          "cpu_s": 429.9387139999989,
+          "proper": 0
+        },
+        "external8/lower_norm": {
+          "cells": 3142385664,
+          "distinct_value_pairs": 3142385664,
+          "global_pairs": 0,
+          "cpu_s": 432.4196890000012,
+          "proper": 0
+        }
+      },
+      "by_tensor_backend": {
+        "original": {
+          "255": {
+            "totals": {
+              "completed": 446,
+              "worker_wall_s": 325.9283183470052,
+              "geometry_cpu_s": 106.07660350900224,
+              "comparison_cpu_s": 190.8535980000005
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.08078000000000007,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196686,
+                "distinct_value_pairs": 196686,
+                "global_pairs": 0,
+                "cpu_s": 0.18754800000000024,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1398656,
+                "distinct_value_pairs": 1398656,
+                "global_pairs": 0,
+                "cpu_s": 0.5479940000000006,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.05161300000000002,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.04625399999999996,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.29911399999999994,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.29732299999999984,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.297979,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 5.057385999999997,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 3.011379,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 3.0104170000000003,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 38.071641999999976,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 38.13271600000001,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 38.24273400000001,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 17.261250999999994,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 17.129306999999994,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 17.204902,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 4.033987999999999,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 3.932354000000001,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 3.956917000000001,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 445,
+              "worker_wall_s": 1449.4870445160027,
+              "geometry_cpu_s": 1202.303492520999,
+              "comparison_cpu_s": 208.28165499999943
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.08304699999999997,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196245,
+                "distinct_value_pairs": 196245,
+                "global_pairs": 0,
+                "cpu_s": 0.18588199999999985,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1395520,
+                "distinct_value_pairs": 1395520,
+                "global_pairs": 0,
+                "cpu_s": 0.5626340000000004,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.050420000000000055,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.046773999999999996,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.2975299999999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.292852,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.2941149999999999,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 23.160160999999977,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 3.0059189999999982,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 2.994394000000001,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 37.90473400000001,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 37.96089000000003,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 38.04350499999999,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 17.114603000000024,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 17.104954000000006,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 17.236057000000006,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 4.038885999999999,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 3.9362619999999966,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 3.968036,
+                "proper": 0
+              }
+            }
+          },
+          "8191": {
+            "totals": {
+              "completed": 441,
+              "worker_wall_s": 10819.333645128998,
+              "geometry_cpu_s": 10351.377543266002,
+              "comparison_cpu_s": 375.40901399999956
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.08295699999999992,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 194481,
+                "distinct_value_pairs": 194481,
+                "global_pairs": 0,
+                "cpu_s": 0.17032700000000006,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1382976,
+                "distinct_value_pairs": 1382976,
+                "global_pairs": 0,
+                "cpu_s": 0.5524990000000002,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.050892000000000034,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.04536499999999994,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.2934629999999998,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.2888040000000004,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.2909649999999998,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 191.25836200000015,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 2.9968749999999993,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 2.974031000000001,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 38.071215,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 37.648005000000005,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 37.769266999999985,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 17.056573,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 16.986438000000014,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 17.078862,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 3.989932999999998,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 3.8835650000000004,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 3.9206160000000008,
+                "proper": 0
+              }
+            }
+          }
+        },
+        "gmp": {
+          "8191": {
+            "totals": {
+              "completed": 15541,
+              "worker_wall_s": 47188.8520468539,
+              "geometry_cpu_s": 18887.996828079886,
+              "comparison_cpu_s": 6572.338711999956,
+              "whole_cpu_reported_rows": 15541,
+              "whole_cpu_s": 26712.546844018892
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559476,
+                "distinct_value_pairs": 559476,
+                "global_pairs": 0,
+                "cpu_s": 2.5264440000000064,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6853581,
+                "distinct_value_pairs": 6853581,
+                "global_pairs": 0,
+                "cpu_s": 5.884687000000038,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48736576,
+                "distinct_value_pairs": 48736576,
+                "global_pairs": 0,
+                "cpu_s": 18.774149000000058,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559476,
+                "distinct_value_pairs": 559476,
+                "global_pairs": 0,
+                "cpu_s": 1.870349999999997,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559476,
+                "distinct_value_pairs": 559476,
+                "global_pairs": 0,
+                "cpu_s": 1.678620999999972,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20141136,
+                "distinct_value_pairs": 20141136,
+                "global_pairs": 0,
+                "cpu_s": 10.611226999999856,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20141136,
+                "distinct_value_pairs": 20141136,
+                "global_pairs": 0,
+                "cpu_s": 10.439930999999975,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20141136,
+                "distinct_value_pairs": 20141136,
+                "global_pairs": 0,
+                "cpu_s": 10.549699999999927,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 725080896,
+                "distinct_value_pairs": 725080896,
+                "global_pairs": 0,
+                "cpu_s": 111.03823100000064,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 725080896,
+                "distinct_value_pairs": 725080896,
+                "global_pairs": 0,
+                "cpu_s": 107.44684600000076,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 725080896,
+                "distinct_value_pairs": 725080896,
+                "global_pairs": 0,
+                "cpu_s": 107.53578200000112,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26102912256,
+                "distinct_value_pairs": 26102912256,
+                "global_pairs": 0,
+                "cpu_s": 1332.204359999999,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26102912256,
+                "distinct_value_pairs": 26102912256,
+                "global_pairs": 0,
+                "cpu_s": 1322.6958969999932,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26102912256,
+                "distinct_value_pairs": 26102912256,
+                "global_pairs": 0,
+                "cpu_s": 1322.9494720000007,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8259124581,
+                "distinct_value_pairs": 8259124581,
+                "global_pairs": 0,
+                "cpu_s": 597.1520830000022,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8259124581,
+                "distinct_value_pairs": 8259124581,
+                "global_pairs": 0,
+                "cpu_s": 593.5186039999995,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8259124581,
+                "distinct_value_pairs": 8259124581,
+                "global_pairs": 0,
+                "cpu_s": 595.6324450000034,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018494976,
+                "distinct_value_pairs": 1018494976,
+                "global_pairs": 0,
+                "cpu_s": 140.72848099999993,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018494976,
+                "distinct_value_pairs": 1018494976,
+                "global_pairs": 0,
+                "cpu_s": 139.12117700000044,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018494976,
+                "distinct_value_pairs": 1018494976,
+                "global_pairs": 0,
+                "cpu_s": 139.98022500000042,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 15538,
+              "worker_wall_s": 22700.045476420648,
+              "geometry_cpu_s": 4938.230689389108,
+              "comparison_cpu_s": 6596.872758000122,
+              "whole_cpu_reported_rows": 15538,
+              "whole_cpu_s": 12539.372287687022
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 2.489309999999983,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6852258,
+                "distinct_value_pairs": 6852258,
+                "global_pairs": 0,
+                "cpu_s": 5.849743000000001,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48727168,
+                "distinct_value_pairs": 48727168,
+                "global_pairs": 0,
+                "cpu_s": 18.788857000000018,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 1.932212000000008,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 1.6794009999999555,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 10.7079409999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 10.59304499999997,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 10.585638999999976,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 111.84851500000028,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 108.37228899999987,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 108.37465100000037,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1341.5738049999973,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1330.09532800001,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1326.5701880000026,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 597.8454940000012,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 594.2133120000037,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 595.3909159999963,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 140.78668899999917,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 139.1313650000003,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 140.04405800000097,
+                "proper": 0
+              }
+            }
+          },
+          "255": {
+            "totals": {
+              "completed": 15538,
+              "worker_wall_s": 15170.021666670691,
+              "geometry_cpu_s": 829.8385135676918,
+              "comparison_cpu_s": 6657.49931799993,
+              "whole_cpu_reported_rows": 15538,
+              "whole_cpu_s": 8480.693229238592
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 2.531890000000005,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6852258,
+                "distinct_value_pairs": 6852258,
+                "global_pairs": 0,
+                "cpu_s": 6.113008999999993,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48727168,
+                "distinct_value_pairs": 48727168,
+                "global_pairs": 0,
+                "cpu_s": 19.56854600000006,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 1.8996640000000047,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 1.740492999999978,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 10.94903799999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 10.868283999999928,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 11.026399999999956,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 114.75181499999958,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 111.04825799999978,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 110.76395399999949,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1356.8225699999896,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1340.1662479999904,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 1335.7292460000015,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 602.5331759999957,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 599.0957470000008,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 599.7387240000005,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 141.66842800000003,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 139.93399099999993,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 140.54983699999917,
+                "proper": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "matched-hard-0": {
+      "tensor": {
+        "clear": 47944,
+        "interrupted": 7,
+        "attempts": 47956,
+        "worker_wall_s": 239688.86256342306,
+        "geometry_cpu_s": 86959.74152342037
+      },
+      "ecm": {
+        "clear": 5428,
+        "interrupted": 3,
+        "attempts": 5433,
+        "worker_wall_s": 69814.0925098887,
+        "global_returns": 0
+      },
+      "by_setting": {
+        "tensor/255": {
+          "completed": 15983,
+          "proper_witnesses": 0
+        },
+        "tensor/2047": {
+          "completed": 15982,
+          "proper_witnesses": 0
+        },
+        "tensor/8191": {
+          "completed": 15979,
+          "proper_witnesses": 0
+        },
+        "ecm/250000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/1000000": {
+          "completed": 1810,
+          "proper_witnesses": 0
+        },
+        "ecm/3000000": {
+          "completed": 1808,
+          "proper_witnesses": 0
+        }
+      },
+      "sections": {
+        "self1/norm": {
+          "cells": 1725984,
+          "distinct_value_pairs": 1725984,
+          "global_pairs": 0,
+          "cpu_s": 23.748040999999997,
+          "proper": 0
+        },
+        "self2/norm": {
+          "cells": 21143304,
+          "distinct_value_pairs": 21143304,
+          "global_pairs": 0,
+          "cpu_s": 46.00272799999908,
+          "proper": 0
+        },
+        "self3/norm": {
+          "cells": 150352384,
+          "distinct_value_pairs": 150352384,
+          "global_pairs": 0,
+          "cpu_s": 125.52504000000005,
+          "proper": 0
+        },
+        "external1/norm": {
+          "cells": 1725984,
+          "distinct_value_pairs": 1725984,
+          "global_pairs": 0,
+          "cpu_s": 21.615983000000092,
+          "proper": 0
+        },
+        "external1/native": {
+          "cells": 1725984,
+          "distinct_value_pairs": 1725984,
+          "global_pairs": 0,
+          "cpu_s": 21.179743000000816,
+          "proper": 0
+        },
+        "external2/norm": {
+          "cells": 62135424,
+          "distinct_value_pairs": 62135424,
+          "global_pairs": 0,
+          "cpu_s": 76.2644770000002,
+          "proper": 0
+        },
+        "external2/native": {
+          "cells": 62135424,
+          "distinct_value_pairs": 62135424,
+          "global_pairs": 0,
+          "cpu_s": 75.91159099999943,
+          "proper": 0
+        },
+        "external2/lower_norm": {
+          "cells": 62135424,
+          "distinct_value_pairs": 62135424,
+          "global_pairs": 0,
+          "cpu_s": 75.92870700000027,
+          "proper": 0
+        },
+        "external3/norm": {
+          "cells": 2236875264,
+          "distinct_value_pairs": 2236875264,
+          "global_pairs": 0,
+          "cpu_s": 930.8548410000185,
+          "proper": 0
+        },
+        "external3/native": {
+          "cells": 2236875264,
+          "distinct_value_pairs": 2236875264,
+          "global_pairs": 0,
+          "cpu_s": 712.074621000008,
+          "proper": 0
+        },
+        "external3/lower_norm": {
+          "cells": 2236875264,
+          "distinct_value_pairs": 2236875264,
+          "global_pairs": 0,
+          "cpu_s": 711.3302150000037,
+          "proper": 0
+        },
+        "external4/norm": {
+          "cells": 80527509504,
+          "distinct_value_pairs": 80527509504,
+          "global_pairs": 0,
+          "cpu_s": 7897.82046299994,
+          "proper": 0
+        },
+        "external4/native": {
+          "cells": 80527509504,
+          "distinct_value_pairs": 80527509504,
+          "global_pairs": 0,
+          "cpu_s": 7858.934492999996,
+          "proper": 0
+        },
+        "external4/lower_norm": {
+          "cells": 80527509504,
+          "distinct_value_pairs": 80527509504,
+          "global_pairs": 0,
+          "cpu_s": 7848.395773999918,
+          "proper": 0
+        },
+        "external6/norm": {
+          "cells": 25479407304,
+          "distinct_value_pairs": 25479407304,
+          "global_pairs": 0,
+          "cpu_s": 3583.1916230000247,
+          "proper": 0
+        },
+        "external6/native": {
+          "cells": 25479407304,
+          "distinct_value_pairs": 25479407304,
+          "global_pairs": 0,
+          "cpu_s": 3569.3680899999704,
+          "proper": 0
+        },
+        "external6/lower_norm": {
+          "cells": 25479407304,
+          "distinct_value_pairs": 25479407304,
+          "global_pairs": 0,
+          "cpu_s": 3574.438764999989,
+          "proper": 0
+        },
+        "external8/norm": {
+          "cells": 3142057984,
+          "distinct_value_pairs": 3142057984,
+          "global_pairs": 0,
+          "cpu_s": 887.0374950000001,
+          "proper": 0
+        },
+        "external8/native": {
+          "cells": 3142057984,
+          "distinct_value_pairs": 3142057984,
+          "global_pairs": 0,
+          "cpu_s": 880.6106139999972,
+          "proper": 0
+        },
+        "external8/lower_norm": {
+          "cells": 3142057984,
+          "distinct_value_pairs": 3142057984,
+          "global_pairs": 0,
+          "cpu_s": 887.7063670000013,
+          "proper": 0
+        }
+      },
+      "by_tensor_backend": {
+        "original": {
+          "255": {
+            "totals": {
+              "completed": 446,
+              "worker_wall_s": 655.3885238400004,
+              "geometry_cpu_s": 155.8309129759976,
+              "comparison_cpu_s": 361.1437720000013
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.22088700000000014,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196686,
+                "distinct_value_pairs": 196686,
+                "global_pairs": 0,
+                "cpu_s": 0.41037799999999997,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1398656,
+                "distinct_value_pairs": 1398656,
+                "global_pairs": 0,
+                "cpu_s": 1.1509430000000012,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.19038400000000003,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16056,
+                "distinct_value_pairs": 16056,
+                "global_pairs": 0,
+                "cpu_s": 0.18553200000000009,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.6799670000000002,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.6749129999999998,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 578016,
+                "distinct_value_pairs": 578016,
+                "global_pairs": 0,
+                "cpu_s": 0.6760979999999991,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 8.477098000000012,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 6.373129,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20808576,
+                "distinct_value_pairs": 20808576,
+                "global_pairs": 0,
+                "cpu_s": 6.3788810000000025,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.751017,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.67964200000002,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 749108736,
+                "distinct_value_pairs": 749108736,
+                "global_pairs": 0,
+                "cpu_s": 70.84713900000004,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 33.05591700000001,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 32.91745800000003,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 237022686,
+                "distinct_value_pairs": 237022686,
+                "global_pairs": 0,
+                "cpu_s": 33.04447799999997,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.164626000000013,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.079967000000002,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29229056,
+                "distinct_value_pairs": 29229056,
+                "global_pairs": 0,
+                "cpu_s": 8.185318000000002,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 445,
+              "worker_wall_s": 2056.0325153129934,
+              "geometry_cpu_s": 1531.5002803479995,
+              "comparison_cpu_s": 377.2535749999999
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.22150999999999987,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 196245,
+                "distinct_value_pairs": 196245,
+                "global_pairs": 0,
+                "cpu_s": 0.40981399999999973,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1395520,
+                "distinct_value_pairs": 1395520,
+                "global_pairs": 0,
+                "cpu_s": 1.183002000000001,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.1907249999999999,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 16020,
+                "distinct_value_pairs": 16020,
+                "global_pairs": 0,
+                "cpu_s": 0.18507100000000024,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6795039999999999,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6740460000000004,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 576720,
+                "distinct_value_pairs": 576720,
+                "global_pairs": 0,
+                "cpu_s": 0.6740019999999997,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 26.29828899999998,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 6.368529000000001,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20761920,
+                "distinct_value_pairs": 20761920,
+                "global_pairs": 0,
+                "cpu_s": 6.3905980000000016,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 70.33631499999998,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 69.95233999999992,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 747429120,
+                "distinct_value_pairs": 747429120,
+                "global_pairs": 0,
+                "cpu_s": 70.14234800000001,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 32.89102499999999,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 32.837571999999994,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 236491245,
+                "distinct_value_pairs": 236491245,
+                "global_pairs": 0,
+                "cpu_s": 33.269996000000006,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.213109999999993,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.094414999999996,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 29163520,
+                "distinct_value_pairs": 29163520,
+                "global_pairs": 0,
+                "cpu_s": 8.241364000000006,
+                "proper": 0
+              }
+            }
+          },
+          "8191": {
+            "totals": {
+              "completed": 441,
+              "worker_wall_s": 12356.125420442999,
+              "geometry_cpu_s": 11610.988527294005,
+              "comparison_cpu_s": 542.5732399999965
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.21854700000000044,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 194481,
+                "distinct_value_pairs": 194481,
+                "global_pairs": 0,
+                "cpu_s": 0.4021950000000001,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 1382976,
+                "distinct_value_pairs": 1382976,
+                "global_pairs": 0,
+                "cpu_s": 1.1291299999999995,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.18746899999999989,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 15876,
+                "distinct_value_pairs": 15876,
+                "global_pairs": 0,
+                "cpu_s": 0.18256600000000014,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6593869999999998,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6564739999999997,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 571536,
+                "distinct_value_pairs": 571536,
+                "global_pairs": 0,
+                "cpu_s": 0.6578370000000001,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 192.43873800000006,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 6.285329000000002,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 20575296,
+                "distinct_value_pairs": 20575296,
+                "global_pairs": 0,
+                "cpu_s": 6.280187999999999,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 69.96421099999998,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 69.689557,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 740710656,
+                "distinct_value_pairs": 740710656,
+                "global_pairs": 0,
+                "cpu_s": 70.035238,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 33.132990000000014,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 33.03483600000002,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 234365481,
+                "distinct_value_pairs": 234365481,
+                "global_pairs": 0,
+                "cpu_s": 33.217415999999986,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.146382999999997,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.049862,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 28901376,
+                "distinct_value_pairs": 28901376,
+                "global_pairs": 0,
+                "cpu_s": 8.204887000000001,
+                "proper": 0
+              }
+            }
+          }
+        },
+        "gmp": {
+          "8191": {
+            "totals": {
+              "completed": 15538,
+              "worker_wall_s": 130741.72737340436,
+              "geometry_cpu_s": 56759.072378148965,
+              "comparison_cpu_s": 12812.52989000017,
+              "whole_cpu_reported_rows": 15538,
+              "whole_cpu_s": 74743.46304660398
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 7.58962200000002,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6852258,
+                "distinct_value_pairs": 6852258,
+                "global_pairs": 0,
+                "cpu_s": 14.757217000000136,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48727168,
+                "distinct_value_pairs": 48727168,
+                "global_pairs": 0,
+                "cpu_s": 40.29510500000007,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 6.963286999999964,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559368,
+                "distinct_value_pairs": 559368,
+                "global_pairs": 0,
+                "cpu_s": 6.80148399999996,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 24.52972000000016,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 24.41238000000018,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20137248,
+                "distinct_value_pairs": 20137248,
+                "global_pairs": 0,
+                "cpu_s": 24.37662900000005,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 232.29456200000055,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 228.91923299999948,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724940928,
+                "distinct_value_pairs": 724940928,
+                "global_pairs": 0,
+                "cpu_s": 228.79217900000128,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 2545.492596000001,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 2541.9162609999808,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26097873408,
+                "distinct_value_pairs": 26097873408,
+                "global_pairs": 0,
+                "cpu_s": 2545.3212930000004,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 1162.1812220000015,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 1157.672152000008,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8257530258,
+                "distinct_value_pairs": 8257530258,
+                "global_pairs": 0,
+                "cpu_s": 1159.2369969999966,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 287.7855189999998,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 285.73484000000076,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018298368,
+                "distinct_value_pairs": 1018298368,
+                "global_pairs": 0,
+                "cpu_s": 287.45759199999895,
+                "proper": 0
+              }
+            }
+          },
+          "2047": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 57720.477848708935,
+              "geometry_cpu_s": 14572.126774281161,
+              "comparison_cpu_s": 12842.101634000388,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 32339.56617694104
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.655124000000022,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 14.82058800000017,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 40.42879599999994,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.954861999999976,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.835002000000014,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.55369099999984,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.457749000000035,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 24.498054000000053,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 233.42468400000058,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 230.2074109999992,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 230.43419700000024,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2563.4623770000003,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2552.48251400001,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2546.982462000007,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1160.948023999998,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1156.298394999998,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1157.2315300000005,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.472274999999,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 285.22951900000066,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.72437999999727,
+                "proper": 0
+              }
+            }
+          },
+          "255": {
+            "totals": {
+              "completed": 15537,
+              "worker_wall_s": 36159.110881713474,
+              "geometry_cpu_s": 2330.2226503719535,
+              "comparison_cpu_s": 12872.33756000044,
+              "whole_cpu_reported_rows": 15537,
+              "whole_cpu_s": 20121.23066561895
+            },
+            "sections": {
+              "self1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.842350999999991,
+                "proper": 0
+              },
+              "self2/norm": {
+                "cells": 6851817,
+                "distinct_value_pairs": 6851817,
+                "global_pairs": 0,
+                "cpu_s": 15.202536000000205,
+                "proper": 0
+              },
+              "self3/norm": {
+                "cells": 48724032,
+                "distinct_value_pairs": 48724032,
+                "global_pairs": 0,
+                "cpu_s": 41.338063999999854,
+                "proper": 0
+              },
+              "external1/norm": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 7.129256000000025,
+                "proper": 0
+              },
+              "external1/native": {
+                "cells": 559332,
+                "distinct_value_pairs": 559332,
+                "global_pairs": 0,
+                "cpu_s": 6.990087999999971,
+                "proper": 0
+              },
+              "external2/norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 25.162207999999893,
+                "proper": 0
+              },
+              "external2/native": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 25.036029000000113,
+                "proper": 0
+              },
+              "external2/lower_norm": {
+                "cells": 20135952,
+                "distinct_value_pairs": 20135952,
+                "global_pairs": 0,
+                "cpu_s": 25.046087000000078,
+                "proper": 0
+              },
+              "external3/norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 237.9214699999998,
+                "proper": 0
+              },
+              "external3/native": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 233.92099000000053,
+                "proper": 0
+              },
+              "external3/lower_norm": {
+                "cells": 724894272,
+                "distinct_value_pairs": 724894272,
+                "global_pairs": 0,
+                "cpu_s": 233.05417199999832,
+                "proper": 0
+              },
+              "external4/norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2577.8139470000087,
+                "proper": 0
+              },
+              "external4/native": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2554.2141789999964,
+                "proper": 0
+              },
+              "external4/lower_norm": {
+                "cells": 26096193792,
+                "distinct_value_pairs": 26096193792,
+                "global_pairs": 0,
+                "cpu_s": 2545.0672940000145,
+                "proper": 0
+              },
+              "external6/norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1160.9824449999994,
+                "proper": 0
+              },
+              "external6/native": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1156.6076769999952,
+                "proper": 0
+              },
+              "external6/lower_norm": {
+                "cells": 8256998817,
+                "distinct_value_pairs": 8256998817,
+                "global_pairs": 0,
+                "cpu_s": 1158.4383479999965,
+                "proper": 0
+              },
+              "external8/norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.25558200000063,
+                "proper": 0
+              },
+              "external8/native": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 285.4220110000008,
+                "proper": 0
+              },
+              "external8/lower_norm": {
+                "cells": 1018232832,
+                "distinct_value_pairs": 1018232832,
+                "global_pairs": 0,
+                "cpu_s": 287.8928260000003,
+                "proper": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "distinct_inputs_split": 0,
+  "previously_published_factors": [],
+  "source_sha256": {
+    "freeze.json": "7996d6da2e1334bcf682641f5f779ddced432cc76f6304f44a60a9f3a7c02864",
+    "summary.json": "96ea7c68c6c91058c45d6791b60f9859b5dbabccba55c11157e2659e7e552e05",
+    "terminal-audit.json": "6b8b54429c9812873bc024db083108a5856a8bf3957b7eaaeac581e1046d93e5",
+    "terminal-report.md": "a1ed23ea96f2f651d82f5490f7597484d6e15b5e8fc3c75e23b035281609754f"
+  }
+}
