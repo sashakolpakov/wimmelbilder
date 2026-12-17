@@ -8,6 +8,8 @@ each fixed semiprime; expectation is over the algorithm's randomness.
 
 The [17 December benchmark checkpoint](research/2026-12-17-tensor-torsor-benchmark-checkpoint/README.md) preserves the independently graded local pilot and an explicitly partial snapshot of the running continuation.
 
+The [conic incidence records](research/2026-12-17-conic-incidence-records/README.md) preserve the finalized conditional-incidence refinements and their independent finite-field checks.
+
 ## Manuscripts
 
 Each PDF and its standalone LaTeX source are in the [manuscript directory](manuscript/).

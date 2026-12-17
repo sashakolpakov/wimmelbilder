@@ -1,30 +1,6 @@
 {
   "files": [
     {
-      "bytes": 2170,
-      "category": "checkpoint_metadata",
-      "relative_path": "CHECKPOINT_RECEIPT.json",
-      "sha256": "e2515d87823ac8fb93d5911bb281b9b2625a2ebbb83a663a88ef605d7c584754",
-      "status": "snapshot",
-      "title": "CHECKPOINT_RECEIPT.json"
-    },
-    {
-      "bytes": 17779,
-      "category": "checkpoint_metadata",
-      "relative_path": "INDEX.md",
-      "sha256": "a4cb0524fd85962c593fd3e5ed87815fed1b717b7441941409df34867f3dcbcf",
-      "status": "snapshot",
-      "title": "INDEX.md"
-    },
-    {
-      "bytes": 2688,
-      "category": "checkpoint_metadata",
-      "relative_path": "README.md",
-      "sha256": "7a3fc9a48d09e1a18e4fd06c1c3394b7c2be28f1634d3d18bf3d3bee797a292f",
-      "status": "snapshot",
-      "title": "README.md"
-    },
-    {
       "bytes": 8871,
       "category": "recovery_and_public_sources",
       "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-block-provenance.py",
@@ -795,8 +771,36 @@
   ],
   "frozen_at_utc": "2026-12-17T16:33:50.053187+00:00",
   "local_markdown_references": [],
-  "new_source_bytes": 6721117,
+  "manifest_format_note": "Workspace sources are in files; generated checkpoint documents are in metadata_files so they do not shadow workspace README/INDEX paths.",
+  "metadata_files": [
+    {
+      "bytes": 2170,
+      "category": "checkpoint_metadata",
+      "relative_path": "CHECKPOINT_RECEIPT.json",
+      "sha256": "e2515d87823ac8fb93d5911bb281b9b2625a2ebbb83a663a88ef605d7c584754",
+      "status": "snapshot",
+      "title": "CHECKPOINT_RECEIPT.json"
+    },
+    {
+      "bytes": 17779,
+      "category": "checkpoint_metadata",
+      "relative_path": "INDEX.md",
+      "sha256": "a4cb0524fd85962c593fd3e5ed87815fed1b717b7441941409df34867f3dcbcf",
+      "status": "snapshot",
+      "title": "INDEX.md"
+    },
+    {
+      "bytes": 2688,
+      "category": "checkpoint_metadata",
+      "relative_path": "README.md",
+      "sha256": "7a3fc9a48d09e1a18e4fd06c1c3394b7c2be28f1634d3d18bf3d3bee797a292f",
+      "status": "snapshot",
+      "title": "README.md"
+    }
+  ],
+  "new_source_bytes": 6698480,
   "previous_snapshot": null,
   "publisher": "manual-research-checkpoint-v1",
-  "title": "Tensor/torsor public benchmark checkpoint \u2014 17 December 2026"
+  "title": "Tensor/torsor public benchmark checkpoint \u2014 17 December 2026",
+  "total_snapshot_bytes_excluding_manifest": 6721117
 }
