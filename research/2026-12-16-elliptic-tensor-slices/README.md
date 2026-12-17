@@ -204,3 +204,7 @@ The cross-center experiment tested every one of 16,386 parameter values on all t
 ## Supplied historical controls on the eight-curve sections
 
 RSA-100, RSA-250 and RSA-896 each completed the original windows and the first frozen SHA-256 translation. The eight-curve original and doubled sections and all four unary comparisons yielded **0/3 historical input splits**. All 72 policy/window records cleared with no whole-modulus gcd. [Exact decimals, timings and per-input results](four-mode-displacements/public-offsets/cm-horizontal-historical-three-results.md)
+
+## Critical reciprocal sums on hard controls
+
+Four modulus-only searches finished on all 28 size-matched hard controls and each scored 0/28. The original odd-product search had previously scored 0/28 on the corrected challenge cohort. The all-harmonic, elliptic-slope and winding repeats ran on the controls only. The plan records the arithmetic work, replay instructions and the condition a new section must meet. [Scoped PLAN.md](ordinary-critical/PLAN.md) · [Derivation and sealed control receipts](four-mode-displacements/public-offsets/ordinary-critical-hard-control-results.md)
