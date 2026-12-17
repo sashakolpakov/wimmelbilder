@@ -1,0 +1,135 @@
+{
+  "control_manifest_sha256": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627",
+  "inputs": 28,
+  "with_at_least_one_inert_j1728_role": 20,
+  "with_two_inert_j1728_roles": 5,
+  "interpretation": "conditional regular linked hits on a fixed trace-zero role, including either twist orientation",
+  "clock": {
+    "255": {
+      "frozen_odd": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            481.4493,
+            691.6971,
+            1004.5688
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            630.1855,
+            1004.5688
+          ]
+        }
+      },
+      "prime_right": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            481.4493,
+            691.6971,
+            1004.5688
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            630.1855,
+            1004.0337
+          ]
+        }
+      }
+    },
+    "2047": {
+      "frozen_odd": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            465.2605,
+            689.3061,
+            1004.5688
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            626.9123,
+            997.5246
+          ]
+        }
+      },
+      "prime_right": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            465.2605,
+            689.3061,
+            1004.5688
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            626.9123,
+            997.5246
+          ]
+        }
+      }
+    },
+    "8191": {
+      "frozen_odd": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            465.2605,
+            686.8806,
+            1004.0694
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            621.4007,
+            997.5246
+          ]
+        }
+      },
+      "prime_right": {
+        "actual_j1728_inert_roles_only": {
+          "roles": 25,
+          "below_2_to_minus_50": 25,
+          "minimum_median_maximum_negative_log2": [
+            465.2605,
+            686.8806,
+            1004.0694
+          ]
+        },
+        "envelope_if_either_role_has_trace_zero": {
+          "roles": 28,
+          "below_2_to_minus_50": 28,
+          "minimum_median_maximum_negative_log2": [
+            431.7772,
+            621.4007,
+            997.5246
+          ]
+        }
+      }
+    }
+  }
+}

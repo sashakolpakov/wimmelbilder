@@ -1,0 +1,13 @@
+# Verifying the finite coefficient and matrix calculations
+
+Each verifier opened the two native primes only for grading. In characteristic r write S for the reciprocal-prime index N/r, A for the rank-two algebra with generator z²=D and sigma for Frobenius in A. The identity G_c=Q_c^((r−1)/2)G_c^r gives
+
+    M_N = sigma(M_S) H_r.
+
+Only powers rt−j with 1≤t≤g contribute to entry i,j: all other exponents congruent to −j modulo r are negative or exceed (g+1)(r−1), the degree bound for the Hasse polynomial. In characteristic r, sigma sends the two coefficients (a,b) to (a,b D^((r−1)/2)). This works on inseparable quadratic coefficient charts as well; when D=0 Frobenius kills the second coefficient.
+
+The blind implementation works to numerical precision gN. The verifier instead obtains the unshifted series G_0 from QG_0²=1 by a triangular recurrence, stopping before degree gS. It independently takes the polynomial power Q^((r−1)/2) over the prime field. Then it substitutes x=U/(1−cU) in both using binomial sums and the factors (1−cU)^−(g+1) and (1−cU)^((g+1)(r−1)) respectively. Both matrix components, the determinant, and every reported gcd are tested in both native fields. Local ordinarity for each source is read from its original Hasse invariant at c=0. The supports and numerical grades for each orbit are stored for re-audit. [Native grader](tensor-diagonal-cartier-native-grade.py)
+
+On the twelve moderately larger c=1 input rows, all 96 native matrices and 48 determinant gcds agreed. The quotient determinant split eight rows, including five missed by the three source curves. Two controls appear in both the class-matched and unfiltered panels. On ten distinct integers the corresponding counts are six and four. Blind per-model CPU totals on those twelve rows were 1.525, 1.549, 1.547, and 3.265 seconds for the three sources and the diagonal respectively. On the CM-generated small panel, 26 smooth constructed inputs yielded 104 numerical charts. Both coordinates of every entry agreed over the two prime fields. The top entry of the second column split on 77 charts, the bottom entry on all 104, and the determinant on 103. Fourteen different inputs yielded a setup divisor before constructing the section. [Moderate-size and column grade](tensor-diagonal-fast-native-grade.json)
+
+For the odd-degree cyclotomic model, direct exact binomial coefficients on a separate small census check the unshifted-chart characterizations at ten consecutive odd degrees without any translated chart. The proof works for every odd degree d≥5 within its stated prime band. [Criteria and finite checks](tensor-cyclotomic-zero-chart.md)

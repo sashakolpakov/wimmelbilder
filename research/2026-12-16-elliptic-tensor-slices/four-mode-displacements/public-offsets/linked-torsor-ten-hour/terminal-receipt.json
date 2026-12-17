@@ -1,0 +1,40 @@
+{
+  "verified_utc": "2026-12-17T10:55:33.959+00:00",
+  "freeze_sha256": "9ed9796a9ff1a9ec4a06285e7b776c128efd7cd73daa114d91e42dd0c78acd10",
+  "state": "deadline",
+  "duration_wall_s": 36000.024,
+  "start_utc": "2026-12-17T00:55:33.133+00:00",
+  "deadline_utc": "2026-12-17T10:55:33.133+00:00",
+  "states": {
+    "clear": 19820,
+    "interrupted": 2
+  },
+  "distinct_controls_completed": 28,
+  "distinct_controls_split": 0,
+  "completed_by_B1": {
+    "255": 6608,
+    "2047": 6608,
+    "8191": 6604
+  },
+  "distinct_torsors": 19820,
+  "cells": {
+    "linked_cells": 324730880,
+    "aligned_cells": 2536960,
+    "left_self_cells": 324730880,
+    "right_self_cells": 324730880,
+    "canonical_checks": 0
+  },
+  "summed_geometry_worker_cpu_s": 33442.679608,
+  "summed_completed_trial_wall_s": 71980.122,
+  "sqlite_and_source_integrity_verified": true,
+  "completed_seeds": 19820,
+  "terminal_audit_sha256": "3f1d5a57670ef9edc497ed7928c819f36eac48b20d8b8ee470535b84fe325617",
+  "terminal_summary_sha256": "885c024c6b831ee25ac17fa945bc8b79ca4c9bcc76131ed305b7571f236512d3",
+  "verified_winner_rows": 0,
+  "challenge_carry_forward": {
+    "new_challenge_trials": 0,
+    "previously_split": 0,
+    "cohort_size": 28
+  },
+  "sampled_process_cpu_seconds_lower_bound": 37488.944218
+}

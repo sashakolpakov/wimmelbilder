@@ -1,0 +1,84 @@
+{
+  "blind_sha256": "c6606b2a75c7ac547932c834991292858a5894736b40263583b55816e570f673",
+  "known_control_grades": [
+    {
+      "label": "fresh-24-00",
+      "native": [
+        {
+          "D_symbol": -1,
+          "regular_target_histogram": {
+            "0": 26,
+            "1": 30,
+            "2": 9,
+            "3": 5
+          },
+          "distinct_left_targets": 70,
+          "distinct_right_preimages": 63,
+          "original_linear_regular_preimages": 70,
+          "singular_finite_preimages_removed": 0,
+          "exceptional_right_addresses": 16,
+          "two_window_covered_translates": 977887,
+          "native_prime_bits": 24
+        },
+        {
+          "D_symbol": 1,
+          "regular_target_histogram": {},
+          "distinct_left_targets": 0,
+          "distinct_right_preimages": 0,
+          "original_linear_regular_preimages": 0,
+          "singular_finite_preimages_removed": 0,
+          "exceptional_right_addresses": 16,
+          "two_window_covered_translates": 0,
+          "native_prime_bits": 24
+        }
+      ],
+      "log2_probabilities_rounded": {
+        "single_address_native": -17.3,
+        "single_address_regular_at_both": -17.3,
+        "two_windows_regular_lower": -3.4,
+        "two_windows_native_upper": -3.4
+      }
+    },
+    {
+      "label": "matched-hard-0",
+      "native": [
+        {
+          "D_symbol": -1,
+          "regular_target_histogram": {
+            "0": 24,
+            "1": 22,
+            "2": 20,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          },
+          "distinct_left_targets": 70,
+          "distinct_right_preimages": 77,
+          "original_linear_regular_preimages": 70,
+          "singular_finite_preimages_removed": 0,
+          "exceptional_right_addresses": 16,
+          "two_window_covered_translates": 1261722,
+          "native_prime_bits": 464
+        },
+        {
+          "D_symbol": 1,
+          "regular_target_histogram": {},
+          "distinct_left_targets": 0,
+          "distinct_right_preimages": 0,
+          "original_linear_regular_preimages": 0,
+          "singular_finite_preimages_removed": 0,
+          "exceptional_right_addresses": 16,
+          "two_window_covered_translates": 0,
+          "native_prime_bits": 464
+        }
+      ],
+      "log2_probabilities_rounded": {
+        "single_address_native": -457.3,
+        "single_address_regular_at_both": -457.3,
+        "two_windows_regular_lower": -443.3,
+        "two_windows_native_upper": -443.3
+      }
+    }
+  ],
+  "grader_sha256": "3258740fb579f4b7947266431ae5dde933ca49bd6f8b35443a8ca9fbfb8db62c"
+}

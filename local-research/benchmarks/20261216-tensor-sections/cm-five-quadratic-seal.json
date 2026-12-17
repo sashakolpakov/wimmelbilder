@@ -1,0 +1,815 @@
+{
+  "sealed_utc": "2026-12-16T19:26:03.646396+00:00",
+  "sha256": {
+    "cm-five-quadratic-protocol.md": "17ea1ebdd9fa3e7f89b7693a39f3615667cc3b80d18a4441f10e40e8c83e9f5e",
+    "cm-five-quadratic-section.py": "f8caecf5d96cf57f415c32d7bb92ca987077e9c1b069495a833f414a2026da5f",
+    "cm-line-section-blind.jsonl": "965a12ba3f10fef32a746849036a9c0ebae1709931fc0eded027c9cb565443b1",
+    "cm-five-quadratic-solved.jsonl": "eeb7f4df3576610e14df0b66b370de2d2968787bce489ce60a79e4326f01957b",
+    "cm-five-quadratic-matched.jsonl": "e4510cc92db06aaa3b31eb98dec16b08031530b0dd67ceb42677a7f08eb56723",
+    "cm-five-quadratic-hard.jsonl": "c44da8acf6dd5679ff367f4788c47fb0d7fdb2ad28e46f728021d679ef9acf43",
+    "cm-five-quadratic-small.jsonl": "8352c82b3ed8fa52d63556b343fc34b79101d2f22f7044b30becabab45bc645d",
+    "cm-five-quadratic-sanity.jsonl": "a9d1558ac3a9ccd4ea0d9f35241dc266d852f130a0d6420d50eedb20a09956a7"
+  },
+  "panel": {
+    "solved": {
+      "total": 28,
+      "eligible_inputs": 5,
+      "trials_per_source": 20,
+      "streams": {
+        "minus_5": {
+          "cpu_seconds": 1.4206440000000002,
+          "event_trials": {
+            "regular_quadratic": 20
+          },
+          "event_inputs": {
+            "regular_quadratic": 5,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        },
+        "minus_1": {
+          "cpu_seconds": 1.4320130000000009,
+          "event_trials": {
+            "regular_quadratic": 20
+          },
+          "event_inputs": {
+            "regular_quadratic": 5,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        }
+      }
+    },
+    "matched": {
+      "total": 28,
+      "eligible_inputs": 9,
+      "trials_per_source": 36,
+      "streams": {
+        "minus_5": {
+          "cpu_seconds": 11.663094000000005,
+          "event_trials": {
+            "regular_quadratic": 36
+          },
+          "event_inputs": {
+            "regular_quadratic": 9,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        },
+        "minus_1": {
+          "cpu_seconds": 11.636980000000001,
+          "event_trials": {
+            "regular_quadratic": 36
+          },
+          "event_inputs": {
+            "regular_quadratic": 9,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        }
+      }
+    },
+    "hard": {
+      "total": 28,
+      "eligible_inputs": 4,
+      "trials_per_source": 16,
+      "streams": {
+        "minus_5": {
+          "cpu_seconds": 3.5230840000000008,
+          "event_trials": {
+            "regular_quadratic": 16
+          },
+          "event_inputs": {
+            "regular_quadratic": 4,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        },
+        "minus_1": {
+          "cpu_seconds": 3.5026769999999994,
+          "event_trials": {
+            "regular_quadratic": 16
+          },
+          "event_inputs": {
+            "regular_quadratic": 4,
+            "seed_discriminant_split": 0,
+            "preparation_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": []
+        }
+      }
+    },
+    "small": {
+      "total": 48,
+      "eligible_inputs": 11,
+      "trials_per_source": 44,
+      "streams": {
+        "minus_5": {
+          "cpu_seconds": 0.2397180000000002,
+          "event_trials": {
+            "any_split": 25,
+            "five_torsion_split": 11,
+            "regular_quadratic": 28,
+            "scalar_stability_split": 4,
+            "preparation_split": 13,
+            "seed_discriminant_split": 1
+          },
+          "event_inputs": {
+            "any_split": 7,
+            "five_torsion_split": 3,
+            "regular_quadratic": 7,
+            "scalar_stability_split": 2,
+            "preparation_split": 4,
+            "seed_discriminant_split": 1,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": [
+            {
+              "label": "small-3",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-3",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-3",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-3",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "seed_discriminant_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-25",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-25",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            }
+          ]
+        },
+        "minus_1": {
+          "cpu_seconds": 0.24434699999999995,
+          "event_trials": {
+            "any_split": 30,
+            "preparation_split": 18,
+            "five_torsion_split": 10,
+            "regular_quadratic": 24,
+            "order_five_every_component": 2,
+            "order_five_section_split": 2,
+            "scalar_stability_split": 4,
+            "order_five_both_scalar": 1,
+            "order_five_both_scalar_section_split": 1,
+            "section_only_trial": 1
+          },
+          "event_inputs": {
+            "any_split": 9,
+            "preparation_split": 8,
+            "five_torsion_split": 5,
+            "regular_quadratic": 9,
+            "order_five_every_component": 1,
+            "order_five_section_split": 1,
+            "scalar_stability_split": 3,
+            "order_five_both_scalar": 1,
+            "order_five_both_scalar_section_split": 1,
+            "section_only_trial": 1,
+            "seed_discriminant_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": [
+            {
+              "label": "small-3",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-3",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-3",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "order_five_every_component",
+                "order_five_section_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "order_five_both_scalar",
+                "order_five_both_scalar_section_split",
+                "order_five_every_component",
+                "order_five_section_split",
+                "regular_quadratic",
+                "section_only_trial"
+              ]
+            },
+            {
+              "label": "small-4",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-10",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-12",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-12",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-12",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-12",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-21",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-23",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-25",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-25",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-25",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-28",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-28",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "small-28",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic",
+                "scalar_stability_split"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            },
+            {
+              "label": "small-46",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "five_torsion_split",
+                "regular_quadratic"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "sanity": {
+      "total": 1,
+      "eligible_inputs": 1,
+      "trials_per_source": 4,
+      "streams": {
+        "minus_5": {
+          "cpu_seconds": 0.015019000000000032,
+          "event_trials": {
+            "any_split": 4,
+            "preparation_split": 3,
+            "order_five_both_scalar": 1,
+            "order_five_both_scalar_section_split": 1,
+            "order_five_every_component": 1,
+            "order_five_section_split": 1,
+            "regular_quadratic": 1,
+            "section_only_trial": 1
+          },
+          "event_inputs": {
+            "any_split": 1,
+            "preparation_split": 1,
+            "order_five_both_scalar": 1,
+            "order_five_both_scalar_section_split": 1,
+            "order_five_every_component": 1,
+            "order_five_section_split": 1,
+            "regular_quadratic": 1,
+            "section_only_trial": 1,
+            "seed_discriminant_split": 0,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": [
+            {
+              "label": "247",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "order_five_both_scalar",
+                "order_five_both_scalar_section_split",
+                "order_five_every_component",
+                "order_five_section_split",
+                "regular_quadratic",
+                "section_only_trial"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            }
+          ]
+        },
+        "minus_1": {
+          "cpu_seconds": 0.008070999999999967,
+          "event_trials": {
+            "any_split": 4,
+            "preparation_split": 2,
+            "seed_discriminant_split": 2
+          },
+          "event_inputs": {
+            "any_split": 1,
+            "preparation_split": 1,
+            "seed_discriminant_split": 1,
+            "projective_chart_split": 0,
+            "doubling_split": 0,
+            "restart_split": 0,
+            "five_torsion_split": 0,
+            "scalar_stability_split": 0
+          },
+          "section_exclusive_input_labels": [],
+          "records": [
+            {
+              "label": "247",
+              "seed": 0,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 1,
+              "flags": [
+                "any_split",
+                "preparation_split"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 2,
+              "flags": [
+                "any_split",
+                "seed_discriminant_split"
+              ]
+            },
+            {
+              "label": "247",
+              "seed": 3,
+              "flags": [
+                "any_split",
+                "seed_discriminant_split"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

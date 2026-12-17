@@ -1,0 +1,5 @@
+# Frozen diagonal differential sections
+
+Write the two elliptic curves as y²=(1−2x)(1+x)(1+x+x²) and z²=(1−2x)(1−x)(1−x+x²). On the section with the two abscissas equal, (yz/(1−2x))²=1−x⁶. Substitute x=u/(1−cu) in all three covers. For a degree 2g+2 polynomial Q with constant 1, compute the coefficients of 1/sqrt((1−cu)^(2g+2)Q(u/(1−cu))) at exponents iN−j for 1≤i,j≤g. Reduce the determinant to two coefficients modulo N and take their joint gcd with N. Use both separate elliptic curves and the normalized genus-two section for every input and arc.
+
+Use the first 24 mixed, 8 both-1 and 8 both-5 products for primes 11 through 89 classified mod 6, balanced within a factor two and ordered by SHA256(tensor-diagonal-cartier/v1/decimal modulus). Search c=0, c=1 and the two ordinary quadratic arc draws specified in the earlier formal-section protocol. No factors are supplied to the coefficient solver. A fourth observable on these same moduli is the univariate quartic (1−cu)^4+4u^4. Evaluate that scalar also on the 40 original mod-4 controls. Keep both full per-input results and caps. The expensive high-degree computation is reserved for the small controls.

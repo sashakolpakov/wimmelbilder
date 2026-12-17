@@ -1,0 +1,960 @@
+{
+  "input_sha256": "82ac2de1b9a510b95b4d4e680f31510f2e039265eaec0f39dfe10b6f9bc8aa01",
+  "fresh_sha256": "a329bea19bfb53f9b4a084eb4e0f68e9d977978c640f50b83e9724c0f3decc06",
+  "fresh_freeze_sha256": "c2762a610beb95594e5ef5bcf0e61d3465ba6dcca40c3b6dcad0bc683bf5fbf5",
+  "fresh_cohort_overlap": {
+    "fixed_only": 5,
+    "shared": 11,
+    "interpolated_only": 5,
+    "neither": 3
+  },
+  "fresh_first_stages": {
+    "fixed": {
+      "arity 5": 3,
+      "right partial sums": 4,
+      "clock": 2,
+      "arity 4": 4,
+      "left partial sums": 1,
+      "exhausted": 8,
+      "arity 3": 2
+    },
+    "interpolated": {
+      "exhausted": 8,
+      "arity 4": 6,
+      "clock": 1,
+      "arity 5": 2,
+      "right partial sums": 3,
+      "arity 3": 4
+    }
+  },
+  "fresh_cpu": {
+    "fixed": 1.427782,
+    "interpolated": 1.5477010000000002
+  },
+  "pari_signed_sections": [
+    {
+      "label": "holdout-2",
+      "n": 80265083099992841,
+      "g": 277631129,
+      "address": [
+        6,
+        0,
+        10,
+        0,
+        5
+      ],
+      "curve_orders": [
+        277648720,
+        289107584
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "holdout-3",
+      "n": 684367264756166479,
+      "g": 898981687,
+      "address": [
+        7,
+        11,
+        3,
+        8,
+        16
+      ],
+      "curve_orders": [
+        898981688,
+        761298320
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "holdout-4",
+      "n": 2463110857548589447,
+      "g": 1394462639,
+      "address": [
+        11,
+        0,
+        1,
+        9,
+        16
+      ],
+      "curve_orders": [
+        1394462640,
+        1766369680
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "holdout-6",
+      "n": 23357005768858810759,
+      "g": 4377696709,
+      "address": [
+        6,
+        0,
+        1,
+        13,
+        9
+      ],
+      "curve_orders": [
+        4377688040,
+        5335455452
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "holdout-7",
+      "n": 151614831070871859667,
+      "g": 9666392129,
+      "address": [
+        4,
+        5,
+        4,
+        9,
+        8
+      ],
+      "curve_orders": [
+        9666205760,
+        15684738324
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "holdout-9",
+      "n": 53897032078172141,
+      "g": 246799181,
+      "address": [
+        1,
+        0,
+        9,
+        3,
+        12
+      ],
+      "curve_orders": [
+        246769652,
+        218405072
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "fresh",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-31-1",
+      "n": 2210437884169125271,
+      "g": 1213406647,
+      "address": [
+        0,
+        5,
+        9,
+        0,
+        11
+      ],
+      "curve_orders": [
+        1213406648,
+        1821752388
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-33-1",
+      "n": 39689970255236268689,
+      "g": 7077953429,
+      "address": [
+        12,
+        7,
+        8,
+        12,
+        2
+      ],
+      "curve_orders": [
+        7078099784,
+        5607403892
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-35-0",
+      "n": 1007285298761849318767,
+      "g": 30688379213,
+      "address": [
+        6,
+        8,
+        10,
+        9,
+        1
+      ],
+      "curve_orders": [
+        30688216648,
+        32823020460
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-35-1",
+      "n": 448623041496837978209,
+      "g": 19894809761,
+      "address": [
+        8,
+        15,
+        0,
+        3,
+        0
+      ],
+      "curve_orders": [
+        19894982224,
+        22549971844
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-35-3",
+      "n": 623035605909126441509,
+      "g": 21968252627,
+      "address": [
+        0,
+        1,
+        0,
+        15,
+        6
+      ],
+      "curve_orders": [
+        21968252628,
+        28360726568
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "new-37-2",
+      "n": 10967061267457223434061,
+      "g": 96636603233,
+      "address": [
+        3,
+        0,
+        6,
+        6,
+        8
+      ],
+      "curve_orders": [
+        96636828160,
+        113488288820
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "new",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-27-0",
+      "n": 11368657983923407,
+      "g": 133615109,
+      "address": [
+        5,
+        8,
+        5,
+        12,
+        1
+      ],
+      "curve_orders": [
+        133634120,
+        85085124
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-29-0",
+      "n": 237935924878322557,
+      "g": 443199689,
+      "address": [
+        8,
+        14,
+        4,
+        3,
+        10
+      ],
+      "curve_orders": [
+        443238560,
+        536905480
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-29-1",
+      "n": 185752132593435347,
+      "g": 350756521,
+      "address": [
+        8,
+        0,
+        6,
+        6,
+        9
+      ],
+      "curve_orders": [
+        350770052,
+        529575708
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-31-1",
+      "n": 3938582004900722273,
+      "g": 1889148887,
+      "address": [
+        7,
+        0,
+        14,
+        0,
+        8
+      ],
+      "curve_orders": [
+        1889148888,
+        2084844680
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-33-0",
+      "n": 44361337750709832623,
+      "g": 5292586627,
+      "address": [
+        0,
+        2,
+        15,
+        4,
+        0
+      ],
+      "curve_orders": [
+        5292586628,
+        8381713064
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-33-1",
+      "n": 26636389740830072989,
+      "g": 6111994321,
+      "address": [
+        15,
+        0,
+        13,
+        2,
+        13
+      ],
+      "curve_orders": [
+        6111939200,
+        4358004520
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-33-2",
+      "n": 29450801226687863597,
+      "g": 4596847693,
+      "address": [
+        11,
+        0,
+        9,
+        2,
+        9
+      ],
+      "curve_orders": [
+        4596982100,
+        6406612340
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-35-2",
+      "n": 623397921765104091941,
+      "g": 27957114037,
+      "address": [
+        0,
+        5,
+        8,
+        4,
+        4
+      ],
+      "curve_orders": [
+        27957367080,
+        22298066048
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-41-1",
+      "n": 3972729208182074730400831,
+      "g": 1916894055287,
+      "address": [
+        5,
+        10,
+        6,
+        3,
+        3
+      ],
+      "curve_orders": [
+        1916894055288,
+        2072480854160
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "fixed"
+    },
+    {
+      "label": "unseen-27-1",
+      "n": 10131289640434427,
+      "g": 98369329,
+      "address": [
+        2,
+        14,
+        0,
+        2,
+        9
+      ],
+      "curve_orders": [
+        98367460,
+        102980639
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-29-0",
+      "n": 237935924878322557,
+      "g": 443199689,
+      "address": [
+        11,
+        10,
+        8,
+        16,
+        9
+      ],
+      "curve_orders": [
+        443212234,
+        536898543
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-29-2",
+      "n": 132088334829114233,
+      "g": 383084497,
+      "address": [
+        0,
+        5,
+        0,
+        3,
+        11
+      ],
+      "curve_orders": [
+        383074760,
+        344784421
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-31-0",
+      "n": 3660490888698659447,
+      "g": 1820792093,
+      "address": [
+        4,
+        0,
+        12,
+        1,
+        16
+      ],
+      "curve_orders": [
+        1820710380,
+        2010348414
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-31-1",
+      "n": 3938582004900722273,
+      "g": 1889148887,
+      "address": [
+        3,
+        16,
+        0,
+        4,
+        0
+      ],
+      "curve_orders": [
+        1889078016,
+        2084880280
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-31-2",
+      "n": 2480846988480472607,
+      "g": 1906370329,
+      "address": [
+        6,
+        0,
+        0,
+        12,
+        11
+      ],
+      "curve_orders": [
+        1906372801,
+        1301357564
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-33-1",
+      "n": 26636389740830072989,
+      "g": 4358052109,
+      "address": [
+        6,
+        0,
+        2,
+        7,
+        0
+      ],
+      "curve_orders": [
+        4358129009,
+        6111960984
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-33-2",
+      "n": 29450801226687863597,
+      "g": 4596847693,
+      "address": [
+        2,
+        15,
+        10,
+        0,
+        15
+      ],
+      "curve_orders": [
+        4596732298,
+        6406697637
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-35-1",
+      "n": 679498552844162067109,
+      "g": 22434237877,
+      "address": [
+        10,
+        6,
+        9,
+        0,
+        10
+      ],
+      "curve_orders": [
+        22434213824,
+        30288375289
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-37-1",
+      "n": 9196772993623550170421,
+      "g": 83409848699,
+      "address": [
+        15,
+        8,
+        14,
+        16,
+        0
+      ],
+      "curve_orders": [
+        83410270830,
+        110259856251
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-37-2",
+      "n": 10496401275814777180073,
+      "g": 91802032321,
+      "address": [
+        2,
+        11,
+        14,
+        15,
+        10
+      ],
+      "curve_orders": [
+        91802104877,
+        114336928004
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    },
+    {
+      "label": "unseen-41-0",
+      "n": 2559670105072824419370983,
+      "g": 1194122808049,
+      "address": [
+        16,
+        12,
+        2,
+        0,
+        11
+      ],
+      "curve_orders": [
+        1194120822180,
+        2143557465527
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "family": "unseen",
+      "policy": "interpolated"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Frozen local-section experiment
+
+On y²=x³−x use t=−x/y and the input section t=U/(1−cU). Extract the coefficient of U^N in the multiplication-by-N formal series. Use c=0, 1 and two quadratic arcs. For each quadratic arc sample D,c0,c1 from the public prescribed-row SHAKE ticket function with tags formal/arcs/{i}/D, formal/arcs/{i}/c0 and formal/arcs/{i}/c1 at i=0,1, and set c=c0+c1 s in s²=D. Compute gcd(N,real,imag). Record additionally the first nonzero coefficient of the untransformed series and its gcd. All entries and costs, including failures, are retained.
+
+Use 24 distinct balanced mixed products of primes in [7,79], plus eight ordinary/ordinary and eight supersingular/supersingular controls. Require the two primes to differ by at most a factor two. Choose the first products per class in lexicographic SHA256(formal-section-1/decimal modulus) order. The blind program opens only the table of labels and moduli. For each larger cohort of 28, at degree 32 certify whether all coefficients vanish using gcd(N,32!). Record the complexity and storage for the requested degree-N extraction separately.

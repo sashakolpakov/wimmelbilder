@@ -1,0 +1,3232 @@
+{
+ "known": {
+  "inputs": 28,
+  "total_cpu_s": 35.2919,
+  "counts": {},
+  "proper_occurrences": {},
+  "verified": [],
+  "sha256": "ad65750b888c8cc21d9c042a37c24c204be592ee757d387bbb23c6485cbdb307"
+ },
+ "hard": {
+  "inputs": 28,
+  "total_cpu_s": 178.6955,
+  "counts": {},
+  "proper_occurrences": {},
+  "verified": [],
+  "sha256": "fd2c524ec5c45dc084c3ebb6eadf202aa8108c40c9b73b28a69f63a3b09c32db"
+ },
+ "ordinary": {
+  "inputs": 96,
+  "total_cpu_s": 74.3794,
+  "counts": {
+   "any": 1,
+   "order 1": 1,
+   "order 3": 1
+  },
+  "proper_occurrences": {
+   "coefficient-1": 1,
+   "cayley": 1
+  },
+  "verified": [
+   {
+    "id": "b12-01",
+    "n": "10240189",
+    "orders": [
+     1,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "2887",
+      "cofactor": "3547"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "3547",
+      "cofactor": "2887"
+     }
+    ]
+   }
+  ],
+  "sha256": "f8f961af8c7bb6da1d38fdf1b104310bd9d1daa49439c8b7349ed75aa144bd68"
+ },
+ "balanced-holdout": {
+  "inputs": 28,
+  "total_cpu_s": 175.1373,
+  "counts": {},
+  "proper_occurrences": {},
+  "verified": [],
+  "sha256": "038bdeebd5ba77ca319524eea2b0d5351a3b5025cb020112610dede76302be25"
+ },
+ "small": {
+  "inputs": 128,
+  "total_cpu_s": 1.6218,
+  "counts": {
+   "any": 96,
+   "order 1": 67,
+   "order 2": 54,
+   "order 4": 27,
+   "four and lower": 22,
+   "order 3": 27,
+   "four only": 5,
+   "whole-modulus cells": 1
+  },
+  "proper_occurrences": {
+   "coefficient-1": 36,
+   "pair-det3": 48,
+   "pair-mixed-det2": 50,
+   "flatten-01": 11,
+   "flatten-02": 9,
+   "coefficient-2": 39,
+   "cayley": 35,
+   "coefficient-0": 39,
+   "schlafli": 9,
+   "flatten-03": 7
+  },
+  "verified": [
+   {
+    "id": "c8-00",
+    "n": "50429",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 1,
+      "g": "239",
+      "cofactor": "211"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 4,
+      "g": "211",
+      "cofactor": "239"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "239",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-01",
+    "n": "35611",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 1,
+      "g": "149",
+      "cofactor": "239"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 1,
+      "g": "149",
+      "cofactor": "239"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 4,
+      "g": "239",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-02",
+    "n": "49163",
+    "orders": [
+     1,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 0,
+      "g": "211",
+      "cofactor": "233"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 3,
+      "g": "211",
+      "cofactor": "233"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 7,
+      "g": "211",
+      "cofactor": "233"
+     }
+    ]
+   },
+   {
+    "id": "c8-03",
+    "n": "31243",
+    "orders": [
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "199",
+      "cofactor": "157"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 2,
+      "g": "157",
+      "cofactor": "199"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 4,
+      "g": "157",
+      "cofactor": "199"
+     }
+    ]
+   },
+   {
+    "id": "c8-04",
+    "n": "30523",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 6,
+      "g": "131",
+      "cofactor": "233"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 1,
+      "g": "233",
+      "cofactor": "131"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "233"
+     }
+    ]
+   },
+   {
+    "id": "c8-05",
+    "n": "42593",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 0,
+      "g": "223",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-06",
+    "n": "45571",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "199",
+      "cofactor": "229"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "229",
+      "cofactor": "199"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "229",
+      "cofactor": "199"
+     }
+    ]
+   },
+   {
+    "id": "c8-07",
+    "n": "37399",
+    "orders": [
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "149",
+      "cofactor": "251"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 5,
+      "g": "149",
+      "cofactor": "251"
+     }
+    ]
+   },
+   {
+    "id": "c8-08",
+    "n": "43423",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "251"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "251"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "251",
+      "cofactor": "173"
+     }
+    ]
+   },
+   {
+    "id": "c8-09",
+    "n": "28757",
+    "orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 2,
+      "g": "149",
+      "cofactor": "193"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "193",
+      "cofactor": "149"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "193",
+      "cofactor": "149"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "193",
+      "cofactor": "149"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "193",
+      "cofactor": "149"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 7,
+      "g": "149",
+      "cofactor": "193"
+     }
+    ]
+   },
+   {
+    "id": "c8-10",
+    "n": "26167",
+    "orders": [
+     1,
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "191"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 3,
+      "g": "191",
+      "cofactor": "137"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "191",
+      "cofactor": "137"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 4,
+      "g": "137",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-11",
+    "n": "51959",
+    "orders": [
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 4,
+      "g": "233",
+      "cofactor": "223"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 3,
+      "g": "233",
+      "cofactor": "223"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 0,
+      "g": "233",
+      "cofactor": "223"
+     }
+    ]
+   },
+   {
+    "id": "c8-12",
+    "n": "37837",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 6,
+      "g": "157",
+      "cofactor": "241"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 2,
+      "g": "241",
+      "cofactor": "157"
+     }
+    ]
+   },
+   {
+    "id": "c8-13",
+    "n": "29987",
+    "orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 4,
+      "g": "191",
+      "cofactor": "157"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 3,
+      "g": "157",
+      "cofactor": "191"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 6,
+      "g": "191",
+      "cofactor": "157"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 4,
+      "g": "157",
+      "cofactor": "191"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 4,
+      "g": "157",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-14",
+    "n": "28841",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "151",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-15",
+    "n": "22879",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 2,
+      "g": "137",
+      "cofactor": "167"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "137",
+      "cofactor": "167"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "137",
+      "cofactor": "167"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "167",
+      "cofactor": "137"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "137",
+      "cofactor": "167"
+     }
+    ]
+   },
+   {
+    "id": "c8-16",
+    "n": "20413",
+    "orders": [
+     1,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 4,
+      "g": "149",
+      "cofactor": "137"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "137",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-17",
+    "n": "25777",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 0,
+      "g": "149",
+      "cofactor": "173"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "149",
+      "cofactor": "173"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "173",
+      "cofactor": "149"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 6,
+      "g": "173",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-18",
+    "n": "47897",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "227",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-19",
+    "n": "41347",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-2",
+      "offset": 0,
+      "g": "239",
+      "cofactor": "173"
+     },
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 4,
+      "g": "239",
+      "cofactor": "173"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "173",
+      "cofactor": "239"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "173",
+      "cofactor": "239"
+     }
+    ]
+   },
+   {
+    "id": "c8-20",
+    "n": "23393",
+    "orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "149",
+      "cofactor": "157"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "157",
+      "cofactor": "149"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "157",
+      "cofactor": "149"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "149",
+      "cofactor": "157"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 1,
+      "g": "157",
+      "cofactor": "149"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 2,
+      "g": "157",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-23",
+    "n": "31313",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "181",
+      "cofactor": "173"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "181",
+      "cofactor": "173"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 4,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 0,
+      "g": "181",
+      "cofactor": "173"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 4,
+      "g": "173",
+      "cofactor": "181"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "173",
+      "cofactor": "181"
+     }
+    ]
+   },
+   {
+    "id": "c8-24",
+    "n": "35621",
+    "orders": [
+     1,
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 3,
+      "g": "179",
+      "cofactor": "199"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "179",
+      "cofactor": "199"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "199",
+      "cofactor": "179"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "199",
+      "cofactor": "179"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 5,
+      "g": "179",
+      "cofactor": "199"
+     }
+    ]
+   },
+   {
+    "id": "c8-25",
+    "n": "33127",
+    "orders": [
+     1,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 5,
+      "g": "157",
+      "cofactor": "211"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "157",
+      "cofactor": "211"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "211",
+      "cofactor": "157"
+     }
+    ]
+   },
+   {
+    "id": "c8-26",
+    "n": "34189",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 6,
+      "g": "179",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-27",
+    "n": "34889",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "139",
+      "cofactor": "251"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "139",
+      "cofactor": "251"
+     }
+    ]
+   },
+   {
+    "id": "c8-28",
+    "n": "23701",
+    "orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 2,
+      "g": "137",
+      "cofactor": "173"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "137",
+      "cofactor": "173"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "137",
+      "cofactor": "173"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "137"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 6,
+      "g": "173",
+      "cofactor": "137"
+     }
+    ]
+   },
+   {
+    "id": "c8-29",
+    "n": "27641",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "211",
+      "cofactor": "131"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 2,
+      "g": "211",
+      "cofactor": "131"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 3,
+      "g": "211",
+      "cofactor": "131"
+     }
+    ]
+   },
+   {
+    "id": "c8-30",
+    "n": "37523",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "239",
+      "cofactor": "157"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "157",
+      "cofactor": "239"
+     }
+    ]
+   },
+   {
+    "id": "c8-31",
+    "n": "34387",
+    "orders": [
+     1,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "137",
+      "cofactor": "251"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "251"
+     }
+    ]
+   },
+   {
+    "id": "c8-32",
+    "n": "38021",
+    "orders": [
+     1,
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "0",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "0",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "193",
+      "cofactor": "197"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "193",
+      "cofactor": "197"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 4,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 4,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "197",
+      "cofactor": "193"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 0,
+      "g": "193",
+      "cofactor": "197"
+     }
+    ]
+   },
+   {
+    "id": "c8-33",
+    "n": "43357",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 6,
+      "g": "191",
+      "cofactor": "227"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "227",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-34",
+    "n": "49447",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 2,
+      "g": "251",
+      "cofactor": "197"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "197",
+      "cofactor": "251"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "251",
+      "cofactor": "197"
+     }
+    ]
+   },
+   {
+    "id": "c8-35",
+    "n": "45649",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 5,
+      "g": "191",
+      "cofactor": "239"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "239",
+      "cofactor": "191"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "239",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-36",
+    "n": "17947",
+    "orders": [
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "131",
+      "cofactor": "137"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "131",
+      "cofactor": "137"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "131",
+      "cofactor": "137"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "131",
+      "cofactor": "137"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "131",
+      "cofactor": "137"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "137"
+     }
+    ]
+   },
+   {
+    "id": "c8-37",
+    "n": "47053",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "223",
+      "cofactor": "211"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "223",
+      "cofactor": "211"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "223",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-38",
+    "n": "52961",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 0,
+      "g": "211",
+      "cofactor": "251"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 0,
+      "g": "211",
+      "cofactor": "251"
+     }
+    ]
+   },
+   {
+    "id": "c8-39",
+    "n": "21509",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "157",
+      "cofactor": "137"
+     }
+    ]
+   },
+   {
+    "id": "c8-40",
+    "n": "39283",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 2,
+      "g": "163",
+      "cofactor": "241"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "163",
+      "cofactor": "241"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "163",
+      "cofactor": "241"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "241",
+      "cofactor": "163"
+     }
+    ]
+   },
+   {
+    "id": "c8-41",
+    "n": "35909",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 3,
+      "g": "149",
+      "cofactor": "241"
+     }
+    ]
+   },
+   {
+    "id": "c8-42",
+    "n": "24883",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 0,
+      "g": "149",
+      "cofactor": "167"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "149",
+      "cofactor": "167"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "149",
+      "cofactor": "167"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "149",
+      "cofactor": "167"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "167",
+      "cofactor": "149"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 7,
+      "g": "167",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-43",
+    "n": "39917",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 5,
+      "g": "223",
+      "cofactor": "179"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 5,
+      "g": "223",
+      "cofactor": "179"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "179",
+      "cofactor": "223"
+     }
+    ]
+   },
+   {
+    "id": "c8-44",
+    "n": "18209",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 6,
+      "g": "131",
+      "cofactor": "139"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "139",
+      "cofactor": "131"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "139",
+      "cofactor": "131"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "139"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "139"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "139",
+      "cofactor": "131"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "139"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "139"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 3,
+      "g": "139",
+      "cofactor": "131"
+     }
+    ]
+   },
+   {
+    "id": "c8-45",
+    "n": "41567",
+    "orders": [
+     1,
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 1,
+      "g": "197",
+      "cofactor": "211"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "197",
+      "cofactor": "211"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "211",
+      "cofactor": "197"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 5,
+      "g": "197",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-46",
+    "n": "42781",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 3,
+      "g": "179",
+      "cofactor": "239"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 6,
+      "g": "239",
+      "cofactor": "179"
+     }
+    ]
+   },
+   {
+    "id": "c8-47",
+    "n": "21353",
+    "orders": [
+     1,
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "131",
+      "cofactor": "163"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 6,
+      "g": "131",
+      "cofactor": "163"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "131",
+      "cofactor": "163"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 3,
+      "g": "163",
+      "cofactor": "131"
+     }
+    ]
+   },
+   {
+    "id": "c8-48",
+    "n": "28459",
+    "orders": [
+     1,
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 2,
+      "g": "191",
+      "cofactor": "149"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "191",
+      "cofactor": "149"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "149",
+      "cofactor": "191"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "149",
+      "cofactor": "191"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "191",
+      "cofactor": "149"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 1,
+      "g": "149",
+      "cofactor": "191"
+     }
+    ]
+   },
+   {
+    "id": "c8-49",
+    "n": "40633",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-2",
+      "offset": 1,
+      "g": "179",
+      "cofactor": "227"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "179",
+      "cofactor": "227"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 5,
+      "g": "179",
+      "cofactor": "227"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 3,
+      "g": "179",
+      "cofactor": "227"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "227",
+      "cofactor": "179"
+     }
+    ]
+   },
+   {
+    "id": "c8-50",
+    "n": "35263",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 4,
+      "g": "179",
+      "cofactor": "197"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 7,
+      "g": "197",
+      "cofactor": "179"
+     }
+    ]
+   },
+   {
+    "id": "c8-51",
+    "n": "34081",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 4,
+      "g": "173",
+      "cofactor": "197"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 2,
+      "g": "173",
+      "cofactor": "197"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "173",
+      "cofactor": "197"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 1,
+      "g": "197",
+      "cofactor": "173"
+     }
+    ]
+   },
+   {
+    "id": "c8-52",
+    "n": "32437",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 6,
+      "g": "163",
+      "cofactor": "199"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 5,
+      "g": "163",
+      "cofactor": "199"
+     }
+    ]
+   },
+   {
+    "id": "c8-53",
+    "n": "34393",
+    "orders": [
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "163",
+      "cofactor": "211"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 0,
+      "g": "163",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-54",
+    "n": "37769",
+    "orders": [
+     2,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "179",
+      "cofactor": "211"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 3,
+      "g": "179",
+      "cofactor": "211"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 7,
+      "g": "179",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-55",
+    "n": "29651",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "149",
+      "cofactor": "199"
+     }
+    ]
+   },
+   {
+    "id": "c8-56",
+    "n": "35639",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 2,
+      "g": "227",
+      "cofactor": "157"
+     }
+    ]
+   },
+   {
+    "id": "c8-57",
+    "n": "43931",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "223",
+      "cofactor": "197"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 0,
+      "g": "197",
+      "cofactor": "223"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "197",
+      "cofactor": "223"
+     }
+    ]
+   },
+   {
+    "id": "c8-58",
+    "n": "55973",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 2,
+      "g": "223",
+      "cofactor": "251"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 6,
+      "g": "251",
+      "cofactor": "223"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 0,
+      "g": "251",
+      "cofactor": "223"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-mixed-det2",
+      "offset": 7,
+      "g": "223",
+      "cofactor": "251"
+     }
+    ]
+   },
+   {
+    "id": "c8-59",
+    "n": "40301",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "191",
+      "cofactor": "211"
+     }
+    ]
+   },
+   {
+    "id": "c8-60",
+    "n": "38579",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 0,
+      "g": "223",
+      "cofactor": "173"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 0,
+      "g": "173",
+      "cofactor": "223"
+     },
+     {
+      "axes": "02",
+      "probe": "pair-mixed-det2",
+      "offset": 4,
+      "g": "223",
+      "cofactor": "173"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "223",
+      "cofactor": "173"
+     }
+    ]
+   },
+   {
+    "id": "c8-61",
+    "n": "19043",
+    "orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "139",
+      "cofactor": "137"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "139",
+      "cofactor": "137"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 0,
+      "g": "137",
+      "cofactor": "139"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 1,
+      "g": "137",
+      "cofactor": "139"
+     }
+    ]
+   },
+   {
+    "id": "c8-62",
+    "n": "34717",
+    "orders": [
+     1,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "233",
+      "cofactor": "149"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 5,
+      "g": "233",
+      "cofactor": "149"
+     }
+    ]
+   },
+   {
+    "id": "c8-63",
+    "n": "36503",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 7,
+      "g": "173",
+      "cofactor": "211"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 2,
+      "g": "211",
+      "cofactor": "173"
+     }
+    ]
+   },
+   {
+    "id": "c10-01",
+    "n": "886139",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 4,
+      "g": "907",
+      "cofactor": "977"
+     }
+    ]
+   },
+   {
+    "id": "c10-02",
+    "n": "350027",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 5,
+      "g": "541",
+      "cofactor": "647"
+     }
+    ]
+   },
+   {
+    "id": "c10-04",
+    "n": "416029",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "013",
+      "probe": "cayley",
+      "offset": 1,
+      "g": "769",
+      "cofactor": "541"
+     },
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 0,
+      "g": "769",
+      "cofactor": "541"
+     }
+    ]
+   },
+   {
+    "id": "c10-05",
+    "n": "390457",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "701",
+      "cofactor": "557"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "701",
+      "cofactor": "557"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "701",
+      "cofactor": "557"
+     }
+    ]
+   },
+   {
+    "id": "c10-06",
+    "n": "861103",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 7,
+      "g": "937",
+      "cofactor": "919"
+     }
+    ]
+   },
+   {
+    "id": "c10-07",
+    "n": "617621",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 1,
+      "g": "859",
+      "cofactor": "719"
+     }
+    ]
+   },
+   {
+    "id": "c10-08",
+    "n": "588983",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 1,
+      "g": "739",
+      "cofactor": "797"
+     },
+     {
+      "axes": "12",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "797",
+      "cofactor": "739"
+     }
+    ]
+   },
+   {
+    "id": "c10-10",
+    "n": "333961",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "641",
+      "cofactor": "521"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 1,
+      "g": "521",
+      "cofactor": "641"
+     }
+    ]
+   },
+   {
+    "id": "c10-12",
+    "n": "799261",
+    "orders": [
+     2,
+     3
+    ],
+    "factors": [
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "937",
+      "cofactor": "853"
+     },
+     {
+      "axes": "012",
+      "probe": "cayley",
+      "offset": 4,
+      "g": "937",
+      "cofactor": "853"
+     }
+    ]
+   },
+   {
+    "id": "c10-13",
+    "n": "630563",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 7,
+      "g": "719",
+      "cofactor": "877"
+     }
+    ]
+   },
+   {
+    "id": "c10-14",
+    "n": "485449",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "587",
+      "cofactor": "827"
+     },
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 6,
+      "g": "587",
+      "cofactor": "827"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 6,
+      "g": "827",
+      "cofactor": "587"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "827",
+      "cofactor": "587"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "827",
+      "cofactor": "587"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "827",
+      "cofactor": "587"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 1,
+      "g": "587",
+      "cofactor": "827"
+     }
+    ]
+   },
+   {
+    "id": "c10-17",
+    "n": "551891",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 1,
+      "g": "647",
+      "cofactor": "853"
+     }
+    ]
+   },
+   {
+    "id": "c10-18",
+    "n": "646127",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "02",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "787",
+      "cofactor": "821"
+     },
+     {
+      "axes": "03",
+      "probe": "pair-det3",
+      "offset": 1,
+      "g": "821",
+      "cofactor": "787"
+     }
+    ]
+   },
+   {
+    "id": "c10-20",
+    "n": "555641",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "023",
+      "probe": "cayley",
+      "offset": 4,
+      "g": "937",
+      "cofactor": "593"
+     }
+    ]
+   },
+   {
+    "id": "c10-24",
+    "n": "625357",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-0",
+      "offset": 7,
+      "g": "773",
+      "cofactor": "809"
+     }
+    ]
+   },
+   {
+    "id": "c10-25",
+    "n": "492493",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "03",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "587",
+      "cofactor": "839"
+     }
+    ]
+   },
+   {
+    "id": "c10-28",
+    "n": "350627",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-1",
+      "offset": 1,
+      "g": "547",
+      "cofactor": "641"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-2",
+      "offset": 5,
+      "g": "641",
+      "cofactor": "547"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 7,
+      "g": "641",
+      "cofactor": "547"
+     }
+    ]
+   },
+   {
+    "id": "c10-29",
+    "n": "720667",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 5,
+      "g": "761",
+      "cofactor": "947"
+     }
+    ]
+   },
+   {
+    "id": "c10-30",
+    "n": "708811",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-0",
+      "offset": 6,
+      "g": "733",
+      "cofactor": "967"
+     },
+     {
+      "axes": "23",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "967",
+      "cofactor": "733"
+     }
+    ]
+   },
+   {
+    "id": "c10-33",
+    "n": "558487",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "0",
+      "probe": "coefficient-1",
+      "offset": 5,
+      "g": "547",
+      "cofactor": "1021"
+     }
+    ]
+   },
+   {
+    "id": "c10-36",
+    "n": "736139",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-0",
+      "offset": 5,
+      "g": "853",
+      "cofactor": "863"
+     }
+    ]
+   },
+   {
+    "id": "c10-37",
+    "n": "539377",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 0,
+      "g": "541",
+      "cofactor": "997"
+     }
+    ]
+   },
+   {
+    "id": "c10-39",
+    "n": "835781",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 2,
+      "g": "877",
+      "cofactor": "953"
+     }
+    ]
+   },
+   {
+    "id": "c10-40",
+    "n": "460363",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 2,
+      "g": "613",
+      "cofactor": "751"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 0,
+      "g": "751",
+      "cofactor": "613"
+     },
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 6,
+      "g": "751",
+      "cofactor": "613"
+     }
+    ]
+   },
+   {
+    "id": "c10-41",
+    "n": "553387",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "01",
+      "probe": "pair-det3",
+      "offset": 5,
+      "g": "877",
+      "cofactor": "631"
+     }
+    ]
+   },
+   {
+    "id": "c10-42",
+    "n": "650791",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 5,
+      "g": "967",
+      "cofactor": "673"
+     }
+    ]
+   },
+   {
+    "id": "c10-44",
+    "n": "610177",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 3,
+      "g": "967",
+      "cofactor": "631"
+     }
+    ]
+   },
+   {
+    "id": "c10-45",
+    "n": "538243",
+    "orders": [
+     1,
+     2
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "853",
+      "cofactor": "631"
+     },
+     {
+      "axes": "13",
+      "probe": "pair-det3",
+      "offset": 3,
+      "g": "853",
+      "cofactor": "631"
+     }
+    ]
+   },
+   {
+    "id": "c10-52",
+    "n": "684877",
+    "orders": [
+     1,
+     4
+    ],
+    "factors": [
+     {
+      "axes": "1",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "701",
+      "cofactor": "977"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 3,
+      "g": "701",
+      "cofactor": "977"
+     },
+     {
+      "axes": "1",
+      "probe": "coefficient-2",
+      "offset": 4,
+      "g": "701",
+      "cofactor": "977"
+     },
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 3,
+      "g": "701",
+      "cofactor": "977"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 4,
+      "g": "977",
+      "cofactor": "701"
+     }
+    ]
+   },
+   {
+    "id": "c10-54",
+    "n": "663847",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 3,
+      "g": "947",
+      "cofactor": "701"
+     }
+    ]
+   },
+   {
+    "id": "c10-55",
+    "n": "775459",
+    "orders": [
+     1
+    ],
+    "factors": [
+     {
+      "axes": "2",
+      "probe": "coefficient-0",
+      "offset": 3,
+      "g": "761",
+      "cofactor": "1019"
+     },
+     {
+      "axes": "3",
+      "probe": "coefficient-1",
+      "offset": 3,
+      "g": "761",
+      "cofactor": "1019"
+     }
+    ]
+   },
+   {
+    "id": "c10-58",
+    "n": "785539",
+    "orders": [
+     3
+    ],
+    "factors": [
+     {
+      "axes": "123",
+      "probe": "cayley",
+      "offset": 3,
+      "g": "809",
+      "cofactor": "971"
+     }
+    ]
+   },
+   {
+    "id": "c10-60",
+    "n": "481927",
+    "orders": [
+     2
+    ],
+    "factors": [
+     {
+      "axes": "01",
+      "probe": "pair-mixed-det2",
+      "offset": 1,
+      "g": "821",
+      "cofactor": "587"
+     }
+    ]
+   },
+   {
+    "id": "c10-61",
+    "n": "547531",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 7,
+      "g": "983",
+      "cofactor": "557"
+     }
+    ]
+   }
+  ],
+  "sha256": "66d54e9b09c45f2cfa397976d35b554ac165507c812f20df621976caa27145c2"
+ },
+ "planted": {
+  "inputs": 3,
+  "total_cpu_s": 10.2302,
+  "counts": {
+   "any": 3,
+   "order 4": 3,
+   "four only": 3
+  },
+  "proper_occurrences": {
+   "schlafli": 6,
+   "flatten-01": 6,
+   "flatten-02": 6,
+   "flatten-03": 6
+  },
+  "verified": [
+   {
+    "id": "w64",
+    "n": "46720760532636716670050392956778640884653796707008859610938972210154506919660492972448466789719534823271926693157396301464809287022237240423629",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 0,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 1,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 0,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 1,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 0,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 1,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 0,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 1,
+      "g": "10374733572392586043",
+      "cofactor": "4503321478728068440691869739574478545589663232173787009025784636308949529168860313486356856242186153616040732138801639108503"
+     }
+    ]
+   },
+   {
+    "id": "w128",
+    "n": "1950774348877962522369449853120451588978240850001586751142755727819293039731051807899746890422928628386280982013152509057103599647389001060081079985807671005556221065150018135923178265166836189106460984199675164300699196560801277390547849145319872095319138588107720259526207677966277145501",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 0,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 1,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 0,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 1,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 0,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 1,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 0,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 1,
+      "g": "287351556334012486549766074965203293003",
+      "cofactor": "6788807319388296992250540734003815327721142149144322729672397468701303274274610818192023600493185659631104148211207555651301228858932581336677261424837046536408882819113937073884552656016104901867795810997048621573780889762397394432163766508697738167"
+     }
+    ]
+   },
+   {
+    "id": "w192",
+    "n": "6190112471654766454449499062948794545975151141615763009544133863721617562300775845027606074121113685881151116819861706991459596381318528526867585946400192662583661448208370809992857470982650860944356725120494468155589410778171082864610273574553094973154268086792392168154376807904969615262790016182256743620837935628729290490747269991549859934651248515050939861062089827138808716192940475518042789754102332519227584164258728525913157",
+    "orders": [
+     4
+    ],
+    "factors": [
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 0,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "schlafli",
+      "offset": 1,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 0,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-01",
+      "offset": 1,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 0,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-02",
+      "offset": 1,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 0,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     },
+     {
+      "axes": "0123",
+      "probe": "flatten-03",
+      "offset": 1,
+      "g": "5225251274354263792364829089262307895828871900229055059543",
+      "cofactor": "1184653549971094958523191089091914093619377960534923441938561908384098887622601729079636919886777020084536616500829937641645075536661452492541980596163182219802030959129556585881560161928772841983957646982594536224954455211700900230728179345429755269046140544470629153401107039729750077542230992853837129919596596627758721295117035395917874407431353417831035113351805753288899"
+     }
+    ]
+   }
+  ],
+  "sha256": "356d3e75d450ae4a59b6d30ffee553ec4fe851946697a4b44cb6428e8b9e911f"
+ }
+}

@@ -1,0 +1,8 @@
+# Six-fibre affine-line section
+
+Use exactly the 870 items in the previous projective freeze, their two original numerical seeds, e=n,n² and the same wrong-seed and wrong-sheet arms. In the cubic algebra express A=2U^eV^e and B=U^(2e)+1 in the public power basis (1,X,X²). For the three different sheet pairs, test whether all affine points (B,A) are collinear, equivalently det[1 B A]=B1 A2−B2 A1. The discriminant guards of the earlier protocol ensure the Vandermonde is a unit. One numeric coefficient gcd suffices at each input. No field factorization, input-specific pivot, tuning or unreported repeat.
+
+Also record gcd(n,A1,A2), gcd(n,B1,B2) and gcd of all three 2-by-2 minors of A,B with n. These diagnose constant coordinates and lines through the origin. Setup, nuisance and comparator gcds are tallied independently. Within each output's split prime demand all three exclusions be units at that prime before claiming a nonconstant line of nonzero intercept. The intercept permits a genuinely larger equality than the two-fibre graph A=B or four-fibre equal ratios. A genuinely new input should also miss the previous linked exact graph and projective ratio, previously attempted one-fibre fixed/negated/inverted/conjugated returns, setup and rotated/swapped six-fibre comparators. Check the count and native line after the modulus-only seal.
+
+The prior eight prime Frobenius sanity rows and the first 48 larger ordinary generated products were excluded from the 870-item frozen repeat and stay outside this experiment. The local success probability of the generic nondegenerate collinearity condition heuristically costs one field equation even on an inert cubic. This is a rationale for the experiment, rather than a rate claim for these particular seeds.
+

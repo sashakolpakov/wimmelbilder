@@ -1,0 +1,44 @@
+{
+  "raw_sha256": "1e57e568aea3ae9332dc1638eedfe4b1f09667f4b075ba171c557ad78208dc7c",
+  "independent_sha256": "571203fd451b4c4ac15c622b6348f71c78b077ffa446d38d7c0c0782b1661558",
+  "summary": {
+    "known": {
+      "rows": 28,
+      "coefficients": 114688,
+      "determinants": 309,
+      "proper_divisions": 0,
+      "splits": 0,
+      "newton_cpu": 13.834038000000001,
+      "rational_replay_cpu": 1.6079780000000001
+    },
+    "matched": {
+      "rows": 28,
+      "coefficients": 114688,
+      "determinants": 319,
+      "proper_divisions": 0,
+      "splits": 0,
+      "newton_cpu": 75.381868,
+      "rational_replay_cpu": 3.379291999999999
+    },
+    "hard": {
+      "rows": 28,
+      "coefficients": 114688,
+      "determinants": 305,
+      "proper_divisions": 0,
+      "splits": 0,
+      "newton_cpu": 45.768649999999994,
+      "rational_replay_cpu": 3.4743170000000037
+    },
+    "holdout16": {
+      "rows": 16,
+      "coefficients": 65536,
+      "determinants": 177,
+      "proper_divisions": 1708,
+      "splits": 16,
+      "newton_cpu": 0.19823999999999842,
+      "rational_replay_cpu": 0.07600199999999546
+    }
+  },
+  "total_coefficients": 409600,
+  "total_determinants": 1110
+}

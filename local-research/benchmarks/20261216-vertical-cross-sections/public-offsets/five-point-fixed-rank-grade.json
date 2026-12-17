@@ -1,0 +1,520 @@
+{
+  "freeze_sha256": "fe6cb9fcca27d96a45455858a587a46c0b814339eb3aabe8705c34c485decc7e",
+  "rows_sha256": "82ac2de1b9a510b95b4d4e680f31510f2e039265eaec0f39dfe10b6f9bc8aa01",
+  "comparator_sha256": "c3d5d62e1a74b35e3f283139d1edd9ebeee8f1f1f9296aedb22916a913d24531",
+  "engineering_goal": "at least 12/28 actual hard proper divisors",
+  "scores": {
+    "solved": {
+      "cases": 28,
+      "fixed_hits": 0,
+      "interpolated_hits": 0,
+      "shared": 0,
+      "fixed_only": 0,
+      "interpolated_only": 0,
+      "neither": 28,
+      "fixed_cpu": 15.832816999999997,
+      "interpolated_cpu": 14.057883999999996,
+      "fixed_stages": {
+        "exhausted": 28
+      }
+    },
+    "hard": {
+      "cases": 28,
+      "fixed_hits": 0,
+      "interpolated_hits": 0,
+      "shared": 0,
+      "fixed_only": 0,
+      "interpolated_only": 0,
+      "neither": 28,
+      "fixed_cpu": 53.82904499999999,
+      "interpolated_cpu": 46.549026999999995,
+      "fixed_stages": {
+        "exhausted": 28
+      }
+    },
+    "matched": {
+      "cases": 28,
+      "fixed_hits": 0,
+      "interpolated_hits": 0,
+      "shared": 0,
+      "fixed_only": 0,
+      "interpolated_only": 0,
+      "neither": 28,
+      "fixed_cpu": 53.87724599999999,
+      "interpolated_cpu": 46.477372,
+      "fixed_stages": {
+        "exhausted": 28
+      }
+    },
+    "fresh": {
+      "cases": 12,
+      "fixed_hits": 11,
+      "interpolated_hits": 12,
+      "shared": 11,
+      "fixed_only": 0,
+      "interpolated_only": 1,
+      "neither": 0,
+      "fixed_cpu": 0.45537099999999997,
+      "interpolated_cpu": 0.29640999999999995,
+      "fixed_stages": {
+        "right partial sums": 3,
+        "clock": 2,
+        "arity 3": 1,
+        "arity 5": 2,
+        "arity 4": 3,
+        "exhausted": 1
+      }
+    },
+    "new": {
+      "cases": 24,
+      "fixed_hits": 17,
+      "interpolated_hits": 19,
+      "shared": 15,
+      "fixed_only": 2,
+      "interpolated_only": 4,
+      "neither": 3,
+      "fixed_cpu": 1.201771,
+      "interpolated_cpu": 0.9083370000000001,
+      "fixed_stages": {
+        "clock": 3,
+        "right partial sums": 6,
+        "left partial sums": 2,
+        "exhausted": 7,
+        "arity 3": 3,
+        "arity 5": 2,
+        "arity 4": 1
+      }
+    }
+  },
+  "verified_fixed_divisions": [
+    {
+      "family": "fresh",
+      "label": "holdout-0",
+      "n": "7605119511835577",
+      "factor": 81155509,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        12,
+        8,
+        13
+      ],
+      "other_factor": 93710453,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-1",
+      "n": "57700746979659011",
+      "factor": 215417161,
+      "stage": "clock",
+      "operation": "slope denominator",
+      "address": [
+        0
+      ],
+      "other_factor": 267855851,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-2",
+      "n": "80265083099992841",
+      "factor": 277631129,
+      "stage": "arity 3",
+      "operation": "abscissa coincidence",
+      "address": [
+        6,
+        0,
+        10,
+        0,
+        5
+      ],
+      "other_factor": 289106929,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-3",
+      "n": "684367264756166479",
+      "factor": 898981687,
+      "stage": "arity 5",
+      "operation": "abscissa coincidence",
+      "address": [
+        7,
+        11,
+        3,
+        8,
+        16
+      ],
+      "other_factor": 761269417,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-4",
+      "n": "2463110857548589447",
+      "factor": 1394462639,
+      "stage": "arity 4",
+      "operation": "abscissa coincidence",
+      "address": [
+        11,
+        0,
+        1,
+        9,
+        16
+      ],
+      "other_factor": 1766351273,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-5",
+      "n": "8361110834703621073",
+      "factor": 2949571103,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        3,
+        1
+      ],
+      "other_factor": 2834686991,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-6",
+      "n": "23357005768858810759",
+      "factor": 4377696709,
+      "stage": "arity 4",
+      "operation": "abscissa coincidence",
+      "address": [
+        6,
+        0,
+        1,
+        13,
+        9
+      ],
+      "other_factor": 5335455451,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-7",
+      "n": "151614831070871859667",
+      "factor": 9666392129,
+      "stage": "arity 5",
+      "operation": "abscissa coincidence",
+      "address": [
+        4,
+        5,
+        4,
+        9,
+        8
+      ],
+      "other_factor": 15684738323,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-8",
+      "n": "15025319542923197",
+      "factor": 115261703,
+      "stage": "clock",
+      "operation": "slope denominator",
+      "address": [
+        0
+      ],
+      "other_factor": 130358299,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-9",
+      "n": "53897032078172141",
+      "factor": 246799181,
+      "stage": "arity 4",
+      "operation": "abscissa coincidence",
+      "address": [
+        1,
+        0,
+        9,
+        3,
+        12
+      ],
+      "other_factor": 218384161,
+      "interpolated_split": true
+    },
+    {
+      "family": "fresh",
+      "label": "holdout-11",
+      "n": "525708236555175301",
+      "factor": 665017333,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        0,
+        4,
+        15
+      ],
+      "other_factor": 790518097,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-27-0",
+      "n": "11859908644655063",
+      "factor": 90880393,
+      "stage": "clock",
+      "operation": "slope denominator",
+      "address": [
+        0
+      ],
+      "other_factor": 130500191,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-27-1",
+      "n": "8319955638602063",
+      "factor": 93483823,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        8,
+        5,
+        13
+      ],
+      "other_factor": 88998881,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-27-2",
+      "n": "12373573990104907",
+      "factor": 123682931,
+      "stage": "clock",
+      "operation": "slope denominator",
+      "address": [
+        0
+      ],
+      "other_factor": 100042697,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-27-3",
+      "n": "11358282500108567",
+      "factor": 85624349,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        7,
+        3
+      ],
+      "other_factor": 132652483,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-29-0",
+      "n": "129698226421765471",
+      "factor": 381435437,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        3,
+        2,
+        13
+      ],
+      "other_factor": 340026683,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-29-1",
+      "n": "145256768331238643",
+      "factor": 503553961,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        3,
+        2,
+        9
+      ],
+      "other_factor": 288463163,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-29-2",
+      "n": "168220749851995441",
+      "factor": 514081829,
+      "stage": "left partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        7,
+        10
+      ],
+      "other_factor": 327225629,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-29-3",
+      "n": "157805230089026213",
+      "factor": 298459019,
+      "stage": "clock",
+      "operation": "slope denominator",
+      "address": [
+        0
+      ],
+      "other_factor": 528733327,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-31-1",
+      "n": "2210437884169125271",
+      "factor": 1213406647,
+      "stage": "arity 3",
+      "operation": "abscissa coincidence",
+      "address": [
+        0,
+        5,
+        9,
+        0,
+        11
+      ],
+      "other_factor": 1821679393,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-33-0",
+      "n": "41910783393048839089",
+      "factor": 4891866253,
+      "stage": "left partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        7,
+        12
+      ],
+      "other_factor": 8567442613,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-33-1",
+      "n": "39689970255236268689",
+      "factor": 7077953429,
+      "stage": "arity 5",
+      "operation": "abscissa coincidence",
+      "address": [
+        12,
+        7,
+        8,
+        12,
+        2
+      ],
+      "other_factor": 5607548941,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-33-3",
+      "n": "36652643253390925273",
+      "factor": 5205672863,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        3,
+        5,
+        16
+      ],
+      "other_factor": 7040904071,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-35-0",
+      "n": "1007285298761849318767",
+      "factor": 30688379213,
+      "stage": "arity 5",
+      "operation": "abscissa coincidence",
+      "address": [
+        6,
+        8,
+        10,
+        9,
+        1
+      ],
+      "other_factor": 32823020459,
+      "interpolated_split": false
+    },
+    {
+      "family": "new",
+      "label": "new-35-1",
+      "n": "448623041496837978209",
+      "factor": 19894809761,
+      "stage": "arity 3",
+      "operation": "abscissa coincidence",
+      "address": [
+        8,
+        15,
+        0,
+        3,
+        0
+      ],
+      "other_factor": 22549752769,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-35-3",
+      "n": "623035605909126441509",
+      "factor": 21968252627,
+      "stage": "arity 3",
+      "operation": "abscissa coincidence",
+      "address": [
+        0,
+        1,
+        0,
+        15,
+        6
+      ],
+      "other_factor": 28360726567,
+      "interpolated_split": false
+    },
+    {
+      "family": "new",
+      "label": "new-37-1",
+      "n": "6863813926627061910283",
+      "factor": 81172376633,
+      "stage": "right partial sums",
+      "operation": "partial-sum slope denominator",
+      "address": [
+        1,
+        11
+      ],
+      "other_factor": 84558494051,
+      "interpolated_split": true
+    },
+    {
+      "family": "new",
+      "label": "new-37-2",
+      "n": "10967061267457223434061",
+      "factor": 96636603233,
+      "stage": "arity 4",
+      "operation": "abscissa coincidence",
+      "address": [
+        3,
+        0,
+        6,
+        6,
+        8
+      ],
+      "other_factor": 113487652717,
+      "interpolated_split": true
+    }
+  ]
+}

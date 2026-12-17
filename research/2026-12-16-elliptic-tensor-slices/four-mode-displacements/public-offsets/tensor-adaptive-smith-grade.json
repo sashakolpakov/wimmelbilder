@@ -1,0 +1,1487 @@
+{
+ "rows": [
+  {
+   "name": "holdout-01",
+   "n": 25777,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      149
+     ],
+     [
+      149
+     ],
+     [
+      149
+     ]
+    ],
+    "rankfactors": [
+     149
+    ],
+    "zero_entry": [],
+    "combined": [
+     149
+    ],
+    "old_random": [
+     149
+    ],
+    "cpu": 0.06682700000000003
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      149
+     ],
+     [
+      149
+     ],
+     [
+      149
+     ]
+    ],
+    "rankfactors": [
+     149
+    ],
+    "zero_entry": [],
+    "combined": [
+     149
+    ],
+    "old_random": [
+     149
+    ],
+    "cpu": 0.06961600000000001
+   }
+  },
+  {
+   "name": "holdout-02",
+   "n": 19549,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      113
+     ],
+     [
+      173
+     ],
+     [
+      173
+     ],
+     [
+      173
+     ]
+    ],
+    "rankfactors": [
+     113,
+     173
+    ],
+    "zero_entry": [
+     113
+    ],
+    "combined": [
+     113,
+     173
+    ],
+    "old_random": [
+     113,
+     173
+    ],
+    "cpu": 0.07118599999999997
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [],
+    "combined": [],
+    "old_random": [],
+    "cpu": 0.06882899999999997
+   }
+  },
+  {
+   "name": "holdout-03",
+   "n": 30929,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      6
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      157
+     ],
+     [
+      157
+     ],
+     [
+      157
+     ],
+     [
+      157
+     ]
+    ],
+    "rankfactors": [
+     157
+    ],
+    "zero_entry": [
+     157
+    ],
+    "combined": [
+     157
+    ],
+    "old_random": [
+     157
+    ],
+    "cpu": 0.14273999999999998
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [],
+    "combined": [],
+    "old_random": [],
+    "cpu": 0.0680559999999999
+   }
+  },
+  {
+   "name": "holdout-04",
+   "n": 14111,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      137
+     ],
+     [
+      137
+     ],
+     [
+      137
+     ]
+    ],
+    "rankfactors": [
+     137
+    ],
+    "zero_entry": [],
+    "combined": [
+     137
+    ],
+    "old_random": [
+     137
+    ],
+    "cpu": 0.06961099999999987
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [
+     103,
+     137
+    ],
+    "combined": [
+     103,
+     137
+    ],
+    "old_random": [
+     103,
+     137
+    ],
+    "cpu": 0.03794200000000003
+   }
+  },
+  {
+   "name": "holdout-05",
+   "n": 36019,
+   "chosen": {
+    "degree": 19,
+    "ranks": [
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      181
+     ],
+     [
+      181
+     ],
+     [
+      181
+     ]
+    ],
+    "rankfactors": [
+     181
+    ],
+    "zero_entry": [
+     181,
+     199
+    ],
+    "combined": [
+     181,
+     199
+    ],
+    "old_random": [
+     181,
+     199
+    ],
+    "cpu": 0.9540849999999997
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      199
+     ],
+     [
+      199
+     ],
+     [
+      199
+     ]
+    ],
+    "rankfactors": [
+     199
+    ],
+    "zero_entry": [],
+    "combined": [
+     199
+    ],
+    "old_random": [
+     199
+    ],
+    "cpu": 0.14217600000000008
+   }
+  },
+  {
+   "name": "holdout-06",
+   "n": 27331,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      181
+     ],
+     [
+      181
+     ],
+     [
+      181
+     ]
+    ],
+    "rankfactors": [
+     181
+    ],
+    "zero_entry": [],
+    "combined": [
+     181
+    ],
+    "old_random": [
+     181
+    ],
+    "cpu": 0.1371849999999999
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [],
+    "combined": [],
+    "old_random": [],
+    "cpu": 0.06957400000000002
+   }
+  },
+  {
+   "name": "holdout-07",
+   "n": 13493,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      103
+     ],
+     [
+      103
+     ],
+     [
+      103
+     ],
+     [
+      103
+     ]
+    ],
+    "rankfactors": [
+     103
+    ],
+    "zero_entry": [
+     103
+    ],
+    "combined": [
+     103
+    ],
+    "old_random": [
+     103
+    ],
+    "cpu": 0.03400500000000006
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      103
+     ],
+     [
+      103
+     ],
+     [
+      103
+     ],
+     [
+      103
+     ]
+    ],
+    "rankfactors": [
+     103
+    ],
+    "zero_entry": [
+     103
+    ],
+    "combined": [
+     103
+    ],
+    "old_random": [
+     103
+    ],
+    "cpu": 0.03454900000000016
+   }
+  },
+  {
+   "name": "holdout-08",
+   "n": 26969,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      181
+     ],
+     [
+      181
+     ],
+     [
+      181
+     ]
+    ],
+    "rankfactors": [
+     181
+    ],
+    "zero_entry": [],
+    "combined": [
+     181
+    ],
+    "old_random": [
+     181
+    ],
+    "cpu": 0.13706499999999977
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      149
+     ],
+     [
+      149
+     ],
+     [
+      149
+     ]
+    ],
+    "rankfactors": [
+     149
+    ],
+    "zero_entry": [],
+    "combined": [
+     149
+    ],
+    "old_random": [
+     149
+    ],
+    "cpu": 0.07274800000000026
+   }
+  },
+  {
+   "name": "holdout-09",
+   "n": 20413,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      149
+     ],
+     [
+      149
+     ],
+     [
+      149
+     ]
+    ],
+    "rankfactors": [
+     149
+    ],
+    "zero_entry": [],
+    "combined": [
+     149
+    ],
+    "old_random": [
+     149
+    ],
+    "cpu": 0.06999900000000014
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      149
+     ],
+     [
+      149
+     ],
+     [
+      149
+     ]
+    ],
+    "rankfactors": [
+     149
+    ],
+    "zero_entry": [],
+    "combined": [
+     149
+    ],
+    "old_random": [
+     149
+    ],
+    "cpu": 0.07123299999999988
+   }
+  },
+  {
+   "name": "holdout-10",
+   "n": 34547,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      179
+     ],
+     [
+      179
+     ],
+     [
+      179
+     ]
+    ],
+    "rankfactors": [
+     179
+    ],
+    "zero_entry": [],
+    "combined": [
+     179
+    ],
+    "old_random": [
+     179
+    ],
+    "cpu": 0.1408529999999999
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      179
+     ],
+     [
+      179
+     ],
+     [
+      179
+     ]
+    ],
+    "rankfactors": [
+     179
+    ],
+    "zero_entry": [],
+    "combined": [
+     179
+    ],
+    "old_random": [
+     179
+    ],
+    "cpu": 0.1356630000000001
+   }
+  },
+  {
+   "name": "holdout-11",
+   "n": 17819,
+   "chosen": {
+    "degree": 11,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      173
+     ],
+     [
+      173
+     ],
+     [
+      173
+     ]
+    ],
+    "rankfactors": [
+     173
+    ],
+    "zero_entry": [],
+    "combined": [
+     173
+    ],
+    "old_random": [
+     173
+    ],
+    "cpu": 0.14433499999999988
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [],
+    "combined": [],
+    "old_random": [],
+    "cpu": 0.06558799999999998
+   }
+  },
+  {
+   "name": "holdout-12",
+   "n": 34189,
+   "chosen": {
+    "degree": 19,
+    "ranks": [
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      8,
+      18
+     ],
+     [
+      8,
+      18
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      179
+     ],
+     [
+      179
+     ],
+     [
+      179
+     ]
+    ],
+    "rankfactors": [
+     179
+    ],
+    "zero_entry": [],
+    "combined": [
+     179
+    ],
+    "old_random": [
+     179
+    ],
+    "cpu": 0.9380849999999996
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      179
+     ],
+     [
+      179
+     ],
+     [
+      179
+     ]
+    ],
+    "rankfactors": [
+     179
+    ],
+    "zero_entry": [],
+    "combined": [
+     179
+    ],
+    "old_random": [
+     179
+    ],
+    "cpu": 0.13284299999999982
+   }
+  },
+  {
+   "name": "holdout-13",
+   "n": 26167,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      137
+     ],
+     [
+      137
+     ],
+     [
+      137
+     ]
+    ],
+    "rankfactors": [
+     137
+    ],
+    "zero_entry": [],
+    "combined": [
+     137
+    ],
+    "old_random": [
+     137
+    ],
+    "cpu": 0.06871000000000027
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      137
+     ],
+     [
+      137
+     ],
+     [
+      137
+     ]
+    ],
+    "rankfactors": [
+     137
+    ],
+    "zero_entry": [],
+    "combined": [
+     137
+    ],
+    "old_random": [
+     137
+    ],
+    "cpu": 0.0723079999999996
+   }
+  },
+  {
+   "name": "holdout-14",
+   "n": 19043,
+   "chosen": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      139
+     ],
+     [
+      139
+     ],
+     [
+      139
+     ]
+    ],
+    "rankfactors": [
+     139
+    ],
+    "zero_entry": [],
+    "combined": [
+     139
+    ],
+    "old_random": [
+     139
+    ],
+    "cpu": 0.06637200000000032
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      139
+     ],
+     [
+      139
+     ],
+     [
+      139
+     ]
+    ],
+    "rankfactors": [
+     139
+    ],
+    "zero_entry": [],
+    "combined": [
+     139
+    ],
+    "old_random": [
+     139
+    ],
+    "cpu": 0.06448799999999899
+   }
+  },
+  {
+   "name": "holdout-15",
+   "n": 30049,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      151
+     ],
+     [
+      151
+     ],
+     [
+      151
+     ],
+     [
+      151
+     ]
+    ],
+    "rankfactors": [
+     151
+    ],
+    "zero_entry": [
+     151
+    ],
+    "combined": [
+     151
+    ],
+    "old_random": [
+     151
+    ],
+    "cpu": 0.13485100000000028
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [
+      199
+     ],
+     [
+      199
+     ],
+     [
+      199
+     ]
+    ],
+    "rankfactors": [
+     199
+    ],
+    "zero_entry": [],
+    "combined": [
+     199
+    ],
+    "old_random": [
+     199
+    ],
+    "cpu": 0.07765500000000003
+   }
+  },
+  {
+   "name": "holdout-16",
+   "n": 17741,
+   "chosen": {
+    "degree": 7,
+    "ranks": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "factors_by_chart": [
+     [
+      113
+     ],
+     [
+      157
+     ],
+     [
+      157
+     ],
+     [
+      157
+     ]
+    ],
+    "rankfactors": [
+     113,
+     157
+    ],
+    "zero_entry": [
+     113
+    ],
+    "combined": [
+     113,
+     157
+    ],
+    "old_random": [
+     113,
+     157
+    ],
+    "cpu": 0.0703289999999992
+   },
+   "fixed5": {
+    "degree": 5,
+    "ranks": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "factors_by_chart": [
+     [],
+     [],
+     [],
+     []
+    ],
+    "rankfactors": [],
+    "zero_entry": [
+     113,
+     157
+    ],
+    "combined": [
+     113,
+     157
+    ],
+    "old_random": [
+     113,
+     157
+    ],
+    "cpu": 0.06097399999999986
+   }
+  }
+ ],
+ "chosen": {
+  "rank_per_chart": [
+   5,
+   16,
+   16,
+   16
+  ],
+  "rank": 16,
+  "zero_entry": 6,
+  "zero_entry_only": 0,
+  "rank_plus_zero": 16,
+  "old_random_profile": 16,
+  "chart_cpu": 3.246237999999999
+ },
+ "fixed5": {
+  "rank_per_chart": [
+   1,
+   10,
+   10,
+   10
+  ],
+  "rank": 10,
+  "zero_entry": 3,
+  "zero_entry_only": 2,
+  "rank_plus_zero": 12,
+  "old_random_profile": 12,
+  "chart_cpu": 1.2442419999999987
+ },
+ "native_ranks_verified": 256,
+ "sealed_sha": "58d788d2c8a3976e02f0bf91b6b642400836c22107fdf5cdd01b416e2165bf54"
+}

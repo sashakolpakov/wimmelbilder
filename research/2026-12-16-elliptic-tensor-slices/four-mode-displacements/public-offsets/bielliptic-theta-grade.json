@@ -1,0 +1,1027 @@
+{
+ "hard": {
+  "inputs": 28,
+  "counts": {
+   "coupled_full_width": 28,
+   "crossed_full_width": 28
+  },
+  "cpu_including_shared": {
+   "coupled": 2.9341,
+   "crossed": 2.9081
+  },
+  "witnesses": []
+ },
+ "known": {
+  "inputs": 28,
+  "counts": {
+   "coupled_full_width": 28,
+   "coupled_verified_grids": 28,
+   "coupled_proper_index_pairs": 0,
+   "crossed_full_width": 28,
+   "crossed_verified_grids": 28,
+   "crossed_proper_index_pairs": 0
+  },
+  "cpu_including_shared": {
+   "coupled": 1.1835,
+   "crossed": 1.1854
+  },
+  "witnesses": []
+ },
+ "matched": {
+  "inputs": 28,
+  "counts": {
+   "coupled_full_width": 28,
+   "coupled_verified_grids": 28,
+   "coupled_proper_index_pairs": 0,
+   "crossed_full_width": 28,
+   "crossed_verified_grids": 28,
+   "crossed_proper_index_pairs": 0
+  },
+  "cpu_including_shared": {
+   "coupled": 2.9701,
+   "crossed": 2.9191
+  },
+  "witnesses": []
+ },
+ "holdout": {
+  "inputs": 160,
+  "counts": {
+   "coupled_full_width": 160,
+   "coupled_verified_grids": 160,
+   "coupled_proper_index_pairs": 74,
+   "crossed_full_width": 160,
+   "crossed_split": 37,
+   "crossed_lifted_genus_two": 37,
+   "crossed_verified_grids": 160,
+   "crossed_proper_index_pairs": 62,
+   "coupled_split": 43,
+   "coupled_lifted_genus_two": 43
+  },
+  "cpu_including_shared": {
+   "coupled": 4.8511,
+   "crossed": 4.8671
+  },
+  "witnesses": [
+   {
+    "id": "arity-23-00",
+    "arm": "crossed",
+    "divisor": "4918637",
+    "multipliers": [
+     331,
+     228
+    ],
+    "local_x": "1930083",
+    "local_y": "4875925",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-03",
+    "arm": "crossed",
+    "divisor": "4570591",
+    "multipliers": [
+     485,
+     422
+    ],
+    "local_x": "2144195",
+    "local_y": "206608",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-06",
+    "arm": "coupled",
+    "divisor": "4930001",
+    "multipliers": [
+     62,
+     1527
+    ],
+    "local_x": "2930417",
+    "local_y": "1866655",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-06",
+    "arm": "crossed",
+    "divisor": "7108883",
+    "multipliers": [
+     1399,
+     356
+    ],
+    "local_x": "2446619",
+    "local_y": "4993517",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-09",
+    "arm": "coupled",
+    "divisor": "4662863",
+    "multipliers": [
+     1789,
+     127
+    ],
+    "local_x": "1551440",
+    "local_y": "3418900",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-09",
+    "arm": "crossed",
+    "divisor": "8318291",
+    "multipliers": [
+     1052,
+     1010
+    ],
+    "local_x": "3823249",
+    "local_y": "2946033",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-12",
+    "arm": "coupled",
+    "divisor": "8056297",
+    "multipliers": [
+     1501,
+     1067
+    ],
+    "local_x": "6326914",
+    "local_y": "7368036",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-12",
+    "arm": "crossed",
+    "divisor": "6428789",
+    "multipliers": [
+     1940,
+     428
+    ],
+    "local_x": "523416",
+    "local_y": "1207126",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-15",
+    "arm": "crossed",
+    "divisor": "7899457",
+    "multipliers": [
+     134,
+     205
+    ],
+    "local_x": "3198381",
+    "local_y": "348728",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-18",
+    "arm": "coupled",
+    "divisor": "6374573",
+    "multipliers": [
+     82,
+     1006
+    ],
+    "local_x": "4814463",
+    "local_y": "381596",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-21",
+    "arm": "coupled",
+    "divisor": "5273287",
+    "multipliers": [
+     1604,
+     14
+    ],
+    "local_x": "3571141",
+    "local_y": "1235958",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-21",
+    "arm": "crossed",
+    "divisor": "5273287",
+    "multipliers": [
+     660,
+     1998
+    ],
+    "local_x": "57920",
+    "local_y": "3337913",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-24",
+    "arm": "coupled",
+    "divisor": "7183853",
+    "multipliers": [
+     1170,
+     564
+    ],
+    "local_x": "6996421",
+    "local_y": "1315410",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-27",
+    "arm": "crossed",
+    "divisor": "8193793",
+    "multipliers": [
+     936,
+     1548
+    ],
+    "local_x": "8114618",
+    "local_y": "999065",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-30",
+    "arm": "crossed",
+    "divisor": "5040037",
+    "multipliers": [
+     511,
+     199
+    ],
+    "local_x": "1511747",
+    "local_y": "959564",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-10",
+    "arm": "coupled",
+    "divisor": "20241211",
+    "multipliers": [
+     1728,
+     1786
+    ],
+    "local_x": "17683683",
+    "local_y": "15517761",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-13",
+    "arm": "coupled",
+    "divisor": "25582957",
+    "multipliers": [
+     1476,
+     1726
+    ],
+    "local_x": "5511720",
+    "local_y": "22761442",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-31",
+    "arm": "crossed",
+    "divisor": "21815609",
+    "multipliers": [
+     307,
+     1688
+    ],
+    "local_x": "19522479",
+    "local_y": "18289008",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-05",
+    "arm": "crossed",
+    "divisor": "66198281",
+    "multipliers": [
+     514,
+     1050
+    ],
+    "local_x": "15268452",
+    "local_y": "29130774",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-11",
+    "arm": "coupled",
+    "divisor": "40689757",
+    "multipliers": [
+     695,
+     1267
+    ],
+    "local_x": "14786165",
+    "local_y": "37752055",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-20",
+    "arm": "coupled",
+    "divisor": "64206517",
+    "multipliers": [
+     725,
+     1435
+    ],
+    "local_x": "32015015",
+    "local_y": "55044934",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-26",
+    "arm": "crossed",
+    "divisor": "56714761",
+    "multipliers": [
+     1326,
+     1020
+    ],
+    "local_x": "55285437",
+    "local_y": "49051995",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-01",
+    "arm": "coupled",
+    "divisor": "4421141",
+    "multipliers": [
+     603,
+     177
+    ],
+    "local_x": "3793916",
+    "local_y": "1869721",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-01",
+    "arm": "crossed",
+    "divisor": "6273073",
+    "multipliers": [
+     659,
+     11
+    ],
+    "local_x": "2357133",
+    "local_y": "1931625",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-04",
+    "arm": "coupled",
+    "divisor": "5341199",
+    "multipliers": [
+     913,
+     197
+    ],
+    "local_x": "211688",
+    "local_y": "2937437",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-04",
+    "arm": "crossed",
+    "divisor": "5341199",
+    "multipliers": [
+     583,
+     382
+    ],
+    "local_x": "5121842",
+    "local_y": "1203858",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-07",
+    "arm": "coupled",
+    "divisor": "6322643",
+    "multipliers": [
+     1377,
+     151
+    ],
+    "local_x": "4758318",
+    "local_y": "1234889",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-07",
+    "arm": "crossed",
+    "divisor": "4815593",
+    "multipliers": [
+     300,
+     504
+    ],
+    "local_x": "1511894",
+    "local_y": "4484633",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-10",
+    "arm": "coupled",
+    "divisor": "6192677",
+    "multipliers": [
+     1877,
+     1213
+    ],
+    "local_x": "1737880",
+    "local_y": "3786704",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-10",
+    "arm": "crossed",
+    "divisor": "6192677",
+    "multipliers": [
+     1829,
+     1759
+    ],
+    "local_x": "2818287",
+    "local_y": "1146569",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-13",
+    "arm": "coupled",
+    "divisor": "4687517",
+    "multipliers": [
+     1155,
+     467
+    ],
+    "local_x": "4357318",
+    "local_y": "2141590",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-13",
+    "arm": "crossed",
+    "divisor": "4687517",
+    "multipliers": [
+     1541,
+     1614
+    ],
+    "local_x": "3225996",
+    "local_y": "2667568",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-16",
+    "arm": "coupled",
+    "divisor": "6502241",
+    "multipliers": [
+     1845,
+     1279
+    ],
+    "local_x": "4765541",
+    "local_y": "5913768",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-16",
+    "arm": "crossed",
+    "divisor": "6502241",
+    "multipliers": [
+     241,
+     111
+    ],
+    "local_x": "3260221",
+    "local_y": "1185536",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-19",
+    "arm": "coupled",
+    "divisor": "8106053",
+    "multipliers": [
+     1975,
+     837
+    ],
+    "local_x": "5431055",
+    "local_y": "5002847",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-22",
+    "arm": "coupled",
+    "divisor": "5991571",
+    "multipliers": [
+     669,
+     290
+    ],
+    "local_x": "5867965",
+    "local_y": "4626966",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-25",
+    "arm": "coupled",
+    "divisor": "5009519",
+    "multipliers": [
+     877,
+     1305
+    ],
+    "local_x": "153537",
+    "local_y": "1549520",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-25",
+    "arm": "crossed",
+    "divisor": "5009519",
+    "multipliers": [
+     1524,
+     1251
+    ],
+    "local_x": "1410784",
+    "local_y": "1252377",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-28",
+    "arm": "coupled",
+    "divisor": "5549893",
+    "multipliers": [
+     1415,
+     537
+    ],
+    "local_x": "3147666",
+    "local_y": "1820450",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-31",
+    "arm": "coupled",
+    "divisor": "5300837",
+    "multipliers": [
+     1867,
+     709
+    ],
+    "local_x": "1964423",
+    "local_y": "1027652",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-31",
+    "arm": "crossed",
+    "divisor": "5300837",
+    "multipliers": [
+     1995,
+     934
+    ],
+    "local_x": "3187417",
+    "local_y": "4585554",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-02",
+    "arm": "crossed",
+    "divisor": "25752863",
+    "multipliers": [
+     1959,
+     2037
+    ],
+    "local_x": "22905603",
+    "local_y": "23495072",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-05",
+    "arm": "coupled",
+    "divisor": "18313433",
+    "multipliers": [
+     475,
+     1159
+    ],
+    "local_x": "14797753",
+    "local_y": "6613850",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-08",
+    "arm": "crossed",
+    "divisor": "21183059",
+    "multipliers": [
+     578,
+     680
+    ],
+    "local_x": "13271793",
+    "local_y": "5777017",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-11",
+    "arm": "coupled",
+    "divisor": "33230863",
+    "multipliers": [
+     1283,
+     2015
+    ],
+    "local_x": "26706404",
+    "local_y": "22294994",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-14",
+    "arm": "crossed",
+    "divisor": "23891149",
+    "multipliers": [
+     1721,
+     525
+    ],
+    "local_x": "6239426",
+    "local_y": "1700059",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-23",
+    "arm": "coupled",
+    "divisor": "26978383",
+    "multipliers": [
+     963,
+     1134
+    ],
+    "local_x": "1826179",
+    "local_y": "18118094",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-23",
+    "arm": "crossed",
+    "divisor": "26978383",
+    "multipliers": [
+     948,
+     25
+    ],
+    "local_x": "16118176",
+    "local_y": "1209197",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-26",
+    "arm": "coupled",
+    "divisor": "19606163",
+    "multipliers": [
+     1813,
+     1011
+    ],
+    "local_x": "3003340",
+    "local_y": "14783700",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-26",
+    "arm": "crossed",
+    "divisor": "19606163",
+    "multipliers": [
+     171,
+     538
+    ],
+    "local_x": "5446052",
+    "local_y": "11139022",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-00",
+    "arm": "coupled",
+    "divisor": "46034501",
+    "multipliers": [
+     1042,
+     1755
+    ],
+    "local_x": "24672961",
+    "local_y": "32902785",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-15",
+    "arm": "coupled",
+    "divisor": "56226067",
+    "multipliers": [
+     1559,
+     1268
+    ],
+    "local_x": "42011892",
+    "local_y": "29242429",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-30",
+    "arm": "coupled",
+    "divisor": "35085107",
+    "multipliers": [
+     956,
+     1783
+    ],
+    "local_x": "11766169",
+    "local_y": "4909054",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-05",
+    "arm": "coupled",
+    "divisor": "5364679",
+    "multipliers": [
+     1207,
+     1590
+    ],
+    "local_x": "3168605",
+    "local_y": "2593604",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-08",
+    "arm": "coupled",
+    "divisor": "7616041",
+    "multipliers": [
+     588,
+     1217
+    ],
+    "local_x": "4743338",
+    "local_y": "2020129",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-08",
+    "arm": "crossed",
+    "divisor": "4400551",
+    "multipliers": [
+     178,
+     1097
+    ],
+    "local_x": "97386",
+    "local_y": "2170044",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-11",
+    "arm": "coupled",
+    "divisor": "4714999",
+    "multipliers": [
+     1685,
+     19
+    ],
+    "local_x": "1847156",
+    "local_y": "3562860",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-11",
+    "arm": "crossed",
+    "divisor": "4714999",
+    "multipliers": [
+     460,
+     1372
+    ],
+    "local_x": "2191723",
+    "local_y": "61074",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-14",
+    "arm": "coupled",
+    "divisor": "4306747",
+    "multipliers": [
+     252,
+     209
+    ],
+    "local_x": "3214064",
+    "local_y": "2804698",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-14",
+    "arm": "crossed",
+    "divisor": "4306747",
+    "multipliers": [
+     261,
+     36
+    ],
+    "local_x": "1174038",
+    "local_y": "2045287",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-17",
+    "arm": "coupled",
+    "divisor": "6414193",
+    "multipliers": [
+     445,
+     153
+    ],
+    "local_x": "476268",
+    "local_y": "2604226",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-17",
+    "arm": "crossed",
+    "divisor": "8378989",
+    "multipliers": [
+     1493,
+     93
+    ],
+    "local_x": "3582824",
+    "local_y": "6176690",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-20",
+    "arm": "coupled",
+    "divisor": "5363507",
+    "multipliers": [
+     1359,
+     1720
+    ],
+    "local_x": "5285967",
+    "local_y": "3887863",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-23",
+    "arm": "coupled",
+    "divisor": "7629199",
+    "multipliers": [
+     1588,
+     909
+    ],
+    "local_x": "6724428",
+    "local_y": "1536019",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-23",
+    "arm": "crossed",
+    "divisor": "7629199",
+    "multipliers": [
+     716,
+     852
+    ],
+    "local_x": "3875143",
+    "local_y": "413625",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-26",
+    "arm": "coupled",
+    "divisor": "7782337",
+    "multipliers": [
+     1954,
+     791
+    ],
+    "local_x": "6575841",
+    "local_y": "289232",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-29",
+    "arm": "coupled",
+    "divisor": "4586633",
+    "multipliers": [
+     199,
+     184
+    ],
+    "local_x": "1939348",
+    "local_y": "1463414",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-23-29",
+    "arm": "crossed",
+    "divisor": "4527517",
+    "multipliers": [
+     990,
+     473
+    ],
+    "local_x": "3976199",
+    "local_y": "3883732",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-00",
+    "arm": "crossed",
+    "divisor": "26441941",
+    "multipliers": [
+     1019,
+     139
+    ],
+    "local_x": "20568320",
+    "local_y": "24679712",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-03",
+    "arm": "coupled",
+    "divisor": "18342941",
+    "multipliers": [
+     899,
+     1270
+    ],
+    "local_x": "5121450",
+    "local_y": "8000601",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-09",
+    "arm": "crossed",
+    "divisor": "18140131",
+    "multipliers": [
+     860,
+     212
+    ],
+    "local_x": "16683758",
+    "local_y": "15729683",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-12",
+    "arm": "coupled",
+    "divisor": "18694817",
+    "multipliers": [
+     1591,
+     281
+    ],
+    "local_x": "5174739",
+    "local_y": "13188210",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-12",
+    "arm": "crossed",
+    "divisor": "22570973",
+    "multipliers": [
+     1568,
+     1477
+    ],
+    "local_x": "20731959",
+    "local_y": "11279603",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-24",
+    "arm": "coupled",
+    "divisor": "25170907",
+    "multipliers": [
+     604,
+     205
+    ],
+    "local_x": "14595686",
+    "local_y": "11824176",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-25-30",
+    "arm": "crossed",
+    "divisor": "24927853",
+    "multipliers": [
+     658,
+     1741
+    ],
+    "local_x": "10316202",
+    "local_y": "17704004",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-10",
+    "arm": "coupled",
+    "divisor": "61748977",
+    "multipliers": [
+     1285,
+     142
+    ],
+    "local_x": "7570224",
+    "local_y": "38307905",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-10",
+    "arm": "crossed",
+    "divisor": "56002663",
+    "multipliers": [
+     1421,
+     822
+    ],
+    "local_x": "9270189",
+    "local_y": "17149846",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-22",
+    "arm": "coupled",
+    "divisor": "63432119",
+    "multipliers": [
+     210,
+     710
+    ],
+    "local_x": "4064711",
+    "local_y": "8200277",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-26-28",
+    "arm": "coupled",
+    "divisor": "52458773",
+    "multipliers": [
+     1983,
+     675
+    ],
+    "local_x": "28478764",
+    "local_y": "19132161",
+    "origin_fold": false
+   },
+   {
+    "id": "arity-28-08",
+    "arm": "crossed",
+    "divisor": "189395431",
+    "multipliers": [
+     1114,
+     67
+    ],
+    "local_x": "90094323",
+    "local_y": "116053700",
+    "origin_fold": false
+   }
+  ]
+ }
+}

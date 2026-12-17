@@ -1,0 +1,126 @@
+{
+ "holdout": {
+  "n_inputs": 160,
+  "splits": {
+   "natural": 14,
+   "B": 8,
+   "scalar0": 7,
+   "scalar1": 5,
+   "cpu_scalar": 25
+  },
+  "elliptic_union": 19,
+  "scalar_union": 10,
+  "both_equal_cap": 6,
+  "both_cpu_matched": 9,
+  "counts": {
+   "natural_index_hits": 16,
+   "B_index_hits": 16,
+   "scalar_index_hits": 13,
+   "cpu_intervals": 883
+  },
+  "cpu_seconds": {
+   "source": 0.011465999999999976,
+   "total": 4.883734000000003,
+   "elliptic": 3.4490219999999976,
+   "scalar": 1.3849379999999987
+  },
+  "min_median_max_cpu_intervals": [
+   4,
+   6.0,
+   7
+  ]
+ },
+ "known": {
+  "n_inputs": 28,
+  "splits": {
+   "natural": 0,
+   "B": 0,
+   "scalar0": 0,
+   "scalar1": 0,
+   "cpu_scalar": 0
+  },
+  "elliptic_union": 0,
+  "scalar_union": 0,
+  "both_equal_cap": 0,
+  "both_cpu_matched": 0,
+  "counts": {
+   "natural_index_hits": 0,
+   "B_index_hits": 0,
+   "scalar_index_hits": 0,
+   "cpu_intervals": 84
+  },
+  "cpu_seconds": {
+   "source": 0.00713300000000075,
+   "total": 7.925692000000001,
+   "elliptic": 4.899453000000001,
+   "scalar": 3.0063770000000014
+  },
+  "min_median_max_cpu_intervals": [
+   3,
+   3.0,
+   3
+  ]
+ },
+ "matched": {
+  "n_inputs": 28,
+  "splits": {
+   "natural": 0,
+   "B": 0,
+   "scalar0": 0,
+   "scalar1": 0,
+   "cpu_scalar": 0
+  },
+  "elliptic_union": 0,
+  "scalar_union": 0,
+  "both_equal_cap": 0,
+  "both_cpu_matched": 0,
+  "counts": {
+   "natural_index_hits": 0,
+   "B_index_hits": 0,
+   "scalar_index_hits": 0,
+   "cpu_intervals": 84
+  },
+  "cpu_seconds": {
+   "source": 0.019162000000001483,
+   "total": 18.866882000000004,
+   "elliptic": 11.786356999999997,
+   "scalar": 7.042902000000001
+  },
+  "min_median_max_cpu_intervals": [
+   3,
+   3.0,
+   3
+  ]
+ },
+ "hard": {
+  "n_inputs": 28,
+  "splits": {
+   "natural": 0,
+   "B": 0,
+   "scalar0": 0,
+   "scalar1": 0,
+   "cpu_scalar": 0
+  },
+  "elliptic_union": 0,
+  "scalar_union": 0,
+  "both_equal_cap": 0,
+  "both_cpu_matched": 0,
+  "counts": {
+   "natural_index_hits": 0,
+   "B_index_hits": 0,
+   "scalar_index_hits": 0,
+   "cpu_intervals": 85
+  },
+  "cpu_seconds": {
+   "source": 0.019668000000002545,
+   "total": 18.845264000000004,
+   "elliptic": 11.788265000000006,
+   "scalar": 7.020489999999998
+  },
+  "min_median_max_cpu_intervals": [
+   3,
+   3.0,
+   4
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+# Native-ring Newton repeat
+
+Change scalar-ring arithmetic only, using a low-product Newton iteration for the inverse square root with monic constant one. Compare every coefficient register and gcd with the frozen output of the earlier arithmetic; measure CPU on a matched pair of scalar inputs. On the previously specified 40 arbitrary-CM constructions use the same four arc parameters and compute both components of the prescribed second column directly modulo the public modulus wherever the generator passed. Preserve every construction guard as a separate outcome.
+
+For a separate moderately longer read, draw six pairs from primes in [431,659], without reference to their curve types, by sorting distinct products with SHA256(diagonal-middle/v1/N). Also take the first six products on the same ordering with exactly one prime equal to 1 modulo 5. Disclose overlaps and use c=1 for all four three-curve observables. Use the same optimized numerical evaluator on each. The equal-prime-class stratum grades the predicted geometric eligibility. Some of these controls may coincide with the unfiltered six.

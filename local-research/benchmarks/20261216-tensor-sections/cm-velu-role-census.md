@@ -1,0 +1,27 @@
+# Rational cyclic kernels and the cost of reaching one
+
+Across the fixed menu of nine CM curves and eleven isogeny degrees, each of the 28 previously solved RSA moduli and each of the 28 generated balanced controls admits a cyclic kernel that yields a proper divisor. The modulus-only experiment used the first eligible pair on each input. Only 4 solved inputs and 1 generated input could supply the required base-field point on that pair, even with an arbitrary cofactor. The kernel-existence grade uses the disclosed factors after the blind run.
+
+| Cohort | Public choices | Choices with a bilateral rational line | Inputs with a line on any / first choice | Choices with a bilateral base-field abscissa | Inputs with such an abscissa on any / first choice |
+|---|---:|---:|---:|---:|---:|
+| Solved, 28 inputs | 315 | 159 | 28 / 13 | 10 | 7 / 4 |
+| Generated, 28 inputs | 311 | 149 | 28 / 13 | 7 | 5 / 1 |
+| Hard, 28 inputs | 298 | unknown | unknown | unknown | unknown |
+
+The public order visits the fields of discriminants $-4,-3,-7,-8,-11,-19,-43,-67,-163$. On a field with Jacobi symbol $-1$, choose primes $\ell\equiv1\pmod4$ through 97 with $(D/\ell)=1$ and $(n/\ell)=-1$. Every input clears trial division through 15,908. [Public choices](cm-velu-role-public.json) · [Post-run grade](cm-velu-role-census.json) · [Grader](cm-velu-role-census.py)
+
+## The quotient curve
+
+Write $p$ for the inert prime and $q$ for the split prime of $n$ in the CM field. These names describe the local reduction, irrespective of prime size. At $p$ the Frobenius satisfies $\pi^2=-p$. A stable cyclic line in $E[\ell]$ exists exactly when $(-p/\ell)=1$. Since $\ell\equiv1\pmod4$, this forces $(q/\ell)=-1$. At $q$ Frobenius commutes with a generator $\alpha$ of the maximal CM order. That generator has distinct eigenvalues modulo $\ell$. The nonsquare determinant of Frobenius excludes a scalar, leaving exactly the two CM eigenlines. Both norm-$\ell$ ideals are principal and their quotient curves have the initial $j$-invariant.
+
+At $p$ Frobenius exchanges the two $\alpha$-eigenlines. If a rational line here returned to the same $j$, composing the isogeny with a geometric isomorphism would produce an endomorphism $\beta$ of degree $\ell$ with that kernel. Commutation with $\alpha$ would preserve the kernel, so $\delta=\alpha\beta-\beta\alpha$ is nonzero. Its differential is zero. Consequently $p\le\deg\delta\le4\ell\deg\alpha$. The second inequality is the triangle inequality for the square root of the degree norm. An integral generator has $\deg\alpha\le41$. Thus on the entire cleared menu the quotient $j$ differs at $p$ and agrees at $q$. A supplied rational kernel gives $q$ by one coefficient gcd after evaluating the quotient invariant. The same trial bound covers every prime divisor of the nonzero $j_D$ and $j_D-1728$.
+
+## Rational points and the actual cofactor
+
+A numerical abscissa in the base field means $\pi P=P$ or $\pi P=-P$. At $p$ this requires and suffices that $p\equiv-1\pmod\ell$. At $q$ it requires and suffices that $\ell$ divide one of $q+1\pm t$, with $t$ the Frobenius trace. The norm form $t^2+|D|y^2=4q$ determines $|t|$ directly for unit group $\{\pm1\}$. On the Gaussian curve full rational two-torsion picks $t\equiv2\pmod4$. On the selected Eisenstein curve the rational point $(-1,0)$ picks the unique even trace magnitude. The grader computes these norm representations by binary lattice reduction.
+
+Let $E$ be the public cofactor with its entire $\ell$-part removed. For a prime $r$ and each of its two twists, set $N=r+1\pm t$ and $k=\ell E$. In $G=E_r(\mathbb F_r)$, the smaller invariant factor divides $r-1$ and the larger. Hence $|G[k]|\le\gcd(N,k\gcd(k,r-1))$. Sum this bound over the two twists with $\ell\mid N$, then divide by $2r$, to bound the chance that a uniform abscissa projects to exact order $\ell$. Each contributing abscissa has two lifts on the same twist, both points of order greater than two. Multiply the two local bounds and sum over arms. Four independent Haar starts on the first pair give total expected bilateral receipts below $2^{-342}$ across the solved panel and $2^{-1426}$ across the generated panel. With four Haar starts on every pair the bounds are $2^{-333}$ and $2^{-1036}$. The modulus-only run used fixed SHAKE-derived starts.
+
+## Incidence for independently sampled primes
+
+The nine fundamental squareclasses are independent: besides $-1$, each has a private prime. They are independent of the eleven $\ell$-characters. The prime number theorem for fixed arithmetic progressions therefore gives uniform sign vectors on independently sampled primes in a growing dyadic interval. For each field, the two prime characters have two equal assignments and one assignment for each ordered orientation of unequal signs. Give the orientations $0,+,-$ weights $2,1,1$. Conditional on the nine field orientations, let $c_\ell$ count the distinct nonzero orientations occurring among fields with $(D/\ell)=1$. Of the four equally probable assignments at this arm, exactly $4-c_\ell$ fail. Multiplying these counts across arms and summing all $3^9$ field patterns gives a bilateral rational line with probability $537137267983/549755813888\approx97.7047\%$. A public pair exists with probability $1044537/1048576$. Conditional on eligibility, the first public pair has a line with probability $1/2$. These are incidence rates for the stated finite menu. [Enumeration](cm-velu-graph-density.py) · [Exact probabilities](cm-velu-graph-density.json)

@@ -1,0 +1,1341 @@
+{
+ "mixed": {
+  "inputs": 55,
+  "totals": {
+   "simple_det": 46,
+   "simple_row": 18,
+   "j0": 31,
+   "j1728": 30,
+   "fixed": 43,
+   "clock": 43,
+   "simple_any": 52,
+   "simple_det__fixed_both": 37,
+   "simple_det__fixed_tensor_only": 9,
+   "simple_det__fixed_scalar_only": 6,
+   "simple_any__fixed_both": 40,
+   "simple_any__fixed_tensor_only": 12,
+   "simple_any__fixed_scalar_only": 3,
+   "simple_det__clock_both": 37,
+   "simple_det__clock_tensor_only": 9,
+   "simple_det__clock_scalar_only": 6,
+   "simple_any__clock_both": 40,
+   "simple_any__clock_tensor_only": 12,
+   "simple_any__clock_scalar_only": 3,
+   "first_four_arcs": 220,
+   "charged_scalar_arcs": 197,
+   "extra_arcs_actually_computed": 32
+  },
+  "native_checks": {
+   "native_matrices": 1008,
+   "native_entries": 1008,
+   "determinants": 504
+  },
+  "cpu_seconds": {
+   "simple": 1.2852770000000016,
+   "j0": 0.6281949999999994,
+   "j1728": 0.6261519999999998,
+   "fixed_scalar": 1.2564840000000004,
+   "all_scalar_including_overrun": 1.595747000000001
+  },
+  "completed_per_input": [
+   3,
+   4,
+   4
+  ],
+  "rows": {
+   "mixed-00": {
+    "n": 2623,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-01": {
+    "n": 5609,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-02": {
+    "n": 5063,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-03": {
+    "n": 3599,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-04": {
+    "n": 6649,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-05": {
+    "n": 2993,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-06": {
+    "n": 713,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-07": {
+    "n": 5917,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-08": {
+    "n": 1333,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-09": {
+    "n": 3337,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-10": {
+    "n": 2867,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-11": {
+    "n": 2173,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-12": {
+    "n": 2419,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-13": {
+    "n": 589,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-14": {
+    "n": 4189,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-15": {
+    "n": 10403,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-16": {
+    "n": 5893,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-17": {
+    "n": 6887,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-18": {
+    "n": 8989,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-19": {
+    "n": 9797,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-20": {
+    "n": 4087,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-21": {
+    "n": 8383,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-22": {
+    "n": 2747,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-23": {
+    "n": 7597,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-24": {
+    "n": 4819,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-25": {
+    "n": 1927,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-26": {
+    "n": 7313,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-27": {
+    "n": 6283,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-28": {
+    "n": 3233,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-29": {
+    "n": 10807,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-30": {
+    "n": 4453,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-31": {
+    "n": 1189,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "mixed-32": {
+    "n": 1763,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-33": {
+    "n": 6767,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-34": {
+    "n": 7373,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-35": {
+    "n": 1829,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-36": {
+    "n": 5183,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-37": {
+    "n": 5959,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-38": {
+    "n": 4757,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-39": {
+    "n": 899,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-00": {
+    "n": 2501,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-01": {
+    "n": 1271,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-02": {
+    "n": 1891,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-03": {
+    "n": 2911,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-04": {
+    "n": 6161,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-05": {
+    "n": 4331,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "both1-06": {
+    "n": 7171,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "neither1-00": {
+    "n": 7303,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "neither1-01": {
+    "n": 1739,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "neither1-02": {
+    "n": 8881,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "neither1-03": {
+    "n": 7081,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "neither1-04": {
+    "n": 5723,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "neither1-05": {
+    "n": 4399,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "neither1-06": {
+    "n": 5293,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "neither1-07": {
+    "n": 5767,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   }
+  },
+  "distinct_moduli_across_panels": 92,
+  "cross_panel_overlap": [
+   9797,
+   10403,
+   10807
+  ]
+ },
+ "repeat": {
+  "inputs": 40,
+  "totals": {
+   "simple_det": 16,
+   "simple_row": 22,
+   "j0": 25,
+   "j1728": 21,
+   "fixed": 35,
+   "clock": 35,
+   "simple_any": 32,
+   "simple_det__fixed_both": 15,
+   "simple_det__fixed_tensor_only": 1,
+   "simple_det__fixed_scalar_only": 20,
+   "simple_any__fixed_both": 27,
+   "simple_any__fixed_tensor_only": 5,
+   "simple_any__fixed_scalar_only": 8,
+   "simple_det__clock_both": 15,
+   "simple_det__clock_tensor_only": 1,
+   "simple_det__clock_scalar_only": 20,
+   "simple_any__clock_both": 27,
+   "simple_any__clock_tensor_only": 5,
+   "simple_any__clock_scalar_only": 8,
+   "first_four_arcs": 160,
+   "charged_scalar_arcs": 148,
+   "extra_arcs_actually_computed": 28
+  },
+  "native_checks": {
+   "native_matrices": 752,
+   "native_entries": 752,
+   "determinants": 376
+  },
+  "cpu_seconds": {
+   "simple": 3.269857999999994,
+   "j0": 1.6012979999999981,
+   "j1728": 1.5709030000000064,
+   "fixed_scalar": 3.1742589999999984,
+   "all_scalar_including_overrun": 4.092702999999999
+  },
+  "completed_per_input": [
+   3,
+   4.0,
+   4
+  ],
+  "rows": {
+   "mixed-00": {
+    "n": 22331,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-01": {
+    "n": 11021,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-02": {
+    "n": 10961,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-03": {
+    "n": 17201,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-04": {
+    "n": 9797,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-05": {
+    "n": 15347,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-06": {
+    "n": 15857,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-07": {
+    "n": 17399,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "mixed-08": {
+    "n": 12707,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-09": {
+    "n": 24287,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-10": {
+    "n": 13589,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "mixed-11": {
+    "n": 14873,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-12": {
+    "n": 22499,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-13": {
+    "n": 21209,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "mixed-14": {
+    "n": 27221,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-15": {
+    "n": 14453,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-16": {
+    "n": 18209,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-17": {
+    "n": 11009,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-18": {
+    "n": 16241,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "mixed-19": {
+    "n": 14279,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-20": {
+    "n": 16637,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": false,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-21": {
+    "n": 10403,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "mixed-22": {
+    "n": 16199,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "mixed-23": {
+    "n": 11639,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "both1-00": {
+    "n": 23707,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-01": {
+    "n": 15151,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "both1-02": {
+    "n": 15811,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": true,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-03": {
+    "n": 13843,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-04": {
+    "n": 17653,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "both1-05": {
+    "n": 13081,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "both1-06": {
+    "n": 21823,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both1-07": {
+    "n": 16459,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both5-00": {
+    "n": 10807,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both5-01": {
+    "n": 19519,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": true,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both5-02": {
+    "n": 13231,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both5-03": {
+    "n": 15481,
+    "completed_scalar_arcs": 3,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "both5-04": {
+    "n": 17947,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": true
+    }
+   },
+   "both5-05": {
+    "n": 14017,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": true,
+     "simple_row": false,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   },
+   "both5-06": {
+    "n": 22879,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": false,
+     "j0": false,
+     "j1728": true,
+     "fixed": true,
+     "clock": true,
+     "simple_any": false
+    }
+   },
+   "both5-07": {
+    "n": 16837,
+    "completed_scalar_arcs": 4,
+    "score": {
+     "simple_det": false,
+     "simple_row": true,
+     "j0": false,
+     "j1728": false,
+     "fixed": false,
+     "clock": false,
+     "simple_any": true
+    }
+   }
+  },
+  "distinct_moduli_across_panels": 92,
+  "cross_panel_overlap": [
+   9797,
+   10403,
+   10807
+  ]
+ }
+}

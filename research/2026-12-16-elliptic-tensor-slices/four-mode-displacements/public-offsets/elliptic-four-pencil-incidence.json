@@ -1,0 +1,34 @@
+{
+ "center": 1,
+ "nonzero_values": 48,
+ "certificate_bits": 33102,
+ "sha256": "4667ac1f5dd602799d7097313d25e793762e0266ba869f6e4eaf15edd2d54296",
+ "root_bound": 9728,
+ "panels": {
+  "hard": {
+   "inputs": 28,
+   "unit": 28,
+   "nonunits": []
+  },
+  "known": {
+   "inputs": 28,
+   "unit": 28,
+   "nonunits": []
+  },
+  "balanced": {
+   "inputs": 28,
+   "unit": 28,
+   "nonunits": []
+  },
+  "fresh": {
+   "inputs": 96,
+   "unit": 96,
+   "nonunits": []
+  },
+  "constructed": {
+   "inputs": 2,
+   "unit": 2,
+   "nonunits": []
+  }
+ }
+}

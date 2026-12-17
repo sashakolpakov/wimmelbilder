@@ -1,0 +1,37 @@
+{
+ "D": 2,
+ "h": 9,
+ "k": 4,
+ "cap": 12,
+ "checks": [
+  {
+   "p": 13,
+   "chi": -1,
+   "scale": 1,
+   "pairs_considered_per_embedding": 144,
+   "embedding_signed_hits": 1
+  },
+  {
+   "p": 13,
+   "chi": -1,
+   "scale": 2,
+   "pairs_considered_per_embedding": 144,
+   "embedding_signed_hits": 1
+  },
+  {
+   "p": 103,
+   "chi": 1,
+   "scale": 1,
+   "pairs_considered_per_embedding": 144,
+   "embedding_signed_hits": 0
+  },
+  {
+   "p": 103,
+   "chi": 1,
+   "scale": 2,
+   "pairs_considered_per_embedding": 144,
+   "embedding_signed_hits": 25
+  }
+ ],
+ "wall": 0.04264762485399842
+}

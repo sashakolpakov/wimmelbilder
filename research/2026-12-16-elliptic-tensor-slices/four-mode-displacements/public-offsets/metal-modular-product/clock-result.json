@@ -1,0 +1,39 @@
+{
+  "task": 0,
+  "input_bits": 928,
+  "curve_id": "ea9072a9e8651f6f3d5500bb83b8cfd855e1ccce30ab2aa2c2e3b8e31db487a9",
+  "B1": 255,
+  "pure_cpu_wall_s": 0.591059333179146,
+  "hybrid_wall_s": 2.721705582924187,
+  "gpu": {
+    "chunk_bits": 4,
+    "commands": 92,
+    "device": "Apple M5",
+    "dispatch_wait_wall_s": 2.144497790839523,
+    "lanes": 2,
+    "max_gpu_command_s": 0.032641374971717596,
+    "msl_library_s": 0.08246200019493699,
+    "output_bytes": 2088,
+    "pipeline_create_s": 0.0016376669518649578,
+    "process_cpu_s": 0.043559,
+    "readback_write_s": 0.0005835001356899738,
+    "shared_buffer_setup_s": 0.0006620003841817379,
+    "suffix_bits": 368,
+    "summed_gpu_command_s": 2.110439996700734,
+    "threads_per_threadgroup": 2,
+    "total_s": 2.260091374628246,
+    "exponent_bits": 371,
+    "sha256_input": "36fd06464c5a8f690cfe5d7888cc2cd7af3931f840fbb25ce368ca4826da4ed7",
+    "sha256_final_state": "1793536d3b94ddf3b75e67b89301684368d13e5168c99504eec96b30f132e02f"
+  },
+  "method": "one GPU lane per actual point, CPU table and gcd finish, single paired replay",
+  "exact_projective_sha256": [
+    "0557afef1f5b2586988e12d1a73156fdb6aab5fb5a4bd3b642f87058439f1e84",
+    "2f5f174e0690d02eb64ae6126b1eac51558bdc255e63ca6959b04f5dc5a4bbb8"
+  ],
+  "identical_worker_result": true,
+  "linked_cells": 16384,
+  "left_self": 16384,
+  "right_self": 16384,
+  "hits": []
+}

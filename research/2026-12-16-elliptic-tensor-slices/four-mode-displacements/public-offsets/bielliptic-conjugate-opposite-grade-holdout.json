@@ -1,0 +1,68 @@
+{
+ "panel": "holdout",
+ "inputs": 160,
+ "gradeable": 160,
+ "totals": {
+  "native_trace_twist_doubled_checks": 320,
+  "literal_fully_reconstructed_grids": 160,
+  "literal_both_field_indices": 0,
+  "literal_all_native_indices": 1,
+  "doubled_fully_reconstructed_grids": 160,
+  "doubled_both_field_indices": 0,
+  "doubled_all_native_indices": 2
+ },
+ "hits": [
+  {
+   "panel": "holdout",
+   "id": "arity-23-24",
+   "n": "33331432817663",
+   "i": 132,
+   "j": 189,
+   "factor": "4639771",
+   "arm": "literal",
+   "scale": 1,
+   "cofactor": "7183853",
+   "matching_chi": 1,
+   "matching_embeddings": {
+    "1": 1
+   },
+   "other_chi": -1,
+   "other_embedding_hits": 0
+  },
+  {
+   "panel": "holdout",
+   "id": "arity-23-24",
+   "n": "33331432817663",
+   "i": 132,
+   "j": 189,
+   "factor": "4639771",
+   "arm": "doubled",
+   "scale": 2,
+   "cofactor": "7183853",
+   "matching_chi": 1,
+   "matching_embeddings": {
+    "1": 1
+   },
+   "other_chi": -1,
+   "other_embedding_hits": 0
+  },
+  {
+   "panel": "holdout",
+   "id": "arity-23-27",
+   "n": "44790214109687",
+   "i": 462,
+   "j": 287,
+   "factor": "5466359",
+   "arm": "doubled",
+   "scale": 2,
+   "cofactor": "8193793",
+   "matching_chi": 1,
+   "matching_embeddings": {
+    "1": -1
+   },
+   "other_chi": -1,
+   "other_embedding_hits": 0
+  }
+ ],
+ "wall": 12.139652041718364
+}

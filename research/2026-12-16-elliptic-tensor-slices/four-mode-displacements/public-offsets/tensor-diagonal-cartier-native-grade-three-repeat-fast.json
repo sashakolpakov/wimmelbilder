@@ -1,0 +1,2309 @@
+{
+ "pair_panel": "tensor-diagonal-fast-repeat-three",
+ "checks": {
+  "native_matrices": 1280,
+  "native_entries": 2240,
+  "integer_determinants": 640
+ },
+ "measured": {
+  "cyclotomic_proper_arcs": 3,
+  "four_branches_proper_arcs": 2,
+  "three_branches_proper_arcs": 2,
+  "diagonal_first_row_proper_arcs": 50,
+  "diagonal_proper_arcs": 46,
+  "cyclotomic_inputs": 3,
+  "four_branches_inputs": 2,
+  "three_branches_inputs": 2,
+  "diagonal_inputs": 16,
+  "diagonal_first_row_inputs": 22,
+  "diagonal_inputs_all_sources_miss": 13,
+  "diagonal_first_row_only_vs_sources": 17,
+  "diagonal_either_rank_test_all_sources_miss": 26,
+  "diagonal_inputs_all_scalars_miss": 13,
+  "every_source_ordinary_at_both_primes_on_tensor_only_wins": 13,
+  "diagonal_arcs_all_sources_miss": 45,
+  "diagonal_arcs_all_scalar_miss": 45
+ },
+ "rows": {
+  "mixed-00": {
+   "n": 22331,
+   "primes": [
+    137,
+    163
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     22331,
+     22331,
+     22331,
+     22331
+    ],
+    "diagonal_first_row": [
+     137,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-01": {
+   "n": 11021,
+   "primes": [
+    103,
+    107
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     11021,
+     11021,
+     11021,
+     11021
+    ],
+    "diagonal_first_row": [
+     107,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-02": {
+   "n": 10961,
+   "primes": [
+    97,
+    113
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     10961,
+     10961,
+     10961,
+     10961
+    ],
+    "diagonal_first_row": [
+     97,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-03": {
+   "n": 17201,
+   "primes": [
+    103,
+    167
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     17201,
+     17201,
+     17201,
+     17201
+    ],
+    "diagonal_first_row": [
+     167,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-04": {
+   "n": 9797,
+   "primes": [
+    97,
+    101
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     9797,
+     97,
+     97,
+     97
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-05": {
+   "n": 15347,
+   "primes": [
+    103,
+    149
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     15347,
+     15347,
+     15347,
+     15347
+    ],
+    "diagonal_first_row": [
+     15347,
+     149,
+     149,
+     149
+    ]
+   }
+  },
+  "mixed-06": {
+   "n": 15857,
+   "primes": [
+    101,
+    157
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     15857,
+     157,
+     157,
+     157
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-07": {
+   "n": 17399,
+   "primes": [
+    127,
+    137
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     17399,
+     17399,
+     17399,
+     17399
+    ],
+    "diagonal_first_row": [
+     17399,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-08": {
+   "n": 12707,
+   "primes": [
+    97,
+    131
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     12707,
+     97,
+     97,
+     97
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-09": {
+   "n": 24287,
+   "primes": [
+    149,
+    163
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     24287,
+     24287,
+     24287,
+     24287
+    ],
+    "diagonal_first_row": [
+     24287,
+     149,
+     149,
+     149
+    ]
+   }
+  },
+  "mixed-10": {
+   "n": 13589,
+   "primes": [
+    107,
+    127
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     13589,
+     13589,
+     13589,
+     13589
+    ],
+    "diagonal_first_row": [
+     13589,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-11": {
+   "n": 14873,
+   "primes": [
+    107,
+    139
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     14873,
+     14873,
+     14873,
+     14873
+    ],
+    "diagonal_first_row": [
+     14873,
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  "mixed-12": {
+   "n": 22499,
+   "primes": [
+    149,
+    151
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     22499,
+     149,
+     149,
+     149
+    ],
+    "diagonal_first_row": [
+     22499,
+     149,
+     149,
+     149
+    ]
+   }
+  },
+  "mixed-13": {
+   "n": 21209,
+   "primes": [
+    127,
+    167
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     21209,
+     21209,
+     21209,
+     21209
+    ],
+    "diagonal_first_row": [
+     21209,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-14": {
+   "n": 27221,
+   "primes": [
+    163,
+    167
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     167,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     27221,
+     27221,
+     27221,
+     27221
+    ],
+    "diagonal_first_row": [
+     167,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-15": {
+   "n": 14453,
+   "primes": [
+    97,
+    149
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     14453,
+     14453,
+     14453,
+     14453
+    ],
+    "diagonal_first_row": [
+     14453,
+     149,
+     149,
+     149
+    ]
+   }
+  },
+  "mixed-16": {
+   "n": 18209,
+   "primes": [
+    131,
+    139
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     18209,
+     139,
+     139,
+     139
+    ],
+    "diagonal_first_row": [
+     18209,
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  "mixed-17": {
+   "n": 11009,
+   "primes": [
+    101,
+    109
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     11009,
+     109,
+     109,
+     109
+    ],
+    "diagonal_first_row": [
+     11009,
+     109,
+     109,
+     109
+    ]
+   }
+  },
+  "mixed-18": {
+   "n": 16241,
+   "primes": [
+    109,
+    149
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     16241,
+     16241,
+     16241,
+     16241
+    ],
+    "diagonal_first_row": [
+     16241,
+     16241,
+     16241,
+     16241
+    ]
+   }
+  },
+  "mixed-19": {
+   "n": 14279,
+   "primes": [
+    109,
+    131
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     109,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     14279,
+     109,
+     109,
+     109
+    ],
+    "diagonal_first_row": [
+     14279,
+     109,
+     109,
+     109
+    ]
+   }
+  },
+  "mixed-20": {
+   "n": 16637,
+   "primes": [
+    127,
+    131
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     16637,
+     127,
+     127,
+     127
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-21": {
+   "n": 10403,
+   "primes": [
+    101,
+    103
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     10403,
+     103,
+     103,
+     103
+    ],
+    "diagonal_first_row": [
+     10403,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-22": {
+   "n": 16199,
+   "primes": [
+    97,
+    167
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     16199,
+     16199,
+     16199,
+     16199
+    ],
+    "diagonal_first_row": [
+     16199,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "mixed-23": {
+   "n": 11639,
+   "primes": [
+    103,
+    113
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     11639,
+     11639,
+     11639,
+     11639
+    ],
+    "diagonal_first_row": [
+     11639,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both1-00": {
+   "n": 23707,
+   "primes": [
+    151,
+    157
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     23707,
+     157,
+     157,
+     157
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both1-01": {
+   "n": 15151,
+   "primes": [
+    109,
+    139
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     15151,
+     15151,
+     15151,
+     15151
+    ],
+    "diagonal_first_row": [
+     15151,
+     15151,
+     15151,
+     15151
+    ]
+   }
+  },
+  "both1-02": {
+   "n": 15811,
+   "primes": [
+    97,
+    163
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     15811,
+     15811,
+     15811,
+     15811
+    ],
+    "diagonal_first_row": [
+     97,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both1-03": {
+   "n": 13843,
+   "primes": [
+    109,
+    127
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     109,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     13843,
+     13843,
+     13843,
+     13843
+    ],
+    "diagonal_first_row": [
+     13843,
+     109,
+     109,
+     109
+    ]
+   }
+  },
+  "both1-04": {
+   "n": 17653,
+   "primes": [
+    127,
+    139
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     17653,
+     17653,
+     17653,
+     17653
+    ],
+    "diagonal_first_row": [
+     17653,
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  "both1-05": {
+   "n": 13081,
+   "primes": [
+    103,
+    127
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     13081,
+     13081,
+     13081,
+     13081
+    ],
+    "diagonal_first_row": [
+     127,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both1-06": {
+   "n": 21823,
+   "primes": [
+    139,
+    157
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     21823,
+     21823,
+     21823,
+     21823
+    ],
+    "diagonal_first_row": [
+     21823,
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  "both1-07": {
+   "n": 16459,
+   "primes": [
+    109,
+    151
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     0,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     16459,
+     109,
+     109,
+     109
+    ],
+    "diagonal_first_row": [
+     16459,
+     109,
+     109,
+     109
+    ]
+   }
+  },
+  "both5-00": {
+   "n": 10807,
+   "primes": [
+    101,
+    107
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     10807,
+     107,
+     107,
+     107
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-01": {
+   "n": 19519,
+   "primes": [
+    131,
+    149
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     149,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     19519,
+     149,
+     149,
+     149
+    ],
+    "diagonal_first_row": [
+     19519,
+     149,
+     149,
+     149
+    ]
+   }
+  },
+  "both5-02": {
+   "n": 13231,
+   "primes": [
+    101,
+    131
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     101,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     131,
+     1,
+     1
+    ],
+    "diagonal": [
+     101,
+     1,
+     1,
+     1
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-03": {
+   "n": 15481,
+   "primes": [
+    113,
+    137
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     137,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     15481,
+     15481,
+     15481,
+     15481
+    ],
+    "diagonal_first_row": [
+     137,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-04": {
+   "n": 17947,
+   "primes": [
+    131,
+    137
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     2,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     17947,
+     137,
+     137,
+     137
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-05": {
+   "n": 14017,
+   "primes": [
+    107,
+    131
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     2
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     14017,
+     107,
+     107,
+     107
+    ],
+    "diagonal_first_row": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-06": {
+   "n": 22879,
+   "primes": [
+    137,
+    167
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     1
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     22879,
+     22879,
+     22879,
+     22879
+    ],
+    "diagonal_first_row": [
+     22879,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "both5-07": {
+   "n": 16837,
+   "primes": [
+    113,
+    149
+   ],
+   "ranks_at_zero": {
+    "cyclotomic": [
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1
+    ],
+    "diagonal": [
+     1,
+     0
+    ]
+   },
+   "arc_divisors": {
+    "cyclotomic": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "four_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "three_branches": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "diagonal": [
+     16837,
+     16837,
+     16837,
+     16837
+    ],
+    "diagonal_first_row": [
+     16837,
+     149,
+     149,
+     149
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "inputs": 28,
+  "manifest_sha256": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627",
+  "eligible_side": "maximum over both roles",
+  "balanced_bound_assumption": "both factors >= floor(isqrt(n)/2)",
+  "scope": "eligible-side regular linked hits for fresh uniform admissible conic slopes",
+  "factor_aware_both_roles": {
+    "255": {
+      "frozen": {
+        "below_one": 28,
+        "below_2_to_minus_50": 28,
+        "min_median_max_negative_log2": [
+          59.8859,
+          248.5233,
+          617.7644
+        ]
+      },
+      "prime_menu": {
+        "below_one": 28,
+        "below_2_to_minus_50": 28,
+        "min_median_max_negative_log2": [
+          55.1801,
+          246.1723,
+          616.4578
+        ]
+      }
+    },
+    "2047": {
+      "frozen": {
+        "below_one": 0,
+        "below_2_to_minus_50": 0,
+        "min_median_max_negative_log2": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "prime_menu": {
+        "below_one": 0,
+        "below_2_to_minus_50": 0,
+        "min_median_max_negative_log2": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "8191": {
+      "frozen": {
+        "below_one": 0,
+        "below_2_to_minus_50": 0,
+        "min_median_max_negative_log2": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "prime_menu": {
+        "below_one": 0,
+        "below_2_to_minus_50": 0,
+        "min_median_max_negative_log2": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "full_local_grade_sha256": "321fb317725644e8828f99eb47ab351b94fb14ac66fb93fc82d8e7725f86a496"
+}

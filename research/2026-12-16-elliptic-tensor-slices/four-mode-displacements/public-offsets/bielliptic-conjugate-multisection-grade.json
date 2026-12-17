@@ -1,0 +1,1145 @@
+{
+ "holdout": {
+  "totals": {
+   "rows": 160,
+   "squarefree_certificates": 157,
+   "guard_splits": 3,
+   "two_splits": 18,
+   "two_cpu": 4.040797000000001,
+   "four_splits": 19,
+   "four_cpu": 4.078187000000016,
+   "scalar_splits": 20,
+   "scalar_cpu": 4.0903320000000045,
+   "prep_cpu": 9.608365000000001
+  },
+  "native_witness_counts": {
+   "arity-23-00": {
+    "two": 1,
+    "four": 2,
+    "scalar": 2
+   },
+   "arity-23-01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-02": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-03": {
+    "two": 2,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-04": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-05": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-06": {
+    "two": 1,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-07": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-09": {
+    "two": 0,
+    "four": 0,
+    "scalar": 4
+   },
+   "arity-23-10": {
+    "two": 1,
+    "four": 1,
+    "scalar": 1
+   },
+   "arity-23-11": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-16": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-18": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-19": {
+    "two": 1,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 2
+   },
+   "arity-23-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-23": {
+    "two": 1,
+    "four": 1,
+    "scalar": 1
+   },
+   "arity-23-24": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-25": {
+    "two": 1,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-26": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-27": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-28": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-23-29": {
+    "two": 1,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-23-30": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-23-31": {
+    "two": 1,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-25-00": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-02": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-03": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-04": {
+    "two": 0,
+    "four": 2,
+    "scalar": 0
+   },
+   "arity-25-05": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-06": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-07": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-09": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-25-10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-11": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-25-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-25-15": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-25-16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-18": {
+    "two": 2,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-19": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-24": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-26": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-28": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-29": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-25-30": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-25-31": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-00": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-26-01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-02": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-03": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-26-04": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-05": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-06": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-07": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-09": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-26-10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-11": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-17": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-26-18": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-19": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-20": {
+    "two": 1,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-26-23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-24": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-26": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-26-27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-28": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-29": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-30": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-26-31": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-00": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-02": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-03": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-04": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-05": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-06": {
+    "two": 0,
+    "four": 0,
+    "scalar": 1
+   },
+   "arity-28-07": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-09": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-11": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-18": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-19": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-24": {
+    "two": 0,
+    "four": 1,
+    "scalar": 0
+   },
+   "arity-28-25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-26": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-28": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-29": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-30": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-28-31": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-00": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-02": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-03": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-04": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-05": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-06": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-07": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-09": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-11": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-18": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-19": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-24": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-26": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-28": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-29": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-30": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "arity-32-31": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   }
+  }
+ },
+ "known": {
+  "totals": {
+   "rows": 28,
+   "squarefree_certificates": 28,
+   "guard_splits": 0,
+   "two_splits": 0,
+   "two_cpu": 1.0191020000000002,
+   "four_splits": 0,
+   "four_cpu": 1.0626130000000003,
+   "scalar_splits": 0,
+   "scalar_cpu": 1.0429400000000006,
+   "prep_cpu": 0.9859169999999999
+  },
+  "native_witness_counts": {
+   "row01": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row02": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row03": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row04": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row05": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row06": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row07": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row08": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row09": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row11": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row18": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row19": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row24": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row26": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "row28": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   }
+  }
+ },
+ "matched": {
+  "totals": {
+   "rows": 28,
+   "squarefree_certificates": 28,
+   "guard_splits": 0,
+   "two_splits": 0,
+   "two_cpu": 3.065281,
+   "four_splits": 0,
+   "four_cpu": 3.116450999999996,
+   "scalar_splits": 0,
+   "scalar_cpu": 3.1176569999999986,
+   "prep_cpu": 2.185101000000001
+  },
+  "native_witness_counts": {
+   "balanced-0": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-1": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-2": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-3": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-4": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-5": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-6": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-7": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-8": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-9": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-10": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-11": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-12": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-13": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-14": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-15": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-16": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-17": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-18": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-19": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-20": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-21": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-22": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-23": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-24": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-25": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-26": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   },
+   "balanced-27": {
+    "two": 0,
+    "four": 0,
+    "scalar": 0
+   }
+  }
+ },
+ "hard": {
+  "totals": {
+   "rows": 28,
+   "squarefree_certificates": 28,
+   "guard_splits": 0,
+   "two_splits": 0,
+   "two_cpu": 3.0753570000000003,
+   "four_splits": 0,
+   "four_cpu": 3.085979000000001,
+   "scalar_splits": 0,
+   "scalar_cpu": 3.1155050000000033,
+   "prep_cpu": 2.1297189999999975
+  },
+  "native_witness_counts": {}
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "offline_compilation": {
+    "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "llvm": [
+      20,
+      1,
+      8
+    ],
+    "target": "sm_86",
+    "ptx_version": "7.5",
+    "ptx_bytes": 39066,
+    "sha256_ptx": "fbbdb2efbc538a47f1dc31f5b267412dac010486b775e94625f7c3c2b6e1a1e3",
+    "sha256_cuda": "6ad6d3ea2818d8a7f4577374c6fa0669f65a6d8aceb59c4662d022b39770669e"
+  },
+  "ptx_local_depot_bytes_per_thread": 6732,
+  "device_execution_on_nvidia": false,
+  "first_checked_frozen_task": 0,
+  "exact_projective_sha256": [
+    "0557afef1f5b2586988e12d1a73156fdb6aab5fb5a4bd3b642f87058439f1e84",
+    "2f5f174e0690d02eb64ae6126b1eac51558bdc255e63ca6959b04f5dc5a4bbb8"
+  ],
+  "first_checked_frozen_input_sha256": "36fd06464c5a8f690cfe5d7888cc2cd7af3931f840fbb25ce368ca4826da4ed7",
+  "metal_and_emulation_same_complete_state_sha256": "1793536d3b94ddf3b75e67b89301684368d13e5168c99504eec96b30f132e02f",
+  "same_frozen_row": true,
+  "fresh_worker_receipt_sha256": "e3d99bb0852ebed8a4dcbfad4570cccf2ebbf2bd1a0eab86607017c4b07c6ca3",
+  "uneven_shard_receipt_sha256": "579588e79c24d2a1090df5b8da47f5c3561f6676d010713697a800b884360a0b",
+  "hardware_metal_batch_receipt_sha256": "3ebbec74e62c545d3305b30c91659755d1872cf3aca0843f15fea1b40125eb1d"
+}

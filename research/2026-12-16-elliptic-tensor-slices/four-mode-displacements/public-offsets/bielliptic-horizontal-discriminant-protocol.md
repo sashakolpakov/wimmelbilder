@@ -1,0 +1,3 @@
+# Follow-up quadratic discriminant gate
+
+The frozen horizontal equation factors into its old diagonal and a residual quadratic in the right abscissa. Before grading this added selector on the receipts, group all public left rows by Jacobi(Δ(V),N), Δ(V)=b²−2bV−3V²−4ac. Count actual residual incidences on each class; test gcd if the symbol is zero. As a matched control keep the same number of rows selected by the fixed SHA-256 ordering in the ordinate selector. Use all 244 original inputs and all three trajectories. Use the prior exhaustive horizontal incidence certificate to avoid another polynomial pass when grading subsets. This is a secondary analysis on the existing inputs.

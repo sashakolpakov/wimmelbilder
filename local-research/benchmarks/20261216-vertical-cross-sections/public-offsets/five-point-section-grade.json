@@ -1,0 +1,675 @@
+{
+  "three-point-section-baseline.jsonl": {
+    "sha256": "5bfbea5f3c96872d776abfc116d6e6f4e2410bd29af37e190de2439fa4a3214d",
+    "summary": {
+      "solved": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 4.652728
+      },
+      "hard": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 15.34216
+      },
+      "matched": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 15.338678
+      },
+      "fresh": {
+        "count": 12,
+        "splits": 2,
+        "stages": {
+          "exhausted": 10,
+          "pair": 1,
+          "triple": 1
+        },
+        "cpu": 0.11572800000000001
+      }
+    },
+    "decimal_replays": [
+      "holdout-4",
+      "holdout-8"
+    ],
+    "independent_pari": [
+      {
+        "label": "holdout-4",
+        "n": 2463110857548589447,
+        "g": 1766351273,
+        "address": [
+          0,
+          1,
+          3,
+          8
+        ],
+        "curve_orders": [
+          1766350560,
+          1394435168
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "holdout-8",
+        "n": 15025319542923197,
+        "g": 130358299,
+        "address": [
+          13,
+          10,
+          6
+        ],
+        "curve_orders": [
+          130359840,
+          115275538
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "three-point-section-repeat.jsonl": {
+    "sha256": "6e088870b27ffffbd1ec5f7c08d752763fa1de013699f7e936e1c12924e6b2d2",
+    "summary": {
+      "new": {
+        "count": 24,
+        "splits": 4,
+        "stages": {
+          "exhausted": 20,
+          "pair": 2,
+          "triple": 2
+        },
+        "cpu": 0.254117
+      }
+    },
+    "decimal_replays": [
+      "new-27-1",
+      "new-27-3",
+      "new-29-3",
+      "new-31-3"
+    ],
+    "independent_pari": [
+      {
+        "label": "new-27-1",
+        "n": 8319955638602063,
+        "g": 88998881,
+        "address": [
+          0,
+          1,
+          22,
+          3
+        ],
+        "curve_orders": [
+          88998413,
+          93490826
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-27-3",
+        "n": 11358282500108567,
+        "g": 85624349,
+        "address": [
+          21,
+          7,
+          23
+        ],
+        "curve_orders": [
+          85619923,
+          132654416
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-29-3",
+        "n": 157805230089026213,
+        "g": 298459019,
+        "address": [
+          0,
+          1,
+          1,
+          2
+        ],
+        "curve_orders": [
+          298462780,
+          528769252
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-31-3",
+        "n": 1834946821622709967,
+        "g": 1565636893,
+        "address": [
+          11,
+          24,
+          5
+        ],
+        "curve_orders": [
+          1565595280,
+          1172064806
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "five-point-section-rows.jsonl": {
+    "sha256": "11ddd8ada9c3e0b1581b3c7ae2defcbb2d57a69783121e5eeace4936d798bb30",
+    "summary": {
+      "solved": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 10.178203
+      },
+      "hard": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 30.547089
+      },
+      "matched": {
+        "count": 28,
+        "splits": 0,
+        "stages": {
+          "exhausted": 28
+        },
+        "cpu": 30.692721
+      },
+      "fresh": {
+        "count": 12,
+        "splits": 5,
+        "stages": {
+          "arity 4": 3,
+          "exhausted": 7,
+          "arity 5": 1,
+          "arity 3": 1
+        },
+        "cpu": 0.28869999999999996
+      },
+      "new": {
+        "count": 24,
+        "splits": 13,
+        "stages": {
+          "arity 4": 4,
+          "single": 1,
+          "right partial sums": 3,
+          "arity 5": 3,
+          "arity 2": 1,
+          "exhausted": 11,
+          "arity 3": 1
+        },
+        "cpu": 0.736216
+      }
+    },
+    "decimal_replays": [
+      "holdout-0",
+      "holdout-1",
+      "holdout-3",
+      "holdout-5",
+      "holdout-6",
+      "new-27-0",
+      "new-27-1",
+      "new-27-2",
+      "new-27-3",
+      "new-29-0",
+      "new-29-1",
+      "new-29-2",
+      "new-29-3",
+      "new-31-0",
+      "new-33-1",
+      "new-33-3",
+      "new-35-1",
+      "new-37-2"
+    ],
+    "independent_pari": [
+      {
+        "label": "holdout-0",
+        "n": 7605119511835577,
+        "g": 93710453,
+        "address": [
+          0,
+          13,
+          1,
+          6,
+          10
+        ],
+        "curve_orders": [
+          93694985,
+          81159145
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "holdout-1",
+        "n": 57700746979659011,
+        "g": 215417161,
+        "address": [
+          0,
+          7,
+          13,
+          12,
+          4
+        ],
+        "curve_orders": [
+          215411094,
+          267848576
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "holdout-3",
+        "n": 684367264756166479,
+        "g": 761269417,
+        "address": [
+          8,
+          9,
+          0,
+          2,
+          1
+        ],
+        "curve_orders": [
+          761304416,
+          898996509
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "holdout-5",
+        "n": 8361110834703621073,
+        "g": 2949571103,
+        "address": [
+          4,
+          15,
+          1,
+          7,
+          9
+        ],
+        "curve_orders": [
+          2949596328,
+          2834681407
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "holdout-6",
+        "n": 23357005768858810759,
+        "g": 5335455451,
+        "address": [
+          0,
+          12,
+          0,
+          15,
+          16
+        ],
+        "curve_orders": [
+          5335513788,
+          4377575791
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-27-0",
+        "n": 11859908644655063,
+        "g": 130500191,
+        "address": [
+          4,
+          0,
+          7,
+          9,
+          4
+        ],
+        "curve_orders": [
+          130489400,
+          90865490
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-27-2",
+        "n": 12373573990104907,
+        "g": 123682931,
+        "address": [
+          5,
+          0,
+          9,
+          10,
+          10
+        ],
+        "curve_orders": [
+          123675002,
+          100023813
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-29-1",
+        "n": 145256768331238643,
+        "g": 288463163,
+        "address": [
+          4,
+          8,
+          13,
+          14,
+          12
+        ],
+        "curve_orders": [
+          288466303,
+          503529822
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-29-2",
+        "n": 168220749851995441,
+        "g": 327225629,
+        "address": [
+          1,
+          0,
+          16,
+          11,
+          14
+        ],
+        "curve_orders": [
+          327193084,
+          514071696
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-31-0",
+        "n": 3131545436664204713,
+        "g": 1726822333,
+        "address": [
+          15,
+          0,
+          0,
+          13,
+          0
+        ],
+        "curve_orders": [
+          1726869508,
+          1813466204
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-33-1",
+        "n": 39689970255236268689,
+        "g": 5607548941,
+        "address": [
+          4,
+          15,
+          4,
+          10,
+          4
+        ],
+        "curve_orders": [
+          5607600240,
+          7077895428
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-33-3",
+        "n": 36652643253390925273,
+        "g": 5205672863,
+        "address": [
+          4,
+          6,
+          0,
+          1,
+          0
+        ],
+        "curve_orders": [
+          5205732168,
+          7040828997
+        ],
+        "orientations": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-35-1",
+        "n": 448623041496837978209,
+        "g": 22549752769,
+        "address": [
+          6,
+          0,
+          16,
+          11,
+          10
+        ],
+        "curve_orders": [
+          22549939555,
+          19895045162
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "new-37-2",
+        "n": 10967061267457223434061,
+        "g": 96636603233,
+        "address": [
+          9,
+          4,
+          6,
+          12,
+          3
+        ],
+        "curve_orders": [
+          96636728884,
+          113487723821
+        ],
+        "orientations": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "scalar_control": {
+    "count": 24,
+    "splits": 0,
+    "cpu": 0.254745,
+    "allowance": 0.254117
+  },
+  "random_five_point_interior": {
+    "solved": {
+      "count": 28,
+      "expected_hits_upper": 0.0225535259861053,
+      "log2_upper": -5.4705031897749326
+    },
+    "matched": {
+      "count": 28,
+      "expected_hits_upper": 5.412618816874621e-112,
+      "log2_upper": -369.6196198374049
+    }
+  }
+}

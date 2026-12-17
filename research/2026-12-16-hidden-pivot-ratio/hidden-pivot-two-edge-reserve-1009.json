@@ -1,0 +1,71 @@
+{
+  "ell": 1009,
+  "grid": 1008,
+  "preset_single_row_lower_kernel_constant": "2/5",
+  "two_step_dominance": "64/5625",
+  "max_reserved_native_fraction": "1/200",
+  "mass_per_allowed_coincidence": "1/1800",
+  "full_pair_overlap_upper": {
+    "fraction": "320671194445845693201297481941860347177311757779789/196159429230833773869868419475239575503198607639501078528",
+    "decimal": 1.6347477952155473e-06
+  },
+  "folds_with_any_eligible_spacing": 1008,
+  "spacing_count_definition": "ordered (d,relative spacing !=1) on units",
+  "allowed_spacings": 982154,
+  "possible_spacings": 1015056,
+  "cheap_set_max": 59,
+  "guaranteed_ratio_mass": {
+    "fraction": "491077/51108069600",
+    "decimal": 9.608600047770147e-06
+  },
+  "fixed_K": {
+    "8": {
+      "folds": 674,
+      "allowed_spacings": 662660,
+      "guaranteed_ratio_mass": {
+        "fraction": "33133/5110806960",
+        "decimal": 6.482929263288003e-06
+      }
+    },
+    "16": {
+      "folds": 930,
+      "allowed_spacings": 890160,
+      "guaranteed_ratio_mass": {
+        "fraction": "3709/425900580",
+        "decimal": 8.708605186684649e-06
+      }
+    },
+    "32": {
+      "folds": 994,
+      "allowed_spacings": 904416,
+      "guaranteed_ratio_mass": {
+        "fraction": "9421/1064751450",
+        "decimal": 8.848074355756924e-06
+      }
+    },
+    "64": {
+      "folds": 1006,
+      "allowed_spacings": 836928,
+      "guaranteed_ratio_mass": {
+        "fraction": "1453/177458575",
+        "decimal": 8.18782637018245e-06
+      }
+    },
+    "101": {
+      "folds": 1006,
+      "allowed_spacings": 770864,
+      "guaranteed_ratio_mass": {
+        "fraction": "48179/6388508700",
+        "decimal": 7.541509648409808e-06
+      }
+    },
+    "128": {
+      "folds": 1006,
+      "allowed_spacings": 720708,
+      "guaranteed_ratio_mass": {
+        "fraction": "3161/448316400",
+        "decimal": 7.0508239270301065e-06
+      }
+    }
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "sha256": "c3d5d62e1a74b35e3f283139d1edd9ebeee8f1f1f9296aedb22916a913d24531",
+  "summary": {
+    "solved": {
+      "count": 28,
+      "splits": 0,
+      "stages": {
+        "exhausted": 28
+      },
+      "cpu": 14.057884
+    },
+    "hard": {
+      "count": 28,
+      "splits": 0,
+      "stages": {
+        "exhausted": 28
+      },
+      "cpu": 46.549027
+    },
+    "matched": {
+      "count": 28,
+      "splits": 0,
+      "stages": {
+        "exhausted": 28
+      },
+      "cpu": 46.477372
+    },
+    "fresh": {
+      "count": 12,
+      "splits": 12,
+      "stages": {
+        "clock": 2,
+        "right partial sums": 5,
+        "arity 4": 2,
+        "arity 2": 1,
+        "arity 3": 1,
+        "arity 5": 1
+      },
+      "cpu": 0.29641
+    },
+    "new": {
+      "count": 24,
+      "splits": 19,
+      "stages": {
+        "arity 3": 3,
+        "clock": 5,
+        "right partial sums": 6,
+        "arity 5": 2,
+        "exhausted": 5,
+        "arity 4": 2,
+        "left partial sums": 1
+      },
+      "cpu": 0.9083370000000001
+    }
+  },
+  "verified_decimal_replays": 31,
+  "pari_signed_checks": [
+    {
+      "label": "holdout-2",
+      "n": 80265083099992841,
+      "g": 289106929,
+      "address": [
+        9,
+        0,
+        2,
+        3,
+        1
+      ],
+      "curve_orders": [
+        289131298,
+        277640256
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "holdout-3",
+      "n": 684367264756166479,
+      "g": 761269417,
+      "address": [
+        8,
+        9,
+        0,
+        2,
+        1
+      ],
+      "curve_orders": [
+        761304416,
+        898996509
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "holdout-6",
+      "n": 23357005768858810759,
+      "g": 4377696709,
+      "address": [
+        7,
+        0,
+        5,
+        0,
+        0
+      ],
+      "curve_orders": [
+        4377575791,
+        5335513788
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "holdout-9",
+      "n": 53897032078172141,
+      "g": 218384161,
+      "address": [
+        0,
+        7,
+        12,
+        4,
+        0
+      ],
+      "curve_orders": [
+        218377496,
+        246820786
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "holdout-11",
+      "n": 525708236555175301,
+      "g": 665017333,
+      "address": [
+        3,
+        5,
+        1,
+        1,
+        12
+      ],
+      "curve_orders": [
+        665021518,
+        790508961
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-27-0",
+      "n": 11859908644655063,
+      "g": 90880393,
+      "address": [
+        11,
+        0,
+        0,
+        4,
+        12
+      ],
+      "curve_orders": [
+        90865490,
+        130489400
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-29-1",
+      "n": 145256768331238643,
+      "g": 288463163,
+      "address": [
+        4,
+        8,
+        13,
+        14,
+        12
+      ],
+      "curve_orders": [
+        288466303,
+        503529822
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-31-1",
+      "n": 2210437884169125271,
+      "g": 1213406647,
+      "address": [
+        0,
+        13,
+        2,
+        4,
+        0
+      ],
+      "curve_orders": [
+        1213362969,
+        1821616124
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-33-0",
+      "n": 41910783393048839089,
+      "g": 4891866253,
+      "address": [
+        1,
+        7,
+        0,
+        0,
+        16
+      ],
+      "curve_orders": [
+        4891891784,
+        8567343737
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-35-1",
+      "n": 448623041496837978209,
+      "g": 22549752769,
+      "address": [
+        2,
+        0,
+        3,
+        13,
+        1
+      ],
+      "curve_orders": [
+        22549939555,
+        19895045162
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-35-2",
+      "n": 797786257978259732053,
+      "g": 32206900903,
+      "address": [
+        14,
+        0,
+        1,
+        6,
+        11
+      ],
+      "curve_orders": [
+        32206976368,
+        24770492261
+      ],
+      "orientations": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "new-37-2",
+      "n": 10967061267457223434061,
+      "g": 96636603233,
+      "address": [
+        9,
+        4,
+        6,
+        12,
+        3
+      ],
+      "curve_orders": [
+        96636728884,
+        113487723821
+      ],
+      "orientations": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "order_certificate": {
+    "sha256": "b45b758fc92985397faf12d5c13bd4a93be3a29a87ce43502785e95ab7b7b37b",
+    "summary": {
+      "hard": {
+        "count": 28,
+        "statuses": {
+          "cleared": 28
+        },
+        "cpu": 67.440586
+      },
+      "solved": {
+        "count": 28,
+        "statuses": {
+          "cleared": 28
+        },
+        "cpu": 27.666035
+      },
+      "matched": {
+        "count": 28,
+        "statuses": {
+          "cleared": 28
+        },
+        "cpu": 67.528813
+      }
+    },
+    "sum_address_gcds": 1091056,
+    "upper_per_cleared_semiprime": 0.06503205860798394
+  }
+}

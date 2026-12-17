@@ -1,0 +1,116 @@
+{
+  "hard": {
+    "inputs": 28,
+    "setup_common": 0,
+    "singular": [
+      0,
+      0
+    ],
+    "singleton": [
+      0,
+      0
+    ],
+    "independent_hits": [],
+    "one_origin_hits": [],
+    "independent_new_after_own_setup": [],
+    "one_origin_new_after_own_setup": [],
+    "independent_exclusive": [],
+    "one_origin_exclusive": [],
+    "raw_degenerate_events": 0,
+    "cpu": 110.46254900000002,
+    "elapsed": 1030.0830919607542,
+    "arm_cpu": {
+      "independent": 31.471586000000034,
+      "one_origin": 30.950439000000028
+    },
+    "independent_prep_cpu": 47.834883999999995,
+    "combined_verified": 0
+  },
+  "ordinary": {
+    "inputs": 16,
+    "setup_common": 0,
+    "singular": [
+      0,
+      0
+    ],
+    "singleton": [
+      0,
+      0
+    ],
+    "independent_hits": [
+      "ordinary-2",
+      "ordinary-4",
+      "ordinary-7",
+      "ordinary-12"
+    ],
+    "one_origin_hits": [
+      "ordinary-2",
+      "ordinary-4",
+      "ordinary-7"
+    ],
+    "independent_new_after_own_setup": [
+      "ordinary-2",
+      "ordinary-4",
+      "ordinary-7",
+      "ordinary-12"
+    ],
+    "one_origin_new_after_own_setup": [
+      "ordinary-2",
+      "ordinary-4",
+      "ordinary-7"
+    ],
+    "independent_exclusive": [
+      "ordinary-12"
+    ],
+    "one_origin_exclusive": [],
+    "raw_degenerate_events": 0,
+    "cpu": 1.1414479999999827,
+    "elapsed": 11.653971500694752,
+    "arm_cpu": {
+      "independent": 0.03258100000000752,
+      "one_origin": 0.030613999999971497
+    },
+    "independent_prep_cpu": 1.0748000000000246,
+    "combined_verified": 4
+  },
+  "known": {
+    "inputs": 2,
+    "setup_common": 0,
+    "singular": [
+      0,
+      0
+    ],
+    "singleton": [
+      0,
+      0
+    ],
+    "independent_hits": [
+      "ratio"
+    ],
+    "one_origin_hits": [
+      "ratio"
+    ],
+    "independent_new_after_own_setup": [
+      "ratio"
+    ],
+    "one_origin_new_after_own_setup": [
+      "ratio"
+    ],
+    "independent_exclusive": [],
+    "one_origin_exclusive": [],
+    "raw_degenerate_events": 0,
+    "cpu": 0.07106199999999774,
+    "elapsed": 0.5685709589160979,
+    "arm_cpu": {
+      "independent": 0.0013150000000052842,
+      "one_origin": 0.0012359999999915772
+    },
+    "independent_prep_cpu": 0.06827799999999229,
+    "combined_verified": 1
+  },
+  "sha256": {
+    "hard.jsonl": "fa1c017687082060a4b0ee40a0253b1cf1e6afc6eb3e421cc8d32cc81f7120b2",
+    "controls.jsonl": "23f6b7d14cae0bd8252d1d75b25d7c38b4784c1ea98475d08b31f744c0e3d1e9",
+    "controls-grading.json": "3acfda593673954768acf80999e9c606e58ac971fd7d3937b03fb286d5675291"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "n": 1022117,
+  "p": 1009,
+  "q": 1013,
+  "attempt": 5,
+  "curve_a": 90558,
+  "curve_b": 280182,
+  "D": 208062,
+  "original_P": [
+    919454,
+    510751
+  ],
+  "e": "1208416263045408490424177895868800",
+  "setup": [
+    {
+      "factor": "1013",
+      "where": "Miller tangent norm"
+    }
+  ],
+  "cayley_setup": [],
+  "n_only": {
+    "curves": {
+      "first_single": [
+        1,
+        1013
+      ],
+      "single_count": 22,
+      "section": {
+        "masks": 8388608,
+        "left_half_traces": 51,
+        "right_half_traces": 51,
+        "full_trace_intersections": 51,
+        "factor": "1013",
+        "hit": "opposite component directions",
+        "hit_half_masks": [
+          2175,
+          2239
+        ]
+      }
+    },
+    "torus": {
+      "first_single": [
+        1,
+        1013
+      ],
+      "single_count": 24,
+      "section": {
+        "masks": 8388608,
+        "left_half_traces": 51,
+        "right_half_traces": 51,
+        "full_trace_intersections": 51,
+        "factor": "1013",
+        "hit": "opposite component directions",
+        "hit_half_masks": [
+          1887,
+          959
+        ]
+      }
+    }
+  },
+  "native": [
+    {
+      "r": 1009,
+      "base_order": 972,
+      "norm_one_order": 1010,
+      "split": false,
+      "native_orders_tested": 17,
+      "chart_points": 648,
+      "section_hits": 6,
+      "section_rate": "1/108",
+      "cayley_points": 1009,
+      "cayley_hits": 9,
+      "cayley_rate": "9/1009",
+      "original_slot": [
+        661,
+        709
+      ],
+      "original_hit": false
+    },
+    {
+      "r": 1013,
+      "base_order": 1040,
+      "norm_one_order": 1012,
+      "split": true,
+      "native_orders_tested": 19,
+      "chart_points": 624,
+      "section_hits": 624,
+      "section_rate": "1",
+      "cayley_points": 1011,
+      "cayley_hits": 1011,
+      "cayley_rate": "1",
+      "original_slot": [
+        608,
+        660
+      ],
+      "original_hit": true
+    }
+  ],
+  "verified_one_slot_split_rate": "107/108",
+  "finite_cayley_split_rate": "1000/1009"
+}

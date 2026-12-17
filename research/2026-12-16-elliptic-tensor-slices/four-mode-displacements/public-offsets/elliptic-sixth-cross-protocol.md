@@ -1,0 +1,5 @@
+# Quadratic and cubic two-torsion cross-ratio
+
+Freeze the quadratic nonzero abscissas of v²=x(x²+7) and all three abscissas of v²=y³+y²−2y−1. Use the common cyclotomic model with t of order 7, X=t+t²+t⁴−t³−t⁵−t⁶, Y=t+t⁶. For z=1+X+Y compare W=z σ₂σ₃(z)/(σ₂(z) σ₃(z)) to its six conjugates after exponent N, with σ₂(t)=t⁻¹ and σ₃(t)=t². Compare with the same tests on (1+X)/(1−X) and (1+Y)/(1+σ₃Y), the full-power W^(N^6−1) test and the base-2 scalar tests at N−1,N+1,N^6−1. Check full content and any single sheet by exact integer resultant. Charge all unit guards. Include the full hard/known panels, the existing disjoint 96-case repeat and three positive predictions.
+
+In the latter generate prime p of 128, 256 or 384 bits of order six modulo seven. Write M=p²−p+1. Starting at a seeded multiplier with half as many bits as p, take the first prime q=tM+[p^a]_M for a=1,2,3 respectively. Freeze before observing the solver results, record even if another method also splits, and independently grade native group tests. The bare solver sees one decimal modulus per row.

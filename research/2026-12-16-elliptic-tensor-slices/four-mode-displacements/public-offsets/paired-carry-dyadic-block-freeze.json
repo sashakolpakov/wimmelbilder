@@ -1,0 +1,8 @@
+{
+  "protocol": "Hard matched controls only. Six distinct elliptic curves E_a:y^2=x^3+a*x+1, a=1..6, each with (0,1) multiplied by lcm(1..256). The first x is the sine, next four are cosine slopes, sixth is the base of b dyadic cosine slopes. b=floor((bit_length(n)-1)/5). First modulus also timed at 2^50,2^100,2^160 raw folded sign choices. Enumerate 16 free sign prefixes, use a bounded integer divisor-root lattice modulo n for each. Verify each gcd; secret primes withheld until completion.",
+  "sha256": {
+    "paired-carry-dyadic-block.py": "8316c6ba927dea6062d1bb533ecd11aa99e67a04bd257839927ae9489defbb24",
+    "paired-carry-elliptic-tensor.py": "8456021d31a2a0cb7ca159710fd8c05b22d880d58523deac5ce689fa88ba0461",
+    "ordinary-critical-cross-slice-freeze.json": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627"
+  }
+}

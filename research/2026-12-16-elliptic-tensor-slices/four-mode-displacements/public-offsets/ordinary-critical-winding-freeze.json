@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b4cedd110e07f3383daa8bac1e46eca2e2c1cbf9fa4bb6cae3f23d87b96244fd",
+  "decimal_list_sha256": "c56beda2f55911d5793274c5812a2f0335569ea739ba3d27e640273fc25dfab5",
+  "settings": "Two fixed harmonics (one SHAKE256 of decimal n and x(MP)), raw ordered coefficients (1,1),(A,B),(B,A), product lifts -2 through +2; verify every returned proper gcd by integer division.",
+  "matched_controls": 28
+}

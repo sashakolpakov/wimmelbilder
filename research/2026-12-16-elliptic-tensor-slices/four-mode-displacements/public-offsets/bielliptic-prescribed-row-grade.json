@@ -1,0 +1,3298 @@
+{
+ "panels": {
+  "holdout": {
+   "rows": 160,
+   "D_tickets": 401,
+   "parameter_tickets": 160,
+   "natural_trials": 327680,
+   "natural_factors": 0,
+   "B_trials": 327680,
+   "B_factors": 0,
+   "scalar_0_trials": 327680,
+   "scalar_0_factors": 0,
+   "scalar_1_trials": 327680,
+   "scalar_1_factors": 0,
+   "actual_native_four_vs_zero": 160
+  },
+  "known": {
+   "rows": 28,
+   "D_tickets": 67,
+   "parameter_tickets": 28,
+   "natural_trials": 14336,
+   "natural_factors": 0,
+   "B_trials": 14336,
+   "B_factors": 0,
+   "scalar_0_trials": 14336,
+   "scalar_0_factors": 0,
+   "scalar_1_trials": 14336,
+   "scalar_1_factors": 0,
+   "actual_native_four_vs_zero": 28
+  },
+  "matched": {
+   "rows": 28,
+   "D_tickets": 81,
+   "parameter_tickets": 28,
+   "natural_trials": 14336,
+   "natural_factors": 0,
+   "B_trials": 14336,
+   "B_factors": 0,
+   "scalar_0_trials": 14336,
+   "scalar_0_factors": 0,
+   "scalar_1_trials": 14336,
+   "scalar_1_factors": 0,
+   "actual_native_four_vs_zero": 28
+  },
+  "hard": {
+   "rows": 28,
+   "D_tickets": 74,
+   "parameter_tickets": 28,
+   "natural_trials": 14336,
+   "natural_factors": 0,
+   "B_trials": 14336,
+   "B_factors": 0,
+   "scalar_0_trials": 14336,
+   "scalar_0_factors": 0,
+   "scalar_1_trials": 14336,
+   "scalar_1_factors": 0
+  }
+ },
+ "small_native_subgroups": {
+  "arity-23-00": {
+   "split_prime": 4616371,
+   "curve_order": 4617312,
+   "natural": {
+    "subgroup_order": 384776,
+    "root_indices": [
+     160994,
+     223782
+    ],
+    "first_index_from_two": 160994
+   },
+   "B": {
+    "subgroup_order": 2308656,
+    "root_indices": [
+     532619,
+     532620,
+     1776036,
+     1776037
+    ],
+    "first_index_from_two": 532619
+   }
+  },
+  "arity-23-01": {
+   "split_prime": 6273073,
+   "curve_order": 6273693,
+   "natural": {
+    "subgroup_order": 6273693,
+    "root_indices": [
+     679810,
+     2869765,
+     3403928,
+     5593883
+    ],
+    "first_index_from_two": 679810
+   },
+   "B": {
+    "subgroup_order": 6273693,
+    "root_indices": [
+     2735737,
+     2735738,
+     3537955,
+     3537956
+    ],
+    "first_index_from_two": 2735737
+   }
+  },
+  "arity-23-02": {
+   "split_prime": 6153509,
+   "curve_order": 6152037,
+   "natural": {
+    "subgroup_order": 6152037,
+    "root_indices": [
+     455428,
+     1949046,
+     4202991,
+     5696609
+    ],
+    "first_index_from_two": 455428
+   },
+   "B": {
+    "subgroup_order": 6152037,
+    "root_indices": [
+     2588601,
+     2588602,
+     3563435,
+     3563436
+    ],
+    "first_index_from_two": 2588601
+   }
+  },
+  "arity-23-03": {
+   "split_prime": 4570591,
+   "curve_order": 4571722,
+   "natural": {
+    "subgroup_order": 4571722,
+    "root_indices": [
+     256731,
+     726803,
+     3844919,
+     4314991
+    ],
+    "first_index_from_two": 256731
+   },
+   "B": {
+    "subgroup_order": 2285861,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-04": {
+   "split_prime": 5341199,
+   "curve_order": 5339832,
+   "natural": {
+    "subgroup_order": 667479,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 444986,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-05": {
+   "split_prime": 5364679,
+   "curve_order": 5361314,
+   "natural": {
+    "subgroup_order": 2680657,
+    "root_indices": [
+     1238827,
+     1441830
+    ],
+    "first_index_from_two": 1238827
+   },
+   "B": {
+    "subgroup_order": 5361314,
+    "root_indices": [
+     807788,
+     807789,
+     4553525,
+     4553526
+    ],
+    "first_index_from_two": 807788
+   }
+  },
+  "arity-23-06": {
+   "split_prime": 4930001,
+   "curve_order": 4926842,
+   "natural": {
+    "subgroup_order": 2463421,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 2463421,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-07": {
+   "split_prime": 4815593,
+   "curve_order": 4815876,
+   "natural": {
+    "subgroup_order": 2407938,
+    "root_indices": [
+     1001322,
+     1406616
+    ],
+    "first_index_from_two": 1001322
+   },
+   "B": {
+    "subgroup_order": 4815876,
+    "root_indices": [
+     569076,
+     569077,
+     4246799,
+     4246800
+    ],
+    "first_index_from_two": 569076
+   }
+  },
+  "arity-23-08": {
+   "split_prime": 7616041,
+   "curve_order": 7615986,
+   "natural": {
+    "subgroup_order": 3807993,
+    "root_indices": [
+     128819,
+     1526418,
+     2281575,
+     3679174
+    ],
+    "first_index_from_two": 128819
+   },
+   "B": {
+    "subgroup_order": 3807993,
+    "root_indices": [
+     630626,
+     630627,
+     3177366,
+     3177367
+    ],
+    "first_index_from_two": 630626
+   }
+  },
+  "arity-23-09": {
+   "split_prime": 4662863,
+   "curve_order": 4660278,
+   "natural": {
+    "subgroup_order": 4660278,
+    "root_indices": [
+     211938,
+     1449135,
+     3211143,
+     4448340
+    ],
+    "first_index_from_two": 211938
+   },
+   "B": {
+    "subgroup_order": 1553426,
+    "root_indices": [
+     638747,
+     638748,
+     914678,
+     914679
+    ],
+    "first_index_from_two": 638747
+   }
+  },
+  "arity-23-10": {
+   "split_prime": 6156113,
+   "curve_order": 6155365,
+   "natural": {
+    "subgroup_order": 6155365,
+    "root_indices": [
+     2009923,
+     2402354,
+     3753011,
+     4145442
+    ],
+    "first_index_from_two": 2009923
+   },
+   "B": {
+    "subgroup_order": 6155365,
+    "root_indices": [
+     2352541,
+     2352542,
+     3802823,
+     3802824
+    ],
+    "first_index_from_two": 2352541
+   }
+  },
+  "arity-23-11": {
+   "split_prime": 4714999,
+   "curve_order": 4718365,
+   "natural": {
+    "subgroup_order": 4718365,
+    "root_indices": [
+     1805838,
+     2093579,
+     2624786,
+     2912527
+    ],
+    "first_index_from_two": 1805838
+   },
+   "B": {
+    "subgroup_order": 4718365,
+    "root_indices": [
+     831853,
+     831854,
+     3886511,
+     3886512
+    ],
+    "first_index_from_two": 831853
+   }
+  },
+  "arity-23-12": {
+   "split_prime": 8056297,
+   "curve_order": 8059426,
+   "natural": {
+    "subgroup_order": 8059426,
+    "root_indices": [
+     1680622,
+     3556932,
+     4502494,
+     6378804
+    ],
+    "first_index_from_two": 1680622
+   },
+   "B": {
+    "subgroup_order": 4029713,
+    "root_indices": [
+     151298,
+     151299,
+     3878414,
+     3878415
+    ],
+    "first_index_from_two": 151298
+   }
+  },
+  "arity-23-13": {
+   "split_prime": 6450299,
+   "curve_order": 6447759,
+   "natural": {
+    "subgroup_order": 6447759,
+    "root_indices": [
+     459417,
+     1534973,
+     4912786,
+     5988342
+    ],
+    "first_index_from_two": 459417
+   },
+   "B": {
+    "subgroup_order": 6447759,
+    "root_indices": [
+     3152282,
+     3152283,
+     3295476,
+     3295477
+    ],
+    "first_index_from_two": 3152282
+   }
+  },
+  "arity-23-14": {
+   "split_prime": 7696321,
+   "curve_order": 7696032,
+   "natural": {
+    "subgroup_order": 3848016,
+    "root_indices": [
+     17311,
+     3830705
+    ],
+    "first_index_from_two": 17311
+   },
+   "B": {
+    "subgroup_order": 7696032,
+    "root_indices": [
+     3583558,
+     3583559,
+     4112473,
+     4112474
+    ],
+    "first_index_from_two": 3583558
+   }
+  },
+  "arity-23-15": {
+   "split_prime": 7899457,
+   "curve_order": 7901100,
+   "natural": {
+    "subgroup_order": 1316850,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 526740,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-16": {
+   "split_prime": 6502241,
+   "curve_order": 6503367,
+   "natural": {
+    "subgroup_order": 500259,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 2167789,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-17": {
+   "split_prime": 6414193,
+   "curve_order": 6412250,
+   "natural": {
+    "subgroup_order": 6412250,
+    "root_indices": [
+     119232,
+     3154442,
+     3257808,
+     6293018
+    ],
+    "first_index_from_two": 119232
+   },
+   "B": {
+    "subgroup_order": 3206125,
+    "root_indices": [
+     272917,
+     272918,
+     2933207,
+     2933208
+    ],
+    "first_index_from_two": 272917
+   }
+  },
+  "arity-23-18": {
+   "split_prime": 5229223,
+   "curve_order": 5225931,
+   "natural": {
+    "subgroup_order": 1741977,
+    "root_indices": [
+     672093,
+     1069884
+    ],
+    "first_index_from_two": 672093
+   },
+   "B": {
+    "subgroup_order": 1741977,
+    "root_indices": [
+     236681,
+     236682,
+     1505295,
+     1505296
+    ],
+    "first_index_from_two": 236681
+   }
+  },
+  "arity-23-19": {
+   "split_prime": 4625233,
+   "curve_order": 4625136,
+   "natural": {
+    "subgroup_order": 192714,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 1541712,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-20": {
+   "split_prime": 6420061,
+   "curve_order": 6420060,
+   "natural": {
+    "subgroup_order": 1070010,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 3210030,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-21": {
+   "split_prime": 5273287,
+   "curve_order": 5276152,
+   "natural": {
+    "subgroup_order": 5276152,
+    "root_indices": [
+     1078005,
+     2341430,
+     2934722,
+     4198147
+    ],
+    "first_index_from_two": 1078005
+   },
+   "B": {
+    "subgroup_order": 5276152,
+    "root_indices": [
+     2098473,
+     2098474,
+     3177678,
+     3177679
+    ],
+    "first_index_from_two": 2098473
+   }
+  },
+  "arity-23-22": {
+   "split_prime": 5991571,
+   "curve_order": 5988164,
+   "natural": {
+    "subgroup_order": 2994082,
+    "root_indices": [
+     392924,
+     2601158
+    ],
+    "first_index_from_two": 392924
+   },
+   "B": {
+    "subgroup_order": 2994082,
+    "root_indices": [
+     934598,
+     934599,
+     2059483,
+     2059484
+    ],
+    "first_index_from_two": 934598
+   }
+  },
+  "arity-23-23": {
+   "split_prime": 7629199,
+   "curve_order": 7632930,
+   "natural": {
+    "subgroup_order": 7632930,
+    "root_indices": [
+     513123,
+     788467,
+     6844463,
+     7119807
+    ],
+    "first_index_from_two": 513123
+   },
+   "B": {
+    "subgroup_order": 763293,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-24": {
+   "split_prime": 4639771,
+   "curve_order": 4639428,
+   "natural": {
+    "subgroup_order": 773238,
+    "root_indices": [
+     144992,
+     628246
+    ],
+    "first_index_from_two": 144992
+   },
+   "B": {
+    "subgroup_order": 773238,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-25": {
+   "split_prime": 5009519,
+   "curve_order": 5008494,
+   "natural": {
+    "subgroup_order": 1669498,
+    "root_indices": [
+     303697,
+     467468,
+     1202030,
+     1365801
+    ],
+    "first_index_from_two": 303697
+   },
+   "B": {
+    "subgroup_order": 1669498,
+    "root_indices": [
+     348248,
+     348249,
+     1321249,
+     1321250
+    ],
+    "first_index_from_two": 348248
+   }
+  },
+  "arity-23-26": {
+   "split_prime": 7782337,
+   "curve_order": 7781946,
+   "natural": {
+    "subgroup_order": 2593982,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 1296991,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-27": {
+   "split_prime": 5466359,
+   "curve_order": 5468120,
+   "natural": {
+    "subgroup_order": 5468120,
+    "root_indices": [
+     604438,
+     629953,
+     4838167,
+     4863682
+    ],
+    "first_index_from_two": 604438
+   },
+   "B": {
+    "subgroup_order": 156232,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-23-28": {
+   "split_prime": 6989657,
+   "curve_order": 6988657,
+   "natural": {
+    "subgroup_order": 6988657,
+    "root_indices": [
+     618812,
+     1381722,
+     5606935,
+     6369845
+    ],
+    "first_index_from_two": 618812
+   },
+   "B": {
+    "subgroup_order": 6988657,
+    "root_indices": [
+     1708842,
+     1708843,
+     5279814,
+     5279815
+    ],
+    "first_index_from_two": 1708842
+   }
+  },
+  "arity-23-29": {
+   "split_prime": 4586633,
+   "curve_order": 4584824,
+   "natural": {
+    "subgroup_order": 4584824,
+    "root_indices": [
+     1304864,
+     1407025,
+     3177799,
+     3279960
+    ],
+    "first_index_from_two": 1304864
+   },
+   "B": {
+    "subgroup_order": 4584824,
+    "root_indices": [
+     525264,
+     525265,
+     4059559,
+     4059560
+    ],
+    "first_index_from_two": 525264
+   }
+  },
+  "arity-23-30": {
+   "split_prime": 6061813,
+   "curve_order": 6062390,
+   "natural": {
+    "subgroup_order": 1212478,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 3031195,
+    "root_indices": [
+     97188,
+     97189,
+     2934006,
+     2934007
+    ],
+    "first_index_from_two": 97188
+   }
+  },
+  "arity-23-31": {
+   "split_prime": 5507009,
+   "curve_order": 5509200,
+   "natural": {
+    "subgroup_order": 5509200,
+    "root_indices": [
+     890070,
+     1675530,
+     3833670,
+     4619130
+    ],
+    "first_index_from_two": 890070
+   },
+   "B": {
+    "subgroup_order": 4591,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-00": {
+   "split_prime": 26441941,
+   "curve_order": 26441544,
+   "natural": {
+    "subgroup_order": 4406924,
+    "root_indices": [
+     1809989,
+     2596935
+    ],
+    "first_index_from_two": 1809989
+   },
+   "B": {
+    "subgroup_order": 13220772,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-01": {
+   "split_prime": 23889937,
+   "curve_order": 23885486,
+   "natural": {
+    "subgroup_order": 11942743,
+    "root_indices": [
+     1475373,
+     4502950,
+     7439793,
+     10467370
+    ],
+    "first_index_from_two": 1475373
+   },
+   "B": {
+    "subgroup_order": 11942743,
+    "root_indices": [
+     5833289,
+     5833290,
+     6109453,
+     6109454
+    ],
+    "first_index_from_two": 5833289
+   }
+  },
+  "arity-25-02": {
+   "split_prime": 25752863,
+   "curve_order": 25745427,
+   "natural": {
+    "subgroup_order": 25745427,
+    "root_indices": [
+     4393835,
+     5442443,
+     20302984,
+     21351592
+    ],
+    "first_index_from_two": 4393835
+   },
+   "B": {
+    "subgroup_order": 25745427,
+    "root_indices": [
+     6313531,
+     6313532,
+     19431895,
+     19431896
+    ],
+    "first_index_from_two": 6313531
+   }
+  },
+  "arity-25-03": {
+   "split_prime": 31126327,
+   "curve_order": 31134270,
+   "natural": {
+    "subgroup_order": 31134270,
+    "root_indices": [
+     2337774,
+     7042592,
+     24091678,
+     28796496
+    ],
+    "first_index_from_two": 2337774
+   },
+   "B": {
+    "subgroup_order": 15567135,
+    "root_indices": [
+     2961806,
+     2961807,
+     12605328,
+     12605329
+    ],
+    "first_index_from_two": 2961806
+   }
+  },
+  "arity-25-04": {
+   "split_prime": 21204223,
+   "curve_order": 21208336,
+   "natural": {
+    "subgroup_order": 10604168,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 10604168,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-05": {
+   "split_prime": 29333743,
+   "curve_order": 29324841,
+   "natural": {
+    "subgroup_order": 9774947,
+    "root_indices": [
+     1060513,
+     8714434
+    ],
+    "first_index_from_two": 1060513
+   },
+   "B": {
+    "subgroup_order": 4189263,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-06": {
+   "split_prime": 26799551,
+   "curve_order": 26793828,
+   "natural": {
+    "subgroup_order": 6698457,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 1488546,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-07": {
+   "split_prime": 22770679,
+   "curve_order": 22773798,
+   "natural": {
+    "subgroup_order": 22773798,
+    "root_indices": [
+     4682732,
+     4824436,
+     17949362,
+     18091066
+    ],
+    "first_index_from_two": 4682732
+   },
+   "B": {
+    "subgroup_order": 11386899,
+    "root_indices": [
+     4748485,
+     4748486,
+     6638413,
+     6638414
+    ],
+    "first_index_from_two": 4748485
+   }
+  },
+  "arity-25-08": {
+   "split_prime": 27646247,
+   "curve_order": 27650880,
+   "natural": {
+    "subgroup_order": 4608480,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 13825440,
+    "root_indices": [
+     4507459,
+     4507460,
+     9317980,
+     9317981
+    ],
+    "first_index_from_two": 4507459
+   }
+  },
+  "arity-25-09": {
+   "split_prime": 28255979,
+   "curve_order": 28262508,
+   "natural": {
+    "subgroup_order": 4710418,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 9420836,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-10": {
+   "split_prime": 17722433,
+   "curve_order": 17716398,
+   "natural": {
+    "subgroup_order": 17716398,
+    "root_indices": [
+     5765124,
+     8229478,
+     9486920,
+     11951274
+    ],
+    "first_index_from_two": 5765124
+   },
+   "B": {
+    "subgroup_order": 466221,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-11": {
+   "split_prime": 28377311,
+   "curve_order": 28385292,
+   "natural": {
+    "subgroup_order": 9461764,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 9461764,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-12": {
+   "split_prime": 18694817,
+   "curve_order": 18699045,
+   "natural": {
+    "subgroup_order": 18699045,
+    "root_indices": [
+     833514,
+     3568536,
+     15130509,
+     17865531
+    ],
+    "first_index_from_two": 833514
+   },
+   "B": {
+    "subgroup_order": 6233015,
+    "root_indices": [
+     2752517,
+     2752518,
+     3480497,
+     3480498
+    ],
+    "first_index_from_two": 2752517
+   }
+  },
+  "arity-25-13": {
+   "split_prime": 24595591,
+   "curve_order": 24595356,
+   "natural": {
+    "subgroup_order": 8198452,
+    "root_indices": [
+     2525755,
+     5672697
+    ],
+    "first_index_from_two": 2525755
+   },
+   "B": {
+    "subgroup_order": 24595356,
+    "root_indices": [
+     3094113,
+     3094114,
+     21501242,
+     21501243
+    ],
+    "first_index_from_two": 3094113
+   }
+  },
+  "arity-25-14": {
+   "split_prime": 23891149,
+   "curve_order": 23894012,
+   "natural": {
+    "subgroup_order": 5973503,
+    "root_indices": [
+     2945671,
+     3027832
+    ],
+    "first_index_from_two": 2945671
+   },
+   "B": {
+    "subgroup_order": 23894012,
+    "root_indices": [
+     8689927,
+     8689928,
+     15204084,
+     15204085
+    ],
+    "first_index_from_two": 8689927
+   }
+  },
+  "arity-25-15": {
+   "split_prime": 24247747,
+   "curve_order": 24240106,
+   "natural": {
+    "subgroup_order": 24240106,
+    "root_indices": [
+     4061415,
+     9066161,
+     15173945,
+     20178691
+    ],
+    "first_index_from_two": 4061415
+   },
+   "B": {
+    "subgroup_order": 12120053,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-16": {
+   "split_prime": 20215661,
+   "curve_order": 20209260,
+   "natural": {
+    "subgroup_order": 1684105,
+    "root_indices": [
+     452379,
+     1231726
+    ],
+    "first_index_from_two": 452379
+   },
+   "B": {
+    "subgroup_order": 5052315,
+    "root_indices": [
+     465576,
+     465577,
+     4586738,
+     4586739
+    ],
+    "first_index_from_two": 465576
+   }
+  },
+  "arity-25-17": {
+   "split_prime": 32700959,
+   "curve_order": 32704705,
+   "natural": {
+    "subgroup_order": 6540941,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 32704705,
+    "root_indices": [
+     2381016,
+     2381017,
+     30323688,
+     30323689
+    ],
+    "first_index_from_two": 2381016
+   }
+  },
+  "arity-25-18": {
+   "split_prime": 28110079,
+   "curve_order": 28104930,
+   "natural": {
+    "subgroup_order": 5620986,
+    "root_indices": [
+     645222,
+     4975764
+    ],
+    "first_index_from_two": 645222
+   },
+   "B": {
+    "subgroup_order": 4014990,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-25-19": {
+   "split_prime": 22923073,
+   "curve_order": 22924104,
+   "natural": {
+    "subgroup_order": 11462052,
+    "root_indices": [
+     2395413,
+     3332984,
+     8129068,
+     9066639
+    ],
+    "first_index_from_two": 2395413
+   },
+   "B": {
+    "subgroup_order": 11462052,
+    "root_indices": [
+     585488,
+     585489,
+     10876563,
+     10876564
+    ],
+    "first_index_from_two": 585488
+   }
+  },
+  "arity-25-20": {
+   "split_prime": 33416321,
+   "curve_order": 33418990,
+   "natural": {
+    "subgroup_order": 16709495,
+    "root_indices": [
+     1435302,
+     15274193
+    ],
+    "first_index_from_two": 1435302
+   },
+   "B": {
+    "subgroup_order": 33418990,
+    "root_indices": [
+     4092946,
+     4092947,
+     29326043,
+     29326044
+    ],
+    "first_index_from_two": 4092946
+   }
+  },
+  "arity-25-21": {
+   "split_prime": 18844073,
+   "curve_order": 18848867,
+   "natural": {
+    "subgroup_order": 18848867,
+    "root_indices": [
+     684271,
+     9244097,
+     9604770,
+     18164596
+    ],
+    "first_index_from_two": 684271
+   },
+   "B": {
+    "subgroup_order": 18848867,
+    "root_indices": [
+     5167686,
+     5167687,
+     13681180,
+     13681181
+    ],
+    "first_index_from_two": 5167686
+   }
+  },
+  "arity-25-22": {
+   "split_prime": 33138487,
+   "curve_order": 33137756,
+   "natural": {
+    "subgroup_order": 8284439,
+    "root_indices": [
+     210733,
+     8073706
+    ],
+    "first_index_from_two": 210733
+   },
+   "B": {
+    "subgroup_order": 33137756,
+    "root_indices": [
+     2151076,
+     2151077,
+     30986679,
+     30986680
+    ],
+    "first_index_from_two": 2151076
+   }
+  },
+  "arity-25-23": {
+   "split_prime": 26978383,
+   "curve_order": 26984463,
+   "natural": {
+    "subgroup_order": 26984463,
+    "root_indices": [
+     3969807,
+     4594638,
+     22389825,
+     23014656
+    ],
+    "first_index_from_two": 3969807
+   },
+   "B": {
+    "subgroup_order": 8994821,
+    "root_indices": [
+     4438618,
+     4438619,
+     4556202,
+     4556203
+    ],
+    "first_index_from_two": 4438618
+   }
+  },
+  "arity-25-24": {
+   "split_prime": 27411611,
+   "curve_order": 27419952,
+   "natural": {
+    "subgroup_order": 3427494,
+    "root_indices": [
+     953548,
+     2473946
+    ],
+    "first_index_from_two": 953548
+   },
+   "B": {
+    "subgroup_order": 13709976,
+    "root_indices": [
+     4697143,
+     4697144,
+     9012832,
+     9012833
+    ],
+    "first_index_from_two": 4697143
+   }
+  },
+  "arity-25-25": {
+   "split_prime": 26453723,
+   "curve_order": 26450976,
+   "natural": {
+    "subgroup_order": 26450976,
+    "root_indices": [
+     2818592,
+     11384174,
+     15066802,
+     23632384
+    ],
+    "first_index_from_two": 2818592
+   },
+   "B": {
+    "subgroup_order": 13225488,
+    "root_indices": [
+     813952,
+     813953,
+     12411535,
+     12411536
+    ],
+    "first_index_from_two": 813952
+   }
+  },
+  "arity-25-26": {
+   "split_prime": 19606163,
+   "curve_order": 19606021,
+   "natural": {
+    "subgroup_order": 19606021,
+    "root_indices": [
+     5276697,
+     6923722,
+     12682299,
+     14329324
+    ],
+    "first_index_from_two": 5276697
+   },
+   "B": {
+    "subgroup_order": 19606021,
+    "root_indices": [
+     1152515,
+     1152516,
+     18453505,
+     18453506
+    ],
+    "first_index_from_two": 1152515
+   }
+  },
+  "arity-25-27": {
+   "split_prime": 17168273,
+   "curve_order": 17169680,
+   "natural": {
+    "subgroup_order": 3433936,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 17169680,
+    "root_indices": [
+     6398707,
+     6398708,
+     10770972,
+     10770973
+    ],
+    "first_index_from_two": 6398707
+   }
+  },
+  "arity-25-28": {
+   "split_prime": 27395519,
+   "curve_order": 27386697,
+   "natural": {
+    "subgroup_order": 27386697,
+    "root_indices": [
+     1939797,
+     10493608,
+     16893089,
+     25446900
+    ],
+    "first_index_from_two": 1939797
+   },
+   "B": {
+    "subgroup_order": 27386697,
+    "root_indices": [
+     4340963,
+     4340964,
+     23045733,
+     23045734
+    ],
+    "first_index_from_two": 4340963
+   }
+  },
+  "arity-25-29": {
+   "split_prime": 22917457,
+   "curve_order": 22909409,
+   "natural": {
+    "subgroup_order": 22909409,
+    "root_indices": [
+     5832864,
+     7964411,
+     14944998,
+     17076545
+    ],
+    "first_index_from_two": 5832864
+   },
+   "B": {
+    "subgroup_order": 22909409,
+    "root_indices": [
+     11081329,
+     11081330,
+     11828079,
+     11828080
+    ],
+    "first_index_from_two": 11081329
+   }
+  },
+  "arity-25-30": {
+   "split_prime": 19015643,
+   "curve_order": 19021107,
+   "natural": {
+    "subgroup_order": 6340369,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 19021107,
+    "root_indices": [
+     4849252,
+     4849253,
+     14171854,
+     14171855
+    ],
+    "first_index_from_two": 4849252
+   }
+  },
+  "arity-25-31": {
+   "split_prime": 21815609,
+   "curve_order": 21812724,
+   "natural": {
+    "subgroup_order": 10906362,
+    "root_indices": [
+     862682,
+     3225170,
+     7681192,
+     10043680
+    ],
+    "first_index_from_two": 862682
+   },
+   "B": {
+    "subgroup_order": 5453181,
+    "root_indices": [
+     427249,
+     427250,
+     5025931,
+     5025932
+    ],
+    "first_index_from_two": 427249
+   }
+  },
+  "arity-26-00": {
+   "split_prime": 42678529,
+   "curve_order": 42669116,
+   "natural": {
+    "subgroup_order": 21334558,
+    "root_indices": [
+     2335000,
+     3007268,
+     18327290,
+     18999558
+    ],
+    "first_index_from_two": 2335000
+   },
+   "B": {
+    "subgroup_order": 10667279,
+    "root_indices": [
+     1450509,
+     1450510,
+     9216769,
+     9216770
+    ],
+    "first_index_from_two": 1450509
+   }
+  },
+  "arity-26-01": {
+   "split_prime": 49830023,
+   "curve_order": 49827948,
+   "natural": {
+    "subgroup_order": 24913974,
+    "root_indices": [
+     2446507,
+     10135402,
+     14778572,
+     22467467
+    ],
+    "first_index_from_two": 2446507
+   },
+   "B": {
+    "subgroup_order": 8304658,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-02": {
+   "split_prime": 65330017,
+   "curve_order": 65340198,
+   "natural": {
+    "subgroup_order": 32670099,
+    "root_indices": [
+     12012890,
+     15527604,
+     17142495,
+     20657209
+    ],
+    "first_index_from_two": 12012890
+   },
+   "B": {
+    "subgroup_order": 32670099,
+    "root_indices": [
+     5347128,
+     5347129,
+     27322970,
+     27322971
+    ],
+    "first_index_from_two": 5347128
+   }
+  },
+  "arity-26-03": {
+   "split_prime": 49575011,
+   "curve_order": 49586037,
+   "natural": {
+    "subgroup_order": 16528679,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 49586037,
+    "root_indices": [
+     21190279,
+     21190280,
+     28395757,
+     28395758
+    ],
+    "first_index_from_two": 21190279
+   }
+  },
+  "arity-26-04": {
+   "split_prime": 60783829,
+   "curve_order": 60775296,
+   "natural": {
+    "subgroup_order": 5064608,
+    "root_indices": [
+     2412537,
+     2652071
+    ],
+    "first_index_from_two": 2412537
+   },
+   "B": {
+    "subgroup_order": 2532304,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-05": {
+   "split_prime": 66198281,
+   "curve_order": 66189432,
+   "natural": {
+    "subgroup_order": 66189432,
+    "root_indices": [
+     11678967,
+     22774012,
+     43415420,
+     54510465
+    ],
+    "first_index_from_two": 11678967
+   },
+   "B": {
+    "subgroup_order": 66189432,
+    "root_indices": [
+     22561611,
+     22561612,
+     43627820,
+     43627821
+    ],
+    "first_index_from_two": 22561611
+   }
+  },
+  "arity-26-06": {
+   "split_prime": 50553407,
+   "curve_order": 50554375,
+   "natural": {
+    "subgroup_order": 50554375,
+    "root_indices": [
+     16684356,
+     22473020,
+     28081355,
+     33870019
+    ],
+    "first_index_from_two": 16684356
+   },
+   "B": {
+    "subgroup_order": 50554375,
+    "root_indices": [
+     18436679,
+     18436680,
+     32117695,
+     32117696
+    ],
+    "first_index_from_two": 18436679
+   }
+  },
+  "arity-26-07": {
+   "split_prime": 45268999,
+   "curve_order": 45272664,
+   "natural": {
+    "subgroup_order": 3772722,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 45272664,
+    "root_indices": [
+     17592052,
+     17592053,
+     27680611,
+     27680612
+    ],
+    "first_index_from_two": 17592052
+   }
+  },
+  "arity-26-08": {
+   "split_prime": 55810789,
+   "curve_order": 55808115,
+   "natural": {
+    "subgroup_order": 11161623,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 55808115,
+    "root_indices": [
+     22409556,
+     22409557,
+     33398558,
+     33398559
+    ],
+    "first_index_from_two": 22409556
+   }
+  },
+  "arity-26-09": {
+   "split_prime": 36387209,
+   "curve_order": 36386732,
+   "natural": {
+    "subgroup_order": 36386732,
+    "root_indices": [
+     2903300,
+     10970545,
+     25416187,
+     33483432
+    ],
+    "first_index_from_two": 2903300
+   },
+   "B": {
+    "subgroup_order": 36386732,
+    "root_indices": [
+     11606955,
+     11606956,
+     24779776,
+     24779777
+    ],
+    "first_index_from_two": 11606955
+   }
+  },
+  "arity-26-10": {
+   "split_prime": 61748977,
+   "curve_order": 61750744,
+   "natural": {
+    "subgroup_order": 61750744,
+    "root_indices": [
+     22325680,
+     27280234,
+     34470510,
+     39425064
+    ],
+    "first_index_from_two": 22325680
+   },
+   "B": {
+    "subgroup_order": 30875372,
+    "root_indices": [
+     5068739,
+     5068740,
+     25806632,
+     25806633
+    ],
+    "first_index_from_two": 5068739
+   }
+  },
+  "arity-26-11": {
+   "split_prime": 40796677,
+   "curve_order": 40795956,
+   "natural": {
+    "subgroup_order": 107076,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 13598652,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-12": {
+   "split_prime": 65001857,
+   "curve_order": 65013128,
+   "natural": {
+    "subgroup_order": 16253282,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 16253282,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-13": {
+   "split_prime": 55733849,
+   "curve_order": 55730928,
+   "natural": {
+    "subgroup_order": 3483183,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 6966366,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-14": {
+   "split_prime": 58573549,
+   "curve_order": 58566368,
+   "natural": {
+    "subgroup_order": 1428448,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 58566368,
+    "root_indices": [
+     28477250,
+     28477251,
+     30089117,
+     30089118
+    ],
+    "first_index_from_two": 28477250
+   }
+  },
+  "arity-26-15": {
+   "split_prime": 43858853,
+   "curve_order": 43857740,
+   "natural": {
+    "subgroup_order": 21928870,
+    "root_indices": [
+     6274535,
+     15654335
+    ],
+    "first_index_from_two": 6274535
+   },
+   "B": {
+    "subgroup_order": 21928870,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-16": {
+   "split_prime": 49894489,
+   "curve_order": 49887000,
+   "natural": {
+    "subgroup_order": 4157250,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 2078625,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-17": {
+   "split_prime": 65943841,
+   "curve_order": 65954938,
+   "natural": {
+    "subgroup_order": 32977469,
+    "root_indices": [
+     1650934,
+     31326535
+    ],
+    "first_index_from_two": 1650934
+   },
+   "B": {
+    "subgroup_order": 65954938,
+    "root_indices": [
+     3861973,
+     3861974,
+     62092964,
+     62092965
+    ],
+    "first_index_from_two": 3861973
+   }
+  },
+  "arity-26-18": {
+   "split_prime": 62190313,
+   "curve_order": 62181536,
+   "natural": {
+    "subgroup_order": 31090768,
+    "root_indices": [
+     7757949,
+     10910008,
+     20180760,
+     23332819
+    ],
+    "first_index_from_two": 7757949
+   },
+   "B": {
+    "subgroup_order": 31090768,
+    "root_indices": [
+     5968391,
+     5968392,
+     25122376,
+     25122377
+    ],
+    "first_index_from_two": 5968391
+   }
+  },
+  "arity-26-19": {
+   "split_prime": 57691463,
+   "curve_order": 57688959,
+   "natural": {
+    "subgroup_order": 3036261,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 57688959,
+    "root_indices": [
+     17996660,
+     17996661,
+     39692298,
+     39692299
+    ],
+    "first_index_from_two": 17996660
+   }
+  },
+  "arity-26-20": {
+   "split_prime": 44627221,
+   "curve_order": 44617684,
+   "natural": {
+    "subgroup_order": 44617684,
+    "root_indices": [
+     7236945,
+     9573316,
+     35044368,
+     37380739
+    ],
+    "first_index_from_two": 7236945
+   },
+   "B": {
+    "subgroup_order": 44617684,
+    "root_indices": [
+     5678115,
+     5678116,
+     38939568,
+     38939569
+    ],
+    "first_index_from_two": 5678115
+   }
+  },
+  "arity-26-21": {
+   "split_prime": 41633281,
+   "curve_order": 41638252,
+   "natural": {
+    "subgroup_order": 20819126,
+    "root_indices": [
+     5890927,
+     14928199
+    ],
+    "first_index_from_two": 5890927
+   },
+   "B": {
+    "subgroup_order": 20819126,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-22": {
+   "split_prime": 63432119,
+   "curve_order": 63424218,
+   "natural": {
+    "subgroup_order": 21141406,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 10570703,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-23": {
+   "split_prime": 61776223,
+   "curve_order": 61776259,
+   "natural": {
+    "subgroup_order": 61776259,
+    "root_indices": [
+     8794222,
+     29294465,
+     32481794,
+     52982037
+    ],
+    "first_index_from_two": 8794222
+   },
+   "B": {
+    "subgroup_order": 61776259,
+    "root_indices": [
+     15868060,
+     15868061,
+     45908198,
+     45908199
+    ],
+    "first_index_from_two": 15868060
+   }
+  },
+  "arity-26-24": {
+   "split_prime": 44904637,
+   "curve_order": 44897578,
+   "natural": {
+    "subgroup_order": 4081598,
+    "root_indices": [
+     1600478,
+     2481120
+    ],
+    "first_index_from_two": 1600478
+   },
+   "B": {
+    "subgroup_order": 44897578,
+    "root_indices": [
+     18628720,
+     18628721,
+     26268857,
+     26268858
+    ],
+    "first_index_from_two": 18628720
+   }
+  },
+  "arity-26-25": {
+   "split_prime": 49103063,
+   "curve_order": 49108184,
+   "natural": {
+    "subgroup_order": 12277046,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 24554092,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-26": {
+   "split_prime": 42971161,
+   "curve_order": 42974194,
+   "natural": {
+    "subgroup_order": 21487097,
+    "root_indices": [
+     2093376,
+     9426156,
+     12060941,
+     19393721
+    ],
+    "first_index_from_two": 2093376
+   },
+   "B": {
+    "subgroup_order": 21487097,
+    "root_indices": [
+     3528705,
+     3528706,
+     17958391,
+     17958392
+    ],
+    "first_index_from_two": 3528705
+   }
+  },
+  "arity-26-27": {
+   "split_prime": 50949001,
+   "curve_order": 50940890,
+   "natural": {
+    "subgroup_order": 50940890,
+    "root_indices": [
+     6016149,
+     17357325,
+     33583565,
+     44924741
+    ],
+    "first_index_from_two": 6016149
+   },
+   "B": {
+    "subgroup_order": 330785,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-28": {
+   "split_prime": 60160469,
+   "curve_order": 60159798,
+   "natural": {
+    "subgroup_order": 3342211,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 30079899,
+    "root_indices": [
+     6946116,
+     6946117,
+     23133782,
+     23133783
+    ],
+    "first_index_from_two": 6946116
+   }
+  },
+  "arity-26-29": {
+   "split_prime": 50266823,
+   "curve_order": 50259945,
+   "natural": {
+    "subgroup_order": 50259945,
+    "root_indices": [
+     15234712,
+     18109537,
+     32150408,
+     35025233
+    ],
+    "first_index_from_two": 15234712
+   },
+   "B": {
+    "subgroup_order": 3350663,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-26-30": {
+   "split_prime": 36826591,
+   "curve_order": 36831300,
+   "natural": {
+    "subgroup_order": 18415650,
+    "root_indices": [
+     4044324,
+     14371326
+    ],
+    "first_index_from_two": 4044324
+   },
+   "B": {
+    "subgroup_order": 12277100,
+    "root_indices": [
+     2587187,
+     2587188,
+     9689912,
+     9689913
+    ],
+    "first_index_from_two": 2587187
+   }
+  },
+  "arity-26-31": {
+   "split_prime": 48884327,
+   "curve_order": 48892896,
+   "natural": {
+    "subgroup_order": 24446448,
+    "root_indices": [
+     4836235,
+     19610213
+    ],
+    "first_index_from_two": 4836235
+   },
+   "B": {
+    "subgroup_order": 8148816,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-00": {
+   "split_prime": 195883759,
+   "curve_order": 195882752,
+   "natural": {
+    "subgroup_order": 97941376,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 12242672,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-01": {
+   "split_prime": 149561431,
+   "curve_order": 149561116,
+   "natural": {
+    "subgroup_order": 74780558,
+    "root_indices": [
+     36328568,
+     38451990
+    ],
+    "first_index_from_two": 36328568
+   },
+   "B": {
+    "subgroup_order": 149561116,
+    "root_indices": [
+     20629523,
+     20629524,
+     128931592,
+     128931593
+    ],
+    "first_index_from_two": 20629523
+   }
+  },
+  "arity-28-02": {
+   "split_prime": 159797689,
+   "curve_order": 159810021,
+   "natural": {
+    "subgroup_order": 7610001,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 53270007,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-03": {
+   "split_prime": 248740969,
+   "curve_order": 248726499,
+   "natural": {
+    "subgroup_order": 35532357,
+    "root_indices": [
+     14628697,
+     20903660
+    ],
+    "first_index_from_two": 14628697
+   },
+   "B": {
+    "subgroup_order": 35532357,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-04": {
+   "split_prime": 228843311,
+   "curve_order": 228829892,
+   "natural": {
+    "subgroup_order": 114414946,
+    "root_indices": [
+     4024550,
+     110390396
+    ],
+    "first_index_from_two": 4024550
+   },
+   "B": {
+    "subgroup_order": 228829892,
+    "root_indices": [
+     28574771,
+     28574772,
+     200255120,
+     200255121
+    ],
+    "first_index_from_two": 28574771
+   }
+  },
+  "arity-28-05": {
+   "split_prime": 254619767,
+   "curve_order": 254642046,
+   "natural": {
+    "subgroup_order": 254642046,
+    "root_indices": [
+     74865215,
+     124673610,
+     129968436,
+     179776831
+    ],
+    "first_index_from_two": 74865215
+   },
+   "B": {
+    "subgroup_order": 254642046,
+    "root_indices": [
+     18409001,
+     18409002,
+     236233044,
+     236233045
+    ],
+    "first_index_from_two": 18409001
+   }
+  },
+  "arity-28-06": {
+   "split_prime": 258944471,
+   "curve_order": 258959412,
+   "natural": {
+    "subgroup_order": 43159902,
+    "root_indices": [
+     12165357,
+     30994545
+    ],
+    "first_index_from_two": 12165357
+   },
+   "B": {
+    "subgroup_order": 129479706,
+    "root_indices": [
+     18061046,
+     18061047,
+     111418659,
+     111418660
+    ],
+    "first_index_from_two": 18061046
+   }
+  },
+  "arity-28-07": {
+   "split_prime": 253931857,
+   "curve_order": 253911619,
+   "natural": {
+    "subgroup_order": 253911619,
+    "root_indices": [
+     44303100,
+     92165741,
+     161745878,
+     209608519
+    ],
+    "first_index_from_two": 44303100
+   },
+   "B": {
+    "subgroup_order": 253911619,
+    "root_indices": [
+     107726422,
+     107726423,
+     146185196,
+     146185197
+    ],
+    "first_index_from_two": 107726422
+   }
+  },
+  "arity-28-08": {
+   "split_prime": 189395431,
+   "curve_order": 189397368,
+   "natural": {
+    "subgroup_order": 189397368,
+    "root_indices": [
+     30223611,
+     88201097,
+     101196271,
+     159173757
+    ],
+    "first_index_from_two": 30223611
+   },
+   "B": {
+    "subgroup_order": 47349342,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-09": {
+   "split_prime": 218073481,
+   "curve_order": 218077384,
+   "natural": {
+    "subgroup_order": 109038692,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 54519346,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-10": {
+   "split_prime": 252709601,
+   "curve_order": 252700594,
+   "natural": {
+    "subgroup_order": 252700594,
+    "root_indices": [
+     13680010,
+     124449993,
+     128250601,
+     239020584
+    ],
+    "first_index_from_two": 13680010
+   },
+   "B": {
+    "subgroup_order": 252700594,
+    "root_indices": [
+     36140754,
+     36140755,
+     216559839,
+     216559840
+    ],
+    "first_index_from_two": 36140754
+   }
+  },
+  "arity-28-11": {
+   "split_prime": 169798879,
+   "curve_order": 169807653,
+   "natural": {
+    "subgroup_order": 56602551,
+    "root_indices": [
+     8445534,
+     8496711,
+     48105840,
+     48157017
+    ],
+    "first_index_from_two": 8445534
+   },
+   "B": {
+    "subgroup_order": 18867517,
+    "root_indices": [
+     360395,
+     360396,
+     18507121,
+     18507122
+    ],
+    "first_index_from_two": 360395
+   }
+  },
+  "arity-28-12": {
+   "split_prime": 186102121,
+   "curve_order": 186121399,
+   "natural": {
+    "subgroup_order": 186121399,
+    "root_indices": [
+     53050906,
+     54084019,
+     132037380,
+     133070493
+    ],
+    "first_index_from_two": 53050906
+   },
+   "B": {
+    "subgroup_order": 186121399,
+    "root_indices": [
+     43963675,
+     43963676,
+     142157723,
+     142157724
+    ],
+    "first_index_from_two": 43963675
+   }
+  },
+  "arity-28-13": {
+   "split_prime": 251312833,
+   "curve_order": 251293882,
+   "natural": {
+    "subgroup_order": 251293882,
+    "root_indices": [
+     93847177,
+     95175387,
+     156118495,
+     157446705
+    ],
+    "first_index_from_two": 93847177
+   },
+   "B": {
+    "subgroup_order": 125646941,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-14": {
+   "split_prime": 242637337,
+   "curve_order": 242666875,
+   "natural": {
+    "subgroup_order": 242666875,
+    "root_indices": [
+     40430045,
+     79687631,
+     162979244,
+     202236830
+    ],
+    "first_index_from_two": 40430045
+   },
+   "B": {
+    "subgroup_order": 242666875,
+    "root_indices": [
+     53616580,
+     53616581,
+     189050294,
+     189050295
+    ],
+    "first_index_from_two": 53616580
+   }
+  },
+  "arity-28-15": {
+   "split_prime": 242897869,
+   "curve_order": 242907040,
+   "natural": {
+    "subgroup_order": 242907040,
+    "root_indices": [
+     19093378,
+     72175332,
+     170731708,
+     223813662
+    ],
+    "first_index_from_two": 19093378
+   },
+   "B": {
+    "subgroup_order": 24290704,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-16": {
+   "split_prime": 207296911,
+   "curve_order": 207319683,
+   "natural": {
+    "subgroup_order": 207319683,
+    "root_indices": [
+     9911636,
+     25805703,
+     181513980,
+     197408047
+    ],
+    "first_index_from_two": 9911636
+   },
+   "B": {
+    "subgroup_order": 207319683,
+    "root_indices": [
+     23968878,
+     23968879,
+     183350804,
+     183350805
+    ],
+    "first_index_from_two": 23968878
+   }
+  },
+  "arity-28-17": {
+   "split_prime": 213807631,
+   "curve_order": 213797539,
+   "natural": {
+    "subgroup_order": 213797539,
+    "root_indices": [
+     67698298,
+     100015967,
+     113781572,
+     146099241
+    ],
+    "first_index_from_two": 67698298
+   },
+   "B": {
+    "subgroup_order": 213797539,
+    "root_indices": [
+     34545453,
+     34545454,
+     179252085,
+     179252086
+    ],
+    "first_index_from_two": 34545453
+   }
+  },
+  "arity-28-18": {
+   "split_prime": 135982991,
+   "curve_order": 135997789,
+   "natural": {
+    "subgroup_order": 135997789,
+    "root_indices": [
+     23636061,
+     44506128,
+     91491661,
+     112361728
+    ],
+    "first_index_from_two": 23636061
+   },
+   "B": {
+    "subgroup_order": 135997789,
+    "root_indices": [
+     51470027,
+     51470028,
+     84527761,
+     84527762
+    ],
+    "first_index_from_two": 51470027
+   }
+  },
+  "arity-28-19": {
+   "split_prime": 195041939,
+   "curve_order": 195044051,
+   "natural": {
+    "subgroup_order": 195044051,
+    "root_indices": [
+     24466872,
+     53395431,
+     141648620,
+     170577179
+    ],
+    "first_index_from_two": 24466872
+   },
+   "B": {
+    "subgroup_order": 195044051,
+    "root_indices": [
+     17699034,
+     17699035,
+     177345016,
+     177345017
+    ],
+    "first_index_from_two": 17699034
+   }
+  },
+  "arity-28-20": {
+   "split_prime": 202712681,
+   "curve_order": 202692924,
+   "natural": {
+    "subgroup_order": 28956132,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 28956132,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-21": {
+   "split_prime": 267306673,
+   "curve_order": 267289876,
+   "natural": {
+    "subgroup_order": 133644938,
+    "root_indices": [
+     62367343,
+     71277595
+    ],
+    "first_index_from_two": 62367343
+   },
+   "B": {
+    "subgroup_order": 267289876,
+    "root_indices": [
+     6751886,
+     6751887,
+     260537989,
+     260537990
+    ],
+    "first_index_from_two": 6751886
+   }
+  },
+  "arity-28-22": {
+   "split_prime": 157843141,
+   "curve_order": 157846992,
+   "natural": {
+    "subgroup_order": 78923496,
+    "root_indices": [
+     30948221,
+     47975275
+    ],
+    "first_index_from_two": 30948221
+   },
+   "B": {
+    "subgroup_order": 6576958,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-23": {
+   "split_prime": 144788689,
+   "curve_order": 144798409,
+   "natural": {
+    "subgroup_order": 20685487,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 144798409,
+    "root_indices": [
+     49347958,
+     49347959,
+     95450450,
+     95450451
+    ],
+    "first_index_from_two": 49347958
+   }
+  },
+  "arity-28-24": {
+   "split_prime": 186910231,
+   "curve_order": 186899992,
+   "natural": {
+    "subgroup_order": 46724998,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 93449996,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-25": {
+   "split_prime": 228989483,
+   "curve_order": 228970488,
+   "natural": {
+    "subgroup_order": 38161748,
+    "root_indices": [
+     4170633,
+     33991115
+    ],
+    "first_index_from_two": 4170633
+   },
+   "B": {
+    "subgroup_order": 28621311,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-26": {
+   "split_prime": 199167313,
+   "curve_order": 199165908,
+   "natural": {
+    "subgroup_order": 99582954,
+    "root_indices": [
+     14478418,
+     85104536
+    ],
+    "first_index_from_two": 14478418
+   },
+   "B": {
+    "subgroup_order": 99582954,
+    "root_indices": [
+     1402683,
+     1402684,
+     98180270,
+     98180271
+    ],
+    "first_index_from_two": 1402683
+   }
+  },
+  "arity-28-27": {
+   "split_prime": 189801191,
+   "curve_order": 189798880,
+   "natural": {
+    "subgroup_order": 9489944,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 47449720,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-28": {
+   "split_prime": 196665727,
+   "curve_order": 196653055,
+   "natural": {
+    "subgroup_order": 196653055,
+    "root_indices": [
+     41944774,
+     47419074,
+     149233981,
+     154708281
+    ],
+    "first_index_from_two": 41944774
+   },
+   "B": {
+    "subgroup_order": 39330611,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-29": {
+   "split_prime": 194702561,
+   "curve_order": 194725958,
+   "natural": {
+    "subgroup_order": 13908997,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 194725958,
+    "root_indices": [
+     63393569,
+     63393570,
+     131332388,
+     131332389
+    ],
+    "first_index_from_two": 63393569
+   }
+  },
+  "arity-28-30": {
+   "split_prime": 150888541,
+   "curve_order": 150883614,
+   "natural": {
+    "subgroup_order": 8382423,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 8382423,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-28-31": {
+   "split_prime": 245299897,
+   "curve_order": 245306110,
+   "natural": {
+    "subgroup_order": 245306110,
+    "root_indices": [
+     601914,
+     6511126,
+     238794984,
+     244704196
+    ],
+    "first_index_from_two": 601914
+   },
+   "B": {
+    "subgroup_order": 24530611,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-00": {
+   "split_prime": 2900450369,
+   "curve_order": 2900540997,
+   "natural": {
+    "subgroup_order": 966846999,
+    "root_indices": [
+     163929759,
+     802917240
+    ],
+    "first_index_from_two": 163929759
+   },
+   "B": {
+    "subgroup_order": 2900540997,
+    "root_indices": [
+     683439002,
+     683439003,
+     2217101994,
+     2217101995
+    ],
+    "first_index_from_two": 683439002
+   }
+  },
+  "arity-32-01": {
+   "split_prime": 4271323439,
+   "curve_order": 4271344456,
+   "natural": {
+    "subgroup_order": 4271344456,
+    "root_indices": [
+     470234807,
+     1259264912,
+     3012079544,
+     3801109649
+    ],
+    "first_index_from_two": 470234807
+   },
+   "B": {
+    "subgroup_order": 4271344456,
+    "root_indices": [
+     1060317440,
+     1060317441,
+     3211027015,
+     3211027016
+    ],
+    "first_index_from_two": 1060317440
+   }
+  },
+  "arity-32-02": {
+   "split_prime": 4150545001,
+   "curve_order": 4150427480,
+   "natural": {
+    "subgroup_order": 830085496,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 830085496,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-03": {
+   "split_prime": 4140541703,
+   "curve_order": 4140537462,
+   "natural": {
+    "subgroup_order": 1380179154,
+    "root_indices": [
+     680235590,
+     699943564
+    ],
+    "first_index_from_two": 680235590
+   },
+   "B": {
+    "subgroup_order": 2070268731,
+    "root_indices": [
+     364415259,
+     364415260,
+     1705853471,
+     1705853472
+    ],
+    "first_index_from_two": 364415259
+   }
+  },
+  "arity-32-04": {
+   "split_prime": 2694227989,
+   "curve_order": 2694262579,
+   "natural": {
+    "subgroup_order": 50835143,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 2694262579,
+    "root_indices": [
+     405073438,
+     405073439,
+     2289189140,
+     2289189141
+    ],
+    "first_index_from_two": 405073438
+   }
+  },
+  "arity-32-05": {
+   "split_prime": 2429242063,
+   "curve_order": 2429280874,
+   "natural": {
+    "subgroup_order": 2429280874,
+    "root_indices": [
+     420414067,
+     1130789382,
+     1298491492,
+     2008866807
+    ],
+    "first_index_from_two": 420414067
+   },
+   "B": {
+    "subgroup_order": 2429280874,
+    "root_indices": [
+     567809310,
+     567809311,
+     1861471563,
+     1861471564
+    ],
+    "first_index_from_two": 567809310
+   }
+  },
+  "arity-32-06": {
+   "split_prime": 2425567439,
+   "curve_order": 2425539316,
+   "natural": {
+    "subgroup_order": 2425539316,
+    "root_indices": [
+     14589461,
+     325861519,
+     2099677797,
+     2410949855
+    ],
+    "first_index_from_two": 14589461
+   },
+   "B": {
+    "subgroup_order": 606384829,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-07": {
+   "split_prime": 3027214913,
+   "curve_order": 3027222851,
+   "natural": {
+    "subgroup_order": 3027222851,
+    "root_indices": [
+     676073315,
+     939534899,
+     2087687952,
+     2351149536
+    ],
+    "first_index_from_two": 676073315
+   },
+   "B": {
+    "subgroup_order": 3027222851,
+    "root_indices": [
+     613584798,
+     613584799,
+     2413638052,
+     2413638053
+    ],
+    "first_index_from_two": 613584798
+   }
+  },
+  "arity-32-08": {
+   "split_prime": 2476398887,
+   "curve_order": 2476355790,
+   "natural": {
+    "subgroup_order": 2476355790,
+    "root_indices": [
+     568728937,
+     770956683,
+     1705399107,
+     1907626853
+    ],
+    "first_index_from_two": 568728937
+   },
+   "B": {
+    "subgroup_order": 1238177895,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-09": {
+   "split_prime": 3508998601,
+   "curve_order": 3509044003,
+   "natural": {
+    "subgroup_order": 3509044003,
+    "root_indices": [
+     281341813,
+     851681213,
+     2657362790,
+     3227702190
+    ],
+    "first_index_from_two": 281341813
+   },
+   "B": {
+    "subgroup_order": 3509044003,
+    "root_indices": [
+     324705655,
+     324705656,
+     3184338347,
+     3184338348
+    ],
+    "first_index_from_two": 324705655
+   }
+  },
+  "arity-32-10": {
+   "split_prime": 3951533207,
+   "curve_order": 3951517248,
+   "natural": {
+    "subgroup_order": 3951517248,
+    "root_indices": [
+     736822471,
+     992192674,
+     2959324574,
+     3214694777
+    ],
+    "first_index_from_two": 736822471
+   },
+   "B": {
+    "subgroup_order": 23108288,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-11": {
+   "split_prime": 3490958099,
+   "curve_order": 3490873836,
+   "natural": {
+    "subgroup_order": 290906153,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 581812306,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-12": {
+   "split_prime": 2422706369,
+   "curve_order": 2422772604,
+   "natural": {
+    "subgroup_order": 86527593,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 1211386302,
+    "root_indices": [
+     119366119,
+     119366120,
+     1092020182,
+     1092020183
+    ],
+    "first_index_from_two": 119366119
+   }
+  },
+  "arity-32-13": {
+   "split_prime": 4006555369,
+   "curve_order": 4006576228,
+   "natural": {
+    "subgroup_order": 2003288114,
+    "root_indices": [
+     396043207,
+     1607244907
+    ],
+    "first_index_from_two": 396043207
+   },
+   "B": {
+    "subgroup_order": 4006576228,
+    "root_indices": [
+     1955847217,
+     1955847218,
+     2050729010,
+     2050729011
+    ],
+    "first_index_from_two": 1955847217
+   }
+  },
+  "arity-32-14": {
+   "split_prime": 3750065633,
+   "curve_order": 3750040047,
+   "natural": {
+    "subgroup_order": 3750040047,
+    "root_indices": [
+     1000870667,
+     1270524745,
+     2479515302,
+     2749169380
+    ],
+    "first_index_from_two": 1000870667
+   },
+   "B": {
+    "subgroup_order": 3750040047,
+    "root_indices": [
+     51703450,
+     51703451,
+     3698336596,
+     3698336597
+    ],
+    "first_index_from_two": 51703450
+   }
+  },
+  "arity-32-15": {
+   "split_prime": 3142573663,
+   "curve_order": 3142519093,
+   "natural": {
+    "subgroup_order": 448931299,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 3142519093,
+    "root_indices": [
+     262891162,
+     262891163,
+     2879627930,
+     2879627931
+    ],
+    "first_index_from_two": 262891162
+   }
+  },
+  "arity-32-16": {
+   "split_prime": 3303153551,
+   "curve_order": 3303199914,
+   "natural": {
+    "subgroup_order": 1651599957,
+    "root_indices": [
+     188255563,
+     1463344394
+    ],
+    "first_index_from_two": 188255563
+   },
+   "B": {
+    "subgroup_order": 1101066638,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-17": {
+   "split_prime": 2324358073,
+   "curve_order": 2324335872,
+   "natural": {
+    "subgroup_order": 36317748,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 145270992,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-18": {
+   "split_prime": 2390879581,
+   "curve_order": 2390815288,
+   "natural": {
+    "subgroup_order": 1195407644,
+    "root_indices": [
+     294660610,
+     465228387,
+     730179257,
+     900747034
+    ],
+    "first_index_from_two": 294660610
+   },
+   "B": {
+    "subgroup_order": 1195407644,
+    "root_indices": [
+     507719229,
+     507719230,
+     687688414,
+     687688415
+    ],
+    "first_index_from_two": 507719229
+   }
+  },
+  "arity-32-19": {
+   "split_prime": 3845130217,
+   "curve_order": 3845104105,
+   "natural": {
+    "subgroup_order": 3845104105,
+    "root_indices": [
+     343613306,
+     1589744379,
+     2255359726,
+     3501490799
+    ],
+    "first_index_from_two": 343613306
+   },
+   "B": {
+    "subgroup_order": 3845104105,
+    "root_indices": [
+     1473200697,
+     1473200698,
+     2371903407,
+     2371903408
+    ],
+    "first_index_from_two": 1473200697
+   }
+  },
+  "arity-32-20": {
+   "split_prime": 4212344281,
+   "curve_order": 4212302514,
+   "natural": {
+    "subgroup_order": 2106151257,
+    "root_indices": [
+     100579983,
+     230165543,
+     1875985714,
+     2005571274
+    ],
+    "first_index_from_two": 100579983
+   },
+   "B": {
+    "subgroup_order": 2106151257,
+    "root_indices": [
+     554865842,
+     554865843,
+     1551285414,
+     1551285415
+    ],
+    "first_index_from_two": 554865842
+   }
+  },
+  "arity-32-21": {
+   "split_prime": 2316908641,
+   "curve_order": 2316873384,
+   "natural": {
+    "subgroup_order": 772291128,
+    "root_indices": [
+     82265503,
+     305208650,
+     467082478,
+     690025625
+    ],
+    "first_index_from_two": 82265503
+   },
+   "B": {
+    "subgroup_order": 110327304,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-22": {
+   "split_prime": 3263223097,
+   "curve_order": 3263163640,
+   "natural": {
+    "subgroup_order": 815790910,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 815790910,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-23": {
+   "split_prime": 2797040767,
+   "curve_order": 2797002965,
+   "natural": {
+    "subgroup_order": 2797002965,
+    "root_indices": [
+     917785569,
+     1397835226,
+     1399167739,
+     1879217396
+    ],
+    "first_index_from_two": 917785569
+   },
+   "B": {
+    "subgroup_order": 559400593,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-24": {
+   "split_prime": 2304376951,
+   "curve_order": 2304318024,
+   "natural": {
+    "subgroup_order": 768106008,
+    "root_indices": [
+     143424536,
+     624681472
+    ],
+    "first_index_from_two": 143424536
+   },
+   "B": {
+    "subgroup_order": 2304318024,
+    "root_indices": [
+     231091944,
+     231091945,
+     2073226079,
+     2073226080
+    ],
+    "first_index_from_two": 231091944
+   }
+  },
+  "arity-32-25": {
+   "split_prime": 3655980737,
+   "curve_order": 3655881042,
+   "natural": {
+    "subgroup_order": 1827940521,
+    "root_indices": [
+     888583135,
+     939357386
+    ],
+    "first_index_from_two": 888583135
+   },
+   "B": {
+    "subgroup_order": 1218627014,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-26": {
+   "split_prime": 2655095407,
+   "curve_order": 2655010554,
+   "natural": {
+    "subgroup_order": 885003518,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 442501759,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-27": {
+   "split_prime": 3164565097,
+   "curve_order": 3164549136,
+   "natural": {
+    "subgroup_order": 395568642,
+    "root_indices": [
+     123215970,
+     272352672
+    ],
+    "first_index_from_two": 123215970
+   },
+   "B": {
+    "subgroup_order": 1582274568,
+    "root_indices": [
+     363787463,
+     363787464,
+     1218487104,
+     1218487105
+    ],
+    "first_index_from_two": 363787463
+   }
+  },
+  "arity-32-28": {
+   "split_prime": 4244382997,
+   "curve_order": 4244471132,
+   "natural": {
+    "subgroup_order": 2122235566,
+    "root_indices": [
+     378774175,
+     782565506,
+     1339670060,
+     1743461391
+    ],
+    "first_index_from_two": 378774175
+   },
+   "B": {
+    "subgroup_order": 2122235566,
+    "root_indices": [
+     923654289,
+     923654290,
+     1198581276,
+     1198581277
+    ],
+    "first_index_from_two": 923654289
+   }
+  },
+  "arity-32-29": {
+   "split_prime": 3594532807,
+   "curve_order": 3594601029,
+   "natural": {
+    "subgroup_order": 3594601029,
+    "root_indices": [
+     99036768,
+     1325338479,
+     2269262550,
+     3495564261
+    ],
+    "first_index_from_two": 99036768
+   },
+   "B": {
+    "subgroup_order": 1198200343,
+    "root_indices": [
+     234621834,
+     234621835,
+     963578508,
+     963578509
+    ],
+    "first_index_from_two": 234621834
+   }
+  },
+  "arity-32-30": {
+   "split_prime": 2903565937,
+   "curve_order": 2903526075,
+   "natural": {
+    "subgroup_order": 967842025,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 967842025,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  },
+  "arity-32-31": {
+   "split_prime": 3090302569,
+   "curve_order": 3090308676,
+   "natural": {
+    "subgroup_order": 257525723,
+    "root_indices": [],
+    "first_index_from_two": null
+   },
+   "B": {
+    "subgroup_order": 515051446,
+    "root_indices": [],
+    "first_index_from_two": null
+   }
+  }
+ },
+ "small_summary": {
+  "natural": {
+   "accessible": 113,
+   "minimum": 17311,
+   "median": 4836235,
+   "maximum": 1000870667,
+   "histogram": {
+    "2": 38,
+    "4": 75,
+    "0": 47
+   }
+  },
+  "B": {
+   "accessible": 97,
+   "minimum": 97188,
+   "median": 5968391,
+   "maximum": 1955847217,
+   "histogram": {
+    "4": 97,
+    "0": 63
+   }
+  }
+ }
+}

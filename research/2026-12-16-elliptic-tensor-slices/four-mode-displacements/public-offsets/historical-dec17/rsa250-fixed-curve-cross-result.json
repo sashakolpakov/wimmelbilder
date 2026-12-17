@@ -1,0 +1,296 @@
+{
+  "control": "RSA-250",
+  "freeze_sha256": "cd799a33a78ec0ad274e75c803d6a9e1b7d8b351a8cc918b4bb3d7f443a6ecc5",
+  "program_sha256": "1d688ca132d5555c3c6d1c99887a50810af8cc7cc13b992ee7735e40eecdbe5b",
+  "published_factor_source": "https://eprint.iacr.org/2020/697.pdf#page=30",
+  "exact_published_product": true,
+  "FLINT_threads": 1,
+  "rows": [
+    {
+      "curve_key": "known-rsa250-cross-dec17/curve/0",
+      "curve_sha256": "b1c7804df8b67ebfcd0cecb2e4a2cc88007f61896b840c3cbd58092ffcdacf96",
+      "attempts": [
+        3,
+        2,
+        1,
+        3,
+        1,
+        1,
+        1,
+        4,
+        3,
+        1,
+        1,
+        2,
+        1,
+        1,
+        4,
+        3,
+        5,
+        1,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        8,
+        1
+      ],
+      "accepted": 32,
+      "empty": 0,
+      "coordinate_sha256": "15faa9f58720a921328c920deb5163ecbbd02afd2fe2549e13b3ebb5c653cb1f",
+      "guards": [],
+      "pair_count": 256,
+      "diagonal_count": 16,
+      "all_pairs_product_gcd": "1",
+      "diagonal_product_gcd": "1",
+      "proper_matches": [],
+      "global_matches": [],
+      "setup": {
+        "wall_s": 0.13979162462055683,
+        "cpu_s": 0.034353999999999996
+      },
+      "contraction": {
+        "wall_s": 1.8138462910428643,
+        "cpu_s": 0.5457339999999999
+      },
+      "diagonal_scan": {
+        "wall_s": 0.0002599582076072693,
+        "cpu_s": 0.0002590000000000092
+      },
+      "polynomial_cross_scan": {
+        "wall_s": 0.0008274158462882042,
+        "cpu_s": 0.0008230000000000182
+      },
+      "direct_pair_grade": {
+        "wall_s": 0.0010319170542061329,
+        "cpu_s": 0.0010329999999999506
+      }
+    },
+    {
+      "curve_key": "known-rsa250-cross-dec17/curve/1",
+      "curve_sha256": "b0538c156e366a8e1467f743294271ddc84f78250c63c02b9d683eef5e45c89b",
+      "attempts": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        5,
+        3,
+        4,
+        3,
+        2,
+        4,
+        2,
+        1,
+        4,
+        6,
+        1,
+        2,
+        3,
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        1,
+        1,
+        3,
+        6,
+        1,
+        4,
+        1
+      ],
+      "accepted": 32,
+      "empty": 0,
+      "coordinate_sha256": "5b2bee82469aa217ff9aafa9076d8adca9cc395782f9bd5f18e2d6e4fe67cf65",
+      "guards": [],
+      "pair_count": 256,
+      "diagonal_count": 16,
+      "all_pairs_product_gcd": "1",
+      "diagonal_product_gcd": "1",
+      "proper_matches": [],
+      "global_matches": [],
+      "setup": {
+        "wall_s": 0.08741424977779388,
+        "cpu_s": 0.03231899999999999
+      },
+      "contraction": {
+        "wall_s": 2.0016984581016004,
+        "cpu_s": 0.524803
+      },
+      "diagonal_scan": {
+        "wall_s": 0.0003549577668309212,
+        "cpu_s": 0.00026799999999993496
+      },
+      "polynomial_cross_scan": {
+        "wall_s": 0.0009354576468467712,
+        "cpu_s": 0.0008960000000000079
+      },
+      "direct_pair_grade": {
+        "wall_s": 0.02446104073897004,
+        "cpu_s": 0.0009719999999999729
+      }
+    },
+    {
+      "curve_key": "known-rsa250-cross-dec17/curve/2",
+      "curve_sha256": "9233b0e67bcb06a7ce9119bc7be59e9985953f40cc257d14ac5c264d157b16c1",
+      "attempts": [
+        1,
+        2,
+        1,
+        3,
+        2,
+        9,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted": 32,
+      "empty": 0,
+      "coordinate_sha256": "cf00f3cf4c0d0700b26f58ece395b450ca06674de259cde14da16e813002df58",
+      "guards": [],
+      "pair_count": 256,
+      "diagonal_count": 16,
+      "all_pairs_product_gcd": "1",
+      "diagonal_product_gcd": "1",
+      "proper_matches": [],
+      "global_matches": [],
+      "setup": {
+        "wall_s": 0.1337901670485735,
+        "cpu_s": 0.026680000000000037
+      },
+      "contraction": {
+        "wall_s": 1.7892631250433624,
+        "cpu_s": 0.550205
+      },
+      "diagonal_scan": {
+        "wall_s": 0.006256499793380499,
+        "cpu_s": 0.0002769999999998607
+      },
+      "polynomial_cross_scan": {
+        "wall_s": 0.0009164167568087578,
+        "cpu_s": 0.0009060000000000734
+      },
+      "direct_pair_grade": {
+        "wall_s": 0.0009179161861538887,
+        "cpu_s": 0.0009179999999999744
+      }
+    },
+    {
+      "curve_key": "known-rsa250-cross-dec17/curve/3",
+      "curve_sha256": "ed54eefb442e06e5e49e9ebfef269a2e0cc06dd79587342a3aec77bd66ccbea2",
+      "attempts": [
+        3,
+        2,
+        4,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        2,
+        1,
+        2,
+        5,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        6,
+        1,
+        2,
+        2
+      ],
+      "accepted": 32,
+      "empty": 0,
+      "coordinate_sha256": "120e4da28ab2f6d3cbf51bcabaff01486a450b97ae5577ae0d4c580b4b9ed53e",
+      "guards": [],
+      "pair_count": 256,
+      "diagonal_count": 16,
+      "all_pairs_product_gcd": "1",
+      "diagonal_product_gcd": "1",
+      "proper_matches": [],
+      "global_matches": [],
+      "setup": {
+        "wall_s": 0.13503070827573538,
+        "cpu_s": 0.026632999999999907
+      },
+      "contraction": {
+        "wall_s": 2.4230022500269115,
+        "cpu_s": 0.571374
+      },
+      "diagonal_scan": {
+        "wall_s": 0.00026508281007409096,
+        "cpu_s": 0.00023999999999979593
+      },
+      "polynomial_cross_scan": {
+        "wall_s": 0.0007836669683456421,
+        "cpu_s": 0.0007719999999999949
+      },
+      "direct_pair_grade": {
+        "wall_s": 0.001232875045388937,
+        "cpu_s": 0.0012340000000001794
+      }
+    }
+  ],
+  "PARI_independent_affine_checks": 256,
+  "PARI_all_matched": true,
+  "PARI_time": {
+    "wall_s": 1.1776552912779152,
+    "cpu_s": 0.015517000000000003,
+    "child_user_s": 0.39177399999999996,
+    "child_system_s": 0.008454999999999999
+  },
+  "total_excluding_startup": {
+    "wall_s": 10.066783166956156,
+    "cpu_s": 2.4742330000000003
+  },
+  "parent_peak_rss_bytes": 149946368,
+  "child_peak_rss_bytes": 9781248
+}

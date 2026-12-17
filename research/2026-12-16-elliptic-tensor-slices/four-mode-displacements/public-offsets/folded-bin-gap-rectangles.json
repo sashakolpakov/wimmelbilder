@@ -1,0 +1,42 @@
+{
+  "exhaustive_small_pairs": 29516,
+  "fixed_total_controls": [
+    {
+      "input": "RSA-100",
+      "rectangles": 8,
+      "unordered_rectangles": 4,
+      "true_change_contained": true,
+      "matched_null_trials": 32,
+      "matched_null_hits": 0,
+      "seed": 47206109,
+      "native_coordinates_fixed_rotation_reset_probability_decimal": 6.842277657836021e-49,
+      "new_ordinary_pairs": 32,
+      "new_common_jitter_hits": 32
+    },
+    {
+      "input": "RSA-250",
+      "rectangles": 8,
+      "unordered_rectangles": 4,
+      "true_change_contained": true,
+      "matched_null_trials": 32,
+      "matched_null_hits": 0,
+      "seed": 47206110,
+      "native_coordinates_fixed_rotation_reset_probability_decimal": 3.7818280418450374e-124,
+      "new_ordinary_pairs": 32,
+      "new_common_jitter_hits": 32
+    },
+    {
+      "input": "synthetic",
+      "rectangles": 8,
+      "unordered_rectangles": 4,
+      "true_change_contained": true,
+      "matched_null_trials": 32,
+      "matched_null_hits": 0,
+      "seed": 47206111,
+      "native_coordinates_fixed_rotation_reset_probability_decimal": 1.2924697071141057e-26,
+      "new_ordinary_pairs": 32,
+      "new_common_jitter_hits": 32
+    }
+  ],
+  "archived_source_receipt_sha256": "5fd95f44ea80e5f4c2d79f1af4b9365645cba3fec9b86006e2b0a771a75e9cf9"
+}

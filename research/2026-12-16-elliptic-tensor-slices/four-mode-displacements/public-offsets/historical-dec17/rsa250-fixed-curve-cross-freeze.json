@@ -1,0 +1,131 @@
+{
+  "scope": "four fixed curves on the RSA-250 historical control",
+  "input_decimal": "2140324650240744961264423072839333563008614715144755017797754920881418023447140136643345519095804679610992851872470914587687396261921557363047454770520805119056493106687691590019759405693457452230589325976697471681738069364894699871578494975937497937",
+  "sha256_decimal": "80dc9ed367bfff32bbfece55f0f6e01d86e352ec9083d0b9afd05fd123f15eb8",
+  "utc": "2026-12-17T01:39:45.601681+00:00",
+  "B1": 255,
+  "widths": [
+    16,
+    16
+  ],
+  "curve_keys": [
+    "known-rsa250-cross-dec17/curve/0",
+    "known-rsa250-cross-dec17/curve/1",
+    "known-rsa250-cross-dec17/curve/2",
+    "known-rsa250-cross-dec17/curve/3"
+  ],
+  "right_key_suffix": "/right/{index}",
+  "right_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "max_slope_proposals_per_origin": 64,
+  "baseline_pairs": [
+    [
+      0,
+      16
+    ],
+    [
+      1,
+      17
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      4,
+      20
+    ],
+    [
+      5,
+      21
+    ],
+    [
+      6,
+      22
+    ],
+    [
+      7,
+      23
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      9,
+      25
+    ],
+    [
+      10,
+      26
+    ],
+    [
+      11,
+      27
+    ],
+    [
+      12,
+      28
+    ],
+    [
+      13,
+      29
+    ],
+    [
+      14,
+      30
+    ],
+    [
+      15,
+      31
+    ]
+  ],
+  "all_pairs": "0..15 crossed with 16..31 on each same curve",
+  "chart": "X/(Z^2 lambda) after contraction; zero denominator or exhausted origin yields empty row",
+  "grading": "coordinate recurrence verified in both known prime fields by PARI; all numerical comparisons graded against both published primes; divide RSA-250 on any singleton-prime equality",
+  "timing": "one local CPU worker; time generation, contraction, diagonal, polynomial and grade separately",
+  "frozen_sources": {
+    "linked-torsor-ten-hour.py": "98ee8a83be4cec26413b65afd3c4d4d6323992b08753bfad1797e4483cc9aac2",
+    "torsor-linked-twist-self-bsgs.py": "e7b502d78c153dfd3a2f726e5941d5422309da83fe2ce6b9b8343fe1aa49d1a1",
+    "torsor-linked-twist.py": "bb65b5d6d7cfa4f0b7607f13f09861e5cd5fd243b33840483708135427683e82",
+    "torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+    "torsor-tensor-bilinear.py": "81a1ed6588c4e57b1f96d911e282494969c1f489f8a34b409ebd598727c1411e",
+    "torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "exhaustive": {
+    "small36_scale1": {
+      "modulus": "49862220861347",
+      "left": 1024,
+      "right": 1024,
+      "signed_terms": 2097152,
+      "direct_sha256": "6c4378bcca71a63b8c525c78f9d08658ab5ebe8a2a542cfaffc14593d668fec2",
+      "first": {
+        "i": 1,
+        "j": 1,
+        "orientation": "conjugate",
+        "factor": "7212061"
+      },
+      "batch_gcd": "7212061",
+      "nonunit_signed_terms": 21581,
+      "nonunit_pair_addresses": 21577
+    },
+    "small36_scale3": {
+      "modulus": "49862220861347",
+      "left": 1024,
+      "right": 1024,
+      "signed_terms": 2097152,
+      "direct_sha256": "755cb916ebd23441503dc860467b38f3894044a24ff0fbf943029d249decbff0",
+      "first": {
+        "i": 1,
+        "j": 74,
+        "orientation": "conjugate",
+        "factor": "7212061"
+      },
+      "batch_gcd": "7212061",
+      "nonunit_signed_terms": 16162,
+      "nonunit_pair_addresses": 16158
+    },
+    "complementary_gcds_at_one_address": {
+      "modulus": "77",
+      "left": 1,
+      "right": 1,
+      "signed_terms": 2,
+      "direct_sha256": "5d445da10507c02fd0aa8782f50454d5183fe3ec862a45e324ff878e02995069",
+      "first": {
+        "i": 1,
+        "j": 1,
+        "orientation": "same",
+        "factor": "7"
+      },
+      "batch_gcd": "77",
+      "nonunit_signed_terms": 2,
+      "nonunit_pair_addresses": 1
+    },
+    "all_equal_and_no_factor": {
+      "modulus": "77",
+      "left": 4,
+      "right": 5,
+      "signed_terms": 40,
+      "direct_sha256": "8dbe3fe09bece943d91f04f7c81c940e9c0d317f705232d5b47e60ea159bc3f5",
+      "first": null,
+      "batch_gcd": "77",
+      "nonunit_signed_terms": 40,
+      "full_modulus_signed_terms": 40,
+      "nonunit_pair_addresses": 20
+    }
+  },
+  "isolated_cli_replays": [
+    {
+      "n": "49862220861347",
+      "width": 1024,
+      "hits": {
+        "1": {
+          "i": 1,
+          "j": 1,
+          "orientation": "conjugate",
+          "factor": "7212061"
+        },
+        "3": {
+          "i": 1,
+          "j": 74,
+          "orientation": "conjugate",
+          "factor": "7212061"
+        }
+      }
+    },
+    {
+      "n": "247",
+      "width": 11,
+      "hits": {
+        "1": null,
+        "3": null
+      }
+    },
+    {
+      "n": "10807",
+      "width": 13,
+      "hits": {
+        "1": null,
+        "3": null
+      }
+    },
+    {
+      "n": "15943",
+      "width": 16,
+      "hits": {
+        "1": null,
+        "3": null
+      }
+    }
+  ]
+}

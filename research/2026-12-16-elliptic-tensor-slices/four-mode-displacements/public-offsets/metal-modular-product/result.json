@@ -1,0 +1,375 @@
+{
+  "rows": [
+    {
+      "repeat": 0,
+      "cpu_active_s": 0.00011699999999999905,
+      "gpu_complete_s": 0.0059437500312924385,
+      "count": 128,
+      "gpu_readback_s": 1.3832934200763702e-05,
+      "gpu_command_s": 0.0016298750415444374,
+      "gpu_allocate_and_write_s": 3.358302637934685e-05,
+      "cpu_flint_s": 0.00011766701936721802
+    },
+    {
+      "repeat": 1,
+      "cpu_active_s": 0.00011300000000000199,
+      "gpu_complete_s": 0.0013312501832842827,
+      "count": 128,
+      "gpu_readback_s": 1.9171275198459625e-06,
+      "gpu_command_s": 0.0008643749170005322,
+      "gpu_allocate_and_write_s": 3.7750229239463806e-05,
+      "cpu_flint_s": 0.00011420808732509613
+    },
+    {
+      "repeat": 2,
+      "cpu_active_s": 9.900000000000186e-05,
+      "gpu_complete_s": 0.0010249167680740356,
+      "count": 128,
+      "gpu_readback_s": 1.7499551177024841e-06,
+      "gpu_command_s": 0.0006690002046525478,
+      "gpu_allocate_and_write_s": 2.9082875698804855e-05,
+      "cpu_flint_s": 9.862473234534264e-05
+    },
+    {
+      "repeat": 3,
+      "cpu_active_s": 0.00010999999999999899,
+      "gpu_complete_s": 0.001050999853760004,
+      "count": 128,
+      "gpu_readback_s": 1.334119588136673e-06,
+      "gpu_command_s": 0.0006676665507256985,
+      "gpu_allocate_and_write_s": 2.833409234881401e-05,
+      "cpu_flint_s": 0.00011479109525680542
+    },
+    {
+      "repeat": 4,
+      "cpu_active_s": 0.00010599999999999846,
+      "gpu_complete_s": 0.001020750030875206,
+      "count": 128,
+      "gpu_readback_s": 1.375097781419754e-06,
+      "gpu_command_s": 0.0006682500243186951,
+      "gpu_allocate_and_write_s": 2.2499822080135345e-05,
+      "cpu_flint_s": 0.00010895775631070137
+    },
+    {
+      "repeat": 5,
+      "cpu_active_s": 0.00010699999999999946,
+      "gpu_complete_s": 0.0008987500332295895,
+      "count": 128,
+      "gpu_readback_s": 1.7080456018447876e-06,
+      "gpu_command_s": 0.000667249783873558,
+      "gpu_allocate_and_write_s": 2.0625069737434387e-05,
+      "cpu_flint_s": 0.0001077079214155674
+    },
+    {
+      "repeat": 6,
+      "cpu_active_s": 0.0001010000000000004,
+      "gpu_complete_s": 0.0011245841160416603,
+      "count": 128,
+      "gpu_readback_s": 1.7080456018447876e-06,
+      "gpu_command_s": 0.0006742500700056553,
+      "gpu_allocate_and_write_s": 3.0209310352802277e-05,
+      "cpu_flint_s": 0.00010158400982618332
+    },
+    {
+      "repeat": 7,
+      "cpu_active_s": 0.00011500000000000052,
+      "gpu_complete_s": 0.0010257088579237461,
+      "count": 128,
+      "gpu_readback_s": 1.458916813135147e-06,
+      "gpu_command_s": 0.000668166670948267,
+      "gpu_allocate_and_write_s": 3.058416768908501e-05,
+      "cpu_flint_s": 0.00012191664427518845
+    },
+    {
+      "repeat": 8,
+      "cpu_active_s": 9.99999999999994e-05,
+      "gpu_complete_s": 0.001238917000591755,
+      "count": 128,
+      "gpu_readback_s": 1.3331882655620575e-06,
+      "gpu_command_s": 0.0008824998512864113,
+      "gpu_allocate_and_write_s": 2.1958723664283752e-05,
+      "cpu_flint_s": 9.94591973721981e-05
+    },
+    {
+      "repeat": 0,
+      "cpu_active_s": 0.003301000000000002,
+      "gpu_complete_s": 0.002343917265534401,
+      "count": 4096,
+      "gpu_readback_s": 9.50000248849392e-05,
+      "gpu_command_s": 0.0015858332626521587,
+      "gpu_allocate_and_write_s": 0.00022583315148949623,
+      "cpu_flint_s": 0.0034397500567138195
+    },
+    {
+      "repeat": 1,
+      "cpu_active_s": 0.0031850000000000003,
+      "gpu_complete_s": 0.0022792918607592583,
+      "count": 4096,
+      "gpu_readback_s": 5.262484773993492e-05,
+      "gpu_command_s": 0.0015773330815136433,
+      "gpu_allocate_and_write_s": 0.0002409997396171093,
+      "cpu_flint_s": 0.0031865406781435013
+    },
+    {
+      "repeat": 2,
+      "cpu_active_s": 0.0031749999999999973,
+      "gpu_complete_s": 0.0022089583799242973,
+      "count": 4096,
+      "gpu_readback_s": 6.083305925130844e-05,
+      "gpu_command_s": 0.0014787083491683006,
+      "gpu_allocate_and_write_s": 0.00022583315148949623,
+      "cpu_flint_s": 0.003176082856953144
+    },
+    {
+      "repeat": 3,
+      "cpu_active_s": 0.003143,
+      "gpu_complete_s": 0.0023791249841451645,
+      "count": 4096,
+      "gpu_readback_s": 0.00012674974277615547,
+      "gpu_command_s": 0.0016185003332793713,
+      "gpu_allocate_and_write_s": 0.0002049580216407776,
+      "cpu_flint_s": 0.0031555420719087124
+    },
+    {
+      "repeat": 4,
+      "cpu_active_s": 0.003142000000000006,
+      "gpu_complete_s": 0.0022421670146286488,
+      "count": 4096,
+      "gpu_readback_s": 4.8292335122823715e-05,
+      "gpu_command_s": 0.001582291442900896,
+      "gpu_allocate_and_write_s": 0.00018524983897805214,
+      "cpu_flint_s": 0.0031431661918759346
+    },
+    {
+      "repeat": 5,
+      "cpu_active_s": 0.003138999999999996,
+      "gpu_complete_s": 0.0017937077209353447,
+      "count": 4096,
+      "gpu_readback_s": 5.066581070423126e-05,
+      "gpu_command_s": 0.001215458381921053,
+      "gpu_allocate_and_write_s": 0.00016183266416192055,
+      "cpu_flint_s": 0.0031409580260515213
+    },
+    {
+      "repeat": 6,
+      "cpu_active_s": 0.0032119999999999996,
+      "gpu_complete_s": 0.0023059160448610783,
+      "count": 4096,
+      "gpu_readback_s": 5.0833914428949356e-05,
+      "gpu_command_s": 0.001583124976605177,
+      "gpu_allocate_and_write_s": 0.00023950031027197838,
+      "cpu_flint_s": 0.0032139583490788937
+    },
+    {
+      "repeat": 7,
+      "cpu_active_s": 0.003134000000000005,
+      "gpu_complete_s": 0.0022390419617295265,
+      "count": 4096,
+      "gpu_readback_s": 4.9791764467954636e-05,
+      "gpu_command_s": 0.0015807501040399075,
+      "gpu_allocate_and_write_s": 0.00021241698414087296,
+      "cpu_flint_s": 0.003135833889245987
+    },
+    {
+      "repeat": 8,
+      "cpu_active_s": 0.0031879999999999964,
+      "gpu_complete_s": 0.002046958077698946,
+      "count": 4096,
+      "gpu_readback_s": 4.8041343688964844e-05,
+      "gpu_command_s": 0.001404833048582077,
+      "gpu_allocate_and_write_s": 0.00018766708672046661,
+      "cpu_flint_s": 0.0031891250982880592
+    },
+    {
+      "repeat": 0,
+      "cpu_active_s": 0.024558999999999997,
+      "gpu_complete_s": 0.01735341688618064,
+      "count": 32768,
+      "gpu_readback_s": 0.0008450830355286598,
+      "gpu_command_s": 0.013556167017668486,
+      "gpu_allocate_and_write_s": 0.0020485841669142246,
+      "cpu_flint_s": 0.10497229173779488
+    },
+    {
+      "repeat": 1,
+      "cpu_active_s": 0.022747000000000003,
+      "gpu_complete_s": 0.02251383289694786,
+      "count": 32768,
+      "gpu_readback_s": 0.0005767080001533031,
+      "gpu_command_s": 0.007035875227302313,
+      "gpu_allocate_and_write_s": 0.0011145002208650112,
+      "cpu_flint_s": 0.023880625143647194
+    },
+    {
+      "repeat": 2,
+      "cpu_active_s": 0.023942999999999992,
+      "gpu_complete_s": 0.011410499922931194,
+      "count": 32768,
+      "gpu_readback_s": 0.0005456670187413692,
+      "gpu_command_s": 0.007410125341266394,
+      "gpu_allocate_and_write_s": 0.0026547499001026154,
+      "cpu_flint_s": 0.1510888752527535
+    },
+    {
+      "repeat": 3,
+      "cpu_active_s": 0.022779999999999995,
+      "gpu_complete_s": 0.010442500002682209,
+      "count": 32768,
+      "gpu_readback_s": 0.000543209258466959,
+      "gpu_command_s": 0.008179749827831984,
+      "gpu_allocate_and_write_s": 0.0010437080636620522,
+      "cpu_flint_s": 0.13347058277577162
+    },
+    {
+      "repeat": 4,
+      "cpu_active_s": 0.022838999999999998,
+      "gpu_complete_s": 0.02383595798164606,
+      "count": 32768,
+      "gpu_readback_s": 0.000472125131636858,
+      "gpu_command_s": 0.018691083416342735,
+      "gpu_allocate_and_write_s": 0.0011772909201681614,
+      "cpu_flint_s": 0.06538566667586565
+    },
+    {
+      "repeat": 5,
+      "cpu_active_s": 0.025232000000000004,
+      "gpu_complete_s": 0.01881729206070304,
+      "count": 32768,
+      "gpu_readback_s": 0.00046070897951722145,
+      "gpu_command_s": 0.01655895821750164,
+      "gpu_allocate_and_write_s": 0.0010748333297669888,
+      "cpu_flint_s": 0.06790391728281975
+    },
+    {
+      "repeat": 6,
+      "cpu_active_s": 0.023571999999999982,
+      "gpu_complete_s": 0.05926029197871685,
+      "count": 32768,
+      "gpu_readback_s": 0.00045516714453697205,
+      "gpu_command_s": 0.013482999987900257,
+      "gpu_allocate_and_write_s": 0.04434091690927744,
+      "cpu_flint_s": 0.12856233306229115
+    },
+    {
+      "repeat": 7,
+      "cpu_active_s": 0.021484999999999976,
+      "gpu_complete_s": 0.010049667209386826,
+      "count": 32768,
+      "gpu_readback_s": 0.0010149157606065273,
+      "gpu_command_s": 0.006793249864131212,
+      "gpu_allocate_and_write_s": 0.001287749968469143,
+      "cpu_flint_s": 0.05888275010511279
+    },
+    {
+      "repeat": 8,
+      "cpu_active_s": 0.024281000000000053,
+      "gpu_complete_s": 0.010541833005845547,
+      "count": 32768,
+      "gpu_readback_s": 0.0004385830834507942,
+      "gpu_command_s": 0.008026249706745148,
+      "gpu_allocate_and_write_s": 0.0012464998289942741,
+      "cpu_flint_s": 0.11588129075244069
+    }
+  ],
+  "metal_device": "Apple M5",
+  "unified_memory": true,
+  "thread_execution_width": 32,
+  "runtime_msl_compile_s": 0.0013901670463383198,
+  "pipeline_create_s": 0.0018391660414636135,
+  "host": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M5",
+  "sha256_decimal": "5b2341a0d317dc3781dd7507f28a912af9b78fdfb505be462eadc2c93772386a",
+  "modulus": "1566110404608268648486936427811993150293650221391322810430197133382412665322081998749387550302187644485233125627207189626823589743156667904436529161007017666675219201047328273227710525416215761091057109395412060060772539949081432978904286316795564310838100410983556191463597371413",
+  "seed": 3222776104,
+  "constructed_edge_rows": 828,
+  "validation_rows": 32768,
+  "distinct_pairs": 32761,
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "native_compile_and_link_s": 1.8960853330790997,
+  "loadavg_begin": [
+    134.01904296875,
+    157.26953125,
+    152.09716796875
+  ],
+  "loadavg_end": [
+    134.01904296875,
+    157.26953125,
+    152.09716796875
+  ],
+  "warm_medians": [
+    {
+      "count": 128,
+      "cpu_flint_s": 0.00010833283886313438,
+      "cpu_active_s": 0.00010649999999999896,
+      "gpu_complete_s": 0.001038354355841875,
+      "gpu_command_s": 0.0006686251144856215,
+      "gpu_allocate_and_write_s": 2.8708484023809433e-05,
+      "gpu_readback_s": 1.5834812074899673e-06,
+      "cpu_ops_s": 1181543.8545066905,
+      "gpu_ops_s": 123271.98251720183,
+      "end_to_end_speedup": 0.10433127983105582,
+      "cpu_active_over_gpu_complete": 0.10256614170376459,
+      "cpu_wall_min_max_s": [
+        9.862473234534264e-05,
+        0.00012191664427518845
+      ],
+      "gpu_wall_min_max_s": [
+        0.0008987500332295895,
+        0.0013312501832842827
+      ]
+    },
+    {
+      "count": 4096,
+      "cpu_flint_s": 0.0031658124644309282,
+      "cpu_active_s": 0.0031589999999999986,
+      "gpu_complete_s": 0.0022406044881790876,
+      "gpu_command_s": 0.0015790415927767754,
+      "gpu_allocate_and_write_s": 0.00020868750289082527,
+      "gpu_readback_s": 5.074986256659031e-05,
+      "cpu_ops_s": 1293822.6903899305,
+      "gpu_ops_s": 1828078.1019629082,
+      "end_to_end_speedup": 1.412927842077004,
+      "cpu_active_over_gpu_complete": 1.4098873838136778,
+      "cpu_wall_min_max_s": [
+        0.003135833889245987,
+        0.0032139583490788937
+      ],
+      "gpu_wall_min_max_s": [
+        0.0017937077209353447,
+        0.0023791249841451645
+      ]
+    },
+    {
+      "count": 32768,
+      "cpu_flint_s": 0.09189260401763022,
+      "cpu_active_s": 0.02320549999999999,
+      "gpu_complete_s": 0.015113895991817117,
+      "gpu_command_s": 0.008102999767288566,
+      "gpu_allocate_and_write_s": 0.0012118953745812178,
+      "gpu_readback_s": 0.0005076671950519085,
+      "cpu_ops_s": 356590.17774393724,
+      "gpu_ops_s": 2168071.0266724788,
+      "end_to_end_speedup": 6.080007700686984,
+      "cpu_active_over_gpu_complete": 1.535375128462164,
+      "cpu_wall_min_max_s": [
+        0.023880625143647194,
+        0.1510888752527535
+      ],
+      "gpu_wall_min_max_s": [
+        0.010049667209386826,
+        0.05926029197871685
+      ]
+    }
+  ],
+  "protocol": "Canonical little-endian inputs and outputs, 120 bytes each. Two 58-limb Montgomery passes per GPU product. FLINT imports, multiplies, reduces and exports the same product on one CPU thread. Fresh Metal shared buffers and host-side copies, submit, wait, readback inside every GPU complete interval. Same Python/FLINT reference for every byte of every output on all nine rounds. One warmup and eight retained rounds per size, alternating CPU/GPU order. Boundary cases and random pairs shuffled together. Library compilation may use the Metal driver cache. This is an arithmetic microbenchmark.",
+  "sha256": {
+    "bench.m": "ae842e5b6052d0da5a1862b9440e2e97a9516d55511a19d5542317473412d2a3",
+    "mul.metal": "684723caa3b833f6fb8d4ccc13e8df0298283de507b382664acf29aa31d91a6d",
+    "replay.py": "3a712531f77901c5f4661db5c34dcb4caf7a5d558ee3c7e30e0a60c376b2d3c1",
+    "a.bin": "c0a99b0ef7c2575661f3aac41f931735f8ad6851420354f722e029749c23965c",
+    "b.bin": "117b9d34d7bdb83e0c45ee9bcc4774c91ae1eaeac132b8d8f25af067c8521ffb",
+    "expected.bin": "f8a4f4a0c72ef959dbb694690a32871987f33f8143102165f7e6a359fe2b66a2",
+    "cfg.bin": "d151d39474bfcde73a22d8afe577123a6597a0b161a7d208fed2a9deaa869f0a"
+  }
+}

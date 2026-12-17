@@ -1,0 +1,146 @@
+{
+  "sealed_raw_sha": "606f17c447c41542dd4c6fb7f7a88af940819cd30912f588c7df72d3c8b3a0e4",
+  "rows": [
+    {
+      "name": "holdout-02",
+      "n": 19549,
+      "degree": 7,
+      "adaptive_budget_ns": 70526000,
+      "build_ns": 5775000,
+      "all_256_cpu_ns": 17603000,
+      "all_256_within": true,
+      "first_hit": {
+        "iteration": 37,
+        "gcds": [
+          113,
+          19549
+        ],
+        "cpu_ns": 13031000
+      },
+      "hit_iterations": 8,
+      "first_identity": {
+        "iteration": 12,
+        "gcds": [
+          1,
+          113
+        ]
+      },
+      "identity_hit_iterations": 12,
+      "first_random_scalar": [
+        52,
+        113
+      ],
+      "det_hits_also_identity": [],
+      "first_native_bilinear_clear_mixer": 37,
+      "raw_matrix_det_gcd": 19549
+    },
+    {
+      "name": "holdout-03",
+      "n": 30929,
+      "degree": 7,
+      "adaptive_budget_ns": 145719000,
+      "build_ns": 6799000,
+      "all_256_cpu_ns": 12809000,
+      "all_256_within": true,
+      "first_hit": {
+        "iteration": 13,
+        "gcds": [
+          197,
+          30929
+        ],
+        "cpu_ns": 7244000
+      },
+      "hit_iterations": 5,
+      "first_identity": {
+        "iteration": 3,
+        "gcds": [
+          197,
+          1
+        ]
+      },
+      "identity_hit_iterations": 11,
+      "first_random_scalar": [
+        17,
+        157
+      ],
+      "det_hits_also_identity": [],
+      "first_native_bilinear_clear_mixer": 13,
+      "raw_matrix_det_gcd": 30929
+    },
+    {
+      "name": "holdout-06",
+      "n": 27331,
+      "degree": 7,
+      "adaptive_budget_ns": 134895000,
+      "build_ns": 7704000,
+      "all_256_cpu_ns": 13577000,
+      "all_256_within": true,
+      "first_hit": {
+        "iteration": 25,
+        "gcds": [
+          1,
+          181
+        ],
+        "cpu_ns": 8267000
+      },
+      "hit_iterations": 8,
+      "first_identity": {
+        "iteration": 25,
+        "gcds": [
+          1,
+          181
+        ]
+      },
+      "identity_hit_iterations": 12,
+      "first_random_scalar": [
+        179,
+        181
+      ],
+      "det_hits_also_identity": [
+        25,
+        58,
+        68,
+        105,
+        145,
+        173,
+        233,
+        255
+      ],
+      "first_native_bilinear_clear_mixer": null,
+      "raw_matrix_det_gcd": 1
+    },
+    {
+      "name": "holdout-11",
+      "n": 17819,
+      "degree": 11,
+      "adaptive_budget_ns": 143646000,
+      "build_ns": 6251000,
+      "all_256_cpu_ns": 11348000,
+      "all_256_within": true,
+      "first_hit": {
+        "iteration": 71,
+        "gcds": [
+          173,
+          17819
+        ],
+        "cpu_ns": 7745000
+      },
+      "hit_iterations": 7,
+      "first_identity": {
+        "iteration": 31,
+        "gcds": [
+          1,
+          103
+        ]
+      },
+      "identity_hit_iterations": 8,
+      "first_random_scalar": [
+        4,
+        103
+      ],
+      "det_hits_also_identity": [],
+      "first_native_bilinear_clear_mixer": 71,
+      "raw_matrix_det_gcd": 17819
+    }
+  ]
+}

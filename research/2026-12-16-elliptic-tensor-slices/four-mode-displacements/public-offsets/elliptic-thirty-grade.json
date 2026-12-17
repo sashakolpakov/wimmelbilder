@@ -1,0 +1,708 @@
+{
+ "summary": {
+  "hard": {
+   "inputs": 28,
+   "trials": 3976,
+   "cpu_s": 116.697,
+   "full": [],
+   "lower": [],
+   "guards": [],
+   "full_only": [],
+   "literal_single_prime_sheet": [],
+   "incidental_pivot": []
+  },
+  "known": {
+   "inputs": 28,
+   "trials": 3976,
+   "cpu_s": 25.228,
+   "full": [],
+   "lower": [],
+   "guards": [],
+   "full_only": [],
+   "literal_single_prime_sheet": [],
+   "incidental_pivot": []
+  },
+  "fresh": {
+   "inputs": 96,
+   "trials": 13632,
+   "cpu_s": 49.559,
+   "full": [
+    "b12-02",
+    "b12-03",
+    "b12-04",
+    "b12-05",
+    "b12-07",
+    "b12-08",
+    "b12-09",
+    "b12-10",
+    "b12-11",
+    "b12-12",
+    "b12-14",
+    "b12-15",
+    "b16-13"
+   ],
+   "lower": [
+    "b12-01",
+    "b12-03",
+    "b12-05",
+    "b12-07",
+    "b12-10",
+    "b12-12",
+    "b12-14"
+   ],
+   "guards": [],
+   "full_only": [
+    "b12-02",
+    "b12-04",
+    "b12-08",
+    "b12-09",
+    "b12-11",
+    "b12-15",
+    "b16-13"
+   ],
+   "literal_single_prime_sheet": [],
+   "incidental_pivot": [
+    "b12-02",
+    "b12-03",
+    "b12-04",
+    "b12-05",
+    "b12-07",
+    "b12-08",
+    "b12-09",
+    "b12-10",
+    "b12-11",
+    "b12-12",
+    "b12-14",
+    "b12-15",
+    "b16-13"
+   ]
+  },
+  "balanced": {
+   "inputs": 28,
+   "trials": 3976,
+   "cpu_s": 114.881,
+   "full": [],
+   "lower": [],
+   "guards": [],
+   "full_only": [],
+   "literal_single_prime_sheet": [],
+   "incidental_pivot": []
+  },
+  "constructed": {
+   "inputs": 2,
+   "trials": 284,
+   "cpu_s": 38.006,
+   "full": [
+    "phi30-112",
+    "phi30-64"
+   ],
+   "lower": [],
+   "guards": [],
+   "full_only": [
+    "phi30-112",
+    "phi30-64"
+   ],
+   "literal_single_prime_sheet": [
+    "phi30-112",
+    "phi30-64"
+   ],
+   "incidental_pivot": []
+  }
+ },
+ "inert_grade": [
+  {
+   "id": "RSA-79",
+   "r": "848184382919488993608481009313734808977",
+   "max_gcd": "31",
+   "nontrivial": [
+    [
+     27,
+     "31"
+    ]
+   ]
+  },
+  {
+   "id": "RSA-79",
+   "r": "8598919753958678882400042972133646037727",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-100",
+   "r": "37975227936943673922808872755445627854565536638199",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-140",
+   "r": "6264200187401285096151654948264442219302037178623509019111660653946049",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-160",
+   "r": "45427892858481394071686190649738831656137145778469793250959984709250004157335359",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-180",
+   "r": "476939688738611836995535477357070857939902076027788232031989775824606225595773435668861833",
+   "max_gcd": "61",
+   "nontrivial": [
+    [
+     21,
+     "61"
+    ]
+   ]
+  },
+  {
+   "id": "RSA-190",
+   "r": "60152600204445616415876416855266761832435433594718110725997638280836157040460481625355619404899",
+   "max_gcd": "31",
+   "nontrivial": [
+    [
+     2,
+     "31"
+    ]
+   ]
+  },
+  {
+   "id": "RSA-640",
+   "r": "1634733645809253848443133883865090859841783670033092312181110852389333100104508151212118167511579",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-704",
+   "r": "9091213529597818878440658302600437485892608310328358720428512168960411528640933367824950788367956756806141",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-704",
+   "r": "8143859259110045265727809126284429335877899002167627883200914172429324360133004116702003240828777970252499",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-220",
+   "r": "32929074394863498120493015492129352919164551965362339524626860511692903493094652463337824866390738191765712603",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-230",
+   "r": "3968132623150957588532394439049887341769533966621957829426966084093049516953598120833228447171744337427374763106901",
+   "max_gcd": "31",
+   "nontrivial": [
+    [
+     7,
+     "31"
+    ]
+   ]
+  },
+  {
+   "id": "RSA-232",
+   "r": "29669093332083606603617799242426306347429462625218523944018571574194370194723262390744910112571804274494074452751891",
+   "max_gcd": "1",
+   "nontrivial": []
+  },
+  {
+   "id": "RSA-240",
+   "r": "509435952285839914555051023580843714132648382024111473186660296521821206469746700620316443478873837606252372049619334517",
+   "max_gcd": "991",
+   "nontrivial": [
+    [
+     12,
+     "31"
+    ],
+    [
+     14,
+     "991"
+    ]
+   ]
+  },
+  {
+   "id": "RSA-896",
+   "r": "636606729769440499166579950236036751749912014371509557713570027508971809534551913252252094954941974952859310861988904737359709200557919",
+   "max_gcd": "31",
+   "nontrivial": [
+    [
+     17,
+     "31"
+    ]
+   ]
+  }
+ ],
+ "witnesses": [
+  {
+   "cohort": "fresh",
+   "id": "b12-01",
+   "subset": "01",
+   "center": 2,
+   "action": 67,
+   "factor": "3547",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-02",
+   "subset": "012",
+   "center": 1,
+   "action": 25,
+   "factor": "2237",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-03",
+   "subset": "02",
+   "center": 1,
+   "action": 69,
+   "factor": "2437",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-03",
+   "subset": "012",
+   "center": 1,
+   "action": 69,
+   "factor": "2437",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-03",
+   "subset": "012",
+   "center": 1,
+   "action": 47,
+   "factor": "2437",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-04",
+   "subset": "012",
+   "center": 1,
+   "action": 3,
+   "factor": "2999",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-05",
+   "subset": "02",
+   "center": 1,
+   "action": 69,
+   "factor": "2767",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-05",
+   "subset": "12",
+   "center": 1,
+   "action": 58,
+   "factor": "2767",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-05",
+   "subset": "012",
+   "center": 2,
+   "action": 26,
+   "factor": "2767",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "2",
+   "center": 2,
+   "action": 1,
+   "factor": "2441",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    12
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "02",
+   "center": 1,
+   "action": 1,
+   "factor": "2441",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    12
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "012",
+   "center": 1,
+   "action": 25,
+   "factor": "2441",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "012",
+   "center": 2,
+   "action": 58,
+   "factor": "3181",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "012",
+   "center": 2,
+   "action": 25,
+   "factor": "3181",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-07",
+   "subset": "012",
+   "center": 2,
+   "action": 26,
+   "factor": "2441",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-08",
+   "subset": "012",
+   "center": 2,
+   "action": 53,
+   "factor": "3001",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-08",
+   "subset": "012",
+   "center": 2,
+   "action": 47,
+   "factor": "2333",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-08",
+   "subset": "012",
+   "center": 2,
+   "action": 3,
+   "factor": "2333",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-09",
+   "subset": "012",
+   "center": 1,
+   "action": 16,
+   "factor": "2591",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-10",
+   "subset": "2",
+   "center": 2,
+   "action": 64,
+   "factor": "3907",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-10",
+   "subset": "012",
+   "center": 2,
+   "action": 71,
+   "factor": "3761",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-11",
+   "subset": "012",
+   "center": 2,
+   "action": 64,
+   "factor": "2767",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-11",
+   "subset": "012",
+   "center": 2,
+   "action": 20,
+   "factor": "2767",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-12",
+   "subset": "01",
+   "center": 2,
+   "action": 1,
+   "factor": "2221",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-12",
+   "subset": "01",
+   "center": 2,
+   "action": 34,
+   "factor": "3989",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    20
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-12",
+   "subset": "02",
+   "center": 1,
+   "action": 34,
+   "factor": "2221",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    12,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-12",
+   "subset": "012",
+   "center": 2,
+   "action": 47,
+   "factor": "2221",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-14",
+   "subset": "02",
+   "center": 2,
+   "action": 48,
+   "factor": "3911",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-14",
+   "subset": "012",
+   "center": 2,
+   "action": 15,
+   "factor": "3911",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-14",
+   "subset": "012",
+   "center": 2,
+   "action": 67,
+   "factor": "2341",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b12-15",
+   "subset": "012",
+   "center": 2,
+   "action": 25,
+   "factor": "2633",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "fresh",
+   "id": "b16-13",
+   "subset": "012",
+   "center": 2,
+   "action": 53,
+   "factor": "45641",
+   "kind": "pivot",
+   "degrees_in_conductor77": [
+    0,
+    0
+   ]
+  },
+  {
+   "cohort": "constructed",
+   "id": "phi30-64",
+   "subset": "012",
+   "center": 1,
+   "action": 16,
+   "factor": "9412994333739735413",
+   "kind": "content",
+   "degrees_in_conductor77": [
+    60,
+    0
+   ]
+  },
+  {
+   "cohort": "constructed",
+   "id": "phi30-64",
+   "subset": "012",
+   "center": 2,
+   "action": 16,
+   "factor": "9412994333739735413",
+   "kind": "content",
+   "degrees_in_conductor77": [
+    60,
+    0
+   ]
+  },
+  {
+   "cohort": "constructed",
+   "id": "phi30-112",
+   "subset": "012",
+   "center": 1,
+   "action": 53,
+   "factor": "3903192130023176530697460496358597",
+   "kind": "content",
+   "degrees_in_conductor77": [
+    60,
+    0
+   ]
+  },
+  {
+   "cohort": "constructed",
+   "id": "phi30-112",
+   "subset": "012",
+   "center": 2,
+   "action": 53,
+   "factor": "3903192130023176530697460496358597",
+   "kind": "content",
+   "degrees_in_conductor77": [
+    60,
+    0
+   ]
+  }
+ ]
+}

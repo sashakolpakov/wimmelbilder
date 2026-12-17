@@ -1,0 +1,90 @@
+{
+  "scope": "six frozen endpoint workers",
+  "scalar_cpu_fraction": 0.9170430272700667,
+  "rows": [
+    {
+      "task": 0,
+      "bits": 928,
+      "B1": 255,
+      "curve_id": "ea9072a9e8651f6f3d5500bb83b8cfd855e1ccce30ab2aa2c2e3b8e31db487a9",
+      "worker_cpu_s": 0.125053,
+      "elapsed_s": 1.2027175417169929,
+      "scalar_cpu_s": [
+        0.02060899999999999,
+        0.019486000000000003
+      ],
+      "fraction": 0.32062405540051014,
+      "matched_frozen_row": true
+    },
+    {
+      "task": 27,
+      "bits": 2048,
+      "B1": 255,
+      "curve_id": "5b02fb4abc7dd1900a3250abc9a532708411b4e910e7d54eb1a8cbc77a4adc3d",
+      "worker_cpu_s": 0.385823,
+      "elapsed_s": 1.7690003751777112,
+      "scalar_cpu_s": [
+        0.04678700000000002,
+        0.04740500000000003
+      ],
+      "fraction": 0.24413267223571442,
+      "matched_frozen_row": true
+    },
+    {
+      "task": 28,
+      "bits": 928,
+      "B1": 2047,
+      "curve_id": "6e3dc1c7c745a553d9d386ee22fbc1aaed09a616c9481b5b59c15cca28e55312",
+      "worker_cpu_s": 0.5384849999999999,
+      "elapsed_s": 2.4387282077223063,
+      "scalar_cpu_s": [
+        0.233943,
+        0.22327399999999997
+      ],
+      "fraction": 0.8490802900730755,
+      "matched_frozen_row": true
+    },
+    {
+      "task": 55,
+      "bits": 2048,
+      "B1": 2047,
+      "curve_id": "e7ace8035283803c56197d8e15b7d03d10edc1eef00d61eaf45be895676c9b05",
+      "worker_cpu_s": 1.2263039999999998,
+      "elapsed_s": 5.659077583346516,
+      "scalar_cpu_s": [
+        0.45258200000000004,
+        0.4760629999999999
+      ],
+      "fraction": 0.7572714432962789,
+      "matched_frozen_row": true
+    },
+    {
+      "task": 56,
+      "bits": 928,
+      "B1": 8191,
+      "curve_id": "63ae80b04a1841d05151ba5bea4134435b97c4114f0ce90db5d54b2bf9ca5392",
+      "worker_cpu_s": 3.9577820000000004,
+      "elapsed_s": 18.07379199983552,
+      "scalar_cpu_s": [
+        1.9625780000000002,
+        1.9124359999999996
+      ],
+      "fraction": 0.979087276661524,
+      "matched_frozen_row": true
+    },
+    {
+      "task": 83,
+      "bits": 2048,
+      "B1": 8191,
+      "curve_id": "3ea1a812268d68429c274b1f8919891378b6fabf9aa9cc11144187f01e5d7d65",
+      "worker_cpu_s": 7.502492999999999,
+      "elapsed_s": 54.29235416697338,
+      "scalar_cpu_s": [
+        2.9358439999999995,
+        4.265440999999999
+      ],
+      "fraction": 0.9598522784359811,
+      "matched_frozen_row": true
+    }
+  ]
+}

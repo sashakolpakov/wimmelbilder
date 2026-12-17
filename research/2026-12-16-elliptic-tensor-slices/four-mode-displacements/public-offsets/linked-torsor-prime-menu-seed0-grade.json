@@ -1,0 +1,22 @@
+{
+  "label": "matched-hard-0",
+  "task": 0,
+  "receipt_sha256": "8589154bf2116a824dc5a6f52136506a01bd0e582c2328ad24574faa3d9896b9",
+  "seed": "matched-torsor-ten-hour-dec17-v1-0",
+  "B1": 255,
+  "eligible_prime_bits": 464,
+  "threshold": 554370,
+  "left_order_above_threshold": true,
+  "gp_cpu_limit_seconds": 600,
+  "gp_wall_limit_seconds": 600,
+  "status": "completed",
+  "frozen": {
+    "rough_part_bits": 460,
+    "regular_active_hit_cap_log2": -445.294918
+  },
+  "prime_denominator": {
+    "rough_part_bits": 460,
+    "regular_active_hit_cap_log2": -444.986552
+  },
+  "gp_elapsed_seconds": 486.972
+}
