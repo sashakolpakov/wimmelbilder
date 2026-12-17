@@ -10,6 +10,7 @@ The split benchmark starts with a decimal modulus and ends when exact division v
 | Unit slope, all signed products through 4,096 | 0/28, 5,454,720 trial divisions | Unrun |
 | Two slopes from elliptic sections, same product bound | 0/28, 10,953,568 trial divisions | Unrun |
 | Five integer lifts at each of 168 prewritten settings | 0/28, 4,196 target progression searches | Unrun |
+| Moving squared sum and difference, both prime assignments | 0/28, 672 certified divisor intervals | Unrun |
 
 Both elliptic slopes existed on every control. After the modulus-only searches were sealed, the known-factor calculation bounded the absolute mean advantage of every harmonic on either slope below \(2^{-458}\) throughout the panel. Changing the harmonic leaves that bound in force. For the next section, specify an arithmetic reason its two cofactor phases should have a short rational ratio. Freeze the section, its work budget and the success criterion before opening the size-matched decimals. Count only proper divisors found by the modulus-only search. [Theory and receipts](../four-mode-displacements/public-offsets/ordinary-critical-hard-control-results.md) · [Aggregate post-seal diagnostics](../four-mode-displacements/public-offsets/ordinary-critical-aggregate-diagnostics.json)
 
@@ -27,3 +28,20 @@ done
 Compare arithmetic outcomes by decimal modulus. The original and unit-slope files each contain two rows in a different order from the manifest. Timings depend on the environment. The [earlier challenge rows](../four-mode-displacements/public-offsets/ordinary-critical-previous-challenge-rows.jsonl) retain the original labels, arithmetic results and timing. Each row includes its decimal modulus, joined by label from the [archived challenge input list](../four-mode-displacements/public-offsets/user-rsa-28-decimals.tsv). The [slope freeze](../four-mode-displacements/public-offsets/ordinary-critical-cross-slice-freeze.json) also records a hash of the [earlier vertical-section manifest](../../../local-research/benchmarks/20261216-vertical-cross-sections/public-offsets/cm-five-million-crossing-manifest.json). This checkpoint's discovery manifest contains only the 28 matched control moduli.
 
 The historical challenge extraction uses the `unknown_modulus_only` field of the earlier research receipt, whose SHA-256 is `3f63106dd607d3f1c5b8b4f162a5b1efeb4da670af54bd0cab466396eb112c4f`.
+
+## Moving a squared elliptic section
+
+Start at the elliptic sum or difference \(X_0\). Write the coefficient ratio \((X_0+t)^2/n\bmod D\) and let \(0\le t\le\lfloor n^{1/5}\rfloor\). A centered product of +1 at some harmonic is equivalent to a prime divisor \(r\equiv\pm(X_0+t)\bmod D\) for the assigned slot. A rank-seven integer lattice certifies whole intervals of possible divisors. The two prime assignments on all 28 hard controls gave **0/28**, covering between \(2^{185.49}\) and \(2^{409.41}\) parameter choices per starting section. An independent PARI check reconstructed all 672 short polynomials and found no integer roots. Even the nearest qualifying shift, computed after sealing with the grading factors, lay more than \(2^{274}\) tested lengths away on every control. A new starting section needs an arithmetic reason to place the native residue inside a reachable interval. [Moving section results](../four-mode-displacements/public-offsets/ordinary-critical-moving-square-results.md) · [Independent certificate and post-grade](../four-mode-displacements/public-offsets/ordinary-critical-moving-square-audit.json)
+
+From the same `four-mode-displacements/public-offsets` directory, these commands run both assignments from the decimal input file and verify the archived certificate rows. The upper search's clean mode recomputes both elliptic coordinates per modulus. The public PARI verifier uses the sealed rows and their public input manifest. [Lower search](../four-mode-displacements/public-offsets/ordinary-critical-moving-square-pencil.py) · [Upper search](../four-mode-displacements/public-offsets/ordinary-critical-moving-square-upper.py)
+
+```sh
+python3 ordinary-critical-moving-square-pencil.py < ordinary-critical-matched-n.txt > replay-moving-lower.jsonl
+python3 ordinary-critical-moving-square-upper.py --clean < ordinary-critical-matched-n.txt > replay-moving-upper.jsonl
+python3 ordinary-critical-moving-square-audit.py
+python3 ordinary-critical-moving-square-upper-verify.py
+```
+
+An isolated archive replay recomputed all 28 inputs from their decimals on each assignment. Every arithmetic field matched, including all 672 certificate windows. Compare the two discovery outputs by modulus, ignoring elapsed time and the upper row's source label. The independently written upper verifier checks the SHA-256 of the original input manifest at its [published archive location](../../../local-research/benchmarks/20261216-vertical-cross-sections/public-offsets/cm-five-million-crossing-manifest.json).
+
+For one million independent, identically distributed section draws per input, let \(p_i\) be the probability that a single section gives a verified split on input \(i\). To expect 12 distinct splits among 28 inputs, the mean of the \(p_i\) must reach at least \(1-(4/7)^{1/10^6}\), approximately \(5.59616\times10^{-7}\). This follows from the concavity of \(1-(1-p_i)^{10^6}\). Use the bound to assess a proposed random search. Qualification requires 12 actual proper divisors verified by exact division on distinct inputs.
