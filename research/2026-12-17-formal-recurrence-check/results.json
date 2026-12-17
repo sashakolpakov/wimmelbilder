@@ -1,0 +1,126 @@
+{
+  "arithmetic": "fractions.Fraction; no floating point",
+  "checked_utc": "2026-12-17T20:38:06.908866+00:00",
+  "checks": {
+    "candidate_uniqueness": 16656,
+    "closed_form": 864,
+    "constant_floor": 576,
+    "fixed_point_substitution": 3456,
+    "sequences": 72,
+    "upper_bound": 864
+  },
+  "depth": 12,
+  "floor_patterns": {
+    "alternating": [
+      "0",
+      "1/2",
+      "0",
+      "1/2",
+      "0",
+      "1/2",
+      "0",
+      "1/2",
+      "0",
+      "1/2",
+      "0",
+      "1/2"
+    ],
+    "constant_eighth": [
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ],
+    "constant_third": [
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "constant_two": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "constant_zero": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "decreasing": [
+      "1",
+      "1/2",
+      "1/3",
+      "1/4",
+      "1/5",
+      "1/6",
+      "1/7",
+      "1/8",
+      "1/9",
+      "1/10",
+      "1/11",
+      "1/12"
+    ]
+  },
+  "general_proof": "Induction and fixed-point uniqueness in the linked note; finite checks are illustrations",
+  "initial_stage_exception_checked": true,
+  "initial_values": [
+    "0",
+    "1/3",
+    "1"
+  ],
+  "schema": "abstract-maximum-recurrence-check-v1",
+  "scope": "Abstract scalar recurrence only. No sampler, factoring algorithm, or runtime guarantee is tested.",
+  "self_coefficients": [
+    "0",
+    "1/2",
+    "2/3",
+    "99/100"
+  ],
+  "source_sha256": {
+    "notes/quarter-sixth-path-audit.md": "577b44f63b9848371f8c98e5fb77428cbc575396b2e4061fbe3fc010448734fd",
+    "notes/subpower-record-probe-source.md": "6450f09ad84fd0d6d2c560f3145264e5654d7dc159c7ddf441be1be7266bf4d5",
+    "research/2026-12-17-formal-recurrence-check/check.py": "34373a6e6175f995235f64fbe5faca273bf29018bd82ec11ebf4d2ceb918f55b"
+  },
+  "state": "verified_finite_rational_checks",
+  "theta_values": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "3/4"
+  ]
+}
