@@ -264,30 +264,76 @@ way to convert the direct-sum obstruction into a smaller-field
 problem. The common base, compatible embeddings, and nonzero local
 kernels all have to be priced within $L[1/6]$.
 
-**S4. Stage the subpower probe recurrence.** The subpower probe source
-uses $A_j$ only on $O(n^{1/3})$-bit records and has
-$O(n^{2/3}\log n)$-bit norm probes. Writing out the exact two-stage
-recurrence for $\alpha_{j+1}$ in terms of $\alpha_j$ and the probe
-cost would identify whether a stage can reach $1/6$ or only $1/4$.
-The note currently stops at preparation exponent $\alpha_j/3$; the
-useful-incidence and stopping theorems are the missing arithmetic
-inputs.
+**S4. A formal exponent model is not a stopping theorem.**
+The [subpower probe source, Section 4](subpower-record-probe-source.md#4-actual-smaller-probe-operands-and-complete-cost)
+gives, for a polynomially bounded number of guarded calls, the invoice
+$$
+ \operatorname{poly}(n)\left[
+ 1+\overline T_{A_j}(O(n^{1/3}))+
+ \overline T_{\rm new}(O(n^{2/3}\log n))\right].
+$$
+It explicitly leaves a useful-relation and paid stopping law
+unproved, and requires any larger call budget to be charged
+separately. The preparation exponent $\alpha_j/3$ follows for each
+fixed supplied old-stage bound. A complete next-stage runtime
+recurrence does not follow from this invoice alone.
 
-Writing the missing useful-relation and stopping cost as
-$\exp(n^{\rho+o(1)})$, the stage recurrence is
+The following scalar lemma clarifies the calculation previously
+presented as that missing recurrence. It is an algebraic statement
+about numbers, with no assertion that a factorer realizes them.
+Let $a_0\ge0$, $0<\theta<1$, $0\le\lambda<1$, and let
+$\rho_0,\rho_1,\ldots\ge0$ be supplied numbers. The equation
 $$
-\alpha_{j+1}
- =\max\!\left(\frac{\alpha_j}{3},\ \rho,\
-                   \frac{2}{3}\alpha_{j+1}\right).
+ a_{j+1}=\max(\theta a_j,\rho_j,\lambda a_{j+1})
 $$
-The self-probe term $(2/3)\alpha_{j+1}$ is dominated by
-$\alpha_{j+1}$ and does not constrain the fixed point. Starting from
-$\alpha_0=1/3$, the resulting sequence is
-$\alpha_j=\max(\rho,3^{-(j+1)})$ for $\rho>0$ (in the improvement
-regime $\rho<1/3$), and $\alpha_j=3^{-(j+1)}\to0$ if $\rho=0$.
-Thus the subpower schedule can reach $1/6$ precisely when the
-useful-relation and stopping law has $\rho\le1/6$; otherwise its
-limit is $\rho$.
+has the unique nonnegative solution
+$a_{j+1}=\max(\theta a_j,\rho_j)$. To see this, put
+$b=\max(\theta a_j,\rho_j)$. A solution satisfies $a_{j+1}\ge b$.
+If it were strictly greater than $b$, it would satisfy
+$a_{j+1}=\lambda a_{j+1}$ and hence be zero, a contradiction.
+Conversely $b$ satisfies the equation.
+
+Induction now gives the exact identity, for $j\ge1$,
+$$
+ a_j=\max\left(
+ \theta^j a_0,
+ \max_{0\le i<j}\theta^{j-1-i}\rho_i
+ \right).
+$$
+Indeed, multiplying the preceding maximum by $\theta$ advances
+every old power by one, and the new floor $\rho_j$ supplies the
+remaining term. For a constant floor $\rho_i=\rho$, its largest
+contribution is the most recent one, so
+$a_j=\max(\theta^j a_0,\rho)$ for $j\ge1$. At $j=0$ the value
+remains the specified $a_0$ even if $\rho>a_0$.
+If the supplied recurrence is only
+$a_{j+1}\le\max(\theta a_j,\rho_j)$, induction gives the
+corresponding upper bound, not equality.
+
+With the formal choices $\theta=1/3$, $\lambda=2/3$ and
+$a_0=1/3$, this gives
+$a_j=\max(3^{-(j+1)},\rho)$ for $j\ge1$. Thus, within this
+model, a value at most $1/6$ occurs exactly when $\rho\le1/6$.
+This is not a necessary-and-sufficient runtime theorem: no bound
+on the missing stopping work has been supplied, and an upper cost
+envelope does not constitute a lower bound on actual work. Even a
+constant-time computation satisfies arbitrarily loose positive
+exponent upper bounds.
+
+If $\rho=0$, the model gives a positive exponent at every finite
+stage and convergence to zero as $j\to\infty$. Bounds proved for
+each fixed $j$ do not, by themselves, allow choosing $j=j(n)$.
+Such a step would need uniform control of the stage descriptions,
+constants, asymptotic thresholds, error and stopping guarantees,
+and the $o(1)$ terms. None is supplied by this scalar identity.
+Even a separately proved bound $\exp(n^{o(1)})$ would not alone
+mean polynomial time: $\exp((\log n)^2)=n^{\log n}$ is a
+counterexample.
+
+The [exact-rational checks](../research/2026-12-17-formal-recurrence-check/results.json)
+exercise this numerical lemma, including varying floors and the
+initial-stage exception. They verify no algorithmic acquisition,
+stopping law, or new factoring exponent.
 
 ## 4. Recommendation
 
