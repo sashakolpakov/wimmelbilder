@@ -1,0 +1,888 @@
+{
+  "modulus": "RSA-100 / ARSE-100",
+  "bit_length": 330,
+  "degree": 3,
+  "fields": 20,
+  "results": [
+    {
+      "seed": 0,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0366,
+      "ell": 3307,
+      "delta": 3,
+      "Hbits": 244,
+      "Kbits": 231,
+      "Fbits": 354,
+      "discbits": 1408,
+      "T0bits": 1761,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        3307,
+        162043,
+        1,
+        7
+      ],
+      "points": [
+        [
+          56,
+          101
+        ],
+        [
+          11,
+          197
+        ]
+      ],
+      "z1": 9,
+      "z2": 7,
+      "wbits": 233
+    },
+    {
+      "seed": 1,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0323,
+      "ell": 79,
+      "delta": 1,
+      "Hbits": 244,
+      "Kbits": 233,
+      "Fbits": 353,
+      "discbits": 1400,
+      "T0bits": 1752,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        79,
+        711,
+        1,
+        3
+      ],
+      "points": [
+        [
+          2,
+          29
+        ],
+        [
+          3,
+          83
+        ]
+      ],
+      "z1": 11,
+      "z2": 3,
+      "wbits": 231
+    },
+    {
+      "seed": 2,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0422,
+      "ell": 1277,
+      "delta": 1,
+      "Hbits": 244,
+      "Kbits": 232,
+      "Fbits": 355,
+      "discbits": 1405,
+      "T0bits": 1759,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        1277,
+        31925,
+        1,
+        5
+      ],
+      "points": [
+        [
+          22,
+          45
+        ],
+        [
+          65,
+          191
+        ]
+      ],
+      "z1": 9,
+      "z2": 5,
+      "wbits": 232
+    },
+    {
+      "seed": 3,
+      "status": "ok",
+      "attempts": 2,
+      "time": 0.0398,
+      "ell": 173,
+      "delta": 11,
+      "Hbits": 245,
+      "Kbits": 232,
+      "Fbits": 355,
+      "discbits": 1408,
+      "T0bits": 1763,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        4325,
+        173,
+        5,
+        1
+      ],
+      "points": [
+        [
+          18,
+          163
+        ],
+        [
+          5,
+          151
+        ]
+      ],
+      "z1": 5,
+      "z2": 9,
+      "wbits": 235
+    },
+    {
+      "seed": 4,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0341,
+      "ell": 59,
+      "delta": 7,
+      "Hbits": 241,
+      "Kbits": 228,
+      "Fbits": 349,
+      "discbits": 1380,
+      "T0bits": 1728,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        59,
+        59,
+        1,
+        1
+      ],
+      "points": [
+        [
+          38,
+          139
+        ],
+        [
+          23,
+          95
+        ]
+      ],
+      "z1": 3,
+      "z2": 9,
+      "wbits": 232
+    },
+    {
+      "seed": 5,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0312,
+      "ell": 113,
+      "delta": 219,
+      "Hbits": 246,
+      "Kbits": 232,
+      "Fbits": 356,
+      "discbits": 1414,
+      "T0bits": 1768,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        113,
+        113,
+        1,
+        1
+      ],
+      "points": [
+        [
+          138,
+          179
+        ],
+        [
+          9,
+          191
+        ]
+      ],
+      "z1": 3,
+      "z2": 1,
+      "wbits": 233
+    },
+    {
+      "seed": 6,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0336,
+      "ell": 173,
+      "delta": 9,
+      "Hbits": 238,
+      "Kbits": 227,
+      "Fbits": 347,
+      "discbits": 1366,
+      "T0bits": 1711,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        173,
+        173,
+        1,
+        1
+      ],
+      "points": [
+        [
+          126,
+          149
+        ],
+        [
+          9,
+          23
+        ]
+      ],
+      "z1": 9,
+      "z2": 11,
+      "wbits": 226
+    },
+    {
+      "seed": 7,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0371,
+      "ell": 569,
+      "delta": 3,
+      "Hbits": 240,
+      "Kbits": 230,
+      "Fbits": 349,
+      "discbits": 1385,
+      "T0bits": 1734,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        569,
+        68849,
+        1,
+        11
+      ],
+      "points": [
+        [
+          52,
+          85
+        ],
+        [
+          5,
+          41
+        ]
+      ],
+      "z1": 9,
+      "z2": 11,
+      "wbits": 230
+    },
+    {
+      "seed": 8,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0352,
+      "ell": 11,
+      "delta": 135,
+      "Hbits": 245,
+      "Kbits": 233,
+      "Fbits": 355,
+      "discbits": 1410,
+      "T0bits": 1763,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        11,
+        11,
+        1,
+        1
+      ],
+      "points": [
+        [
+          26,
+          61
+        ],
+        [
+          17,
+          97
+        ]
+      ],
+      "z1": 3,
+      "z2": 9,
+      "wbits": 233
+    },
+    {
+      "seed": 9,
+      "status": "ok",
+      "attempts": 2,
+      "time": 0.0327,
+      "ell": 1229,
+      "delta": 3,
+      "Hbits": 241,
+      "Kbits": 228,
+      "Fbits": 352,
+      "discbits": 1383,
+      "T0bits": 1733,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        1229,
+        1229,
+        1,
+        1
+      ],
+      "points": [
+        [
+          116,
+          131
+        ],
+        [
+          79,
+          121
+        ]
+      ],
+      "z1": 9,
+      "z2": 5,
+      "wbits": 228
+    },
+    {
+      "seed": 10,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0366,
+      "ell": 157,
+      "delta": 23,
+      "Hbits": 243,
+      "Kbits": 231,
+      "Fbits": 352,
+      "discbits": 1392,
+      "T0bits": 1742,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        18997,
+        157,
+        11,
+        1
+      ],
+      "points": [
+        [
+          86,
+          127
+        ],
+        [
+          21,
+          73
+        ]
+      ],
+      "z1": 11,
+      "z2": 1,
+      "wbits": 231
+    },
+    {
+      "seed": 11,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0361,
+      "ell": 7013,
+      "delta": 1,
+      "Hbits": 246,
+      "Kbits": 232,
+      "Fbits": 355,
+      "discbits": 1406,
+      "T0bits": 1760,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        343637,
+        7013,
+        7,
+        1
+      ],
+      "points": [
+        [
+          80,
+          123
+        ],
+        [
+          49,
+          163
+        ]
+      ],
+      "z1": 7,
+      "z2": 1,
+      "wbits": 233
+    },
+    {
+      "seed": 12,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0367,
+      "ell": 571,
+      "delta": 1,
+      "Hbits": 238,
+      "Kbits": 226,
+      "Fbits": 349,
+      "discbits": 1371,
+      "T0bits": 1719,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        571,
+        27979,
+        1,
+        7
+      ],
+      "points": [
+        [
+          86,
+          123
+        ],
+        [
+          45,
+          71
+        ]
+      ],
+      "z1": 1,
+      "z2": 7,
+      "wbits": 229
+    },
+    {
+      "seed": 13,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0342,
+      "ell": 43,
+      "delta": 11,
+      "Hbits": 240,
+      "Kbits": 229,
+      "Fbits": 349,
+      "discbits": 1378,
+      "T0bits": 1726,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        43,
+        43,
+        1,
+        1
+      ],
+      "points": [
+        [
+          36,
+          53
+        ],
+        [
+          23,
+          47
+        ]
+      ],
+      "z1": 5,
+      "z2": 3,
+      "wbits": 228
+    },
+    {
+      "seed": 14,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0339,
+      "ell": 443,
+      "delta": 11,
+      "Hbits": 245,
+      "Kbits": 231,
+      "Fbits": 356,
+      "discbits": 1410,
+      "T0bits": 1766,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        443,
+        443,
+        1,
+        1
+      ],
+      "points": [
+        [
+          72,
+          173
+        ],
+        [
+          43,
+          171
+        ]
+      ],
+      "z1": 11,
+      "z2": 9,
+      "wbits": 233
+    },
+    {
+      "seed": 15,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.032,
+      "ell": 47,
+      "delta": 9,
+      "Hbits": 240,
+      "Kbits": 228,
+      "Fbits": 351,
+      "discbits": 1383,
+      "T0bits": 1732,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        47,
+        47,
+        1,
+        1
+      ],
+      "points": [
+        [
+          36,
+          73
+        ],
+        [
+          45,
+          103
+        ]
+      ],
+      "z1": 3,
+      "z2": 1,
+      "wbits": 230
+    },
+    {
+      "seed": 16,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0386,
+      "ell": 4357,
+      "delta": 1,
+      "Hbits": 242,
+      "Kbits": 230,
+      "Fbits": 350,
+      "discbits": 1388,
+      "T0bits": 1736,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        352917,
+        4357,
+        9,
+        1
+      ],
+      "points": [
+        [
+          64,
+          95
+        ],
+        [
+          37,
+          123
+        ]
+      ],
+      "z1": 9,
+      "z2": 7,
+      "wbits": 233
+    },
+    {
+      "seed": 17,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0383,
+      "ell": 331,
+      "delta": 19,
+      "Hbits": 243,
+      "Kbits": 230,
+      "Fbits": 352,
+      "discbits": 1392,
+      "T0bits": 1743,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        331,
+        8275,
+        1,
+        5
+      ],
+      "points": [
+        [
+          106,
+          135
+        ],
+        [
+          39,
+          109
+        ]
+      ],
+      "z1": 7,
+      "z2": 5,
+      "wbits": 230
+    },
+    {
+      "seed": 18,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0392,
+      "ell": 1889,
+      "delta": 1,
+      "Hbits": 237,
+      "Kbits": 225,
+      "Fbits": 347,
+      "discbits": 1364,
+      "T0bits": 1709,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        47225,
+        92561,
+        5,
+        7
+      ],
+      "points": [
+        [
+          42,
+          53
+        ],
+        [
+          65,
+          127
+        ]
+      ],
+      "z1": 5,
+      "z2": 7,
+      "wbits": 227
+    },
+    {
+      "seed": 19,
+      "status": "ok",
+      "attempts": 1,
+      "time": 0.0344,
+      "ell": 113,
+      "delta": 11,
+      "Hbits": 239,
+      "Kbits": 229,
+      "Fbits": 347,
+      "discbits": 1371,
+      "T0bits": 1717,
+      "idx_ok": true,
+      "p_idx_ok": true,
+      "cert": [
+        true,
+        true
+      ],
+      "coprime": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sat_indices": [
+        113,
+        5537,
+        1,
+        7
+      ],
+      "points": [
+        [
+          136,
+          175
+        ],
+        [
+          3,
+          13
+        ]
+      ],
+      "z1": 11,
+      "z2": 7,
+      "wbits": 227
+    }
+  ]
+}
