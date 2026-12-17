@@ -56,3 +56,11 @@ For a bounded single-task replay from this directory, run the command below. The
 ```sh
 python3 -IB linked-torsor-ten-hour/src/linked-torsor-ten-hour.py worker "$(head -1 ordinary-critical-matched-n.txt)" 0
 ```
+
+## Fixed 928-bit GPU benchmark
+
+The two initial scalar multiplications used 91.70% of aggregate worker CPU time across six endpoint tasks. Replaying the tasks from their public moduli verifies the full arithmetic rows against the published hashes. On 32 new seeds the one-worker CPU and Apple M5 hybrid runs agreed on all 64 projective points and all three comparison tables per seed. Their wall times were 17.50 and 17.06 seconds. [Six-task profile](linked-torsor-clock-profile.json) · [Profile replay](linked-torsor-clock-profile.py) · [Pairwise batch receipt](metal-modular-product/clock-batch-result.json)
+
+CUDA source emulation reproduced the exact frozen Metal state, a fresh CPU worker row, and three fresh worker rows split unevenly across two logical devices. Hardware timings in these receipts come from the Apple M5. [Backend validation](metal-modular-product/CUDA.md) · [Recovery checkpoint](gpu-pilot-recovery.md)
+
+The separate two-row rectangle calculation used supplied unsigned bin gaps. The public small-pair replay checked all 29,516 fixtures. Known factors supplied the gaps for the three graded examples. [Rectangle coverage and four possible lifts](folded-bin-gap-rectangles.md)

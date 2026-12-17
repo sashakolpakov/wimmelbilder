@@ -1,0 +1,56 @@
+{
+  "backend": "emulate",
+  "devices": [
+    0,
+    1
+  ],
+  "bits": 928,
+  "B1": 255,
+  "seed_prefix": "gpu-hard-control-pilot-dec17-",
+  "first_task": 2940,
+  "last_task": 3108,
+  "seeds": 3,
+  "budget_scope": "one wall-time pair, CPU first, shared CPU pool",
+  "cpu_workers": 2,
+  "cpu_wall_s": 1.206442290917039,
+  "hybrid_wall_s": 5.101472000125796,
+  "gpu": [
+    {
+      "backend": "cpu-emulation",
+      "build_load_s": 1.074406750034541,
+      "emulated_execution_s": 1.492310792207718,
+      "lanes": 2,
+      "suffix_bits": 368,
+      "chunk_bits": 4,
+      "launches": 92,
+      "output_bytes": 2088,
+      "sha256_input": "4a826fe7bc43caf80260e500156b05375ada60e2a6474454539c3d7cd892a572",
+      "sha256_final_state": "89d9028a16c9e02a1637d9ab989fa4e0e78dc94a9e7afc425a8636ad32615943",
+      "sha256_kernel": "6ad6d3ea2818d8a7f4577374c6fa0669f65a6d8aceb59c4662d022b39770669e",
+      "total_s": 2.5688747917301953,
+      "exponent_bits": 371
+    },
+    {
+      "backend": "cpu-emulation",
+      "build_load_s": 0.8324640421196818,
+      "emulated_execution_s": 3.066003375221044,
+      "lanes": 4,
+      "suffix_bits": 368,
+      "chunk_bits": 4,
+      "launches": 92,
+      "output_bytes": 4176,
+      "sha256_input": "78598ed22eeae683ba0c49bc7fc02c26d3afba2d465dfb3786d79c5eaa975fc3",
+      "sha256_final_state": "36e6a1fccb65147305793f7c3fbbd0599efa61a8c343f17b9b1dd5f640e45d0e",
+      "sha256_kernel": "6ad6d3ea2818d8a7f4577374c6fa0669f65a6d8aceb59c4662d022b39770669e",
+      "total_s": 3.9006642499007285,
+      "exponent_bits": 371
+    }
+  ],
+  "identical_complete_workers": 3,
+  "exact_points": 6,
+  "linked_cells": 49152,
+  "left_self_cells": 49152,
+  "right_self_cells": 49152,
+  "hits": [],
+  "verified_rows_sha256": "9e2bdaba1b719c41f0c630662439d656a1d4d97bb8bb4b40f5add639974d4b70"
+}
