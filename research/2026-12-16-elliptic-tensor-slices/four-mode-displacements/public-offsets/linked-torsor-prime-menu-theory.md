@@ -43,3 +43,26 @@ The archived paired pilot used the same 28 hard controls and the same actual lin
 For a direct obstruction, let \(R_0\) be the part of \(|E(\mathbb F_r)|\) prime to the clock and every written index. It is odd, belongs to the descent kernel's order, and survives contraction. Project onto its primary components. Each signed reduced ratio gives at most one projected target, so the regular active probability is at most \(S\,|E|/[(|E|-10)R_0]\), with \(S=26,462\) or \(32,768\) as appropriate. This bound does not require the left point to have large order. The live worker's per-row fingerprints and cell counts identify the seed and actual work; those counts alone give neither the group order nor the Haar-resampling probability.
 
 The 928-bit control at the committed ten-hour task 0 admits a modulus-only check of the needed order threshold. The additional diagnostic tested \(x(iR)\), \(1\le i<745\), against \(x(745jR)\), \(1\le j\le745\). All chart guards and the product of the 554,280 differences were units. If a local point order \(d\le554,370\) existed, write \(d=745j+i\) with \(0\le i<745\). A zero index gives a point at infinity in one table; two positive indices give the same abscissa. Thus the left order exceeds 554,370 at both primes. The diagnostic took 0.276 CPU seconds and yields no divisor credit. [Modulus-only replay](linked-torsor-prime-menu-public-order.py) · [Order certificate](linked-torsor-prime-menu-public-order.json)
+
+## A curve-independent bound on the cost of the smallest clock
+
+Write the group at the eligible prime as \(C_s\times C_t\), with \(s\mid t\). The Weil pairing on the full rational \(s\)-torsion gives \(s\mid r-1\). A signed cell fixes one value of \([eb]V\) and therefore has at most
+\(\gcd(eb,s)\gcd(eb,t)\le eb\gcd(eb,r-1)\) preimages on the entire elliptic curve. The eligible conic denominator is at least \((|E|-10)/2\). Summing over 128 left entries and both signs, then applying Hasse's lower bound, gives
+\[
+  \Pr(\text{regular active relation})
+  \le \min\left(1,
+    \frac{512\sum_{b} eb\,\gcd(eb,r-1)}
+         {r+1-\lfloor 2\sqrt r\rfloor-10}\right).
+\]
+The probability is conditional on the accepted role for fresh admissible right slopes. It applies to every fixed smooth curve and regular left point. A setup or chart divisor and either self-comparison can succeed by separate mechanisms.
+
+A public version substitutes \(L=\lfloor\lfloor\sqrt n\rfloor/2\rfloor\) for \(r\) in the denominator under the input promise \(r\ge L\), and uses \(\gcd(eb,r-1)\le eb\). The denominator is nondecreasing. The factor-aware version computes the bound for each prime and takes the **larger** probability, irrespective of which role is active. Independent grading checked the balance condition for all 28 inputs. The table gives the negative base-two logarithm of the capped bound. A zero means the argument gave probability one as its bound.
+
+| \(B_1=255\) bound on 28 controls | Cap below one | Cap below \(2^{-50}\) | Minimum | Median | Maximum |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Decimal and balance, frozen menu | 6 | 3 | 0 | 0 | 250.443 |
+| Decimal and balance, prime menu | 6 | 3 | 0 | 0 | 245.961 |
+| Both native primes after sealing, frozen menu | 28 | 28 | 59.886 | 248.523 | 617.764 |
+| Both native primes after sealing, prime menu | 28 | 28 | 55.180 | 246.172 | 616.458 |
+
+At \(B_1=2047\) and 8191 every capped bound was one under both methods. The 28-input calculation requires no point counts. [Modulus-only panel](linked-torsor-prime-menu-hasse-panel-public.json) · [Both-role post-grade](linked-torsor-prime-menu-hasse-panel.json) · [Independent calculation](linked-torsor-prime-menu-hasse-panel.py)
