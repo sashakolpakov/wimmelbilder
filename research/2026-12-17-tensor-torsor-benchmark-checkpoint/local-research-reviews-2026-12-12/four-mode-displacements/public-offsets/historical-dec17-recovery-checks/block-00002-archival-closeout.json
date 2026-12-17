@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "checked_utc": "2026-12-17T15:48:51.981674+00:00",
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "scope": "Conditional archival input provenance only; separate auditor owns ledger totals, cohort identification and divisor/cofactor multiplication.",
+  "finding": "No split claim in the block 2 closing receipts. Candidate-specific input and divisor chronology checks are not applicable.",
+  "terminal_utc": "2026-12-17T15:47:28+00:00",
+  "receipt_sha256": {
+    "freeze.json": "68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3",
+    "summary.json": "cedd12605a6853c151405bb322e77748a17cd928fa129746b43ea03fb120f5d3",
+    "verified-summary.json": "cedd12605a6853c151405bb322e77748a17cd928fa129746b43ea03fb120f5d3",
+    "terminal-audit.json": "15e1750562a18deb70533fdcc41400c301a3f4468c3ed41378e00b234b836c0e",
+    "trials.sqlite3": "751c04536ac496ae6463c23561422c2217c79b6b6bb56eb7da1cc927cbd009ef"
+  },
+  "terminal_source_bindings_match": true,
+  "winner_receipt_present": false,
+  "claimed_input": null,
+  "first_archived_divisor_record": null,
+  "auxiliary_data_inventory": "historical-dec17-recovery-checks/block-00002-archival-input-inventory.md",
+  "evidence_limits": [
+    "Conclusion concerns the inspected closing receipts; no candidate was supplied for a positive-provenance finding.",
+    "The source-prescribed hit-before-winner order does not independently prove archive timestamps.",
+    "No reference replay output or runtime-library attestation is supplied by the frozen archive."
+  ],
+  "status": "conditional archival assignment closed without a split claim"
+}

@@ -1,0 +1,94 @@
+{
+  "bundle_sha256": {
+    "run/public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+    "run/run-pilot.py": "c889b68295823835bc2339de24c551303310496410b19f182112900397c34108",
+    "torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+    "torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369"
+  },
+  "cost_preflight": {
+    "claimed_unchanged_function_asts_verified": 7,
+    "deadline_scope": "7200-second runner cutoff is checked between complete three-bound groups.",
+    "exact_source_diff_verified": true,
+    "missing_evidence": [
+      "Exact outer supervisor source/command commitment and launch identity",
+      "Run-produced freeze and terminal receipts"
+    ],
+    "outer_bound_implication": "Forced termination could leave a partial group or omit the runner summary; only produced complete records are observations.",
+    "planned_matrix": {
+      "a_values": 4,
+      "bounds": 3,
+      "cells": 36864,
+      "inputs": 3,
+      "seeds": 1024
+    },
+    "reviewed_utc": "2026-12-17T16:13:29.121242+00:00",
+    "reviewer": "benchmark_audit",
+    "state": "plan_consistent_execution_unproven",
+    "timing_scope": "Original loop interval only; calibration excluded, shared setup charged once, caches reused across ascending bounds, all sections timed jointly."
+  },
+  "launch_receipt_seen": false,
+  "next_evidence": "Owner-provided frozen protocol, launch identity/run path, and produced rows/terminal receipts.",
+  "observed_utc": "2026-12-17T16:13:12.858817+00:00",
+  "overlap_with_completed_local_cells": 0,
+  "overlap_with_unstarted_local_planned_seeds": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "ownership_reconciliation": {
+    "completed_audit_work": [
+      "Prepared source and public input commitments",
+      "Completed-cell overlap check",
+      "Cost matrix and source-only supervisor timing semantics"
+    ],
+    "execution_and_collection_owner": "root of peer thread 01a28482-713c-7860-be00-ad18db0dd015",
+    "historical_collector": "Existing PID25774 retains block3 collection; no new observer started by benchmark auditor",
+    "pending_audit_inputs": [
+      "Committed bundle manifest",
+      "Actual launch receipt, run path and process identity",
+      "Run-produced freeze and rows",
+      "Closing execution and runner receipts"
+    ],
+    "provenance_and_cost_owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+    "state_confirmed_by_owner": "prepared_not_launched",
+    "utc": "2026-12-17T16:15:16.090214+00:00"
+  },
+  "plan_sha256": "29ebde7c22113e29fc2cafd5fc3f42f2bf2431b3996d65ef7c687134a47e9165",
+  "plan_state_at_check": "prepared_not_launched",
+  "planned_cells": 36864,
+  "prior_rows_sha256": "906a4a7b73f30a375e4c04e921ef6a6f2f6c2b76d0afc2b0a5477f324e2a1756",
+  "prior_summary_sha256": "d94e79a8c51f41996ed0f3aec5d2ba7ff2472515569602d4b0ae442f63ee7865",
+  "schema": "generated-continuation-provenance-preflight-v1",
+  "scope": "Read-only source/input commitments and coverage provenance. This preflight neither certifies execution nor reports performance or success. Future freeze and launch records must bind this exact plan and source snapshot, or receive a separate audit.",
+  "seed_range_inclusive": [
+    4,
+    1027
+  ],
+  "selected_input_names": [
+    "generated-arse-50-01",
+    "generated-arse-50-02",
+    "generated-arse-100-01"
+  ],
+  "state": "prepared_snapshot_verified_execution_unproven",
+  "supervisor_source_review": {
+    "cpu_scope": "Cumulative reaped-child user/system CPU via RUSAGE_CHILDREN, with no baseline subtraction. Supervisor CPU excluded; not allocated core-hours. One explicit subprocess is present.",
+    "exit_scope": "Exited means process exit, not completed matrix or graded results. Outer termination can leave a partial last row/group and omit the runner summary.",
+    "observed_utc": "2026-12-17T16:14:40.834007+00:00",
+    "poll_interval_seconds": 10,
+    "process_identity_scope": "Launch retains worker/supervisor PIDs, queried niceness, versions and bundle digest. No kernel process-start identity is saved. Heartbeat niceness is a constant.",
+    "remaining_evidence": [
+      "Bundle manifest committing this supervisor and reviewed sources",
+      "Launch receipt and current process identity",
+      "Produced rows and separate terminal execution/runner receipts"
+    ],
+    "sha256": "11e7f99dbef6a659b36f715dec593d7d0200bafde0e7164e5e6bc4ead022d2ce",
+    "state": "source_inspected_not_execution_certified",
+    "terminate_grace_seconds": 30,
+    "termination_threshold_seconds": 7320,
+    "threshold_scope": "Elapsed supervisor threshold; scheduling, I/O and final waits can extend wall time. Not an exact hard cap.",
+    "timing_origins": "Supervisor starts before worker spawn. Runner timed interval starts after calibration and freezing."
+  },
+  "terminal_receipt_seen": false
+}

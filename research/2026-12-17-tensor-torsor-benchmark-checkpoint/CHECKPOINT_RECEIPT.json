@@ -1,0 +1,45 @@
+{
+  "arithmetic_executed": false,
+  "collector_pid": 30560,
+  "collector_state": "awaiting_terminal_receipt",
+  "collector_state_sha256": "241ba061720c8d49f60093ec7ef7cddbf66ed95e3691b221a68258fdeec8e14a",
+  "collector_state_updated_utc": "2026-12-17T16:33:16.921860+00:00",
+  "continuation_rows": {
+    "bytes": 4398310,
+    "complete_rows": 1364,
+    "complete_three_bound_groups": 454,
+    "copied_prefix_ends_with_newline": true,
+    "excluded_suffix_ends_with_newline": null,
+    "excluded_suffix_newlines": 0,
+    "excluded_uncommitted_suffix_bytes": 0,
+    "observed_source_bytes_at_open": 4398310,
+    "planned_cells": 36864,
+    "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/pilot-rows.jsonl",
+    "rows_in_incomplete_group": 2,
+    "sha256": "816aed87db7cc9bf49938477cd864dce944f4fc5e16db8f6f879f3e263833578",
+    "suffix_scope": "Observed bytes after committed prefix are excluded; later source growth is unobserved."
+  },
+  "continuation_terminal_grade_present": false,
+  "copied_source_bytes": 6698480,
+  "copied_source_file_count": 96,
+  "draft_scope": "collect-next.py and collector-qa-next.json are unexecuted alternatives; collect.py is the launch-bound active source.",
+  "excluded": [
+    "grading-private.json without opening or hashing",
+    "transient logs/stdout/stderr",
+    "caches",
+    "live SQLite ledgers"
+  ],
+  "frozen_at_utc": "2026-12-17T16:33:50.053187+00:00",
+  "git_writes": false,
+  "latest_continuation_recovery": "recollect-20261217T163028-573304Z.json",
+  "latest_full_recovery": "recollect-20261217T162512-553120Z.json",
+  "omitted_transient_log": {
+    "committed_bytes": 0,
+    "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/worker.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "private_grading_file_accessed": false,
+  "public_only": true,
+  "schema": "public-benchmark-checkpoint-v1",
+  "terminal_receipts_present": false
+}

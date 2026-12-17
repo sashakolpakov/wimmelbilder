@@ -1,0 +1,60 @@
+{
+  "bundle_manifest_sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+  "historical": {
+    "alive": true,
+    "nice": 0,
+    "pid": 36076,
+    "start_ticks": 463062,
+    "state": "S"
+  },
+  "launch": {
+    "allowed_cpus": 28,
+    "bundle_manifest_sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+    "nice": 10,
+    "outer_deadline_utc": "2026-12-17T18:22:24.496989+00:00",
+    "outer_limit_seconds": 7320,
+    "pid": 597681,
+    "platform": "Linux 6.8.0-62-generic x86_64",
+    "python": "3.12.3 (main, Jun 18 2025, 17:59:45) [GCC 13.3.0]",
+    "python_flint": "0.9.0",
+    "schema": "research-process-launch-v1",
+    "soft_budget_seconds": 7200,
+    "started_utc": "2026-12-17T16:20:24.496989+00:00",
+    "supervisor_pid": 597679
+  },
+  "metadata_sha256": {
+    "execution-launch.json": "9cae8bb16f14f9712bc06deb9bb299980fed355434ead162c83074d2f09566fc",
+    "pilot-calibration.json": "edb15b960a17aecaed7b49fb77db8070d2b00ff325116f1faee39cbe0eb36051",
+    "pilot-freeze.json": "94c28e4b0bf0daed5fa98b37a7a07e54abe4ecf9c79e8eb774583dc9aeb38d27"
+  },
+  "observed_utc": "2026-12-17T16:21:58.559851+00:00",
+  "row_prefix": {
+    "bytes": 536932,
+    "canonical_matrix_prefix": true,
+    "complete_rows": 167,
+    "sha256": "88222f5bbbdce5e41be69f36a8d8b2fee38d8633702deb0aa99c6ee7f981a161",
+    "trailing_bytes": 0,
+    "witness_rows": 0
+  },
+  "scope": "Read-only current identity, committed bytes and row ordering; no arithmetic/result grade.",
+  "source_hashes_match": true,
+  "state": "verified_live_execution_prefix",
+  "supervisor": {
+    "alive": true,
+    "nice": 10,
+    "pid": 597679,
+    "start_ticks": 5338012,
+    "state": "S"
+  },
+  "terminal_receipts": {
+    "execution-receipt.json": false,
+    "pilot-summary.json": false
+  },
+  "worker": {
+    "alive": true,
+    "nice": 10,
+    "pid": 597681,
+    "start_ticks": 5338022,
+    "state": "R"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checked_commitments": [
+    "Local exclusive attempt receipt precedes SSH",
+    "Remote destination directory creation is exclusive",
+    "Remote bootstrap checks archive digest, bundle manifest digest and committed file hashes",
+    "Launch receipt retains supervisor PID and kernel start ticks"
+  ],
+  "observed_utc": "2026-12-17T16:18:53.778245+00:00",
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "pending_evidence": [
+    "Final bundle manifest and supervisor source commitment",
+    "Actual deployment receipt with destination provenance",
+    "Run-produced launch/freeze/rows",
+    "Terminal execution and runner receipts"
+  ],
+  "receipt_limits": [
+    "Transport timeout can follow successful remote spawn and bypass transport-log saving. Missing deployment receipt does not establish no execution.",
+    "Remote saved deployment.json precedes initial polling; local returned receipt adds initial_poll_exit_code and initial_nice. Compare common fields, not byte identity.",
+    "Local deployer validates returned archive and manifest hashes only. Path, bootstrap commitment, state and process identity require independent archival checks.",
+    "Attempt records relative run path but external SSH destination and guest base configuration are not committed in it.",
+    "Requested niceness is intent; initial or execution-launch queried niceness supplies observation."
+  ],
+  "revision_notice": {
+    "observed_deployer_sha256": "2d6931316b35744f38998b330e01ac89c1c2e0ca1ca2be38ed5abced073f4e41",
+    "owner_report": "Deployer now retains partial timeout logs, commits destination configuration bytes, and validates path/bootstrap/state/PID/start fields. Supervisor tests and final bundle freeze are pending.",
+    "utc": "2026-12-17T16:19:43.628147+00:00",
+    "verification": "Changed source not yet re-reviewed; final commitment and execution audit remain due."
+  },
+  "schema": "continuation-deployment-source-review-v1",
+  "scope": "Static source inspection only. No imports, execution, deployment or code edits. This is not a launch or performance certification.",
+  "source_sha256": {
+    "deploy.py": "259cac6c1ad7031046f3c3531412304b132c9c8960c998caa335a30157fc69b7",
+    "remote-bootstrap.py": "4bb51ef0d3e2735c8411587f7b5269caca4c0f337f309a9fd6d284c14320db1c"
+  },
+  "state": "superseded_draft_source_review_execution_unproven"
+}

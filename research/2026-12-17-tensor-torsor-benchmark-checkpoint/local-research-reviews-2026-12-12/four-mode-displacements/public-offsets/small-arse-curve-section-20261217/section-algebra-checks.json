@@ -1,0 +1,81 @@
+{
+  "chart_hypothesis": "The quotient uv=rho/eta requires an invertible eta; cleared numerators alone do not justify the chart interpretation.",
+  "checks": {
+    "common_origin_pencil_identity": true,
+    "quadratic_section_identity": true,
+    "quotient_chart_identity": true
+  },
+  "common_origin_curve_variation": {
+    "checks": {
+      "exceptional_polynomial_degree": 5,
+      "quotient_leading_term": true,
+      "source_leading_term": true
+    },
+    "meaning": "The equation-difference rank is one while the source and quotient moduli vary.",
+    "quotient_j_leading": "a^6*t^8/(b^2*d^2)",
+    "scope": "Over a characteristic-zero field with b,d,t nonzero and c(a)=c0+a*t. This is the common-origin pencil with fixed b,d, not a claim of fixed integer H_N intersection.",
+    "source_j_leading": "a^3*t^4/(b*d)"
+  },
+  "sampling_hypothesis": "The mark t=u0*v0 depends on the origin; no fixed-target independence or success-rate assertion is made.",
+  "schema": "section-algebra-verification-v1",
+  "scope": "Symbolic identities only. No challenge solver or factoring run was executed.",
+  "tensor_rank_checks": [
+    {
+      "formal_symmetric_monomials": 3,
+      "full_section_space_dimension": 5,
+      "multiplication_image_dimension": 3,
+      "tensor_degree": 1
+    },
+    {
+      "formal_symmetric_monomials": 6,
+      "full_section_space_dimension": 9,
+      "multiplication_image_dimension": 5,
+      "tensor_degree": 2
+    },
+    {
+      "formal_symmetric_monomials": 10,
+      "full_section_space_dimension": 13,
+      "multiplication_image_dimension": 7,
+      "tensor_degree": 3
+    },
+    {
+      "formal_symmetric_monomials": 15,
+      "full_section_space_dimension": 17,
+      "multiplication_image_dimension": 9,
+      "tensor_degree": 4
+    },
+    {
+      "formal_symmetric_monomials": 21,
+      "full_section_space_dimension": 21,
+      "multiplication_image_dimension": 11,
+      "tensor_degree": 5
+    },
+    {
+      "formal_symmetric_monomials": 28,
+      "full_section_space_dimension": 25,
+      "multiplication_image_dimension": 13,
+      "tensor_degree": 6
+    },
+    {
+      "formal_symmetric_monomials": 36,
+      "full_section_space_dimension": 29,
+      "multiplication_image_dimension": 15,
+      "tensor_degree": 7
+    },
+    {
+      "formal_symmetric_monomials": 45,
+      "full_section_space_dimension": 33,
+      "multiplication_image_dimension": 17,
+      "tensor_degree": 8
+    }
+  ],
+  "translated_quadratic_sections": {
+    "basis_determinant": "-4*t0^3",
+    "condition": "Odd characteristic and unit t0; disjoint roots require k-l and (k-l)^2-4*d to be units.",
+    "execution": "Algebraic verification only; does not establish that a section was executed or that an orbit reached its zeros.",
+    "interpretation": "Alternative vanishing conditions. Their simultaneous common zero locus on the regular affine chart is empty because q2-2*q1+q0=2. Linear dependence and identical zero support are different tests.",
+    "pairwise_resultant": "(k-l)^2*((k-l)^2-4*d)",
+    "verified": true
+  },
+  "utc": "2026-12-17T15:51:45.009068+00:00"
+}

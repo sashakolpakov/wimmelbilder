@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "direct_guest_prefix_retained": true,
+    "qa_matches_launch": true,
+    "source_matches_launch": true
+  },
+  "collector_pid": 30560,
+  "collector_qa_sha256": "95b2fcbe487ed8d63eedca357cd166ba77912bd1716d73a35a8bb0242c506353",
+  "collector_source_sha256": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+  "direct_guest_prefix_bytes": 536932,
+  "direct_guest_prefix_rows": 167,
+  "latest_collector_success_utc": "2026-12-17T16:23:03.359642+00:00",
+  "observed_utc": "2026-12-17T16:23:27.480631+00:00",
+  "scope": "Read-only source/QA commitments and previously witnessed row bytes; live process separately confirmed, no arithmetic or terminal result grade.",
+  "state": "verified_collector_bindings_and_retained_prefix"
+}

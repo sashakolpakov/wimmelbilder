@@ -1,0 +1,102 @@
+{
+  "as_of_utc": "2026-12-17T16:30:28+00:00",
+  "disposition": "accounted",
+  "items": [
+    {
+      "item": "generated-section-continuation",
+      "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+      "state": "active",
+      "source": "small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deployment-protocol.json",
+      "receipt": "small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/independent-cost-grade.json",
+      "check_command": "python3 historical-recollect.py --only generated-section-continuation",
+      "details": {
+        "schema": "generated-section-continuation-accounting-v1",
+        "private_grading_file_accessed": false,
+        "scope": "Receipt integrity and recorded costs only; no arithmetic, remote access or worker/collector/grader import.",
+        "timing_scope": {
+          "soft_budget_seconds": 7200,
+          "deadline_check": "between complete three-bound curve groups",
+          "outer_termination_threshold_seconds": 7320,
+          "supervisor_poll_seconds": 10,
+          "termination_grace_seconds": 30,
+          "hard_wall_ceiling_asserted": false,
+          "scalar_cache": "Shared across ascending bounds within a curve; no per-section duplication.",
+          "sections_cpu": "Joint sections and witness bookkeeping, not individual method timings.",
+          "worker_cpu": "Child user+system CPU includes startup/calibration; runner CPU covers its timed loop. These totals overlap."
+        },
+        "artifact_sha256": {
+          "bundle/bundle-manifest.json": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+          "bundle.tar.gz": "024a267091b14cb2f57d985c2b6ea41ec560cc7712f2d3dfd9c59f6637868ffc",
+          "deployment-protocol.json": "5ebc92a88da64f3365a05cd91d05b1388a674ad0477f4f116c15e9e112089179",
+          "deployment.json": "4d6157ca656e23c5875399898b90d1107ac2354d5bffa6c41aa4d2cbd3eacd6f",
+          "collector-launch.json": "6dcaa3b981f05ac045a96c8f657e707fac4be4aa05e49ef69561d57c6b51c190",
+          "independent-initial-execution-audit.json": "2d26ab754a5bc2255e127e07c7c7b58072dd7433b0f57137760da1d3dab87b00",
+          "collect.py": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+          "collector-qa.json": "95b2fcbe487ed8d63eedca357cd166ba77912bd1716d73a35a8bb0242c506353",
+          "grade-results.py": "a3e6c368993d8a839f8970720f82d83d0ec2c41b6f4ed58e4687868db52372f9",
+          "collector-state.json": "80cae41cd1a53440bc31cec98115f436b4bf64b1e5cb0ec4d062ee2c2c3c8e5e"
+        },
+        "deployment": {
+          "supervisor_pid": 597679,
+          "supervisor_start_ticks": 5338012,
+          "collector_pid": 30560,
+          "remote_relative_path": "generated-section-continuations/remote-continuation-20261217T161140Z"
+        },
+        "collector": {
+          "state": "awaiting_terminal_receipt",
+          "pid": 30560,
+          "local_command_present": true,
+          "updated_age_seconds": 15.705024003982544,
+          "last_success_age_seconds": 15.705141067504883,
+          "freshness_threshold_seconds": 195,
+          "error": null,
+          "liveness_scope": "Local collector command and archived guest heartbeat; no direct guest probe."
+        },
+        "matrix": {
+          "planned_cells": 36864,
+          "anchored_complete_rows": 1037,
+          "complete_three_bound_groups": 345,
+          "rows_in_incomplete_group": 2,
+          "unobserved_cells": 35827,
+          "unanchored_mirror_bytes": 0,
+          "row_prefix_sha256": "72fa9f2c2e58bc8c0a37898801221b4a43ed520ac705890cb0d138dcbec6b0b5",
+          "initial_witnessed_prefix_retained": true
+        },
+        "recorded_prefix_cpu_seconds": {
+          "shared_geometry_cpu_s": 2.3040250950002163,
+          "multiply_cpu_s": 581.658899819001,
+          "sections_cpu_s": 1.1135051039995134,
+          "cell_compute_cpu_s": 585.0878935330004
+        },
+        "row_states": {
+          "regular": 1037
+        },
+        "supervisor_status": {
+          "elapsed_wall_seconds": 580.0787180830011,
+          "pid": 597681,
+          "state": "running",
+          "utc": "2026-12-17T16:30:04.575701+00:00"
+        },
+        "state": "active",
+        "verifier_sha256": "424f1c41867764f94a2ad31c87cd812644fba346a21b944ab93d31485b8a7a5d"
+      },
+      "mathematical_purpose": "Preserve the frozen continuation's common-input matrix, source provenance and nonduplicated cost accounting.",
+      "prerequisites": "Frozen archive and deployment; current collector prefix and liveness; complete terminal receipts and separately bound arithmetic/cost grades for final certification.",
+      "next_action": "Validate the existing public commitments and canonical row prefix without executing arithmetic; preserve the original worker and collector, reconcile missing/stale/partial receipts with their owner, and require both bound grades after normal closure."
+    }
+  ],
+  "unfinished": [
+    "generated-section-continuation"
+  ],
+  "owner_handoff": {
+    "source": "historical-imminent-actions.json",
+    "sha256": "bc64d36601e0dd4793da8c1b282ba0a54be54d0315bac730aa64a70b98862e2a",
+    "owner": "root",
+    "updated_utc": "2026-12-17T16:16:16.215517+00:00",
+    "expected_receipt": "historical-dec17-continuous/block-00003/terminal-audit.json"
+  },
+  "arithmetic_guard_reference": {
+    "source": "historical-inversion-guard-audit.md",
+    "sha256": "9f7e8a13244cc8e16adade4df647e75547ea18e1273b0f02aa6ae38d8c0bc970"
+  }
+}

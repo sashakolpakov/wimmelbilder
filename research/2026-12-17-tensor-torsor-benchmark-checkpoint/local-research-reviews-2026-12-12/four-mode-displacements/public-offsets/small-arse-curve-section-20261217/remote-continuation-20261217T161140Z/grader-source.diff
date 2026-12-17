@@ -1,0 +1,137 @@
+--- ../grade-results.py
++++ grade-results.py
+@@ -1,8 +1,9 @@
+ #!/usr/bin/env python3
+-"""Independent verification of completed synthetic experiment receipts.
+-
+-This module supplies separate affine arithmetic for after-run checking.
+-It never starts or resumes an experimental worker.
++"""Independent verification of this continuation's closed mirrored receipts.
++
++Arithmetic is copied unchanged from the completed local pilot grader. Requires
++a normal terminal execution receipt before reading local saved generation
++factors. Never starts or resumes a worker and makes no network connection.
+ """
+ 
+ from dataclasses import dataclass
+@@ -11,8 +12,10 @@
+ from hashlib import sha256
+ import json
+ from math import gcd, lcm
+-from pathlib import Path
++from pathlib import Path, PurePosixPath
+ from time import monotonic, process_time
++
++BASE_GRADER_SHA256 = "0a74cf553990b337b6506b44c2bcde605eb33fae19533c073500160e0b0446de"
+ 
+ 
+ @dataclass
+@@ -149,21 +152,70 @@
+             "addition_pairs_checked":len(points)**2,"scalar_cases_checked":21*len(points)}
+ 
+ 
++def bind_terminal_execution(here, records, source):
++    """Validate closed execution and source commitments before any grading."""
++    receipt_path = records / "execution-receipt.json"
++    require(receipt_path.is_file(), "Normal terminal execution receipt required before grading")
++    execution = json.loads(receipt_path.read_bytes())
++    require(execution.get("schema") == "research-process-execution-v1"
++            and execution.get("state") == "exited" and execution.get("exit_code") == 0
++            and execution.get("termination") is None and execution.get("supervisor_failure") is None,
++            "Execution is partial, interrupted, or failed; no normal-result grading performed")
++    deployment_path = here / "deployment.json"
++    deployment = json.loads(deployment_path.read_bytes())
++    require(deployment.get("state") == "supervisor_started", "Deployment does not record a launched supervisor")
++    manifest_path = source / "bundle-manifest.json"
++    manifest_hash = digest(manifest_path)
++    require(manifest_hash == deployment["bundle_manifest_sha256"] == execution["bundle_manifest_sha256"],
++            "Deployment, bundle and execution commitments disagree")
++    manifest = json.loads(manifest_path.read_bytes())
++    for relative, expected in manifest["files"].items():
++        relative_path = PurePosixPath(relative)
++        require(not relative_path.is_absolute() and ".." not in relative_path.parts,
++                "Invalid source path in bundle manifest")
++        local = source / relative
++        require(local.resolve().is_relative_to(source.resolve()) and not local.is_symlink(),
++                "Bundle source escapes its committed directory")
++        require(digest(local) == expected, "Committed bundle source changed")
++    names = {"execution-launch.json", "pilot-calibration.json", "pilot-freeze.json",
++             "pilot-rows.jsonl", "pilot-summary.json", "worker.log"}
++    committed = execution.get("files_sha256", {})
++    require(set(committed) == names, "Normal execution lacks the exact six required output commitments")
++    for name, expected in committed.items():
++        local = records / name
++        require(local.is_file() and not local.is_symlink(), "Committed output missing from mirror")
++        require(digest(local) == expected, "Mirrored output differs from terminal execution commitment")
++    launch_path = records / "execution-launch.json"
++    launch = json.loads(launch_path.read_bytes())
++    require(launch["bundle_manifest_sha256"] == manifest_hash, "Launch bundle commitment mismatch")
++    require(launch["pid"] == execution["pid"] and launch["started_utc"] == execution["started_utc"],
++            "Execution does not match the launched worker")
++    require(launch["supervisor_pid"] == deployment["supervisor_pid"], "Supervisor identity mismatch")
++    return {"deployment_sha256": digest(deployment_path), "bundle_manifest_sha256": manifest_hash,
++            "execution_launch_sha256": digest(launch_path), "execution_receipt_sha256": digest(receipt_path),
++            "verified_execution_files_sha256": committed, "worker_pid": execution["pid"],
++            "supervisor_pid": launch["supervisor_pid"], "base_local_grader_sha256": BASE_GRADER_SHA256}
++
++
+ def main():
+     here = Path(__file__).resolve().parent
+-    source = here.parent
++    source = here / "bundle"
++    records = here / "mirror" / "run"
++    fixtures = here.parent
+     output = here / "pilot-independent-grade.json"
+     require(not output.exists(), "Existing audit receipt must be preserved")
+-    summary_path = here / "pilot-summary.json"
++    execution_bindings = bind_terminal_execution(here, records, source)
++    summary_path = records / "pilot-summary.json"
+     require(summary_path.is_file(), "Closed pilot-summary.json required before grading")
+     summary = json.loads(summary_path.read_bytes())
+     require(summary["state"] in ("complete","wall_budget"), "Run lacks an auditable terminal state")
+     started_wall,started_cpu = monotonic(),process_time()
+-    public_path = here / "public-inputs.json"
++    public_path = fixtures / "public-inputs.json"
+     public_hash = digest(public_path)
+     require(public_hash == "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf", "Public commitment mismatch")
+     public = json.loads(public_path.read_bytes())
+-    key_path = here / "grading-private.json"
++    require(digest(source / "run" / "public-inputs.json") == public_hash, "Bundle public input differs from original fixtures")
++    key_path = fixtures / "grading-private.json"
+     require(digest(key_path) == public["grading_sha256"], "Saved generation factors commitment mismatch")
+     key = json.loads(key_path.read_bytes())
+     inputs = {r["name"]:r for r in public["inputs"]}
+@@ -172,15 +224,18 @@
+         p,q = factors[name]
+         require(p != q and p*q == int(item["n"]), "Saved generation product mismatch")
+         require(sha256(item["n"].encode("ascii")).hexdigest() == item["n_sha256"], "Decimal input hash mismatch")
+-    freeze_path = here / "pilot-freeze.json"
++    freeze_path = records / "pilot-freeze.json"
+     require(digest(freeze_path) == summary["freeze_sha256"], "Freeze commitment mismatch")
+     freeze = json.loads(freeze_path.read_bytes())
++    require(len(set(freeze["input_names"])) == len(freeze["input_names"])
++            and set(freeze["input_names"]).issubset(inputs), "Frozen input selection is invalid")
++    inputs = {name: inputs[name] for name in freeze["input_names"]}
+     require(freeze["public_manifest_sha256"] == public_hash, "Frozen manifest mismatch")
+     require(summary["source_hashes_unchanged"] is True, "Run reported changed sources")
+     for relative,expected in freeze["source_sha256"].items():
+         require(digest(source/relative) == expected, "Frozen source commitment mismatch")
+-    require(digest(here/"pilot-calibration.json") == freeze["calibration_sha256"], "Calibration commitment mismatch")
+-    raw_rows = (here/"pilot-rows.jsonl").read_bytes()
++    require(digest(records/"pilot-calibration.json") == freeze["calibration_sha256"], "Calibration commitment mismatch")
++    raw_rows = (records/"pilot-rows.jsonl").read_bytes()
+     require(sha256(raw_rows).hexdigest() == summary["rows_sha256"], "Rows commitment mismatch")
+     require(not raw_rows or raw_rows.endswith(b"\n"), "Partial final JSONL record")
+     rows = [json.loads(line) for line in raw_rows.splitlines()]
+@@ -363,6 +418,11 @@
+     result = {
+         "schema":"synthetic-paired-sections-independent-grade-v1","state":"verified",
+         "utc":datetime.now(timezone.utc).isoformat(),"run_state":summary["state"],
++        "deployment_sha256":execution_bindings["deployment_sha256"],
++        "bundle_manifest_sha256":execution_bindings["bundle_manifest_sha256"],
++        "execution_receipt_sha256":execution_bindings["execution_receipt_sha256"],
++        "execution_bindings":execution_bindings,
++        "input_scope":"Only this continuation's frozen input names; saved generation factors read locally from the original fixture directory",
+         "public_manifest_sha256":public_hash,"saved_generation_factors_sha256":public["grading_sha256"],
+         "summary_sha256":digest(summary_path),"rows_sha256":summary["rows_sha256"],
+         "freeze_sha256":summary["freeze_sha256"],"grader_sha256":digest(Path(__file__)),

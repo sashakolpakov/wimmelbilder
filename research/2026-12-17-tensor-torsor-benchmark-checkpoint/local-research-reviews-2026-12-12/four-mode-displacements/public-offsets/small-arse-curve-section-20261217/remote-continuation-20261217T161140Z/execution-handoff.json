@@ -1,0 +1,110 @@
+{
+  "actions": [
+    {
+      "action": "Verify bounded supervisor cleanup with inert worker",
+      "expected": "Source hash and cleanup verification receipt",
+      "owner": "/root/receipt_audit",
+      "prerequisites": "Prepared source",
+      "state": "verified"
+    },
+    {
+      "action": "Freeze bundle and deploy one nice10 worker to disjoint remote path",
+      "expected": "deployment.json and execution-launch.json",
+      "owner": "/root",
+      "prerequisites": "Recovery accounted; supervisor review; complete source commitments",
+      "state": "launched_and_initially_verified"
+    },
+    {
+      "action": "Read-only incremental mirror",
+      "expected": "collector-state.json and mirrored run artifacts",
+      "owner": "/root/curve_family_review; root launches collector",
+      "pid": 30560,
+      "prerequisites": "Actual deployment receipt",
+      "state": "active"
+    },
+    {
+      "action": "Read-only matrix/provenance/cost audit",
+      "expected": "Bound independent receipts",
+      "owner": "benchmark peer 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+      "prerequisites": "Frozen launch, partial rows, then terminal receipts"
+    }
+  ],
+  "collection_state": "original detached collector active; exact launched source and QA restored, unexecuted draft archived separately",
+  "collector_launch": {
+    "collector_qa_sha256": "95b2fcbe487ed8d63eedca357cd166ba77912bd1716d73a35a8bb0242c506353",
+    "collector_sha256": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+    "deployment_sha256": "4d6157ca656e23c5875399898b90d1107ac2354d5bffa6c41aa4d2cbd3eacd6f",
+    "monitoring_max_seconds": 10800,
+    "owner": "/root",
+    "pid": 30560,
+    "poll_seconds": 60,
+    "role": "Read-only output collection; no arithmetic and no remote mutation",
+    "schema": "read-only-collector-launch-v1",
+    "started_utc": "2026-12-17T16:22:00.714303+00:00"
+  },
+  "deployment": {
+    "archive_sha256": "024a267091b14cb2f57d985c2b6ea41ec560cc7712f2d3dfd9c59f6637868ffc",
+    "bootstrap_sha256": "4bb51ef0d3e2735c8411587f7b5269caca4c0f337f309a9fd6d284c14320db1c",
+    "bundle_manifest_sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+    "created_utc": "2026-12-17T16:20:24.397177+00:00",
+    "initial_nice": 10,
+    "initial_poll_exit_code": null,
+    "launch_command": [
+      "nice",
+      "-n",
+      "10",
+      "<guest>/venv/bin/python",
+      "-u",
+      "-B",
+      "bundle/supervise.py"
+    ],
+    "owner": "/root",
+    "remote_relative_path": "generated-section-continuations/remote-continuation-20261217T161140Z",
+    "requested_nice": 10,
+    "schema": "generated-section-remote-deployment-v1",
+    "state": "supervisor_started",
+    "supervisor_pid": 597679,
+    "supervisor_start_ticks": 5338012
+  },
+  "independent_arithmetic_grade_expected": "pilot-independent-grade.json",
+  "independent_cost_grade_expected": "independent-cost-grade.json",
+  "initial_complete_rows": 40,
+  "last_collection_utc": "2026-12-17T16:23:03.359642+00:00",
+  "mathematical_purpose": "Evaluate the same quotient-chart section predicates and scalar controls on fresh generated-input origins and curves; measure added valid section hits and received CPU. No assumed independence or unknown factor-pair incidence.",
+  "mirrored_complete_rows": 280,
+  "observed_processes": {
+    "historical_dispatcher": {
+      "cpu_seconds": 567.72,
+      "nice": 0,
+      "pid": 36076,
+      "start_ticks": 463062,
+      "state": "S"
+    },
+    "supervisor": {
+      "cpu_seconds": 0.07,
+      "nice": 10,
+      "pid": 597679,
+      "start_ticks": 5338012,
+      "state": "S"
+    },
+    "worker": {
+      "cpu_seconds": 22.45,
+      "nice": 10,
+      "pid": 597681,
+      "start_ticks": 5338022,
+      "state": "R"
+    }
+  },
+  "plan_sha256": "29ebde7c22113e29fc2cafd5fc3f42f2bf2431b3996d65ef7c687134a47e9165",
+  "prepared_handoff_sha256": "a9be5c3f927e6eb214a0c5d6c61fcd03d5137320420a910254dc02f63542c347",
+  "recovery": "recollect-20261217T161500-852981Z.json",
+  "recovery_disposition": "accounted; rolling historical campaign remains active",
+  "review_history": "Prior local implementation agent reported two cyber review failures; second occurred after its original process launched. That process completed without restart and was independently graded. This separate continuation follows the user explicit request for remote time, with unchanged arithmetic and generated inputs.",
+  "root_owner": "/root",
+  "schema": "continuation-execution-handoff-v1",
+  "soft_cutoff_utc": "2026-12-17T18:20:24.617480+00:00",
+  "state": "running_original_remote_continuation",
+  "supervisor_cleanup_receipt": "historical-dec17-recovery-checks/remote-supervisor-signal-grade-20261217T162007Z.json",
+  "terminal_expected": "mirror/run/pilot-summary.json and execution-receipt.json",
+  "updated_utc": "2026-12-17T16:23:33.399394+00:00"
+}

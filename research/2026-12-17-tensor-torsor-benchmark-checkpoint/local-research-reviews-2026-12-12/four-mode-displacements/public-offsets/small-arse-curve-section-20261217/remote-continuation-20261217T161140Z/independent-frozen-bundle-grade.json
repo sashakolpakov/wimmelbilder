@@ -1,0 +1,91 @@
+{
+  "archive_members": [
+    "bundle/bundle-manifest.json",
+    "bundle/run/public-inputs.json",
+    "bundle/run/run-pilot.py",
+    "bundle/supervise.py",
+    "bundle/torsor-coordinate-jump.py",
+    "bundle/torsor-coordinate-walk.py"
+  ],
+  "archive_members_match_local_committed_bytes": true,
+  "archive_sha256": "024a267091b14cb2f57d985c2b6ea41ec560cc7712f2d3dfd9c59f6637868ffc",
+  "bundle_manifest_sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+  "cleanup_test_receipt": {
+    "not_exercised": [
+      "Real-duration termination threshold",
+      "Kill escalation after full grace",
+      "Research arithmetic"
+    ],
+    "passed_cases": [
+      "normal",
+      "post_spawn_write_failure",
+      "sigterm",
+      "signal_before_assignment",
+      "signal_during_freeze_read"
+    ],
+    "path": "historical-dec17-recovery-checks/remote-supervisor-signal-grade-20261217T162007Z.json",
+    "scope": "Five identified lifecycle cases using only temporary inert dummy workers. No research runner imported or executed. flint metadata stubbed; affinity metadata shimmed only if unavailable. Actual nice10 inheritance used. Poll sleeps shortened for tests; 7200/7320/30 constants retained.",
+    "sha256": "d4217509048d3ae0ee9daeee6cc6a4ba105824b135c4dccadb609eac49f8687a",
+    "state": "passed"
+  },
+  "completed_local_cell_overlap": 0,
+  "deployment_protocol_sha256": "5ebc92a88da64f3365a05cd91d05b1388a674ad0477f4f116c15e9e112089179",
+  "deployment_source_review": {
+    "destination_config_digest_recorded_in_attempt_source": true,
+    "partial_timeout_logs_retained_in_source": true,
+    "receipt_checks_in_source": [
+      "archive digest",
+      "bundle manifest digest",
+      "relative path",
+      "bootstrap digest",
+      "supervisor_started state",
+      "positive integer supervisor PID/start ticks"
+    ],
+    "state": "revised_deployer_inspected"
+  },
+  "followup_execution_evidence": "independent-initial-execution-audit.json",
+  "observed_utc": "2026-12-17T16:21:10.662753+00:00",
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "pending_evidence": [
+    "Collected complete row prefix and cost records",
+    "Terminal execution and runner receipts",
+    "Independent arithmetic grade"
+  ],
+  "prior_plan_binding_verified": true,
+  "private_generation_data_in_archive": false,
+  "schema": "continuation-frozen-static-audit-v1",
+  "scope": "Read-only archive/source commitments. No deployment, arithmetic execution, performance result or process-liveness certification.",
+  "source_sha256": {
+    "bundle/run/public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+    "bundle/run/run-pilot.py": "c889b68295823835bc2339de24c551303310496410b19f182112900397c34108",
+    "bundle/supervise.py": "2e4a06668cfc72ae2e49e735218b463599ed52996d0ece4fc4b46031c8160cea",
+    "bundle/torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+    "bundle/torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369",
+    "continuation-plan.json": "29ebde7c22113e29fc2cafd5fc3f42f2bf2431b3996d65ef7c687134a47e9165",
+    "deploy.py": "2d6931316b35744f38998b330e01ac89c1c2e0ca1ca2be38ed5abced073f4e41",
+    "remote-bootstrap.py": "4bb51ef0d3e2735c8411587f7b5269caca4c0f337f309a9fd6d284c14320db1c",
+    "source.diff": "c490e3927f78818c25f44ed37d630e601e530bdbbffb3867f227f823fa7d1bc0"
+  },
+  "state": "verified_static_commitments_execution_unproven",
+  "terminal_grader_preparation_binding": {
+    "base_grader_sha256": "0a74cf553990b337b6506b44c2bcde605eb33fae19533c073500160e0b0446de",
+    "grader_sha256": "a3e6c368993d8a839f8970720f82d83d0ec2c41b6f4ed58e4687868db52372f9",
+    "listed_arithmetic_ast_equivalence": {
+      "AffineCurve": true,
+      "audit_arithmetic_fixture": true,
+      "curve_invariants": true,
+      "digest": true,
+      "require": true,
+      "section_operands": true
+    },
+    "observed_utc": "2026-12-17T16:26:24.050410+00:00",
+    "preparation_sha256": "382da051d6a90cff3ce073285f15b386bfc23908cd86d174273398fe5fd739c7",
+    "required_continuation_fields": [
+      "deployment_sha256",
+      "bundle_manifest_sha256",
+      "execution_receipt_sha256"
+    ],
+    "schema": "synthetic-paired-sections-independent-grade-v1",
+    "state": "source_bound_not_executed"
+  }
+}

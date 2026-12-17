@@ -1,0 +1,35 @@
+{
+  "scope": "local synthetic three-block packet bridge, inert executable and one fixed row",
+  "collector_sha256": "6ab30ccdc0f0c3976857aee90e1c7933755f0641cfc168b3e890b5b2249daa7f",
+  "archiver_sha256": "1de307f6083d3142abb476be43b253dfc28f3a3818cb6a7b4dcaa5634e3e6c36",
+  "grade_program_sha256": "0e10e329aa4a368431a2e7e9d38efee9d6a3d86eec5410b84887f4ef3feb7310",
+  "release_sha256": "1fb4549530c585eb1fbcfd285d022c31eed035f84e85a20be3a73452ee07107c",
+  "offered_blocks": [
+    "block-00001",
+    "block-00002",
+    "block-00003",
+    "block-00002",
+    "block-00002",
+    "block-00001",
+    null
+  ],
+  "archived_blocks": 3,
+  "acknowledgement_ranges": [
+    [
+      1,
+      3
+    ]
+  ],
+  "first_freeze_archived_before_any_ledger": true,
+  "row_mirrored_during_source_error": true,
+  "another_archive_completed_before_retry": true,
+  "corrupt_zip_retried": true,
+  "duplicate_after_ack_loss_reused_inode": true,
+  "backfilled_after_record_frontier": true,
+  "legacy_client_kept_original_packet_schema": true,
+  "live_guest_access": false,
+  "historical_dispatcher_sha256": "8a55f381636859d63ab568851f5147eb4af091233100f25f59191fc13923d289",
+  "historical_dispatcher_bytes_verified_in_zip": true,
+  "stale_local_and_current_dispatchers_skipped": true,
+  "incorrect_digest_named_copy_rejected": true
+}

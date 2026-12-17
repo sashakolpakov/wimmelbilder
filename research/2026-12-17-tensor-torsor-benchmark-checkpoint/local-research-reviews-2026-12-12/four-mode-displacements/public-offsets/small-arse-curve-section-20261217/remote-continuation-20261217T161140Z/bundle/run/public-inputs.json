@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-12-17T15:45:53.065978+00:00",
+  "description": "Fresh synthetic semiprimes; these names do not refer to numbered historical ARSE inputs",
+  "generation_procedure": {
+    "candidate_sampling": "Independent uniform odd integers of the required prime decimal width; rejection using the proved primality routine",
+    "entropy": "Python secrets.randbelow using fresh operating-system randomness; no seed retained",
+    "input_hash_encoding": "SHA-256 of the canonical unsigned decimal modulus encoded as ASCII, without a newline",
+    "pair_acceptance": "Distinct primes of equal decimal width, exact requested product width, larger prime at most twice the smaller, and no shared prime with an earlier fixture",
+    "pair_rejection": "Resample both primes when any pair acceptance condition fails",
+    "solver_input": "public-inputs.json only; grading-private.json is withheld until grading"
+  },
+  "generator_file": "generate.py",
+  "generator_sha256": "3e9548d861af8b09f2e166dc11e098694d4d9e4316c4eb5d265ef317cf9d18a4",
+  "grading_file": "grading-private.json",
+  "grading_sha256": "33ee867bdef69fcd7f82fe3a3429366a0ad4390054193856eaa7f79b61864474",
+  "inputs": [
+    {
+      "bits": 52,
+      "decimal_digits": 16,
+      "historical_numbered_input": false,
+      "n": "4177008314834837",
+      "n_sha256": "d25a29e88f905db391c417ecf1d2b3f687ec01987e5fa2c577001e83afd9b05c",
+      "name": "generated-arse-16-01",
+      "prime_decimal_digits": 8,
+      "prime_ratio_upper_bound": 2,
+      "role": "calibration",
+      "synthetic": true
+    },
+    {
+      "bits": 51,
+      "decimal_digits": 16,
+      "historical_numbered_input": false,
+      "n": "1997082670465147",
+      "n_sha256": "407f0e91669d11272d4461c4dd9c56a4bf2332f89cdb940edbf9a50b08fc7068",
+      "name": "generated-arse-16-02",
+      "prime_decimal_digits": 8,
+      "prime_ratio_upper_bound": 2,
+      "role": "calibration",
+      "synthetic": true
+    },
+    {
+      "bits": 166,
+      "decimal_digits": 50,
+      "historical_numbered_input": false,
+      "n": "72989116424899439895717504793936445873621292478069",
+      "n_sha256": "cd643a921aed2261a57ce9c4269915b7a9ddccb06f6db4f383e2096682713693",
+      "name": "generated-arse-50-01",
+      "prime_decimal_digits": 25,
+      "prime_ratio_upper_bound": 2,
+      "role": "challenge",
+      "synthetic": true
+    },
+    {
+      "bits": 166,
+      "decimal_digits": 50,
+      "historical_numbered_input": false,
+      "n": "64206892284779080077317081034306676197911291439349",
+      "n_sha256": "470aa61599428ed372fb6a3830a472524a9adb8b451a9beace90c7e8a8948485",
+      "name": "generated-arse-50-02",
+      "prime_decimal_digits": 25,
+      "prime_ratio_upper_bound": 2,
+      "role": "challenge",
+      "synthetic": true
+    },
+    {
+      "bits": 332,
+      "decimal_digits": 100,
+      "historical_numbered_input": false,
+      "n": "5949896803880624124713771393471646547443666682345021466442644422798215246103946933799553234380143059",
+      "n_sha256": "083e53c7fb3a9f2009210ebddc3880aabbe6a20865ba6df32f17a2d7697baa90",
+      "name": "generated-arse-100-01",
+      "prime_decimal_digits": 50,
+      "prime_ratio_upper_bound": 2,
+      "role": "challenge",
+      "synthetic": true
+    }
+  ],
+  "primality": {
+    "documentation": "https://flintlib.org/doc/fmpz/fmpz_is_prime.html",
+    "flint_version": "3.6.0",
+    "kind": "proved-library-check",
+    "python_flint_version": "0.9.0",
+    "routine": "flint.fmpz.is_prime",
+    "standalone_certificates_saved": false,
+    "versioned_source": "https://github.com/flintlib/flint/blob/v3.6.0/src/fmpz/is_prime.c"
+  },
+  "schema": "synthetic-small-arse-public-v1"
+}

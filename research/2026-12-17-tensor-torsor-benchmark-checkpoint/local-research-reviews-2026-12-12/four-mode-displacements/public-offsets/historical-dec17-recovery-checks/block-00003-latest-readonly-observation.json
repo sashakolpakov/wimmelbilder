@@ -1,0 +1,22 @@
+{
+  "alive": true,
+  "block": {
+    "counts": {
+      "clear": 33787,
+      "running": 28
+    },
+    "deadline": "2026-12-17T17:47:28+00:00",
+    "state": "running",
+    "status_utc": "2026-12-17T16:15:33+00:00",
+    "terminal_receipts": {
+      "terminal-audit.json": false,
+      "verified-summary.json": false
+    }
+  },
+  "classification": "verified_wait",
+  "observed_utc": "2026-12-17T16:15:35.643071+00:00",
+  "pid": 36076,
+  "process_state": "S",
+  "scope": "Read-only direct process/status observation; no worker changes.",
+  "start_ticks": 463062
+}

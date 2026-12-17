@@ -1,0 +1,87 @@
+{
+  "state": "passed",
+  "source_sha256": "2e4a06668cfc72ae2e49e735218b463599ed52996d0ece4fc4b46031c8160cea",
+  "source": "/Users/sasha/rumor/local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/supervise.py",
+  "scope": "Five identified lifecycle cases using only temporary inert dummy workers. No research runner imported or executed. flint metadata stubbed; affinity metadata shimmed only if unavailable. Actual nice10 inheritance used. Poll sleeps shortened for tests; 7200/7320/30 constants retained.",
+  "cases": [
+    {
+      "case": "normal",
+      "passed": true,
+      "child_pid": 28558,
+      "child_exit_code": 0,
+      "child_reaped": true,
+      "supervisor_return": 0,
+      "termination": null,
+      "failure": null,
+      "cleanup_ignores_further_signals": true,
+      "injections": [],
+      "receipt": "/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6/normal/run/execution-receipt.json"
+    },
+    {
+      "case": "post_spawn_write_failure",
+      "passed": true,
+      "child_pid": 28560,
+      "child_exit_code": -15,
+      "child_reaped": true,
+      "supervisor_return": 1,
+      "termination": "supervisor_failure",
+      "failure": "OSError('inert injected post-spawn write failure')",
+      "cleanup_ignores_further_signals": true,
+      "injections": [
+        "one-shot launch write OSError"
+      ],
+      "receipt": "/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6/post_spawn_write_failure/run/execution-receipt.json"
+    },
+    {
+      "case": "sigterm",
+      "passed": true,
+      "child_pid": 28564,
+      "child_exit_code": -15,
+      "child_reaped": true,
+      "supervisor_return": 1,
+      "termination": "supervisor_failure",
+      "failure": "InterruptedError('supervisor signal 15')",
+      "cleanup_ignores_further_signals": true,
+      "injections": [
+        "SIGTERM during running status"
+      ],
+      "receipt": "/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6/sigterm/run/execution-receipt.json"
+    },
+    {
+      "case": "signal_before_assignment",
+      "passed": true,
+      "child_pid": 28566,
+      "child_exit_code": -15,
+      "child_reaped": true,
+      "supervisor_return": 1,
+      "termination": "supervisor_failure",
+      "failure": "InterruptedError('supervisor signal 15')",
+      "cleanup_ignores_further_signals": true,
+      "injections": [
+        "SIGTERM after child creation, before supervisor assignment"
+      ],
+      "receipt": "/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6/signal_before_assignment/run/execution-receipt.json"
+    },
+    {
+      "case": "signal_during_freeze_read",
+      "passed": true,
+      "child_pid": 29176,
+      "child_exit_code": -15,
+      "child_reaped": true,
+      "supervisor_return": 1,
+      "termination": "supervisor_failure",
+      "failure": "InterruptedError('supervisor signal 15')",
+      "cleanup_ignores_further_signals": true,
+      "injections": [
+        "SIGTERM inside freeze-read OSError handler scope"
+      ],
+      "receipt": "/private/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6/signal_during_freeze_read_fixed/run/execution-receipt.json"
+    }
+  ],
+  "test_directory": "/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/rumor-supervisor-inert-tests-2h8nsdy6",
+  "harness_sha256": "965db32d713a70d27ce4fb136be9dd78e0beb2a99079a9a9f304c17f0737d654",
+  "test_notes": [
+    "Initial metadata-helper finding resolved by replacing platform.platform() with os.uname() fields.",
+    "One freeze-read injection initially missed due to /var versus /private/var path comparison. Harness path canonicalized and that case alone rerun successfully. No live dummy remained from the missed-injection probe."
+  ]
+}

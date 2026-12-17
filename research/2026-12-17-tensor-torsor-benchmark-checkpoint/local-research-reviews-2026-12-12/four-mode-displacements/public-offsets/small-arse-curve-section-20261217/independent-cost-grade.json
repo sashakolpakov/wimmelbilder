@@ -1,0 +1,148 @@
+{
+  "artifact_sha256": {
+    "pilot-calibration.json": "810c5b7e4806523a4648c4e04158dc881e0df85fbd771a70d715edc0eb387248",
+    "pilot-freeze.json": "366c4f165a8164c428d1ec0a957d26a59ccaca268353676a95b775337e957d7f",
+    "pilot-rows.jsonl": "906a4a7b73f30a375e4c04e921ef6a6f2f6c2b76d0afc2b0a5477f324e2a1756",
+    "pilot-summary.json": "d94e79a8c51f41996ed0f3aec5d2ba7ff2472515569602d4b0ae442f63ee7865",
+    "public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+    "run-pilot.py": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80"
+  },
+  "by_bound": {
+    "2047": {
+      "cell_compute_cpu_s": 12.522938000000014,
+      "completed_cells": 67.0,
+      "multiply_cpu_s": 12.516434999999952,
+      "sections_cpu_s": 0.005531000000017328,
+      "shared_geometry_cpu_s": 0.0
+    },
+    "255": {
+      "cell_compute_cpu_s": 0.9743899999999975,
+      "completed_cells": 67.0,
+      "multiply_cpu_s": 0.959222000000008,
+      "sections_cpu_s": 0.005193999999934806,
+      "shared_geometry_cpu_s": 0.008775999999978384
+    },
+    "8191": {
+      "cell_compute_cpu_s": 121.946567,
+      "completed_cells": 67.0,
+      "multiply_cpu_s": 121.938343,
+      "sections_cpu_s": 0.0072060000000337965,
+      "shared_geometry_cpu_s": 0.0
+    }
+  },
+  "by_input": {
+    "generated-arse-100-01": {
+      "cell_compute_cpu_s": 32.845101999999955,
+      "completed_cells": 39.0,
+      "multiply_cpu_s": 32.83679400000003,
+      "sections_cpu_s": 0.00495199999999496,
+      "shared_geometry_cpu_s": 0.0027439999999705478
+    },
+    "generated-arse-16-01": {
+      "cell_compute_cpu_s": 25.35443500000002,
+      "completed_cells": 42.0,
+      "multiply_cpu_s": 25.349399999999992,
+      "sections_cpu_s": 0.0029479999999799666,
+      "shared_geometry_cpu_s": 0.0014400000000181212
+    },
+    "generated-arse-16-02": {
+      "cell_compute_cpu_s": 25.500216,
+      "completed_cells": 42.0,
+      "multiply_cpu_s": 25.49539399999997,
+      "sections_cpu_s": 0.0029209999999897374,
+      "shared_geometry_cpu_s": 0.001217000000002022
+    },
+    "generated-arse-50-01": {
+      "cell_compute_cpu_s": 25.926096000000015,
+      "completed_cells": 39.0,
+      "multiply_cpu_s": 25.920048999999995,
+      "sections_cpu_s": 0.003535000000031374,
+      "shared_geometry_cpu_s": 0.0018890000000029161
+    },
+    "generated-arse-50-02": {
+      "cell_compute_cpu_s": 25.818046000000027,
+      "completed_cells": 39.0,
+      "multiply_cpu_s": 25.812362999999976,
+      "sections_cpu_s": 0.003574999999989892,
+      "shared_geometry_cpu_s": 0.0014859999999847773
+    }
+  },
+  "checked_utc": "2026-12-17T16:03:59.532938+00:00",
+  "checks": [
+    "All public/calibration/source/row/summary commitments match",
+    "All terminal rows newline-complete",
+    "Unique matrix identities equal exact frozen prefix; summary row and state counts match",
+    "All 67 curve groups contain the three ascending bounds",
+    "Origins agree across a; generation charged once per input/seed and model/cache setup once per curve",
+    "Cache sizes nondecreasing within curves; all timings finite and nonnegative",
+    "Cell costs contain components without duplicate charges; summary sums agree",
+    "Recorded witness label summary agrees; arithmetic not checked"
+  ],
+  "limitations": [
+    "Frozen cutoff checks occur between complete three-bound groups. Recorded wall time exceeds a literal hard 300-second maximum. No group-start timestamps independently reconstruct the exact cutoff decision.",
+    "Bounds share one scalar cache in ascending order: per-bound scalar CPU is incremental, not independent cold-start cost.",
+    "sections_cpu_s measures all 12 sections jointly, including witness assembly and cache-size query; per-method marginal costs were not recorded.",
+    "cell_compute_cpu_s already includes shared geometry, scalar and section timings; adding those components again double counts.",
+    "Total process CPU starts after imports, clock generation, calibration and freeze writing; it ends before row hashing and summary serialization. This is the timed pilot interval, not the full interpreter lifetime.",
+    "The 279 unstarted cells are unobserved, not failed or zero-hit trials. The deterministic cutoff prefix gives unequal coverage.",
+    "Arithmetic validity and withheld-key grading belong to the separate grader."
+  ],
+  "matrix": {
+    "complete_curve_groups": 67,
+    "completed_cells": 201,
+    "distinct_origins": 20,
+    "last_completed_cell": {
+      "a": 2,
+      "bound": 8191,
+      "name": "generated-arse-16-02",
+      "seed": 3
+    },
+    "method_evaluated_cell_counts": {
+      "axis_u_zero": 201,
+      "axis_v_zero": 201,
+      "control_Q0_square": 201,
+      "control_R": 201,
+      "control_R_return_product": 201,
+      "control_R_square": 201,
+      "quadratic_0": 201,
+      "quadratic_1": 201,
+      "return": 201,
+      "scalar_infinity": 201,
+      "shift_2": 201,
+      "shift_3": 201
+    },
+    "next_unstarted_cell": {
+      "a": 2,
+      "bound": 255,
+      "name": "generated-arse-50-01",
+      "seed": 3
+    },
+    "not_started_cells": 279,
+    "planned_cells": 480,
+    "state_counts": {
+      "regular": 201
+    }
+  },
+  "schema": 1,
+  "scope": "Public-only source commitments, matrix and recorded cost audit. Runner neither imported nor executed; private grading file neither opened nor hashed. No arithmetic witness grading.",
+  "source_sha256": {
+    "small-arse-curve-section-20261217/run-pilot.py": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80",
+    "torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+    "torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369"
+  },
+  "state": "verified",
+  "timings": {
+    "cell_compute_cpu_s": 135.44389500000003,
+    "cell_overhead_cpu_s": 0.0031880000001081044,
+    "literal_hard_300_seconds_satisfied": false,
+    "multiply_cpu_s": 135.41399999999996,
+    "sections_cpu_s": 0.01793099999998593,
+    "shared_geometry_cpu_s": 0.008775999999978384,
+    "total_process_cpu_s": 137.59451399999998,
+    "unallocated_timed_process_cpu_s": 2.150618999999949,
+    "wall_budget_seconds": 300,
+    "wall_overrun_seconds": 2.725130958016962,
+    "wall_seconds": 302.72513095801696
+  },
+  "verification_scope": "Recorded matrix and cost accounting only; cutoff and measurement limitations remain explicit."
+}

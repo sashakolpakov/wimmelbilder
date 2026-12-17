@@ -1,0 +1,24 @@
+{
+  "archive_sha256": "024a267091b14cb2f57d985c2b6ea41ec560cc7712f2d3dfd9c59f6637868ffc",
+  "bootstrap_sha256": "4bb51ef0d3e2735c8411587f7b5269caca4c0f337f309a9fd6d284c14320db1c",
+  "bundle_manifest_sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+  "created_utc": "2026-12-17T16:20:24.397177+00:00",
+  "initial_nice": 10,
+  "initial_poll_exit_code": null,
+  "launch_command": [
+    "nice",
+    "-n",
+    "10",
+    "<guest>/venv/bin/python",
+    "-u",
+    "-B",
+    "bundle/supervise.py"
+  ],
+  "owner": "/root",
+  "remote_relative_path": "generated-section-continuations/remote-continuation-20261217T161140Z",
+  "requested_nice": 10,
+  "schema": "generated-section-remote-deployment-v1",
+  "state": "supervisor_started",
+  "supervisor_pid": 597679,
+  "supervisor_start_ticks": 5338012
+}

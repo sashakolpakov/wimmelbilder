@@ -6,6 +6,8 @@ Lean-checked mathematics.
 Write $N=pq$ and $n=\lceil\log_2N\rceil$. Complexity bounds concern
 each fixed semiprime; expectation is over the algorithm's randomness.
 
+The [17 December benchmark checkpoint](research/2026-12-17-tensor-torsor-benchmark-checkpoint/README.md) preserves the independently graded local pilot and an explicitly partial snapshot of the running continuation.
+
 ## Manuscripts
 
 Each PDF and its standalone LaTeX source are in the [manuscript directory](manuscript/).
@@ -118,7 +120,7 @@ all-input quarter-scale target. Reported numerical results were not rerun
 during integration.
 
 <!-- scheduled-research-snapshot -->
-[Latest scheduled research snapshot](research/2026-12-17-012139-018465Z-hourly-e229c689a995/README.md) — Research archive, 17 December 2026 at 01:21 UTC.
+[Latest scheduled research snapshot](research/2026-12-17-163644-968159Z-hourly-123853136bca/README.md) — Research archive, 17 December 2026 at 16:36 UTC.
 <!-- /scheduled-research-snapshot -->
 
 ## Proofs and working notes

@@ -1,0 +1,60 @@
+{
+  "block": {
+    "active": {
+      "cm": 4,
+      "ecm": 6,
+      "tensor": 18
+    },
+    "deadline": "2026-12-17T17:47:28+00:00",
+    "number": 3,
+    "recorded_counts": {
+      "clear": 26997,
+      "running": 28
+    },
+    "start": "2026-12-17T15:47:28+00:00",
+    "state": "running",
+    "status_utc": "2026-12-17T16:09:52+00:00",
+    "summary_present": false,
+    "terminal_audit_present": false
+  },
+  "closeout_ownership": {
+    "benchmark_scope": "read-only provenance and cost audit",
+    "collector_outputs": [
+      "terminal-audit.json",
+      "verified-summary.json"
+    ],
+    "collector_pid": 25774,
+    "rolling_terminal_receipts": "root",
+    "separate_block3_observer": "none identified in checked handoffs; none started",
+    "timing_definition": "one-time block 2 audit complete; no block 3 assignment"
+  },
+  "collector_observation": {
+    "command_scope": "Existing historical-cycle-collect.py watch process; no replacement observer started.",
+    "observed_alive": true,
+    "pid": 25774
+  },
+  "goal_turn_classification": "verified_wait",
+  "next_action": "Use closing receipts from existing archival collector for root-owned rolling closeout; benchmark peer audits their input provenance and cost accounting when available.",
+  "observed_utc": "2026-12-17T16:09:59.793629+00:00",
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "ownership_reconciled_utc": "2026-12-17T16:12:10.765251+00:00",
+  "previous_goal_turn_classification": "progress: completed independent cost audit, receipt bindings and recovery registration for generated pilot",
+  "process": {
+    "alive": true,
+    "pid": 36076,
+    "start_ticks": 463062,
+    "state": "S"
+  },
+  "prospective_audit": {
+    "expected_result": "Read-only provenance and cost finding; execution belongs to peer.",
+    "owner": "benchmark thread",
+    "prerequisites": "Peer provides frozen public input/source commitments, run path and terminal receipts for any separately owned continuation.",
+    "state": "awaiting_frozen_receipts"
+  },
+  "recovery_disposition": "accounted",
+  "recovery_receipt": "historical-dec17-recovery-checks/recollect-20261217T160938-519875Z.json",
+  "recovery_unfinished": [
+    "rolling"
+  ],
+  "scope": "Direct read-only guest process and status inspection; no worker intervention."
+}

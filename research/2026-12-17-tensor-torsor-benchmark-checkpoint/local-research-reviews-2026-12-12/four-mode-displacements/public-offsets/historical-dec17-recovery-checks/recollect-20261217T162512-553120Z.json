@@ -1,0 +1,1402 @@
+{
+  "as_of_utc": "2026-12-17T16:25:12+00:00",
+  "disposition": "accounted",
+  "items": [
+    {
+      "item": "generated-section-pilot",
+      "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+      "state": "verified",
+      "source": "small-arse-curve-section-20261217/pilot-freeze.json",
+      "receipt": "small-arse-curve-section-20261217/independent-cost-grade.json",
+      "check_command": "python3 historical-recollect.py --only generated-section-pilot",
+      "details": {
+        "artifact_sha256": {
+          "generation-receipt.json": "758af1cc10238114b246cc1af5782e4624509cdd29d16cd577b335103bb5ce0f",
+          "independent-cost-grade.json": "a2ff27014914e008932a37d615e598995dba70f5ea28e44afc2f13756e98b4a7",
+          "pilot-summary.json": "d94e79a8c51f41996ed0f3aec5d2ba7ff2472515569602d4b0ae442f63ee7865",
+          "pilot-independent-grade.json": "c451c3719c5588025c14543fc865ed33899635ea25d039ab6d8bb6aacba02acd",
+          "grade-results.py": "0a74cf553990b337b6506b44c2bcde605eb33fae19533c073500160e0b0446de",
+          "pilot-calibration.json": "810c5b7e4806523a4648c4e04158dc881e0df85fbd771a70d715edc0eb387248",
+          "pilot-freeze.json": "366c4f165a8164c428d1ec0a957d26a59ccaca268353676a95b775337e957d7f",
+          "run-pilot.py": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80",
+          "pilot-rows.jsonl": "906a4a7b73f30a375e4c04e921ef6a6f2f6c2b76d0afc2b0a5477f324e2a1756",
+          "public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf"
+        },
+        "source_sha256": {
+          "torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+          "small-arse-curve-section-20261217/run-pilot.py": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80",
+          "torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369"
+        },
+        "completed_cells": 201,
+        "planned_cells": 480,
+        "unstarted_cells": 279,
+        "complete_curve_groups": 67,
+        "verified_section_gcds": 2412,
+        "archived_witness_records": 62,
+        "total_process_cpu_s": 137.59451399999998,
+        "wall_seconds": 302.72513095801696,
+        "wall_budget_seconds": 300,
+        "hard_300_second_limit_met": false,
+        "private_grading_file_accessed": false,
+        "scope": "Receipt integrity only; no runner/grader import or arithmetic execution. The 300s cutoff is between groups; 279 unstarted cells remain unobserved. Scalar caches are shared across bounds and section CPU is joint, not per method."
+      },
+      "mathematical_purpose": "Preserve the completed generated-input pilot's matrix, arithmetic-grade commitments and cost accounting.",
+      "prerequisites": "Public manifest, frozen sources, complete terminal rows, summary and both sealed independent grades.",
+      "completed_action": "Rehash allowlisted public evidence, reconcile complete matrix-prefix groups and recorded counts/costs, and retain soft-cutoff and unstarted-cell scope without rerunning arithmetic."
+    },
+    {
+      "item": "block-two-provenance",
+      "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+      "state": "verified",
+      "source": "historical-block-provenance.py",
+      "receipt": "historical-dec17-recovery-checks/block-00002-provenance-*.json",
+      "check_command": "python3 historical-recollect.py --only block-two-provenance",
+      "details": {
+        "schema": 1,
+        "as_of_utc": "2026-12-17T16:25:33.789991+00:00",
+        "block": 2,
+        "state": "prefix_verified",
+        "freeze_sha256": "68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3",
+        "archive_sha256": "2aec4b9f41cf1af28881a98d01d69a2e34430cccd53f280e6afa5cb2ee792a3e",
+        "verified_archive_members": 29,
+        "source_sha256": "fbd7bca046b133f2db07fff2c07c4cb933b0f8e41193935721cd61068e9a22f8",
+        "ledger_snapshot": {
+          "logical_rows_sha256": "55b19f62b3bd92fd6bb96aef95438ebfcbf0c7ae28dc3acff0deedef3e9b48b1",
+          "assigned": {
+            "cm": 87147,
+            "ecm": 5712,
+            "tensor": 80749
+          },
+          "counts": {
+            "cm/clear": 87143,
+            "cm/interrupted": 4,
+            "ecm/clear": 5706,
+            "ecm/interrupted": 6,
+            "tensor/clear": 80731,
+            "tensor/interrupted": 18
+          },
+          "input_counts": [
+            [
+              "cm",
+              "RSA-110",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "RSA-110",
+              "interrupted",
+              1
+            ],
+            [
+              "cm",
+              "RSA-120",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "RSA-120",
+              "interrupted",
+              1
+            ],
+            [
+              "cm",
+              "corrected-4",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "corrected-4",
+              "interrupted",
+              1
+            ],
+            [
+              "cm",
+              "corrected-5",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "corrected-6",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "corrected-7",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "matched-hard-3",
+              "clear",
+              12449
+            ],
+            [
+              "cm",
+              "matched-hard-3",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "RSA-110",
+              "clear",
+              714
+            ],
+            [
+              "ecm",
+              "RSA-120",
+              "clear",
+              714
+            ],
+            [
+              "ecm",
+              "corrected-4",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "corrected-4",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "corrected-5",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "corrected-5",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "corrected-6",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "corrected-6",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "corrected-7",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "corrected-7",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "matched-hard-2",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "matched-hard-2",
+              "interrupted",
+              1
+            ],
+            [
+              "ecm",
+              "matched-hard-3",
+              "clear",
+              713
+            ],
+            [
+              "ecm",
+              "matched-hard-3",
+              "interrupted",
+              1
+            ],
+            [
+              "tensor",
+              "RSA-110",
+              "clear",
+              10093
+            ],
+            [
+              "tensor",
+              "RSA-110",
+              "interrupted",
+              1
+            ],
+            [
+              "tensor",
+              "RSA-120",
+              "clear",
+              10093
+            ],
+            [
+              "tensor",
+              "RSA-120",
+              "interrupted",
+              1
+            ],
+            [
+              "tensor",
+              "corrected-4",
+              "clear",
+              10091
+            ],
+            [
+              "tensor",
+              "corrected-4",
+              "interrupted",
+              3
+            ],
+            [
+              "tensor",
+              "corrected-5",
+              "clear",
+              10091
+            ],
+            [
+              "tensor",
+              "corrected-5",
+              "interrupted",
+              2
+            ],
+            [
+              "tensor",
+              "corrected-6",
+              "clear",
+              10091
+            ],
+            [
+              "tensor",
+              "corrected-6",
+              "interrupted",
+              2
+            ],
+            [
+              "tensor",
+              "corrected-7",
+              "clear",
+              10090
+            ],
+            [
+              "tensor",
+              "corrected-7",
+              "interrupted",
+              3
+            ],
+            [
+              "tensor",
+              "matched-hard-2",
+              "clear",
+              10091
+            ],
+            [
+              "tensor",
+              "matched-hard-2",
+              "interrupted",
+              3
+            ],
+            [
+              "tensor",
+              "matched-hard-3",
+              "clear",
+              10091
+            ],
+            [
+              "tensor",
+              "matched-hard-3",
+              "interrupted",
+              3
+            ]
+          ],
+          "completed": {
+            "cm": 87143,
+            "ecm": 5706,
+            "tensor": 80731
+          },
+          "tensor_backends": {
+            "gmp": 80731
+          }
+        },
+        "candidate_rows": [],
+        "winner_binding": "no_winner_receipt",
+        "scope": "Frozen source and recorded assignment provenance only; prefix counts are not a terminal result.",
+        "replay_requirement": "The frozen dispatcher compares repeat hits and coordinate hash before writing winner.json, but does not retain the repeat payload or replay timestamps. A separate replay receipt is required to independently inspect that execution; winner replay_checks record exact divisions only."
+      },
+      "mathematical_purpose": "Bind any block 2 split claim to its frozen input, assigned seed, implementation and discovery row.",
+      "prerequisites": "Verified source archive and a consistent mirrored ledger prefix; separate replay evidence for any candidate.",
+      "completed_action": "Verify all archived source commitments and input/seed/parameter mappings; on a candidate preserve an independently inspectable reference replay receipt."
+    },
+    {
+      "item": "gaussian-residual-pair",
+      "owner": "kummer_quadratic_batch",
+      "state": "verified",
+      "source": "gaussian-residual-pair-menu.json and gaussian-two-{role,rank}-seal.json",
+      "receipt": "Gaussian search, repeat, raw, grade and baseline receipts",
+      "check_command": "python3 historical-recollect.py --only gaussian-residual-pair",
+      "details": {
+        "ledgers": {
+          "search": {
+            "complete_rows": 6,
+            "partial_tail": false,
+            "next_input": null
+          },
+          "wheel": {
+            "complete_rows": 6,
+            "partial_tail": false,
+            "next_input": null
+          },
+          "rational-gcd": {
+            "complete_rows": 4,
+            "partial_tail": false,
+            "next_input": null
+          }
+        },
+        "split_witnesses_by_method": {
+          "search": {
+            "G02": [
+              "8285196969304308386704453289434574811419469067275416491526561971297028816000262295925322463557064221425527953156089707135482893134226905181636619420311273"
+            ],
+            "G04": [
+              "7054958878605054067976659234049791107606693227242550353348747455790944703302082170041165005164657969082951114382682664887496480570231594913220401565169673"
+            ]
+          },
+          "wheel": {
+            "G02": [
+              "8285196969304308386704453289434574811419469067275416491526561971297028816000262295925322463557064221425527953156089707135482893134226905181636619420311273"
+            ],
+            "G04": [
+              "7054958878605054067976659234049791107606693227242550353348747455790944703302082170041165005164657969082951114382682664887496480570231594913220401565169673"
+            ]
+          }
+        },
+        "source_sha256": {
+          "gaussian-residual-pair-controls-freeze.json": "65aa9af1e255f3babfb7e71db38c7bc21109542c20b336e49d9aa19c786af908",
+          "gaussian-residual-pair-controls-public.json": "19da3872dc0520f7abde6bbe93a14cfd39cf8e16078b48d35e24c877db5dfca7",
+          "gaussian-residual-pair-menu.py": "7d687506ad4d6b9ddbf4d80916d100c7d129a32cd1241c8ab7fb1e88cec72779",
+          "gaussian-residual-pair-wheel-audit.py": "3e1a327bdf21f32ac6229f75e6af054b888f0e667db2be42f4b244672ad6edf2",
+          "gaussian-residual-pair-comparison.py": "cd8412cf50b96bc11e20cacd81ee05939a034d485e072735b260def52a868051",
+          "gaussian-residual-pair-search.py": "ebd1836702d611895a791ed14c1b841af4331843d9852a250fac6b9db7dd3b2f",
+          "gaussian-residual-pair-wheel.py": "58c3f61b475773bda7e9c96678677dce071856e6bf245d36c089cfa28beab21c",
+          "held-kummer-additive-shear-two-shifts-complete.py": "a9a54b2df65557d7b630ea43606e34f881704100335afaf084cb3102da00ef1d",
+          "gaussian-residual-pair-rational-gcd.py": "bd6cd9b136dcfaa23da5b930c81b4c8a4a92181f3943651758ca2ea77bd954a7",
+          "gaussian-residual-pair-comparison-protocol.md": "afa66b084fe038261b33d36d09733bb5b0223be64c5300b91c4f4d7ff858250f"
+        },
+        "expected_terminal_sha256": {
+          "controls-seal.json": "af217c18af7b8dc86310587a211e732c9c30f9c2b4a2da52a5c0c7c309062eec",
+          "menu.json": "372fa30af374473e9458cbd2dcc53b6ae5e4d43f5f570b58f5bce34f59f882f1",
+          "search.jsonl": "e85922fa4ab580014724e906c3cf04e1298b7f97ac5fc5f77a8c603c730dda0c",
+          "wheel.jsonl": "65a132cedea9dfbd551b936c4b9ab9f72aa6d944dcbb7ddffda0f4849dca7b29",
+          "wheel-audit.json": "aaf54cf00ee2a58bcd05171b5c289bb3fbd37dbd820914a07cd07496a401755e",
+          "comparison-public.json": "75439d590a2806f0ef732a00cf343c77b92439b0ce449f389bd5d5ff61765b55",
+          "comparison-grade.json": "5e39ab9e6bd3b8b779483f66c1287ea1ce5ad02c6b50b5c73c4cb13400c32f16",
+          "rational-gcd.jsonl": "db61bc04b26903d623ea6e4781c13ee844ea7ca43acfb20aec47653d34b85137"
+        },
+        "awaiting": [],
+        "chronology": {
+          "receipts": [
+            "controls-seal.json",
+            "menu.json",
+            "comparison-public.json",
+            "search.jsonl",
+            "comparison-grade.json",
+            "wheel.jsonl",
+            "wheel-audit.json"
+          ],
+          "local_mtimes_in_order": true,
+          "wheel_role": "Subsequent single-point comparator on the original frozen menu."
+        },
+        "distinct_verified_moduli": 2,
+        "matched_order_controls": {
+          "ledgers": {
+            "search.jsonl": {
+              "complete_rows": 2,
+              "partial_tail": false,
+              "next_input": null
+            },
+            "public-repeat.jsonl": {
+              "complete_rows": 2,
+              "partial_tail": false,
+              "next_input": null
+            }
+          },
+          "verified": {
+            "GTR01": {
+              "cell": [
+                27,
+                58
+              ],
+              "section_divisor": "8485998316710922062777182575335388652956566849557240196943615199202113907204744994919012274172929948429211506242561173331428599613616415356857687910292281",
+              "williams_divisor": "12763364914865849881686609775848800176606609161198203558175669646223235981457793267012271070703904822475163903437847368893142343062558285873675172240912563",
+              "order_at_both_primes": 4093,
+              "denominator_gcd": "108309893183118843175155719063353941185542583405807476813553646178449059703299579998450881330697003329542409237699187875619125631316479892433947098268667074969393328316481878701598786423120067060402536548637871950825196846838762343109509715182338897588340088527807161607477225230724135138159393669959494826203",
+              "numerator_gcd": "1"
+            },
+            "GTR02": {
+              "cell": [
+                27,
+                58
+              ],
+              "section_divisor": "10808870805202979384955616862579389285126491499549727698987082422028666974297021471365326567779442152017508002692693294995438345866521973052394310911933321",
+              "williams_divisor": "8157780321177855038348888538754155386148894437837856561277992893351123155650775124787715595281268064756379494128758337096712801394251265090899472241938627",
+              "order_at_both_primes": 4093,
+              "denominator_gcd": "88176393548838701768727172337000119482603317240810947439042872790910775192442941669823984950607083894989491724006581189836651939364991386149471602631765328375284212830952509296094493277322791537452147231232929986064212778951881189323588753972140041101867376336551228930035643933459023226921022750777598290267",
+              "numerator_gcd": "1"
+            }
+          },
+          "distinct_verified_moduli": 2,
+          "expected_sha256": {
+            "public.json": "7309c2ffd85dc58675eefced058c6011ba2c711fc0005066f55cbc93a923944a",
+            "seal.json": "1ffbaea53c7a77821cb9a985f445f74d328a7ca7b18c145c3a4fec7888aaef12",
+            "search.jsonl": "c0d284cdcb52bb361c937cf59838564f5a35aac6790228cd430eb5ac54a78ca3",
+            "public-repeat.jsonl": "f1334fcf934094056a5187f252b52573088eb7257ee70f63285dd9d941c5730d",
+            "search.py": "d3ddd77c5966769c60706b26bf617aa78eba18b35894096b12cebe0b5d1407f1",
+            "grade.py": "613ac524cf0cbc01ae07e489e9461fa0e2b24ff67dee4bbd37df8aeb5d27e8c5"
+          },
+          "awaiting": []
+        },
+        "GRK01": {
+          "awaiting": [],
+          "ledgers": {
+            "gaussian-two-rank-search.jsonl": {
+              "complete_rows": 1,
+              "partial_tail": false,
+              "terminal_sha256": "161f5044325edb0ee9727bee0e43706b9cb8128c5e982e36337505889077ffee"
+            },
+            "gaussian-two-rank-raw.jsonl": {
+              "complete_rows": 16,
+              "partial_tail": false,
+              "terminal_sha256": "8dd767c6848a03a29ddf43a958415fff06b38c815f4322cdb3903e93a0c2288d"
+            },
+            "gaussian-two-role-baselines.jsonl": {
+              "complete_rows": 3,
+              "partial_tail": false,
+              "terminal_sha256": "85501363ad475c4cc22a5fd60781136b60eb078adc0465c1c15bc2b92a48e997"
+            }
+          },
+          "proper_slots": [
+            1,
+            2,
+            5,
+            6,
+            7,
+            9,
+            11,
+            14
+          ],
+          "strict_slots": [
+            2,
+            6,
+            7
+          ],
+          "fixed_cell": [
+            27,
+            58
+          ],
+          "divisor": "7552813298065295767638915329254190945915815835744549798586535393854091841505935665745404067388650392249343885974413454591219380673623497932627315737717161",
+          "cofactor": "9423781317937123952797819937068695760561193211433218467236548378081710714469103274621748387725263542482250527570894332777066981849726092548870513349383081",
+          "order_at_both_primes": 4093,
+          "williams_cleared": true,
+          "cleared_baselines": {
+            "pollard_bases": 8,
+            "elliptic_curves": 2
+          },
+          "original_curve_on_both_primes": [
+            2,
+            6,
+            7
+          ]
+        }
+      },
+      "mathematical_purpose": "Verify the elliptic comparisons and the Gaussian section on matched-order and rank-two controls.",
+      "prerequisites": "Frozen menus, newline-complete ledgers, independent grades and the separate baseline receipts.",
+      "completed_action": "Check the recorded divisors, orders and Williams witnesses. Reconcile the public repeat and the GRK01 raw slots, square classes and cleared baselines."
+    },
+    {
+      "item": "conventional-full",
+      "owner": "root and throughput_audit",
+      "state": "verified",
+      "source": "historical-rsa100-ecm-full/freeze.json",
+      "receipt": "historical-rsa100-ecm-full/summary.json",
+      "check_command": "python3 historical-recollect.py --only conventional-full",
+      "details": {
+        "scope": "ARSE-100 conventional comparison",
+        "manifest_sha256": "9d5e9e40ab23fe51f5635b952160e71ef7a644f6900d118850501467386e380c",
+        "launch_sha256": "c0c83e1914cec4b51c5558cdca3086e2833f23897e2cc88e84d62eebc36443a7",
+        "original_deadline_utc": "2026-12-17T13:30:17+00:00",
+        "latest_mirror_utc": "2026-12-17T16:25:04.817623+00:00",
+        "progress_utc": "2026-12-17T10:27:45.703076+00:00",
+        "observer_pid": 60590,
+        "observer_alive": true,
+        "mirror_age_s": 34.4,
+        "immutable_attempt_receipts": 5027,
+        "unique_indices_with_finished_attempt": 5027,
+        "unique_completed_curves": 5012,
+        "extra_recorded_attempts": 0,
+        "missing_earlier_attempt_receipts": 0,
+        "all_attempt_states": {
+          "clear": 5011,
+          "interrupted": 15,
+          "hit": 1
+        },
+        "latest_state_per_index": {
+          "clear": 5011,
+          "interrupted": 15,
+          "hit": 1
+        },
+        "active_at_progress_snapshot": 16,
+        "pending_at_progress_snapshot": 14974,
+        "conventional_cpus": 16,
+        "earlier_campaign_cpus": 12,
+        "collector_backlog": false,
+        "allocation_state": "restored",
+        "tensor_credit": 0,
+        "all_thread_state": "restored",
+        "surviving_thread_masks_receipted": 52,
+        "all_thread_restoration_receipted": true,
+        "exact_division_candidate_attempts": 1,
+        "independently_verified_proper_divisor": true,
+        "independent_replay_sha256": "033cbd0e68607b279b91a3aab41671c4ad7b6b7b32d443586d9f538d3520a6ad",
+        "terminal_state": "hit"
+      },
+      "mathematical_purpose": "Account for distinct ARSE-100 conventional curves and all recorded attempts, with zero tensor credit.",
+      "prerequisites": "Frozen decimal and source hashes, observer-verified logs, progress and independent replay or terminal receipts.",
+      "completed_action": "Reconcile costs and distinct indices, verify any candidate by division and independent same-curve replay, then verify both allocation restoration receipts."
+    },
+    {
+      "item": "torus-capacity",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-torus-capacity-dec17/freeze.json",
+      "receipt": "historical-torus-capacity-dec17/row-*.json",
+      "check_command": "python3 historical-recollect.py --only torus-capacity",
+      "details": {
+        "complete_rows": 8,
+        "scheduled_rows": 8,
+        "observations": [
+          {
+            "index": 0,
+            "name": "RSA-130",
+            "targets": 34359869440,
+            "cpu_seconds": 17.891981373,
+            "peak_rss_kib": 1039320.0
+          },
+          {
+            "index": 1,
+            "name": "RSA-130",
+            "targets": 68719738880,
+            "cpu_seconds": 33.33343120000001,
+            "peak_rss_kib": 1156080.0
+          },
+          {
+            "index": 2,
+            "name": "RSA-280",
+            "targets": 34359869440,
+            "cpu_seconds": 32.105281588000004,
+            "peak_rss_kib": 1847860.0
+          },
+          {
+            "index": 3,
+            "name": "RSA-130",
+            "targets": 137439215616,
+            "cpu_seconds": 35.997220014,
+            "peak_rss_kib": 2046516.0
+          },
+          {
+            "index": 4,
+            "name": "RSA-280",
+            "targets": 137439215616,
+            "cpu_seconds": 64.388945755,
+            "peak_rss_kib": 3664296.0
+          },
+          {
+            "index": 5,
+            "name": "RSA-130",
+            "targets": 549756338176,
+            "cpu_seconds": 72.19166764900001,
+            "peak_rss_kib": 4061728.0
+          },
+          {
+            "index": 6,
+            "name": "RSA-280",
+            "targets": 549756338176,
+            "cpu_seconds": 131.886352808,
+            "peak_rss_kib": 7295108.0
+          },
+          {
+            "index": 7,
+            "name": "RSA-130",
+            "targets": 2199024304128,
+            "cpu_seconds": 146.892556216,
+            "peak_rss_kib": 8090584.0
+          }
+        ],
+        "next_index": null,
+        "liveness": "Local receipt validation only; owner must refresh the remote progress observation."
+      },
+      "mathematical_purpose": "Measure a larger consecutive signed window and the cost of additional giant chunks.",
+      "prerequisites": "Eight frozen public numerical jobs and complete per-process receipts.",
+      "completed_action": "Mirror the next complete row, check exact residues, then compare CPU and resident memory with certified coverage."
+    },
+    {
+      "item": "ecm50-cost",
+      "owner": "root and curve_budget",
+      "state": "verified",
+      "source": "historical-ecm50-cost-pilot-manifest.json",
+      "receipt": "historical-ecm50-cost-pilot/summary.json",
+      "check_command": "python3 historical-recollect.py --only ecm50-cost",
+      "details": {
+        "completed_rows": 8,
+        "scheduled_rows": 8,
+        "observations": [
+          {
+            "index": 0,
+            "cpu_seconds": 76.030920191,
+            "peak_rss_kib": 231452
+          },
+          {
+            "index": 1,
+            "cpu_seconds": 76.05582564600002,
+            "peak_rss_kib": 231224
+          },
+          {
+            "index": 2,
+            "cpu_seconds": 75.903960055,
+            "peak_rss_kib": 231048
+          },
+          {
+            "index": 3,
+            "cpu_seconds": 76.228786574,
+            "peak_rss_kib": 231260
+          },
+          {
+            "index": 4,
+            "cpu_seconds": 76.378266739,
+            "peak_rss_kib": 231264
+          },
+          {
+            "index": 5,
+            "cpu_seconds": 76.37792306600001,
+            "peak_rss_kib": 231228
+          },
+          {
+            "index": 6,
+            "cpu_seconds": 76.42135748,
+            "peak_rss_kib": 231228
+          },
+          {
+            "index": 7,
+            "cpu_seconds": 75.95009623,
+            "peak_rss_kib": 231448
+          }
+        ],
+        "next_action": "Refresh completed rows and sanitized verbose logs; check proper divisors independently."
+      },
+      "mathematical_purpose": "Price conventional curve and polynomial stages at the documented 50-digit scale on RSA-100.",
+      "prerequisites": "Frozen public sigmas, committed existing executable and verbose per-attempt receipts.",
+      "completed_action": "Read complete rows, verify any proper divisor and compare measured cost with the declared model separately from tensor results."
+    },
+    {
+      "item": "kummer-clock-pair",
+      "owner": "cm_grade_known",
+      "state": "verified",
+      "source": "torsor-four-slot-inputs.jsonl",
+      "receipt": "historical-kummer-clock-repeat-262144.jsonl",
+      "check_command": "python3 historical-recollect.py --only kummer-clock-pair",
+      "details": {
+        "complete_rows": 4,
+        "partial_tail": false,
+        "observations": [
+          {
+            "label": "row08",
+            "bound": 65536,
+            "cpu_seconds": 7.500182
+          },
+          {
+            "label": "row08",
+            "bound": 262144,
+            "cpu_seconds": 41.873056
+          },
+          {
+            "label": "hard-2",
+            "bound": 65536,
+            "cpu_seconds": 15.862671
+          },
+          {
+            "label": "hard-2",
+            "bound": 262144,
+            "cpu_seconds": 60.572071
+          }
+        ],
+        "next_pair": null
+      },
+      "mathematical_purpose": "Measure two smoothness cutoffs with the same elliptic curve and numerical target on each input.",
+      "prerequisites": "Four complete public-input timing rows at the two cutoffs.",
+      "completed_action": "Verify the next complete row, then compare the paired costs against the independently graded control incidence."
+    },
+    {
+      "item": "kummer-two-windows",
+      "owner": "cm_grade_known",
+      "state": "verified",
+      "source": "torsor-four-slot-inputs.jsonl",
+      "receipt": "historical-kummer-paired-twist-{timing,rsa100}.jsonl",
+      "check_command": "python3 historical-recollect.py --only kummer-two-windows",
+      "details": {
+        "observed": [
+          {
+            "label": "matched-hard-0",
+            "width": 1024,
+            "bound": 16384,
+            "old_cpu": 2.1310140000000004,
+            "both_cpu": 4.274144000000001
+          },
+          {
+            "label": "hard-0",
+            "width": 1024,
+            "bound": 16384,
+            "old_cpu": 2.190391,
+            "both_cpu": 4.414179
+          },
+          {
+            "label": "row03",
+            "width": 8192,
+            "bound": 262144,
+            "old_cpu": 43.470405,
+            "both_cpu": 86.48870699999999
+          }
+        ],
+        "pending": []
+      },
+      "mathematical_purpose": "Measure two elliptic windows on one numerical target, with a second base on a quadratic twist.",
+      "prerequisites": "The two committed modulus-only comparisons and the shared-target historical probability grade.",
+      "completed_action": "Reconcile the common target, exact residues and CPU for both windows at the written width."
+    },
+    {
+      "item": "paired-torsor-rigidity",
+      "owner": "cm_grade_known",
+      "state": "verified",
+      "source": "torsor-four-slot-inputs.jsonl",
+      "receipt": "linked-torsor-paired-slope-rigidity.jsonl",
+      "check_command": "python3 historical-recollect.py --only paired-torsor-rigidity",
+      "details": {
+        "observed": [
+          {
+            "label": "matched-hard-0",
+            "regular_quadratics_per_arm": 64,
+            "unit_pairs_per_arm": 2016,
+            "guards": 0
+          },
+          {
+            "label": "hard-0",
+            "regular_quadratics_per_arm": 64,
+            "unit_pairs_per_arm": 2016,
+            "guards": 0
+          }
+        ],
+        "pending": [],
+        "partial_tail": false,
+        "complete_lines": 5,
+        "sha256": "0cb261d40db51f23d83ad8b774f8a95db18487416b408169a3a93ae6205421d9"
+      },
+      "mathematical_purpose": "Compare translated conic slopes and a cyclic shift on a matched control and a challenge.",
+      "prerequisites": "Public decimal manifest, 64 slope draws per input and the paired resultant ledger.",
+      "completed_action": "Verify both sets of signed quadratics, 2,016 unit resultants per arm, chart guards and the sealed ledger digest."
+    },
+    {
+      "item": "powered-torus-width",
+      "owner": "cm_grade_known",
+      "state": "verified",
+      "source": "held-powered-torus-width.py",
+      "receipt": "held-powered-torus-width.jsonl and held-powered-torus-shifts-gcd.json",
+      "check_command": "python3 historical-recollect.py --only powered-torus-width",
+      "details": {
+        "closed_rows": 8,
+        "pending_rows": [],
+        "partial_tail": false,
+        "width_sha256": "2f253aeb2649140d0b85e142e877d3e81ff49c0902a5bb143596608a17288745",
+        "structured_split_seeds": [
+          0,
+          1,
+          2
+        ],
+        "distinct_split_moduli": 1,
+        "signed_witnesses": 6,
+        "shift_receipt": "held-powered-torus-shifts-gcd.json",
+        "shift_counts": {
+          "family-512": {
+            "successes": 5,
+            "trials": 64
+          },
+          "ordinary-512": {
+            "successes": 0,
+            "trials": 64
+          }
+        }
+      },
+      "mathematical_purpose": "Recover the structured modulus with three deterministic origins and check the matched comparisons.",
+      "prerequisites": "Generated and public decimal manifests, the sealed width ledger and the 64-shift companion.",
+      "completed_action": "Check eight input/seed rows, exact division of every signed witness, and shifted trial counts on both generated controls."
+    },
+    {
+      "item": "matched",
+      "owner": "challenge_section_run",
+      "state": "sealed",
+      "source": "linked-torsor-ten-hour/trials.sqlite3",
+      "receipt": "linked-torsor-ten-hour/terminal-audit.json",
+      "check_command": "python3 historical-recollect.py --only matched",
+      "details": {
+        "terminal_state": "deadline",
+        "rows": 19822,
+        "contiguous": true,
+        "states": {
+          "clear": 19820,
+          "interrupted": 2
+        },
+        "retries": 0,
+        "retry_measure": "recorded_attempts",
+        "freeze_sha256": "9ed9796a9ff1a9ec4a06285e7b776c128efd7cd73daa114d91e42dd0c78acd10",
+        "deadline_utc": "2026-12-17T10:55:33.133+00:00",
+        "workers": 2
+      },
+      "mathematical_purpose": "Count each frozen matched-control seed once and grade terminal divisor evidence.",
+      "prerequisites": "Frozen local ledger; independent terminal audit for a completed run.",
+      "completed_action": "Recheck the next local ledger record or validate its terminal audit."
+    },
+    {
+      "item": "historical-local",
+      "owner": "challenge_section_run",
+      "state": "sealed",
+      "source": "historical-rsa280-dec17/trials.sqlite3",
+      "receipt": "historical-rsa280-dec17/reports/terminal-*.json",
+      "check_command": "python3 historical-recollect.py --only historical-local",
+      "details": {
+        "terminal_state": "deadline",
+        "rows": 12467,
+        "contiguous": true,
+        "states": {
+          "clear": 12466,
+          "interrupted": 1
+        },
+        "retries": 0,
+        "retry_measure": "duplicate_task_ids_only",
+        "freeze_sha256": "2802338f69b72313fabc575817b39a04e18037b1e4058c7ae005a8a6ba0925a5",
+        "deadline_utc": "2026-12-17T10:55:33.133000+00:00",
+        "workers": 1
+      },
+      "mathematical_purpose": "Keep the named historical control's count independent from matched controls.",
+      "prerequisites": "Frozen local ledger; terminal observer report if the run has closed.",
+      "completed_action": "Reconcile the next ledger snapshot or validate its own terminal report."
+    },
+    {
+      "item": "first-block",
+      "owner": "root",
+      "state": "sealed",
+      "source": "historical-dec17-remote-long/replication.json",
+      "receipt": "historical-dec17-remote-long/terminal-audit.json",
+      "check_command": "python3 historical-recollect.py --only first-block",
+      "details": {
+        "terminal_state": "deadline",
+        "candidate_receipt_present": false,
+        "winner_receipt_present": false,
+        "mirrored_hit_rows": 0,
+        "continuation_manifest_present": true,
+        "supervisor_pid_matches_first_block_at_dispatcher_reload": true,
+        "mirror_age_s": 16630.9,
+        "checked": {
+          "ecm": 21724,
+          "tensor": 191805
+        },
+        "previously_agreed_utc": "2026-12-17T02:18:35.811732+00:00",
+        "pinned_prefix_sha256": "d9563993f36ee381689d2fe03fa00c772fdd24b4941831e6f11ebc02ec21fb7d",
+        "current_local_prefix_sha256": "0f5dade44ccdd0ffb7e195433d92e4a47b0879b9d653d4cac0150f02c0d9473e",
+        "deadline_utc": "2026-12-17T11:47:22.786060+00:00",
+        "guest_receipt_flags": {
+          "candidate": false,
+          "winner": false,
+          "error_reported": false,
+          "continuation_manifest": true
+        }
+      },
+      "mathematical_purpose": "Preserve the original seed sample and comparison counts across checkpoints.",
+      "prerequisites": "Latest mirrored replication receipt and prior guest-agreed prefix.",
+      "completed_action": "Verify the next immutable prefix and grade the first block's independent terminal receipt when it arrives."
+    },
+    {
+      "item": "guest",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-interruption-check.py",
+      "receipt": "historical-dec17-interruption-audit.json",
+      "check_command": "python3 historical-recollect.py --only guest",
+      "details": {
+        "counts": {
+          "ecm": 21724,
+          "tensor": 191805
+        },
+        "sha256": "0f5dade44ccdd0ffb7e195433d92e4a47b0879b9d653d4cac0150f02c0d9473e",
+        "observed_utc": "2026-12-17T16:25:54.216223+00:00",
+        "ledger_states": [
+          [
+            "ecm",
+            "clear",
+            21718
+          ],
+          [
+            "ecm",
+            "interrupted",
+            6
+          ],
+          [
+            "tensor",
+            "clear",
+            191783
+          ],
+          [
+            "tensor",
+            "interrupted",
+            22
+          ]
+        ],
+        "processes": {
+          "first_block_receipts": {
+            "candidate": false,
+            "winner": false,
+            "error_reported": false,
+            "continuation_manifest": true
+          },
+          "first": {
+            "state": "terminal_or_idle"
+          },
+          "dispatcher": {
+            "pid_present": true,
+            "heartbeat_age_s": 10.3
+          },
+          "gmp": {
+            "state": "terminal_or_idle"
+          },
+          "gmp_handoff": {
+            "state": "guest_receipt_present"
+          }
+        },
+        "terminal_reporters_match_backend_timing_QA": {
+          "historical-tensor-ten-hour-report.py": true,
+          "historical-cycle-terminal-report.py": false
+        },
+        "installed_reporter_sha256": {
+          "historical-tensor-ten-hour-report.py": "11fe5befe9aca8f56f47b3a665c619b918ac48cd3b120d72275bfb4302c003a4",
+          "historical-cycle-terminal-report.py": "8fe9ec10564bd26a67d63362168b962038df76ea9f674be46a5e7007be09b748"
+        }
+      },
+      "mathematical_purpose": "Verify that statistics use the same ordered record bytes on the guest and mirror.",
+      "prerequisites": "Read-only connection settings, or the last agreed commitment for offline checks.",
+      "completed_action": "Compare the guest prefix and liveness observations with the local copy."
+    },
+    {
+      "item": "rolling",
+      "owner": "root",
+      "state": "active",
+      "source": "historical-dec17-continuous/status.json",
+      "receipt": "historical-dec17-continuous/block-*/terminal-audit.json",
+      "check_command": "python3 historical-recollect.py --only rolling",
+      "details": {
+        "heartbeat_age_s": 20.3,
+        "tolerance_s": 600,
+        "past_deadline_with_grace": false,
+        "dispatcher_state": "running",
+        "mirrored_blocks": 3,
+        "sealed_blocks": 2,
+        "active_block": "block-00003",
+        "active_freeze_sha256": "8627b6e0187c45ef94d18ba96420552b74c1ab1e81d0080160b6d0078a65c4bd",
+        "frozen_clock_backend": "gmp",
+        "frozen_dispatcher_sha256": "8a55f381636859d63ab568851f5147eb4af091233100f25f59191fc13923d289"
+      },
+      "mathematical_purpose": "Keep each block's counts attributable to its frozen numerical experiment.",
+      "prerequisites": "Dispatcher snapshot and local mirrors of any numbered blocks.",
+      "next_action": "Grade each newly sealed block and reconcile the block sequence."
+    },
+    {
+      "item": "bench",
+      "owner": "throughput_audit",
+      "state": "verified",
+      "source": "historical-first384-timing.py",
+      "receipt": "historical-dec17-remote-long/first384-timing.json",
+      "check_command": "python3 historical-recollect.py --only bench",
+      "details": {
+        "guest_registers": 16,
+        "timing_batches": 1536,
+        "cm_guest_receipt_sha256": "12d6d3153c85d9523c99b3bbfa155e0d00f981a2d759c83cbab5fbaedf412c1f",
+        "smoke_counts": {
+          "cm": 234,
+          "ecm": 6,
+          "tensor": 13
+        }
+      },
+      "mathematical_purpose": "Reproduce costs on the same 1,536 batches and verify control-release provenance.",
+      "prerequisites": "Frozen benchmark rows, timing grade and release manifests.",
+      "completed_action": "Recompute the timing grade and validate the existing control receipts."
+    },
+    {
+      "item": "decoder-qa",
+      "owner": "clock_benchmark",
+      "state": "verified",
+      "source": "cpu-gmp-clock/full-row-replay/positive-grade.py",
+      "receipt": "cpu-gmp-clock/full-row-replay/positive-grade.json",
+      "check_command": "python3 historical-recollect.py --only decoder-qa",
+      "details": {
+        "fixture_rows": 4,
+        "dispatcher_rows": 2,
+        "checked_sections": 119,
+        "positive_witness_sections": 4,
+        "sha256": "831e94ecba2d93945fdf829c59aa91736ea05699a27f1f3041055e12c4864993"
+      },
+      "mathematical_purpose": "Require exact division and reproduction of the original section outcome on positive controls.",
+      "prerequisites": "Sealed positive fixture grade from the reference and GMP implementations.",
+      "completed_action": "Recheck all reported positive witnesses against the bounded fixture moduli."
+    },
+    {
+      "item": "gc-local",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-tensor-gc-timing.py",
+      "receipt": "historical-dec17-remote-long/gc-timing-local.json",
+      "check_command": "python3 historical-recollect.py --only gc-local",
+      "details": {
+        "sha256": "080e528fb80bb1fc6a3c201f496896220a4bd6e5139887609a89df63371e2702",
+        "matched_runs": 6,
+        "target_runs": 6
+      },
+      "mathematical_purpose": "Distinguish physical arithmetic cost from deferred Python cleanup on identical coordinates.",
+      "prerequisites": "Both collection modes on each of three fixed clocks.",
+      "completed_action": "Match each paired final record to its archived coordinate commitment."
+    },
+    {
+      "item": "comparison",
+      "owner": "challenge_section_run",
+      "state": "verified",
+      "source": "rsa250-four-axis-comparison-cost.py",
+      "receipt": "rsa250-four-axis-comparison-cost.json",
+      "check_command": "python3 historical-recollect.py --only comparison",
+      "details": {
+        "complete": true,
+        "checked_clocks": 3,
+        "scheduled": 3
+      },
+      "mathematical_purpose": "Measure individual and pooled comparison costs on fixed RSA-250 arithmetic.",
+      "prerequisites": "Identical archived operands, outcomes and all five timed repeats.",
+      "completed_action": "Validate each completed timing row against its frozen payload."
+    },
+    {
+      "item": "scale-comparison",
+      "owner": "challenge_section_run",
+      "state": "verified",
+      "source": "rsa250-four-axis-scale-product.py",
+      "receipt": "rsa250-four-axis-scale-product.json",
+      "check_command": "python3 historical-recollect.py --only scale-comparison",
+      "details": {
+        "complete": true,
+        "checked_clocks": 3,
+        "scheduled": 3,
+        "median_section_cpu_ms_by_clock": {
+          "255": {
+            "reuse_aggregate": 377.873,
+            "union_right": 384.576,
+            "scaled_product": 312.09
+          },
+          "2047": {
+            "union_right": 374.864,
+            "scaled_product": 307.171,
+            "reuse_aggregate": 369.41
+          },
+          "8191": {
+            "scaled_product": 288.652,
+            "reuse_aggregate": 354.126,
+            "union_right": 364.331
+          }
+        }
+      },
+      "mathematical_purpose": "Compare three implementations of the same signed-section tests at the three clocks.",
+      "prerequisites": "Original scale comparison grade and final per-clock timing rows.",
+      "completed_action": "Validate all section outcomes and report paired median process CPU by clock."
+    },
+    {
+      "item": "dispatcher-reload",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-continuous.py",
+      "receipt": "historical-continuous-gmp-deployment.json",
+      "check_command": "python3 historical-recollect.py --only dispatcher-reload",
+      "details": {
+        "scope": "historical idle GMP reload",
+        "source_sha256": "e86ce6e3ee38977b7040c06b02084cd1179c96f2f71e1990237226b8507fa684",
+        "original_first_block_supervisor_observed": true,
+        "reloaded_dispatcher_observed": false,
+        "receipt_sha256": "cbe73ac4040763bfe834bf34d33ec700fb078619561621c0952d26be8c2109b7",
+        "latest_handoff_source_matches": true,
+        "superseded_by_receipt": "historical-continuous-registered-deployment.json"
+      },
+      "mathematical_purpose": "Record which dispatcher version handles later blocks and preserve first-block provenance.",
+      "prerequisites": "Idle reload receipt, validated smoke release and timestamped dispatcher snapshots.",
+      "completed_action": "Correlate the recorded reload with the observed dispatcher and original first-block supervisor."
+    },
+    {
+      "item": "sibling-section",
+      "owner": "challenge_section_run",
+      "state": "verified",
+      "source": "historical-cycle-registered-sections.py",
+      "receipt": "historical-cycle-registered-sections-audit.json",
+      "check_command": "python3 historical-recollect.py --only sibling-section",
+      "details": {
+        "profile_clocks_checked": 6,
+        "expected": 6,
+        "columns_checked": 117,
+        "exception_controls": 3
+      },
+      "mathematical_purpose": "Test exact joint evaluation of F(X) and F(gX) with each section witness and its original ordering preserved.",
+      "prerequisites": "Paired reference and sibling receipts for the three fixed RSA-250 clocks under both written profiles.",
+      "completed_action": "Match each historical source and its ordered operand commitments, then check all section outcomes and single group charges."
+    },
+    {
+      "item": "group-reporting",
+      "owner": "clock_benchmark",
+      "state": "verified",
+      "source": "historical-cycle-registered-report-grade.py",
+      "receipt": "historical-cycle-registered-report-grade.json",
+      "check_command": "python3 historical-recollect.py --only group-reporting",
+      "details": {
+        "receipt_sha256": "6d9636c406ffeb2f2ae562ca946e17487ad989cab9f9819a145a061721a4ecb4",
+        "grouped_report_source_sha256": "8fe9ec10564bd26a67d63362168b962038df76ea9f674be46a5e7007be09b748",
+        "legacy_report_source_sha256": "63816b8e6407a2f92ea956196f0c551b88573fc4a4c8d7bad1a1e69828263cbc",
+        "native_rows": 5,
+        "native_columns": 100,
+        "malformed_cases_rejected": 8
+      },
+      "mathematical_purpose": "Attribute comparison work exactly once when individual members of a jointly measured group have null durations.",
+      "prerequisites": "Sealed reporting QA for valid groups, legacy numeric rows and malformed partitions.",
+      "completed_action": "Check null per-member times, a complete nonoverlapping ordered partition, one CPU/wall charge per group and rejection of invalid timings."
+    },
+    {
+      "item": "registered-handoff",
+      "owner": "clock_benchmark",
+      "state": "verified",
+      "source": "historical-cycle-registered-release.json",
+      "receipt": "historical-continuous-registered-check.json",
+      "check_command": "python3 historical-recollect.py --only registered-handoff",
+      "details": {
+        "snapshot": "registered-section-releases/c086e26753b9f3f49c78746a4399b55da9484c4ae3e76e93a4d350a396f1cbf2",
+        "release_sha256": "1fb4549530c585eb1fbcfd285d022c31eed035f84e85a20be3a73452ee07107c",
+        "source_files": 4,
+        "validation_files": 2,
+        "scope": "local isolated fixture",
+        "grade_sha256": "6586f6403fe6ad4e233b36e6b138857887e589aaa746b027d4c97f09f550deca",
+        "supervisor_sha256": "8a55f381636859d63ab568851f5147eb4af091233100f25f59191fc13923d289",
+        "current_supervisor_matches_fixture": true,
+        "verified_reference_divisions": 6,
+        "rejected_release_mutations": 7
+      },
+      "mathematical_purpose": "Preserve the exact reference arithmetic, ordered witnesses and grouped costs in a reproducible fixture.",
+      "prerequisites": "The content-addressed source and QA snapshot and its isolated handoff receipt.",
+      "completed_action": "Check all six frozen hashes and the isolated grade, including preserved tuples, original-witness divisions and stale-receipt rejection."
+    },
+    {
+      "item": "registered-installation",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-cycle-registered-release.json",
+      "receipt": "historical-continuous-registered-deployment.json",
+      "check_command": "python3 historical-recollect.py --only registered-installation",
+      "details": {
+        "scope": "recorded installation for subsequent blocks",
+        "utc": "2026-12-17T02:47:54.991346+00:00",
+        "receipt_sha256": "4316b52a41159c55a33c3475c13112ad3d526af3d796a2ce51a5f7cd5cbce276",
+        "source_sha256": "8a55f381636859d63ab568851f5147eb4af091233100f25f59191fc13923d289",
+        "supersedes_source_sha256": "e86ce6e3ee38977b7040c06b02084cd1179c96f2f71e1990237226b8507fa684",
+        "dispatcher_pid": 36076,
+        "dispatcher_in_latest_mirror": true,
+        "first_supervisor_pid": 21146,
+        "first_active": {
+          "tensor": 22,
+          "ecm": 6
+        },
+        "first_freeze_sha256": "7996d6da2e1334bcf682641f5f779ddced432cc76f6304f44a60a9f3a7c02864",
+        "first_deadline": 1797508042.7860596,
+        "numbered_blocks_at_installation": 0
+      },
+      "mathematical_purpose": "Identify the exact installed comparison revision and the unchanged first-block sample at the time of installation.",
+      "prerequisites": "Owner-issued installed receipt, isolated QA, guest packaging receipt and the original first-block freeze.",
+      "completed_action": "Match the old and new dispatcher identities, frozen deadlines and source hashes; read later use separately from numbered block records."
+    },
+    {
+      "item": "registered-comparison",
+      "owner": "challenge_section_run",
+      "state": "verified",
+      "source": "scaled-product-registered-comparator.py",
+      "receipt": "scaled-product-registered-comparator-audit.json",
+      "check_command": "python3 historical-recollect.py --only registered-comparison",
+      "details": {
+        "exception_cases_checked": 15,
+        "clocks_checked": 3,
+        "whole_columns_checked": 60
+      },
+      "mathematical_purpose": "Verify equivalent comparison output, including whole equalities, duplicate operands and fallback cases.",
+      "prerequisites": "The complete independent regression receipt for the three published-control rows and the exception fixtures.",
+      "completed_action": "Grade each frozen column and each specified exception against the original comparator."
+    },
+    {
+      "item": "resume-fixture",
+      "owner": "clock_benchmark",
+      "state": "verified",
+      "source": "cpu-gmp-clock/full-row-replay/fast-resume-grade.py",
+      "receipt": "cpu-gmp-clock/full-row-replay/fast-resume-grade.json",
+      "check_command": "python3 historical-recollect.py --only resume-fixture",
+      "details": {
+        "scope": "bounded checkpoint fixtures",
+        "receipt_sha256": "5aad2fa002a3fb193823d21a2c4bba814b1b473f95270a1a82e45646e05b4eba",
+        "wrapper_sha256": "42f92b8c7b517f41b354384e19f9c255c84b53869bef4af25c2f64fca38aabd1",
+        "checked_sections": 60,
+        "retry_attempts": [
+          1,
+          2
+        ],
+        "previously_completed_tuples": 1,
+        "committed_hit_attempts": [
+          1,
+          1
+        ],
+        "first_fixture_verified_divisions": 5,
+        "subsequent_fixture_verified_divisions": 6,
+        "terminal_restart_unchanged": true,
+        "freeze_bytes_preserved": true,
+        "current_wrapper_matches_receipt": true
+      },
+      "mathematical_purpose": "Test whether an interruption preserves the frozen arithmetic sample and its original witness.",
+      "prerequisites": "The owner's sealed isolated checkpoint/resume QA receipt, including pre/post commitments.",
+      "completed_action": "Compare completed tuple commitments, pending ordinal identity and original decoder replay evidence."
+    },
+    {
+      "item": "first-block-continuation",
+      "owner": "throughput_audit",
+      "state": "verified",
+      "source": "historical-dec17-remote-long/cpu-clock-checkpoint.json",
+      "receipt": "historical-dec17-remote-long/cpu-clock-continuation-audit.json",
+      "check_command": "python3 historical-recollect.py --only first-block-continuation",
+      "details": {
+        "checkpoint_sha256": "9d32619bc2fe59fb7f1770e19acbb7a8a628010c6b8b541b6f6b80e03972b21c",
+        "continuation_manifest_sha256": "776c9361d435ebb5a10e33820010b6c6b72468ffb3286e06cc87035cfc95fa25",
+        "activation_audit_sha256": "4c9fbb130f28a051828f464a1b7645ed7b23a6b2440f7c9fcfa74ff977a17cea",
+        "expected_completed": 7996,
+        "independently_verified_completed": 7996,
+        "checkpoint_assignments": 8024,
+        "independently_matched_assignments": 8024,
+        "pre_change_in_flight": 28,
+        "attempt_increments": {
+          "ecm/+1": 6,
+          "tensor/+0": 1,
+          "tensor/+1": 21
+        },
+        "copied_rows_per_kind": {
+          "ecm": 21724,
+          "tensor": 191805
+        },
+        "copied_gmp_rows": 186455,
+        "activation_gmp_rows": 9,
+        "audit_markers_checked": 8,
+        "new_supervisor_in_mirrored_status": true,
+        "status_state": "deadline",
+        "workers_busy_as_of_status": {
+          "tensor": 0,
+          "ecm": 0
+        },
+        "status_utc": "2026-12-17T11:47:23.308955+00:00",
+        "unchanged_deadline_utc": "2026-12-17T11:47:22.786060+00:00",
+        "matches_independent_guest_receipts": true
+      },
+      "mathematical_purpose": "Preserve the original experiment across its implementation change and verify actual backend provenance.",
+      "prerequisites": "The three transition receipts and a mirror through every pre-change assignment and the first eight marked rows.",
+      "completed_action": "Recompute each completed tuple and payload commitment, check the original seed mapping, grade retry identities and verify backend markers on actual rows."
+    },
+    {
+      "item": "production-use",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-dec17-continuous/status.json",
+      "receipt": "historical-dec17-continuous/block-00001/freeze.json",
+      "check_command": "python3 historical-recollect.py --only production-use",
+      "details": {
+        "scope": "first rolling production block",
+        "frozen_backend": "gmp",
+        "registered_comparison_policy": true,
+        "row_ordinal": 0,
+        "row_sha256": "6fbc7e7da4853e56f3f4c2177b29024e350bc03880910728a5b869a665650ada",
+        "freeze_sha256": "dc1e3dd139255b060b6845a45245bb99ad4f7825a20b84e573315ba3cb6b1a11"
+      },
+      "mathematical_purpose": "Establish which arithmetic implementation produced a real production observation.",
+      "prerequisites": "A numbered block freeze and its first completed mirrored tensor row.",
+      "completed_action": "Match the frozen backend and release, then read the actual row's backend marker."
+    },
+    {
+      "item": "gmp-handoff",
+      "owner": "root",
+      "state": "verified",
+      "source": "historical-continuous.py",
+      "receipt": "historical-continuous-handoff-gmp.json",
+      "check_command": "python3 historical-recollect.py --only gmp-handoff",
+      "details": {
+        "scope": "isolated handoff",
+        "receipt_sha256": "5859c01fabf0335f12f95053792f142df4f82cda20d01a2c939aa0da3ba13ce1",
+        "historical_replays": 6,
+        "profile_replays": 2,
+        "current_dispatcher_source_matches": false,
+        "deployment_receipt_source_matches": true
+      },
+      "mathematical_purpose": "Verify identical outputs on an isolated closed-block handoff.",
+      "prerequisites": "Backend release, independent historical and positive grades, and sealed handoff.",
+      "completed_action": "Validate source commitments, the two profile replays and zero rows added after closure."
+    },
+    {
+      "item": "gmp-rows",
+      "owner": "clock_benchmark",
+      "state": "verified",
+      "source": "cpu-gmp-clock/full-row-replay/run.py",
+      "receipt": "cpu-gmp-clock/full-row-replay/grade.json",
+      "check_command": "python3 historical-recollect.py --only gmp-rows",
+      "details": {
+        "checked": 9,
+        "expected": 9,
+        "matched_sections": 180,
+        "partial_final_line": false,
+        "fallback": "sealed register validation in cpu-gmp-clock/linux-build.json"
+      },
+      "mathematical_purpose": "Verify the arithmetic of every historical full-row replay against its original record.",
+      "prerequisites": "Nine signed-off replay lines, local source payloads and final grade.",
+      "completed_action": "Recompute equality on the ordered hit lists, coordinates and every section."
+    }
+  ],
+  "unfinished": [
+    "rolling"
+  ],
+  "owner_handoff": {
+    "source": "historical-imminent-actions.json",
+    "sha256": "bc64d36601e0dd4793da8c1b282ba0a54be54d0315bac730aa64a70b98862e2a",
+    "owner": "root",
+    "updated_utc": "2026-12-17T16:16:16.215517+00:00",
+    "expected_receipt": "historical-dec17-continuous/block-00003/terminal-audit.json"
+  },
+  "arithmetic_guard_reference": {
+    "source": "historical-inversion-guard-audit.md",
+    "sha256": "9f7e8a13244cc8e16adade4df647e75547ea18e1273b0f02aa6ae38d8c0bc970"
+  }
+}

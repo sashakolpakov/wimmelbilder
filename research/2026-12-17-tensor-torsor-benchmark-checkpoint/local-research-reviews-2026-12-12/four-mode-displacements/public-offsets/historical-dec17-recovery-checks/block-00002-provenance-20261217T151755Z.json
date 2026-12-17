@@ -1,0 +1,175 @@
+{
+  "archive_sha256": "2aec4b9f41cf1af28881a98d01d69a2e34430cccd53f280e6afa5cb2ee792a3e",
+  "as_of_utc": "2026-12-17T15:17:55.061964+00:00",
+  "block": 2,
+  "candidate_rows": [],
+  "freeze_sha256": "68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3",
+  "ledger_snapshot": {
+    "assigned": {
+      "cm": 65971,
+      "ecm": 4290,
+      "tensor": 60763
+    },
+    "completed": {
+      "cm": 65971,
+      "ecm": 4290,
+      "tensor": 60763
+    },
+    "counts": {
+      "cm/clear": 65971,
+      "ecm/clear": 4290,
+      "tensor/clear": 60763
+    },
+    "input_counts": [
+      [
+        "cm",
+        "RSA-110",
+        "clear",
+        9425
+      ],
+      [
+        "cm",
+        "RSA-120",
+        "clear",
+        9425
+      ],
+      [
+        "cm",
+        "corrected-4",
+        "clear",
+        9424
+      ],
+      [
+        "cm",
+        "corrected-5",
+        "clear",
+        9424
+      ],
+      [
+        "cm",
+        "corrected-6",
+        "clear",
+        9424
+      ],
+      [
+        "cm",
+        "corrected-7",
+        "clear",
+        9424
+      ],
+      [
+        "cm",
+        "matched-hard-3",
+        "clear",
+        9425
+      ],
+      [
+        "ecm",
+        "RSA-110",
+        "clear",
+        537
+      ],
+      [
+        "ecm",
+        "RSA-120",
+        "clear",
+        537
+      ],
+      [
+        "ecm",
+        "corrected-4",
+        "clear",
+        536
+      ],
+      [
+        "ecm",
+        "corrected-5",
+        "clear",
+        536
+      ],
+      [
+        "ecm",
+        "corrected-6",
+        "clear",
+        536
+      ],
+      [
+        "ecm",
+        "corrected-7",
+        "clear",
+        536
+      ],
+      [
+        "ecm",
+        "matched-hard-2",
+        "clear",
+        536
+      ],
+      [
+        "ecm",
+        "matched-hard-3",
+        "clear",
+        536
+      ],
+      [
+        "tensor",
+        "RSA-110",
+        "clear",
+        7596
+      ],
+      [
+        "tensor",
+        "RSA-120",
+        "clear",
+        7596
+      ],
+      [
+        "tensor",
+        "corrected-4",
+        "clear",
+        7595
+      ],
+      [
+        "tensor",
+        "corrected-5",
+        "clear",
+        7595
+      ],
+      [
+        "tensor",
+        "corrected-6",
+        "clear",
+        7595
+      ],
+      [
+        "tensor",
+        "corrected-7",
+        "clear",
+        7595
+      ],
+      [
+        "tensor",
+        "matched-hard-2",
+        "clear",
+        7596
+      ],
+      [
+        "tensor",
+        "matched-hard-3",
+        "clear",
+        7595
+      ]
+    ],
+    "logical_rows_sha256": "2bbdf40c42bb416951dcaee9d2187f42f9e758c52da9580314b6603faee319ec",
+    "tensor_backends": {
+      "gmp": 60763
+    }
+  },
+  "replay_requirement": "The frozen dispatcher compares repeat hits and coordinate hash before writing winner.json, but does not retain the repeat payload or replay timestamps. A separate replay receipt is required to independently inspect that execution; winner replay_checks record exact divisions only.",
+  "schema": 1,
+  "scope": "Frozen source and recorded assignment provenance only; prefix counts are not a terminal result.",
+  "source_sha256": "fbd7bca046b133f2db07fff2c07c4cb933b0f8e41193935721cd61068e9a22f8",
+  "state": "prefix_verified",
+  "verified_archive_members": 29,
+  "winner_binding": "no_winner_receipt"
+}

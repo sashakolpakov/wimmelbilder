@@ -1,0 +1,36 @@
+{
+  "chunk_bytes": 1048576,
+  "collector_sha256": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+  "consecutive_transport_errors": 0,
+  "deployment_sha256": "4d6157ca656e23c5875399898b90d1107ac2354d5bffa6c41aa4d2cbd3eacd6f",
+  "last_success_utc": "2026-12-17T16:33:16.921663+00:00",
+  "max_seconds": 10800,
+  "max_transfer_bytes_per_round": 8388608,
+  "mirrored_complete_rows": 1364,
+  "pid": 30560,
+  "poll_seconds": 60,
+  "prefixes": {
+    "pilot-rows.jsonl": {
+      "bytes": 4398310,
+      "sha256": "816aed87db7cc9bf49938477cd864dce944f4fc5e16db8f6f879f3e263833578"
+    },
+    "worker.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "remote_relative_path": "generated-section-continuations/remote-continuation-20261217T161140Z",
+  "remote_run_suffix": "bundle/run",
+  "rounds": 12,
+  "schema": "read-only-continuation-collector-v1",
+  "source_access": "Read-only whitelist; no arithmetic or remote mutations",
+  "started_utc": "2026-12-17T16:22:00.794514+00:00",
+  "state": "awaiting_terminal_receipt",
+  "supervisor_status": {
+    "elapsed_wall_seconds": 770.0982200729995,
+    "pid": 597681,
+    "state": "running",
+    "utc": "2026-12-17T16:33:14.595202+00:00"
+  },
+  "updated_utc": "2026-12-17T16:33:16.921860+00:00"
+}

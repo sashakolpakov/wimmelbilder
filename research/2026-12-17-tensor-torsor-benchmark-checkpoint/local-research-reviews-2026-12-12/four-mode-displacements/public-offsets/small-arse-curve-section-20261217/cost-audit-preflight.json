@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "checked_utc": "2026-12-17T15:50:57.972720+00:00",
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "state": "not_run",
+  "scope": "Public input commitment checks and cost-audit prerequisite inventory only. No arithmetic search or private-key grading.",
+  "source_sha256": {
+    "public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+    "generation-receipt.json": "758af1cc10238114b246cc1af5782e4624509cdd29d16cd577b335103bb5ce0f",
+    "generate.py": "3e9548d861af8b09f2e166dc11e098694d4d9e4316c4eb5d265ef317cf9d18a4",
+    "README.md": "7de6925cae8408d13070e244498e669158d32e82e1afbeeb89ddf47b3fd6ce2f"
+  },
+  "checks": {
+    "public_manifest_commitment": true,
+    "generator_commitment": true,
+    "canonical_decimal_hashes": true,
+    "decimal_widths_and_bit_lengths": true,
+    "unique_labels": true,
+    "pairwise_coprime_public_moduli": true,
+    "public_and_generation_grading_commitments_agree": true,
+    "private_grading_file_opened": false
+  },
+  "input_roles": {
+    "calibration": 2,
+    "challenge": 3
+  },
+  "provisional_unfrozen_plan": {
+    "inputs": 5,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "a_values": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "bounds": [
+      255,
+      2047,
+      8191
+    ],
+    "potential_cells": 480,
+    "maximum_wall_seconds": 300,
+    "authority": "Peer task message only; no frozen pilot protocol."
+  },
+  "missing_prerequisites": [
+    "Runner implementation",
+    "Frozen pilot protocol and source commitments",
+    "Recorded pilot rows",
+    "Terminal execution receipt"
+  ],
+  "method_performance": null,
+  "completed_pilot_cells": null,
+  "reported_pilot_splits": null,
+  "review_hold": {
+    "reported_by": "thread 01a28482-713c-7860-be00-ad18db0dd015",
+    "action": "section_identity_audit runner implementation",
+    "reason": "possible cybersecurity risk",
+    "disposition": "Do not implement or retry the rejected task."
+  },
+  "limitations": [
+    "Generation-receipt claims about primality, factors and balance were not independently graded here; the withheld key was not accessed.",
+    "The 480-cell calculation describes an unfrozen proposal, not an executed experiment.",
+    "Missing execution data do not constitute zero successes in a run."
+  ]
+}

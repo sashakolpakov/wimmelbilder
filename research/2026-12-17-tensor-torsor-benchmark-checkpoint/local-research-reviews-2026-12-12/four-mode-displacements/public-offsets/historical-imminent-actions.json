@@ -1,0 +1,173 @@
+{
+  "updated_utc": "2026-12-17T16:16:16.215517+00:00",
+  "owner": "root",
+  "mathematical_purpose": "Measure distinct covered group relations per arithmetic cost, and test whether a public curve/clock law reduces the remaining image enough for a practical split.",
+  "next_actions": [
+    "Continue the existing modulus-only benchmark to its original deadline or a verified proper divisor",
+    "Automatically archive the frozen sources and receipts of each new block",
+    "Produce the full terminal benchmark report from the sealed ledgers",
+    "After interruptions recover both completed evidence and imminent authorized actions",
+    "Retain the conventional ARSE-100 per-attempt receipts and independently verify any proper divisor.",
+    "After the conventional comparison closes, reconcile both root and all-thread restoration evidence."
+  ],
+  "production_state": "Numbered blocks 1 and 2 closed. Block 3 running; direct guest process/status observation at 2026-12-17T16:15:35.643071+00:00.",
+  "sources": {
+    "historical-continuous.py": "8a55f381636859d63ab568851f5147eb4af091233100f25f59191fc13923d289",
+    "historical-cycle-sections.py": "4145883d7067363c7177bb51cc060d6caddfcb245517d2537a57affd18fe60ac",
+    "historical-tensor-fast-resume.py": "42f92b8c7b517f41b354384e19f9c255c84b53869bef4af25c2f64fca38aabd1",
+    "cpu-gmp-clock/release.json": "947cec8d7e51057eebfd4bf09cab9b6e1b1d634e6c48dd4ee9a3f079cea4565c"
+  },
+  "expected_receipt": "historical-dec17-continuous/block-00003/terminal-audit.json",
+  "frozen_campaign": "historical-dec17-remote-long/freeze.json",
+  "completed_action": "Validated grouped comparison snapshot installed for subsequent blocks; existing first supervisor, freeze, deadline and worker allocation preserved",
+  "completion_receipt": "historical-continuous-registered-deployment.json",
+  "candidate_release": "historical-cycle-registered-release.json",
+  "candidate_handoff": "historical-continuous-registered-check.json",
+  "guest_stage": ".registered-stage-dec17",
+  "candidate_installed": true,
+  "stopped_followup": {
+    "task": "scaled Cartesian root-builder benchmark",
+    "state": "automatic_review_rejected",
+    "reason": "possible cybersecurity risk",
+    "instruction": "Do not resume or count unsealed artifacts as evidence"
+  },
+  "active_capacity_measurement": {
+    "owner": "root",
+    "freeze": "historical-torus-capacity-dec17/freeze.json",
+    "source": "historical-torus-capacity-bench.py",
+    "expected_receipts": "historical-torus-capacity-dec17/row-00.json through row-07.json",
+    "state": "complete; eight archived evaluations cleared",
+    "next": "Use the published timings and scope when interpreting the archived measurements.",
+    "report": "historical-torus-capacity-results.md",
+    "report_sha256": "39292bd42b6da074d9d18d69ec29436a91c05ce3b533e9a31adb4fdcc349fc97"
+  },
+  "first_hour_report": "historical-dec17-remote-long/first-hour-accounting.md",
+  "new_theory_actions": [
+    {
+      "owner": "clock_benchmark",
+      "purpose": "Separate birthday gain from the already paid square-root window; price rectangular chunks with actual measurements",
+      "receipt": "finite-group-window-coverage.md"
+    },
+    {
+      "owner": "curve_budget",
+      "purpose": "Grade the entire fixed curve law over dyadic clocks; prepare a separately labeled conventional ECM cost comparator",
+      "receipt": "historical-kummer-clock-budget-grade.json"
+    }
+  ],
+  "ecm50_cost_pilot": {
+    "owner": "root and curve_budget",
+    "state": "complete; eight of eight conventional pilot curves cleared",
+    "mathematical_purpose": "Measure a conventional curve-law and stage-two comparison at the documented50-digit parameter scale on RSA100 from n alone; no tensor credit",
+    "source": "historical-ecm50-cost-pilot.py",
+    "manifest": "historical-ecm50-cost-pilot-manifest.json",
+    "expected_receipt": "historical-ecm50-cost-pilot/summary.json",
+    "next": "Use the sealed eight-curve costs as the pilot reference for the separately measured conventional comparison.",
+    "summary": "historical-ecm50-cost-pilot/summary.json",
+    "summary_sha256": "df317eac4c4db0eea87408cb9d03a0ab7c773369fd9459b4a2ef12921be253d6",
+    "cost_report": "historical-ecm50-cost-pilot/completed-cost.json",
+    "cost_report_sha256": "00d3dfdb389542f8aa0a834b672a145d54ad3413897656593063e0c38a5c5cf0"
+  },
+  "full_conventional_comparison": {
+    "owner": "root",
+    "source": "historical-rsa100-ecm-run.py",
+    "mathematical_purpose": "Measure conventional elliptic-curve trials on ARSE-100 at the frozen bounds, with distinct curve outcomes and full attempt costs reported separately.",
+    "manifest": "historical-rsa100-ecm-manifest.json",
+    "launch": "historical-rsa100-ecm-full/launch.json",
+    "cpus": 16,
+    "remaining_tensor_cpus": 12,
+    "deadline_utc": "2026-12-17T13:30:17+00:00",
+    "next": "Use the sealed terminal summary, winning row and independent replay.",
+    "collector": "historical-rsa100-ecm-collect.py",
+    "collector_receipt": "historical-rsa100-ecm-full/mirror.json",
+    "recovery_item": "conventional-full",
+    "restoration": {
+      "owner": "root and allocation observer",
+      "root_receipt": "historical-rsa100-ecm-full/cpu-allocation.json",
+      "all_thread_receipt": "historical-rsa100-ecm-full/thread-allocation.json",
+      "independent_check": "historical-rsa100-ecm-independent/thread-recheck-*.json",
+      "state_at_update": "verified; wrapper and all-thread receipts report restored masks",
+      "completion_evidence": "Both owners record restored state; the all-thread record accounts for the restored masks of surviving threads.",
+      "surviving_thread_masks_receipted": 52
+    },
+    "state": "complete; independently verified proper divisor",
+    "terminal_summary": "historical-rsa100-ecm-full/summary.json",
+    "terminal_summary_sha256": "32d6b891448ff0547e9cb73157ba1f192c2c985b5a0cd0a83b2854bf6ff9a0ce"
+  },
+  "peer_checkin": {
+    "message": "If you had an interruption, run the documented procedure.",
+    "procedure": "historical-recollect.md",
+    "scheduled_check_owner": "theory collaborator",
+    "last_acknowledged_utc": "2026-12-17T04:41:16.568007+00:00",
+    "acknowledged_by": [
+      "root",
+      "clock_benchmark"
+    ],
+    "theory_peer_thread": "01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+    "theory_queued_message": "01a2824e-fc1f-7411-a688-61bd8a180fe3",
+    "queued_at_utc": "2026-12-17T04:42:28.574542+00:00",
+    "withdrawn_proposal": {
+      "description": "Pairing extension suggested by the theory collaborator",
+      "disposition": "Withdrawn from benchmark work at the proposer\u2019s request",
+      "recorded_utc": "2026-12-17T04:44:53.695048+00:00"
+    },
+    "latest_reconciliation": "User confirmed root owns rolling terminal receipts; existing collector PID25774 remains assigned. timing_definition completed block 2 and has no block 3 assignment."
+  },
+  "published_control_timing": {
+    "owner": "root",
+    "reviewer": "clock_benchmark",
+    "local_pid_at_check": 66821,
+    "session_at_check": 90007,
+    "source": "held-pair-section-32/timing/replay.py",
+    "protocol": "held-pair-section-32/timing/manifest.json",
+    "latest_completed_grade": "held-pair-section-32/postgrade/ARSE-250-coverage.json",
+    "next_action": "Use the closed ten-hour terminal accounting.",
+    "latest_independent_campaign_receipt": "historical-dec17-remote-long/terminal-audit.json",
+    "state": "complete",
+    "receipt": "held-pair-section-32/timing/summary.json",
+    "verification": "held-pair-section-32/timing/independent-bindings.json",
+    "receipt_sha256": "91c4a2696ba27a3b66d6d5806c47fa2b6b215a5fd8e364a6f287ee76b4600feb"
+  },
+  "previous_handoff_update_utc": "2026-12-17T15:03:44.899820+00:00",
+  "current_frozen_campaign": "historical-dec17-continuous/block-00003/freeze.json",
+  "latest_recovery": "historical-dec17-recovery-checks/recollect-20261217T161346-770205Z.json",
+  "current_action_inventory": "historical-dec17-recovery-checks/block-00003-readonly-observation-20261217T160959Z.json",
+  "rolling_closeout": {
+    "owner": "root",
+    "prerequisites": "Block 3 closing records from the existing archival collector",
+    "expected_receipts": [
+      "historical-dec17-continuous/block-00003/terminal-audit.json",
+      "historical-dec17-continuous/block-00003/verified-summary.json"
+    ],
+    "mathematical_purpose": "Keep terminal counts and any reported divisor attributable to the frozen inputs and recorded execution.",
+    "deadline_utc": "2026-12-17T17:47:28+00:00",
+    "collector_pid_at_check": 25774,
+    "direct_process_observation": "historical-dec17-recovery-checks/block-00003-latest-readonly-observation.json",
+    "separate_observer": "None identified or started.",
+    "provenance_cost_owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+    "timing_definition_assignment": "Block 2 complete; no block 3 assignment.",
+    "initial_provenance_check": {
+      "path": "historical-dec17-recovery-checks/block-00003-provenance-initial.json",
+      "sha256": "bdaa815acda59635a837462dbde22ea5df77d04aa93a3eb8710fab1e4c79b367",
+      "state": "prefix_verified",
+      "observed_utc": "2026-12-17T16:16:57.665559+00:00",
+      "scope": "Frozen archive and existing recorded assignments only; no new arithmetic worker and no terminal claim."
+    }
+  },
+  "previous_handoff_snapshot": {
+    "path": "historical-dec17-recovery-checks/imminent-actions-before-block3-reconciliation-20261217T161616Z.json",
+    "sha256": "6ada16681c29049da26219e049aea8cd248f836c22386740babeec6c322962f6"
+  },
+  "completed_block2_closeout": {
+    "owner": "theory collaborator /root/timing_definition",
+    "prerequisites": "Block 2 closing records mirrored by the existing collector",
+    "expected_receipt": "historical-dec17-continuous/block-00002/terminal-audit.json",
+    "mathematical_purpose": "Reconcile trial counts against the frozen inputs and verify any reported proper divisor.",
+    "deadline_utc": "2026-12-17T15:47:27+00:00",
+    "existing_auditor_session": 40759,
+    "existing_auditor_cell": "g445:51",
+    "collector_pid_at_check": 25774,
+    "direct_process_observation": "historical-dec17-recovery-checks/resumed-block-00002-observations.jsonl",
+    "state": "complete; one-time ledger audit reconciled, zero inputs with proper divisor",
+    "provenance_receipt": "historical-dec17-recovery-checks/block-00002-archival-closeout.json"
+  }
+}

@@ -1,0 +1,802 @@
+{
+  "files": [
+    {
+      "bytes": 2170,
+      "category": "checkpoint_metadata",
+      "relative_path": "CHECKPOINT_RECEIPT.json",
+      "sha256": "e2515d87823ac8fb93d5911bb281b9b2625a2ebbb83a663a88ef605d7c584754",
+      "status": "snapshot",
+      "title": "CHECKPOINT_RECEIPT.json"
+    },
+    {
+      "bytes": 17779,
+      "category": "checkpoint_metadata",
+      "relative_path": "INDEX.md",
+      "sha256": "a4cb0524fd85962c593fd3e5ed87815fed1b717b7441941409df34867f3dcbcf",
+      "status": "snapshot",
+      "title": "INDEX.md"
+    },
+    {
+      "bytes": 2688,
+      "category": "checkpoint_metadata",
+      "relative_path": "README.md",
+      "sha256": "7a3fc9a48d09e1a18e4fd06c1c3394b7c2be28f1634d3d18bf3d3bee797a292f",
+      "status": "snapshot",
+      "title": "README.md"
+    },
+    {
+      "bytes": 8871,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-block-provenance.py",
+      "sha256": "fbd7bca046b133f2db07fff2c07c4cb933b0f8e41193935721cd61068e9a22f8",
+      "status": "snapshot",
+      "title": "historical-block-provenance.py"
+    },
+    {
+      "bytes": 7203,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-cycle-source-archive.py",
+      "sha256": "1de307f6083d3142abb476be43b253dfc28f3a3818cb6a7b4dcaa5634e3e6c36",
+      "status": "snapshot",
+      "title": "historical-cycle-source-archive.py"
+    },
+    {
+      "bytes": 12072,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-cycle-terminal-report.py",
+      "sha256": "8fe9ec10564bd26a67d63362168b962038df76ea9f674be46a5e7007be09b748",
+      "status": "snapshot",
+      "title": "historical-cycle-terminal-report.py"
+    },
+    {
+      "bytes": 21181,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-benchmark-report.md",
+      "sha256": "c2dc4eebbc46faf85b65b0877d38998f607b10338e1dccdab39930d87a8e4665",
+      "status": "snapshot",
+      "title": "Historical factoring benchmark, 17 December 2026"
+    },
+    {
+      "bytes": 8617,
+      "category": "numbered_block_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/freeze.json",
+      "sha256": "68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3",
+      "status": "snapshot",
+      "title": "freeze.json"
+    },
+    {
+      "bytes": 315,
+      "category": "numbered_block_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/source-archive.json",
+      "sha256": "8e365406acdb4f547dfa0937bc686cfca72040b0bcd06511ad4828797f77d748",
+      "status": "snapshot",
+      "title": "source-archive.json"
+    },
+    {
+      "bytes": 3418,
+      "category": "closed_block_two",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/status.json",
+      "sha256": "cedd12605a6853c151405bb322e77748a17cd928fa129746b43ea03fb120f5d3",
+      "status": "snapshot",
+      "title": "status.json"
+    },
+    {
+      "bytes": 3418,
+      "category": "closed_block_two",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/summary.json",
+      "sha256": "cedd12605a6853c151405bb322e77748a17cd928fa129746b43ea03fb120f5d3",
+      "status": "snapshot",
+      "title": "summary.json"
+    },
+    {
+      "bytes": 456150,
+      "category": "closed_block_two",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/terminal-audit.json",
+      "sha256": "15e1750562a18deb70533fdcc41400c301a3f4468c3ed41378e00b234b836c0e",
+      "status": "snapshot",
+      "title": "terminal-audit.json"
+    },
+    {
+      "bytes": 3418,
+      "category": "closed_block_two",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00002/verified-summary.json",
+      "sha256": "cedd12605a6853c151405bb322e77748a17cd928fa129746b43ea03fb120f5d3",
+      "status": "snapshot",
+      "title": "verified-summary.json"
+    },
+    {
+      "bytes": 8685,
+      "category": "numbered_block_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00003/freeze.json",
+      "sha256": "8627b6e0187c45ef94d18ba96420552b74c1ab1e81d0080160b6d0078a65c4bd",
+      "status": "snapshot",
+      "title": "freeze.json"
+    },
+    {
+      "bytes": 315,
+      "category": "numbered_block_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/block-00003/source-archive.json",
+      "sha256": "a8c47d55f80e82a418afae70d03934003e5d4ba45420d567d8983f962931fb30",
+      "status": "snapshot",
+      "title": "source-archive.json"
+    },
+    {
+      "bytes": 228853,
+      "category": "frozen_numbered_block_source_archive",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/source-archives/block-00002-68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3.zip",
+      "sha256": "2aec4b9f41cf1af28881a98d01d69a2e34430cccd53f280e6afa5cb2ee792a3e",
+      "status": "snapshot",
+      "title": "block-00002-68326d6581069462629b5d9c0a2df1fba997f0664ba26788f33cd0c16d64dbc3.zip"
+    },
+    {
+      "bytes": 228950,
+      "category": "frozen_numbered_block_source_archive",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-continuous/source-archives/block-00003-8627b6e0187c45ef94d18ba96420552b74c1ab1e81d0080160b6d0078a65c4bd.zip",
+      "sha256": "10bd3b6d7044d22332edc04292dabb54a6b4a3e042f36e0563320fda56c85a5a",
+      "status": "snapshot",
+      "title": "block-00003-8627b6e0187c45ef94d18ba96420552b74c1ab1e81d0080160b6d0078a65c4bd.zip"
+    },
+    {
+      "bytes": 6594,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/benchmark-provenance-handoff.json",
+      "sha256": "2ee8cee53822c191d8550d56b68dc49a39b597c25014973373605299a1eab7ce",
+      "status": "snapshot",
+      "title": "benchmark-provenance-handoff.json"
+    },
+    {
+      "bytes": 1636,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00002-archival-closeout.json",
+      "sha256": "9df1637512631347625f2a26b89fccac12e3c575bbe7ec64c155ada59f35060a",
+      "status": "snapshot",
+      "title": "block-00002-archival-closeout.json"
+    },
+    {
+      "bytes": 6676,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00002-archival-input-inventory.md",
+      "sha256": "7e5b5fe9d3809baa65cd349bed4688626c745a8263485b0843b8f2c2a2d12853",
+      "status": "snapshot",
+      "title": "Block 2: archived inputs and candidate provenance"
+    },
+    {
+      "bytes": 3320,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00002-provenance-20261217T151755Z.json",
+      "sha256": "06adfd2488796f7035b9c565c3e80c7d4a0408a9a4d11e7e5b8ccbb829e91a3b",
+      "status": "snapshot",
+      "title": "block-00002-provenance-20261217T151755Z.json"
+    },
+    {
+      "bytes": 559,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00003-latest-readonly-observation.json",
+      "sha256": "68a8c1ac763ed3b5e6260c1aed30866ce749e63e1ed6d561186845766d9fc9f6",
+      "status": "snapshot",
+      "title": "block-00003-latest-readonly-observation.json"
+    },
+    {
+      "bytes": 3244,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00003-provenance-initial.json",
+      "sha256": "bdaa815acda59635a837462dbde22ea5df77d04aa93a3eb8710fab1e4c79b367",
+      "status": "snapshot",
+      "title": "block-00003-provenance-initial.json"
+    },
+    {
+      "bytes": 2309,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-00003-readonly-observation-20261217T160959Z.json",
+      "sha256": "bafcad5cedf8f51bf7dbbf8d66d60d263a7ae060131ce1572e98a90f0036ca79",
+      "status": "snapshot",
+      "title": "block-00003-readonly-observation-20261217T160959Z.json"
+    },
+    {
+      "bytes": 5152,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-provenance-fixture-grade.json",
+      "sha256": "41c64123bed0978c74fe7d5cb5294fa935decab1df141fdd28e159bfdc544515",
+      "status": "snapshot",
+      "title": "block-provenance-fixture-grade.json"
+    },
+    {
+      "bytes": 1527,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-source-archive-fixture.json",
+      "sha256": "dd5864dfd2f63b4b6a6d51c8bbb1b1b4acecae9deeced2b24fc6dc1ff68c3894",
+      "status": "snapshot",
+      "title": "block-source-archive-fixture.json"
+    },
+    {
+      "bytes": 1306,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/block-source-collector-grade.json",
+      "sha256": "7ab546a06ac9ed86428871ea9acc22cf2c1de46c28864961fb47f73b984ba5c5",
+      "status": "snapshot",
+      "title": "block-source-collector-grade.json"
+    },
+    {
+      "bytes": 9291,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/continuation-registry-fixtures.py",
+      "sha256": "ca383d5d60b5940cf4151a4593378925bf3a1229407eb6aed9a6d77b27049f5e",
+      "status": "snapshot",
+      "title": "continuation-registry-fixtures.py"
+    },
+    {
+      "bytes": 3545,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/continuation-registry-qa.json",
+      "sha256": "81cccc0dd03e790affdf43ca2e92f9b134dfd2cd8ef1d16cb9fc60d70005f401",
+      "status": "snapshot",
+      "title": "continuation-registry-qa.json"
+    },
+    {
+      "bytes": 3619,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/recollect-20261217T160819-761458Z.json",
+      "sha256": "d23c1927252ca8e80528758e3abbd2fd1667ae4b415d3bf54d79bf1b48a2d68c",
+      "status": "snapshot",
+      "title": "recollect-20261217T160819-761458Z.json"
+    },
+    {
+      "bytes": 57482,
+      "category": "latest_recovery_receipt",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/recollect-20261217T162512-553120Z.json",
+      "sha256": "8d5e697440e72c273a10fb855bbcdbde3af6787b58f54a05a4cd535c38ad9ed0",
+      "status": "snapshot",
+      "title": "recollect-20261217T162512-553120Z.json"
+    },
+    {
+      "bytes": 5495,
+      "category": "latest_recovery_receipt",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/recollect-20261217T163028-573304Z.json",
+      "sha256": "5bc40d30f89b2233cbe3510e3551212ad3fecb815155af2b61bada39cf23a0f8",
+      "status": "snapshot",
+      "title": "recollect-20261217T163028-573304Z.json"
+    },
+    {
+      "bytes": 3927,
+      "category": "recovery_provenance_and_qa",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-dec17-recovery-checks/remote-supervisor-signal-grade-20261217T162007Z.json",
+      "sha256": "d4217509048d3ae0ee9daeee6cc6a4ba105824b135c4dccadb609eac49f8687a",
+      "status": "snapshot",
+      "title": "remote-supervisor-signal-grade-20261217T162007Z.json"
+    },
+    {
+      "bytes": 10425,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-imminent-actions.json",
+      "sha256": "bc64d36601e0dd4793da8c1b282ba0a54be54d0315bac730aa64a70b98862e2a",
+      "status": "snapshot",
+      "title": "historical-imminent-actions.json"
+    },
+    {
+      "bytes": 2202,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-input-display-names.json",
+      "sha256": "8ce333a23f5c8e0875b2910269467264c14f9ee95f50772d565c4fedef1b0238",
+      "status": "snapshot",
+      "title": "historical-input-display-names.json"
+    },
+    {
+      "bytes": 19797,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-recollect.md",
+      "sha256": "d3197e6e67f3e378e4cb347c45cdb836aa41290b0915f7d1d24744abf8f0fd3a",
+      "status": "snapshot",
+      "title": "Recover the benchmark state after an interruption"
+    },
+    {
+      "bytes": 136806,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-recollect.py",
+      "sha256": "b752d7e10da5896b86d54fd7c06d241af17d73c49e3a6799b32f832c1c358926",
+      "status": "snapshot",
+      "title": "historical-recollect.py"
+    },
+    {
+      "bytes": 21986,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-section-continuation.py",
+      "sha256": "424f1c41867764f94a2ad31c87cd812644fba346a21b944ab93d31485b8a7a5d",
+      "status": "snapshot",
+      "title": "historical-section-continuation.py"
+    },
+    {
+      "bytes": 18330,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/historical-tensor-eligibility.md",
+      "sha256": "31acc5a010860c1f17631c25d6f3a59d3b2e686f42de52a67ee21b60e3311b45",
+      "status": "snapshot",
+      "title": "Square classes and exact grading for the historical tensor sections"
+    },
+    {
+      "bytes": 3157,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/linked-conditional-incidence-cyclic-check.json",
+      "sha256": "9ac564cc12f7430eb2b7254c384b68d58822e48174ad1c1591874d6f4837b1f2",
+      "status": "snapshot",
+      "title": "linked-conditional-incidence-cyclic-check.json"
+    },
+    {
+      "bytes": 2221,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/linked-conditional-incidence-cyclic-check.py",
+      "sha256": "c831cee642f8cbf60fab94a51afd6e19d22a7bc5f3f8999c974c66f3597f153d",
+      "status": "snapshot",
+      "title": "linked-conditional-incidence-cyclic-check.py"
+    },
+    {
+      "bytes": 2330,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/README.md",
+      "sha256": "7de6925cae8408d13070e244498e669158d32e82e1afbeeb89ddf47b3fd6ce2f",
+      "status": "snapshot",
+      "title": "Generated Small ARSE curve and section fixtures"
+    },
+    {
+      "bytes": 2356,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/cost-audit-preflight.json",
+      "sha256": "de0da6b86e3ee53302712da452892c217228f205a0bab7ad6b60a993a0046b42",
+      "status": "snapshot",
+      "title": "cost-audit-preflight.json"
+    },
+    {
+      "bytes": 7067,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/generate.py",
+      "sha256": "3e9548d861af8b09f2e166dc11e098694d4d9e4316c4eb5d265ef317cf9d18a4",
+      "status": "snapshot",
+      "title": "generate.py"
+    },
+    {
+      "bytes": 734,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/generation-receipt.json",
+      "sha256": "758af1cc10238114b246cc1af5782e4624509cdd29d16cd577b335103bb5ce0f",
+      "status": "snapshot",
+      "title": "generation-receipt.json"
+    },
+    {
+      "bytes": 21594,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/grade-results.py",
+      "sha256": "0a74cf553990b337b6506b44c2bcde605eb33fae19533c073500160e0b0446de",
+      "status": "snapshot",
+      "title": "grade-results.py"
+    },
+    {
+      "bytes": 2570,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/independent-cost-analysis.md",
+      "sha256": "22836478800f215fe1cce31300378dba15abc5d5408f8d6cbb27c593e8f36ca2",
+      "status": "snapshot",
+      "title": "Independent cost audit of the generated-input pilot"
+    },
+    {
+      "bytes": 6406,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/independent-cost-grade.json",
+      "sha256": "a2ff27014914e008932a37d615e598995dba70f5ea28e44afc2f13756e98b4a7",
+      "status": "snapshot",
+      "title": "independent-cost-grade.json"
+    },
+    {
+      "bytes": 553,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-calibration.json",
+      "sha256": "810c5b7e4806523a4648c4e04158dc881e0df85fbd771a70d715edc0eb387248",
+      "status": "snapshot",
+      "title": "pilot-calibration.json"
+    },
+    {
+      "bytes": 4266,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-execution-observation.json",
+      "sha256": "0ad0bcdee3e322d5fe425afb06636f999431ec05d8ddbcc694fb0579b7a118eb",
+      "status": "snapshot",
+      "title": "pilot-execution-observation.json"
+    },
+    {
+      "bytes": 6983,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-freeze.json",
+      "sha256": "366c4f165a8164c428d1ec0a957d26a59ccaca268353676a95b775337e957d7f",
+      "status": "snapshot",
+      "title": "pilot-freeze.json"
+    },
+    {
+      "bytes": 50293,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-independent-grade.json",
+      "sha256": "c451c3719c5588025c14543fc865ed33899635ea25d039ab6d8bb6aacba02acd",
+      "status": "snapshot",
+      "title": "pilot-independent-grade.json"
+    },
+    {
+      "bytes": 579141,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-rows.jsonl",
+      "sha256": "906a4a7b73f30a375e4c04e921ef6a6f2f6c2b76d0afc2b0a5477f324e2a1756",
+      "status": "snapshot",
+      "title": "pilot-rows.jsonl"
+    },
+    {
+      "bytes": 1321,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/pilot-summary.json",
+      "sha256": "d94e79a8c51f41996ed0f3aec5d2ba7ff2472515569602d4b0ae442f63ee7865",
+      "status": "snapshot",
+      "title": "pilot-summary.json"
+    },
+    {
+      "bytes": 3655,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/public-inputs.json",
+      "sha256": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+      "status": "snapshot",
+      "title": "public-inputs.json"
+    },
+    {
+      "bytes": 2292,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/README.md",
+      "sha256": "d337776f0dff643d479c98bc5e25bf25c2fff25c3e891b0099e0903db532aadf",
+      "status": "snapshot",
+      "title": "Two-hour generated-input continuation"
+    },
+    {
+      "bytes": 12886,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle.tar.gz",
+      "sha256": "024a267091b14cb2f57d985c2b6ea41ec560cc7712f2d3dfd9c59f6637868ffc",
+      "status": "snapshot",
+      "title": "bundle.tar.gz"
+    },
+    {
+      "bytes": 915,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/bundle-manifest.json",
+      "sha256": "38acad5a46bc76e6099743693e777a79d24d4554b94c8dbe8363e6eb8500061f",
+      "status": "snapshot",
+      "title": "bundle-manifest.json"
+    },
+    {
+      "bytes": 3655,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/run/public-inputs.json",
+      "sha256": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+      "status": "snapshot",
+      "title": "public-inputs.json"
+    },
+    {
+      "bytes": 14630,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/run/run-pilot.py",
+      "sha256": "c889b68295823835bc2339de24c551303310496410b19f182112900397c34108",
+      "status": "snapshot",
+      "title": "run-pilot.py"
+    },
+    {
+      "bytes": 5641,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/supervise.py",
+      "sha256": "2e4a06668cfc72ae2e49e735218b463599ed52996d0ece4fc4b46031c8160cea",
+      "status": "snapshot",
+      "title": "supervise.py"
+    },
+    {
+      "bytes": 10095,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/torsor-coordinate-jump.py",
+      "sha256": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+      "status": "snapshot",
+      "title": "torsor-coordinate-jump.py"
+    },
+    {
+      "bytes": 3489,
+      "category": "frozen_continuation_bundle",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/bundle/torsor-coordinate-walk.py",
+      "sha256": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369",
+      "status": "snapshot",
+      "title": "torsor-coordinate-walk.py"
+    },
+    {
+      "bytes": 21914,
+      "category": "unexecuted_collector_draft",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collect-next.py",
+      "sha256": "07ea2d1da6fa893d8fa62f64742b7809f73ff02c74715c71d3cbb8123c65b834",
+      "status": "snapshot",
+      "title": "Unexecuted collector draft: collect-next.py"
+    },
+    {
+      "bytes": 21764,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collect.py",
+      "sha256": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+      "status": "snapshot",
+      "title": "collect.py"
+    },
+    {
+      "bytes": 547,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collector-launch.json",
+      "sha256": "6dcaa3b981f05ac045a96c8f657e707fac4be4aa05e49ef69561d57c6b51c190",
+      "status": "snapshot",
+      "title": "collector-launch.json"
+    },
+    {
+      "bytes": 955,
+      "category": "unexecuted_collector_draft",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collector-qa-next.json",
+      "sha256": "003da6678a61ef6ea51a3ebf84d5ac886df35685eb8d274db9f7d660c6a435b8",
+      "status": "snapshot",
+      "title": "Unexecuted collector draft: collector-qa-next.json"
+    },
+    {
+      "bytes": 699,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collector-qa.json",
+      "sha256": "95b2fcbe487ed8d63eedca357cd166ba77912bd1716d73a35a8bb0242c506353",
+      "status": "snapshot",
+      "title": "collector-qa.json"
+    },
+    {
+      "bytes": 1323,
+      "category": "continuation_snapshot_anchor",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/collector-state.json",
+      "sha256": "241ba061720c8d49f60093ec7ef7cddbf66ed95e3691b221a68258fdeec8e14a",
+      "status": "snapshot",
+      "title": "collector-state.json"
+    },
+    {
+      "bytes": 1423,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/continuation-plan.json",
+      "sha256": "29ebde7c22113e29fc2cafd5fc3f42f2bf2431b3996d65ef7c687134a47e9165",
+      "status": "snapshot",
+      "title": "continuation-plan.json"
+    },
+    {
+      "bytes": 3180,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deploy.py",
+      "sha256": "2d6931316b35744f38998b330e01ac89c1c2e0ca1ca2be38ed5abced073f4e41",
+      "status": "snapshot",
+      "title": "deploy.py"
+    },
+    {
+      "bytes": 529,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deployment-attempt.json",
+      "sha256": "b2ac131c3c29c213bf7a7fa96449498724f18ddcace3c7db25e85539532884c7",
+      "status": "snapshot",
+      "title": "deployment-attempt.json"
+    },
+    {
+      "bytes": 898,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deployment-protocol.json",
+      "sha256": "5ebc92a88da64f3365a05cd91d05b1388a674ad0477f4f116c15e9e112089179",
+      "status": "snapshot",
+      "title": "deployment-protocol.json"
+    },
+    {
+      "bytes": 2379,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deployment-source-review.json",
+      "sha256": "027fe70642c7ac0549d20ff395af378f74c10df052d1c6d00a1f9778ab298732",
+      "status": "snapshot",
+      "title": "deployment-source-review.json"
+    },
+    {
+      "bytes": 816,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/deployment.json",
+      "sha256": "4d6157ca656e23c5875399898b90d1107ac2354d5bffa6c41aa4d2cbd3eacd6f",
+      "status": "snapshot",
+      "title": "deployment.json"
+    },
+    {
+      "bytes": 4861,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/execution-handoff.json",
+      "sha256": "5a32d5e0928894694cd6a31b1da60fe0c4f757e65778859cb7770dd5eaabcb44",
+      "status": "snapshot",
+      "title": "execution-handoff.json"
+    },
+    {
+      "bytes": 25972,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/grade-results.py",
+      "sha256": "a3e6c368993d8a839f8970720f82d83d0ec2c41b6f4ed58e4687868db52372f9",
+      "status": "snapshot",
+      "title": "grade-results.py"
+    },
+    {
+      "bytes": 1080,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/grader-preparation.json",
+      "sha256": "382da051d6a90cff3ce073285f15b386bfc23908cd86d174273398fe5fd739c7",
+      "status": "snapshot",
+      "title": "grader-preparation.json"
+    },
+    {
+      "bytes": 8433,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/grader-source.diff",
+      "sha256": "f598766e2c2a9f29a646a8d8c233792fedcfd5ddf2747de68fb0ad9b3438e923",
+      "status": "snapshot",
+      "title": "grader-source.diff"
+    },
+    {
+      "bytes": 762,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/independent-collector-binding.json",
+      "sha256": "e1727c0ea75c1c60163c28961bcab22205ef9d27264ef8813f4d2dd4602965c3",
+      "status": "snapshot",
+      "title": "independent-collector-binding.json"
+    },
+    {
+      "bytes": 4350,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/independent-frozen-bundle-grade.json",
+      "sha256": "3b0d96aebd0f14c0022de3a7457d9f419cd6fee093a25b3b8904db9fe4d5a047",
+      "status": "snapshot",
+      "title": "independent-frozen-bundle-grade.json"
+    },
+    {
+      "bytes": 1919,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/independent-initial-execution-audit.json",
+      "sha256": "2d26ab754a5bc2255e127e07c7c7b58072dd7433b0f57137760da1d3dab87b00",
+      "status": "snapshot",
+      "title": "independent-initial-execution-audit.json"
+    },
+    {
+      "bytes": 4977,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/independent-provenance-preflight.json",
+      "sha256": "e540af8560cfea39fbcf736a3692e4b5d3302961e853b57e66288077ea42d215",
+      "status": "snapshot",
+      "title": "independent-provenance-preflight.json"
+    },
+    {
+      "bytes": 22943,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/initial-remote-observation.json",
+      "sha256": "e0c4dc0f7c1b26b6d37d47b233c26a3e77ef55be70d0aec8e2ad8c56c30f281e",
+      "status": "snapshot",
+      "title": "initial-remote-observation.json"
+    },
+    {
+      "bytes": 536,
+      "category": "continuation_partial_mirror",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/execution-launch.json",
+      "sha256": "9cae8bb16f14f9712bc06deb9bb299980fed355434ead162c83074d2f09566fc",
+      "status": "snapshot",
+      "title": "execution-launch.json"
+    },
+    {
+      "bytes": 523,
+      "category": "continuation_partial_mirror",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/pilot-calibration.json",
+      "sha256": "edb15b960a17aecaed7b49fb77db8070d2b00ff325116f1faee39cbe0eb36051",
+      "status": "snapshot",
+      "title": "pilot-calibration.json"
+    },
+    {
+      "bytes": 15986,
+      "category": "continuation_partial_mirror",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/pilot-freeze.json",
+      "sha256": "94c28e4b0bf0daed5fa98b37a7a07e54abe4ecf9c79e8eb774583dc9aeb38d27",
+      "status": "snapshot",
+      "title": "pilot-freeze.json"
+    },
+    {
+      "bytes": 4398310,
+      "category": "continuation_committed_partial_rows",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/pilot-rows.jsonl",
+      "sha256": "816aed87db7cc9bf49938477cd864dce944f4fc5e16db8f6f879f3e263833578",
+      "status": "snapshot",
+      "title": "pilot-rows.jsonl"
+    },
+    {
+      "bytes": 266,
+      "category": "continuation_partial_mirror",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/mirror/run/supervisor-status.json",
+      "sha256": "06f80bff4b109dc2ff3245e9c5744693621b8f43bba694df447d8a8248b15d46",
+      "status": "snapshot",
+      "title": "supervisor-status.json"
+    },
+    {
+      "bytes": 2999,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/remote-bootstrap.py",
+      "sha256": "4bb51ef0d3e2735c8411587f7b5269caca4c0f337f309a9fd6d284c14320db1c",
+      "status": "snapshot",
+      "title": "remote-bootstrap.py"
+    },
+    {
+      "bytes": 3056,
+      "category": "continuation_public_provenance",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/remote-continuation-20261217T161140Z/source.diff",
+      "sha256": "c490e3927f78818c25f44ed37d630e601e530bdbbffb3867f227f823fa7d1bc0",
+      "status": "snapshot",
+      "title": "source.diff"
+    },
+    {
+      "bytes": 14383,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/run-pilot.py",
+      "sha256": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80",
+      "status": "snapshot",
+      "title": "run-pilot.py"
+    },
+    {
+      "bytes": 3087,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/section-algebra-checks.json",
+      "sha256": "d9cb639891e2e182f145af2c429f715caf2d3331d90e2d5a3fcb8fbc5dd3a1d8",
+      "status": "snapshot",
+      "title": "section-algebra-checks.json"
+    },
+    {
+      "bytes": 3340,
+      "category": "completed_generated_pilot",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/work-handoff.json",
+      "sha256": "14b46e8fd78aed4c018a6f864253c948895743dbede8801448007de307ec2796",
+      "status": "snapshot",
+      "title": "work-handoff.json"
+    },
+    {
+      "bytes": 10095,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/torsor-coordinate-jump.py",
+      "sha256": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+      "status": "snapshot",
+      "title": "torsor-coordinate-jump.py"
+    },
+    {
+      "bytes": 27591,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/torsor-coordinate-walk.md",
+      "sha256": "fda5f4ad94a7ec85f53cfd2eaea4631dc8a217afd9028e71a14718cdbbc2afb8",
+      "status": "snapshot",
+      "title": "A genus-one torsor meeting the factor hyperbola"
+    },
+    {
+      "bytes": 3489,
+      "category": "recovery_and_public_sources",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/torsor-coordinate-walk.py",
+      "sha256": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369",
+      "status": "snapshot",
+      "title": "torsor-coordinate-walk.py"
+    },
+    {
+      "bytes": 10366,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/torsor-linked-twist-self-bsgs.md",
+      "sha256": "9ca08c214f6583d49f99f1aae5a619b8d69116b21d8e4a3407f1286a18820966",
+      "status": "snapshot",
+      "title": "Single-point order searches on the conic-selected torsor and twist"
+    },
+    {
+      "bytes": 7785,
+      "category": "research_discussion",
+      "relative_path": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/torsor-tensor-bilinear-results.md",
+      "sha256": "ec21658413e94e723dce9faf1227a07edeed9caf81be2717898665d97d3a50c0",
+      "status": "snapshot",
+      "title": "Independent torsors and a bilinear abscissa section"
+    }
+  ],
+  "frozen_at_utc": "2026-12-17T16:33:50.053187+00:00",
+  "local_markdown_references": [],
+  "new_source_bytes": 6721117,
+  "previous_snapshot": null,
+  "publisher": "manual-research-checkpoint-v1",
+  "title": "Tensor/torsor public benchmark checkpoint \u2014 17 December 2026"
+}

@@ -1,0 +1,51 @@
+--- verified-local-runner
++++ remote-continuation-runner
+@@ -16,8 +16,11 @@
+ NAMES = ("generated-arse-16-01", "generated-arse-16-02", "generated-arse-50-01",
+          "generated-arse-50-02", "generated-arse-100-01")
+ A_VALUES = (1, 2, 3, 5)
+-SEEDS = tuple(range(8))
++SEEDS = tuple(range(4, 1028))
+ BOUNDS = (255, 2047, 8191)
++RUN_NAMES = NAMES[2:]
++WALL_BUDGET_SECONDS = 7200
++PLANNED_CELLS = len(RUN_NAMES)*len(SEEDS)*len(A_VALUES)*len(BOUNDS)
+ METHODS = ("axis_u_zero", "axis_v_zero", "scalar_infinity", "return", "shift_2",
+            "shift_3", "quadratic_0", "quadratic_1", "control_R", "control_R_square",
+            "control_R_return_product", "control_Q0_square")
+@@ -152,14 +155,15 @@
+         "name": inputs[0]["name"], "input_sha256": inputs[0]["n_sha256"],
+         "seed": 0, "a": 1, "scalars": [1, 3], "checks_passed": True,
+         "source_sha256": hashes})
++    inputs = [item for item in inputs if item["name"] in RUN_NAMES]
+     freeze = {"schema": "synthetic-paired-sections-v1", "created_utc": utc(),
+               "public_manifest_sha256": PUBLIC_HASH, "source_sha256": hashes,
+               "calibration_sha256": digest(HERE/"pilot-calibration.json"),
+-              "input_names": list(NAMES), "seeds": list(SEEDS), "a_values": list(A_VALUES),
++              "input_names": list(RUN_NAMES), "seeds": list(SEEDS), "a_values": list(A_VALUES),
+               "bounds": list(BOUNDS), "methods": list(METHODS),
+               "clocks": {str(k): {"decimal": str(v), "bits": v.bit_length(),
+                          "sha256": sha256(str(v).encode()).hexdigest()} for k, v in clocks.items()},
+-              "planned_cells": 480, "wall_budget_seconds": 300,
++              "planned_cells": PLANNED_CELLS, "wall_budget_seconds": WALL_BUDGET_SECONDS,
+               "order": "seed, a, input manifest order; each curve completes all ascending bounds",
+               "deadline_check": "between complete three-bound curve groups", "stop_on_hit": False,
+               "shared_origin": "same b,d,u0,v0 for all a at each input and seed",
+@@ -180,7 +184,7 @@
+             for seed in SEEDS:
+                 for a in A_VALUES:
+                     for item in inputs:
+-                        if monotonic()-start_wall >= 300:
++                        if monotonic()-start_wall >= WALL_BUDGET_SECONDS:
+                             state = "wall_budget"
+                             break
+                         n = int(item["n"])
+@@ -253,7 +257,7 @@
+     if not unchanged:
+         state = "source_changed"
+     summary = {"schema": freeze["schema"], "state": state, "started_utc": started,
+-               "finished_utc": utc(), "planned_cells": 480, "counts": dict(counts),
++               "finished_utc": utc(), "planned_cells": PLANNED_CELLS, "counts": dict(counts),
+                "wall_seconds": monotonic()-start_wall, "total_process_cpu_s": process_time()-start_cpu,
+                "sum_cell_compute_cpu_s": charged,
+                "distinct_inputs_by_witness_class_and_method": {k: sorted(v) for k, v in sorted(hits.items())},

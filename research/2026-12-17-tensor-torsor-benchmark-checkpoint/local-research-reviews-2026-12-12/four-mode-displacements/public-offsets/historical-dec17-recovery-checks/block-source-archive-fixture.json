@@ -1,0 +1,32 @@
+{
+  "as_of_utc": "2026-12-17T02:47:51+00:00",
+  "scope": "isolated archive fixture with actual four comparison sources, both QA receipts and reference dispatcher; ECM and GMP binary entries use inert fixture bytes",
+  "script_sha256": "1de307f6083d3142abb476be43b253dfc28f3a3818cb6a7b4dcaa5634e3e6c36",
+  "release_sha256": "1fb4549530c585eb1fbcfd285d022c31eed035f84e85a20be3a73452ee07107c",
+  "snapshot": "registered-section-releases/c086e26753b9f3f49c78746a4399b55da9484c4ae3e76e93a4d350a396f1cbf2",
+  "registered": {
+    "block": 22,
+    "archive": "block-00022-1785742f57716b067e9fab5ab4a71fb20d70571aafb9190bc654f259f92139fd.zip",
+    "freeze_sha256": "1785742f57716b067e9fab5ab4a71fb20d70571aafb9190bc654f259f92139fd",
+    "archive_sha256": "2ceb8f216f987f833d6edaeec9d2ef501f5f75392a0c7df6164676cd1d1bf599",
+    "verified_members": 11
+  },
+  "legacy": {
+    "block": 22,
+    "archive": "block-00022-c9cca9d48775a2a008fa8b463aa131b301c34f37a32bfb33224c705a74c5dbd7.zip",
+    "freeze_sha256": "c9cca9d48775a2a008fa8b463aa131b301c34f37a32bfb33224c705a74c5dbd7",
+    "archive_sha256": "efa48245cf5070979980ee91b814aad21cc177a4dd411e425195e06a3b184798",
+    "verified_members": 8
+  },
+  "mirror_json_reformatted": true,
+  "idempotent_store": true,
+  "stored_archive_read_only": true,
+  "rejected": [
+    "missing validation member",
+    "stale imported validation bytes",
+    "extra uncommitted database member",
+    "mismatched mirror freeze",
+    "different dispatcher bytes",
+    "stale source-side validation bytes"
+  ]
+}

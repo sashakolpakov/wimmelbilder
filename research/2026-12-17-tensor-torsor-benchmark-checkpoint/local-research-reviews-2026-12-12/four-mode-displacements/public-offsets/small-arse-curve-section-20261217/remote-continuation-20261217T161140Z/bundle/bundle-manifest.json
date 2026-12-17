@@ -1,0 +1,19 @@
+{
+  "arithmetic": "Unchanged from independently graded pilot; runner configuration diff in source.diff",
+  "created_utc": "2026-12-17T16:20:00.801556+00:00",
+  "files": {
+    "run/public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+    "run/run-pilot.py": "c889b68295823835bc2339de24c551303310496410b19f182112900397c34108",
+    "supervise.py": "2e4a06668cfc72ae2e49e735218b463599ed52996d0ece4fc4b46031c8160cea",
+    "torsor-coordinate-jump.py": "1773017a1d1990d9522c8305152b31c2a2a44b4c17eb19bb9c3528a6b83d4b79",
+    "torsor-coordinate-walk.py": "6efcaa23b7bcb928b95af99212369f266332527e6bc73cab1d3815567bb0e369"
+  },
+  "owner": "/root",
+  "requested_nice": 10,
+  "schema": "generated-section-bundle-v1",
+  "soft_budget_seconds": 7200,
+  "supervisor_poll_seconds": 10,
+  "supervisor_termination_threshold_seconds": 7320,
+  "termination_grace_seconds": 30,
+  "worker_count": 1
+}

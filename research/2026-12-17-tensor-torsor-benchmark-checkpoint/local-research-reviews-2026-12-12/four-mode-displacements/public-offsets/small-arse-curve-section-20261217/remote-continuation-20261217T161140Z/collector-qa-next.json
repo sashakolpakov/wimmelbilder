@@ -1,0 +1,23 @@
+{
+  "case_count": 11,
+  "cases": [
+    "partial_live_row_withheld",
+    "terminal_log_gate",
+    "output_whitelist",
+    "append_restart_prefix",
+    "changed_prefix_rejected",
+    "shortened_prefix_rejected",
+    "symlink_rejected",
+    "terminal_hashes_verified",
+    "bad_terminal_hash_rejected",
+    "terminal_partial_row_retains_complete_prefix_and_fails",
+    "terminal_missing_launch_fails_explicitly"
+  ],
+  "collector_sha256": "07ea2d1da6fa893d8fa62f64742b7809f73ff02c74715c71d3cbb8123c65b834",
+  "last_change": "Missing-launch terminal branch only; tested independently after the ten-case fixture.",
+  "prior_ten_case_source_sha256": "2d6732c4e5cd29ba2d0f0935abf22555b5701c98e6a5eea8b89c5f2a64ffb4b8",
+  "schema": "read-only-collector-inert-fixture-v1",
+  "scope": "Inert temporary local files only; no SSH, configuration access, saved generation factors or arithmetic worker",
+  "state": "passed",
+  "utc": "2026-12-17T16:22:12.092907+00:00"
+}

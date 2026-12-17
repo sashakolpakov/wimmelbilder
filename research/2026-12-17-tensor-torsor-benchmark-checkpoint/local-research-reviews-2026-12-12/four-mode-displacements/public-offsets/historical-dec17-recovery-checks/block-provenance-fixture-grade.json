@@ -1,0 +1,184 @@
+{
+  "cases": [
+    {
+      "case": "live_prefix",
+      "outcome": "prefix_verified",
+      "passed": true
+    },
+    {
+      "case": "registered_live_prefix",
+      "outcome": "awaiting_terminal_receipt",
+      "passed": true
+    },
+    {
+      "case": "wrong_seed",
+      "error": "input/seed assignment differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_input",
+      "error": "input/seed assignment differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "missing_ordinal",
+      "error": "missing or unknown assignment",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_backend",
+      "error": "tensor backend differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_bound",
+      "error": "tensor bound differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_sigma",
+      "error": "ECM sigma differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_cm_model",
+      "error": "CM model differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "archive_digest_mutation",
+      "error": "archive digest differs",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "archived_source_mutation",
+      "error": "SHA-256 mismatch for historical-continuous.py",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "summary_without_terminal",
+      "outcome": "awaiting_terminal_receipt",
+      "passed": true
+    },
+    {
+      "case": "mislabeled_terminal_counts",
+      "outcome": "awaiting_mirror",
+      "passed": true
+    },
+    {
+      "case": "terminal_running_row",
+      "error": "unexpected block 2 terminal state",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "terminal_missing_worker_keys",
+      "error": "unexpected block 2 terminal state",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "terminal_wrong_deadline",
+      "error": "block 2 terminal clock differs from freeze",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "terminal_wrong_start",
+      "error": "block 2 terminal clock differs from freeze",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "winner_before_row",
+      "outcome": "candidate_readback_due",
+      "passed": true
+    },
+    {
+      "case": "wrong_winner_block",
+      "error": "winner block or method differs from freeze",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_winner_kind",
+      "error": "winner block or method differs from freeze",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "wrong_winner_input",
+      "error": "winner input differs from freeze",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "synthetic_bound_winner",
+      "outcome": "candidate_readback_due",
+      "passed": true
+    },
+    {
+      "case": "bound_winner_wrong_seed",
+      "error": "winner does not bind to unique discovery row",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "winner_wrong_division",
+      "error": "winner division records differ",
+      "outcome": "rejected",
+      "passed": true
+    },
+    {
+      "case": "checkpointed_terminal",
+      "passed": true
+    },
+    {
+      "case": "stale_terminal_with_live_WAL",
+      "outcome": "awaiting_mirror",
+      "passed": true
+    },
+    {
+      "case": "live_WAL_is_read",
+      "outcome": "input/seed assignment differs",
+      "passed": true
+    }
+  ],
+  "copied_rows": [
+    {
+      "kind": "tensor",
+      "ordinal": 0,
+      "payload_sha256": "f26b76e184b1781be384edec5fbb5a65110659395d41e87eca60b63ef5048eba"
+    },
+    {
+      "kind": "ecm",
+      "ordinal": 0,
+      "payload_sha256": "f52f360699facc93333ad18a0a57dc10bccdad92f6b235f7b2a36b65fc88578c"
+    },
+    {
+      "kind": "cm",
+      "ordinal": 0,
+      "payload_sha256": "aff38ea782e8e014cfad6226c282cc6e4097de14c5d35d64e107a673f8a766e5"
+    }
+  ],
+  "original_archive_sha256": "2aec4b9f41cf1af28881a98d01d69a2e34430cccd53f280e6afa5cb2ee792a3e",
+  "passed": true,
+  "schema": 1,
+  "scope": "Three ordinal-zero rows copied to a temporary SQLite database. Synthetic winner uses an already published ARSE-110 divisor solely to test receipt binding; no arithmetic discovery claim. No live ledger writes, workers, searches or remote changes. Tests cover deterministic mutations and one held-open WAL writer, not all possible concurrent filesystem races.",
+  "sources": {
+    "historical-block-provenance.py": "fbd7bca046b133f2db07fff2c07c4cb933b0f8e41193935721cd61068e9a22f8",
+    "historical-cycle-source-archive.py": "1de307f6083d3142abb476be43b253dfc28f3a3818cb6a7b4dcaa5634e3e6c36",
+    "historical-cycle-terminal-report.py": "8fe9ec10564bd26a67d63362168b962038df76ea9f674be46a5e7007be09b748",
+    "historical-recollect.py": "41c815e74f1d146418e10de1427eede2cc27de999a72d769913f96f82d81311c"
+  },
+  "utc": "2026-12-17T15:18:42.755307+00:00"
+}

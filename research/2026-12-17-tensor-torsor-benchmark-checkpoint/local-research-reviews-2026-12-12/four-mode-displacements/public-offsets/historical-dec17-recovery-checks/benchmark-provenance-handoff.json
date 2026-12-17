@@ -1,0 +1,118 @@
+{
+  "owner": "benchmark thread 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "assigned_by": "theory thread 01a24e91-f095-7901-9bcd-6ce96cb22e5d",
+  "updated_utc": "2026-12-17T15:49:35.100793+00:00",
+  "previous_goal_turn": {
+    "classification": "verified wait",
+    "evidence": "Direct SSH process observation and wait on existing active auditor; no completed record was inferred from a timeout."
+  },
+  "recovery": "historical-dec17-recovery-checks/recollect-20261217T152101-762575Z.json",
+  "completed_action": {
+    "purpose": "Verify frozen source commitments and recorded input/seed/parameter mappings before assessing any split claim.",
+    "receipt": "historical-dec17-recovery-checks/block-00002-provenance-20261217T151755Z.json",
+    "sha256": "06adfd2488796f7035b9c565c3e80c7d4a0408a9a4d11e7e5b8ccbb829e91a3b"
+  },
+  "pending_actions": [
+    {
+      "owner": "timing_definition under theory thread",
+      "purpose": "Reconcile terminal ledger and verify proper divisors by exact division.",
+      "prerequisites": [
+        "Block 2 closes and terminal records arrive"
+      ],
+      "expected_receipt": "historical-dec17-continuous/block-00002/terminal-audit.json",
+      "resume": "Existing auditor session 40759 / cell g445:51; do not duplicate or restart."
+    },
+    {
+      "owner": "peer thread 01a28482-713c-7860-be00-ad18db0dd015",
+      "purpose": "Observe existing worker progress and reconcile scheduled reminder delivery.",
+      "prerequisites": [
+        "Live existing remote process and shared LaunchAgent schedule"
+      ],
+      "resume": "Existing observer session 93109 and org.sashakolpakov.rumor.peer-check; no new schedule."
+    }
+  ],
+  "deadline_utc": "2026-12-17T15:47:27+00:00",
+  "live_handles_observed": [
+    "SSH supervisor 36076 and its worker tree at 15:11 UTC",
+    "Local collector PID 25774 at 15:14 UTC"
+  ],
+  "status": "Block 2 archival assignment closed without a claim; broader research goal remains active.",
+  "post_change_recovery": "historical-dec17-recovery-checks/recollect-20261217T151741-806003Z.json",
+  "peer_checkin": {
+    "acknowledged_by": "01a28482-713c-7860-be00-ad18db0dd015",
+    "result": "No interruption; existing shared schedule delivery passed live at 15:14:20 UTC."
+  },
+  "theory_handoff": {
+    "owner": "peer thread 01a28482-713c-7860-be00-ad18db0dd015 / section_identity_audit",
+    "state": "accepted",
+    "purpose": "Check duplication and twist-character identities, exact local incidence count, and class-conditioned ratio incidence assumptions.",
+    "sources": [
+      "historical-tensor-eligibility.md",
+      "torsor-tensor-bilinear-results.md"
+    ],
+    "constraint": "Existing remote benchmark parameters remain unchanged."
+  },
+  "qa": {
+    "receipt": "historical-dec17-recovery-checks/block-provenance-fixture-grade.json",
+    "sha256": "41c64123bed0978c74fe7d5cb5294fa935decab1df141fdd28e159bfdc544515",
+    "passed_cases": 27,
+    "scope": "Three ordinal-zero rows copied to a temporary SQLite database. Synthetic winner uses an already published ARSE-110 divisor solely to test receipt binding; no arithmetic discovery claim. No live ledger writes, workers, searches or remote changes. Tests cover deterministic mutations and one held-open WAL writer, not all possible concurrent filesystem races."
+  },
+  "current_assignment": {
+    "scope": "Archival provenance only, conditional on a block 2 closing split claim",
+    "requested_evidence": [
+      "Exact public input bound to frozen manifest",
+      "Auxiliary data supplied to the run, distinguished from derived values",
+      "First archived record containing the divisor",
+      "Citations and explicit missing evidence"
+    ],
+    "excluded_ownership": "Independent auditor owns ledger totals, cohort identification and exact divisor/cofactor multiplication.",
+    "missing_now": [],
+    "latest_live_check": "Direct SSH supervisor 36076 live at 15:21 UTC, 18 tensor/6 ECM/4 CM active, no hit in status.",
+    "auxiliary_inventory": "historical-dec17-recovery-checks/block-00002-archival-input-inventory.md",
+    "first_record_rule": "Source prescribes commit of hit payload in trials.sqlite3 before reference verification and winner.json. This is not independent proof of earliest surviving archival timestamp; inspect retained record chronology if a claim arrives.",
+    "state": "closed_without_split_claim",
+    "closeout": "historical-dec17-recovery-checks/block-00002-archival-closeout.json",
+    "closeout_sha256": "9df1637512631347625f2a26b89fccac12e3c575bbe7ec64c155ada59f35060a"
+  },
+  "latest_verified_wait": "historical-dec17-recovery-checks/block-00002-archival-wait-20261217T152106Z.json",
+  "peer_reconciliation": {
+    "utc": "2026-12-17T15:21:26+00:00",
+    "owner": "theory peer /root/timing_definition",
+    "confirmed_live_handle": "session 40759 / cell g445:51",
+    "pending": [
+      "verified-summary.json",
+      "terminal-audit.json"
+    ],
+    "deadline": "2026-12-17T15:47:27+00:00"
+  },
+  "latest_wait": {
+    "classification": "verified wait",
+    "remote_process_observation": "Thu Dec 17 15:24:06 UTC 2026\n    PID                  STARTED     ELAPSED     TIME STAT\n  36076 Thu Dec 17 02:47:54 2026    12:36:11 00:07:28 Ssl",
+    "remote_status_utc": "2026-12-17T15:23:57+00:00",
+    "remote_state": "running",
+    "deadline": "2026-12-17T15:47:27+00:00",
+    "auditor_thread": "01a28252-2e0c-7f21-a835-baf46f5f75dc",
+    "auditor_wait_result": "Two successive 55-second waits returned the same auditor turn in progress.",
+    "local_status_utc": "2026-12-17T15:26:27+00:00",
+    "closing_files_present": []
+  },
+  "completed_actions": [
+    {
+      "owner": "current benchmark thread",
+      "purpose": "Identify the claimed split input, supplied auxiliary data and earliest archived divisor record.",
+      "prerequisites": [
+        "A split claim in the block 2 closing receipt"
+      ],
+      "expected_receipts": [
+        "Archival provenance finding with record citations and missing-evidence list"
+      ],
+      "resume": "Read frozen manifest, pre-result records, original discovery row and any archived replay output. Report absent evidence explicitly. This assignment does not initiate new searches or replay computations.",
+      "state": "closed_without_split_claim",
+      "receipt": "historical-dec17-recovery-checks/block-00002-archival-closeout.json"
+    }
+  ],
+  "active_wait_cell": "completed normally after terminal-audit.json arrived",
+  "post_closeout_recovery": "historical-dec17-recovery-checks/recollect-20261217T154831-174234Z.json",
+  "post_closeout_disposition": "accounted"
+}

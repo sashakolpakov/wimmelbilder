@@ -1,0 +1,75 @@
+{
+  "artifact_sha256": {
+    "independent-cost-analysis.md": "22836478800f215fe1cce31300378dba15abc5d5408f8d6cbb27c593e8f36ca2",
+    "independent-cost-grade.json": "a2ff27014914e008932a37d615e598995dba70f5ea28e44afc2f13756e98b4a7",
+    "pilot-calibration.json": "810c5b7e4806523a4648c4e04158dc881e0df85fbd771a70d715edc0eb387248",
+    "pilot-freeze.json": "366c4f165a8164c428d1ec0a957d26a59ccaca268353676a95b775337e957d7f",
+    "pilot-independent-grade.json": "c451c3719c5588025c14543fc865ed33899635ea25d039ab6d8bb6aacba02acd",
+    "pilot-rows.jsonl": "906a4a7b73f30a375e4c04e921ef6a6f2f6c2b76d0afc2b0a5477f324e2a1756",
+    "pilot-summary.json": "d94e79a8c51f41996ed0f3aec5d2ba7ff2472515569602d4b0ae442f63ee7865",
+    "public-inputs.json": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf"
+  },
+  "as_of_utc": "2026-12-17T16:08:54.839691+00:00",
+  "findings": {
+    "calibration_inputs_with_witnesses": [
+      "generated-arse-16-01",
+      "generated-arse-16-02"
+    ],
+    "challenge_inputs_with_witnesses": [],
+    "individual_marginal_section_timings_available": false,
+    "quadratic_sections_with_split": []
+  },
+  "mathematical_purpose": "Verify source and input commitments, coverage and cost accounting for the archived paired-section experiment.",
+  "original_execution_observation": {
+    "arithmetic_grader_owner": "curve_family_review under peer",
+    "as_of_utc": "2026-12-17T15:59:36.728696+00:00",
+    "budget_semantics": "between complete three-bound curve groups",
+    "complete_rows_at_check": 74,
+    "cost_receipt_due": "independent-cost-grade.json",
+    "cost_receipt_owner": "benchmark_audit under benchmark peer",
+    "execution_receipt_due": "pilot-summary.json",
+    "freeze_sha256": "366c4f165a8164c428d1ec0a957d26a59ccaca268353676a95b775337e957d7f",
+    "last_complete_cell": {
+      "a": 1,
+      "bound": 2047,
+      "name": "generated-arse-100-01",
+      "seed": 1
+    },
+    "mathematical_purpose": "Evaluate the frozen paired sections on common-origin quotient points for the five generated moduli.",
+    "owner": "section_identity_audit under peer 01a28482-713c-7860-be00-ad18db0dd015",
+    "partial_tail": false,
+    "pid": 15373,
+    "prior_agent_failure": "Agent turn failed after artifacts and live computation existed; this is separate from process termination.",
+    "process_observation": "  PID STARTED                      ELAPSED      TIME STAT COMMAND\n15373 Thu Dec 17 10:57:42 2026       01:54   0:49.96 Rs   /opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python -B local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/run-pilot.py\n",
+    "resume": "Keep existing process on frozen sequence; read complete rows and original terminal receipt. Do not restart merely because agent turn failed.",
+    "source_commitments_match": true,
+    "state": "original_process_observed_live"
+  },
+  "owner": "benchmark peer 01a2848c-70a5-7e10-913c-d12c5de6ac9f",
+  "recovery_receipts": {
+    "existing_inventory": "historical-dec17-recovery-checks/recollect-20261217T160612-676504Z.json",
+    "generated_pilot": "historical-dec17-recovery-checks/recollect-20261217T160819-761458Z.json"
+  },
+  "resume": "Original execution, both independent audits and read-only recovery registration are complete. No calculation remains pending for this pilot.",
+  "state": "completed_and_independently_graded",
+  "terminal": {
+    "budget_semantics": "Soft 300-second cutoff between complete three-bound groups; group-start timestamps were not recorded.",
+    "completed_cells": 201,
+    "failure": null,
+    "finished_utc": "2026-12-17T16:02:45.535069+00:00",
+    "planned_cells": 480,
+    "summary_state": "wall_budget",
+    "timed_loop_process_cpu_s": 137.59451399999998,
+    "unstarted_cells": 279,
+    "wall_seconds": 302.72513095801696
+  },
+  "verification": {
+    "arithmetic_grade_state": "verified",
+    "cost_grade_state": "verified",
+    "native_scalar_replays": 68,
+    "source_hashes_unchanged": true,
+    "summary_pending_grade_field": "Historical field; the subsequent separate grade binds the exact summary hash.",
+    "verified_section_gcds": 2412,
+    "verified_witness_records": 62
+  }
+}

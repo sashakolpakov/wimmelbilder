@@ -1,0 +1,49 @@
+{
+  "article": "hidden-prime-orders-from-coincident-curve-values.md",
+  "article_sha256": "4711def3b30e1137309769ce2f36aa6c3dec0f0c0e7ab652a8e81e69587db6d6",
+  "benchmark_results": "Original run completed 201 of 480 cells in 302.725131 wall seconds under the soft group cutoff. Both 16-digit calibrations split; no split on the two 50-digit or one 100-digit input. Neither quadratic section split an input. Independent arithmetic and cost grades verified; generated-section-pilot recovery receipt recollect-20261217T160819-761458Z.json passed.",
+  "benchmark_status": "completed_and_independently_graded",
+  "clarification": {
+    "context": "Prior rejection retained; clarified original generated-input local scope submitted through parent followup_task.",
+    "outcome": "Agent turn again reported cybersecurity review error, but source, freeze, calibration, rows and live original process establish that execution had already begun.",
+    "same_agent": "/root/section_identity_audit"
+  },
+  "constraints": "Preserve the original frozen source, seeds, rows and terminal summary. Original execution and both audits are complete. The frozen 300-second cutoff was checked between complete three-bound groups.",
+  "execution": {
+    "freeze": "pilot-freeze.json",
+    "freeze_created_utc": "2026-12-17T15:57:42.794487+00:00",
+    "last_complete_rows": 201,
+    "last_observation_utc": "2026-12-17T16:08:19+00:00",
+    "original_cap_seconds": 300,
+    "pid": 15373,
+    "process_start_local": "2026-12-17 10:57:42 America/Toronto",
+    "rows": "pilot-rows.jsonl",
+    "source_sha256": "c9508511f15d29d222b858fdb98ea8cd9f721c1ad6984c22db9096d3009f7a80",
+    "state": "original process completed with wall_budget, failure null; independent arithmetic and cost grades verified",
+    "terminal_expected": "pilot-summary.json"
+  },
+  "grading_commitment": "33ee867bdef69fcd7f82fe3a3429366a0ad4390054193856eaa7f79b61864474",
+  "input_counts": {
+    "calibration_16_digits": 2,
+    "challenge_100_digits": 1,
+    "challenge_50_digits": 2
+  },
+  "math_status": "proved, independently reviewed, incorporated into existing manuscript, built and queued",
+  "owners": {
+    "cost_audit": "benchmark peer 01a2848c-70a5-7e10-913c-d12c5de6ac9f; read-only matrix/timing audit",
+    "generation_and_private_grading": "/root/curve_family_review; saved generation factors and independent archival grader",
+    "live_process_observation": "current root; observe original PID15373 without restarting it",
+    "manuscript": "/root/receipt_audit; finalized and queued",
+    "math_and_archive": "current root; symbolic checks complete"
+  },
+  "public_inputs": "local-research-reviews-2026-12-12/four-mode-displacements/public-offsets/small-arse-curve-section-20261217/public-inputs.json",
+  "public_inputs_sha256": "86bcdd0f74f37241e988e3c41d470edd02fbab2bde1a2ad51c44e8c667ca94cf",
+  "review_rejection": {
+    "action": "Implement and run the generated-fixture torsor/tensor benchmark runner",
+    "agent": "/root/section_identity_audit",
+    "reason": "This content was flagged for possible cybersecurity risk."
+  },
+  "schema": "small-arse-work-handoff-v1",
+  "unexecuted_mathematics": "Third translated quadratic Q2 and disjoint-root resultant were derived after this protocol froze; they are not part of this run.",
+  "utc": "2026-12-17T15:59:25.256211+00:00"
+}
