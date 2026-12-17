@@ -48,3 +48,5 @@ At 01:48:33 UTC the remote follow-on had 148 completed tensor batches and 74 com
 The guest exposed two A6000 PCI devices and lacked a working CUDA driver. The measured remote timings are CPU timings. The generated local 928-bit control at bound 8,191 took 80.05 seconds on Apple Metal and 260.98 seconds on one CPU worker. All 64 projective points and all 32 complete worker rows matched. [Local Metal receipt](../metal-modular-product/clock-batch-8191-result.json)
 
 The three CPU audit files preserve terminal counts and digests of their original reports, freezes and ledgers. The follow-on snapshot records the hash of the full workspace report. The archive contains aggregate results for the historical runs. Operational configurations, executable remote search programs, credentials, and live databases are outside this checkpoint.
+
+The first-block coordinate check and the shortened, isolated handoff exercise have separate counts. [Production coordinate receipts and rolling handoff](rolling-handoff-status.md)

@@ -1,0 +1,54 @@
+{
+  "production_first_block": {
+    "freeze_sha256": "7996d6da2e1334bcf682641f5f779ddced432cc76f6304f44a60a9f3a7c02864",
+    "completed_trials_per_input": 48,
+    "inputs": 4,
+    "clock_strata": 3,
+    "compared_coordinate_conventions": [
+      "normalized",
+      "native"
+    ],
+    "external_arities_checked": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "pairs_per_convention_by_arity": {
+      "2": 248832,
+      "4": 322486272,
+      "6": 102036672,
+      "8": 12582912
+    },
+    "pairs_across_inputs_per_convention": 437354688,
+    "proper_hit_batches": 0,
+    "whole_modulus_equalities": 0,
+    "scope": "first 48 completed production tensor trials per input, 16 at each bound"
+  },
+  "two_hour_handoff_exercise": {
+    "scope": "isolated shortened deadline test, excluded from benchmark scores",
+    "known_test_inputs": [
+      "RSA-250",
+      "RSA-100"
+    ],
+    "completed_rows_by_method": {
+      "cm": 240,
+      "ecm": 4,
+      "tensor": 16
+    },
+    "distinct_section_names": 22,
+    "sealed_state": "deadline",
+    "sealed_report_integrity": "ok",
+    "reopened_block_added_rows": 0,
+    "selection_counts": {
+      "named_historical_control": 2,
+      "matched_control": 2,
+      "corrected_challenge": 4
+    }
+  },
+  "source_sha256": {
+    "first48-paired-grades.json": "e2c58a360158b7d020722487b1c0827e64d0ead8e39968a20cd5f587b7726c68",
+    "historical-continuous-handoff-test.json": "a5370cf49bc62f957cd60089c439ab11f300539c4dce26d112d169a6e0a2a6c9",
+    "historical-continuous-protocol.md": "8fa3f42e78042f1bb22a72d1f29eba7cdee1aa2ccd8ecd927189427691719ca3"
+  }
+}

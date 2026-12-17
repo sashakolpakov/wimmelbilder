@@ -1,0 +1,5 @@
+# First-block coordinate check and rolling handoff
+
+The first production block evaluated both native and normalized coordinates on the same points. A check of the first 48 completed tensor trials from each of four inputs covered 192 trials, with 16 per input at each of three clock settings. At arities 2, 4, 6 and 8, both conventions completed the same pair counts. Each convention accounted for 437,354,688 correlated pair comparisons. Neither produced a whole-modulus equality or a proper divisor in this sample.
+
+The separate two-hour-block handoff passed a shortened deadline test on RSA-100 and RSA-250. The sealed test contained 16 tensor rows, 4 ECM rows and 240 CM rows. Its integrity check passed. Reopening the block added zero rows. The next selection contained eight distinct inputs, comprising four corrected historical challenges, two named historical controls and two matched controls. These are test counts. The first production block keeps its separate deadline and score. [Aggregate checks and source digests](rolling-handoff-status.json) · [Historical benchmark report](historical-dec17-benchmark-report.md)
