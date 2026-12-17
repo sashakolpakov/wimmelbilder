@@ -2,6 +2,8 @@
 
 ## End-to-end curve benchmark
 
+Increasing the bound to 2,047 gave the GPU more arithmetic per seed. On a separately scheduled batch of 32 seeds on the same hard modulus, the one-worker CPU path took 48.73 seconds and the hybrid took 28.15 seconds, a measured factor of 1.73 in this paired run. All 64 projective triples and complete worker rows matched, including every divisor check. The active GPU time for both scalars across all seeds was 17.35 seconds. These are single-machine wall times on a shared host. [Heavier-clock receipt](clock-batch-2047-result.json)
+
 The [32-seed trial](clock-batch-result.json) compared two paths from the first 928-bit hard-control decimal to a divisor check. Metal performed the two initial scalars, then the original worker completed the linked and single-curve tests on the CPU. Both paths produced identical projective triples on all 64 points. Each tested 524,288 linked cells and returned zero divisors. Elapsed time on this shared machine was 17.50 seconds with one CPU worker and 17.06 seconds with Metal and one CPU worker, in one paired trial. The [single-seed replay](clock-result.json) took 0.59 and 2.72 seconds respectively. Each implementation used the same clock and seed inputs.
 
 The [Linux pilot supervisor](a6000-pilot.py) schedules its CPU reference and one- or two-GPU runs within ten minutes, records each completed measurement and compares the row fingerprints. It uses the CUDA driver to load the included PTX through CuPy. It requires Python with NumPy, python-flint and a compatible CuPy installation, and two visible A6000s. Invoke it with a new result directory. The [recovery index](../gpu-pilot-recovery.md) identifies the packaged files and validation results.
