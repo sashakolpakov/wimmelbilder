@@ -58,7 +58,13 @@ Uniform products of elliptic coordinates yield independently signed
 square roots of prime ratios with a common denominator. We construct a
 short conic representation from a supplied modular root and show how
 the choice of integral lattice changes the information in a primitive
-point or isotropic plane. In each case we specify which additional
+point or isotropic plane. For a complete common-denominator list we
+give a polynomial-cost sampler and a factor test from truncated CRT
+addresses. For a pooled pair of Fej\'er hits we locate the smaller
+prime from parity of the difference between two sorted ordinals at a
+fixed half-turn. For two inverse-square draws we give an exact sampler
+for their folded equality inside two approximate address windows and
+a small-prime CRT decoder robust to errors in both addresses. In each case we specify which additional
 independent output would give a factor.
 \end{abstract}
 
@@ -10748,6 +10754,707 @@ The explicit one-class computation above has eliminated the choices
 of idempotent that survive in this full sum. The finite test checked
 95 stationary residue classes, 320 exclusion lists and 15,980 cube
 phases; all twelve complete cube sums vanished exactly.
+
+\section{Information retained by two conditional arithmetic records}
+\subsection{A complete list of common denominators and truncated CRT sites}
+\label{sec:complete-common-denominators}
+
+Let $n=pq$ with odd primes $p<q$, let $L=\lfloor\log_2 n\rfloor+1$ and put $B=\lceil n^{1/4}\rceil$. Fix known constants $0<\kappa\le K$ such that $\kappa B^2\le p<q\le K B^2$. We may assume $2B<p$ by handling bounded inputs directly. For an additive Haar residue $t\in\mathbb Z/n$, represented in $[0,n)$, let
+\[
+ \mathcal F(t)=\{(a,c,b):1\le b\le B,\ |a|,|c|\le B,\quad
+               bt\equiv a\pmod p,\quad bt\equiv c\pmod q\}.
+\]
+Each denominator occurs at most once. Condition on $\mathcal F(t)\ne\varnothing$ and present its entries in increasing denominator order, with coordinates labelled by $p<q$. There is an exact sampler for the whole list given $n$ alone, with expected bit cost polynomial in $L$. Attaching the numerical $t$ gives a one-record factor test of success $1-O(1/B)$. Attaching just the leading or the trailing $s=\lceil2\sqrt L\rceil$ bits of the $L$-bit word for $t$ gives an expected polynomial-time factorization from fresh independent records. We prove these conclusions for sufficiently large balanced inputs. The corresponding unit-Haar experiment restricts $a,c$ to nonzero integers and has the same bounds.
+
+\paragraph{Primitive directions and multiplicity.}
+Every physical triple in the box determines exactly one CRT site. Dividing by its positive common content gives a primitive direction with the same site. The box contains $4B^3/\zeta(3)+O(B^2)$ primitive directions, by M\"obius inversion of $B(2B+1)^2$. Two triples $(a,c,b),(a',c',d)$ at the same site satisfy
+\[
+ ad-a'b=i p,\qquad cd-c'b=j q,\qquad |i|,|j|\le J=\lceil2/\kappa\rceil .
+\]
+Distinct directions have $(i,j)\ne(0,0)$. Fix $b,d,i,j$ with this property. The positive integer $v=\gcd(b,d)$ divides each nonzero determinant coefficient $i$ or $j$ since $v<p$. Also $\max(b,d)\ge p/(2B)$. Each equation then has at most $1+2Bv/\max(b,d)=O(1)$ bounded numerator pairs, even if its right side vanishes. Summing over the denominators and bounded coefficients gives $O(B^2)$ ordered collisions of different directions. Consequently the number $S$ of hit sites is $4B^3/\zeta(3)+O(B^2)$. This proof changes by $O(B^2)$ on removing the two zero-numerator faces. The mean list size on a uniform hit site is $\zeta(3)+O(B^{-1})$.
+
+\paragraph{Producing the list with the site hidden.}
+Draw the two signed numerators independently and uniformly, and draw an independent uniform $b\le B$ with its factorization by \href{https://doi.org/10.1007/s00145-003-0051-5}{Kalai's algorithm}. Write the primitive seed as $(A,C,u)$ and retain the factorization of $u\mid b$. A different direction requires integers $(i,j)\ne(0,0)$ as above with
+\[
+ Ad-a'u=ip,\qquad Cd-c'u=jq.
+\]
+If $i=0$ and $j\ne0$, write $A/u=v/w$ in lowest terms with $w>0$. Then $a'/d=v/w$, so $w\mid u,d$ and $w\mid j$. Since $\max(u,d)\ge q/(2B)$, $|v|/w\le 2B^2/q\le J$. Thus only the finitely many slopes $w\le J$, $|v|\le Jw$ require a direct factor search. The same test on $C/u$ covers $j=0$, $i\ne0$. Each designated slope occurs on $O(B)$ of the raw numerator--denominator pairs. This branch costs $O(B\operatorname{poly}(L))$ on probability $O(1/B)$, using the divisor search below with progression modulus one.
+
+For $ij\ne0$, elimination gives $Ci p^2\equiv Aj n\pmod u$. The contents $g=\gcd(Ci,u)=\gcd(Aj,u)$ must agree because $p,n$ are units modulo $u$. If they agree, $g\mid\operatorname{lcm}(|i|,|j|)$: at each prime dividing $u$, at least one of $A,C$ is a unit. Dividing through by $g$ yields a unit square-root problem modulo $M=u/g$. Use the factored modulus, prime-field square roots, prime-power lifting and the Chinese remainder theorem to enumerate every possible $r=p\bmod M$ in expected $O(2^{\omega(u)}\operatorname{poly}(L))$ bit operations. Each odd prime power gives at most two unit roots, a power of two at most four, and $M=1$ gives the unique trivial class.
+
+For each root test the complementary class $q\equiv nr^{-1}\pmod M$, with the modulus-one case unrestricted. Write $q=r'+M(k_0+x)$, taking $r'$ in the tested class. Multiplying by $M^{-1}\bmod n$ gives a monic linear polynomial in $x$ that vanishes modulo $q\ge\sqrt n$. The degree-one unknown-divisor theorem lists the roots on a window of radius $c_0n^{1/4}$ for a fixed sufficiently small $c_0>0$, in polynomial bit time. The bound $q\le KB^2$ needs $O(1+B/M)$ such windows in the progression index. Verify candidates by division. \href{https://doi.org/10.3934/amc.2015.9.311}{Cohn and Heninger, Theorem~1.1}.
+
+On finding a factor, enumerate the fiber using its signed determinant pairs. For each pair, $Ad\equiv ip$ and $Cd\equiv jq\pmod u$ specify at most one class of $d\bmod u$, since $\gcd(A,C,u)=1$. Test its $O(1+B/u)$ denominators and retain the computed numerators that lie in the box. If all factor searches clear, just the positive multiples of $(A,C,u)$ in the box remain. The probability that the primitive denominator equals a given $u_0$ is $O(1/B)$: sum over raw denominators $du_0\le B$, each of probability $1/B$, requiring both numerators divisible by $d$, of probability $O(d^{-2})$. Thus the expected sum of class and window costs, apart from polynomial bit factors, is
+\[
+ O\!\left(\frac1B\sum_{u\le B}2^{\omega(u)}(1+B/u)\right)=O(\log^2(2B)),
+\]
+by $2^{\omega(u)}\le\tau(u)$. Having found the complete list, retain the proposal with probability $1/|\mathcal F|$, including when an incidental factor was found. Each site then has the same mass, and the per-proposal success probability is $1/\zeta(3)+O(1/B)$. The sampler computes the displayed list while leaving the numerical site private. When $t$ accompanies the list, every row with $a\ne c$ gives $\gcd(bt-a,n)=p$ because $0<|a-c|<q$. At most $(2B+1)B$ sites have a diagonal row, proving the asserted one-record bound.
+
+The one-record gcd failure has a leading constant. There are
+$2B^2/\zeta(2)+O(B\log(2B))$ primitive diagonal directions, and
+distinct such fractions have distinct sites since $2B^2<n$.
+If a diagonal primitive row $(a,a,b)$ shares its site with a second
+direction, subtract the determinant equations to get $b\mid ip-jq$.
+The integer on the right is nonzero for these bounded $i,j$.
+It has $B^{o(1)}$ divisors, and each eligible $b$ allows $O(B)$
+numerators. Removing all mixed diagonal sites and dividing by $S$
+therefore gives failure probability
+$\zeta(3)/(2\zeta(2)B)+O(B^{-2+o(1)})$. A direct enumeration on
+nine semiprimes compared all $3{,}843{,}389$ residue lists with the
+primitive-direction and determinant constructions. At $1543\cdot1601$
+the $214{,}507$ occupied sites included $1{,}913$ diagonal-only sites.
+
+\paragraph{Small intervals for the selected multiplier.}
+Select one triple deterministically from each list. Set $V=(c-a)/b\bmod n$. For any nonzero residue $\delta$ and any arc $I\subset\mathbb R/\mathbb Z$, the selected row satisfies
+\[
+ \Pr(\delta V/n\bmod 1\in I)\le (\zeta(3)+O(B^{-1}))\bigl(|I|+B^{-1}n^{o(1)}\bigr).
+\]
+Here division by $b$ in $V$ is modular. First use the full raw box. For any $0<w<n$, let $r_b$ be the least absolute residue of $wb^{-1}\bmod n$. If $|r_b|\le Y$, then $b\mid w-kn$ with $|w/n-k|\le BY/n$. Each of the $O(1+BY/n)$ integers $w-kn$ is nonzero and has magnitude at most $Bn$ for $Y\le n/2$. The divisor bound gives $O((1+BY/n)n^{o(1)})$ possible denominators. At frequency $1\le h\le B$ take $w=[h\delta]_n$, which is nonzero even for nonunit $\delta$ since $n/\gcd(n,\delta)\ge p>B$. At fixed $b$, independent uniform $a,c$ give the squared absolute value of a normalized geometric sum, bounded by $\min(1,(n/(B|r_b|))^2)$. The range $|r_b|\le n/B$ and dyadic bands above it give an average $B^{-1}n^{o(1)}$ uniformly in $h,\delta$. The Erd\H{o}s--Tur\'an inequality with cutoff $B$ gives the stated raw arc bound, absorbing the harmonic sum into $n^{o(1)}$. A row belongs to exactly one site, so the selected event has at most as many sites as there are physical rows in the event. Divide this count by $S$. The same unrestricted physical count majorizes unit-Haar selections. \href{https://mathscinet.ams.org/mathscinet-getitem?mr=27895}{Erd\H{o}s and Tur\'an, \emph{On a problem in the theory of uniform distribution}, I--II}.
+
+\paragraph{Recovering the common idempotent.}
+Let $e=0\bmod p$, $e=1\bmod q$ with $0\le e<n$. Then $t=C_0+Ve\bmod n$ with $C_0=a/b\bmod n$. A leading word $y$ of $s$ bits fixes the integer interval
+$[2^{L-s}y,\min(n-1,2^{L-s}(y+1)-1)]$. As target coordinate use its integer midpoint minus $C_0$, with coefficient $V$. For a trailing word $y$, put $D=2^s$. The integer $(t-y)/D$ lies in $[0,\lfloor(n-1-y)/D\rfloor]$. Subtract $(C_0-y)D^{-1}\bmod n$ from its integer midpoint and use coefficient $VD^{-1}\bmod n$. Multiplication by this unit permutes the nonzero $\delta$ in the arc estimate.
+
+Take $m=\lceil\sqrt{2L}\rceil$ independent records, giving coefficient vector $v$ and target $z$. Set $\rho=2^{-\lceil L/m\rceil}/400$. For all sufficiently large balanced inputs, the probability of $|\delta v_i|_n\le n\rho$ at one coordinate is at most $100\rho$, uniformly in nonzero $\delta$, where $|\cdot|_n$ is the least absolute residue magnitude. Hence with probability at least $1-n(100\rho)^m\ge1-4^{-m}$, every nonzero $\delta$ has some coordinate outside this interval. On that event the lattice $\Lambda=n\mathbb Z^m+\mathbb Z v$ has first minimum greater than $n\rho$, including vectors in $n\mathbb Z^m$. A lift of $ev$ lies within $2n\sqrt m\,2^{-s}$ of $z$. In an LLL basis with successive squared Gram--Schmidt lengths decreasing by at most a factor two, every such length before squaring is at least $2^{-(m-1)/2}\lambda_1(\Lambda)$. Babai nearest-plane rounding therefore returns this lift provided
+\[
+ s>\lceil L/m\rceil+(m-1)/2+\tfrac12\log_2m+\log_2(1600),
+\]
+which holds eventually for $s=\lceil2\sqrt L\rceil$. A nonzero nonunit coefficient gives a factor immediately. Otherwise a unit pivot recovers $e$ from the lift, and an all-zero vector falls in the exceptional event. Check idempotence and proper division, repeating on independent records if needed. Basis construction, LLL and exact nearest-plane arithmetic cost $\operatorname{poly}(L)$. \href{https://doi.org/10.1007/3-540-68697-5_11}{Boneh and Venkatesan, hidden-number reconstruction} and \href{https://doi.org/10.1007/BF02579403}{Babai, nearest-plane rounding}.
+
+\paragraph{Conditional numerical protocol.}
+On the published ARSE-100 and ARSE-250 factor pairs, a supplier drew a uniform signed box row, enumerated its genuine fiber by the bounded determinant equations using the known primes, and thinned by reciprocal list size. From each retained list it disclosed only its smallest-denominator triple and the specified bit word. The receiver received $n$, the convention and those quadruples. It used FLINT LLL with parameters $(0.99,0.51)$ and exact nearest-plane rounding by fraction-free elimination of the Gram matrix augmented by its target inner products. The grading step compared the recovered idempotent to its CRT value and checked the returned divisor. Number the challenges by $i=0,1$ in increasing size and the conventions by $j=0,1$ for leading and trailing bits. Each run seeded Python's \texttt{random.Random} with $1612202600+100i+10j+k$, $k=0,1,2$. It drew $a,c$ in that order uniformly from $[-B,B]$, then $b$ uniformly from $[1,B]$, accepting exactly when a uniform integer in $[0,|\mathcal F|-1]$ was zero. The six ARSE-100 runs used $(L,m,s)=(330,26,37)$ and accepted 156 records from 188 proposals. The six ARSE-250 runs used $(829,41,58)$ and accepted 246 records from 299 proposals. All twelve runs recovered the designated idempotent and the smaller prime by nearest-plane rounding. These controls measure decoding on the stated additional observation using known factors to produce the input records.
+
+\paragraph{A prescribed site and a freshly drawn interval site.}
+For a prescribed $t$, the existence bit also admits a direct
+algorithm on a skew promise. Let $q\ge n^\gamma$ and
+$B^2<n^{\gamma^2-\epsilon}$ with fixed $\epsilon>0$.
+The homogeneous degree-$d$ rows
+$n^{(m-i)_+}(X-tY)^i Y^{d-i}$, $0\le i\le d$, all vanish
+modulo $q^m$ at every pair $q\mid X-tY$. After scaling the
+two variables to their height bounds $H_1,H_2$, the determinant
+is $n^{m(m+1)/2}(H_1H_2)^{d(d+1)/2}$. LLL, followed by
+Cauchy--Schwarz, gives an integer polynomial vanishing at
+all such bounded pairs once
+\[
+ \log(H_1H_2)<\gamma^2\log n-O(1+(\log n)/d).
+\]
+Take $m$ nearest to $\gamma d$ and $d\asymp\log n$, choosing
+the absolute product slack sufficiently large. Factor the resulting
+homogeneous polynomial to list its rational projective roots. For
+a candidate primitive pair, a proper gcd gives the factors and the bit is settled by fixed-dimensional
+integer feasibility in the two congruences and the original box. Global
+divisibility certifies a literal simultaneous hit whenever the
+pair meets the original signed box. For the promised event some
+$q$-pair must occur, and removing its content preserves its $q$
+congruence because $q>B$. Check zero and axis cases directly.
+For a logarithmic loss from the critical exponent, order the
+coordinates so $|x|\le|y|$, inverting the slope after testing its
+gcd if the axes swap. Dirichlet approximation places the pair in a
+chart $|kx-hy|\le B/P$, $1\le k\le P$, $|h|\le P+1$.
+The new variables $z=kx-hy,y$ obey a monic homogeneous congruence
+and have box product at most $B^2/P$. Enumerate charts and invert
+their rational maps, always checking the original box and gcd.
+A polynomial in $\log n$ suffices for $P$ when
+$q\ge n^{1/\sqrt2}/(\log n)^C$ for fixed $C$.
+For the homogeneous lattice method see
+\href{https://www.math.u-bordeaux.fr/~gcastagn/publi/AC09_nice_factor.pdf}{Castagnos,
+Joux, Laguillaumie and Nguyen, \emph{Factoring $pq^2$ with Quadratic Forms: Nice Cryptanalyses}, Theorem~2 (2009)}.
+
+For a site drawn uniformly on any written interval of $W\le n$
+consecutive integers, first test all $|ip-jq|\le4B$ with
+$1\le i\le H$, $1\le j\le i+1$. For fixed coefficients,
+the integer $ip+jq$ lies between $\sqrt{4ijn}$ and
+$\sqrt{4ijn+16B^2}$, leaving $O(1)$ square discriminants to test.
+For fixed denominator $b$, the admissible multiples of $q$ alone
+give at most $O((1+bW/q)(1+B/b))$ addresses, enlarging the
+endpoints by $B$ (here $q\gg B$). If $pH>q$, clearance implies
+$p>4B$ by rounding $q/p$ down. Successive distinct eligible
+$p$-multipliers then differ by more than $H$, since a shorter
+difference would yield a screened relation with a positive
+$q$-multiplier difference. For each multiplier, at most
+$1+2B/b$ addresses occur. The count is consequently also
+$O((1+bW/(pH))(1+B/b))$ in this case. Summing over $b$ gives
+the uniform positive probability bound
+\[
+ O\left(\frac{B\log(2B)}{W}
+       +\frac{B^2}{\max(q,pH)}\right)
+ \ \le\ O\left(\frac{B\log(2B)}{W}+\frac{B^2}{\sqrt{nH}}\right).
+\]
+A verified client can draw the actual public address and answer
+zero on clearance, with this per-call error up to its first genuine
+positive. Summing conditional error bounds permits adaptive choices
+of interval before the next draw.
+
+\subsection{Pooling the two Fej\'er endpoints before sorting}
+Let $n=pq$ for distinct odd primes $p<q$. Write $e(x)=\exp(2\pi i x)$.
+A single width-$B$ Fej\'er error has mass
+$|\sum_{a=0}^{B-1}e(ax/n)|^2/(nB)$ at $x\bmod n$.
+Add two independent errors to a uniform multiple of $q$ and call the
+sum $W$. Independently choose $J$ uniformly in $[0,n)$ and condition
+on $W\in\{J,J+u\}$, where $u=(n-1)/2$ is fixed. Pool the two
+endpoint masses. For a fresh uniform ticket $U\in[0,1)$ generate $J$
+by the increasing inverse of this pooled CDF and put $V=\lfloor nU\rfloor$.
+The receiver observes only $1_{J\not\equiv V\pmod2}$ at its chosen
+integer bandwidth. This choice of joint distribution is essential.
+
+For $B\le 11p/5$ and after fixed small-prime trial, Fourier inversion
+gives the pooled probability at $j$ as
+$[K(j/q)+K((j+u)/q)]/(2n)$, where
+$K(x)=\sum_{k\in\mathbb Z}(1-|k|p/B)_+^2e(kx)$.
+Indeed convolution squares the triangular Fourier taper, and the
+multiple-of-$q$ grid keeps just the frequencies divisible by $p$.
+Set $c_k=2(1-kp/B)_+^2$ for $k\ge1$, $\theta=\pi/q$ and
+$T(y)=\operatorname{dist}(y,2\mathbb Z)$.
+The prefix displacement $d_j=n\Pr(J<j)-j$ has at most two terms,
+\begin{align*}
+ d_{1,j}&=\frac{c_1[\cos((2j-3/2)\theta)-\cos(3\theta/2)]}{4\cos(\theta/2)},\\
+ d_{2,j}&=R[\sin(3\theta)+\sin((4j-3)\theta)],\qquad
+ R=\frac{c_2}{4\sin\theta}.
+\end{align*}
+These follow by summing the two geometric progressions. The translate
+multiplies the $k$th harmonic by $(-e^{-i\theta})^k$.
+The exact bit mean is $q^{-1}\sum_{j=0}^{q-1}T(d_{1,j}+d_{2,j})$.
+Indeed, on $J=j$ the ticket in uniform-cell units minus $j$ ranges from
+$d_j$ to $1+d_{j+1}$. Summing the integrals of the odd-floor
+indicator and reindexing the upper endpoints gives the sum of its
+integrals over $[d_j,1+d_j]$, each equal to $T(d_j)$. Both endpoint
+displacements vanish and the displacements are $q$-periodic.
+
+For $B\le2p$ only the first term contributes. It has magnitude less
+than one, and its only possible positive value in a period is at $j=1$.
+Summing $-d_{1,j}$ and adding $2d_{1,1}$ gives the bit mean
+\[
+ c_1\left[\tfrac14-(1-2/q)\sin^2(\pi/(2q))\right]\le\tfrac18 .
+\]
+For $2p<B\le11p/5$ and $R\ge8$ the mean exceeds $1/4$.
+To see this, interpolate the displacement at $x=j/q$ as
+$a+L(x)+R\sin(4\pi x-3\theta)$, with
+$\|L\|_\infty\le0.16$, $\|L'\|_\infty\le1.1$.
+On each of the four arcs from one fast extremum to the next its range
+has length at least $2(R-0.16)$. The derivative bound $4\pi R+1.1$
+and change of variables give a lower bound
+$4\lfloor R-0.16\rfloor/(4\pi R+1.1)$ for the integral of $T$.
+This argument uses only coverage of the range on each arc.
+Midpoint quadrature on the shifted periodic grid costs at most
+$(4\pi R+1.1)/(2q)<0.01$. Here $c_2\le 2/121$ and $R\ge8$
+ensure the displayed numerical bound. Replacing the floor by
+$R-1.16$ proves the claim.
+
+An approximate source also suffices if, given the full history and
+the chosen bandwidth, each new conditional bit mean differs from the
+specified mean by at most $0.04$. The two guaranteed means still lie
+on opposite sides of $0.18$ with a fixed gap. Martingale
+concentration applies to each batch.
+
+A geometric scan with ratio $1.01$ followed by bisection uses
+$O(\log n\log(\log n/\varepsilon))$ independent bits with failure
+probability at most $\varepsilon$. Trial through a fixed constant
+first. The grid up to $2.2\sqrt n+2$ encounters a guaranteed high
+width below $2.2p$, since $B-2p\ge16p/\sqrt q$ implies $R\ge8$
+in this band. Use an empirical threshold strictly between $1/8$ and
+$1/4$. With simultaneous concentration, every high answer has $B>2p$
+before the first high, and every subsequent low bisection answer has
+$B<2p+16p/\sqrt q$. This brackets $p$ to $O(1+p/\sqrt q)$
+even if the answers in the transition region are nonmonotone.
+Writing $\beta=\log_n p$, the width is bounded for $\beta\le1/3$,
+and $(3\beta-1)/2\le\beta^2$ for $1/3\le\beta\le1/2$.
+The known interval therefore gives a verified factor in polynomial
+time by a constant number of translated, degree-one unknown-divisor
+windows. Estimate $\beta$ from the interval to within $O(1/\log n)$
+and use the same slack in the small-root exponent.
+\href{https://d-nb.info/972386416/34\#page=34}{A. May, \emph{New RSA
+Vulnerabilities Using Lattice Reduction Methods}, Theorem~6 (2003)}.
+
+\paragraph{An expected linear number of reads in the input bit length.}
+One can remove the simultaneous-confidence logarithm from the expected
+number of individual bits. Convert a fixed-size batch into a low/high
+comparison, using threshold $0.18$, with error at most $0.01$ in
+each guaranteed region. Let $T_0=O(\log n)$ be the number of possible
+geometric widths. At any one width run a walk with increments $-1,+1$
+for low, high. Advance the scan at $-1$, accept at
+$A=\lceil\log_3(100T_0)\rceil$, and advance on timeout after $4A$
+batches. At a guaranteed low, $3^{S}$ is a supermartingale for the
+walk position $S$. Its chance of accepting is at most $3^{-A}$ and
+its expected duration at most $1/0.98$ by negative drift. At a
+guaranteed high the chance of first hitting $-1$ is at most $1/99$
+by the reciprocal likelihood bound, and concentration of the $4A$
+increments gives a fixed positive chance of acceptance. Only a
+bounded number of geometric widths can occur between $2p$ and a
+guaranteed high below $2.2p$. Cap the scan at $C T_0$ batches.
+The expected cost up to and including that guaranteed width is
+$O(T_0+A)$, so Markov's inequality for sufficiently large $C$
+preserves fixed positive probability of an accepted upper endpoint
+$2p<U\le2.2p$. Restart on timeout of the whole scan.
+
+For such a $U$, take the integer mesh spacing
+$M=\lceil128(1+(U/2)^{3/2}/\sqrt n)\rceil$. Choose a uniform
+residue modulo $M$ and use it for all internal cuts of $[0,U]$.
+With probability at least $0.85$ no internal cut falls in the gray
+band of at most $16p/\sqrt q+1$ integers. On this event, comparisons
+at the cuts decide on which side $2p$ lies with conditional error
+at most $0.01$. Treat $0,U$ as declared sentinels. Form a balanced
+binary tree on the mesh cells and append a unary path to each leaf.
+At each step test the two membership boundaries of the current
+node and its child cut when present. Back up on failed membership;
+otherwise descend, continuing along the unary path at a leaf.
+Take a fixed $C'\log n$ steps. The score on the true infinite path
+is the current depth; off it take the depth of the last common
+ancestor minus the distance back to it. Each step with all tests
+correct raises the score by one, and any other step lowers it by
+at most one. Conditional concentration therefore puts the walk on
+the correct leaf or its extension with fixed positive probability.
+The corresponding cell has width at most $M=O(1+p/\sqrt q)$.
+Perform the divisor-window verification and restart on a miss.
+All attempts have capped length. Their success probability is
+uniformly positive, giving $O(\log n)$ expected fresh individual
+reads and polynomially many bit operations, conditional on the source.
+This argument also permits the per-read error bound above.
+
+\paragraph{Calibrating inside the transition.}
+For bounded realized $\lambda=(B-2p)\sqrt q/p\ge0$, put
+$R_0=\lambda^2/(8\pi)$. Uniformly on a compact range of $\lambda$
+the exact mean is
+\[
+ \Phi(R_0)+O(q^{-1/2}),\qquad
+ \Phi(r)=\int_0^1T\left(-\tfrac14\sin^2(\pi x)+r\sin(4\pi x)\right)\,dx .
+\]
+This follows by expanding $c_1,c_2$ in the two exact terms and applying
+the Lipschitz bound for $T$ before quadrature. When $0\le r\le3/4$
+the argument has modulus at most one. Pairing $x$ and $1-x$ gives
+\[
+ \Phi(r)=\int_0^1\max\{\tfrac14\sin^2(\pi x),r|\sin(4\pi x)|\}\,dx .
+\]
+On each compact subinterval of $(0,3/4)$ the derivative is bounded
+above and bounded away from zero. Indeed it integrates
+$|\sin(4\pi x)|$ where the second argument of the maximum exceeds
+the first. This set contains a fixed interval near zero throughout the
+compact range. For small $r$ the positive excess is confined to
+two intervals at the endpoints of $[0,1]$. Each has length
+$16r/\pi+O(r^3)$. Integrating $4\pi r x-\pi^2 x^2/4$ there and
+doubling yields
+\[
+ \Phi(r)=\tfrac18+\frac{1024}{3\pi}r^3+O(r^5).
+\]
+Thus the small positive departure of the limiting mean at $\lambda=0$
+is of sixth order in $\lambda$. The integral can be evaluated to
+binary precision by splitting at its algebraic crossings: on
+$0<x<1/2$, $v=\tan(\pi x)$ satisfies
+$v(1+v^2)=16r|1-v^2|$ at a crossing. The pieces have elementary
+antiderivatives.
+
+For a finer estimate, start from the coarse interval above. If the
+predicted scale $s=p/\sqrt q=p^{3/2}/\sqrt n$ is bounded, check the
+resulting bounded list directly. Otherwise a coarse estimate of $p$
+gives $s$ to relative error $O(1/\sqrt q)$. Scan the enlarged coarse
+interval for $2p$ upwards in steps $c s$, with $c>0$ a sufficiently
+small fixed constant. The first empirical crossing of $\Phi(1/4)$
+then has its true $R_0$ in $[1/8,1/2]$ with arbitrarily high constant
+confidence, or confidence $1-\varepsilon$ at logarithmic replication
+cost. Below $2p$ use the bound $1/8$; from $2p$ through the first
+crossing use the increasing integral above. Apply the inverse on this
+compact interval to $N$ fresh readings at the retained width, clipping
+the empirical rate to its range. The conditional expected error in
+$R_0$ and in $\lambda$ is $O(N^{-1/2}+q^{-1/2})$. Since
+$B=2p+\lambda p^{3/2}/\sqrt n$ is strictly increasing in $p$,
+the resulting expected error in $p$ is
+$O(1+p/\sqrt{qN})$. At confidence $1-\varepsilon$ the sampling
+term gains a factor $O(\sqrt{\log(2/\varepsilon)})$. Using a public
+interval for the search handles rounding of every integer bandwidth.
+
+On a fixed balance band the calibration also gives a dimension
+estimate for the final lattice. With $N$ fresh bits and a fixed
+success probability, subdivide the calibrated interval into a bounded
+number of windows of radius $X\ll n^{1/4}/\sqrt N$. For $2m$
+coefficient rows generated by $n^{m-i}(x+z)^i$ for $0\le i<m$
+and $x^j(x+z)^m$ for $0\le j<m$, with center $z$, the determinant
+after scaling $x$ by $X$ is $n^{m(m+1)/2}X^{m(2m-1)}$.
+The LLL short-vector estimate at the root is
+$\sqrt{2m}\,2^{(2m-1)/4}n^{(m+1)/4}X^{(2m-1)/2}$.
+It is below $p^m$ for $m=O(1+\log n/\log N)$ with sufficiently
+large absolute constants depending on the balance band. Here
+$1\ll\sqrt N\ll n^{1/4}$; once the interval has bounded length,
+division suffices. In particular $\log N\asymp Q_n$ permits rank
+$O(\log n/Q_n)$ for the final arithmetic search, with the cost of
+the fresh bits counted separately.
+
+A direct check formed the individual Fej\'er masses, convolved,
+pooled the translated weights and integrated the odd-floor indicator
+over every inverse-CDF cell. Across 365 bandwidths on six semiprimes
+the largest absolute discrepancy with the analytic formula was
+$3.92\times10^{-10}$. The smallest rate among the 15 widths with
+$R\ge8$ was $0.46344$. On the published ARSE-250 control a separate
+receiver used 475,136 independent simulated bits at 232 bandwidths.
+Its output interval of width $1.057\times10^{63}$ (rounded up)
+contained the smaller prime. The source used the known factors to
+simulate each bit from an independent uniform $j$ and an interval
+arithmetic comparison to $T(d_j)$. The receiver used only the modulus
+and the bit counts. At the bandwidth selected by the pilot, a further 262,144 readings
+gave 46,096 ones. The calibrated center and a single translated monic
+window of radius $\lfloor\sqrt{\lfloor\sqrt n\rfloor}\rfloor/128$
+(rounded down) yielded the 414-bit prime in 6.47 seconds of elapsed
+time for the arithmetic search. The integer offset of the recovered
+factor from the estimated center had 198 bits. This protocol
+measures recovery from the specified joint distribution.
+
+
+For reproducibility, the two large, comparable controls started
+at $\lfloor\sqrt n\rfloor$ divided by two, rounded down. The
+integer scan used $B\leftarrow\lceil21B/20\rceil$, 2,048 bits
+per query and threshold $0.18$. Bisection stopped once the width
+was at most $\max(1,\lceil\sqrt{\lceil\sqrt n\rceil}\rceil
+\mathbin{\mathrm{div}}32)$, using the upper endpoint for calibration.
+The Python random seeds for pilot and calibration were
+$(14331679,35381473)$ on ARSE-250 and $(29715031,50826799)$ on ARSE-240.
+For each bit draw $j$ uniformly from $[0,q)$ and compare a fresh
+uniform binary ticket against $T(d_j)$ using real-ball arithmetic
+with $\operatorname{bits}(q)+128$ bits, extending the ticket
+and precision on ambiguity. For the first crossover solve
+$\Phi(r)=$ measured rate on $[0,3/4]$ (clipping at the extremes)
+and put $\widehat\lambda=\sqrt{8\pi r}$. The implemented integer
+center is $\lfloor B/2\rfloor-
+\lfloor(\widehat\lambda/2)\sqrt{(B/2)^3/n}\rfloor$.
+Replacing $p$ by $B/2$ in this correction costs $O(1)$ on the
+bounded crossover. The geometric scan from a fixed small width
+above applies when the size ratio is unrestricted.
+
+For the second ARSE-250 run the independent seeds were
+\[
+\begin{aligned}
+  \text{pilot}&=7212789544623043044,\\
+  \text{calibration}&=13776919430184365815.
+\end{aligned}
+\]
+It recorded 47,289 ones in the final batch and recovered the same
+prime in the first window. As a held-out test on ARSE-240 the same
+pilot and fit produced 48,873 ones in 262,144 calibration bits after
+454,656 pilot bits. On both moduli we also measured the arithmetic
+cost of splitting the radius $X=\lfloor n^{1/4}/128\rfloor$ into
+prime residue classes. After screening $2,3,5$, enumerate
+$d\in[-14,15]$ in increasing order of $(|d|,d)$ for which
+$\gcd(z+d,30)=1$, where $z$ is the fitted center.
+Write $p=z+d+30x$ and use the monic polynomial
+$x+(z+d)30^{-1}\bmod n$, with $|x|\le\lceil X/30\rceil$.
+This covers the entire original interval in at most eight searches. The
+determinant bound above, evaluated using the public lower bound
+$z-X$, gives sufficient ranks $36$ and $20$ before and after class
+subdivision on ARSE-240, and $38$ and $22$ on ARSE-250. These are
+theoretical bounds.
+On both moduli the fourth class gave the verified divisor. Total
+arithmetic wall times were 4.52 seconds for ARSE-240 and 5.02 seconds
+for ARSE-250. Integer multiplication and independent PARI primality
+tests verified the respective $397$- and $398$-bit prime factors of
+ARSE-240 and the $414$- and $415$-bit factors of ARSE-250. A full
+replay including bit generation and fitting took 35.27 seconds for
+ARSE-240 and 32.50 seconds for ARSE-250. The four arithmetic calls
+took 5.40 and 5.30 seconds respectively on these replays. The
+single-window PARI comparison on ARSE-240 exhausted its specified
+768,000,000-byte stack. All four class calls used that same stack
+setting.
+
+\subsection{Folded equality at two approximate inverse-square addresses}
+\label{sec:raw-equality-windows}
+
+Let \(N\) be odd and composite. At zero shift, draw an odd positive
+integer \(t\) with weight \(t^{-2}\), conditional on
+\(1<\gcd(t,N)<N\). Write \(t=AU\), where \(A\) contains all the
+prime powers of \(t\) supported on the primes dividing \(N\).
+The conditional support is a Cartesian product. Thus \(A\) and \(U\)
+are independent with inverse-square weights on their respective
+supports, and sampling \(U\) only requires rejection of nonunits.
+For example, choose a band \([2^s,2^{s+1})\) with probability
+\(2^{-s-1}\), choose an odd integer there uniformly with proposal
+probability \(q_t\), and accept with probability \(1/(2q_t t^2)\).
+This gives the unconditioned inverse-square draw with constant mean
+proposal count. Use two independent proper draws. At an odd prime \(\ell\nmid N\) let
+\[
+ F(t)=t^2+N^2/t^2\pmod\ell
+\]
+on units, with a specified fill at zero. For \(a\ne0\bmod\ell\) set
+\(w=N/a^2\bmod\ell\). Draw a fresh uniform \(j\ne0\bmod\ell\).
+Let \(j^*,y^*\) be the odd lifts of \(j,w/j\) in \([\ell,3\ell]\).
+Given estimates \(|\widetilde U_i-U_i|\le C_i\), the reported bit is
+one exactly when \(F(t_1)=F(t_2)\) and both estimates are within
+\(C_1,C_2\) of their respective targets. Put \(K=(1+C_1)(1+C_2)\)
+and assume \(0\le C_i\le\ell/8\).
+
+\begin{proposition}\label{prop:raw-window-invoice}
+On every odd composite \(N\), the report can be sampled exactly from
+\(N\) with expected bit cost, up to factors polynomial in the input
+bit lengths,
+\[
+ 1+\frac{K N^{1/6}}{\ell^4}+\frac{K N^{1/4}}{\ell^5}
+      +{\bf1}_{w=\pm1}\frac{N^{1/4}}{\ell^4}.
+\]
+The \(N^{1/6}\) term can be dropped for a product of two distinct primes.
+The expectation includes the fresh rotation \(j\), which may be
+disclosed. The two true \(U\)'s may also be disclosed. The estimates
+may use the two hidden operands if their specified rule can be sampled
+in polynomial expected bit time once those operands are available.
+In particular \(\ell\ge N^{1/16}\), \(K=O(\ell)\) gives polynomial
+expected cost for every \(a\).
+\end{proposition}
+
+\begin{proof}
+Draw \(x=U_1,y=U_2\). Discard the conjunction when either is farther
+than \(2C_i\) from its target. The probability of entering both
+enlarged windows is \(O(K/\ell^4)\), since each possible address has
+mass \(O(\ell^{-2})\). In the following congruences reduce \(x,y\)
+modulo \(\ell\). Consider first \(N=pq\) with distinct primes
+\(p<q\). The public exceptional cases are
+\[
+ xy=0,\qquad x=\pm y,\qquad xy=\pm1.
+\]
+For offsets \(v,v'\) from the two integer targets a pole fixes at
+most one rotation per coordinate, and each signed equality \(x=\pm y\)
+has a nonzero monic quadratic in \(j\). The signed product conditions are
+\[
+ v'j^2+(w+vv'\mp1)j+vw=0 .
+\]
+Each has at most two roots except when \(v=v'=0\) and \(w=\pm1\).
+Thus the price of full factorization on public exceptions is its
+cost times \(O(K/\ell^5+{\bf1}_{w=\pm1}/\ell^4)\). A factorial
+product in blocks of length \(\lceil N^{1/4}\rceil\), evaluated by a
+product tree and multipoint evaluation, finds the least prime within
+\(\sqrt N\) in \(N^{1/4}\operatorname{polylog}N\) bit operations.
+
+For every other pair with both native exponents one, folded equality
+requires one of the following four signed square classes, in the
+role order \((p,p),(q,q),(p,q),(q,p)\).
+\[
+ p^2=\pm N/(xy),\quad p^2=\pm Nxy,\quad
+ p^2=\pm Ny/x,\quad p^2=\pm Nx/y\pmod\ell .
+\]
+Indeed two nonzero folded arguments agree exactly when their ratio
+is \(\pm1\) or their product is \(\pm N\). Extract square roots in
+the prime field. For each residue \(b\) and each dyadic
+\(p\asymp N^\beta\), search \(p=b+\ell z\) through
+\(O(1+N^\beta/\ell)\) indices. Translates of the monic linear
+polynomial \(z+b/\ell\bmod N\) admit windows of width
+\(\asymp N^{\beta^2}\) for an unknown divisor of size at least
+\(N^\beta\). See
+\href{https://d-nb.info/972386416/34\#page=34}{A. May,
+\emph{New RSA Vulnerabilities Using Lattice Reduction Methods}
+(2003), Theorems 6 and 7}. Taking the lower endpoint for \(\beta\)
+and checking candidate factors by division costs
+\(O(1+N^{1/4}/\ell)\operatorname{polylog}N\) per entrance.
+
+On clearance only higher native exponents can give a positive bit.
+Conditional on either role \(r\), the exponent has geometric tail
+\(\Pr(e\ge2)=r^{-2}\). Hence the chance that either exponent exceeds
+one is at most \(2/p^2\). For a uniform ticket \(u\), test for primes
+through \(\sqrt{2/u}\), capped at \(\sqrt N\). Clearance settles the
+event as false, and discovery permits comparison of its exact probability
+with the same ticket. On acceptance sample the roles and exponents
+conditional on this event and evaluate the original bit. The trial
+length has bounded expectation. A factor found before this ticket
+permits ordinary sampling of both native parts.
+
+For general \(N\), search through \(N^{1/3}\) only inside the two
+enlarged windows, using the same factorial method at cost
+\(N^{1/6}\operatorname{polylog}N\). On clearance there are at most
+two prime factors with multiplicity, and an integer square root
+detects the repeated case. Otherwise let \(p\) be the discovered least
+prime. To sample \(A\), first select a prime divisor \(r\) with weights
+\(r^{-2}\). For this selection propose a dyadic band
+\([R,2R)\), \(R=2^s p\le N\), with probabilities proportional to
+\(4^{-s}\). List the prime divisors through \(2R\) by repeated
+factorial searches, record the primes in the proposed band, and
+accept it with probability \(R^2\sum_{r\ {\rm in\ band}}r^{-2}/L\),
+where \(L=\lceil\log_2(2N)\rceil\). Select \(r\) in the accepted
+band with weights \(r^{-2}\). The acceptance probability is
+\(\gg1/L\) from the first band alone, the accepted weights are
+proportional to \(r^{-2}\), and each proposal costs
+\(O(\sqrt p)\operatorname{polylog}N\) on average by summing over \(s\).
+Now draw an odd inverse-square \(W\) and retain \(t=rW\) if its gcd
+with \(N\) is proper and \(r\) is its least native prime. Every
+proper \(t\) has just one retained representation, with weight
+proportional to \(t^{-2}\). The acceptance is at least
+\((p^{-2}-N^{-2})/\sum_{r\mid N,\ r\ {\rm prime}}r^{-2}\gg1/L\).
+Peeling all common prime powers off the accepted \(t\) by repeated
+gcd gives \(A\), independent of the two original coprime parts.
+This supplies the two native parts for the general-input branch.
+\end{proof}
+
+There is also a direct bound in terms of the cost \(F(N)\) of any
+complete factorization algorithm with independent random bits.
+Once both enlarged windows are reached, factor \(N\) and sample the
+two native parts literally. This costs
+\(O(1+K F(N)/\ell^4)\) up to polynomial bit factors, including
+at a prescribed rotation. With \(K=O(\ell)\), every
+\(\ell\ge\exp((1/3+\epsilon)\sqrt{\log N\log\log N})\) for fixed
+\(\epsilon>0\) therefore has polynomial expected price per
+ordinary report by the unconditional factoring theorem of
+\href{https://math.dartmouth.edu/~carlp/PDF/paper85.pdf}{H. W. Lenstra, Jr.,
+and C. Pomerance, \emph{A rigorous time bound for factoring integers},
+J. Amer. Math. Soc. 5 (1992), 483--516}. For fixed \(K\) the constant
+\(1/3\) here becomes \(1/4\). When both exact targets are coprime to the modulus, the expected number of records per exact target pair is of order \(\ell^4\).
+
+
+The same bit has a quantitative interpretation on the smaller prime
+arms. Suppose the least prime base exceeds \(4\ell\). Put
+\(P_a=\Pr(A_1A_2=\pm a^2\bmod\ell)\) and let \(R_a\) be the
+probability of reporting one. Uniformly in errors that can depend on
+the full trial and on \(a,j\), there are absolute constants \(c,C>0\)
+such that
+\[
+ cP_a\le\ell^4R_a\le P_a+CK/\ell .
+\]
+The exact target pair has mass at least
+\((8/\pi^2)^2/(3\ell)^4\), passes both windows for every allowed error,
+and gives equality on the indicated native product. For the upper
+bound fix the native parts. At offsets \(v,v'\) the signed ratio
+alternative has quadratic
+\(A_1j^2+(A_1v\mp A_2v')j\mp A_2w=0\).
+The product alternative replaces \(\mp1\) in the earlier product
+quadratic by \(\mp N/(A_1A_2)\). Only \(v=v'=0\) and the designated
+native product can give an identity. The remaining root count,
+including both pole possibilities, is at most ten per offset pair.
+
+If \(h\) bounds the number of distinct prime divisors, then
+\(\Pr(A=p)\ge1/(2h)\). Indeed the native inverse-square normalizer is
+at most \(S/(1-S)\), \(S=\sum_{r\mid N,\ r\ {\rm prime}}r^{-2}
+\le h/p^2\), with \(S<1/2\) for odd bases. Also \(\sum_a P_a\le4\).
+For \(K/\ell\le c'/h^2\) with sufficiently small absolute \(c'\),
+thresholding estimates of \(\ell^4 R_a\) at a sufficiently small
+fixed multiple of \(1/h^2\) retains the least prime in lists of size
+\(O(h^2)\). Polynomially many ordinary samples in \(\ell,h,\log N\)
+suffice by bounded-variable concentration. Over enough distinct arms
+of polynomial size these lists give a verified divisor. In detail,
+pad the monic list polynomials to degree \(d=O(h^2)\) and combine their
+coefficients by CRT to obtain \(P\bmod M\), \(M\) the product of the arms.
+Use the \(2d\) polynomials \(MX^i,PX^i\), \(0\le i<d\), weighting
+degree \(j\) by \(B^j\), \(B=\lceil\sqrt N\rceil\). Their determinant
+is \(M^dB^{d(2d-1)}\). For \(\log M>4d\log(2N)\), the LLL bound
+\cite{lllpolynomials} gives a nonzero polynomial whose value at \(p\)
+is a multiple of \(M\) of magnitude less than \(M\). Recover its
+integer roots and verify divisibility. The short-arm question is the
+cost of supplying the same physical conjunction at these arms. The
+large-arm cost in Proposition~\ref{prop:raw-window-invoice} averages
+over ordinary draws; the central pair enters with probability of order
+\(\ell^{-4}\).
+
+For a squarefree semiprime there is one recoverable numerical residue
+on each such arm. Define
+\[
+ H(a)=(a^2+N^2/a^2)^2,\qquad H_*=(p^2+q^2)^2.
+\]
+Exclude the public candidates \(a^2=\pm N\). At exponent one the
+two mixed roles can contribute to \(P_a\) only on the excluded
+candidates. For either same-prime role, \(a^2=\pm p^2\) or
+\(a^2=\pm q^2\) implies \(H(a)=H_*\bmod\ell\). At every other
+nonpublic candidate \(P_a\le2/p^2\) by the higher-exponent tail.
+Meanwhile \(\Pr(A=p)\ge(1-p^{-2})/2\), since \(q>p\). If
+\(p\not\equiv\pm q\bmod\ell\), the candidate \(a=p\bmod\ell\) is
+nonpublic and has \(P_a\ge(1-p^{-2})^2/4\). The preceding rate
+bounds therefore separate all wrong values of \(H\) from at least
+one copy of \(H_*\), with an absolute scaled margin when \(K/\ell\)
+is sufficiently small and \(p\) is sufficiently large. Choose a
+fixed threshold strictly inside this gap. If no nonpublic candidate
+qualifies, then \(p\equiv\pm q\bmod\ell\), giving \(H_*=4N^2\bmod\ell\).
+CRT above \(N^4\) recovers \(H_*\) as an integer. Two integer square
+roots give \(p^2+q^2\) and \(p+q\), and the quadratic discriminant
+gives a verified divisor.
+
+For \(\ell\equiv3\bmod4\), the smaller integer \((p+q)^2\) works
+directly. The nonpublic same-prime candidates have \(a=\pm p,\pm q\)
+because \(-1\) is a nonsquare. Each gives the identical residue
+\((a+N/a)^2\). With no qualifying candidate the answer is
+\(4N\) if \(N\) is a square modulo \(\ell\) and zero otherwise.
+CRT above \(N^2\) suffices over all ratios. Earlier checks of a
+candidate integer by square root, discriminant and division can stop
+as soon as the correct representative is reached.
+
+
+For equal error widths there is an explicit pooled cut on these primes.
+Identify \(a\) up to sign and sum the rates of the two nonpublic
+representatives \(a,N/a\) giving a fixed squared sum, also identifying
+the latter up to sign. The two representatives are distinct whenever
+\(a^2\ne\pm N\). The odd target lift has mean \(2\ell\) for each
+coordinate. Convexity of \(u^{-2}v^{-2}\) on the positive quadrant
+gives \(\mathbb E[\ell^4/(j^{*2}y^{*2})]\ge1/16\).
+The true group's mandatory central contribution, on multiplying its
+probability by \(\ell^4\), is at least
+\((1-p^{-2})^2/50\). Indeed the two first-power probabilities have
+squared sum at least \((1-p^{-2})^2/2\), and the coprime normalizer
+squared is at most \((\pi^2/8)^2<25/16\). For any wrong group the
+same scaled sum is bounded above by
+\[
+ 4/p^2+20(2C+1)^2(1-2C/\ell)^{-4}/(\ell-1).
+\]
+The first term covers the matching native higher powers at the exact
+targets and the second counts exceptional rotations at all offsets.
+In particular the single threshold \(1/64\) separates the groups
+for \(\ell\ge4096(2C+1)^2+2\) and \(p>4\ell\).
+
+For a finite audit, enumerate all four roles for all \(p,x,y\ne0\)
+and all \(N\ne0\) modulo each of the nine primes from \(5\) through
+\(31\). Compare the four-class test including its public exceptions
+with literal evaluation of both folded values. Separately count
+exceptional rotations over every nonzero product target at the even offsets from
+\(-6\) through \(6\), including the identities at \(w=\pm1\). The first audit made
+\(7{,}446{,}848\) comparisons and the second \(149{,}156\) offset
+and rotation checks. The maximum of ten exceptional rotations per
+offset pair was attained.
+
+
+
+Two solved RSA controls tested the full CRT rule at smaller primes
+than the uniform numerical cutoff. Use every prime congruent to three
+modulo four starting at 2003, stopping once the product exceeds \(8N\).
+In this test \(C_1=C_2=1\), and a pole has its own symbol. With the
+published factors in the grader, compute each candidate's mandatory
+mass by retaining only the two exact addresses. Compute its maximal
+mass by admitting every equal-label pair inside both doubled windows.
+These bound the population rate for every admissible error rule.
+For each prime and candidate, sum over the \(\ell-1\) rotations,
+grouping equal folded values. Use the two exponent-one weights
+proportional to \(p^{-2},q^{-2}\), round each single-site mass
+outwards at 64 fractional bits after scaling by \(\ell^2\) times
+its coprime normalizer, and bound the omitted two-row probability
+by \(2/p^2\). In each group indexed by the squared sum, use the
+maximum candidate rate. The bounds themselves certified which
+groups cross the fixed threshold \(1/64\) in this maximum-based test.
+A separate decoder used the modulus and the resulting residues.
+\[
+\begin{array}{lrrrr}
+ &\text{arms}&\text{CRT bits}&
+    \text{true lower bound}&\text{wrong upper bound}\\
+ \mathrm{RSA}\text{-}240&71&803&0.04495&0.00421\\
+ \mathrm{RSA}\text{-}250&74&838&0.04205&0.00406
+\end{array}
+\]
+The bounds refer to \(\ell^4R_a\), rounded conservatively over all
+arms. CRT, integer square roots and division recovered the
+397- and 398-bit primes on the first modulus and the 414- and
+415-bit primes on the second. These are factor-supplied probability
+controls.
+
+For a wider repeat, use the same maximum within each squared-sum
+group and the threshold \(1/32\) in both experiments. Start the prime
+schedule at 5003 for \(C=4\) and at 16003 for \(C=8\), independently
+of the input. For the two larger menus, tabulate a discrete logarithm
+of every nonzero field element and accumulate pairs with the same
+folded label by the sum of their two target logarithms. Round the
+conditional role weights outwards at 32 fractional bits and the scaled
+site masses at 16 fractional bits. This permits exact unsigned
+integer accumulation of the bounding sums on these prime ranges.
+The same CRT decoder and discriminant test gave
+\[
+\begin{array}{lrrrrr}
+ &C&\text{arms}&\text{last prime}&
+ \text{true lower bound}&\text{wrong upper bound}\\
+ \mathrm{RSA}\text{-}240&4&65&6067&0.04503&0.01314\\
+ \mathrm{RSA}\text{-}250&4&67&6091&0.04246&0.01303\\
+ \mathrm{RSA}\text{-}240&8&57&17123&0.04595&0.01390\\
+ \mathrm{RSA}\text{-}250&8&60&17183&0.04319&0.01348
+\end{array}
+\]
+Every scheduled arm separated one squared sum even when an error can
+depend on both records and on the written candidate and rotation.
+Independent reconstruction by the CRT sum gave the exact integer
+\((p+q)^2\) on all four runs. The wider protocol also accommodates
+two-lists of diameter eight by choosing any listed representative.
+
 
 \section{Complexity and the remaining acquisition problem}\label{sec:boundary}
 
