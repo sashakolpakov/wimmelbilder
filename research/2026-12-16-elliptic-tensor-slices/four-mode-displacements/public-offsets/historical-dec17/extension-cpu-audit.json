@@ -1,0 +1,118 @@
+{
+  "start_utc": "2026-12-17T01:39:23.990+00:00",
+  "end_utc": "2026-12-17T01:47:19.736+00:00",
+  "elapsed_s": 475.746,
+  "workers": 28,
+  "terminal_state": "deadline",
+  "active_at_end": 0,
+  "error": null,
+  "inputs": {
+    "RSA-280": {
+      "states": {
+        "clear": 1553,
+        "interrupted": 15
+      },
+      "distinct_seeds": 1553,
+      "distinct_curve_point_hashes": 1553,
+      "distinct_torsors": 1553,
+      "completed": 1553,
+      "proper_witnesses": 0,
+      "bounds": {
+        "255": {
+          "completed": 522,
+          "cpu_s": 68.67067372200005,
+          "median_cpu_s": 0.11245964549999599,
+          "linked_cells": 8552448,
+          "aligned_cells": 66816,
+          "left_self_cells": 8552448,
+          "right_self_cells": 8552448,
+          "canonical_checks": 0
+        },
+        "2047": {
+          "completed": 520,
+          "cpu_s": 264.0072710819997,
+          "median_cpu_s": 0.4914133719999967,
+          "linked_cells": 8519680,
+          "aligned_cells": 66560,
+          "left_self_cells": 8519680,
+          "right_self_cells": 8519680,
+          "canonical_checks": 0
+        },
+        "8191": {
+          "completed": 511,
+          "cpu_s": 1709.033290746,
+          "median_cpu_s": 3.3193284809999994,
+          "linked_cells": 8372224,
+          "aligned_cells": 65408,
+          "left_self_cells": 8372224,
+          "right_self_cells": 8372224,
+          "canonical_checks": 0
+        }
+      },
+      "linked_total": 25444352,
+      "left_self_total": 25444352,
+      "right_self_total": 25444352,
+      "worker_cpu_s": 2041.7112355499983
+    },
+    "RSA-250": {
+      "states": {
+        "clear": 1555,
+        "interrupted": 13
+      },
+      "distinct_seeds": 1555,
+      "distinct_curve_point_hashes": 1555,
+      "distinct_torsors": 1555,
+      "completed": 1555,
+      "proper_witnesses": 0,
+      "bounds": {
+        "255": {
+          "completed": 522,
+          "cpu_s": 60.96587932900025,
+          "median_cpu_s": 0.10068299799999991,
+          "linked_cells": 8552448,
+          "aligned_cells": 66816,
+          "left_self_cells": 8552448,
+          "right_self_cells": 8552448,
+          "canonical_checks": 0
+        },
+        "2047": {
+          "completed": 521,
+          "cpu_s": 247.62236825000002,
+          "median_cpu_s": 0.45868651099999624,
+          "linked_cells": 8536064,
+          "aligned_cells": 66688,
+          "left_self_cells": 8536064,
+          "right_self_cells": 8536064,
+          "canonical_checks": 0
+        },
+        "8191": {
+          "completed": 512,
+          "cpu_s": 1661.75385102,
+          "median_cpu_s": 3.216245279499999,
+          "linked_cells": 8388608,
+          "aligned_cells": 65536,
+          "left_self_cells": 8388608,
+          "right_self_cells": 8388608,
+          "canonical_checks": 0
+        }
+      },
+      "linked_total": 25477120,
+      "left_self_total": 25477120,
+      "right_self_total": 25477120,
+      "worker_cpu_s": 1970.3420985990006
+    }
+  },
+  "checks_performed_in_original_audit": [
+    "SQLite integrity",
+    "input and source SHA-256",
+    "distinct scheduled seeds",
+    "all counters and checks against terminal summary",
+    "fresh local worker for earliest complete task per modulus and clock; all fields except process CPU time"
+  ],
+  "source_receipts_sha256": {
+    "audit.json": "2153f5362af8c0b438fd4d05ad6e1dbd701b55fdf013df43629ca54759bf5c3c",
+    "freeze.json": "a5d4285e00b56939835b55ebedb00072b8269004823df97d5bd766ee1cedddc5",
+    "summary.json": "88d623fe4e86d1a406b591d01aab6b811c242bd0406bb79b8542a3ac3c6db598",
+    "trials.sqlite3": "38afef23dbf189e8feaddad684d944a859fd0305c6f8ec55141a554c05982fb6"
+  }
+}
