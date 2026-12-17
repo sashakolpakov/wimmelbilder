@@ -1,0 +1,91 @@
+{
+  "input": "RSA-250",
+  "origins": 1024,
+  "blocks": 128,
+  "selection": "First consecutive completed origins, eight per block; first eight blocks also replay odd indices 1 and 3.",
+  "scope": "Matched retrospective square-class availability and grade; regrouped prefixes were not run as benchmark cohorts.",
+  "source_sha256": {
+    "trials.sqlite3": "2853cf0eea7934a00cb46029cac0d47fba0640ec75d3e4fcbbd5fc3394fd251c",
+    "freeze.json": "36e19d770cd01a5f6dcc9a5bfd7f82dc30cc3e47aa3f271525917b55c04aef5f",
+    "historical-tensor-sections-dec17.py": "5d785b406c82545e7118333c088fc3435fb5b1ec331c3f954948256ddbbd2b98",
+    "historical-dec17-public-inputs.json": "57f17cab46ff3e33dfffbecbf051c6da83ffb5f1ab9887a0089eeab291fb9d08"
+  },
+  "public_replay_sha256": "288c8885887f37355dd80e9912287aa466436c1c9f41132c5c87fe38a0162f71",
+  "products": {
+    "1": {
+      "larger_only": 66,
+      "smaller_only": 62
+    },
+    "2": {
+      "neither": 62,
+      "both": 66
+    },
+    "4": {
+      "both": 59,
+      "neither": 69
+    },
+    "6": {
+      "both": 65,
+      "neither": 63
+    },
+    "8": {
+      "both": 69,
+      "neither": 59
+    },
+    "self2": {
+      "both": 128
+    },
+    "self3": {
+      "larger_only": 66,
+      "smaller_only": 62
+    }
+  },
+  "direct_native_coordinate_checks": 512,
+  "lower_two_depths": {
+    "1": {
+      "pairs": 32,
+      "global_equal": 32,
+      "smaller_equal_class_pairs": 32,
+      "smaller_equal": 32,
+      "larger_equal_class_pairs": 32,
+      "larger_equal": 32,
+      "proper_pairs": 0
+    },
+    "2": {
+      "pairs": 128,
+      "global_equal": 0,
+      "smaller_equal_class_pairs": 66,
+      "smaller_equal": 0,
+      "larger_equal_class_pairs": 58,
+      "larger_equal": 0,
+      "proper_pairs": 0
+    },
+    "4": {
+      "pairs": 2048,
+      "global_equal": 0,
+      "smaller_equal_class_pairs": 1036,
+      "smaller_equal": 0,
+      "larger_equal_class_pairs": 1048,
+      "larger_equal": 0,
+      "proper_pairs": 0
+    },
+    "6": {
+      "pairs": 32768,
+      "global_equal": 0,
+      "smaller_equal_class_pairs": 16552,
+      "smaller_equal": 0,
+      "larger_equal_class_pairs": 16452,
+      "larger_equal": 0,
+      "proper_pairs": 0
+    },
+    "8": {
+      "pairs": 524288,
+      "global_equal": 0,
+      "smaller_equal_class_pairs": 262206,
+      "smaller_equal": 0,
+      "larger_equal_class_pairs": 263186,
+      "larger_equal": 0,
+      "proper_pairs": 0
+    }
+  }
+}
