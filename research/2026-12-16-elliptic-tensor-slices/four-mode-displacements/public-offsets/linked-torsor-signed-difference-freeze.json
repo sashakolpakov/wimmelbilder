@@ -1,0 +1,10 @@
+{
+  "description": "Only size-matched synthetic hard controls. One predetermined seed per decimal. e=2^16*lcm(odd<=255). Unsigned conjugate quadratic for [i](P\u00b1Q) at i=1..128 and j=256k for k=1..128. Search all local cross-resultants and chart gcds. Same-mark old odd rectangle and two single-lane interval controls. Report proper divisors and compare all three independent timing stages.",
+  "sha256": {
+    "linked-torsor-signed-difference.py": "7ff5cc40dc7a294c8f4a9cd09665f32755417c034a6549a25a91e86e5eccfbf2",
+    "ordinary-critical-cross-slice-freeze.json": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627",
+    "torsor-linked-twist-self-bsgs.py": "e7b502d78c153dfd3a2f726e5941d5422309da83fe2ce6b9b8343fe1aa49d1a1",
+    "torsor-linked-twist.py": "bb65b5d6d7cfa4f0b7607f13f09861e5cd5fd243b33840483708135427683e82",
+    "bielliptic-prescribed-bsgs.py": "991826f69c68800ef32ec7519022788ab2ffe3028a7ddfdf97e84ea1b07c3827"
+  }
+}

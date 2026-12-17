@@ -1,0 +1,9 @@
+{
+  "sealed_receipt_sha256": "0431095a9d728127bd6f3fc43880483a4a96ff1a0cf500914a30dd553c15f339",
+  "script_sha256": "5e413b8df89a0efdc365dbd51dfe77145a1bc9ac306929ab5e1345b7fe4e9d0a",
+  "method": "Regenerate same origin from n and seed. Contract both curves by affine binary scalar multiplication, walk odd multiples by affine addition. Check curve and unit coordinates, then multiply every right-minus-left difference individually before testing the full residue and gcd.",
+  "matching_products": 56,
+  "individual_cells": 917504,
+  "wall_s": 14.546103375032544,
+  "cpu_s": 4.39345
+}

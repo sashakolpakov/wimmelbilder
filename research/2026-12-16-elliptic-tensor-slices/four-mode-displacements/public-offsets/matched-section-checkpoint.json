@@ -1,0 +1,238 @@
+{
+  "matched_decimal_inputs": 28,
+  "corrected_challenge_carry_forward": {
+    "split": 0,
+    "denominator": 28,
+    "new_challenge_trials": 0
+  },
+  "receipts": {
+    "paired-carry-elliptic-tensor-matched-hard.jsonl": {
+      "raw_sha256": "b5a76808b282e2e3c0110070b17544720f1b5d1333529015d8217ed2439bdbfd",
+      "canonical_arithmetic_sha256": "c0fc86e72dd5e19eee4bba9df61bb51e4e6e79f3c27409ad99d1dce9c1c66c1f"
+    },
+    "paired-carry-dyadic-block-matched-hard.jsonl": {
+      "raw_sha256": "b8db5c234df5294eacd8e302eb860a37229e179588fb648c2915f44b6a57b095",
+      "canonical_arithmetic_sha256": "ed776aa1509333d170b2f6b9df5b75392544efcb53fce0e6a76690f67e05d8fb"
+    },
+    "linked-torsor-signed-difference-matched-hard.jsonl": {
+      "raw_sha256": "43e3b248d7d8c22976b0b0c60591806375c8fc49b44d68370ac78926d3e1d170",
+      "canonical_arithmetic_sha256": "1020d4b96ab1781634498d58321e15925bd52b3a8645cb1c2b75a6fbae686c3e"
+    },
+    "paired-carry-worker-throughput.json": {
+      "raw_sha256": "da7fb667b49c801b6712559e4505b5d73b12c3991a00501c6e1579a3bf54981d"
+    },
+    "linked-torsor-prime-menu-pilot.json": {
+      "raw_sha256": "0431095a9d728127bd6f3fc43880483a4a96ff1a0cf500914a30dd553c15f339"
+    },
+    "two-curve-tangent-carry-native-grade.json": {
+      "raw_sha256": "746f6390728257ca9294a33fdbce29e0b92c67408a13fef7f59958f613eb935b"
+    }
+  },
+  "tensor": {
+    "per_family": {
+      "curve_power": 235802392,
+      "external_product": 235802392
+    },
+    "row_wall_sum_s": 240.22986799897626,
+    "row_cpu_sum_s": 53.404563999999986,
+    "splits": 0
+  },
+  "dyadic": {
+    "certificate_count": 496,
+    "splits": 0
+  },
+  "tangent_grade": {
+    "predictor_accuracy": {
+      "mean": 0.502737863,
+      "stratified_standard_error": 0.002087923,
+      "haar_model_pointwise_95_hoeffding_halfwidth": 0.005671373
+    },
+    "public_half_accuracy": {
+      "mean": 0.746756417,
+      "stratified_standard_error": 0.001815994,
+      "haar_model_pointwise_95_hoeffding_halfwidth": 0.005671373
+    },
+    "paired_accuracy_difference": {
+      "mean": -0.244018555,
+      "stratified_standard_error": 0.002764431,
+      "haar_model_pointwise_95_hoeffding_halfwidth": 0.011342747
+    },
+    "centered_signed_covariance": {
+      "mean": 0.00116247,
+      "stratified_standard_error": 0.001713623,
+      "haar_model_pointwise_95_hoeffding_halfwidth": 0.011342747
+    },
+    "public_half_centered_covariance": {
+      "mean": -0.004074421,
+      "stratified_standard_error": 0.001713535,
+      "haar_model_pointwise_95_hoeffding_halfwidth": 0.011342747
+    },
+    "inputs": 28,
+    "addresses_per_input": 2048,
+    "total_heldout_rows": 57344,
+    "sealed_sha256": "ba9ef8143d710de8771630e7182d9059a5a534c63adabfdfcf321c3792df985f",
+    "correct": 28829,
+    "public_half_correct": 42822,
+    "independent_endpoint_signed_frequency_pairs_cleared": 33538050,
+    "independent_endpoint_native_coordinates_checked": 8,
+    "postgrade_worst_covariance_cap_negative_log2_rounded": 227.131086,
+    "postgrade_uniform_strict_covariance_cap_power2_exponent": 227,
+    "uncertainty_basis": "Fixed controls; independent uniform addresses within each control under the SHAKE random-oracle model. Intervals are individual bounds for frozen measurements."
+  },
+  "throughput": {
+    "predicted_speedup": 2.6444538472985974,
+    "actual_speedup": 2.3668644272285326,
+    "source_sha256": {
+      "paired-carry-elliptic-tensor.py": "8456021d31a2a0cb7ca159710fd8c05b22d880d58523deac5ce689fa88ba0461",
+      "bielliptic-prescribed-bsgs.py": "991826f69c68800ef32ec7519022788ab2ffe3028a7ddfdf97e84ea1b07c3827",
+      "bielliptic-prescribed-row.py": "f9b2e262421eda55227cb1dfd18268f5c7e6198d931b4559a39f08c0ad1dbda8",
+      "ordinary-critical-cross-slice-freeze.json": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627"
+    },
+    "mac": "Apple M5",
+    "controls": [
+      {
+        "index": 0,
+        "bits": 928,
+        "equal_to_each_other_and_archive": true,
+        "canonical_sha256": "0a4155a796f8875fc212c31da90ae53de7e2d6e5b8e7cb78b05db907f446d947"
+      },
+      {
+        "index": 9,
+        "bits": 1161,
+        "equal_to_each_other_and_archive": true,
+        "canonical_sha256": "89b4c28e14396e595aa9cdcb39ce5954e57bfc75646bad445d892a8bad308afe"
+      },
+      {
+        "index": 18,
+        "bits": 1460,
+        "equal_to_each_other_and_archive": true,
+        "canonical_sha256": "b59eb1c3f66c1728bf006549463d12fd78c6389eec414e5ca960c2646ca1aa62"
+      },
+      {
+        "index": 27,
+        "bits": 2048,
+        "equal_to_each_other_and_archive": true,
+        "canonical_sha256": "b7db18869138a90eed87f401f1215b1f5dc063899749ee7479f374fe134ee644"
+      }
+    ],
+    "serial": {
+      "workers": 1,
+      "wall_seconds": 22.244645833037794,
+      "worker_user_seconds": 7.55986,
+      "worker_system_seconds": 0.131481,
+      "total_core_hours": 0.002144935833333333,
+      "sampled_combined_worker_peak_rss_bytes": 156909568
+    },
+    "parallel": {
+      "workers": 4,
+      "wall_seconds": 9.398360792081803,
+      "worker_user_seconds": 7.777540999999999,
+      "worker_system_seconds": 0.20896399999999998,
+      "total_core_hours": 0.002224566666666666,
+      "sampled_combined_worker_peak_rss_bytes": 306167808
+    }
+  },
+  "prime_menu": {
+    "sealed_utc": "2026-12-17T00:59:14.550574+00:00",
+    "freeze_sha256": "b913d051afe5e02f5c8a58d93e89458a7ef1672d6276d42c856488227c4803b6",
+    "summaries": {
+      "odd": {
+        "stages": {
+          "origin": {
+            "wall_s": 0.2735962923616171,
+            "cpu_s": 0.06463099999999933
+          },
+          "left_contraction": {
+            "wall_s": 2.743282787501812,
+            "cpu_s": 0.8144330000000003
+          },
+          "right_contraction": {
+            "wall_s": 2.9969431217759848,
+            "cpu_s": 0.8108279999999995
+          },
+          "left_table": {
+            "wall_s": 1.436492539010942,
+            "cpu_s": 0.49490300000000037
+          },
+          "right_table": {
+            "wall_s": 1.4457694147713482,
+            "cpu_s": 0.5037790000000003
+          },
+          "scan": {
+            "wall_s": 1.3077892940491438,
+            "cpu_s": 0.38721700000000003
+          }
+        },
+        "standalone": {
+          "wall_s": 10.203873449470848,
+          "cpu_s": 3.0757909999999997
+        },
+        "raw_cells": 458752,
+        "live_cells": 458752,
+        "split_indices": []
+      },
+      "prime": {
+        "stages": {
+          "origin": {
+            "wall_s": 0.2735962923616171,
+            "cpu_s": 0.06463099999999933
+          },
+          "left_contraction": {
+            "wall_s": 2.743282787501812,
+            "cpu_s": 0.8144330000000003
+          },
+          "right_contraction": {
+            "wall_s": 2.9969431217759848,
+            "cpu_s": 0.8108279999999995
+          },
+          "left_table": {
+            "wall_s": 1.436492539010942,
+            "cpu_s": 0.49490300000000037
+          },
+          "right_table": {
+            "wall_s": 2.2572136260569096,
+            "cpu_s": 0.6516169999999999
+          },
+          "scan": {
+            "wall_s": 1.412189332768321,
+            "cpu_s": 0.37261999999999995
+          }
+        },
+        "standalone": {
+          "wall_s": 11.119717699475586,
+          "cpu_s": 3.209031999999999
+        },
+        "raw_cells": 458752,
+        "live_cells": 458752,
+        "split_indices": []
+      }
+    },
+    "total_wall_s": 14.198317917063832,
+    "total_cpu_s": 4.189883,
+    "guard_count": 0,
+    "unit_product_gcds": 56
+  },
+  "mixed": {
+    "sealed_rows": 28,
+    "summed_cpu_s": 6.8530310000000005,
+    "summed_wall_s": 30.28582554263994,
+    "splits": 0,
+    "stage_wall_s": {
+      "shared_setup_seconds": 9.689921209588647,
+      "mixed_seconds": 16.522169375792146,
+      "three_comparator_seconds": 4.07327770953998
+    },
+    "bank_cells": {
+      "mixed": 458752,
+      "old": 458752,
+      "left_self": 458752,
+      "right_self": 458752
+    },
+    "unit_product_counts": {
+      "mixed": 28,
+      "old": 28,
+      "left_self": 28,
+      "right_self": 28
+    }
+  }
+}

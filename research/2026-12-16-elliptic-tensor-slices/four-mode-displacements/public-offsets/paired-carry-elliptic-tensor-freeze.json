@@ -1,0 +1,9 @@
+{
+  "protocol": "Hard controls only. Two products, sine first, cosines on remaining slots. A single elliptic curve at successive multiples of the contracted point, and distinct E_i:y^2=x^3+i*x+1 all with the common rational mark (0,1) contracted by lcm(1..256). All signs through arities 2,4,8,16,24 for each family. One 24-slot diagonal frequency comparator. Exact proper divisors count on every input.",
+  "source_sha256": {
+    "paired-carry-elliptic-tensor.py": "8456021d31a2a0cb7ca159710fd8c05b22d880d58523deac5ce689fa88ba0461",
+    "bielliptic-prescribed-bsgs.py": "991826f69c68800ef32ec7519022788ab2ffe3028a7ddfdf97e84ea1b07c3827",
+    "bielliptic-prescribed-row.py": "f9b2e262421eda55227cb1dfd18268f5c7e6198d931b4559a39f08c0ad1dbda8",
+    "ordinary-critical-cross-slice-freeze.json": "1da272eb129105ac182ede663d19be303ff48cbae84975b206ee1ea1a613b627"
+  }
+}
