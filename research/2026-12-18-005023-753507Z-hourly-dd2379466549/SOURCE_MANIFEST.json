@@ -1,0 +1,38 @@
+{
+  "title": "Research archive, 18 December 2026 at 00:50 UTC",
+  "publisher": "rumor-hourly-archive-v1",
+  "frozen_at_utc": "2026-12-18T00:50:23.753507+00:00",
+  "base_commit": "2d72c111df37687f47ae61a3f5e0890c6d9b72d2",
+  "previous_snapshot": "../2026-12-17-205355-525906Z-hourly-57e09fb00242/README.md",
+  "previous_cutoff_utc": "2026-12-17T20:53:55.525906+00:00",
+  "source_files_preserved_byte_for_byte": true,
+  "selection": "Explicit finalized source paths and SHA-256 pins supplied to this archive run.",
+  "review_scope": "Archival validation covers source identity, byte counts and local Markdown references.",
+  "current_unique_source_files_across_snapshots": 2241,
+  "previously_archived_paths_with_new_current_bytes": [
+    "conditional-relation-acquisition-and-factor-recovery-for-semiprimes.md"
+  ],
+  "new_source_count": 2,
+  "new_source_bytes": 799228,
+  "files": [
+    {
+      "relative_path": "algebraic-routes-to-semiprime-factoring.md",
+      "title": "Exact Algebraic, Geometric, and Tensor Routes to Semiprime Factorization: Reductions, Algorithms, and Obstructions",
+      "bytes": 40395,
+      "sha256": "135b9c730847edde967ebb5d4fdfaf1edc748a8d4fcd4f250737fac9973b4213",
+      "status": "new",
+      "previous_sha256": null,
+      "category": "finalized research manuscript"
+    },
+    {
+      "relative_path": "conditional-relation-acquisition-and-factor-recovery-for-semiprimes.md",
+      "title": "Conditional Relation Acquisition and Factor Recovery for Semiprimes",
+      "bytes": 758833,
+      "sha256": "d3081a3eea37b1cd423a1ecb7817246094eb7c673946a6b39a55f2436afa7925",
+      "status": "updated",
+      "previous_sha256": "c7bd7ff92ab6fd1eaeab40cb3836e827fe028411b36a550f7da227cf5d7e24a2",
+      "category": "finalized research manuscript"
+    }
+  ],
+  "local_markdown_references": []
+}
