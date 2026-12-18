@@ -32,9 +32,8 @@ Each PDF and its standalone LaTeX source are in the [manuscript directory](manus
 
 ## Complete factorization bound
 
-Under the arithmetic estimates used in the multilevel descent and bounded
-small-prime recovery, the strongest complete bound recorded here is
-expected bit work
+The multilevel descent gives the following expected bit bound under its
+arithmetic estimates and bounded small-prime recovery.
 
 ```math
 \mathbb{E}T(N)\le L_N[1/3,C]=\exp\!\big((C+o(1))(\log N)^{1/3}(\log\log N)^{2/3}\big),

@@ -93,10 +93,16 @@ Put
 The target is a verified factorization at expected cost $\exp(O(Q_N))$
 on every input. The cost includes constructing the data on which a
 reduction is invoked, failed trials, arithmetic precision and the
-size of the submitted instance. In particular a subexponential
-procedure on an $O(L)$-bit instance retains the stated scale; a
-polynomial increase in input length requires its exponent to be
-recalculated.
+size of the submitted instance. A call on $m=O(L)$ bits preserves
+the quarter scale if its own cost is
+$\exp(O(m^{1/4}(\log(2+m))^{3/4}))$. For larger $m$ substitute its actual
+size into the subroutine's bound.
+\href{https://hexagonmath.org/pdf/2610.00600v1}{Rudich and Rousseau,
+Theorem~1} give one deterministic machine for the least prime factor
+with time $C_k2^{\lfloor L/k\rfloor}$ for every integer $k\ge1$, with
+$C_k$ independent of the input. This gives $2^{o(L)}$ time. The same
+family of upper bounds also allows $2^{\lceil\sqrt L\rceil}$, which
+exceeds the quarter scale even at linear input size.
 
 Section~\ref{sec:relations} proves the reduction for accepted
 relations and gives a checkable matrix certificate. It also shows how
