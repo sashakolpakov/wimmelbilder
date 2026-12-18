@@ -337,8 +337,26 @@ blocks; rational residual valuations must be included unless their
 terminal support was already verified.
 
 What remains after cancellation is an element of a terminal
-$S$-unit group. To use it for factoring one still needs the terminal
-unit or square relation and its private-root readout. In the pooled
+$S$-unit group. The valuations outside $S$ must vanish. If a ratio
+$\eta$ has ideal $\mathfrak b^2$ in the ring of $S$-integers and
+$\mathfrak b=(\gamma)$ there, then $\eta/\gamma^2$ is an $S$-unit.
+A global unit also requires zero valuations at every prime in $S$.
+Norm one forces the residue-degree-weighted sum of valuations
+over each rational prime to be zero.
+
+For example, take $f(X)=X^3+6X^2-55X+75$, irreducible modulo two,
+and let $\alpha$ be a root. Its homogenization takes the value
+$3\cdot5^2$ at $(0,1)$ and $(3,2)$, with the same simple root
+$0$ modulo three. At three the two principal ideals have index
+valuation one and select the same prime. Their remaining support
+lies over five, which divides $\operatorname{disc}(f)$ because
+$f\equiv X^2(X+1)\bmod 5$. The ratio $\alpha/(2\alpha-3)$
+has norm one and its ideal is trivial away from five. Substituting
+$\alpha=3Y/(2Y-1)$ gives its monic minimal polynomial
+$Y^3-\tfrac{98}{25}Y^2+\tfrac{19}{5}Y-1$, so it is not integral.
+
+Factoring still requires the terminal unit or square relation and
+its private-root readout. In the pooled
 construction with $m$ genuine rows from $J_0$ fields, suppose the
 terminal group has free rank at most $r_*$ and its torsion contributes
 at most $J_0+1$ dimensions modulo squares. Writing

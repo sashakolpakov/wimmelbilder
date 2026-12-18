@@ -138,22 +138,23 @@ process without assuming independence.
 
 ## 3. Proposed routes to the sixth bound
 
-**S1. Two square-cofactor atoms with a common principal prime.** If
-one can acquire two atoms in one odd-degree field with
-$F(P_i)=\ell h_i^2$ for the same prime $\ell$, and the prime ideal
-above $\ell$ is principal (for example because $\ell$ is chosen as the
-norm of a known element), then the ratio
-$\eta=(a_1-b_1\alpha)/(a_2-b_2\alpha)$ has norm
-$(h_1/h_2)^2$ and square ideal outside the bad support. When the ideal
-square root is principal, $\eta$ is a unit times a square; if
-$h_1=h_2$ then $\eta$ has norm one. A nontrivial unit then feeds the
-compact unit reader. The [square-cofactor note](planted-square-cofactor-ideals.md)
-already proves the ideal-square certificate; the missing piece is a
-source acquiring two such square targets in one field at $L[1/6]$
-cost without paying the full coefficient-window rejection for a
-prescribed target pair. Adapting the exact two-point conditioning law
-to square targets with small cofactors is the concrete calculation to
-try.
+**S1. Two square-cofactor atoms at a common simple root.** For two
+primitive points $P_i=(a_i,b_i)$ in one odd-degree field with
+$F(P_i)=\ell h_i^2$ and $\ell\nmid A b_i h_i$, where $A$ is the leading
+coefficient, a common simple root $a_i/b_i$ modulo $\ell$ identifies
+the same incoming prime ideal, which cancels. The
+ratio $\eta=(a_1-b_1\alpha)/(a_2-b_2\alpha)$ has norm
+$(h_1/h_2)^2$ and square ideal outside the bad support $S$.
+If the square-root ideal is principal in the ring of $S$-integers
+with generator $\gamma$, then $\eta/\gamma^2$ is an $S$-unit.
+The global-unit step requires zero valuations at the primes in $S$
+as well. Equal cofactors give norm one and can still leave nonzero
+valuations at individual primes. The compact unit reader requires
+a nontrivial global unit in its specified quadratic field.
+The [square-cofactor note](planted-square-cofactor-ideals.md)
+proves the ideal-square certificate. Acquiring two such targets in
+one field at $L[1/6]$ cost without paying the full coefficient-window
+rejection for a prescribed pair is a separate requirement.
 
 **Conic square-target obstruction (pure square, $\ell=1$).** A direct
 parametrization of $Q(A,B)=H^2$ does not supply such atoms. For integers
