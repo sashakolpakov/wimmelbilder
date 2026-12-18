@@ -51,13 +51,14 @@ reconstruction, restarts and the final factor worklist.
 
 The [smaller-input source](notes/planted-point-exponent-transfer.md) returns
 a verified factor or an eligible point with a fully factored value in a
-newly sampled field, in expected work
+newly sampled field. Using the complete factorer above, its expected
+work is
 
 $$
-\exp(n^{1/6+o(1)})
+\exp\!\big(O(n^{1/6}(\log n)^{5/6})\big).
 $$
 
-This is a component acquisition bound, not a complete factorization bound.
+This bound covers one point and its field.
 
 ## Current target
 

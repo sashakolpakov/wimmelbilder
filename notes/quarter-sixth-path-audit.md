@@ -72,20 +72,25 @@ $$
  s(n)=8192\lceil\sqrt{n\,\mathrm{bitlength}(n)}\rceil,
 $$
 
-hence exponent $\alpha/2$. With the current $\alpha=1/3$ this is
-$\exp(n^{1/6+o(1)})$. The operation returns a factor or a **new field
-with one planted smooth value**; it does not acquire many relations in
-one shared field.
+hence exponent $\alpha/2$. Substituting the current complete bound
+$\overline T_A(b)\le\exp(O(b^{1/3}(\log b)^{2/3}))$ gives
+$\exp(O(n^{1/6}(\log n)^{5/6}))$. The operation returns a factor or a
+**new field with one planted smooth value**.
 
 The [incremental-field-records compiler](incremental-field-records.md)
-and [two-point sampler](planted-two-smooth-values.md) plant several
-records in one final field, with child operands
-$C_1(m+1)\sqrt{n\,\mathrm{bitlength}(n)}$ for $m$ records. For fixed
-polylogarithmic $m$ this is again $L[1/6]$. Neither note supplies a
-useful squareclass rate. The [subpower record probes](subpower-record-probe-source.md)
-reach preparation exponent $\alpha_j/3$ (so $1/9$ from the current
-factorer) with $O(n^{2/3}\log n)$-bit probe operands, but useful
-original incidence and a stopping law remain open.
+plants $m$ records in one final field, with child operand cap
+$C_1(m+1)\lceil\sqrt{n\,\mathrm{bitlength}(n)}\rceil$.
+For $m=(\log n)^{O(1)}$, substituting this cap gives expected work
+$\exp(O((m+1)^{1/3}n^{1/6}(\log n)^{5/6}))$.
+This certifies $L_N[1/6,O(1)]$ for bounded $m$ and
+$\exp(n^{1/6+o(1)})$ throughout the polylogarithmic range.
+The [two-point sampler](planted-two-smooth-values.md) supplies a pair
+under its own coefficient law. A useful squareclass rate remains open. The
+[subpower record probes](subpower-record-probe-source.md) use
+$O(n^{1/3})$-bit preparation operands, giving preparation exponent
+$\alpha_j/3$ ($1/9$ from the current factorer). The subsequent probe
+operands have $O(n^{2/3}\log n)$ bits and are charged to the new-stage
+factorer. Useful original incidence and a stopping law remain open.
 
 The [square-cofactor ideal note](planted-square-cofactor-ideals.md)
 does supply an ideal-square certificate and a finite squareclass group
