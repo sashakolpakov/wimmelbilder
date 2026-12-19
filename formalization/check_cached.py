@@ -412,6 +412,12 @@ MODULES = (
     'CompactKernelPoolProbes',
     'DenominatorStepEvaluation',
     'PureCubicUnitSource',
+    'CyclicQuotientCount',
+    'AdaptiveOrderCapture',
+    'RetainedAnchorGeometry',
+    'RetainedAnchorParity',
+    'ConicAnchorPrescription',
+    'OriginalAnchorVandermonde',
 )
 
 

@@ -619,6 +619,20 @@ of $`U`$ or rational-zero condition is needed for this collision use.
 It costs polynomially many admitted models, not a proved polynomial
 number of attempts to acquire those original-row hits.
 
+Retaining the geometry and image of the first admission gives a mean
+of at most \((1+2^{m+1})/\Delta_N\) trials when the first-admission
+mass \(\Delta_N\) is positive. This average is over geometry draws at
+one fixed \(N\). [Retry identity and fixed-input question](retaining-an-original-anchor.md)
+
+The known product expressions give a stronger bound. Retain the geometry
+after its first admission, then collect blocks of \(m+1\) fresh admitted
+rows. A binary kernel makes their public product an explicit integer
+square, and the private root product splits \(N\) with probability \(1/2\).
+The mean trial count is at most \((2m+3)/\Delta_N\). The initial field
+square-kernel test and this readout have polynomial work for the extended
+schedule \(m=\lfloor n^{1/4}\rfloor\).
+[Parity certificate, conditional law and parameter bounds](retained-anchor-parity.md)
+
 All preparation operations and their rejected AP/primality trials have
 polynomial expected work, including all point-selection gcd scans.
 Only polynomial-size $`b,a_i-a_j`$ are trial

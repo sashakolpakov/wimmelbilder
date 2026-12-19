@@ -50,4 +50,20 @@ theorem divided_difference_seed_root_readout {R : Type*} [CommRing R]
 #print axioms divided_difference_seed_derivative
 #print axioms divided_difference_seed_root_readout
 
+/-- The derivative at the anchor in a polynomial square certificate. -/
+theorem anchor_square_certificate_derivative {R : Type*} [CommRing R]
+    (f B M P H : R[X]) (r Q g : R) (hr : r = Q * g)
+    (hf : f.eval g = 0) (hB : B.eval g = 0)
+    (h : B ^ 2 - M ^ 2 * (C r - C Q * X) * P = f * H) :
+    f.derivative.eval g * H.eval g = Q * (M.eval g) ^ 2 * P.eval g := by
+  have hd := congrArg (fun h : R[X] => h.derivative.eval g) h
+  simp only [pow_two, derivative_sub, derivative_mul, derivative_C, derivative_X,
+    eval_add, eval_sub, eval_mul, eval_C, eval_X, eval_neg,
+    hr, hf, hB, sub_self, add_zero, zero_add, zero_mul, mul_zero, mul_one,
+    zero_sub, mul_neg, neg_mul, neg_neg] at hd ⊢
+  rw [← hd]
+  ring
+
+#print axioms anchor_square_certificate_derivative
+
 end SemiprimeDiscussion
